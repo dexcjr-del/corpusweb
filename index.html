@@ -4,81 +4,226 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Corpus Web — a living sandbox of connected research corpora: the graph, graded edges, and claims labeled as claims.">
-<title>Corpus Web — living sandbox</title>
+<meta name="description" content="Corpus Web — scholarly observatory of connected research corpora. Export-fed static edition; every claim is a star, color is grade, edges are real.">
+<title>Corpus Web — Observatory &amp; Landmasses</title>
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230b1020'/%3E%3Ccircle cx='10' cy='12' r='3' fill='%237dd3fc'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23f0abfc'/%3E%3Ccircle cx='17' cy='22' r='3' fill='%23fcd34d'/%3E%3Cpath d='M10 12L22 10L17 22Z' stroke='%2394a3b8' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2305070d' stroke='%23233252'/%3E%3Ccircle cx='10' cy='12' r='2.8' fill='%23f0c351'/%3E%3Ccircle cx='22' cy='11' r='2.8' fill='%235da9ff'/%3E%3Ccircle cx='17' cy='22' r='2.8' fill='%23b07cff'/%3E%3Cpath d='M10 12L22 11L17 22Z' stroke='%23607ca8' stroke-width='1.1' fill='none'/%3E%3C/svg%3E">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<a class="skip-link" href="#observatory">Skip to Observatory</a>
+
+<header class="topbar">
   <div class="brand">
-    <span class="logo" aria-hidden="true"></span>
-    <div>
+    <div class="brand-sigil" aria-hidden="true">
+      <span class="sigil-core"></span>
+    </div>
+    <div class="brand-text">
       <h1>CORPUS WEB</h1>
-      <p class="tag">Public living sandbox · export-fed · claims labeled as claims</p>
+      <p class="subtitle">Observatory of connected research corpora · export-fed · claims labeled as claims</p>
     </div>
   </div>
-  <div class="last-export" id="last-export" aria-live="off">
-    <span class="le-label">LAST EXPORT</span>
-    <span class="le-value" id="le-value">loading…</span>
-  </div>
-  <nav class="tabs" aria-label="Sections">
-    <button data-view="map" class="active">Ops map</button>
-    <button data-view="exhibit">Seed exhibit</button>
-    <button data-view="graph">Graph</button>
-    <button data-view="edges">Graded edges</button>
-    <button data-view="claims">Claims</button>
-    <button data-view="about">About the feed</button>
+
+  <nav class="topnav" aria-label="Primary sections">
+    <a href="#observatory" class="nav-pill active" data-section="observatory">Observatory Map</a>
+    <a href="#exhibit" class="nav-pill" data-section="exhibit">Mandela Seed Exhibit</a>
+    <a href="#edges-ledger" class="nav-pill" data-section="edges-ledger">Graded Edges</a>
+    <a href="#claims-ledger" class="nav-pill" data-section="claims-ledger">Claims</a>
+    <a href="#about-export" class="nav-pill" data-section="about-export">Export Honesty</a>
   </nav>
+
+  <div class="liveness-pill" id="liveness-pill" aria-live="off">
+    <span class="liveness-dot" aria-hidden="true"></span>
+    <span class="liveness-state" id="liveness-state">MAP IDLE</span>
+    <span class="liveness-sep">·</span>
+    <span class="liveness-stamp" id="liveness-stamp">last export: loading…</span>
+  </div>
 </header>
 
-<div class="notice" role="note">
-  <strong>Everything here is a claim unless it says otherwise.</strong>
-  Claims and connections are shown with the grade their home corpus recorded, unchanged. Edges are graded proposals, not findings.
-  Liveness is real or absent: the map moves only when a new export carries new work.
-</div>
+<section class="hero-stage" id="observatory" aria-label="Corpus Web Observatory Map and Bottom Dashboard">
+  <div class="map-frame">
+    <canvas id="observatory-canvas" aria-label="Corpus Web glowing landmasses and graded constellation starfield"></canvas>
 
-<main id="main">
-  <section id="view-map" class="view">
-    <div class="mapwrap">
-      <canvas id="opsmap" aria-label="Corpus Web ops-wall map"></canvas>
-      <div class="map-legend" id="map-legend"></div>
-      <div class="map-status" id="map-status">MAP IDLE · showing the last export</div>
-      <aside id="map-inspector" class="inspector map-inspector"><p class="muted">Click a point of light, a landmass label, or an arc to inspect it. Scroll to zoom, drag to pan.</p></aside>
+    <div class="hud-top-left">
+      <div class="honesty-banner" role="note">
+        <strong>Everything here is a claim unless it says otherwise.</strong>
+        Every star carries its home corpus grade unchanged; every constellation line is a real exported edge from <code>edges.json</code>.
+      </div>
+    </div>
+
+    <div class="hud-top-right">
+      <div class="map-controls" role="group" aria-label="Map controls">
+        <label class="ctrl-toggle">
+          <input type="checkbox" id="toggle-assoc" checked>
+          <span>Recorded edges (<span id="assoc-count">463</span>)</span>
+        </label>
+        <label class="ctrl-toggle">
+          <input type="checkbox" id="toggle-ungraded" checked>
+          <span>Ungraded stars</span>
+        </label>
+        <button type="button" class="ctrl-btn" id="btn-reset-view">Reset view</button>
+      </div>
+      <div class="map-idle-stamp" id="map-idle-stamp">MAP IDLE · last export: loading…</div>
+    </div>
+
+    <div class="hud-bottom-left">
+      <div class="legend-card" id="grade-legend" aria-label="Observatory grade and edge legend">
+        <div class="legend-group">
+          <span class="legend-title">STAR GRADE</span>
+          <span class="legend-item"><i class="dot grade-documented"></i><strong>DOCUMENTED</strong> <em id="leg-doc">—</em></span>
+          <span class="legend-item"><i class="dot grade-attested"></i><strong>ATTESTED</strong> <em id="leg-att">—</em></span>
+          <span class="legend-item"><i class="dot grade-asserted"></i><strong>ASSERTED</strong> <em id="leg-ass">—</em></span>
+          <span class="legend-item"><i class="dot grade-ungraded"></i>UNGRADED <em id="leg-ung">—</em></span>
+        </div>
+        <div class="legend-divider" aria-hidden="true"></div>
+        <div class="legend-group">
+          <span class="legend-title">REAL EDGES</span>
+          <span class="legend-item"><i class="line-swatch solid"></i>Recorded <em id="leg-rec">—</em></span>
+          <span class="legend-item"><i class="line-swatch dashed"></i>Proposal <em id="leg-prop">—</em></span>
+          <span class="legend-item"><i class="line-swatch collision"></i>Collision <em id="leg-col">—</em></span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="inspector-drawer" id="inspector" aria-label="Selection inspector">
+      <div class="inspector-head">
+        <span class="inspector-kicker">INSPECTOR</span>
+        <button type="button" class="inspector-close" id="inspector-clear" title="Clear selection" aria-label="Clear selection">×</button>
+      </div>
+      <div class="inspector-body" id="inspector-body">
+        <p class="inspector-empty">Select any star, landmass, or constellation arc to inspect its exact claim, store grade, and real edges. Drag to pan; scroll to zoom.</p>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Bottom Ops Dashboard: Counters + Graded-Findings Ticker + Crawl Log Rail -->
+  <section class="ops-dock" aria-label="Bottom operations dashboard">
+    <div class="counters-bar" id="counters-bar" aria-label="Manifest counters">
+      <div class="counter-cell" data-counter="corpora" data-value="0">
+        <span class="counter-label">CORPORA</span>
+        <span class="counter-val" id="cnt-corpora">—</span>
+      </div>
+      <div class="counter-cell" data-counter="nodes" data-value="0">
+        <span class="counter-label">NODES</span>
+        <span class="counter-val" id="cnt-nodes">—</span>
+      </div>
+      <div class="counter-cell" data-counter="claims" data-value="0">
+        <span class="counter-label">CLAIMS</span>
+        <span class="counter-val" id="cnt-claims">—</span>
+      </div>
+      <div class="counter-cell" data-counter="edges" data-value="0">
+        <span class="counter-label">EDGES</span>
+        <span class="counter-val" id="cnt-edges">—</span>
+      </div>
+      <div class="counter-cell" data-counter="events" data-value="0">
+        <span class="counter-label">EVENTS</span>
+        <span class="counter-val" id="cnt-events">—</span>
+      </div>
+      <div class="counter-cell counter-collision" data-counter="collisions" data-value="0">
+        <span class="counter-label">COLLISIONS</span>
+        <span class="counter-val" id="cnt-collisions">—</span>
+      </div>
+    </div>
+
+    <div class="dock-panels">
+      <div class="dock-panel ticker-panel" aria-label="Graded findings ticker">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="panel-kicker">GRADED FINDINGS TICKER</span>
+            <span class="panel-sub" id="ticker-summary">Single-pass real graded claims · zero duplicates</span>
+          </div>
+          <div class="ticker-controls">
+            <button type="button" class="filter-chip active" data-tier="ALL">All</button>
+            <button type="button" class="filter-chip chip-doc" data-tier="DOCUMENTED">Documented</button>
+            <button type="button" class="filter-chip chip-att" data-tier="ATTESTED">Attested</button>
+            <button type="button" class="filter-chip chip-ass" data-tier="ASSERTED">Asserted</button>
+            <button type="button" class="step-btn" id="ticker-prev" aria-label="Previous findings">‹</button>
+            <button type="button" class="step-btn" id="ticker-next" aria-label="Next findings">›</button>
+          </div>
+        </div>
+        <div class="ticker-rail" id="ticker-rail" tabindex="0"></div>
+      </div>
+
+      <div class="dock-panel crawl-panel" aria-label="Crawl log newest first">
+        <div class="panel-header">
+          <div class="panel-title-wrap">
+            <span class="panel-kicker">CRAWL LOG · NEWEST FIRST</span>
+            <span class="panel-sub" id="crawl-summary">Exported work events</span>
+          </div>
+        </div>
+        <ol class="crawl-list" id="crawl-list" tabindex="0"></ol>
+      </div>
     </div>
   </section>
-  <section id="view-exhibit" class="view hidden"></section>
-  <section id="view-graph" class="view hidden">
-    <div class="toolbar">
-      <label>Search <input id="g-search" type="search" placeholder="node name…"></label>
-      <fieldset id="g-corpora"><legend>Corpora</legend></fieldset>
-      <label><input id="g-assoc" type="checkbox"> Show episode associations</label>
-      <button id="g-reset" type="button">Reset view</button>
+</section>
+
+<main class="scholarly-sections" id="details">
+  <!-- Featured Mandela Seed Exhibit -->
+  <section class="section-block" id="exhibit" aria-labelledby="exhibit-heading">
+    <div class="section-header">
+      <div>
+        <span class="section-kicker">FEATURED SEED EXHIBIT</span>
+        <h2 id="exhibit-heading">Mandela / Polaroid / orbs — medium-artifact cluster</h2>
+      </div>
+      <div class="exhibit-badges" id="exhibit-badges"></div>
     </div>
-    <div class="graphwrap">
-      <canvas id="graph" aria-label="Corpus Web graph"></canvas>
-      <aside id="inspector" class="inspector"><p class="muted">Click a node or edge to inspect it. Scroll to zoom, drag to pan.</p></aside>
+    <div class="exhibit-body" id="exhibit-body">
+      <p class="muted">Loading seed exhibit…</p>
     </div>
-    <p id="g-stats" class="muted small"></p>
   </section>
-  <section id="view-edges" class="view hidden"></section>
-  <section id="view-claims" class="view hidden"></section>
-  <section id="view-about" class="view hidden"></section>
+
+  <!-- Graded Edges & Collisions Ledger -->
+  <section class="section-block" id="edges-ledger" aria-labelledby="edges-heading">
+    <div class="section-header">
+      <div>
+        <span class="section-kicker">CONSTELLATION LEDGER</span>
+        <h2 id="edges-heading">Graded Store Edges &amp; Cross-Corpus Collisions</h2>
+      </div>
+      <p class="section-note">All 19 cross-corpus store edges are unaccepted proposals; both collisions are diagnostic candidate leads. Recorded intra-corpus associations (463) are rendered solid on the Observatory map.</p>
+    </div>
+    <div class="table-wrap" id="edges-table-wrap"></div>
+  </section>
+
+  <!-- Claims Explorer -->
+  <section class="section-block" id="claims-ledger" aria-labelledby="claims-heading">
+    <div class="section-header">
+      <div>
+        <span class="section-kicker">STAR CATALOG</span>
+        <h2 id="claims-heading">Exported Claims by Grade &amp; Corpus</h2>
+      </div>
+      <div class="claims-filters">
+        <select id="claims-corpus-filter" aria-label="Filter claims by corpus">
+          <option value="ALL">All corpora</option>
+        </select>
+        <select id="claims-tier-filter" aria-label="Filter claims by grade tier">
+          <option value="GRADED">Graded only (99)</option>
+          <option value="DOCUMENTED">DOCUMENTED (gold)</option>
+          <option value="ATTESTED">ATTESTED (blue)</option>
+          <option value="ASSERTED">ASSERTED (violet)</option>
+          <option value="UNGRADED">UNGRADED (slate)</option>
+          <option value="ALL">All claims</option>
+        </select>
+        <input type="search" id="claims-search" placeholder="Filter statement or subject…" aria-label="Search claims">
+      </div>
+    </div>
+    <div class="table-wrap" id="claims-table-wrap"></div>
+  </section>
+
+  <!-- Export Honesty & Fence Audit -->
+  <section class="section-block" id="about-export" aria-labelledby="about-heading">
+    <div class="section-header">
+      <div>
+        <span class="section-kicker">PROVENANCE &amp; FENCES</span>
+        <h2 id="about-heading">Export Honesty, Pace Rule &amp; Fence Audit</h2>
+      </div>
+    </div>
+    <div class="about-grid" id="about-grid"></div>
+  </section>
 </main>
 
-<footer class="dash" aria-label="Bottom dashboard">
-  <div class="counters" id="counters"></div>
-  <div class="ticker" aria-label="Findings ticker">
-    <span class="rail-label">GRADED LINES</span>
-    <div class="ticker-view" id="ticker-view" tabindex="0"><div class="ticker-track" id="ticker-track"></div></div>
-  </div>
-  <div class="crawl" aria-label="Crawl rail of exported work events">
-    <span class="rail-label">CRAWL RAIL · EXPORTED WORK EVENTS</span>
-    <div class="crawl-view" id="crawl-view" tabindex="0"><ol class="crawl-list" id="crawl-list"></ol></div>
-  </div>
-  <div class="foot-meta" id="foot-meta">Loading export…</div>
+<footer class="site-footer" id="site-footer">
+  <span id="footer-meta">Loading manifest…</span>
 </footer>
+
 <script src="assets/app.js"></script>
 </body>
 </html>

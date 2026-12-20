@@ -1,847 +1,1155 @@
-/* Corpus Web public site. Reads ONLY static JSON exports under ./data/. */
+/* Corpus Web — North Star static build (Landmasses structure + Observatory language)
+ * Export-fed ONLY from ./data/*.json. Zero external fetches, zero synthetic edges,
+ * zero duplicated ticker loops, zero fake idle animation. */
 (function () {
   "use strict";
-  var EXPORTS = {
+
+  const EXPORTS = {
+    manifest: "data/manifest.json",
     graph: "data/graph.json",
     edges: "data/edges.json",
     claims: "data/claims.json",
-    exhibit: "data/exhibits/mandela-polaroid-orbs.json",
     events: "data/events.json",
-    manifest: "data/manifest.json"
+    exhibit: "data/exhibits/mandela-polaroid-orbs.json"
   };
-  var COLORS = { sigil: "#f0abfc", music: "#7dd3fc", science: "#86efac", confessionals: "#fdba74", "half-life": "#fcd34d",
-    disclosure: "#64748b", silas: "#a5b4fc", heavenswatch: "#94a3b8" };
-  var DESK_COLORS = { memory_desk: "#f0abfc", paranormal_desk: "#7dd3fc", photography_desk: "#86efac" };
-  var S = {};
+
+  /* Observatory Grade Palette — Gold / Blue / Violet / Muted Slate */
+  const GRADE_STYLE = {
+    DOCUMENTED: { hex: "#f0c351", glow: "rgba(240,195,81,0.55)", badge: "badge-documented", label: "DOCUMENTED" },
+    ATTESTED:   { hex: "#5da9ff", glow: "rgba(93,169,255,0.55)", badge: "badge-attested",   label: "ATTESTED" },
+    ASSERTED:   { hex: "#b07cff", glow: "rgba(176,124,255,0.55)", badge: "badge-asserted",   label: "ASSERTED" },
+    UNGRADED:   { hex: "#7b8ba5", glow: "rgba(123,139,165,0.22)", badge: "badge-ungraded",   label: "UNGRADED" }
+  };
+
+  /* Deterministic Landmasses geometry around central hub (0, 0) */
+  const LANDMASSES = {
+    confessionals: {
+      name: "CONFESSIONALS",
+      cx: -315, cy: 10, rx: 195, ry: 155, seed: 11,
+      fill: "rgba(52, 84, 138, 0.14)", stroke: "rgba(124, 166, 230, 0.42)",
+      subtitle: "Testimony & episodes"
+    },
+    science: {
+      name: "SCIENCE",
+      cx: -35, cy: -195, rx: 118, ry: 76, seed: 23,
+      fill: "rgba(42, 118, 126, 0.15)", stroke: "rgba(104, 198, 206, 0.42)",
+      subtitle: "Empirical anomalies"
+    },
+    sigil: {
+      name: "SIGIL",
+      cx: 265, cy: -140, rx: 145, ry: 105, seed: 37,
+      fill: "rgba(96, 68, 152, 0.16)", stroke: "rgba(170, 140, 235, 0.45)",
+      subtitle: "Motifs & symbolism"
+    },
+    music: {
+      name: "MUSIC",
+      cx: 325, cy: 115, rx: 128, ry: 92, seed: 53,
+      fill: "rgba(50, 108, 168, 0.15)", stroke: "rgba(110, 178, 240, 0.44)",
+      subtitle: "Works & traditions"
+    },
+    "half-life": {
+      name: "HALF-LIFE",
+      cx: 20, cy: 192, rx: 142, ry: 82, seed: 71,
+      fill: "rgba(136, 106, 48, 0.15)", stroke: "rgba(222, 184, 96, 0.44)",
+      subtitle: "Compression & resistance"
+    }
+  };
+
+  /* Outer-rim reference satellites for non-exported boundary corpora */
+  const BOUNDARY_ZONES = {
+    silas:        { name: "SILAS (ref)",        cx: -215, cy: -205, rx: 54, ry: 30, seed: 89 },
+    disclosure:   { name: "DISCLOSURE (bound)", cx: -375, cy: -175, rx: 46, ry: 26, seed: 97 },
+    heavenswatch: { name: "HEAVENSWATCH (ref)", cx: 138,  cy: -222, rx: 48, ry: 26, seed: 103 }
+  };
+
+  const state = {
+    manifest: null,
+    graph: null,
+    edges: [],
+    claims: [],
+    events: [],
+    exhibit: null,
+    nodePos: Object.create(null),
+    nodesById: Object.create(null),
+    claimsByNode: Object.create(null),
+    claimStars: [],
+    edgesByNode: Object.create(null),
+    gradedClaims: [],
+    sortedEvents: [],
+    showAssoc: true,
+    showUngraded: true,
+    selected: null,
+    tickerTier: "ALL",
+    bgStars: []
+  };
 
   function $(sel, root) { return (root || document).querySelector(sel); }
+  function fmt(n) { return Number(n || 0).toLocaleString("en-US"); }
+
   function el(tag, attrs, children) {
-    var e = document.createElement(tag);
-    attrs = attrs || {};
-    Object.keys(attrs).forEach(function (k) {
-      if (k === "text") e.textContent = attrs[k];
-      else if (k === "class") e.className = attrs[k];
-      else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), attrs[k]);
-      else e.setAttribute(k, attrs[k]);
-    });
-    (children || []).forEach(function (c) { if (c) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
-    return e;
+    const node = document.createElement(tag);
+    if (attrs) {
+      for (const k of Object.keys(attrs)) {
+        if (k === "text") node.textContent = attrs[k];
+        else if (k === "class") node.className = attrs[k];
+        else if (k.startsWith("on")) node.addEventListener(k.slice(2), attrs[k]);
+        else node.setAttribute(k, attrs[k]);
+      }
+    }
+    if (children) {
+      for (const c of children) {
+        if (c == null) continue;
+        node.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+      }
+    }
+    return node;
   }
-  function badge(text, cls) { return el("span", { "class": "badge " + cls, text: text }); }
-  function claimBadge() { return badge("CLAIM", "claim"); }
-  function color(c) { return COLORS[c] || "#cbd5e1"; }
+
+  /* Deterministic hash [0, 1) from string */
+  function hash01(str) {
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return (h >>> 0) / 4294967296;
+  }
+
+  /* Map store grade verbatim into Observatory visual tier without ever hiding the store grade */
+  function classifyGrade(rawGrade) {
+    const g = String(rawGrade || "").trim().toUpperCase();
+    if (!g || g.startsWith("UNGRADED") || g === "NONE" || g === "UNKNOWN") return "UNGRADED";
+    if (g === "DOCUMENTED" || g === "MEASURED" || g === "SCHOLARLY") return "DOCUMENTED";
+    if (g === "ATTESTED" || g.startsWith("ATTESTED") || g === "REPORTED" || g === "PATTERN") return "ATTESTED";
+    if (g === "ASSERTED") return "ASSERTED";
+    return "UNGRADED";
+  }
+
+  function gradeBadge(rawGrade) {
+    const tier = classifyGrade(rawGrade);
+    const st = GRADE_STYLE[tier];
+    const raw = String(rawGrade || "UNGRADED").trim();
+    const label = (raw.toUpperCase() === tier || raw.toUpperCase().startsWith(tier + " ")) ? raw : (tier + " · " + raw);
+    return el("span", {
+      class: "badge " + st.badge,
+      "data-grade-tier": tier,
+      "data-raw-grade": raw,
+      text: label
+    });
+  }
+
   function loadJSON(url) {
-    return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });
-  }
-  function fmt(n) { return (n || 0).toLocaleString(); }
-
-  Promise.all([loadJSON(EXPORTS.graph), loadJSON(EXPORTS.edges), loadJSON(EXPORTS.claims), loadJSON(EXPORTS.exhibit), loadJSON(EXPORTS.manifest), loadJSON(EXPORTS.events)])
-    .then(function (r) {
-      S.graph = r[0]; S.edges = r[1].edges; S.edgeMeta = r[1]; S.claims = r[2].claims; S.claimMeta = r[2]; S.exhibit = r[3]; S.manifest = r[4]; S.events = r[5];
-      S.nodes = S.graph.nodes;
-      S.byId = {}; S.nodes.forEach(function (n) { S.byId[n.id] = n; });
-      S.claimsByNode = {};
-      S.claims.forEach(function (c) { (c.links || []).forEach(function (id) { (S.claimsByNode[id] = S.claimsByNode[id] || []).push(c); }); });
-      renderExhibit(); renderGraphView(); renderEdges(); renderClaims(); renderAbout();
-      renderOpsMap(); renderDashboard(); startExportWatch();
-      var m = S.manifest;
-      $("#foot-meta").textContent = "Export generated " + m.generated_at + " · " + fmt(m.counts.nodes) + " nodes · " + fmt(m.counts.edges) +
-        " edges · " + fmt(m.counts.claims) + " claims · fence audit " + m.fence_audit.result + " (" + m.fence_audit.violation_count + " violations) · export-fed only";
-      var h = location.hash.replace("#", "");
-      showView(h || "map");
-    })
-    .catch(function (e) {
-      $("#main").prepend(el("div", { "class": "card", text: "Could not load the published exports: " + e.message }));
+    return fetch(url, { cache: "no-cache" }).then(function (res) {
+      if (!res.ok) throw new Error(url + " HTTP " + res.status);
+      return res.json();
     });
-
-  function showView(name) {
-    var btn = $('.tabs button[data-view="' + name + '"]');
-    if (!btn) return;
-    document.querySelectorAll(".tabs button").forEach(function (b) { b.classList.toggle("active", b === btn); });
-    document.querySelectorAll(".view").forEach(function (v) { v.classList.add("hidden"); });
-    $("#view-" + name).classList.remove("hidden");
-    if (name === "graph" && S.gv) { S.gv.resize(); S.gv.fit(); }
-    if (name === "map" && S.ops) { S.ops.resize(); }
   }
-  document.querySelectorAll(".tabs button").forEach(function (b) {
-    b.addEventListener("click", function () { showView(b.dataset.view); history.replaceState(null, "", "#" + b.dataset.view); });
-  });
 
-  /* ---------------- seed exhibit ---------------- */
-  function renderExhibit() {
-    var x = S.exhibit, root = $("#view-exhibit");
-    root.innerHTML = "";
-    root.appendChild(el("h2", { text: x.title }));
-    root.appendChild(el("p", {}, [badge(x.scenario_label || "SCENARIO", "synth"), " ", badge("State: " + x.state, "status"), " ",
-      badge("Findings: " + x.findings_count, "status")]));
-    root.appendChild(el("div", { "class": "card seed" }, [el("p", { text: x.honesty_note })]));
-    var cv = el("canvas", { "class": "exhibit-canvas", id: "exhibit-canvas" });
-    var side = el("aside", { "class": "inspector", id: "exhibit-inspector" }, [el("p", { "class": "muted", text: "Click a trail node or hop to inspect it." })]);
-    root.appendChild(el("div", { "class": "graphwrap" }, [cv, side]));
+  /* Organic landmass contour radius multiplier */
+  function contourRadius(angle, seed) {
+    return 1.0
+      + 0.11 * Math.sin(angle * 3 + seed * 0.7)
+      + 0.07 * Math.cos(angle * 5 - seed * 1.3)
+      + 0.04 * Math.sin(angle * 7 + seed * 2.1);
+  }
 
-    root.appendChild(el("h3", { text: "Proposed intake claims from this trail" }));
-    var tb = el("tbody");
-    x.claims.forEach(function (c) {
-      tb.appendChild(el("tr", {}, [
-        el("td", {}, [claimBadge()]),
-        el("td", { text: c.statement }),
-        el("td", {}, [badge(c.grade, "grade")]),
-        el("td", {}, [badge(c.status, "status")]),
-        el("td", { text: c.target_desk }),
-        el("td", {}, [el("code", { text: c.source_ref })])
-      ]));
-    });
-    root.appendChild(el("div", { "class": "tablewrap" }, [el("table", {}, [
-      el("thead", {}, [el("tr", {}, ["", "Proposed claim", "Grade", "Status", "Target desk", "Source ref"].map(function (h) { return el("th", { text: h }); }))]), tb])]));
-    root.appendChild(el("p", { "class": "muted small", text: "Intake policy: nothing is auto-written into any corpus. Every candidate needs desk and House QC review." }));
-
-    if (x.hub_gravity_blocks && x.hub_gravity_blocks.length) {
-      root.appendChild(el("h3", { text: "Hub-gravity guards" }));
-      var ul = el("ul");
-      x.hub_gravity_blocks.forEach(function (b) { ul.appendChild(el("li", { text: "Blocked bare hub “" + b.terms.join(", ") + "”: " + b.reason })); });
-      root.appendChild(ul);
+  function traceLandmass(ctx, lm, scaleFactor) {
+    const steps = 72;
+    ctx.beginPath();
+    for (let i = 0; i <= steps; i++) {
+      const a = (i / steps) * Math.PI * 2;
+      const r = contourRadius(a, lm.seed) * scaleFactor;
+      const x = lm.cx + Math.cos(a) * lm.rx * r;
+      const y = lm.cy + Math.sin(a) * lm.ry * r;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
     }
-    root.appendChild(el("h3", { text: "Home-store echoes (title matches only)" }));
-    root.appendChild(el("p", { "class": "muted small", text: x.store_echoes_note }));
-    var eu = el("ul", { "class": "list" });
-    x.store_echoes.forEach(function (e) {
-      eu.appendChild(el("li", { text: e.title + "  · matched: " + e.matched_terms.join(", "), onclick: function () { showView("graph"); S.gv && S.gv.focus(e.node); } }));
-    });
-    if (!x.store_echoes.length) eu.appendChild(el("li", { "class": "muted", text: "None." }));
-    root.appendChild(eu);
-
-    var nodes = x.nodes.map(function (n) {
-      return { id: n.id, label: n.label, corpus: n.desk, color: DESK_COLORS[n.desk] || "#cbd5e1", kind: n.is_seed ? "seed" : "trail", raw: n, r: n.is_seed ? 13 : 8 };
-    });
-    var ids = {}; nodes.forEach(function (n) { ids[n.id] = n; });
-    var edges = x.edges.filter(function (e) { return ids[e.source] && ids[e.target]; }).map(function (e, i) {
-      return { id: "hop" + (e.hop || i), source: e.source, target: e.target, kind: e.kind, raw: e, exhibit: true };
-    });
-    drawExhibit = new GraphView(cv, side, nodes, edges, { exhibit: true, inspect: inspectExhibit });
+    ctx.closePath();
   }
-  var drawExhibit;
-  function inspectExhibit(side, item, type) {
-    side.innerHTML = "";
-    if (type === "node") {
-      var n = item.raw;
-      side.appendChild(el("h3", { text: n.label }));
-      side.appendChild(el("dl", { "class": "kv" }, [
-        el("dt", { text: "Desk" }), el("dd", { text: n.desk }),
-        el("dt", { text: "Depth" }), el("dd", { text: String(n.depth) }),
-        el("dt", { text: "Seed" }), el("dd", { text: n.is_seed ? "yes" : "no" }),
-        el("dt", { text: "Origin" }), el("dd", {}, [el("code", { text: n.origin || "" })]),
-        el("dt", { text: "Source ref" }), el("dd", {}, [el("code", { text: n.source_ref || "" })]),
-        el("dt", { text: "Store grade" }), el("dd", { text: n.store_grade_read_only || "none recorded" })
-      ]));
-    } else {
-      var e = item.raw;
-      side.appendChild(el("h3", { text: "Hop " + e.hop + " · " + e.kind }));
-      side.appendChild(el("p", { text: e.note || "" }));
-      side.appendChild(el("dl", { "class": "kv" }, [
-        el("dt", { text: "From" }), el("dd", {}, [el("code", { text: e.source })]),
-        el("dt", { text: "To" }), el("dd", { text: e.target_label || e.target }),
-        el("dt", { text: "Source ref" }), el("dd", {}, [el("code", { text: e.source_ref || "" })]),
-        el("dt", { text: "Query" }), el("dd", { text: (e.query_terms || []).join(" + ") })
-      ]));
-      side.appendChild(el("p", {}, [badge("WEB-LAYER TRAIL — NOT A FINDING", "status")]));
+
+  /* Build deterministic coordinates for all 1,613 nodes & 2,218 claim stars */
+  function buildLayout() {
+    const byCorpus = Object.create(null);
+    for (const n of state.graph.nodes) {
+      state.nodesById[n.id] = n;
+      (byCorpus[n.corpus] = byCorpus[n.corpus] || []).push(n);
     }
-  }
 
-  /* ---------------- graph ---------------- */
-  function renderGraphView() {
-    var fs = $("#g-corpora");
-    var corpora = {};
-    S.nodes.forEach(function (n) { corpora[n.corpus] = (corpora[n.corpus] || 0) + 1; });
-    S.enabled = {};
-    Object.keys(corpora).sort().forEach(function (c) {
-      S.enabled[c] = true;
-      var cb = el("input", { type: "checkbox" }); cb.checked = true; cb.dataset.corpus = c;
-      cb.addEventListener("change", function () { S.enabled[c] = cb.checked; S.gv.rebuild(); });
-      var sw = el("span", { "class": "badge corpus", text: c }); sw.style.background = color(c);
-      fs.appendChild(el("label", {}, [cb, " ", sw, " " + fmt(corpora[c])]));
-    });
-    var nodes = S.nodes.map(function (n) {
-      return { id: n.id, label: n.label, corpus: n.corpus, kind: n.kind, color: color(n.corpus), raw: n,
-        r: n.kind === "episode" ? 3 : (n.kind === "phenomenon" || n.kind === "place" ? 7 : 6) };
-    });
-    var edges = S.edges.map(function (e) { return { id: e.id, source: e.source, target: e.target, kind: e.kind, edge_class: e.edge_class, raw: e }; });
-    S.gv = new GraphView($("#graph"), $("#inspector"), nodes, edges, { inspect: inspectGraph, filter: graphFilter });
-    $("#g-search").addEventListener("input", function () { S.gv.search = this.value.trim().toLowerCase(); S.gv.draw(); });
-    $("#g-assoc").addEventListener("change", function () { S.gv.assoc = this.checked; S.gv.rebuild(); });
-    $("#g-reset").addEventListener("click", function () { S.gv.search = ""; $("#g-search").value = ""; S.gv.fit(); });
-  }
-  function graphFilter(n) { return S.enabled[n.corpus] !== false; }
-
-  function inspectGraph(side, item, type) {
-    side.innerHTML = "";
-    if (type === "node") {
-      var n = item.raw;
-      side.appendChild(el("h3", { text: n.label }));
-      var sw = badge(n.corpus, "corpus"); sw.style.background = color(n.corpus);
-      side.appendChild(el("p", {}, [sw, " ", badge(n.kind, "status")]));
-      if (n.summary) side.appendChild(el("p", { text: n.summary }));
-      if (n.detail) side.appendChild(el("p", { "class": "muted", text: n.detail }));
-      var dl = el("dl", { "class": "kv" });
-      Object.keys(n.meta || {}).forEach(function (k) { dl.appendChild(el("dt", { text: k.replace(/_/g, " ") })); dl.appendChild(el("dd", { text: String(n.meta[k]) })); });
-      if (n.provenance) { dl.appendChild(el("dt", { text: "provenance" })); dl.appendChild(el("dd", {}, [el("code", { text: [n.provenance.store, n.provenance.table, n.provenance.rowid != null ? "row " + n.provenance.rowid : n.provenance.key].filter(Boolean).join(" · ") })])); }
-      side.appendChild(dl);
-      var inc = S.edges.filter(function (e) { return e.source === n.id || e.target === n.id; });
-      var graded = inc.filter(function (e) { return e.edge_class !== "store_association"; });
-      side.appendChild(el("h3", { text: "Graded edges (" + graded.length + ")" }));
-      var ul = el("ul", { "class": "list" });
-      graded.forEach(function (e) {
-        var other = S.byId[e.source === n.id ? e.target : e.source];
-        ul.appendChild(el("li", { text: e.kind + " → " + (other ? other.label : "?") + " [" + e.grade + ", " + e.status + "]", onclick: function () { inspectGraph(side, { raw: e }, "edge"); } }));
-      });
-      if (!graded.length) ul.appendChild(el("li", { "class": "muted", text: "None." }));
-      side.appendChild(ul);
-      if (inc.length - graded.length) side.appendChild(el("p", { "class": "muted small", text: (inc.length - graded.length) + " recorded episode associations." }));
-      var cs = S.claimsByNode[n.id] || [];
-      side.appendChild(el("h3", { text: "Claims touching this node (" + cs.length + ")" }));
-      var cu = el("ul", { "class": "list" });
-      cs.slice(0, 40).forEach(function (c) {
-        cu.appendChild(el("li", {}, [claimBadge(), " " + c.statement + " ", badge(c.grade, "grade")]));
-      });
-      if (!cs.length) cu.appendChild(el("li", { "class": "muted", text: "None." }));
-      side.appendChild(cu);
-    } else {
-      var e = item.raw;
-      var s = S.byId[e.source], t = S.byId[e.target];
-      side.appendChild(el("h3", { text: "Edge · " + e.kind }));
-      side.appendChild(el("p", {}, [badge("grade: " + e.grade, "grade"), " ", badge("status: " + e.status, "status"), " ", badge(e.edge_class.replace(/_/g, " "), "status")]));
-      side.appendChild(el("dl", { "class": "kv" }, [
-        el("dt", { text: "From" }), el("dd", { text: s ? s.label + " (" + s.corpus + ")" : e.source }),
-        el("dt", { text: "To" }), el("dd", { text: t ? t.label + " (" + t.corpus + ")" : e.target }),
-        el("dt", { text: "Corpus" }), el("dd", { text: e.corpus })
-      ]));
-      side.appendChild(el("p", { text: e.rationale || "" }));
-      if (e.edge_class !== "store_association") side.appendChild(el("p", {}, [badge("PROPOSED CONNECTION — NOT A FINDING", "status")]));
+    const goldenAngle = 2.399963229728653;
+    for (const corpus of Object.keys(byCorpus)) {
+      const nodes = byCorpus[corpus];
+      nodes.sort(function (a, b) { return a.id < b.id ? -1 : a.id > b.id ? 1 : 0; });
+      const zone = LANDMASSES[corpus] || BOUNDARY_ZONES[corpus] || { cx: 0, cy: -270, rx: 45, ry: 25, seed: 13 };
+      const count = nodes.length;
+      for (let i = 0; i < count; i++) {
+        const n = nodes[i];
+        const frac = count === 1 ? 0 : Math.sqrt((i + 0.5) / count);
+        const angle = i * goldenAngle + hash01(n.id) * 0.45;
+        const cr = contourRadius(angle, zone.seed);
+        const rad = frac * 0.84 * cr;
+        const x = zone.cx + Math.cos(angle) * zone.rx * rad;
+        const y = zone.cy + Math.sin(angle) * zone.ry * rad;
+        state.nodePos[n.id] = { x, y, node: n, corpus };
+      }
     }
-  }
 
-  /* ---------------- graded edges table ---------------- */
-  function renderEdges() {
-    var root = $("#view-edges"); root.innerHTML = "";
-    root.appendChild(el("h2", { text: "Graded edges" }));
-    root.appendChild(el("p", { "class": "muted", text: S.edgeMeta.note }));
-    var graded = S.edges.filter(function (e) { return e.edge_class !== "store_association"; });
-    var tb = el("tbody");
-    graded.forEach(function (e) {
-      var s = S.byId[e.source], t = S.byId[e.target];
-      tb.appendChild(el("tr", { "class": "clickable", onclick: function () { showView("graph"); S.gv.selectEdge(e.id); } }, [
-        el("td", { text: s ? s.label : e.source }), el("td", { text: e.kind }), el("td", { text: t ? t.label : e.target }),
-        el("td", {}, [badge(e.grade, "grade")]), el("td", {}, [badge(e.status, "status")]),
-        el("td", {}, [badge(e.edge_class.replace(/_/g, " "), "status")]), el("td", { text: e.rationale || "" })
-      ]));
-    });
-    root.appendChild(el("div", { "class": "tablewrap" }, [el("table", {}, [
-      el("thead", {}, [el("tr", {}, ["From", "Kind", "To", "Grade", "Status", "Class", "Rationale"].map(function (h) { return el("th", { text: h }); }))]), tb])]));
-    var assoc = S.edges.length - graded.length;
-    root.appendChild(el("p", { "class": "muted small", text: graded.length + " graded edges shown. " + fmt(assoc) + " recorded episode→place associations are drawn in the graph when enabled." }));
-    if (S.graph.collisions && S.graph.collisions.length) {
-      root.appendChild(el("h3", { text: "Cross-corpus collisions / candidate leads" }));
-      var ul = el("ul");
-      S.graph.collisions.forEach(function (c) { ul.appendChild(el("li", { text: c.entity + " (" + c.type + ") across " + c.corpora.join(" ↔ ") + " — lead state " + c.lead_state + " — " + c.layer })); });
-      root.appendChild(ul);
+    /* Index claims to nodes & compute star positions for every claim */
+    for (const c of state.claims) {
+      const tier = classifyGrade(c.grade);
+      const links = Array.isArray(c.links) ? c.links : [];
+      for (const lid of links) {
+        (state.claimsByNode[lid] = state.claimsByNode[lid] || []).push(c);
+      }
+
+      let x, y, anchorNode = null;
+      for (const lid of links) {
+        if (state.nodePos[lid]) {
+          anchorNode = state.nodePos[lid];
+          break;
+        }
+      }
+      if (anchorNode) {
+        const a = hash01(c.id + ":a") * Math.PI * 2;
+        const d = 3.5 + hash01(c.id + ":d") * 9.5;
+        x = anchorNode.x + Math.cos(a) * d;
+        y = anchorNode.y + Math.sin(a) * d;
+      } else {
+        const zone = LANDMASSES[c.corpus] || { cx: 0, cy: 0, rx: 100, ry: 80, seed: 19 };
+        const a = hash01(c.id + ":ca") * Math.PI * 2;
+        const r = Math.sqrt(hash01(c.id + ":cr")) * 0.78 * contourRadius(a, zone.seed);
+        x = zone.cx + Math.cos(a) * zone.rx * r;
+        y = zone.cy + Math.sin(a) * zone.ry * r;
+      }
+      state.claimStars.push({ claim: c, tier, x, y, anchorId: anchorNode ? anchorNode.node.id : null });
     }
-  }
 
-  /* ---------------- claims ---------------- */
-  function renderClaims() {
-    var root = $("#view-claims"); root.innerHTML = "";
-    root.appendChild(el("h2", { text: "Claims" }));
-    root.appendChild(el("p", { "class": "muted" }, [claimBadge(), " " + S.claimMeta.note]));
-    var corpora = {}, grades = {};
-    S.claims.forEach(function (c) { corpora[c.corpus] = 1; grades[c.grade] = 1; });
-    var q = el("input", { type: "search", placeholder: "search claims…" });
-    var cs = el("select", {}, [el("option", { value: "", text: "All corpora" })].concat(Object.keys(corpora).sort().map(function (c) { return el("option", { value: c, text: c }); })));
-    var gs = el("select", {}, [el("option", { value: "", text: "All grades" })].concat(Object.keys(grades).sort().map(function (c) { return el("option", { value: c, text: c }); })));
-    var info = el("span", { "class": "muted small" });
-    root.appendChild(el("div", { "class": "toolbar" }, [el("label", {}, ["Search ", q]), cs, gs, info]));
-    var tb = el("tbody");
-    var pager = el("div", { "class": "pager" });
-    root.appendChild(el("div", { "class": "tablewrap" }, [el("table", {}, [
-      el("thead", {}, [el("tr", {}, ["", "Corpus", "Subject", "Predicate", "Object", "Grade", "Status", "Evidence"].map(function (h) { return el("th", { text: h }); }))]), tb])]));
-    root.appendChild(pager);
-    var page = 0, size = 100;
-    function filtered() {
-      var t = q.value.trim().toLowerCase();
-      return S.claims.filter(function (c) {
-        if (cs.value && c.corpus !== cs.value) return false;
-        if (gs.value && c.grade !== gs.value) return false;
-        if (t && (c.statement + " " + (c.evidence || "")).toLowerCase().indexOf(t) < 0) return false;
-        return true;
+    /* Index edges per node */
+    for (const e of state.edges) {
+      (state.edgesByNode[e.source] = state.edgesByNode[e.source] || []).push(e);
+      (state.edgesByNode[e.target] = state.edgesByNode[e.target] || []).push(e);
+    }
+
+    /* Deterministic quiet background starfield (non-data celestial backdrop) */
+    state.bgStars = [];
+    for (let i = 0; i < 180; i++) {
+      const k = "bgstar:" + i;
+      state.bgStars.push({
+        x: (hash01(k + "x") - 0.5) * 1650,
+        y: (hash01(k + "y") - 0.5) * 1000,
+        r: 0.45 + hash01(k + "r") * 0.9,
+        a: 0.10 + hash01(k + "a") * 0.22
       });
     }
-    function draw() {
-      var rows = filtered(); var pages = Math.max(1, Math.ceil(rows.length / size));
-      if (page >= pages) page = pages - 1;
-      tb.innerHTML = "";
-      rows.slice(page * size, page * size + size).forEach(function (c) {
-        var sw = badge(c.corpus, "corpus"); sw.style.background = color(c.corpus);
-        tb.appendChild(el("tr", {}, [
-          el("td", {}, [claimBadge()]), el("td", {}, [sw]), el("td", { text: String(c.subject) }),
-          el("td", { text: String(c.predicate).replace(/_/g, " ") }), el("td", { text: String(c.object) }),
-          el("td", {}, [badge(c.grade, "grade")]), el("td", {}, [badge(c.status, "status")]),
-          el("td", { "class": "muted", text: c.evidence || "" })
-        ]));
-      });
-      info.textContent = fmt(rows.length) + " claims";
-      pager.innerHTML = "";
-      var prev = el("button", { type: "button", text: "‹ Prev", onclick: function () { if (page > 0) { page--; draw(); } } });
-      var next = el("button", { type: "button", text: "Next ›", onclick: function () { if (page < pages - 1) { page++; draw(); } } });
-      pager.appendChild(prev); pager.appendChild(el("span", { "class": "muted small", text: "Page " + (page + 1) + " / " + pages })); pager.appendChild(next);
-    }
-    [q, cs, gs].forEach(function (i) { i.addEventListener("input", function () { page = 0; draw(); }); });
-    draw();
   }
 
-  /* ---------------- about ---------------- */
-  function renderAbout() {
-    var m = S.manifest, root = $("#view-about"); root.innerHTML = "";
-    root.appendChild(el("h2", { text: "About the feed" }));
-    root.appendChild(el("div", { "class": "card" }, [
-      el("p", { text: "Corpus Web's corpora and connection graph live at home. This public site is a separate living sandbox fed only by published, fence-audited exports: the graph, graded edges, claims labeled as claims, and the seed exhibit. The page never reads the corpus stores." }),
-      el("p", { text: "Grades are exported exactly as the home corpus recorded them and are never upgraded here. Cross-corpus edges are proposals awaiting review. A connection is a finding about a relationship, never a promotion inside a corpus." })
-    ]));
-    var stats = el("div", { "class": "grid cols3" });
-    [[m.counts.nodes, "graph nodes"], [m.counts.edges, "edges"], [m.counts.claims, "claims (labeled as claims)"],
-     [m.counts.exhibit_nodes, "seed exhibit nodes"], [m.fence_audit.violation_count, "fence-audit violations"], [Object.keys(m.files).length, "published files"]]
-      .forEach(function (s) { stats.appendChild(el("div", { "class": "card" }, [el("div", { "class": "stat", text: fmt(s[0]) }), el("div", { "class": "statlabel", text: s[1] })])); });
-    root.appendChild(stats);
-    root.appendChild(el("h3", { text: "Export manifest" }));
-    var dl = el("dl", { "class": "kv" });
-    dl.appendChild(el("dt", { text: "generated" })); dl.appendChild(el("dd", { text: m.generated_at }));
-    dl.appendChild(el("dt", { text: "exporter" })); dl.appendChild(el("dd", { text: m.exporter }));
-    dl.appendChild(el("dt", { text: "fence audit" })); dl.appendChild(el("dd", { text: m.fence_audit.result }));
-    dl.appendChild(el("dt", { text: "stores unchanged" })); dl.appendChild(el("dd", { text: String(m.sources_unchanged_after_export) }));
-    root.appendChild(dl);
-    var tb = el("tbody");
-    Object.keys(m.files).sort().forEach(function (f) {
-      tb.appendChild(el("tr", {}, [el("td", {}, [el("a", { href: f, text: f })]), el("td", { text: fmt(m.files[f].bytes) }), el("td", {}, [el("code", { text: m.files[f].sha256 })])]));
-    });
-    root.appendChild(el("div", { "class": "tablewrap" }, [el("table", {}, [el("thead", {}, [el("tr", {}, ["File", "Bytes", "SHA-256"].map(function (h) { return el("th", { text: h }); }))]), tb])]));
-    root.appendChild(el("h3", { text: "Withheld from the public export" }));
-    var ul = el("ul");
-    (m.withheld || []).forEach(function (w) { ul.appendChild(el("li", { text: w.rows + " row(s) — " + w.reason })); });
-    (m.stores_not_opened || []).forEach(function (s) { ul.appendChild(el("li", { text: s + " — not opened by the export" })); });
-    root.appendChild(ul);
+  /* Observatory Canvas Controller */
+  function ObservatoryMap(canvas) {
+    this.canvas = canvas;
+    this.ctx = canvas.getContext("2d");
+    this.scale = 1;
+    this.ox = 0;
+    this.oy = 0;
+    this.w = 0;
+    this.h = 0;
+    this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+    this.renderedEdgesAudit = [];
+    this.bind();
+    this.resize(true);
   }
 
-
-  /* ================= Order #1287 ops-wall map ================= */
-  var OPS_COLORS = COLORS;
-  function gradeClass(g) {
-    var u = String(g || "").toUpperCase();
-    if (u.indexOf("DOCUMENTED") === 0) return "g-DOCUMENTED";
-    if (u.indexOf("ATTESTED") === 0) return "g-ATTESTED";
-    if (u.indexOf("ASSERTED") === 0) return "g-ASSERTED";
-    if (u.indexOf("OPEN") === 0) return "g-OPEN";
-    if (u.indexOf("PATTERN") === 0) return "g-PATTERN";
-    return "g-OTHER";
-  }
-  function seededRandom(seed) { var x = seed >>> 0; return function () { x = (x * 1664525 + 1013904223) >>> 0; return x / 4294967296; }; }
-
-  function OpsMap(canvas, inspector) {
-    this.canvas = canvas; this.ctx = canvas.getContext("2d"); this.inspector = inspector;
-    this.scale = 1; this.ox = 0; this.oy = 0; this.pulse = null; this.drawing = null; this.selected = null;
-    this.stars = null;
-    this.bind(); this.resize(true); this.layout();
-  }
-  OpsMap.prototype.resize = function (skipDraw) {
-    var dpr = window.devicePixelRatio || 1, r = this.canvas.getBoundingClientRect();
-    this.w = r.width || 900; this.h = r.height || 520;
-    this.canvas.width = this.w * dpr; this.canvas.height = this.h * dpr; this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    this.stars = null;
-    if (!skipDraw && this.pts) { this.fit(); }
+  ObservatoryMap.prototype.resize = function (resetFit) {
+    const rect = this.canvas.parentElement.getBoundingClientRect();
+    this.w = Math.max(320, Math.floor(rect.width));
+    this.h = Math.max(320, Math.floor(rect.height));
+    this.canvas.width = Math.floor(this.w * this.dpr);
+    this.canvas.height = Math.floor(this.h * this.dpr);
+    if (resetFit) this.fit();
+    else this.draw();
   };
-  OpsMap.prototype.layout = function () {
-    // Corpora as landmasses arranged around a central Corpus Web node.
-    var groups = {};
-    S.nodes.forEach(function (n) { if (n.kind === "episode") return; (groups[n.corpus] = groups[n.corpus] || []).push(n); });
-    var order = ["confessionals", "sigil", "music", "science", "half-life", "silas", "heavenswatch", "disclosure"].filter(function (c) { return groups[c]; });
-    Object.keys(groups).forEach(function (c) { if (order.indexOf(c) < 0) order.push(c); });
-    var R = 330, pts = {}, lands = [];
-    var episodeCounts = {};
-    S.nodes.forEach(function (n) { if (n.kind === "episode") episodeCounts[n.corpus] = (episodeCounts[n.corpus] || 0) + 1; });
-    var self = this;
-    order.forEach(function (c, gi) {
-      var a = -Math.PI / 2 + (gi / order.length) * Math.PI * 2;
-      var cx = Math.cos(a) * R * 1.25, cy = Math.sin(a) * R * 0.82;
-      var members = groups[c].slice().sort(function (p, q) {
-        var kp = (p.kind === "phenomenon" || p.kind === "place") ? 0 : 1, kq = (q.kind === "phenomenon" || q.kind === "place") ? 0 : 1;
-        return kp - kq || (p.id < q.id ? -1 : 1);
-      });
-      var rnd = seededRandom(gi * 7919 + 17);
-      var rad = 26 + Math.sqrt(members.length) * 7.2;
-      members.forEach(function (n, i) {
-        var rr = Math.sqrt((i + 0.5) / members.length) * rad * 0.92;
-        var b = i * 2.399963 + gi;
-        var wob = 1 + (rnd() - 0.5) * 0.12;
-        pts[n.id] = { id: n.id, x: cx + Math.cos(b) * rr * wob * 1.12, y: cy + Math.sin(b) * rr * wob * 0.9, node: n,
-          r: n.kind === "episode" ? 1.7 : (n.kind === "phenomenon" || n.kind === "place" ? 4.2 : 3.2) };
-      });
-      lands.push({ corpus: c, cx: cx, cy: cy, r: rad, count: members.length, episodes: episodeCounts[c] || 0, angle: a });
-    });
-    this.pts = pts; this.lands = lands;
-    this.arcs = S.edges.filter(function (e) { return e.edge_class !== "store_association" && pts[e.source] && pts[e.target]; });
-    this.fit();
-  };
-  OpsMap.prototype.fit = function () {
-    var xs = [], ys = [];
-    this.lands.forEach(function (l) { xs.push(l.cx - l.r - 150, l.cx + l.r + 110); ys.push(l.cy - l.r - 40, l.cy + l.r + 50); });
-    var minx = Math.min.apply(null, xs), maxx = Math.max.apply(null, xs), miny = Math.min.apply(null, ys), maxy = Math.max.apply(null, ys);
-    this.scale = Math.min((this.w - 20) / (maxx - minx), (this.h - 20) / (maxy - miny));
-    this.ox = this.w / 2 - ((minx + maxx) / 2) * this.scale; this.oy = this.h / 2 - ((miny + maxy) / 2) * this.scale;
+
+  ObservatoryMap.prototype.fit = function () {
+    const worldW = 1080;
+    const worldH = 660;
+    this.scale = Math.min(this.w / worldW, this.h / worldH) * 0.85;
+    this.ox = this.w * 0.5;
+    this.oy = this.h * 0.50;
     this.draw();
   };
-  OpsMap.prototype.starfield = function () {
-    if (this.stars) return this.stars;
-    var rnd = seededRandom(1287), st = [];
-    for (var i = 0; i < 260; i++) st.push([rnd() * this.w, rnd() * this.h, rnd() * 1.3 + 0.2, 0.25 + rnd() * 0.6]);
-    this.stars = st; return st;
+
+  ObservatoryMap.prototype.arcControl = function (a, b) {
+    const mx = (a.x + b.x) * 0.5;
+    const my = (a.y + b.y) * 0.5;
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
+    const dist = Math.hypot(dx, dy) || 1;
+    const bend = Math.min(72, dist * 0.16);
+    return { cx: mx - (dy / dist) * bend, cy: my + (dx / dist) * bend };
   };
-  OpsMap.prototype.arcPath = function (a, b) {
-    // quadratic arc bowed toward the central node
-    var mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-    return { cx: mx * 0.45, cy: my * 0.45 };
-  };
-  OpsMap.prototype.draw = function () {
-    var c = this.ctx, self = this;
-    c.setTransform(window.devicePixelRatio || 1, 0, 0, window.devicePixelRatio || 1, 0, 0);
-    c.fillStyle = "#02030a"; c.fillRect(0, 0, this.w, this.h);
-    this.starfield().forEach(function (s) { c.globalAlpha = s[3]; c.fillStyle = "#dbeafe"; c.beginPath(); c.arc(s[0], s[1], s[2], 0, Math.PI * 2); c.fill(); });
-    c.globalAlpha = 1;
-    c.save(); c.translate(this.ox, this.oy); c.scale(this.scale, this.scale);
-    // landmasses
-    this.lands.forEach(function (l) {
-      var col = OPS_COLORS[l.corpus] || "#94a3b8";
-      var grd = c.createRadialGradient(l.cx, l.cy, l.r * 0.1, l.cx, l.cy, l.r * 1.25);
-      grd.addColorStop(0, hexA(col, 0.20)); grd.addColorStop(0.7, hexA(col, 0.07)); grd.addColorStop(1, hexA(col, 0));
-      c.fillStyle = grd; c.beginPath();
-      var rnd = seededRandom(l.corpus.length * 131 + l.count);
-      for (var i = 0; i <= 48; i++) {
-        var t = (i / 48) * Math.PI * 2, wob = 1 + 0.08 * Math.sin(t * 3 + l.count) + 0.05 * Math.cos(t * 5 + l.r);
-        var x = l.cx + Math.cos(t) * l.r * 1.2 * wob, y = l.cy + Math.sin(t) * l.r * 0.98 * wob;
-        if (i === 0) c.moveTo(x, y); else c.lineTo(x, y);
-      }
-      c.closePath(); c.fill();
-      c.strokeStyle = hexA(col, 0.35); c.lineWidth = 1 / self.scale; c.stroke();
-    });
-    // faint spokes from central node to each landmass (structure, not activity)
-    this.lands.forEach(function (l) {
-      c.beginPath(); c.moveTo(0, 0); c.lineTo(l.cx, l.cy); c.strokeStyle = "rgba(125,211,252,0.07)"; c.lineWidth = 1 / self.scale; c.stroke();
-    });
-    // points of light
-    Object.keys(this.pts).forEach(function (id) {
-      var p = self.pts[id], col = OPS_COLORS[p.node.corpus] || "#cbd5e1";
-      var glow = p.r * 3.2;
-      var g = c.createRadialGradient(p.x, p.y, 0, p.x, p.y, glow);
-      g.addColorStop(0, hexA(col, p.node.kind === "episode" ? 0.55 : 0.9)); g.addColorStop(1, hexA(col, 0));
-      c.fillStyle = g; c.beginPath(); c.arc(p.x, p.y, glow, 0, Math.PI * 2); c.fill();
-      c.fillStyle = p.node.kind === "boundary" ? "#fca5a5" : "#f8fafc"; c.beginPath(); c.arc(p.x, p.y, p.r * 0.55, 0, Math.PI * 2); c.fill();
-      if (self.selected && self.selected.id === id) { c.strokeStyle = "#fff"; c.lineWidth = 1.5 / self.scale; c.beginPath(); c.arc(p.x, p.y, p.r + 4, 0, Math.PI * 2); c.stroke(); }
-    });
-    // graded connection arcs: drawn fully; a newly exported arc draws progressively once, then stays
-    var now = Date.now();
-    this.arcs.forEach(function (e) {
-      var a = self.pts[e.source], b = self.pts[e.target], q = self.arcPath(a, b);
-      var progress = 1;
-      if (self.drawing && self.drawing.ids[e.id] != null) {
-        progress = Math.max(0, Math.min(1, (now - self.drawing.start) / 1400));
-      }
-      var col = e.edge_class === "collision" ? "#f0abfc" : (e.disclosure_boundary ? "#94a3b8" : "#a5f3fc");
-      c.save();
-      c.shadowColor = col; c.shadowBlur = 8;
-      c.beginPath(); c.moveTo(a.x, a.y);
-      if (progress < 1) partialQuad(c, a, q, b, progress); else c.quadraticCurveTo(q.cx, q.cy, b.x, b.y);
-      c.strokeStyle = hexA(col, 0.9); c.lineWidth = (self.selected && self.selected.edge === e.id ? 3 : 1.6) / self.scale;
-      if (e.status && String(e.status).indexOf("unaccepted") === 0) c.setLineDash([5 / self.scale, 3 / self.scale]);
-      c.stroke(); c.restore(); c.setLineDash([]);
-    });
-    // landmass labels, pushed radially outward from the centre so they clear the landmasses
-    this.lands.forEach(function (l) {
-      var col = OPS_COLORS[l.corpus] || "#94a3b8";
-      var dx = Math.cos(l.angle), dy = Math.sin(l.angle);
-      var reach = l.r + 26 / self.scale;
-      var lx = l.cx + dx * reach * 1.15, ly = l.cy + dy * reach;
-      if (dy < -0.85 && l.corpus !== "disclosure") { ly = l.cy + l.r * 0.98 + 24 / self.scale; dx = 0; }
-      if (l.corpus === "disclosure") { lx = l.cx; ly = l.cy + l.r + 30 / self.scale; c.textAlign = "center"; }
-      else if (Math.abs(dx) < 0.35) { c.textAlign = "center"; ly += dy > 0 ? 10 / self.scale : -6 / self.scale; }
-      else c.textAlign = dx > 0 ? "left" : "right";
-      c.font = "600 " + (13 / self.scale) + "px ui-sans-serif, system-ui, sans-serif";
-      c.fillStyle = col; c.shadowColor = col; c.shadowBlur = 10;
-      var name = l.corpus === "disclosure" ? "DISCLOSURE · BOUNDARY" : l.corpus.toUpperCase();
-      c.fillText(name, lx, ly); c.shadowBlur = 0;
-      c.fillStyle = "#94a3b8"; c.font = (10.5 / self.scale) + "px ui-sans-serif, system-ui, sans-serif";
-      c.fillText(l.count.toLocaleString() + (l.corpus === "disclosure" ? " marker" : " points") + (l.episodes ? " · " + l.episodes.toLocaleString() + " episodes in Graph view" : ""), lx, ly + 13 / self.scale);
-      c.textAlign = "start";
-    });
-    // central Corpus Web node
-    var pulseR = 0;
-    if (this.pulse) pulseR = Math.min(1, (now - this.pulse) / 1600);
-    if (this.pulse && pulseR < 1) {
-      c.beginPath(); c.arc(0, 0, 18 + pulseR * 60, 0, Math.PI * 2); c.strokeStyle = "rgba(125,211,252," + (1 - pulseR) + ")"; c.lineWidth = 2 / this.scale; c.stroke();
+
+  ObservatoryMap.prototype.draw = function () {
+    const ctx = this.ctx;
+    const w = this.w, h = this.h;
+    ctx.save();
+    ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+
+    /* Deep midnight radial gradient */
+    const bg = ctx.createRadialGradient(w * 0.5, h * 0.5, 20, w * 0.5, h * 0.5, Math.max(w, h) * 0.72);
+    bg.addColorStop(0, "#0c1428");
+    bg.addColorStop(0.55, "#070c18");
+    bg.addColorStop(1, "#04060c");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, w, h);
+
+    ctx.translate(this.ox, this.oy);
+    ctx.scale(this.scale, this.scale);
+
+    /* Subtle celestial background dust */
+    for (const s of state.bgStars) {
+      ctx.fillStyle = "rgba(196, 214, 245, " + s.a.toFixed(2) + ")";
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
     }
-    var cg = c.createRadialGradient(0, 0, 0, 0, 0, 46);
-    cg.addColorStop(0, "rgba(186,230,253,0.95)"); cg.addColorStop(0.35, "rgba(56,189,248,0.45)"); cg.addColorStop(1, "rgba(56,189,248,0)");
-    c.fillStyle = cg; c.beginPath(); c.arc(0, 0, 46, 0, Math.PI * 2); c.fill();
-    c.fillStyle = "#f0f9ff"; c.beginPath(); c.arc(0, 0, 9, 0, Math.PI * 2); c.fill();
-    c.strokeStyle = "rgba(186,230,253,0.8)"; c.lineWidth = 1.2 / this.scale; c.beginPath(); c.arc(0, 0, 15, 0, Math.PI * 2); c.stroke();
-    c.fillStyle = "#e0f2fe"; c.textAlign = "center"; c.font = "700 " + (12 / this.scale) + "px ui-sans-serif, system-ui, sans-serif";
-    c.fillText("CORPUS WEB", 0, 32 / this.scale + 12); c.textAlign = "start";
-    c.restore();
-  };
-  function partialQuad(c, a, q, b, t) {
-    // de Casteljau split: draw the curve up to parameter t
-    var p01 = { x: a.x + (q.cx - a.x) * t, y: a.y + (q.cy - a.y) * t };
-    var p12 = { x: q.cx + (b.x - q.cx) * t, y: q.cy + (b.y - q.cy) * t };
-    var p = { x: p01.x + (p12.x - p01.x) * t, y: p01.y + (p12.y - p01.y) * t };
-    c.quadraticCurveTo(p01.x, p01.y, p.x, p.y);
-  }
-  function hexA(hex, a) {
-    var h = hex.replace("#", ""); if (h.length === 3) h = h.split("").map(function (x) { return x + x; }).join("");
-    var n = parseInt(h, 16); return "rgba(" + ((n >> 16) & 255) + "," + ((n >> 8) & 255) + "," + (n & 255) + "," + a + ")";
-  }
-  OpsMap.prototype.animateOnce = function () {
-    // Runs only while a real newly-exported connection is drawing or the center is pulsing; then stops.
-    var self = this;
-    if (this.raf) return;
-    var step = function () {
-      self.draw();
-      var now = Date.now();
-      var active = (self.drawing && now - self.drawing.start < 1500) || (self.pulse && now - self.pulse < 1700);
-      if (active) self.raf = requestAnimationFrame(step);
-      else { self.raf = null; self.drawing = null; self.pulse = null; self.draw(); $("#map-status").textContent = "MAP IDLE · showing the last export"; }
-    };
-    this.raf = requestAnimationFrame(step);
-  };
-  OpsMap.prototype.pick = function (px, py) {
-    var wx = (px - this.ox) / this.scale, wy = (py - this.oy) / this.scale, self = this;
-    var best = null, bd = 12 / this.scale;
-    Object.keys(this.pts).forEach(function (id) { var p = self.pts[id]; var d = Math.hypot(p.x - wx, p.y - wy); if (d < Math.max(bd, p.r + 3) && d < bd + p.r) { if (!best || d < best.d) best = { d: d, p: p }; } });
-    if (best) return { type: "node", node: best.p.node };
-    var be = null, bed = 7 / this.scale;
-    this.arcs.forEach(function (e) {
-      var a = self.pts[e.source], b = self.pts[e.target], q = self.arcPath(a, b);
-      for (var i = 0; i <= 20; i++) {
-        var t = i / 20, x = (1 - t) * (1 - t) * a.x + 2 * (1 - t) * t * q.cx + t * t * b.x, y = (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * q.cy + t * t * b.y;
-        var d = Math.hypot(x - wx, y - wy); if (d < bed) { bed = d; be = e; }
+
+    /* Observatory declination rings & meridian hairlines */
+    ctx.strokeStyle = "rgba(120, 152, 204, 0.08)";
+    ctx.lineWidth = 1 / this.scale;
+    for (const r of [115, 245, 385, 520]) {
+      ctx.beginPath();
+      ctx.arc(0, 0, r, 0, Math.PI * 2);
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.moveTo(-560, 0); ctx.lineTo(560, 0);
+    ctx.moveTo(0, -340); ctx.lineTo(0, 340);
+    ctx.stroke();
+
+    /* 5 Glowing Continents (Landmasses structure) */
+    const claimsByCorpus = (state.manifest && state.manifest.counts && state.manifest.counts.claims_by_corpus) || {};
+    const nodesByCorpus = (state.manifest && state.manifest.counts && state.manifest.counts.nodes_by_corpus) || {};
+    for (const key of Object.keys(LANDMASSES)) {
+      const lm = LANDMASSES[key];
+      /* Outer atmospheric glow */
+      const glow = ctx.createRadialGradient(lm.cx, lm.cy, lm.rx * 0.15, lm.cx, lm.cy, lm.rx * 1.25);
+      glow.addColorStop(0, lm.fill);
+      glow.addColorStop(1, "rgba(5, 7, 13, 0)");
+      ctx.fillStyle = glow;
+      traceLandmass(ctx, lm, 1.16);
+      ctx.fill();
+
+      /* Topographic contour tiers */
+      for (const tier of [
+        { sf: 1.0, fill: lm.fill, stroke: lm.stroke, lw: 1.35 },
+        { sf: 0.78, fill: "rgba(255,255,255,0.015)", stroke: "rgba(148,178,224,0.13)", lw: 0.85 },
+        { sf: 0.52, fill: "rgba(255,255,255,0.015)", stroke: "rgba(148,178,224,0.10)", lw: 0.7 }
+      ]) {
+        traceLandmass(ctx, lm, tier.sf);
+        ctx.fillStyle = tier.fill;
+        ctx.fill();
+        ctx.strokeStyle = tier.stroke;
+        ctx.lineWidth = tier.lw / this.scale;
+        ctx.stroke();
       }
-    });
-    return be ? { type: "edge", edge: be } : null;
+
+      /* Corpus cartouche label */
+      ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(232, 240, 255, 0.88)";
+      ctx.font = "600 " + (11.5 / Math.sqrt(this.scale)) + "px 'Iowan Old Style', Georgia, serif";
+      ctx.fillText(lm.name, lm.cx, lm.cy - lm.ry - 14);
+      ctx.fillStyle = "rgba(148, 174, 214, 0.68)";
+      ctx.font = "500 " + (9.5 / Math.sqrt(this.scale)) + "px ui-monospace, monospace";
+      const nc = nodesByCorpus[key] || 0;
+      const cc = claimsByCorpus[key] || 0;
+      ctx.fillText(fmt(nc) + " nodes · " + fmt(cc) + " claims", lm.cx, lm.cy - lm.ry - 2);
+      ctx.textAlign = "start";
+    }
+
+    /* Outer-rim boundary / reference zones */
+    for (const bk of Object.keys(BOUNDARY_ZONES)) {
+      const bz = BOUNDARY_ZONES[bk];
+      ctx.save();
+      ctx.setLineDash([4 / this.scale, 4 / this.scale]);
+      traceLandmass(ctx, bz, 1.0);
+      ctx.fillStyle = "rgba(100, 116, 139, 0.08)";
+      ctx.fill();
+      ctx.strokeStyle = "rgba(148, 163, 184, 0.34)";
+      ctx.lineWidth = 1 / this.scale;
+      ctx.stroke();
+      ctx.restore();
+      ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(148, 163, 184, 0.72)";
+      ctx.font = "600 " + (8.5 / Math.sqrt(this.scale)) + "px ui-monospace, monospace";
+      ctx.fillText(bz.name, bz.cx, bz.cy - bz.ry - 5);
+      ctx.textAlign = "start";
+    }
+
+    /* REAL EDGES ONLY from edges.json — zero simulated/random/decorative edges */
+    const renderedAudit = [];
+    for (const e of state.edges) {
+      const a = state.nodePos[e.source];
+      const b = state.nodePos[e.target];
+      if (!a || !b) continue;
+
+      const isCollision = e.edge_class === "collision";
+      const isProposal = e.edge_class === "graded_store_edge";
+      const isRecorded = e.edge_class === "store_association";
+      const isSel = state.selected && state.selected.type === "edge" && state.selected.item.id === e.id;
+
+      const styleName = isCollision ? "collision_marked" : (isProposal ? "dashed_proposal" : "solid_recorded");
+      renderedAudit.push({
+        id: e.id,
+        source: e.source,
+        target: e.target,
+        edge_class: e.edge_class,
+        status: e.status,
+        grade: e.grade,
+        style: styleName
+      });
+
+      if (isRecorded && !state.showAssoc && !isSel) continue;
+
+      ctx.save();
+      if (isRecorded) {
+        ctx.setLineDash([]);
+        ctx.strokeStyle = isSel ? "rgba(240, 195, 81, 0.92)" : "rgba(148, 180, 224, 0.20)";
+        ctx.lineWidth = (isSel ? 2.1 : 0.75) / this.scale;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.stroke();
+      } else if (isProposal) {
+        const q = this.arcControl(a, b);
+        ctx.setLineDash([6 / this.scale, 4.5 / this.scale]);
+        ctx.strokeStyle = isSel ? "#ffffff" : "rgba(116, 196, 255, 0.72)";
+        ctx.lineWidth = (isSel ? 2.4 : 1.35) / this.scale;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.quadraticCurveTo(q.cx, q.cy, b.x, b.y);
+        ctx.stroke();
+      } else if (isCollision) {
+        const q = this.arcControl(a, b);
+        /* Outer collision halo */
+        ctx.setLineDash([]);
+        ctx.strokeStyle = "rgba(255, 107, 157, 0.28)";
+        ctx.lineWidth = 6 / this.scale;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.quadraticCurveTo(q.cx, q.cy, b.x, b.y);
+        ctx.stroke();
+
+        /* Crisp collision arc */
+        ctx.strokeStyle = isSel ? "#ffffff" : "#ff6b9d";
+        ctx.lineWidth = (isSel ? 2.8 : 2.1) / this.scale;
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.quadraticCurveTo(q.cx, q.cy, b.x, b.y);
+        ctx.stroke();
+
+        /* Collision midpoint diamond + label */
+        const mx = 0.25 * a.x + 0.5 * q.cx + 0.25 * b.x;
+        const my = 0.25 * a.y + 0.5 * q.cy + 0.25 * b.y;
+        const dr = 5.5 / this.scale;
+        ctx.fillStyle = "#ff6b9d";
+        ctx.beginPath();
+        ctx.moveTo(mx, my - dr); ctx.lineTo(mx + dr, my);
+        ctx.lineTo(mx, my + dr); ctx.lineTo(mx - dr, my);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#fff";
+        ctx.lineWidth = 1 / this.scale;
+        ctx.stroke();
+
+        const colName = e.id.split("/").pop().toUpperCase();
+        ctx.fillStyle = "#ffd1e1";
+        ctx.font = "600 " + (9.5 / Math.sqrt(this.scale)) + "px ui-monospace, monospace";
+        ctx.fillText("COLLISION · " + colName, mx + 9 / this.scale, my + 3 / this.scale);
+      }
+      ctx.restore();
+    }
+    this.renderedEdgesAudit = renderedAudit;
+
+    /* Quiet anchor dots for nodes */
+    for (const id of Object.keys(state.nodePos)) {
+      const p = state.nodePos[id];
+      const isSel = state.selected && state.selected.type === "node" && state.selected.item.id === id;
+      const linkedClaims = state.claimsByNode[id];
+      let tier = "UNGRADED";
+      if (linkedClaims) {
+        for (const c of linkedClaims) {
+          const t = classifyGrade(c.grade);
+          if (t === "DOCUMENTED") { tier = "DOCUMENTED"; break; }
+          if (t === "ATTESTED" && tier !== "ATTESTED") tier = "ATTESTED";
+          if (t === "ASSERTED" && tier === "UNGRADED") tier = "ASSERTED";
+        }
+      }
+      if (tier === "UNGRADED" && !state.showUngraded && !isSel) continue;
+      ctx.fillStyle = tier === "UNGRADED" ? "rgba(130, 148, 178, 0.32)" : GRADE_STYLE[tier].hex;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, (isSel ? 4.5 : (tier === "UNGRADED" ? 1.15 : 2.1)) / Math.sqrt(this.scale), 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    /* Every Claim is a Star — Ungraded first (subtle dust), then Graded (Observatory luminous stars) */
+    if (state.showUngraded) {
+      ctx.fillStyle = "rgba(123, 139, 165, 0.34)";
+      for (const s of state.claimStars) {
+        if (s.tier !== "UNGRADED") continue;
+        ctx.fillRect(s.x - 0.7, s.y - 0.7, 1.4, 1.4);
+      }
+    }
+
+    for (const s of state.claimStars) {
+      if (s.tier === "UNGRADED") continue;
+      const st = GRADE_STYLE[s.tier];
+      const isSel = state.selected && state.selected.type === "claim" && state.selected.item.id === s.claim.id;
+      const r = (isSel ? 5.2 : 3.0) / Math.sqrt(this.scale);
+
+      /* Celestial halo */
+      const g = ctx.createRadialGradient(s.x, s.y, 0, s.x, s.y, r * 3.4);
+      g.addColorStop(0, st.glow);
+      g.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = g;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, r * 3.4, 0, Math.PI * 2);
+      ctx.fill();
+
+      /* Subtle 4-point observatory diffraction cross for DOCUMENTED gold stars */
+      if (s.tier === "DOCUMENTED" || isSel) {
+        ctx.strokeStyle = isSel ? "#ffffff" : "rgba(240, 195, 81, 0.55)";
+        ctx.lineWidth = 0.85 / this.scale;
+        const arm = r * 2.4;
+        ctx.beginPath();
+        ctx.moveTo(s.x - arm, s.y); ctx.lineTo(s.x + arm, s.y);
+        ctx.moveTo(s.x, s.y - arm); ctx.lineTo(s.x, s.y + arm);
+        ctx.stroke();
+      }
+
+      /* Star core */
+      ctx.fillStyle = isSel ? "#ffffff" : st.hex;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    /* Central Observatory Hub (CORPUS WEB) — calm static luminance when MAP IDLE */
+    const hubGlow = ctx.createRadialGradient(0, 0, 2, 0, 0, 54);
+    hubGlow.addColorStop(0, "rgba(240, 195, 81, 0.42)");
+    hubGlow.addColorStop(0.38, "rgba(93, 169, 255, 0.24)");
+    hubGlow.addColorStop(1, "rgba(93, 169, 255, 0)");
+    ctx.fillStyle = hubGlow;
+    ctx.beginPath();
+    ctx.arc(0, 0, 54, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.strokeStyle = "rgba(240, 195, 81, 0.52)";
+    ctx.lineWidth = 1.2 / this.scale;
+    ctx.beginPath(); ctx.arc(0, 0, 16, 0, Math.PI * 2); ctx.stroke();
+
+    ctx.strokeStyle = "rgba(93, 169, 255, 0.34)";
+    ctx.lineWidth = 0.9 / this.scale;
+    ctx.beginPath(); ctx.arc(0, 0, 26, 0, Math.PI * 2); ctx.stroke();
+
+    ctx.fillStyle = "#fef3c7";
+    ctx.beginPath(); ctx.arc(0, 0, 6.2, 0, Math.PI * 2); ctx.fill();
+
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#f8fafc";
+    ctx.font = "600 " + (11 / Math.sqrt(this.scale)) + "px 'Iowan Old Style', Georgia, serif";
+    ctx.fillText("CORPUS WEB", 0, 41);
+    ctx.fillStyle = "rgba(159, 176, 204, 0.72)";
+    ctx.font = "500 " + (8.5 / Math.sqrt(this.scale)) + "px ui-monospace, monospace";
+    ctx.fillText("CENTRAL HUB", 0, 52);
+    ctx.textAlign = "start";
+
+    ctx.restore();
   };
-  OpsMap.prototype.bind = function () {
-    var self = this, drag = null, moved = false;
-    this.canvas.addEventListener("pointerdown", function (ev) { drag = { x: ev.clientX, y: ev.clientY, ox: self.ox, oy: self.oy }; moved = false; self.canvas.setPointerCapture(ev.pointerId); });
+
+  ObservatoryMap.prototype.pick = function (px, py) {
+    const wx = (px - this.ox) / this.scale;
+    const wy = (py - this.oy) / this.scale;
+
+    /* 1. Graded claim stars first */
+    let bestStar = null, bestD = 12 / this.scale;
+    for (const s of state.claimStars) {
+      if (s.tier === "UNGRADED" && !state.showUngraded) continue;
+      const d = Math.hypot(s.x - wx, s.y - wy);
+      const thresh = s.tier === "UNGRADED" ? 5 / this.scale : bestD;
+      if (d < thresh && (!bestStar || d < bestStar.d)) {
+        bestStar = { d, s };
+      }
+    }
+    if (bestStar) return { type: "claim", item: bestStar.s.claim, pos: bestStar.s };
+
+    /* 2. Nodes */
+    let bestNode = null, nd = 9 / this.scale;
+    for (const id of Object.keys(state.nodePos)) {
+      const p = state.nodePos[id];
+      const d = Math.hypot(p.x - wx, p.y - wy);
+      if (d < nd) { nd = d; bestNode = p; }
+    }
+    if (bestNode) return { type: "node", item: bestNode.node, pos: bestNode };
+
+    /* 3. Collisions & proposal arcs */
+    let bestEdge = null, ed = 8 / this.scale;
+    for (const e of state.edges) {
+      if (e.edge_class === "store_association" && !state.showAssoc) continue;
+      const a = state.nodePos[e.source], b = state.nodePos[e.target];
+      if (!a || !b) continue;
+      const q = e.edge_class === "store_association" ? { cx: (a.x + b.x) * 0.5, cy: (a.y + b.y) * 0.5 } : this.arcControl(a, b);
+      for (let i = 0; i <= 16; i++) {
+        const t = i / 16;
+        const x = (1 - t) * (1 - t) * a.x + 2 * (1 - t) * t * q.cx + t * t * b.x;
+        const y = (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * q.cy + t * t * b.y;
+        const d = Math.hypot(x - wx, y - wy);
+        if (d < ed) { ed = d; bestEdge = e; }
+      }
+    }
+    if (bestEdge) return { type: "edge", item: bestEdge };
+
+    return null;
+  };
+
+  ObservatoryMap.prototype.focusPoint = function (x, y, zoom) {
+    this.scale = zoom || 1.65;
+    this.ox = this.w * 0.5 - x * this.scale;
+    this.oy = this.h * 0.5 - y * this.scale;
+    this.draw();
+  };
+
+  ObservatoryMap.prototype.bind = function () {
+    const self = this;
+    let drag = null, moved = false;
+    this.canvas.addEventListener("pointerdown", function (ev) {
+      drag = { x: ev.clientX, y: ev.clientY, ox: self.ox, oy: self.oy };
+      moved = false;
+      self.canvas.setPointerCapture(ev.pointerId);
+    });
     this.canvas.addEventListener("pointermove", function (ev) {
-      if (!drag) return; var dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+      if (!drag) return;
+      const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
       if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
-      self.ox = drag.ox + dx; self.oy = drag.oy + dy; self.draw();
+      self.ox = drag.ox + dx;
+      self.oy = drag.oy + dy;
+      self.draw();
     });
     this.canvas.addEventListener("pointerup", function (ev) {
       if (drag && !moved) {
-        var r = self.canvas.getBoundingClientRect(), hit = self.pick(ev.clientX - r.left, ev.clientY - r.top);
-        self.selected = null;
-        if (hit && hit.type === "node") { self.selected = { id: hit.node.id }; inspectGraph(self.inspector, { raw: hit.node }, "node"); }
-        else if (hit && hit.type === "edge") { self.selected = { edge: hit.edge.id }; inspectGraph(self.inspector, { raw: hit.edge }, "edge"); }
-        self.draw();
+        const r = self.canvas.getBoundingClientRect();
+        const hit = self.pick(ev.clientX - r.left, ev.clientY - r.top);
+        selectItem(hit);
       }
       drag = null;
     });
     this.canvas.addEventListener("wheel", function (ev) {
       ev.preventDefault();
-      var r = self.canvas.getBoundingClientRect(), px = ev.clientX - r.left, py = ev.clientY - r.top;
-      var f = ev.deltaY < 0 ? 1.12 : 1 / 1.12, ns = Math.max(0.1, Math.min(8, self.scale * f));
-      self.ox = px - (px - self.ox) * (ns / self.scale); self.oy = py - (py - self.oy) * (ns / self.scale); self.scale = ns; self.draw();
+      const r = self.canvas.getBoundingClientRect();
+      const px = ev.clientX - r.left, py = ev.clientY - r.top;
+      const factor = ev.deltaY < 0 ? 1.12 : 1 / 1.12;
+      const next = Math.max(0.45, Math.min(5.5, self.scale * factor));
+      self.ox = px - (px - self.ox) * (next / self.scale);
+      self.oy = py - (py - self.oy) * (next / self.scale);
+      self.scale = next;
+      self.draw();
     }, { passive: false });
-    window.addEventListener("resize", function () { self.resize(); });
+    window.addEventListener("resize", function () { self.resize(false); });
   };
 
-  function renderOpsMap() {
-    S.ops = new OpsMap($("#opsmap"), $("#map-inspector"));
-    var lg = $("#map-legend"); lg.innerHTML = "";
-    S.ops.lands.forEach(function (l) {
-      var d = el("span", { "class": "dot" }); d.style.background = color(l.corpus); d.style.color = color(l.corpus);
-      lg.appendChild(el("div", { "class": "lg" }, [d, (l.corpus === "disclosure" ? "Disclosure (boundary only)" : l.corpus) + " · " + fmt(l.count)]));
-    });
-    lg.appendChild(el("div", { "class": "lg muted" }, ["— arc = graded connection (dashed = unaccepted)"]));
-    lg.appendChild(el("div", { "class": "lg muted" }, ["◌ pink dashed arc = cross-corpus collision / candidate lead"]));
-  }
-
-  /* ================= bottom dashboard ================= */
-  function counterValues() {
-    var m = S.manifest.counts;
-    var graded = S.edges.filter(function (e) { return e.edge_class !== "store_association"; }).length;
-    return [[m.nodes, "points"], [graded, "graded arcs"], [m.claims, "claims"], [m.collisions, "candidate leads"],
-      [S.exhibit.findings_count || 0, "findings"], [(S.events && S.events.counts.events) || 0, "work events"]];
-  }
-  function renderDashboard(changedIdx) {
-    var box = $("#counters"); box.innerHTML = "";
-    counterValues().forEach(function (cv, i) {
-      var d = el("div", { "class": "counter" + (changedIdx && changedIdx[i] ? " changed" : "") }, [el("b", { text: fmt(cv[0]) }), el("span", { text: cv[1] })]);
-      box.appendChild(d);
-    });
-    var le = S.manifest.generated_at;
-    $("#le-value").textContent = le.replace("T", " ").replace(/([+-]\d\d:\d\d)$/, " UTC$1");
-    // ticker: graded lines with the grade on the face
-    var track = $("#ticker-track"); track.innerHTML = "";
-    var lines = [];
-    (S.graph.collisions || []).forEach(function (cl) { lines.push([cl.lead_state, "Candidate lead: " + cl.entity + " across " + cl.corpora.join(" ↔ ") + " (never a finding)"]); });
-    S.edges.filter(function (e) { return e.edge_class === "graded_store_edge"; }).forEach(function (e) {
-      var s = S.byId[e.source], t = S.byId[e.target];
-      lines.push([e.grade, "Connection: " + (s ? s.label : e.source) + " ↔ " + (t ? t.label : e.target) + " · " + e.status]);
-    });
-    S.claims.filter(function (c) { return c.grade !== "UNGRADED"; }).forEach(function (c) { lines.push([c.grade, "CLAIM: " + c.statement]); });
-    S.exhibit.claims.forEach(function (c) { lines.push([c.grade, "CLAIM (seed exhibit, synthetic scenario): " + c.statement]); });
-    lines.forEach(function (ln) {
-      var g = String(ln[0] || "UNGRADED").toUpperCase();
-      track.appendChild(el("span", { "class": "tick" }, [el("span", { "class": "g " + gradeClass(g), text: g }), ln[1]]));
-    });
-    // crawl rail: real exported work events
-    var list = $("#crawl-list"); list.innerHTML = "";
-    var evs = (S.events && S.events.events) || [];
-    if (!evs.length) list.appendChild(el("li", { "class": "muted", text: "No exported work events." }));
-    evs.forEach(function (ev) {
-      var label = ev.label.length > 150 ? ev.label.slice(0, 148) + "…" : ev.label;
-      list.appendChild(el("li", {}, [el("span", { "class": "k", text: ev.kind.replace(/_/g, " ").toUpperCase() }),
-        el("span", { "class": "g " + gradeClass(ev.grade), text: String(ev.grade).toUpperCase() }), " " + label,
-        ev.occurred_at_utc ? el("span", { "class": "muted", text: " · " + ev.occurred_at_utc }) : null,
-        ev.synthetic_scenario ? el("span", { "class": "syn", text: "[synthetic scenario]" }) : null]));
-    });
-  }
-
-  /* ================= liveness: react only to a genuinely new export ================= */
-  function startExportWatch() {
-    var KEY = "corpusweb.lastSeenExport";
-    var seen = null;
-    try { seen = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { seen = null; }
-    var current = snapshot();
-    if (seen && seen.generated_at !== current.generated_at) applyNewExport(seen, current, true);
-    remember(current);
-    setInterval(function () {
-      fetch(EXPORTS.manifest, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (m) {
-        if (m.generated_at === S.manifest.generated_at) return; // quiet: nothing changes, map stays idle
-        return Promise.all([loadJSON(EXPORTS.graph), loadJSON(EXPORTS.edges), loadJSON(EXPORTS.claims), loadJSON(EXPORTS.exhibit), loadJSON(EXPORTS.events)]).then(function (r) {
-          var prev = snapshot();
-          S.graph = r[0]; S.edges = r[1].edges; S.claims = r[2].claims; S.exhibit = r[3]; S.events = r[4]; S.manifest = m;
-          S.nodes = S.graph.nodes; S.byId = {}; S.nodes.forEach(function (n) { S.byId[n.id] = n; });
-          S.claimsByNode = {}; S.claims.forEach(function (c) { (c.links || []).forEach(function (id) { (S.claimsByNode[id] = S.claimsByNode[id] || []).push(c); }); });
-          renderExhibit(); renderEdges(); renderClaims(); renderAbout();
-          var cur = snapshot();
-          applyNewExport(prev, cur, false);
-          remember(cur);
-          S.ops.layout(); renderDashboard(counterDelta(prev, cur));
-          $("#foot-meta").textContent = "Export generated " + m.generated_at + " · " + fmt(m.counts.nodes) + " nodes · " + fmt(m.counts.edges) +
-            " edges · " + fmt(m.counts.claims) + " claims · fence audit " + m.fence_audit.result + " (" + m.fence_audit.violation_count + " violations) · export-fed only";
-        });
-      }).catch(function () { /* export unreachable: keep showing the last export, idle */ });
-    }, 60000);
-  }
-  function snapshot() {
-    return { generated_at: S.manifest.generated_at,
-      edges: S.edges.filter(function (e) { return e.edge_class !== "store_association"; }).map(function (e) { return e.id; }),
-      counters: counterValues().map(function (c) { return c[0]; }) };
-  }
-  function remember(s) { try { localStorage.setItem("corpusweb.lastSeenExport", JSON.stringify(s)); } catch (e) {} }
-  function counterDelta(prev, cur) { var d = {}; cur.counters.forEach(function (v, i) { if (!prev.counters || prev.counters[i] !== v) d[i] = true; }); return d; }
-  function applyNewExport(prev, cur, fromStorage) {
-    var old = {}; (prev.edges || []).forEach(function (id) { old[id] = 1; });
-    var fresh = cur.edges.filter(function (id) { return !old[id]; });
-    if (fresh.length) {
-      var ids = {}; fresh.forEach(function (id) { ids[id] = 1; });
-      S.ops.drawing = { ids: ids, start: Date.now() };
-      S.ops.pulse = Date.now();
-      $("#map-status").textContent = "NEW EXPORT · " + fresh.length + " new connection" + (fresh.length === 1 ? "" : "s") + " drawing";
-      S.ops.animateOnce();
+  function selectItem(sel) {
+    state.selected = sel;
+    const body = $("#inspector-body");
+    body.innerHTML = "";
+    if (!sel) {
+      body.appendChild(el("p", {
+        class: "inspector-empty",
+        text: "Select any star, landmass, or constellation arc to inspect its exact claim, store grade, and real edges. Drag to pan; scroll to zoom."
+      }));
+      if (state.map) state.map.draw();
+      return;
     }
-  }
 
-  function manualRailScroll() {
-    ["#ticker-view", "#crawl-view"].forEach(function (sel) {
-      var v = $(sel); if (!v) return;
-      v.addEventListener("wheel", function (ev) { if (Math.abs(ev.deltaY) > Math.abs(ev.deltaX)) { v.scrollLeft += ev.deltaY; ev.preventDefault(); } }, { passive: false });
-    });
-  }
-  document.addEventListener("DOMContentLoaded", manualRailScroll);
-
-  /* ---------------- canvas graph view ---------------- */
-  function GraphView(canvas, side, nodes, edges, opts) {
-    this.canvas = canvas; this.ctx = canvas.getContext("2d"); this.side = side; this.allNodes = nodes; this.allEdges = edges;
-    this.opts = opts || {}; this.scale = 1; this.ox = 0; this.oy = 0; this.search = ""; this.assoc = false;
-    this.byId = {}; nodes.forEach(function (n) { this.byId[n.id] = n; }, this);
-    this.bind(); this.resize(); this.rebuild();
-  }
-  GraphView.prototype.resize = function () {
-    var dpr = window.devicePixelRatio || 1, r = this.canvas.getBoundingClientRect();
-    this.w = r.width || 800; this.h = r.height || 500;
-    this.canvas.width = this.w * dpr; this.canvas.height = this.h * dpr; this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    if (this.nodes) this.draw();
-  };
-  GraphView.prototype.rebuild = function () {
-    var self = this;
-    var vis = this.allNodes.filter(function (n) { return !self.opts.filter || self.opts.filter(n); });
-    var ids = {}; vis.forEach(function (n) { ids[n.id] = n; });
-    var edges = this.allEdges.filter(function (e) {
-      if (!ids[e.source] || !ids[e.target]) return false;
-      if (!self.opts.exhibit && e.edge_class === "store_association" && !self.assoc) return false;
-      return true;
-    });
-    if (!this.opts.exhibit && !this.assoc) {
-      // hide orphaned episodes unless connected by a visible edge
-      var linked = {}; edges.forEach(function (e) { linked[e.source] = linked[e.target] = 1; });
-      vis = vis.filter(function (n) { return n.kind !== "episode" || linked[n.id] || (self.search && n.label.toLowerCase().indexOf(self.search) >= 0); });
+    if (sel.type === "claim") {
+      const c = sel.item;
+      body.appendChild(el("h4", { text: c.subject || c.id }));
+      body.appendChild(el("div", { class: "inspector-meta" }, [
+        gradeBadge(c.grade),
+        el("span", { class: "badge badge-neutral", text: c.corpus }),
+        el("span", { class: "badge badge-neutral", text: c.display_label || "CLAIM" })
+      ]));
+      body.appendChild(el("p", { class: "inspector-text", text: c.statement || c.evidence || "" }));
+      if (c.evidence && c.evidence !== c.statement) {
+        body.appendChild(el("p", { class: "inspector-text muted", text: "Basis: " + c.evidence }));
+      }
+      body.appendChild(el("div", { class: "inspector-code", text: "ID: " + c.id + " · source: " + (c.grade_source || "store") }));
+    } else if (sel.type === "node") {
+      const n = sel.item;
+      const relEdges = state.edgesByNode[n.id] || [];
+      const relClaims = state.claimsByNode[n.id] || [];
+      body.appendChild(el("h4", { text: n.label || n.id }));
+      body.appendChild(el("div", { class: "inspector-meta" }, [
+        el("span", { class: "badge badge-neutral", text: n.corpus }),
+        el("span", { class: "badge badge-neutral", text: n.kind || "node" }),
+        el("span", { class: "badge badge-neutral", text: relEdges.length + " edges · " + relClaims.length + " claims" })
+      ]));
+      if (n.summary) body.appendChild(el("p", { class: "inspector-text", text: n.summary }));
+      body.appendChild(el("div", { class: "inspector-code", text: n.id }));
+    } else if (sel.type === "edge") {
+      const e = sel.item;
+      const src = state.nodesById[e.source], tgt = state.nodesById[e.target];
+      body.appendChild(el("h4", { text: (src ? src.label : e.source) + " ↔ " + (tgt ? tgt.label : e.target) }));
+      body.appendChild(el("div", { class: "inspector-meta" }, [
+        e.edge_class === "collision"
+          ? el("span", { class: "badge badge-collision", text: "COLLISION" })
+          : gradeBadge(e.grade),
+        el("span", { class: "badge badge-neutral", text: e.edge_class }),
+        el("span", { class: "badge badge-neutral", text: "status: " + (e.status || "recorded") })
+      ]));
+      if (e.rationale) body.appendChild(el("p", { class: "inspector-text", text: e.rationale }));
+      body.appendChild(el("div", { class: "inspector-code", text: e.id }));
     }
-    this.nodes = vis; this.edges = edges;
-    this.layout();
-    this.fit();
-    var st = $("#g-stats");
-    if (st && !this.opts.exhibit) st.textContent = fmt(vis.length) + " nodes and " + fmt(edges.length) + " edges drawn" + (this.assoc ? "" : " (episode associations hidden; episodes appear when linked or searched)") + ".";
-  };
-  GraphView.prototype.layout = function () {
-    var ns = this.nodes, n = ns.length;
-    var groups = {}; ns.forEach(function (x) { (groups[x.corpus] = groups[x.corpus] || []).push(x); });
-    var gk = Object.keys(groups), R = Math.max(220, Math.sqrt(n) * 26);
-    gk.forEach(function (g, gi) {
-      var a = (gi / gk.length) * Math.PI * 2, cx = Math.cos(a) * R, cy = Math.sin(a) * R;
-      groups[g].forEach(function (x, i) {
-        var rr = 30 + Math.sqrt(i) * 16, b = i * 2.39996;
-        x.x = cx + Math.cos(b) * rr; x.y = cy + Math.sin(b) * rr; x.vx = 0; x.vy = 0;
-      });
+
+    if (state.map) state.map.draw();
+  }
+
+  /* Render all 6 Manifest Counters — exact match to manifest.counts.* */
+  function renderCounters() {
+    const m = state.manifest;
+    const corporaCount = Array.isArray(state.graph.corpora)
+      ? state.graph.corpora.length
+      : Object.keys(m.counts.claims_by_corpus || {}).length;
+
+    const pairs = [
+      ["corpora", corporaCount],
+      ["nodes", m.counts.nodes],
+      ["claims", m.counts.claims],
+      ["edges", m.counts.edges],
+      ["events", m.counts.events],
+      ["collisions", m.counts.collisions]
+    ];
+
+    for (const [key, val] of pairs) {
+      const cell = $('.counter-cell[data-counter="' + key + '"]');
+      const numEl = $("#cnt-" + key);
+      if (cell) cell.setAttribute("data-value", String(val));
+      if (numEl) numEl.textContent = fmt(val);
+    }
+
+    /* Update legend counts */
+    const tierCounts = { DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, UNGRADED: 0 };
+    for (const s of state.claimStars) tierCounts[s.tier]++;
+    $("#leg-doc").textContent = fmt(tierCounts.DOCUMENTED);
+    $("#leg-att").textContent = fmt(tierCounts.ATTESTED);
+    $("#leg-ass").textContent = fmt(tierCounts.ASSERTED);
+    $("#leg-ung").textContent = fmt(tierCounts.UNGRADED);
+
+    const ec = m.counts.edges_by_class || {};
+    $("#leg-rec").textContent = fmt(ec.store_association || 0);
+    $("#leg-prop").textContent = fmt(ec.graded_store_edge || 0);
+    $("#leg-col").textContent = fmt(ec.collision || 0);
+    $("#assoc-count").textContent = fmt(ec.store_association || 0);
+
+    return { pairs, tierCounts };
+  }
+
+  /* Graded-Findings Ticker — single-pass real graded claims, ZERO duplicated-content loop */
+  function renderTicker() {
+    const rail = $("#ticker-rail");
+    rail.innerHTML = "";
+    const list = state.gradedClaims.filter(function (item) {
+      return state.tickerTier === "ALL" || item.tier === state.tickerTier;
     });
-    var idx = {}; ns.forEach(function (x, i) { idx[x.id] = i; });
-    var E = this.edges.map(function (e) { return [idx[e.source], idx[e.target]]; });
-    var iters = n > 900 ? 120 : 260;
-    for (var it = 0; it < iters; it++) {
-      var k = 1 - it / iters;
-      for (var i = 0; i < n; i++) {
-        var a1 = ns[i];
-        for (var j = i + 1; j < n; j++) {
-          var b1 = ns[j], dx = a1.x - b1.x, dy = a1.y - b1.y, d2 = dx * dx + dy * dy + 0.01;
-          if (d2 > 90000) continue;
-          var f = 900 / d2, d = Math.sqrt(d2);
-          var fx = (dx / d) * f, fy = (dy / d) * f;
-          a1.vx += fx; a1.vy += fy; b1.vx -= fx; b1.vy -= fy;
+    $("#ticker-summary").textContent = fmt(list.length) + " graded claims shown · single-pass · zero duplicates";
+
+    for (const item of list) {
+      const c = item.claim;
+      const card = el("article", {
+        class: "ticker-card",
+        "data-claim-id": c.id,
+        "data-grade-tier": item.tier,
+        onclick: function () {
+          selectItem({ type: "claim", item: c, pos: item });
+          if (state.map) state.map.focusPoint(item.x, item.y, 1.85);
         }
-        if (a1.corpus === groups && 0) {}
+      }, [
+        el("div", { class: "ticker-card-top" }, [
+          gradeBadge(c.grade),
+          el("span", { class: "ticker-corpus", text: c.corpus })
+        ]),
+        el("p", { class: "ticker-text", text: c.statement || c.subject || c.id }),
+        el("div", { class: "ticker-foot" }, [
+          el("span", { text: c.display_label || "CLAIM" }),
+          el("span", { text: c.id.slice(0, 26) })
+        ])
+      ]);
+      rail.appendChild(card);
+    }
+  }
+
+  /* Crawl Log Rail — strictly newest-first from events.json */
+  function renderCrawlRail() {
+    const listEl = $("#crawl-list");
+    listEl.innerHTML = "";
+
+    /* Sort newest-first: timed events descending by occurred_at_utc then seq desc;
+     * untimed exported events after timed, descending by seq (never fabricating a time). */
+    const sorted = state.events.slice().sort(function (a, b) {
+      const ta = a.occurred_at_utc ? Date.parse(a.occurred_at_utc) : -1;
+      const tb = b.occurred_at_utc ? Date.parse(b.occurred_at_utc) : -1;
+      if (ta !== tb) return tb - ta;
+      return (b.seq || 0) - (a.seq || 0);
+    });
+    state.sortedEvents = sorted;
+    $("#crawl-summary").textContent = fmt(sorted.length) + " real exported events · newest first";
+
+    for (const ev of sorted) {
+      const ts = ev.occurred_at_utc
+        ? ev.occurred_at_utc.replace("T", " ").replace("Z", " UTC")
+        : ("seq #" + ev.seq + " · untimed");
+      const li = el("li", {
+        class: "crawl-item",
+        "data-seq": String(ev.seq),
+        "data-utc": ev.occurred_at_utc || ""
+      }, [
+        el("span", { class: "crawl-time", text: ts }),
+        el("div", { class: "crawl-main" }, [
+          el("span", { class: "crawl-label", text: ev.label || ev.kind }),
+          el("div", { class: "crawl-detail" }, [
+            el("span", { text: ev.kind }),
+            ev.grade ? gradeBadge(ev.grade) : null,
+            ev.detail ? el("span", { text: "· " + ev.detail }) : null
+          ])
+        ])
+      ]);
+      listEl.appendChild(li);
+    }
+  }
+
+  /* Featured Mandela Seed Exhibit */
+  function renderExhibit() {
+    const x = state.exhibit;
+    $("#exhibit-heading").textContent = x.title;
+    const badges = $("#exhibit-badges");
+    badges.innerHTML = "";
+    badges.appendChild(el("span", { class: "badge badge-synth", text: x.scenario_label || "SYNTHETIC SCENARIO" }));
+    badges.appendChild(gradeBadge(x.state));
+    badges.appendChild(el("span", { class: "badge badge-neutral", text: "FINDINGS: " + fmt(x.findings_count) }));
+    badges.appendChild(el("span", { class: "badge badge-neutral", text: "GRADE MUTATIONS: " + fmt(x.grade_mutations) }));
+
+    const root = $("#exhibit-body");
+    root.innerHTML = "";
+    root.appendChild(el("div", { class: "exhibit-honesty", text: x.honesty_note }));
+
+    /* Proposed intake claims table — exact true labels/grades */
+    const claimsRows = (x.claims || []).map(function (c) {
+      return el("tr", {}, [
+        el("td", {}, [gradeBadge(c.grade)]),
+        el("td", {}, [el("strong", { text: c.statement }), el("div", { class: "muted", text: c.display_label })]),
+        el("td", { text: c.status || "proposed" }),
+        el("td", { text: c.target_desk || "—" }),
+        el("td", {}, [el("code", { text: c.source_ref || "" })])
+      ]);
+    });
+
+    const claimsCard = el("div", { class: "exhibit-card" }, [
+      el("h3", { text: "Proposed Intake Claims (" + (x.claims || []).length + " — none auto-written)" }),
+      el("div", { class: "table-wrap" }, [
+        el("table", {}, [
+          el("thead", {}, [el("tr", {}, ["Grade", "Proposed claim & label", "Status", "Target desk", "Source ref"].map(function (h) { return el("th", { text: h }); }))]),
+          el("tbody", {}, claimsRows)
+        ])
+      ])
+    ]);
+
+    /* Trail hops + Home-store echoes */
+    const hopItems = (x.edges || []).map(function (e) {
+      return el("li", {}, [
+        el("strong", { text: "Hop " + e.hop + " (" + e.kind + "): " }),
+        document.createTextNode(e.note + " "),
+        el("span", { class: "muted", text: "[" + e.source + " → " + e.target + "]" })
+      ]);
+    });
+
+    const echoItems = (x.store_echoes || []).map(function (ec) {
+      return el("li", {
+        class: "echo-item",
+        onclick: function () {
+          const p = state.nodePos[ec.node];
+          if (p && state.map) {
+            selectItem({ type: "node", item: p.node, pos: p });
+            state.map.focusPoint(p.x, p.y, 1.9);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        }
+      }, [
+        el("span", { text: ec.title }),
+        el("span", { class: "badge badge-neutral", text: "matched: " + (ec.matched_terms || []).join(", ") })
+      ]);
+    });
+
+    const rightCol = el("div", { style: "display:flex;flex-direction:column;gap:14px;" }, [
+      el("div", { class: "exhibit-card" }, [
+        el("h3", { text: "Breadcrumb Trail (" + (x.nodes || []).length + " nodes · " + (x.edges || []).length + " hops)" }),
+        el("ul", { class: "exhibit-list" }, hopItems)
+      ]),
+      el("div", { class: "exhibit-card" }, [
+        el("h3", { text: "Home-Store Echoes (" + (x.store_echoes || []).length + " title matches only)" }),
+        el("p", { class: "muted", style: "margin:0 0 8px 0;font-size:11.5px;", text: x.store_echoes_note || "" }),
+        el("ul", { class: "exhibit-list" }, echoItems)
+      ])
+    ]);
+
+    root.appendChild(el("div", { class: "exhibit-grid" }, [claimsCard, rightCol]));
+  }
+
+  /* Graded Edges & Collisions Ledger */
+  function renderEdgesLedger() {
+    const wrap = $("#edges-table-wrap");
+    wrap.innerHTML = "";
+    const interesting = state.edges.filter(function (e) {
+      return e.edge_class === "collision" || e.edge_class === "graded_store_edge";
+    });
+    const rows = interesting.map(function (e) {
+      const s = state.nodesById[e.source], t = state.nodesById[e.target];
+      return el("tr", {
+        style: "cursor:pointer;",
+        onclick: function () {
+          selectItem({ type: "edge", item: e });
+          const ps = state.nodePos[e.source], pt = state.nodePos[e.target];
+          if (ps && pt && state.map) {
+            state.map.focusPoint((ps.x + pt.x) * 0.5, (ps.y + pt.y) * 0.5, 1.45);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        }
+      }, [
+        el("td", {}, [
+          e.edge_class === "collision"
+            ? el("span", { class: "badge badge-collision", text: "COLLISION" })
+            : el("span", { class: "badge badge-neutral", text: "PROPOSAL" })
+        ]),
+        el("td", {}, [el("strong", { text: (s ? s.label : e.source) + " ↔ " + (t ? t.label : e.target) })]),
+        el("td", {}, [gradeBadge(e.grade)]),
+        el("td", { text: e.status || "" }),
+        el("td", { text: e.kind || "" }),
+        el("td", { text: e.rationale || "" })
+      ]);
+    });
+
+    wrap.appendChild(el("table", {}, [
+      el("thead", {}, [el("tr", {}, ["Class", "Connected nodes", "Grade", "Status", "Kind", "Rationale"].map(function (h) { return el("th", { text: h }); }))]),
+      el("tbody", {}, rows)
+    ]));
+  }
+
+  /* Claims Explorer Table */
+  function renderClaimsLedger() {
+    const corpusSel = $("#claims-corpus-filter");
+    const tierSel = $("#claims-tier-filter");
+    const searchEl = $("#claims-search");
+    const wrap = $("#claims-table-wrap");
+
+    if (corpusSel.options.length === 1) {
+      for (const c of state.graph.corpora) {
+        corpusSel.appendChild(el("option", { value: c, text: c }));
       }
-      E.forEach(function (p) {
-        var a2 = ns[p[0]], b2 = ns[p[1]]; if (!a2 || !b2) return;
-        var dx = b2.x - a2.x, dy = b2.y - a2.y, d = Math.sqrt(dx * dx + dy * dy) + 0.01;
-        var f = (d - 70) * 0.02;
-        a2.vx += (dx / d) * f; a2.vy += (dy / d) * f; b2.vx -= (dx / d) * f; b2.vy -= (dy / d) * f;
+    }
+
+    function drawTable() {
+      const corp = corpusSel.value;
+      const tier = tierSel.value;
+      const q = searchEl.value.trim().toLowerCase();
+      const filtered = state.claimStars.filter(function (s) {
+        if (corp !== "ALL" && s.claim.corpus !== corp) return false;
+        if (tier === "GRADED" && s.tier === "UNGRADED") return false;
+        if (tier !== "ALL" && tier !== "GRADED" && s.tier !== tier) return false;
+        if (q) {
+          const hay = ((s.claim.subject || "") + " " + (s.claim.statement || "") + " " + (s.claim.id || "")).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
       });
-      for (var q = 0; q < n; q++) {
-        var x = ns[q];
-        x.vx -= x.x * 0.002; x.vy -= x.y * 0.002;
-        x.x += Math.max(-20, Math.min(20, x.vx)) * k; x.y += Math.max(-20, Math.min(20, x.vy)) * k;
-        x.vx *= 0.6; x.vy *= 0.6;
+
+      const shown = filtered.slice(0, 200);
+      const rows = shown.map(function (s) {
+        const c = s.claim;
+        return el("tr", {
+          style: "cursor:pointer;",
+          onclick: function () {
+            selectItem({ type: "claim", item: c, pos: s });
+            if (state.map) state.map.focusPoint(s.x, s.y, 1.85);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        }, [
+          el("td", {}, [gradeBadge(c.grade)]),
+          el("td", { text: c.corpus }),
+          el("td", {}, [el("strong", { text: c.subject || c.id }), el("div", { text: c.statement || "" })]),
+          el("td", { text: c.display_label || "CLAIM" })
+        ]);
+      });
+
+      wrap.innerHTML = "";
+      wrap.appendChild(el("table", {}, [
+        el("thead", {}, [el("tr", {}, ["Grade", "Corpus", "Claim", "Label"].map(function (h) { return el("th", { text: h }); }))]),
+        el("tbody", {}, rows)
+      ]));
+      if (filtered.length > shown.length) {
+        wrap.appendChild(el("p", {
+          class: "muted",
+          style: "padding:8px 12px;margin:0;font-size:11.5px;",
+          text: "Showing first " + fmt(shown.length) + " of " + fmt(filtered.length) + " matching claims. Refine filters to narrow."
+        }));
       }
     }
-  };
-  GraphView.prototype.fit = function () {
-    if (!this.nodes.length) { this.draw(); return; }
-    var xs = this.nodes.map(function (n) { return n.x; }), ys = this.nodes.map(function (n) { return n.y; });
-    var minx = Math.min.apply(null, xs), maxx = Math.max.apply(null, xs), miny = Math.min.apply(null, ys), maxy = Math.max.apply(null, ys);
-    var sx = (this.w - 80) / Math.max(1, maxx - minx), sy = (this.h - 80) / Math.max(1, maxy - miny);
-    this.scale = Math.min(sx, sy, 2.5);
-    this.ox = this.w / 2 - ((minx + maxx) / 2) * this.scale; this.oy = this.h / 2 - ((miny + maxy) / 2) * this.scale;
-    this.draw();
-  };
-  GraphView.prototype.draw = function () {
-    var c = this.ctx, self = this;
-    c.clearRect(0, 0, this.w, this.h);
-    c.save(); c.translate(this.ox, this.oy); c.scale(this.scale, this.scale);
-    var vis = {}; this.nodes.forEach(function (n) { vis[n.id] = n; });
-    this.edges.forEach(function (e) {
-      var a = vis[e.source], b = vis[e.target]; if (!a || !b) return;
-      var sel = self.selected && self.selected.type === "edge" && self.selected.item === e;
-      c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x, b.y);
-      if (e.edge_class === "store_association") { c.strokeStyle = "rgba(148,163,184,0.18)"; c.lineWidth = 0.6 / self.scale; }
-      else if (e.edge_class === "collision") { c.strokeStyle = sel ? "#fff" : "#f0abfc"; c.lineWidth = 2.2 / self.scale; c.setLineDash([6 / self.scale, 4 / self.scale]); }
-      else { c.strokeStyle = sel ? "#fff" : "rgba(196,181,253,0.85)"; c.lineWidth = (self.opts.exhibit ? 2 : 1.8) / self.scale; }
-      c.stroke(); c.setLineDash([]);
+
+    corpusSel.addEventListener("change", drawTable);
+    tierSel.addEventListener("change", drawTable);
+    searchEl.addEventListener("input", drawTable);
+    drawTable();
+  }
+
+  /* Export Honesty & Fence Audit Section */
+  function renderAbout() {
+    const m = state.manifest;
+    const grid = $("#about-grid");
+    grid.innerHTML = "";
+
+    const card1 = el("div", { class: "about-card" }, [
+      el("h3", { text: "Export-Fed Static Architecture" }),
+      el("p", { text: m.feed_model }),
+      el("p", { text: "Exporter: " + m.exporter + " · Generated: " + m.generated_at }),
+      el("p", { text: "Sources unchanged after export: " + String(m.sources_unchanged_after_export) })
+    ]);
+
+    const withheldLis = (m.withheld || []).map(function (w) {
+      return el("li", { text: w.rows + " rows (" + w.source + "): " + w.reason });
     });
-    var s = this.search;
-    this.nodes.forEach(function (n) {
-      var hit = s && n.label.toLowerCase().indexOf(s) >= 0;
-      var sel = self.selected && self.selected.type === "node" && self.selected.item === n;
-      c.beginPath(); c.arc(n.x, n.y, n.r + (hit ? 3 : 0), 0, Math.PI * 2);
-      c.fillStyle = n.color; c.globalAlpha = s && !hit ? 0.25 : 1; c.fill();
-      if (n.kind === "seed") { c.lineWidth = 2 / self.scale; c.strokeStyle = "#fff"; c.stroke(); }
-      if (n.kind === "boundary") { c.setLineDash([3 / self.scale, 3 / self.scale]); c.strokeStyle = "#fca5a5"; c.lineWidth = 2 / self.scale; c.stroke(); c.setLineDash([]); }
-      if (sel) { c.lineWidth = 3 / self.scale; c.strokeStyle = "#fff"; c.stroke(); }
-      var showLabel = self.opts.exhibit || hit || sel || (n.kind !== "episode" && self.scale > 0.55) || self.scale > 1.8;
-      if (showLabel) {
-        c.fillStyle = "#e6ecf7"; c.font = (self.opts.exhibit ? 12 : 11) / self.scale + "px system-ui, sans-serif";
-        var lab = n.label.length > 42 ? n.label.slice(0, 40) + "…" : n.label;
-        c.fillText(lab, n.x + n.r + 3 / self.scale, n.y + 4 / self.scale);
-      }
-      c.globalAlpha = 1;
-    });
-    c.restore();
-  };
-  GraphView.prototype.toWorld = function (px, py) { return [(px - this.ox) / this.scale, (py - this.oy) / this.scale]; };
-  GraphView.prototype.pick = function (px, py) {
-    var w = this.toWorld(px, py), best = null, bd = Infinity;
-    this.nodes.forEach(function (n) { var d = Math.hypot(n.x - w[0], n.y - w[1]); if (d < Math.max(n.r + 6 / 1, 10) && d < bd) { bd = d; best = n; } });
-    if (best) return { type: "node", item: best };
-    var vis = {}; this.nodes.forEach(function (n) { vis[n.id] = n; });
-    var be = null, bed = 8 / this.scale;
-    this.edges.forEach(function (e) {
-      var a = vis[e.source], b = vis[e.target]; if (!a || !b || e.edge_class === "store_association") return;
-      var dx = b.x - a.x, dy = b.y - a.y, L = dx * dx + dy * dy || 1;
-      var t = Math.max(0, Math.min(1, ((w[0] - a.x) * dx + (w[1] - a.y) * dy) / L));
-      var d = Math.hypot(w[0] - (a.x + t * dx), w[1] - (a.y + t * dy));
-      if (d < bed) { bed = d; be = e; }
-    });
-    return be ? { type: "edge", item: be } : null;
-  };
-  GraphView.prototype.select = function (p) {
-    this.selected = p;
-    if (p) this.opts.inspect(this.side, p.item, p.type);
-    this.draw();
-  };
-  GraphView.prototype.selectEdge = function (id) {
-    var e = this.allEdges.filter(function (x) { return x.id === id; })[0];
-    if (!e) return;
-    if (e.edge_class === "store_association") this.assoc = true;
-    var drawn = this.edges.indexOf(e) >= 0;
-    if (!drawn) this.rebuild();
-    this.select({ type: "edge", item: e });
-  };
-  GraphView.prototype.focus = function (id) {
-    var n = this.byId[id]; if (!n) return;
-    var self = this;
-    if (n.kind === "episode" && !this.assoc) {
-      // show the episode by enabling associations
-      this.assoc = true; var cb = $("#g-assoc"); if (cb) cb.checked = true;
+    const card2 = el("div", { class: "about-card" }, [
+      el("h3", { text: "Fence Audit & Withheld Stores" }),
+      el("p", { text: "Fence audit: " + m.fence_audit.result + " (" + m.fence_audit.violation_count + " violations across " + m.fence_audit.rules.length + " rules)." }),
+      el("p", { text: "Stores never opened: " + (m.stores_not_opened || []).join(", ") }),
+      el("ul", {}, withheldLis)
+    ]);
+
+    const card3 = el("div", { class: "about-card" }, [
+      el("h3", { text: "Observatory Honesty & Pace Rule" }),
+      el("p", { text: "Every claim is a star colored by its home corpus grade (Gold = DOCUMENTED/measured/scholarly; Blue = ATTESTED/reported/pattern; Violet = ASSERTED; Slate = UNGRADED). Nothing ungraded is styled as graded." }),
+      el("p", { text: "Liveness is real or labeled absent: MAP IDLE reflects the exact manifest export timestamp with zero sped-up timelapse or ambient fake motion." })
+    ]);
+
+    grid.appendChild(card1);
+    grid.appendChild(card2);
+    grid.appendChild(card3);
+  }
+
+  /* Bootstrap */
+  Promise.all([
+    loadJSON(EXPORTS.manifest),
+    loadJSON(EXPORTS.graph),
+    loadJSON(EXPORTS.edges),
+    loadJSON(EXPORTS.claims),
+    loadJSON(EXPORTS.events),
+    loadJSON(EXPORTS.exhibit)
+  ]).then(function (res) {
+    state.manifest = res[0];
+    state.graph = res[1];
+    state.edges = res[2].edges || [];
+    state.claims = res[3].claims || [];
+    state.events = res[4].events || [];
+    state.exhibit = res[5];
+
+    buildLayout();
+
+    /* Graded claims only for the ticker (0 ungraded, 0 duplicates) */
+    const seenIds = new Set();
+    state.gradedClaims = [];
+    const tierOrder = { DOCUMENTED: 0, ATTESTED: 1, ASSERTED: 2 };
+    for (const s of state.claimStars) {
+      if (s.tier === "UNGRADED") continue;
+      if (seenIds.has(s.claim.id)) continue;
+      seenIds.add(s.claim.id);
+      state.gradedClaims.push(s);
     }
-    if (this.nodes.indexOf(n) < 0) { var old = this.search; this.search = n.label.toLowerCase(); this.rebuild(); this.search = old; }
-    setTimeout(function () {
-      self.scale = 1.6; self.ox = self.w / 2 - n.x * self.scale; self.oy = self.h / 2 - n.y * self.scale;
-      self.select({ type: "node", item: n });
-    }, 30);
-  };
-  GraphView.prototype.bind = function () {
-    var self = this, drag = null, moved = false;
-    this.canvas.addEventListener("pointerdown", function (ev) { drag = { x: ev.clientX, y: ev.clientY, ox: self.ox, oy: self.oy }; moved = false; self.canvas.setPointerCapture(ev.pointerId); });
-    this.canvas.addEventListener("pointermove", function (ev) {
-      if (!drag) return;
-      var dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
-      if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
-      self.ox = drag.ox + dx; self.oy = drag.oy + dy; self.draw();
+    state.gradedClaims.sort(function (a, b) {
+      return tierOrder[a.tier] - tierOrder[b.tier] || (a.claim.id < b.claim.id ? -1 : 1);
     });
-    this.canvas.addEventListener("pointerup", function (ev) {
-      if (drag && !moved) { var r = self.canvas.getBoundingClientRect(); self.select(self.pick(ev.clientX - r.left, ev.clientY - r.top)); }
-      drag = null;
+
+    /* Stamp real liveness from manifest */
+    const stampText = "last export: " + state.manifest.generated_at;
+    $("#liveness-stamp").textContent = stampText;
+    $("#map-idle-stamp").textContent = "MAP IDLE · " + stampText;
+
+    const counterSummary = renderCounters();
+    state.map = new ObservatoryMap($("#observatory-canvas"));
+    renderTicker();
+    renderCrawlRail();
+    renderExhibit();
+    renderEdgesLedger();
+    renderClaimsLedger();
+    renderAbout();
+
+    $("#footer-meta").textContent =
+      "corpusweb.org · export generated " + state.manifest.generated_at +
+      " · " + fmt(state.manifest.counts.nodes) + " nodes · " +
+      fmt(state.manifest.counts.claims) + " claims · " +
+      fmt(state.manifest.counts.edges) + " edges · " +
+      fmt(state.manifest.counts.collisions) + " collisions · " +
+      "fence audit " + state.manifest.fence_audit.result + " (" + state.manifest.fence_audit.violation_count + " violations)";
+
+    /* Wire controls */
+    $("#toggle-assoc").addEventListener("change", function (ev) {
+      state.showAssoc = ev.target.checked;
+      state.map.draw();
     });
-    this.canvas.addEventListener("wheel", function (ev) {
-      ev.preventDefault();
-      var r = self.canvas.getBoundingClientRect(), px = ev.clientX - r.left, py = ev.clientY - r.top;
-      var f = ev.deltaY < 0 ? 1.12 : 1 / 1.12, ns = Math.max(0.1, Math.min(6, self.scale * f));
-      self.ox = px - (px - self.ox) * (ns / self.scale); self.oy = py - (py - self.oy) * (ns / self.scale); self.scale = ns; self.draw();
-    }, { passive: false });
-    window.addEventListener("resize", function () { self.resize(); });
-  };
+    $("#toggle-ungraded").addEventListener("change", function (ev) {
+      state.showUngraded = ev.target.checked;
+      state.map.draw();
+    });
+    $("#btn-reset-view").addEventListener("click", function () {
+      state.map.fit();
+    });
+    $("#inspector-clear").addEventListener("click", function () {
+      selectItem(null);
+    });
+
+    document.querySelectorAll(".filter-chip").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.querySelectorAll(".filter-chip").forEach(function (b) { b.classList.toggle("active", b === btn); });
+        state.tickerTier = btn.getAttribute("data-tier");
+        renderTicker();
+      });
+    });
+    $("#ticker-prev").addEventListener("click", function () {
+      $("#ticker-rail").scrollBy({ left: -320, behavior: "smooth" });
+    });
+    $("#ticker-next").addEventListener("click", function () {
+      $("#ticker-rail").scrollBy({ left: 320, behavior: "smooth" });
+    });
+
+    /* Expose structured audit hook for automated House QC verification */
+    window.__CORPUSWEB_AUDIT__ = {
+      schema: "corpusweb.northstar.audit/1",
+      generated_at: state.manifest.generated_at,
+      liveness: { status: "MAP IDLE", stamp: stampText },
+      manifestCounts: Object.fromEntries(counterSummary.pairs),
+      starTiers: counterSummary.tierCounts,
+      totalClaimStars: state.claimStars.length,
+      totalNodes: state.graph.nodes.length,
+      renderedEdgesCount: state.map.renderedEdgesAudit.length,
+      renderedEdges: state.map.renderedEdgesAudit,
+      crawlOrder: state.sortedEvents.map(function (e) {
+        return { seq: e.seq, occurred_at_utc: e.occurred_at_utc, kind: e.kind };
+      }),
+      tickerIds: state.gradedClaims.map(function (s) { return s.claim.id; }),
+      exhibit: {
+        id: state.exhibit.exhibit_id,
+        title: state.exhibit.title,
+        scenario_label: state.exhibit.scenario_label,
+        state: state.exhibit.state,
+        claimsCount: (state.exhibit.claims || []).length,
+        echoesCount: (state.exhibit.store_echoes || []).length
+      }
+    };
+  }).catch(function (err) {
+    console.error("Failed to load Corpus Web exports:", err);
+    $("#inspector-body").textContent = "Error loading export data: " + err.message;
+  });
 })();
