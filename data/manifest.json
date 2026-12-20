@@ -1,0 +1,183 @@
+{
+ "counts": {
+  "claims": 2218,
+  "claims_by_corpus": {
+   "confessionals": 2107,
+   "half-life": 48,
+   "music": 12,
+   "science": 8,
+   "sigil": 43
+  },
+  "claims_by_grade": {
+   "ASSERTED": 8,
+   "DOCUMENTED": 40,
+   "PATTERN": 5,
+   "REPORTED": 2,
+   "SCHOLARLY": 8,
+   "UNGRADED": 2119,
+   "asserted": 3,
+   "measured": 15,
+   "reported": 18
+  },
+  "collisions": 2,
+  "edges": 484,
+  "edges_by_class": {
+   "collision": 2,
+   "graded_store_edge": 19,
+   "store_association": 463
+  },
+  "events": 55,
+  "events_by_kind": {
+   "claim_graded": 2,
+   "claim_pulled": 10,
+   "connection_made": 21,
+   "crumb_chased": 3,
+   "document_opened": 19
+  },
+  "exhibit_claims": 3,
+  "exhibit_edges": 5,
+  "exhibit_nodes": 7,
+  "exhibit_store_echoes": 8,
+  "nodes": 1613,
+  "nodes_by_corpus": {
+   "confessionals": 1419,
+   "disclosure": 1,
+   "half-life": 51,
+   "heavenswatch": 1,
+   "music": 41,
+   "science": 26,
+   "sigil": 69,
+   "silas": 5
+  }
+ },
+ "exporter": "corpusweb-public-export/1.0.0",
+ "external_reference_nodes": [
+  "heavenswatch:claim/spacetime-not-fundamental",
+  "sigil:motif/acceleration-in-culture",
+  "sigil:motif/the-wild-man",
+  "silas:doctrine/soul-and-consciousness",
+  "silas:figure/solomon",
+  "silas:motif/serpent-knowledge",
+  "silas:text/genesis-6",
+  "silas:topic/the-demonic-and-deliverance"
+ ],
+ "feed_model": "export-only: the public page reads these static JSON exports and never the corpus stores",
+ "fence_audit": {
+  "files_scanned": [
+   "assets/app.js",
+   "assets/style.css",
+   "data/claims.json",
+   "data/edges.json",
+   "data/events.json",
+   "data/exhibits/mandela-polaroid-orbs.json",
+   "data/graph.json",
+   "index.html"
+  ],
+  "result": "PASS",
+  "rules": [
+   "private_path",
+   "tailscale_ip",
+   "lan_ip",
+   "tailnet_host",
+   "internal_port",
+   "house_internal",
+   "owner_personal_note",
+   "secret_marker",
+   "fenced_store",
+   "home_email_phone",
+   "claim_unlabeled",
+   "unexpected_corpus",
+   "house_internal_node",
+   "dangling_edge",
+   "disclosure_rationale_leak",
+   "external_asset",
+   "external_fetch",
+   "invalid_json",
+   "store_modified",
+   "unresolved_edge_ref"
+  ],
+  "violation_count": 0,
+  "violations": []
+ },
+ "files": {
+  "assets/app.js": {
+   "bytes": 52495,
+   "sha256": "6eb206bd5c964c978b10bd966145075c3779c6678d1858cebd31555fdbaebd47"
+  },
+  "assets/style.css": {
+   "bytes": 8738,
+   "sha256": "85291225e086481802365c4f8583b4576e34c27227020c1b3092f272e0c5f9d1"
+  },
+  "data/claims.json": {
+   "bytes": 1908444,
+   "sha256": "ee1ef183318c445a63ca914975ae3373fc6de2a86a017263d0cfcc0bbafdaf6e"
+  },
+  "data/edges.json": {
+   "bytes": 180945,
+   "sha256": "6efbd881888e96d84614850b72af57a6ae2417e7b880a661c881d1ef9c5ccae2"
+  },
+  "data/events.json": {
+   "bytes": 20137,
+   "sha256": "5198efbf030a4d78d6cc490de0e70dd27aadc565dfcd15f26c73578b758e207c"
+  },
+  "data/exhibits/mandela-polaroid-orbs.json": {
+   "bytes": 9990,
+   "sha256": "bc864608689950733ebf09fbe55584b1e178d73e6cb59df4605d6602e359cb94"
+  },
+  "data/graph.json": {
+   "bytes": 580068,
+   "sha256": "b0307dc212887ec983330501924cb3ed6db16509ca1043db0627b27b9f0dbb29"
+  },
+  "index.html": {
+   "bytes": 4150,
+   "sha256": "5e784954a8d19434e376894e00343971767e855506035a51833fced05c22e110"
+  }
+ },
+ "generated_at": "2026-12-19T20:38:43-05:00",
+ "ref_aliases_applied": [
+  {
+   "from": "sigil:symbol/upside-down-world",
+   "to": "sigil:symbol/inverted_world"
+  },
+  {
+   "from": "sigil:symbol/upside-down-world",
+   "to": "sigil:symbol/inverted_world"
+  }
+ ],
+ "schema": "corpusweb.public.manifest/1",
+ "site": "corpusweb.org",
+ "sources_read_only": {
+  "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
+  "corpus_web.db": "695d6f410051bac5e5eb7c6b299e379709b7182220dbf519af7485790328338e",
+  "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
+  "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
+  "science.db": "5c223ae8c79a095f9c592f4cbd1620269af871101b3d2fd6551660a40d960c16",
+  "time.db": "a7a063468c682fa2f48c6aa50325b1f30c5bd7d2cea35f5b8000f351e81835e2"
+ },
+ "sources_unchanged_after_export": true,
+ "stores_not_opened": [
+  "Disclosure store",
+  "Silas stores",
+  "canonical graph store",
+  "CRM",
+  "family / money stores"
+ ],
+ "unresolved_edge_refs": [],
+ "withheld": [
+  {
+   "reason": "HOUSE-INTERNAL estate records",
+   "rows": 2,
+   "source": "time.db:exhibits"
+  },
+  {
+   "reason": "edge targets house-internal estate reference",
+   "rows": 1,
+   "source": "time.db:edges#1"
+  },
+  {
+   "reason": "decoy / fake-notebook control rows",
+   "rows": 254,
+   "source": "corpus_web.db:entity_sources"
+  }
+ ]
+}

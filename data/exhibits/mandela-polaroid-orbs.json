@@ -1,0 +1,311 @@
+{
+ "basis": "Multiple desk legs attested, but no distinct leg pair carries proven known independent origins (UNKNOWN_ORIGIN fallback ceiling enforced per House QC ruling).",
+ "caps": {
+  "budget": 10,
+  "max_depth": 3,
+  "max_hops": 15,
+  "max_nodes": 20
+ },
+ "claims": [
+  {
+   "auto_write": false,
+   "display_label": "CLAIM — proposed, not established",
+   "grade": "UNGRADED — PROPOSED",
+   "id": "intake:seed:mandela_effect+orbs+polaroid:1",
+   "label_as": "CLAIM",
+   "source_ref": "archive:polaroid-optics-tech-note-1999",
+   "statement": "Instant-film cameras with lens-adjacent flash geometry produce circular dust-backscatter orb artifacts.",
+   "status": "PROPOSED_FOR_DESK_REVIEW",
+   "target_desk": "photography_desk",
+   "why_not_auto_written": "Corpora are strict and read-only; breadcrumb trails never auto-write to desk stores. Requires target desk + House QC evidence review."
+  },
+  {
+   "auto_write": false,
+   "display_label": "CLAIM — proposed, not established",
+   "grade": "UNGRADED — PROPOSED",
+   "id": "intake:seed:mandela_effect+orbs+polaroid:2",
+   "label_as": "CLAIM",
+   "source_ref": "patent:us-3715960",
+   "statement": "Polaroid instant camera patent US-3715960 specifies compact flash-to-lens geometry relevant to backscatter.",
+   "status": "PROPOSED_FOR_DESK_REVIEW",
+   "target_desk": "photography_desk",
+   "why_not_auto_written": "Corpora are strict and read-only; breadcrumb trails never auto-write to desk stores. Requires target desk + House QC evidence review."
+  },
+  {
+   "auto_write": false,
+   "display_label": "CLAIM — proposed, not established",
+   "grade": "UNGRADED — PROPOSED",
+   "id": "intake:seed:mandela_effect+orbs+polaroid:3",
+   "label_as": "CLAIM",
+   "source_ref": "doi:10.0000/synthetic-memory-ambiguity-2021",
+   "statement": "Ambiguous visual artifacts in family photographs can anchor collective false-memory recall.",
+   "status": "PROPOSED_FOR_DESK_REVIEW",
+   "target_desk": "memory_desk",
+   "why_not_auto_written": "Corpora are strict and read-only; breadcrumb trails never auto-write to desk stores. Requires target desk + House QC evidence review."
+  }
+ ],
+ "control_check": {
+  "adapters_passed": 1,
+  "adapters_rejected": 1,
+  "adapters_tested": 2,
+  "all_accepted_clean": true
+ },
+ "edges": [
+  {
+   "depth": 1,
+   "hop": 1,
+   "kind": "bridge_breadcrumb",
+   "note": "Documents circular orb artifacts on instant-film cameras when flash sits close to lens axis.",
+   "origin": "UNKNOWN_ORIGIN:syn:web:flash_backscatter_study",
+   "query_terms": [
+    "Mandela effect",
+    "orbs",
+    "Polaroid"
+   ],
+   "source": "syn:photo:polaroid",
+   "source_ref": "archive:optics-journal-1999-flash-backscatter",
+   "target": "syn:web:flash_backscatter_study",
+   "target_label": "Compact-flash backscatter optical artifact"
+  },
+  {
+   "depth": 1,
+   "hop": 2,
+   "kind": "bridge_breadcrumb",
+   "note": "Secondary discussion thread pairing Polaroid orb snapshots with Mandela-effect anecdotes (web-layer lead only).",
+   "origin": "UNKNOWN_ORIGIN:syn:web:forum_orb_mandela_thread",
+   "query_terms": [
+    "Mandela effect",
+    "orbs",
+    "Polaroid"
+   ],
+   "source": "syn:photo:polaroid",
+   "source_ref": "archive:web-forum-snapshot-2016-orb-mandela",
+   "target": "syn:web:forum_orb_mandela_thread",
+   "target_label": "Archival forum cluster linking orb photos to altered-memory reports"
+  },
+  {
+   "depth": 2,
+   "hop": 3,
+   "kind": "primary_doc_breadcrumb",
+   "note": "Primary engineering spec for instant-camera flash placement.",
+   "origin": "UNKNOWN_ORIGIN:syn:web:sx70_lens_patent",
+   "query_terms": [
+    "Polaroid",
+    "orbs"
+   ],
+   "source": "syn:web:flash_backscatter_study",
+   "source_ref": "patent:us-3715960-instant-camera-optics",
+   "target": "syn:web:sx70_lens_patent",
+   "target_label": "Polaroid SX-70 / 600 flash-to-lens spacing spec"
+  },
+  {
+   "depth": 2,
+   "hop": 4,
+   "kind": "cycle_reference",
+   "note": "Cycle-back link to seed node (must not re-expand).",
+   "origin": "UNKNOWN_ORIGIN:syn:photo:polaroid",
+   "query_terms": [
+    "Polaroid",
+    "orbs"
+   ],
+   "source": "syn:web:flash_backscatter_study",
+   "source_ref": "archive:cycle-back-ref",
+   "target": "syn:photo:polaroid",
+   "target_label": "Polaroid"
+  },
+  {
+   "depth": 2,
+   "hop": 5,
+   "kind": "primary_doc_breadcrumb",
+   "note": "Peer-reviewed psychology study on ambiguous photo artifacts reinforcing retrospective memory shifts.",
+   "origin": "UNKNOWN_ORIGIN:syn:web:memory_confabulation_paper",
+   "query_terms": [
+    "orbs",
+    "Mandela effect"
+   ],
+   "source": "syn:web:forum_orb_mandela_thread",
+   "source_ref": "doi:10.0000/synthetic-memory-ambiguity-2021",
+   "target": "syn:web:memory_confabulation_paper",
+   "target_label": "Visual-ambiguity memory confabulation study"
+  }
+ ],
+ "exhibit_id": "mandela-polaroid-orbs",
+ "findings_count": 0,
+ "grade_mutations": 0,
+ "honesty_note": "This seed exhibit is the Corpus Web breadcrumb engine's Polaroid / orbs / Mandela scenario, labeled by the home engine as SYNTHETIC SCENARIO — NOT STORE DATA. It demonstrates how the Web chases a bridge across desks. Its nodes and trails are illustrative, its origins are UNKNOWN_ORIGIN, and it produced 0 findings. Nothing here is a finding.",
+ "hub_gravity_blocks": [
+  {
+   "depth": 2,
+   "from_node": "syn:web:sx70_lens_patent",
+   "reason": "Hub-gravity guard refused bare high-gravity hub follow-up; requires bridge co-term.",
+   "terms": [
+    "orbs"
+   ]
+  },
+  {
+   "depth": 2,
+   "from_node": "syn:web:memory_confabulation_paper",
+   "reason": "Hub-gravity guard refused bare high-gravity hub follow-up; requires bridge co-term.",
+   "terms": [
+    "aliens"
+   ]
+  }
+ ],
+ "is_synthetic_scenario": true,
+ "layer": "web-layer (not a desk corpus; not a merge; never a finding)",
+ "nodes": [
+  {
+   "depth": 0,
+   "desk": "memory_desk",
+   "id": "syn:mem:mandela_effect",
+   "is_seed": true,
+   "label": "Mandela effect",
+   "origin": "UNKNOWN_ORIGIN:syn:mem:mandela_effect",
+   "source_ref": "SYNTHETIC_FIXTURE/entities/syn:mem:mandela_effect",
+   "store_grade_read_only": "DOCUMENTED"
+  },
+  {
+   "depth": 0,
+   "desk": "paranormal_desk",
+   "id": "syn:para:orbs",
+   "is_seed": true,
+   "label": "orbs",
+   "origin": "UNKNOWN_ORIGIN:syn:para:orbs",
+   "source_ref": "SYNTHETIC_FIXTURE/entities/syn:para:orbs",
+   "store_grade_read_only": "DOCUMENTED"
+  },
+  {
+   "depth": 0,
+   "desk": "photography_desk",
+   "id": "syn:photo:polaroid",
+   "is_seed": true,
+   "label": "Polaroid",
+   "origin": "UNKNOWN_ORIGIN:syn:photo:polaroid",
+   "source_ref": "SYNTHETIC_FIXTURE/entities/syn:photo:polaroid",
+   "store_grade_read_only": "DOCUMENTED"
+  },
+  {
+   "depth": 1,
+   "desk": "photography_desk",
+   "id": "syn:web:flash_backscatter_study",
+   "is_seed": false,
+   "label": "Compact-flash backscatter optical artifact",
+   "origin": "UNKNOWN_ORIGIN:syn:web:flash_backscatter_study",
+   "source_ref": "archive:optics-journal-1999-flash-backscatter",
+   "store_grade_read_only": null
+  },
+  {
+   "depth": 1,
+   "desk": "memory_desk",
+   "id": "syn:web:forum_orb_mandela_thread",
+   "is_seed": false,
+   "label": "Archival forum cluster linking orb photos to altered-memory reports",
+   "origin": "UNKNOWN_ORIGIN:syn:web:forum_orb_mandela_thread",
+   "source_ref": "archive:web-forum-snapshot-2016-orb-mandela",
+   "store_grade_read_only": null
+  },
+  {
+   "depth": 2,
+   "desk": "memory_desk",
+   "id": "syn:web:memory_confabulation_paper",
+   "is_seed": false,
+   "label": "Visual-ambiguity memory confabulation study",
+   "origin": "UNKNOWN_ORIGIN:syn:web:memory_confabulation_paper",
+   "source_ref": "doi:10.0000/synthetic-memory-ambiguity-2021",
+   "store_grade_read_only": null
+  },
+  {
+   "depth": 2,
+   "desk": "photography_desk",
+   "id": "syn:web:sx70_lens_patent",
+   "is_seed": false,
+   "label": "Polaroid SX-70 / 600 flash-to-lens spacing spec",
+   "origin": "UNKNOWN_ORIGIN:syn:web:sx70_lens_patent",
+   "source_ref": "patent:us-3715960-instant-camera-optics",
+   "store_grade_read_only": null
+  }
+ ],
+ "route_stats": [
+  {
+   "adapter_id": "fixture_bridge_index",
+   "control_status": "PASSED",
+   "hits_accepted": 5,
+   "intake_candidates_proposed": 3,
+   "queries_run": 3
+  },
+  {
+   "adapter_id": "noisy_red_string_aggregator",
+   "control_status": "REJECTED_CONTROL_HIT",
+   "hits_accepted": 0,
+   "intake_candidates_proposed": 0,
+   "queries_run": 0
+  }
+ ],
+ "scenario_label": "SYNTHETIC SCENARIO — NOT STORE DATA",
+ "seed_terms": [
+  "Mandela effect",
+  "orbs",
+  "Polaroid"
+ ],
+ "state": "ATTESTED — independence unknown",
+ "store_echoes": [
+  {
+   "matched_terms": [
+    "mandela"
+   ],
+   "node": "confessionals:episode/88",
+   "title": "CERN, Mandela Effects & The Dolly Parton Rabbit Hole | Slingshot Nation"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/862",
+   "title": "Member Preview | 413: Follow The Orbs"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/1179",
+   "title": "ORBDUCTION - Alta & Chad Dillard (Part 2)"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/1180",
+   "title": "ORBDUCTION - Alta & Chad Dillard (Part1)"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/78",
+   "title": "RELOADED |  25: ORBDUCTION - Alta & Chad Dillard (Part1)"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/67",
+   "title": "RELOADED | 26: ORBDUCTION - Alta & Chad Dillard (Part 2)"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/360",
+   "title": "RELOADED | 301: When Orb Witnesses Die"
+  },
+  {
+   "matched_terms": [
+    "orb"
+   ],
+   "node": "confessionals:episode/937",
+   "title": "When Orb Witnesses Die"
+  }
+ ],
+ "store_echoes_note": "Confessionals episode titles in the home stores that mention a seed term. Title matches only — not links established by the Web, not findings.",
+ "title": "Mandela / Polaroid / orbs — medium-artifact cluster"
+}
