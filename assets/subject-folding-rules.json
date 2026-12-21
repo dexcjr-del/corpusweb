@@ -1,0 +1,400 @@
+{
+ "schema": "corpusweb.subject-folding.rules/1",
+ "version": "1.0.0",
+ "date": "2026-12-21",
+ "authority": "Dexter Carter, [t437u], Dec 21 2026 9:44 AM ET: \"the old Taylor is dead\" should fold into Taylor Swift. (Think of nodes as independent corpus' about that specific subject) Same with Marilyn Manson and the Song Antichrist Superstar.",
+ "principle": "A subject node (an artist, band, author, creator, or figure) is treated as its own small corpus. Works credited to that subject (songs, albums, videos, performances, papers) and timeline events recorded against those works fold into the subject node. Nothing is deleted: folded children, their claims, edges and provenance stay inspectable inside the subject.",
+ "default_enabled": true,
+ "scope": "Collision Graph tab only. The v2 Observatory and the exported data files are not changed.",
+ "rules": [
+  {
+   "id": "R1",
+   "name": "work_into_credited_subject",
+   "applies_to": {
+    "child_kind": "work"
+   },
+   "match": {
+    "same_corpus": true,
+    "field": "meta.creators",
+    "creator_separators_regex": "\\s*(?:;|,|/|&|\\band\\b)\\s*",
+    "person_match": "a creator part equals a person node's label, equals the last word (surname) of a person node's label, equals that label with any trailing parenthetical removed, or equals a listed alias, within the same corpus",
+    "creator_aliases": {},
+    "accept_when": "the creators resolve to exactly one person node in the same corpus",
+    "corpora": [
+     "music",
+     "science"
+    ]
+   },
+   "reason": "A work credited to one subject belongs inside that subject's micro-corpus (Dexter: Antichrist Superstar -> Marilyn Manson).",
+   "corpora_reason": "R1 runs only in corpora where the credited person/band is the subject the works belong to (music artists; science authors). In sigil the work itself (the series) is the subject: its in-story timeline events fold into the series under R2, and creator person nodes stay separate."
+  },
+  {
+   "id": "R2",
+   "name": "timeline_event_into_work_then_subject",
+   "applies_to": {
+    "child_kind": "timeline_event"
+   },
+   "match": {
+    "same_corpus": true,
+    "field": "meta.work_key",
+    "resolves_to": "<corpus>:work/<work_key>"
+   },
+   "then": "if that work folded into a subject under R1, the event folds into the same subject; otherwise it folds into the work",
+   "reason": "A dated event recorded against a work (a quote or moment inside it) belongs with that work and its subject (Dexter: 2017 — 'the old Taylor is dead' -> Look What You Made Me Do (video) -> Taylor Swift)."
+  }
+ ],
+ "never_fold": [
+  "Cross-corpus same-name collisions (e.g. music:symbol/ouroboros and sigil:symbol/ouroboros) are collisions between corpora, not parent/child; they stay separate and keep their collision edge.",
+  "Symbols, motifs, traditions, phenomena, places, and confessionals episodes are not folded by these rules.",
+  "A work whose creators resolve to two or more person nodes (e.g. sigil Dark: Baran bo Odar; Jantje Friese) is ambiguous and is not folded.",
+  "A work whose creators match no person node is not folded.",
+  "Never fold across corpora."
+ ],
+ "explicit_folds": [],
+ "rollup_behavior": {
+  "parent": "becomes a subject micro-corpus node, drawn larger with a count badge showing how many children folded into it",
+  "edges": "an edge touching a folded child is drawn on the parent; the inspector cites the original child endpoint",
+  "collisions": "a collision touching a folded child is drawn on the parent and cites the original child member",
+  "claims": "claims linked to folded children appear in the subject drawer, grouped under the child they came from, with their recorded grade unchanged",
+  "toggle": "\"Fold into subject nodes\" is ON by default; OFF shows the raw unfolded nodes"
+ },
+ "resolved_folds": [
+  {
+   "child": "music:event/1",
+   "child_label": "2014 — Dark Horse pendant removed",
+   "child_kind": "timeline_event",
+   "parent": "music:person/katy-perry",
+   "parent_label": "Katy Perry",
+   "rule": "R2",
+   "via": "music:work/dark-horse-video",
+   "evidence": "graph.json music:event/1 meta.work_key = 'dark-horse-video' -> music:work/dark-horse-video -> music:person/katy-perry"
+  },
+  {
+   "child": "music:event/2",
+   "child_label": "2017 — 'the old Taylor is dead'",
+   "child_kind": "timeline_event",
+   "parent": "music:person/taylor-swift",
+   "parent_label": "Taylor Swift",
+   "rule": "R2",
+   "via": "music:work/lwymmd-video",
+   "evidence": "graph.json music:event/2 meta.work_key = 'lwymmd-video' -> music:work/lwymmd-video -> music:person/taylor-swift"
+  },
+  {
+   "child": "music:work/antichrist-superstar",
+   "child_label": "Antichrist Superstar",
+   "child_kind": "work",
+   "parent": "music:person/marilyn-manson",
+   "parent_label": "Marilyn Manson",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/antichrist-superstar meta.creators = 'Marilyn Manson' -> music:person/marilyn-manson"
+  },
+  {
+   "child": "music:work/dark-horse-video",
+   "child_label": "Dark Horse (video)",
+   "child_kind": "work",
+   "parent": "music:person/katy-perry",
+   "parent_label": "Katy Perry",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/dark-horse-video meta.creators = 'Katy Perry' -> music:person/katy-perry"
+  },
+  {
+   "child": "music:work/hybrid-theory",
+   "child_label": "Hybrid Theory",
+   "child_kind": "work",
+   "parent": "music:person/linkin-park",
+   "parent_label": "Linkin Park",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/hybrid-theory meta.creators = 'Linkin Park' -> music:person/linkin-park"
+  },
+  {
+   "child": "music:work/judas-video",
+   "child_label": "Judas (video)",
+   "child_kind": "work",
+   "parent": "music:person/gaga",
+   "parent_label": "Lady Gaga",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/judas-video meta.creators = 'Lady Gaga' -> music:person/gaga"
+  },
+  {
+   "child": "music:work/lateralus",
+   "child_label": "Lateralus",
+   "child_kind": "work",
+   "parent": "music:person/tool",
+   "parent_label": "Tool",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/lateralus meta.creators = 'Tool' -> music:person/tool"
+  },
+  {
+   "child": "music:work/lwymmd-video",
+   "child_label": "Look What You Made Me Do (video)",
+   "child_kind": "work",
+   "parent": "music:person/taylor-swift",
+   "parent_label": "Taylor Swift",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/lwymmd-video meta.creators = 'Taylor Swift' -> music:person/taylor-swift"
+  },
+  {
+   "child": "music:work/sb2013-halftime",
+   "child_label": "Super Bowl XLVII halftime show",
+   "child_kind": "work",
+   "parent": "music:person/beyonce",
+   "parent_label": "Beyoncé",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/sb2013-halftime meta.creators = 'Beyoncé' -> music:person/beyonce"
+  },
+  {
+   "child": "music:work/yourself-or-someone",
+   "child_label": "Yourself or Someone Like You",
+   "child_kind": "work",
+   "parent": "music:person/matchbox-twenty",
+   "parent_label": "Matchbox Twenty",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json music:work/yourself-or-someone meta.creators = 'Matchbox Twenty' -> music:person/matchbox-twenty"
+  },
+  {
+   "child": "science:event/1",
+   "child_label": "2013 — amplituhedron published",
+   "child_kind": "timeline_event",
+   "parent": "science:person/arkani-hamed",
+   "parent_label": "Nima Arkani-Hamed",
+   "rule": "R2",
+   "via": "science:work/amplituhedron-2013",
+   "evidence": "graph.json science:event/1 meta.work_key = 'amplituhedron-2013' -> science:work/amplituhedron-2013 -> science:person/arkani-hamed"
+  },
+  {
+   "child": "science:event/2",
+   "child_label": "2026-12 — ocean glint published",
+   "child_kind": "timeline_event",
+   "parent": "science:person/simon-osiris",
+   "parent_label": "Simon et al. (OSIRIS-APEX)",
+   "rule": "R2",
+   "via": "science:work/osiris-apex-glint",
+   "evidence": "graph.json science:event/2 meta.work_key = 'osiris-apex-glint' -> science:work/osiris-apex-glint -> science:person/simon-osiris"
+  },
+  {
+   "child": "science:work/amplituhedron-2013",
+   "child_label": "The Amplituhedron (Arkani-Hamed & Trnka)",
+   "child_kind": "work",
+   "parent": "science:person/arkani-hamed",
+   "parent_label": "Nima Arkani-Hamed",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json science:work/amplituhedron-2013 meta.creators = 'Arkani-Hamed, Trnka' -> science:person/arkani-hamed"
+  },
+  {
+   "child": "science:work/osiris-apex-glint",
+   "child_label": "OSIRIS-APEX Earth ocean glint",
+   "child_kind": "work",
+   "parent": "science:person/simon-osiris",
+   "parent_label": "Simon et al. (OSIRIS-APEX)",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json science:work/osiris-apex-glint meta.creators = 'NASA / Simon et al.' -> science:person/simon-osiris"
+  },
+  {
+   "child": "science:work/qwenputer",
+   "child_label": "Qwenputer",
+   "child_kind": "work",
+   "parent": "science:person/agrawal",
+   "parent_label": "Divyansh Agrawal",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json science:work/qwenputer meta.creators = 'Agrawal' -> science:person/agrawal"
+  },
+  {
+   "child": "science:work/xu-cry4",
+   "child_label": "Cryptochrome 4 radical-pair magnetoreception",
+   "child_kind": "work",
+   "parent": "science:person/xu-2021",
+   "parent_label": "Xu et al. (2021)",
+   "rule": "R1",
+   "via": null,
+   "evidence": "graph.json science:work/xu-cry4 meta.creators = 'Xu et al.' -> science:person/xu-2021"
+  },
+  {
+   "child": "sigil:event/1",
+   "child_label": "Mikkel disappears to 1986",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/dark",
+   "parent_label": "Dark",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/1 meta.work_key = 'dark' -> sigil:work/dark"
+  },
+  {
+   "child": "sigil:event/10",
+   "child_label": "Grain implant memory",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/black_mirror",
+   "parent_label": "Black Mirror",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/10 meta.work_key = 'black_mirror' -> sigil:work/black_mirror"
+  },
+  {
+   "child": "sigil:event/11",
+   "child_label": "Cookie technology",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/black_mirror",
+   "parent_label": "Black Mirror",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/11 meta.work_key = 'black_mirror' -> sigil:work/black_mirror"
+  },
+  {
+   "child": "sigil:event/12",
+   "child_label": "Social rating system",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/black_mirror",
+   "parent_label": "Black Mirror",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/12 meta.work_key = 'black_mirror' -> sigil:work/black_mirror"
+  },
+  {
+   "child": "sigil:event/13",
+   "child_label": "San Junipero simulation",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/black_mirror",
+   "parent_label": "Black Mirror",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/13 meta.work_key = 'black_mirror' -> sigil:work/black_mirror"
+  },
+  {
+   "child": "sigil:event/2",
+   "child_label": "Nuclear plant incident opens the cave passage",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/dark",
+   "parent_label": "Dark",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/2 meta.work_key = 'dark' -> sigil:work/dark"
+  },
+  {
+   "child": "sigil:event/3",
+   "child_label": "Apocalypse in 2020 and 2052",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/dark",
+   "parent_label": "Dark",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/3 meta.work_key = 'dark' -> sigil:work/dark"
+  },
+  {
+   "child": "sigil:event/4",
+   "child_label": "Sic Mundus headquarters in 1921",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/dark",
+   "parent_label": "Dark",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/4 meta.work_key = 'dark' -> sigil:work/dark"
+  },
+  {
+   "child": "sigil:event/5",
+   "child_label": "Origin world and 1888",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/dark",
+   "parent_label": "Dark",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/5 meta.work_key = 'dark' -> sigil:work/dark"
+  },
+  {
+   "child": "sigil:event/6",
+   "child_label": "Will Byers taken to the Upside Down",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/stranger_things",
+   "parent_label": "Stranger Things",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/6 meta.work_key = 'stranger_things' -> sigil:work/stranger_things"
+  },
+  {
+   "child": "sigil:event/7",
+   "child_label": "Demogorgon emerges",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/stranger_things",
+   "parent_label": "Stranger Things",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/7 meta.work_key = 'stranger_things' -> sigil:work/stranger_things"
+  },
+  {
+   "child": "sigil:event/8",
+   "child_label": "Mind Flayer possesses Will",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/stranger_things",
+   "parent_label": "Stranger Things",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/8 meta.work_key = 'stranger_things' -> sigil:work/stranger_things"
+  },
+  {
+   "child": "sigil:event/9",
+   "child_label": "Eleven closes the gate",
+   "child_kind": "timeline_event",
+   "parent": "sigil:work/stranger_things",
+   "parent_label": "Stranger Things",
+   "rule": "R2",
+   "via": null,
+   "evidence": "graph.json sigil:event/9 meta.work_key = 'stranger_things' -> sigil:work/stranger_things"
+  }
+ ],
+ "resolved_counts": {
+  "claims_linked_to_nodes": 2211,
+  "claims_lost": 0,
+  "claims_total": 2218,
+  "collision_edges_rolled_up": 0,
+  "drawn_default_after_folding": 380,
+  "drawn_default_before_folding": 409,
+  "edges_rolled_up": 0,
+  "edges_total": 484,
+  "episode_nodes": 1204,
+  "folded_children": 29,
+  "nodes_total": 1613,
+  "subject_nodes_with_folded_children": 15
+ },
+ "not_folded": [
+  {
+   "child": "science:work/angulo-negative-time-prl",
+   "reason": "no person node in corpus 'science' matches recorded creators 'Angulo, Thompson, Nixon, Jiao, Wiseman & Steinberg (Univ. of Toronto / Griffith)'; not folded",
+   "rule": "R1"
+  },
+  {
+   "child": "science:work/ump-dla-1",
+   "reason": "no person node in corpus 'science' matches recorded creators 'NOIRLab'; not folded",
+   "rule": "R1"
+  },
+  {
+   "child": "sigil:work/black_mirror",
+   "reason": "corpus 'sigil' is outside R1 scope ['music', 'science'] (the work itself is the subject there); not folded",
+   "rule": "R1"
+  },
+  {
+   "child": "sigil:work/dark",
+   "reason": "corpus 'sigil' is outside R1 scope ['music', 'science'] (the work itself is the subject there); not folded",
+   "rule": "R1"
+  },
+  {
+   "child": "sigil:work/dartmouth-summoning-reel-2026",
+   "reason": "corpus 'sigil' is outside R1 scope ['music', 'science'] (the work itself is the subject there); not folded",
+   "rule": "R1"
+  },
+  {
+   "child": "sigil:work/stranger_things",
+   "reason": "corpus 'sigil' is outside R1 scope ['music', 'science'] (the work itself is the subject there); not folded",
+   "rule": "R1"
+  }
+ ],
+ "generated_by": "apply_subject_folding.py run on the public exports data/graph.json, data/edges.json, data/claims.json (unchanged since corpusweb commit b807881)"
+}

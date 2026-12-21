@@ -129,13 +129,20 @@
       <p class="cg-note">Every dot is an exported graph node, colored by its home corpus. Lines are real exported edges; dashed pink lines are cross-corpus collisions — candidate leads, never findings.</p>
       <label class="card-kicker cg-search">SEARCH <input id="cg-search" type="search" placeholder="node name…" autocomplete="off"></label>
       <fieldset class="cg-corpora" id="cg-corpora"><legend>CORPORA · NODE COLOR</legend></fieldset>
+      <label class="cg-toggle cg-toggle-fold" title="Works, quotes and events fold into their subject node (rulebook: assets/subject-folding-rules.json)"><input id="cg-fold" type="checkbox" checked> Fold into subject nodes</label>
       <label class="cg-toggle"><input id="cg-assoc" type="checkbox"> Show episode associations</label>
       <button type="button" class="cg-btn" id="cg-reset">Reset view</button>
       <div class="cg-collisions">
-        <div class="cg-kicker">COLLISION LEADS (<span id="cg-coll-count">2</span>)</div>
+        <div class="cg-kicker"><i class="cg-coll-dot" aria-hidden="true"></i>COLLISION LEADS (<span id="cg-coll-count">2</span>) · CANDIDATE</div>
         <ul id="cg-collisions"></ul>
       </div>
+      <details class="cg-subjects-wrap" id="cg-subjects-wrap">
+        <summary><span class="cg-kicker">SUBJECT NODES (<span id="cg-subject-count">0</span>) · <span id="cg-fold-count">0</span> FOLDED IN</span></summary>
+        <p class="cg-note cg-small" id="cg-fold-note"></p>
+        <ul class="cg-subjects" id="cg-subjects"></ul>
+      </details>
       <p class="cg-edgekey" aria-label="Edge key">
+        <span><i class="cg-k-subject"></i>Subject node (halo + folded count)</span>
         <span><i class="cg-k-graded"></i>Graded proposal edge</span>
         <span><i class="cg-k-coll"></i>Cross-corpus collision</span>
         <span><i class="cg-k-assoc"></i>Recorded episode association</span>
