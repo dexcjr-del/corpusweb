@@ -54,6 +54,11 @@
     </div>
   </header>
 
+  <div class="view-switch" role="tablist" aria-label="Site views">
+    <button type="button" class="view-tab active" role="tab" id="tab-observatory" data-view="observatory" aria-selected="true" aria-controls="observatory-canvas">Observatory</button>
+    <button type="button" class="view-tab" role="tab" id="tab-collision-graph" data-view="graph" aria-selected="false" aria-controls="collision-graph" tabindex="-1">Collision Graph</button>
+  </div>
+
   <div class="sky-hud" id="sky-hud">EXPORT 2026-12-19 20:38 EST · 2,218 CLAIMS · MAP IDLE</div>
 
   <div class="hero" id="hero">
@@ -114,6 +119,38 @@
     </div>
     <div class="inspector-body" id="inspector-body"></div>
   </aside>
+
+  <div class="collision-graph" id="collision-graph" role="tabpanel" aria-labelledby="tab-collision-graph" hidden>
+    <canvas id="cg-canvas" aria-label="Collision graph: corpus-colored nodes laid out by force, with graded edges and cross-corpus collision edges"></canvas>
+    <div class="cg-tip" id="cg-tip" hidden></div>
+    <div class="cg-toolbar" role="group" aria-label="Collision graph controls">
+      <p class="card-kicker">V1 GRAPH VIEW · RESTORED</p>
+      <h2 class="cg-title">Collision Graph</h2>
+      <p class="cg-note">Every dot is an exported graph node, colored by its home corpus. Lines are real exported edges; dashed pink lines are cross-corpus collisions — candidate leads, never findings.</p>
+      <label class="card-kicker cg-search">SEARCH <input id="cg-search" type="search" placeholder="node name…" autocomplete="off"></label>
+      <fieldset class="cg-corpora" id="cg-corpora"><legend>CORPORA · NODE COLOR</legend></fieldset>
+      <label class="cg-toggle"><input id="cg-assoc" type="checkbox"> Show episode associations</label>
+      <button type="button" class="cg-btn" id="cg-reset">Reset view</button>
+      <div class="cg-collisions">
+        <div class="cg-kicker">COLLISION LEADS (<span id="cg-coll-count">2</span>)</div>
+        <ul id="cg-collisions"></ul>
+      </div>
+      <p class="cg-edgekey" aria-label="Edge key">
+        <span><i class="cg-k-graded"></i>Graded proposal edge</span>
+        <span><i class="cg-k-coll"></i>Cross-corpus collision</span>
+        <span><i class="cg-k-assoc"></i>Recorded episode association</span>
+      </p>
+      <p class="cg-note" id="cg-status" role="status"></p>
+    </div>
+    <aside class="cg-inspector" id="cg-inspector" aria-label="Graph selection inspector">
+      <div class="inspector-head">
+        <span class="card-kicker">GRAPH INSPECTOR</span>
+        <button type="button" class="inspector-close" id="cg-inspector-close" aria-label="Clear graph selection">×</button>
+      </div>
+      <div class="inspector-body" id="cg-inspector-body"></div>
+    </aside>
+    <p class="cg-stats" id="cg-stats"></p>
+  </div>
 </section>
 
 <section class="deck" id="deck" aria-label="Observatory instruments deck">
@@ -238,5 +275,6 @@
 </footer>
 
 <script src="assets/app.js"></script>
+<script src="assets/collision-graph.js"></script>
 </body>
 </html>
