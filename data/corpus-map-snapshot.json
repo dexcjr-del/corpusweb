@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-21T21:07:49Z",
-  "generated_at_et": "2026-12-21 4:07 PM ET",
+  "generated_at_utc": "2026-12-21T22:55:14Z",
+  "generated_at_et": "2026-12-21 5:55 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "f3783ca84b6862cd68f60bc6d2e649e8a3d8c9fa22e2cca3e8b16ac8c614f72f",
@@ -1559,7 +1559,7 @@
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-21T20:51:59Z",
+    "generated_at": "2026-12-21T22:48:28Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -37015,7 +37015,11 @@
       "science_weather_node": "science:symbols:spiral"
     },
     "nemo": {
-      "verdict_files": [],
+      "verdict_files": [
+        "20261221-discovery-batch-001/verdict.json",
+        "20261221-discovery-engine-corpus-silas/verdict.json",
+        "20261221-trainer-discovery-bench-and-bee-prep/verdict.json"
+      ],
       "promotions_applied": []
     },
     "withheld": {
@@ -37024,28 +37028,25 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 4:07 PM ET",
-    "previous_snapshot_et": "2026-12-21 3:51 PM ET",
-    "next_scheduled_et": "2026-12-21 4:30 PM ET",
+    "last_pulse_et": "2026-12-21 5:55 PM ET",
+    "previous_snapshot_et": "2026-12-21 4:07 PM ET",
+    "next_scheduled_et": "2026-12-21 6:00 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
-    "baseline": true,
+    "baseline": false,
     "delta": {
-      "new_bridges": 28,
-      "new_sub_nodes": 2365,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "baseline",
-        "id": "fractal:baseline",
-        "label": "Nested micro-universe added: 2365 cells/nodes and 28 cross-corpus sub-links"
-      }
-    ],
+    "recent_mutations": [],
     "changed_ids": [],
-    "note": "First nested snapshot — the previous published map had no micro-universe cells, so this pulse is the baseline.",
-    "nemo_verdict_files": []
+    "note": "No changes since the previous snapshot.",
+    "nemo_verdict_files": [
+      "20261221-discovery-batch-001/verdict.json",
+      "20261221-discovery-engine-corpus-silas/verdict.json",
+      "20261221-trainer-discovery-bench-and-bee-prep/verdict.json"
+    ]
   }
 }
