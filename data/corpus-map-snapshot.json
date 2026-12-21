@@ -1,0 +1,1586 @@
+{
+  "schema": "corpusweb.collision-map-snapshot/1",
+  "generated_at_utc": "2026-12-21T20:51:26Z",
+  "generated_at_et": "2026-12-21 3:51 PM ET",
+  "read_mode": "read-only SQLite (mode=ro) via SSH",
+  "sources_sha256": {
+    "corpus_web.db": "f3783ca84b6862cd68f60bc6d2e649e8a3d8c9fa22e2cca3e8b16ac8c614f72f",
+    "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
+    "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
+    "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
+    "science.db": "5c223ae8c79a095f9c592f4cbd1620269af871101b3d2fd6551660a40d960c16",
+    "time.db": "a7a063468c682fa2f48c6aa50325b1f30c5bd7d2cea35f5b8000f351e81835e2",
+    "silas.db": "eb3126c8649b3ab4fb0d569f7a27469233452cca5099572263a0c023cd0ab736"
+  },
+  "landmasses": [
+    {
+      "id": "silas",
+      "name": "Silas",
+      "subtitle": "Scripture & original languages",
+      "sovereign": true,
+      "color": "#f2c14e",
+      "blurb": "Sovereign corpus with its own manuscript proof standard. A Corpus Web edge that touches Silas is a finding about a relationship between corpora — it never promotes anything inside Silas.",
+      "stats": [
+        {
+          "label": "Nodes",
+          "value": 34742
+        },
+        {
+          "label": "Edges",
+          "value": 145266
+        },
+        {
+          "label": "Verified edges",
+          "value": 5760
+        },
+        {
+          "label": "Open edges (untested)",
+          "value": 139506
+        },
+        {
+          "label": "Hebrew/Greek parses",
+          "value": 390515
+        },
+        {
+          "label": "Texts",
+          "value": 31361
+        },
+        {
+          "label": "Research docs",
+          "value": 20623
+        },
+        {
+          "label": "Verified themes (all)",
+          "value": 78
+        }
+      ],
+      "detail": {
+        "parse_by_corpus": {
+          "MorphGNT": 109629,
+          "OSHB": 280886
+        },
+        "nodes_by_kind": {
+          "institution": 2,
+          "passage": 71,
+          "person": 2996,
+          "place": 2995,
+          "theme": 9,
+          "verse": 23163,
+          "word": 5506
+        },
+        "texts_by_version": {
+          "KJV": 31102,
+          "SILAS-DRAFT": 110,
+          "SILAS-GRADED": 149
+        },
+        "verified_edges_by_class": {
+          "allusion": 247,
+          "anchored-in": 35,
+          "antitype": 6,
+          "appears-in": 3003,
+          "occurs-in": 88,
+          "parallel": 1096,
+          "quotation": 123,
+          "rejected": 141,
+          "seed-plant": 54,
+          "shared-ground": 5,
+          "shared-word": 955,
+          "type": 7
+        },
+        "theme_nodes": [
+          "Blood",
+          "Covenant",
+          "Inheritance",
+          "Kingdom",
+          "Reward",
+          "Salt",
+          "Soul",
+          "The Way",
+          "Threshold"
+        ]
+      },
+      "bridge_count": 13,
+      "candidates_targeted": 3
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "subtitle": "Frontier Science",
+      "color": "#3fd27a",
+      "blurb": "Peer-reviewed measurements, physical anomalies, and published literature touching time and consciousness.",
+      "stats": [
+        {
+          "label": "Entities",
+          "value": 24
+        },
+        {
+          "label": "Works",
+          "value": 6
+        },
+        {
+          "label": "People",
+          "value": 5
+        },
+        {
+          "label": "Symbols & motifs",
+          "value": 7
+        },
+        {
+          "label": "Claims",
+          "value": 8
+        }
+      ],
+      "claims_by_grade": {
+        "DOCUMENTED": 4,
+        "PATTERN": 2,
+        "SCHOLARLY": 2
+      },
+      "sample_entities": [
+        "The Amplituhedron (Arkani-Hamed & Trnka)",
+        "OSIRIS-APEX Earth ocean glint",
+        "UMP-DLA-1, most pristine galaxy",
+        "Cryptochrome 4 radical-pair magnetoreception",
+        "Qwenputer",
+        "Experimental evidence that a photon can spend a negative amount of time in an atom cloud (Angulo et al.)",
+        "Emergence",
+        "Structure repeats across scales",
+        "Resonance",
+        "Double helix",
+        "Spiral structure",
+        "Ocean glint (specular reflection)"
+      ],
+      "bridge_count": 0,
+      "candidates_targeted": 121
+    },
+    {
+      "id": "history",
+      "name": "History / Time",
+      "subtitle": "Half-Life · Time & Mandela",
+      "color": "#ff9f43",
+      "blurb": "Time anomalies, cultural-memory (Mandela) phenomena, counter-cases, and falsifiable predictions.",
+      "stats": [
+        {
+          "label": "Measurements",
+          "value": 24
+        },
+        {
+          "label": "Predictions",
+          "value": 12
+        },
+        {
+          "label": "Counter-cases",
+          "value": 12
+        }
+      ],
+      "claims_by_grade": {
+        "asserted": 3,
+        "measured": 9,
+        "reported": 12
+      },
+      "bridge_count": 4,
+      "candidates_targeted": 130
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "subtitle": "Music & Occult Symbolism",
+      "color": "#ff6fb5",
+      "blurb": "Artists, albums, videos, and documented vs. asserted esoteric symbolism in modern music.",
+      "stats": [
+        {
+          "label": "Entities",
+          "value": 39
+        },
+        {
+          "label": "Works",
+          "value": 8
+        },
+        {
+          "label": "People",
+          "value": 17
+        },
+        {
+          "label": "Symbols & motifs",
+          "value": 10
+        },
+        {
+          "label": "Claims",
+          "value": 12
+        }
+      ],
+      "claims_by_grade": {
+        "ASSERTED": 6,
+        "DOCUMENTED": 4,
+        "PATTERN": 1,
+        "REPORTED": 1
+      },
+      "sample_entities": [
+        "Hybrid Theory",
+        "Lateralus",
+        "Antichrist Superstar",
+        "Dark Horse (video)",
+        "Judas (video)",
+        "Super Bowl XLVII halftime show",
+        "Look What You Made Me Do (video)",
+        "Yourself or Someone Like You",
+        "Crossroads soul-deal",
+        "Persona death and rebirth",
+        "Ritual-shaped stage performance",
+        "Backmasking claims"
+      ],
+      "bridge_count": 4,
+      "candidates_targeted": 826
+    },
+    {
+      "id": "sigil",
+      "name": "Pop / Culture",
+      "subtitle": "Sigil · Pop Culture & Esoteric",
+      "color": "#b28dff",
+      "blurb": "Recurring symbols, esoteric traditions, and narrative motifs across television, film, and pop culture.",
+      "stats": [
+        {
+          "label": "Entities",
+          "value": 54
+        },
+        {
+          "label": "Works",
+          "value": 4
+        },
+        {
+          "label": "Symbols",
+          "value": 24
+        },
+        {
+          "label": "Traditions",
+          "value": 10
+        },
+        {
+          "label": "Claims",
+          "value": 43
+        }
+      ],
+      "claims_by_grade": {
+        "ASSERTED": 2,
+        "DOCUMENTED": 32,
+        "PATTERN": 2,
+        "REPORTED": 1,
+        "SCHOLARLY": 6
+      },
+      "sample_entities": [
+        "Dark",
+        "Stranger Things",
+        "Black Mirror",
+        "The first AI was summoned (Dartmouth 1956)",
+        "The time loop",
+        "The double",
+        "The world behind the world",
+        "The deal at the crossroads",
+        "The simulated soul",
+        "Ouroboros",
+        "Triquetra",
+        "The Doppelganger",
+        "The Mirror"
+      ],
+      "bridge_count": 10,
+      "candidates_targeted": 253
+    },
+    {
+      "id": "confessionals",
+      "name": "Confessionals",
+      "subtitle": "First-person testimony archive",
+      "color": "#4cc9f0",
+      "blurb": "Episode archive of first-person testimony. In the Observatory view its episodes are routed into topical corpora; here it is shown as its own source landmass.",
+      "stats": [
+        {
+          "label": "Episodes",
+          "value": 1204
+        }
+      ],
+      "episodes_by_account": {
+        "first-person": 334,
+        "host-narrated": 43,
+        "interview": 681,
+        "panel": 116,
+        "unknown": 30
+      },
+      "bridge_count": 10,
+      "candidates_targeted": 161
+    }
+  ],
+  "bridges": [
+    {
+      "id": "music:edge/1",
+      "from_corpus": "music",
+      "to_corpus": "sigil",
+      "from_ref": "music:motif/ritual-performance",
+      "to_ref": "sigil:motif/technology-as-summoning",
+      "from_label": "Ritual performance",
+      "to_label": "Technology as summoning",
+      "kind": "PATTERN",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Staged-symbolism readings in both corpora; commentary method is shared.",
+      "source": "music.db · edges row 1",
+      "touches_silas": false,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "music:edge/2",
+      "from_corpus": "music",
+      "to_corpus": "silas",
+      "from_ref": "music:motif/crossroads-deal",
+      "to_ref": "silas:figure/solomon",
+      "from_label": "Crossroads deal",
+      "to_label": "Solomon",
+      "kind": "PATTERN",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Bargain-for-power figure recurs from blues legend to the Silas corpus' bargain texts.",
+      "source": "music.db · edges row 2",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "sigil:edge/1",
+      "from_corpus": "sigil",
+      "to_corpus": "silas",
+      "from_ref": "sigil:work/dark",
+      "to_ref": "silas:motif/serpent-knowledge",
+      "from_label": "Dark",
+      "to_label": "Serpent knowledge",
+      "kind": "symbolic-resonance",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Dark is built on Gnostic structure (a false world ordered by a hidden power, knowledge as escape) and the serpent/knowledge motif; Silas holds the primary texts and their graded treatment. Proposed for the graph to hunt, not as a claim of influence.",
+      "source": "pop.db · edges row 1",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "sigil:edge/3",
+      "from_corpus": "sigil",
+      "to_corpus": "silas",
+      "from_ref": "sigil:work/black-mirror",
+      "to_ref": "silas:doctrine/soul-and-consciousness",
+      "from_label": "Black mirror",
+      "to_label": "Soul and consciousness",
+      "kind": "question-raised",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Black Mirror's cookie episodes dramatize a copied consciousness that experiences itself as the person — a fiction that poses, in narrative form, the soul/continuity question Silas treats from text. A bridge-case candidate: whether it \"proves spiritual\" is a review judgment, not the desk's.",
+      "source": "pop.db · edges row 3",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "sigil:edge/6",
+      "from_corpus": "sigil",
+      "to_corpus": "silas",
+      "from_ref": "sigil:motif/technology-as-summoning",
+      "to_ref": "silas:figure/solomon",
+      "from_label": "Technology as summoning",
+      "to_label": "Solomon",
+      "kind": "two-solomons",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "The grimoire tradition's Solomon — binder of spirits, author of seals — and Scripture's Solomon are the same name carrying two different figures. The desks keep them as separate rows; this edge proposes the junction be visible in the graph, never merged.",
+      "source": "pop.db · edges row 6",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "halflife:edge/2",
+      "from_corpus": "history",
+      "to_corpus": "sigil",
+      "from_ref": "halflife:phenomenon/time-collapse",
+      "to_ref": "sigil:motif/acceleration-in-culture",
+      "from_label": "Time collapse",
+      "to_label": "Acceleration in culture",
+      "kind": "cultural-narration",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Sigil catalogs how culture narrates speed — instant-rating societies, time-loop fiction, the compression of reputation and memory into real time. The phenomenon and its narration, proposed as one edge.",
+      "source": "time.db · edges row 2",
+      "touches_silas": false,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "halflife:edge/4",
+      "from_corpus": "history",
+      "to_corpus": "confessionals",
+      "from_ref": "halflife:phenomenon/missing-time",
+      "to_ref": "confessionals:phenomenon/disappearance",
+      "from_label": "Missing time",
+      "to_label": "Disappearance",
+      "kind": "shared-anomaly",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "The Confessionals corpus carries lost-time and abduction accounts across dozens of episodes (disappearance 19 eps; abduction narratives throughout the uap/alien-entity classes). Testimony-side counterpart to the Disclosure edge; kinds never merged.",
+      "source": "time.db · edges row 4",
+      "touches_silas": false,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "halflife:edge/5",
+      "from_corpus": "history",
+      "to_corpus": "external",
+      "from_ref": "halflife:premise/time-as-variable",
+      "to_ref": "heavenswatch:claim/spacetime-not-fundamental",
+      "from_label": "Time as variable",
+      "to_label": "Spacetime not fundamental",
+      "kind": "deeper-layer",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "The Half-Life Desk measures time collapsing operationally (task durations under AI). The Hoffman/amplituhedron material claims time was never fundamental in the physics. Two different claims at two different levels - stored as an edge so the graph can hold them adjacent without merging them.",
+      "source": "time.db · edges row 5",
+      "touches_silas": false,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "confessionals:edge/1",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": "confessionals:phenomenon/demon-spiritual-warfare (295 eps)",
+      "to_ref": "silas:topic/the-demonic-and-deliverance",
+      "from_label": "Demon spiritual warfare",
+      "to_label": "The demonic and deliverance",
+      "kind": "testimony-to-text",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "The corpus's largest class: 295 episodes of first-person spiritual-warfare and deliverance testimony. Silas holds the graded textual treatment. Edge proposed as testimony-to-text; whether any account \"proves spiritual\" is a bridge case for review, never the desk.",
+      "source": "conf.db · edges row 1",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "confessionals:edge/3",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": "confessionals:phenomenon/giants-nephilim (55 eps)",
+      "to_ref": "silas:text/genesis-6",
+      "from_label": "Giants nephilim",
+      "to_label": "Genesis 6",
+      "kind": "witness-citation",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "55 episodes on giants/Nephilim; the show's witnesses and recurring guests (e.g., the Genesis 6 material) cite the biblical text directly. The strongest natural bridge in this corpus: the testimony itself names its source text, which Silas holds.",
+      "source": "conf.db · edges row 3",
+      "touches_silas": true,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "confessionals:edge/4",
+      "from_corpus": "confessionals",
+      "to_corpus": "sigil",
+      "from_ref": "confessionals:phenomenon/sasquatch (141 eps)",
+      "to_ref": "sigil:motif/the-wild-man",
+      "from_label": "Sasquatch",
+      "to_label": "The wild man",
+      "kind": "folklore-lineage",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "unaccepted",
+      "tier_reason": "Proposed store edge (status 'unaccepted', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "141 sasquatch episodes — modern testimony drawing on the wild-man figure the culture corpus catalogs across traditions. Proposed so the graph can trace how witnesses name what they saw with the figures their culture keeps.",
+      "source": "conf.db · edges row 4",
+      "touches_silas": false,
+      "origin": "corpus store edge (read-only)"
+    },
+    {
+      "id": "web:collision/ouroboros",
+      "from_corpus": "music",
+      "to_corpus": "sigil",
+      "from_ref": "music:symbol/ouroboros",
+      "to_ref": "sigil:symbol/ouroboros",
+      "from_label": "Ouroboros",
+      "to_label": "Ouroboros",
+      "kind": "cross_corpus_name_collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": "PATTERN",
+      "store_status": "OPEN",
+      "tier_reason": "Proposed store edge (status 'OPEN', store grade PATTERN) — an unaccepted proposal, not a finding, until Local House Nemo grades it.",
+      "why": "Exact normalized name match across corpora (music,sigil). Diagnostic collision and candidate lead — never a finding; text similarity mints no weight (QC REQ-10).",
+      "source": "corpus_web.db · cross-corpus name collision (public export)",
+      "touches_silas": false,
+      "origin": "cross-corpus name collision",
+      "also_found_by": "Bee discovery engine (shared-name collision)"
+    },
+    {
+      "id": "web:collision/thelema",
+      "from_corpus": "music",
+      "to_corpus": "sigil",
+      "from_ref": "music:tradition/thelema",
+      "to_ref": "sigil:tradition/thelema",
+      "from_label": "Thelema",
+      "to_label": "Thelema",
+      "kind": "cross_corpus_name_collision",
+      "tier": "ATTESTED",
+      "tier_label": "ATTESTED",
+      "store_grade": "PATTERN",
+      "store_status": "ATTESTED — independence unknown",
+      "tier_reason": "Collision status recorded as ATTESTED (independence unknown).",
+      "why": "Exact normalized name match across corpora (music,sigil). Diagnostic collision and candidate lead — never a finding; text similarity mints no weight (QC REQ-10).",
+      "source": "corpus_web.db · cross-corpus name collision (public export)",
+      "touches_silas": false,
+      "origin": "cross-corpus name collision",
+      "also_found_by": "Bee discovery engine (shared-name collision)"
+    },
+    {
+      "id": "bridge-the-serpent",
+      "from_corpus": "sigil",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "The serpent",
+      "to_label": "The serpent",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"The serpent\" appears in both corpora (4 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "sigil",
+          "source": "pop.db · symbols · 12",
+          "matched_term": "The Serpent"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · person:The-serpent",
+          "matched_term": "The serpent"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:the-serpent",
+          "matched_term": "the serpent"
+        }
+      ],
+      "collision_score": 92.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-philadelphia",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Philadelphia",
+      "to_label": "Philadelphia",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Philadelphia\" appears in both corpora (2 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 357",
+          "matched_term": "Philadelphia"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:Philadelphia",
+          "matched_term": "Philadelphia"
+        }
+      ],
+      "collision_score": 89.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-elon-musk",
+      "from_corpus": "sigil",
+      "to_corpus": "history",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Elon musk",
+      "to_label": "Elon musk",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Elon musk\" appears in both corpora (2 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "sigil",
+          "source": "pop.db · claims · 39",
+          "matched_term": "elon-musk"
+        },
+        {
+          "corpus": "history",
+          "source": "time.db · predictions · 9",
+          "matched_term": "Elon Musk, xAI"
+        }
+      ],
+      "collision_score": 88.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": false,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-ararat",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Ararat",
+      "to_label": "Ararat",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Ararat\" appears in both corpora (2 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 396",
+          "matched_term": "Ararat"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:Ararat",
+          "matched_term": "Ararat"
+        }
+      ],
+      "collision_score": 84.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-egypt",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Egypt",
+      "to_label": "Egypt",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Egypt\" appears in both corpora (5 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 328",
+          "matched_term": "Egypt"
+        },
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 378",
+          "matched_term": "Egypt"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:Egypt",
+          "matched_term": "Egypt"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · person:Egypt",
+          "matched_term": "Egypt"
+        }
+      ],
+      "collision_score": 84.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-greece",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Greece",
+      "to_label": "Greece",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Greece\" appears in both corpora (3 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 453",
+          "matched_term": "Greece"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · person:Greece",
+          "matched_term": "Greece"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:Greece",
+          "matched_term": "Greece"
+        }
+      ],
+      "collision_score": 84.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-india",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "India",
+      "to_label": "India",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"India\" appears in both corpora (3 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 166",
+          "matched_term": "India"
+        },
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 286",
+          "matched_term": "India"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:India",
+          "matched_term": "India"
+        }
+      ],
+      "collision_score": 84.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    },
+    {
+      "id": "bridge-israel",
+      "from_corpus": "confessionals",
+      "to_corpus": "silas",
+      "from_ref": null,
+      "to_ref": null,
+      "from_label": "Israel",
+      "to_label": "Israel",
+      "kind": "shared-name collision",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "store_grade": null,
+      "store_status": "CANDIDATE — UNGRADED",
+      "tier_reason": "Found by Bee's discovery engine as a shared-name collision; CANDIDATE — UNGRADED until Local House Nemo grades it.",
+      "why": "\"Israel\" appears in both corpora (3 matched rows). A shared name is a lead to investigate, not proof of a connection.",
+      "evidence": [
+        {
+          "corpus": "confessionals",
+          "source": "conf.db · episode_places · 4",
+          "matched_term": "Israel"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · place:Israel",
+          "matched_term": "Israel"
+        },
+        {
+          "corpus": "silas",
+          "source": "silas.db · nodes · person:Israel",
+          "matched_term": "Israel"
+        }
+      ],
+      "collision_score": 84.0,
+      "source": "Bee discovery engine · latest.json · collisions.bridges",
+      "touches_silas": true,
+      "origin": "discovery engine shared-name collision"
+    }
+  ],
+  "bridge_tier_counts": {
+    "DOCUMENTED": 0,
+    "ATTESTED": 1,
+    "ASSERTED": 0,
+    "CANDIDATE": 20
+  },
+  "silas": {
+    "sovereign": true,
+    "proof_standard": "UNCHANGED — Web edge touching Silas is a finding about a relationship, NEVER an in-corpus promotion",
+    "counts": {
+      "texts": 31361,
+      "nodes": 34742,
+      "edges": 145266,
+      "edges_verified": 5760,
+      "edges_open": 139506,
+      "parse_occurrences": 390515,
+      "parse_oshb_hebrew": 280886,
+      "parse_morphgnt_greek": 109629,
+      "research_docs": 20623,
+      "themes_verified": 78,
+      "themes_public_listed": 63,
+      "themes_withheld_personal_or_internal": 15,
+      "theme_links": 1645
+    },
+    "public_themes": [
+      {
+        "id": "bhsa-consult-001-genesis-cruxes",
+        "name": "BHSA Consult 001 — Two Genesis Cruxes (Gen 1:1; Gen 15:6)",
+        "status": "verified"
+      },
+      {
+        "id": "bracket-items-manuscript-dive",
+        "name": "Bracket-Items Manuscript Dive",
+        "status": "verified"
+      },
+      {
+        "id": "builder-becomes-building-prior-art",
+        "name": "Builder Becomes Building — Prior-Art Record",
+        "status": "verified"
+      },
+      {
+        "id": "builder-piece-reverification-2026-10-29",
+        "name": "Builder Piece — Re-Verification Memo (Stage 1 of the Gate 2 build)",
+        "status": "verified"
+      },
+      {
+        "id": "called-out-peter-mt14",
+        "name": "Called out amongst the called — Peter and the boat (Mt 14:22–33)",
+        "status": "verified"
+      },
+      {
+        "id": "confessionals-831-spiritual-warfare",
+        "name": "Confessionals 831 — \"Spiritual Warfare Backfires Without Authority\"",
+        "status": "verified"
+      },
+      {
+        "id": "consonance-watch",
+        "name": "Consonance Watch — the ancient-writer program",
+        "status": "verified"
+      },
+      {
+        "id": "foundation-test-01-eternal-security",
+        "name": "FOUNDATION TEST 01 — ETERNAL SECURITY",
+        "status": "verified"
+      },
+      {
+        "id": "foundation-test-03-inheritance-reward",
+        "name": "FOUNDATION TEST 03 — INHERITANCE, REWARD, REIGNING",
+        "status": "verified"
+      },
+      {
+        "id": "builder-becomes-building-piece",
+        "name": "Filled to Build",
+        "status": "verified"
+      },
+      {
+        "id": "filled-to-build-breadcrumb",
+        "name": "Filled to Build — The Breadcrumb: Who, Whether AI, and the Catch-Up Map",
+        "status": "verified"
+      },
+      {
+        "id": "editor-pass-galatians-2026-10-29",
+        "name": "First Editor Pass — Galatians 1–6, whole book",
+        "status": "verified"
+      },
+      {
+        "id": "foundation-test-02-salvation-of-the-soul",
+        "name": "Foundation Test 02 — Salvation of the Soul (Pillar 2)",
+        "status": "verified"
+      },
+      {
+        "id": "foundation-test-04-warnings",
+        "name": "Foundation Test 04 — The Warnings Are Real (+ the Warning Corpus)",
+        "status": "verified"
+      },
+      {
+        "id": "foundation-test-report-2026-10-28",
+        "name": "Foundation Test Program — Report",
+        "status": "verified"
+      },
+      {
+        "id": "fragment-threading-architecture",
+        "name": "Fragment Databasing, Threading, and Discovery Connections — API Architecture",
+        "status": "verified"
+      },
+      {
+        "id": "garments-of-light-tradition",
+        "name": "Garments of Light — the Genesis 3:21 Tradition Dossier",
+        "status": "verified"
+      },
+      {
+        "id": "builder-arc-prosecution",
+        "name": "Gate 3 — Prosecution of the Builder Arc",
+        "status": "verified"
+      },
+      {
+        "id": "genesis-1-1-independent-study",
+        "name": "Genesis 1:1a–1:1b — Independent Study",
+        "status": "verified"
+      },
+      {
+        "id": "lemma-pack-sarx-2026-11-01",
+        "name": "Lemma evidence pack — σάρξ (sarx, “flesh”)",
+        "status": "verified"
+      },
+      {
+        "id": "lemma-pack-john21-love-verbs-2026-11-01",
+        "name": "Lemma evidence pack — ἀγαπάω / φιλέω in John 21 (T-018)",
+        "status": "verified"
+      },
+      {
+        "id": "lilith",
+        "name": "Lilith — what the record actually holds",
+        "status": "verified"
+      },
+      {
+        "id": "lost-references-research-lanes",
+        "name": "Lost References — Which Ones Can Legitimately Be Researched?",
+        "status": "verified"
+      },
+      {
+        "id": "word-study-shortlist-2026-11-01",
+        "name": "Next Silas word study — plain-English shortlist (Nov 1, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "post-resurrection-nonbiblical-accounts",
+        "name": "Non-Biblical Accounts of Jesus After the Resurrection — a Census",
+        "status": "verified"
+      },
+      {
+        "id": "other-writings-quoted",
+        "name": "Other Writings Quoted in the Bible",
+        "status": "verified"
+      },
+      {
+        "id": "prosecution-hebrew-bench-2026-10-29",
+        "name": "PROSECUTION — Silas Hebrew Bench layer (ETCBC BHSA + LXX Rahlfs)",
+        "status": "verified"
+      },
+      {
+        "id": "papias-to-chitwood-map",
+        "name": "Papias → Chitwood — the doctrinal map",
+        "status": "verified"
+      },
+      {
+        "id": "popular-tensions-survey",
+        "name": "Popular Tensions Survey — the battlefield map",
+        "status": "verified"
+      },
+      {
+        "id": "rabbit-trails-register",
+        "name": "Rabbit Trails Register",
+        "status": "verified"
+      },
+      {
+        "id": "resurrection-sweep-2026-10-28",
+        "name": "Resurrection Sweep #1 — 2026-10-28",
+        "status": "verified"
+      },
+      {
+        "id": "resurrection-sweep-2026-10-28-lexical",
+        "name": "Resurrection Sweep #2 — the LEXICAL layer (2026-10-28)",
+        "status": "verified"
+      },
+      {
+        "id": "resurrection-sweep-galatians-4",
+        "name": "Resurrection sweep #3 — against the GALATIANS 4 layer (Oct 28, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "resurrection-sweep-galatians-5",
+        "name": "Resurrection sweep #4 — against the GALATIANS 5 layer (Oct 29, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "resurrection-sweep-galatians-6",
+        "name": "Resurrection sweep #5 — against the GALATIANS 6 layer (Oct 29, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "rulebook-audit-2026-10-28",
+        "name": "Rulebook Audit — 2026-10-28",
+        "status": "verified"
+      },
+      {
+        "id": "seeding-pass-1-genesis-2026-11-05",
+        "name": "SEEDING PASS 1 — Genesis (Nov 5, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "price-of-trust-series",
+        "name": "SERIES — \"What Is the Price of Trust?\"",
+        "status": "verified"
+      },
+      {
+        "id": "seed-dossier-genesis-15-6",
+        "name": "Seed Dossier #1 — Genesis 15:6",
+        "status": "verified"
+      },
+      {
+        "id": "seed-pattern-registry",
+        "name": "Seed–pattern registry v1 — the cathedral metric",
+        "status": "verified"
+      },
+      {
+        "id": "sermon-on-the-mount",
+        "name": "Sermon on the Mount — topic file (Matthew 5–7)",
+        "status": "verified"
+      },
+      {
+        "id": "silas-nugget-galatians-4-17-the-flip",
+        "name": "Silas Nugget — Galatians 4:17, \"The Flip\"",
+        "status": "verified"
+      },
+      {
+        "id": "spiritual-hierarchy",
+        "name": "Spiritual Hierarchy — What the Text Actually Documents",
+        "status": "verified"
+      },
+      {
+        "id": "tensions-evidence-packs-2026-11-01",
+        "name": "Tensions evidence packs — T-015 to T-018",
+        "status": "verified"
+      },
+      {
+        "id": "adam-succession-map",
+        "name": "The Adam Succession Map",
+        "status": "verified"
+      },
+      {
+        "id": "bible-timeline",
+        "name": "The Bible Timeline — the desk's map",
+        "status": "verified"
+      },
+      {
+        "id": "book-of-enoch",
+        "name": "The Book of Enoch — Contradiction or Just Not Canon?",
+        "status": "verified"
+      },
+      {
+        "id": "community-discourse",
+        "name": "The Community Discourse — Matthew 18 (filed Pass 411)",
+        "status": "verified"
+      },
+      {
+        "id": "connective-tissue-map",
+        "name": "The Connective Tissue — the whole web on one page",
+        "status": "verified"
+      },
+      {
+        "id": "fellowship-of-the-unashamed",
+        "name": "The Fellowship of the Unashamed",
+        "status": "verified"
+      },
+      {
+        "id": "hebrew-bench",
+        "name": "The Hebrew Bench v1 — the OT side of the desk (built Oct 28, 2026)",
+        "status": "verified"
+      },
+      {
+        "id": "inference-ledger",
+        "name": "The Inference Ledger — protocol and seeded inventory",
+        "status": "verified"
+      },
+      {
+        "id": "kingdom-stream-lineage",
+        "name": "The Kingdom Stream — lineage and connections",
+        "status": "verified"
+      },
+      {
+        "id": "laodicean-letter-ephesians",
+        "name": "The Letter from Laodicea — Is It Ephesians?",
+        "status": "verified"
+      },
+      {
+        "id": "olivet-discourse",
+        "name": "The Olivet Discourse — Matthew 24–25 (filed Pass 418)",
+        "status": "verified"
+      },
+      {
+        "id": "place-layer",
+        "name": "The Place Layer — Where a Thing Was Said Is Decision Data",
+        "status": "verified"
+      },
+      {
+        "id": "purification-protocol",
+        "name": "The Purification Protocol — pattern work under fire",
+        "status": "verified"
+      },
+      {
+        "id": "spirit-across-the-languages",
+        "name": "The Spirit Across the Languages — רוּחַ / πνεῦμα / ܪܘܚܐ / spiritus",
+        "status": "verified"
+      },
+      {
+        "id": "time-element",
+        "name": "The Time Element — God's standpoint, the text's clocks",
+        "status": "verified"
+      },
+      {
+        "id": "pistis-christou-census",
+        "name": "The πίστις Χριστοῦ Census — the named instrument for Tension T-001",
+        "status": "verified"
+      },
+      {
+        "id": "outer-darkness",
+        "name": "Topic: Outer darkness — the book's warning vocabulary",
+        "status": "verified"
+      },
+      {
+        "id": "why-galilee-the-commission",
+        "name": "Why Galilee? — the location of the Great Commission (Mt 28:16–20)",
+        "status": "verified"
+      },
+      {
+        "id": "synteleia-web",
+        "name": "συντέλεια τοῦ αἰῶνος — the web (Oct 29, 2026)",
+        "status": "verified"
+      }
+    ],
+    "candidate_leads": [
+      {
+        "id": "bcnd-69b9c218a093ca5c",
+        "title": "Wikipedia article 'Kabbalah' links to 'Solomon'; context: This included integration with the Neoplatonism of Solomon ibn Gabirol and the use of Aristotelian concepts such as Form and Matter.",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "ingested_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "bcnd-77129856ef906aca",
+        "title": "Hop-2 (via existing node 'Theosophy'): Wikipedia 'Theosophy' links/names 'Solomon': Among those whom the early Theosophists believed as Masters were Biblical figures such as Abraham, Moses, Solomon, and, in the Christian Bible, Jesus, as well as Asian religious figures such as Gautama Buddha, Confucius,",
+        "url": "https://en.wikipedia.org/wiki/Theosophy",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "ingested_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "bcnd-e35672402b59aaff",
+        "title": "Hop-2 (via existing node 'Kabbalah'): Wikipedia 'Kabbalah' links/names 'Solomon': This included integration with the Neoplatonism of Solomon ibn Gabirol and the use of Aristotelian concepts such as Form and Matter.",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "ingested_at": "2026-12-20T05:04:17Z"
+      }
+    ]
+  },
+  "counters": {
+    "web_candidates_total": 2688,
+    "web_candidates_ungraded": 2688,
+    "web_candidates_by_channel": {
+      "legacy_frontier_28": 28,
+      "node_breadcrumber": 2475,
+      "wikipedia_corpus_seed": 185
+    },
+    "web_candidates_by_target_corpus": {
+      "unassigned": 909,
+      "music": 826,
+      "sigil": 253,
+      "science": 121,
+      "confessionals": 161,
+      "silas": 3,
+      "half-life": 130,
+      "religion": 153,
+      "occult": 132
+    },
+    "web_candidates_latest_ingest_utc": "2026-12-21T14:43:08Z",
+    "web_scout_facts_total": 1,
+    "web_scout_facts_graded": 0,
+    "cross_corpus_bridges": 21,
+    "bridges_touching_silas": 13,
+    "silas_candidate_leads": 3,
+    "landmasses": 6,
+    "web_experiments_total": 3,
+    "web_experiments_smoke_tests": 3,
+    "corpus_web_findings": 0
+  },
+  "scout_facts": [
+    {
+      "id": "scnd-43da151164bc",
+      "title": "Claim: The NASA Exoplanet Archive provides a dedicated section for downloading and viewing atmospheric spectra data for confirmed exoplanets.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "grok-qc-bot-acceptance-probe (draft; House QC grades)",
+      "graded_at": "2026-12-20T03:25:41.507Z",
+      "status": "candidate",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/"
+    }
+  ],
+  "recent_candidates": [
+    {
+      "id": "bcnd-0a7ac1936f4767fc",
+      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Freemasonry'; context: The Hermetic Order of the Golden Dawn (Latin: Ordo Hermeticus Aurorae Aureae), more commonly the Golden Dawn (Aur",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-11855a5a4aa6784b",
+      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Kabbalah'",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-28f756e5b0eafa39",
+      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Thelema': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in 1899), on Rosicrucian cur",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-2aa850a0a1289593",
+      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Thelema'; context: The guiding philosophy of O.T.O. from this point on became Crowley's self-created occult system, Thelema.",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-30cf1b344922969c",
+      "title": "Hop-2 bridge 'Choronzon' links to 'Thelema' on Wikipedia: In the 20th century he became an important element within the mystical system of Thelema, founded by Aleister Crowley, where he is the \"dwelle",
+      "url": "https://en.wikipedia.org/wiki/Choronzon",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-4b4bcf7febde24c6",
+      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Thelema': Thelema () is a Western esoteric and occult social and spiritual philosophy, and a new religious movement.",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-5d5c4c1ed781005c",
+      "title": "'Hermetic Order of the Golden Dawn' is linked in the Wikipedia article 'Freemasonry'",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-5e9acc176e3d4dbc",
+      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Kabbalah'",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-5f0bebdc96115db4",
+      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Thelema': Ordo Templi Orientis Grand Lodge has opined that: Saint Rabelais never intended his satirical, fictional device to serve as a practi",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-6c964323a6e63786",
+      "title": "Wikidata Q745955 states 'Thelema' has part 'Choronzon' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q745955",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-6f1fd491ffbf9dd7",
+      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Thelema'; context: Many present-day concepts of ritual and magic that are at the centre of contemporary traditions, such as Wicca and Th",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-750e942641e30a2e",
+      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Thelema'; context: The guiding philosophy of O.T.O. from this point on became Crowley's self-created occult system, Thelema.",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-80f3025fffca2ef7",
+      "title": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Hermetic Order of the Golden Dawn': Hermetic magic underwent a 19th-century revival in Western Europe, where it was practi",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-8bd50789f021bd9a",
+      "title": "'Thelema' is named in the Wikipedia article 'Marilyn Manson': He quotes Crowley throughout his autobiography, including Thelema's principal dictum: \"Do what thou wilt shall be the whole of the Law.\" C",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-8dbab02ff7f7863d",
+      "title": "Hop-2 (via existing node 'Freemasonry'): Wikipedia 'Freemasonry' links/names 'Hermetic Order of the Golden Dawn'",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-98599130ac30183d",
+      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Thelema': Ordo Templi Orientis Grand Lodge has opined that: Saint Rabelais never intended his satirical, fictional device to serve as a practi",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-aea1ce2178f3484c",
+      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Alchemy'; context: The Second or Inner Order, the Rosae Rubeae et Aureae Crucis, taught magic, including scrying, astral travel, and alc",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-b00e694e8ea8413c",
+      "title": "Hop-2 (via existing node 'Thelema'): Wikipedia 'Thelema' links/names 'Hermetic Order of the Golden Dawn': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in ",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-b057d0a5b82bdde1",
+      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part",
+      "url": "https://en.wikipedia.org/wiki/Theosophy",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-b7138be9a1399ede",
+      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Gnosticism': Gnostic Thelemite organizations, such as Ecclesia Gnostica Catholica and Ordo Templi Orientis, trace themselves to Crowley's thou",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-b9e787d77c5d897d",
+      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Freemasonry'",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-bc4d6298a05759bf",
+      "title": "Wikipedia article 'Thelema' links to 'Thelema (EP)'",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-c75d1aaf0b542c56",
+      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Hermetic Order of the Golden Dawn': The Hermetic Order of the Golden Dawn (Latin: Ordo Hermeticus Aurorae Aureae), more commonly the Golde",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-caf880fb1ab72101",
+      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Freemasonry'; context: In its first incarnation, O.T.O. was intended to be modelled after and associated with European Freemasonry; as such, in its e",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-d00d79308d1f8585",
+      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Hermetic Order of the Golden Dawn'",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-d02e729232c6aba7",
+      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Thelema': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in 1899), on Rosicrucian cur",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-d170c977089be92e",
+      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Alchemy'",
+      "url": "https://en.wikipedia.org/wiki/Alchemy",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-d84e1a48c5e395e4",
+      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Ordo Templi Orientis': 'Order of the Temple of the East' or 'Order of Oriental Templars') is an occult secret society and hermetic magical",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-db046d25067af562",
+      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Hermeticism'",
+      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    },
+    {
+      "id": "bcnd-e14e00ab394112ee",
+      "title": "'Hermetic Order of the Golden Dawn' is linked in the Wikipedia article 'Alchemy'",
+      "url": "https://en.wikipedia.org/wiki/Alchemy",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T14:43:08Z"
+    }
+  ],
+  "discovery_engine": {
+    "present": true,
+    "where": "present",
+    "generated_at": "2026-12-21T20:47:51Z",
+    "engine": "discovery-engine-v1",
+    "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
+    "silas_open_thematic_leads": 6,
+    "silas_rare_lemma_leads": 12,
+    "silas_cooccurrence_leads": 8,
+    "prescreened_candidates": 12,
+    "engine_bridges_found": 10,
+    "engine_bridges_added": 8,
+    "engine_bridges_already_listed": 2
+  },
+  "withheld": {
+    "disclosure_edges": 6,
+    "private_edges": 1,
+    "within_corpus_edges": 1,
+    "test_control_rows": 254
+  },
+  "honesty_notes": [
+    "Every number is a read-only count from the corpus stores at the snapshot time.",
+    "Cross-corpus store edges are unaccepted proposals, never findings; they show as CANDIDATE — UNGRADED until graded.",
+    "Silas keeps its own manuscript proof standard; bridges touching Silas never promote anything inside Silas.",
+    "Test-control rows, private rows, and Disclosure content are excluded.",
+    "3 of 3 recorded web experiments are pipeline smoke tests and are not shown as discoveries."
+  ]
+}
