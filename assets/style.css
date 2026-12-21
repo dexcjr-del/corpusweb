@@ -928,3 +928,28 @@ button, .mode-pill, .top-btn, .depth-tab, .mini-btn, .btn-gold, .btn-ghost, .sf-
     flex-wrap: wrap;
   }
 }
+
+/* Critical: ensure HTML hidden attribute always wins over flex/grid display rules */
+[hidden] { display: none !important; }
+
+/* Compact mobile banners so Observatory canvas is immediately visible on 420px screens */
+@media (max-width: 760px) {
+  .banners-strip {
+    padding: 5px 10px;
+    gap: 5px;
+  }
+  .banner-pill {
+    border-radius: 10px;
+    padding: 5px 9px;
+    font-size: 11px;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .since-strip {
+    padding: 6px 10px;
+    gap: 6px;
+  }
+  .stage {
+    min-height: 520px;
+  }
+}
