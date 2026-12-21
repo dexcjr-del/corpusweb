@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Corpus Web — The Living Claim-Sky Observatory. Twelve topical corpora, continuous zoom into dense collision clusters, graded provenance, and reader-steered local swarm research.">
+<meta name="description" content="Corpus Web — The Living Claim-Sky Observatory. Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, graded provenance, and reader-steered local swarm research.">
 <title>Corpus Web — The Claim-Sky Observatory</title>
 <link rel="preload" href="assets/milky-way-sky.jpg" as="image">
 <link rel="stylesheet" href="assets/style.css">
@@ -34,32 +34,57 @@
     </button>
   </div>
 
-  <div class="search-wrap" role="search">
-    <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12.6 12.6 L17 17" stroke="currentColor" stroke-width="1.5"/></svg>
-    <input type="search" id="doctrine-search" placeholder="Search subjects, claims, or sources…" autocomplete="off" aria-label="Search subjects, claims, and sources" aria-controls="search-results">
-    <kbd class="search-kbd">/</kbd>
-    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  <!-- Fix 8: Search at the visual crown of the page -->
+  <div class="search-crown">
+    <div class="search-wrap" role="search">
+      <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 L17 17" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input type="search" id="doctrine-search" placeholder="Try: crossroads soul-deal — search subjects, claims &amp; sources…" autocomplete="off" aria-label="Search subjects, claims, and sources" aria-controls="search-results">
+      <kbd class="search-kbd">/</kbd>
+      <div class="search-results" id="search-results" role="listbox" hidden></div>
+    </div>
+    <div class="search-examples" id="search-examples" aria-label="Example searches">
+      <span class="se-label">Try:</span>
+      <button type="button" class="se-pill" data-q="crossroads soul-deal">crossroads soul-deal</button>
+      <button type="button" class="se-pill" data-q="Taylor Swift">Taylor Swift</button>
+      <button type="button" class="se-pill" data-q="abductions">abductions</button>
+    </div>
   </div>
 
   <div class="topbar-actions">
-    <button type="button" class="top-btn" id="btn-ops" hidden aria-haspopup="dialog" title="Local Drift Audit (D8)">
-      Ops Audit
+    <button type="button" class="top-btn top-btn-discoveries" id="btn-discoveries-toggle" aria-pressed="false" aria-controls="discoveries-panel" title="Permanent Discoveries rail (graded cross-corpus collisions)">
+      ✦ Discoveries <span class="count-chip" id="discoveries-badge">0</span>
     </button>
     <button type="button" class="top-btn active" id="btn-stream-toggle" aria-pressed="true" aria-controls="activity-stream">
       Stream <span class="count-chip" id="stream-badge">0</span>
     </button>
+    <button type="button" class="top-btn" id="btn-ops" hidden aria-haspopup="dialog" title="Bee Drift Collector (feeds Prowler daily drift audit)">
+      Drift Collector
+    </button>
   </div>
 </header>
+
+<!-- Fix 6: Since You Were Last Here strip (client-local memory, zero accounts) -->
+<section class="since-strip" id="since-strip" aria-label="What is new since your last visit" hidden>
+  <div class="since-main">
+    <span class="since-kicker" id="since-kicker">SINCE YOUR LAST VISIT</span>
+    <span class="since-summary" id="since-summary"></span>
+    <div class="since-chips" id="since-chips"></div>
+  </div>
+  <button type="button" class="since-dismiss" id="btn-since-dismiss" aria-label="Hide what is new strip">Hide</button>
+</section>
 
 <div class="banners-strip" id="discovery-banners" aria-live="polite" hidden></div>
 
 <main class="workspace" id="observatory">
   <section class="stage" aria-label="Corpus Web interactive zoom graph">
-    <canvas id="doctrine-canvas" aria-label="Interactive Corpus Web: zoomed-out Observatory landmasses and zoomed-in dense circular collision clusters"></canvas>
+    <canvas id="doctrine-canvas" aria-label="Interactive Corpus Web: zoomed-out Observatory nebula landmasses and zoomed-in dense circular collision clusters"></canvas>
+
+    <!-- Hover Callout Tooltip (Fix 3 & Fix 4) -->
+    <div class="canvas-tooltip" id="canvas-tooltip" role="status" aria-live="polite" hidden></div>
 
     <!-- Depth & View Controls -->
     <div class="depth-bar" role="tablist" aria-label="Graph zoom depth">
-      <button type="button" class="depth-tab active" role="tab" id="tab-landmass" data-depth="landmass" aria-selected="true">Observatory (12 Corpora)</button>
+      <button type="button" class="depth-tab active" role="tab" id="tab-landmass" data-depth="landmass" aria-selected="true">Observatory (11 Corpora + Web)</button>
       <button type="button" class="depth-tab" role="tab" id="tab-cluster" data-depth="cluster" aria-selected="false">Collision Cluster</button>
     </div>
 
@@ -68,7 +93,7 @@
 
     <!-- Cluster Toolbar (shown when zoomed into a corpus cluster) -->
     <div class="cluster-bar" id="cluster-bar" hidden>
-      <button type="button" class="mini-btn" id="btn-back-landmass" title="Zoom back out to all 12 corpora">← All 12 Corpora</button>
+      <button type="button" class="mini-btn" id="btn-back-landmass" title="Zoom back out to the Observatory">← Observatory</button>
       <label class="corpus-select-wrap">
         <span class="sr-only">Active corpus</span>
         <select id="corpus-select" aria-label="Select corpus cluster"></select>
@@ -90,7 +115,7 @@
     <div class="hero-card" id="hero-card">
       <p class="hero-eyebrow">DOCTRINE V2 · ONE GRAPH, CONTINUOUS ZOOM</p>
       <h1 class="hero-title">Every star is a <em>subject</em> or <em>claim.</em></h1>
-      <p class="hero-sub">Click a corpus landmass or scroll to zoom into its dense circular collision cluster. Click any node to inspect evidence, nested children, and steer the swarm.</p>
+      <p class="hero-sub">Click a corpus nebula or collision arc, or scroll to zoom into its dense circular cluster. Every subject has a shareable address and graded provenance.</p>
       <div class="hero-grades">
         <span class="gchip g-documented">Gold · Documented</span>
         <span class="gchip g-attested">Blue · Attested</span>
@@ -99,6 +124,7 @@
       </div>
       <div class="hero-actions">
         <button type="button" class="btn-gold" id="btn-enter-cluster">Zoom into Music Cluster →</button>
+        <button type="button" class="btn-ghost" id="btn-open-discoveries">Browse Discoveries</button>
         <button type="button" class="btn-ghost" id="btn-dismiss-hero">Hide</button>
       </div>
     </div>
@@ -113,10 +139,10 @@
 
     <!-- Bottom Legend Pill -->
     <div class="stage-legend" id="stage-legend">
-      <span><i class="lg-dot lg-rich"></i>Mini-corpus</span>
-      <span><i class="lg-dot lg-stub"></i>Stub</span>
-      <span><i class="lg-dot lg-gap"></i>Known gap</span>
-      <span><i class="lg-dot lg-col"></i>Collision</span>
+      <span><i class="lg-dot lg-doc"></i>Documented</span>
+      <span><i class="lg-dot lg-att"></i>Attested</span>
+      <span><i class="lg-dot lg-cand"></i>Candidate</span>
+      <span><i class="lg-dot lg-col"></i>Graded collision</span>
     </div>
 
     <!-- Subject Card Pop-Up (Desktop card / Mobile Bottom Sheet) -->
@@ -134,11 +160,25 @@
       <div class="sc-actions">
         <button type="button" class="btn-gold sc-dig-btn" id="sc-dig-btn">Dig further</button>
         <button type="button" class="btn-ghost sc-focus-btn" id="sc-focus-btn">Focus neighborhood</button>
+        <button type="button" class="btn-ghost sc-copy-btn" id="sc-copy-btn" title="Copy shareable link to this subject">Copy link</button>
       </div>
       <div class="sc-dig-status" id="sc-dig-status" hidden></div>
       <div class="sc-body" id="sc-body"></div>
     </aside>
   </section>
+
+  <!-- Fix 7: Permanent Discoveries Rail (all graded cross-corpus collisions, newest first) -->
+  <aside class="stream-panel discoveries-panel" id="discoveries-panel" aria-label="Graded Cross-Corpus Discoveries" hidden>
+    <div class="stream-head">
+      <div>
+        <div class="stream-kicker">PERMANENT RECORD · GRADED COLLISIONS</div>
+        <h2 class="stream-title">Discoveries</h2>
+      </div>
+      <button type="button" class="sc-close stream-close" id="btn-discoveries-close" aria-label="Close discoveries">✕</button>
+    </div>
+    <div class="discoveries-intro">Every graded cross-corpus collision, newest first. Banners announce; this rail remembers.</div>
+    <div class="discoveries-list" id="discoveries-list" role="feed"></div>
+  </aside>
 
   <!-- Living Activity Stream Rail / Drawer -->
   <aside class="stream-panel" id="activity-stream" aria-label="Living Activity Stream">
@@ -168,27 +208,27 @@
       <p>One fractal shape at every scale: claims, subjects, sub-corpora, and corpora. Evidence lives in separate read-only corpus stores — never moved, never merged. Public input creates <em>research</em>, never instant fact; everything ungraded carries its <code>CANDIDATE — UNGRADED</code> badge visibly.</p>
     </div>
     <div class="footer-col">
-      <h3>12 Topical Corpora · Confessionals Retired</h3>
+      <h3>11 Topical Corpora + Cross-Corpus Web</h3>
       <p id="footer-stats">Loading corpus accounting…</p>
     </div>
     <div class="footer-col">
-      <h3>API &amp; Provenance</h3>
-      <p id="footer-api-note">Local-first read &amp; reader-intake API on Bee (<code>:8890/api/corpus-web/*</code>). Every claim is one click from its source; every edge carries its rationale and grade timestamp.</p>
+      <h3>API, Citations &amp; Audit of Record</h3>
+      <p id="footer-api-note">Live swarm API at <code>api.corpusweb.org</code> (backed by Bee <code>:8890/api/corpus-web/*</code>) with static snapshot fallback. Bee's Drift Collector feeds Prowler's daily drift audit (audit of record).</p>
     </div>
   </div>
 </footer>
 
-<!-- Local Ops / Drift Audit Modal (Tailscale / Local only) -->
+<!-- Fix 9: Local Drift Collector Modal (Tailscale / Local only — no verdict language) -->
 <div class="modal-overlay" id="ops-modal" hidden role="dialog" aria-modal="true" aria-labelledby="ops-title">
   <div class="modal-card">
     <div class="modal-head">
       <div>
-        <div class="stream-kicker">OPERATOR SURFACE · D8 DAILY DRIFT AUDIT</div>
-        <h2 id="ops-title">Drift Audit &amp; Swarm Ops</h2>
+        <div class="stream-kicker">OPERATOR INSTRUMENT · D8 DRIFT COLLECTOR</div>
+        <h2 id="ops-title">Drift Collector (Feeds Prowler's Daily Audit)</h2>
       </div>
-      <button type="button" class="sc-close" id="ops-close" aria-label="Close Ops Audit">✕</button>
+      <button type="button" class="sc-close" id="ops-close" aria-label="Close Drift Collector">✕</button>
     </div>
-    <div class="modal-body" id="ops-body">Loading audit…</div>
+    <div class="modal-body" id="ops-body">Loading collector telemetry…</div>
   </div>
 </div>
 

@@ -25,7 +25,21 @@
     opsAvailable: false,
     health: null,
     landmasses: [],
+    topicalLandmasses: [],
     collisions: [],
+    collisionPairs: [],
+    discoveries: [],
+    webConstellation: null,
+    webConstellationPt: null,
+    pairArcs: [],
+    parallaxStars: [],
+    hoveredDot: null,
+    hoveredPair: null,
+    hoveredConstellation: false,
+    activeRail: "stream",
+    prevVisitIso: null,
+    visitRecorded: false,
+    exampleTimer: null,
     depth: "landmass",     // "landmass" | "cluster"
     activeCorpus: "music",
     includeUngraded: false,
@@ -130,18 +144,23 @@
   }
 
   /* ---------------- API Layer (Live + Static Fallback) ---------------- */
-  async function fetchJson(url, opts) {
-    const r = await fetch(url, Object.assign({ cache: "no-cache" }, opts || {}));
-    const text = await r.text();
-    let data = null;
-    try { data = JSON.parse(text); } catch (_) { data = { raw: text }; }
-    if (!r.ok) {
-      const err = new Error((data && (data.error || data.message)) || ("HTTP " + r.status));
-      err.status = r.status;
-      err.data = data;
-      throw err;
+  async function fetchJson(url, opts, timeoutMs) {
+    const controller = timeoutMs ? new AbortController() : null;
+    const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
+    try {
+      const merged = Object.assign({}, opts || {}, controller ? { signal: controller.signal } : {});
+      const r = await fetch(url, merged);
+      if (!r.ok) {
+        let msg = "HTTP " + r.status;
+        try { const j = await r.json(); if (j.error) msg = j.error; } catch (_) {}
+        const err = new Error(msg);
+        err.status = r.status;
+        throw err;
+      }
+      return await r.json();
+    } finally {
+      if (timer) clearTimeout(timer);
     }
-    return data;
   }
 
   function detectInitialApiBase() {
@@ -157,20 +176,21 @@
     if (host === "localhost" || host === "127.0.0.1" || host === "100.119.81.116" || host.endsWith(".ts.net")) {
       return "http://100.119.81.116:8890/api/corpus-web";
     }
-    return null;
+    // Fix 1: Default public live API probe (falls back cleanly to static snapshot if tunnel rule is not yet active)
+    return "https://api.corpusweb.org/api/corpus-web";
   }
 
   async function initDataMode(explicitBase) {
     const candidate = explicitBase !== undefined ? explicitBase : detectInitialApiBase();
     if (candidate) {
       try {
-        const health = await fetchJson(candidate + "/health");
+        const health = await fetchJson(candidate + "/health", {}, 2600);
         STATE.apiBase = candidate;
         STATE.live = true;
         STATE.health = health;
         updateModeUI();
-        // Probe ops quietly (local/Tailscale only)
-        fetchJson(candidate + "/ops").then(() => {
+        // Probe Drift Collector ops endpoint quietly (local/Tailscale only)
+        fetchJson(candidate + "/ops", {}, 2500).then(() => {
           STATE.opsAvailable = true;
           const btn = $("#btn-ops");
           if (btn) btn.hidden = false;
@@ -181,7 +201,7 @@
         });
         return;
       } catch (_) {
-        // Fall through cleanly to static snapshot
+        // Fall through cleanly to static snapshot (zero uncaught errors)
       }
     }
     STATE.apiBase = null;
@@ -199,12 +219,12 @@
     if (!pill || !lbl) return;
     if (STATE.live) {
       pill.classList.add("live");
-      lbl.textContent = "LIVE SWARM";
-      pill.title = "Connected to live Bee API: " + STATE.apiBase;
+      lbl.textContent = "LIVE";
+      pill.title = "Connected to live Bee swarm API: " + STATE.apiBase;
     } else {
       pill.classList.remove("live");
       lbl.textContent = "SNAPSHOT";
-      pill.title = "Reading static doctrine snapshot (click to connect live Bee API)";
+      pill.title = "Static doctrine snapshot fallback (default live probe: api.corpusweb.org)";
     }
     renderFooterStats();
   }
@@ -392,32 +412,144 @@
     draw();
   }
 
-  function layoutLandmasses() {
-    const list = STATE.landmasses;
-    if (!list.length) return;
-    const cx = 0, cy = 0;
-    const count = list.length;
-    const rx = Math.min(STATE.w * 0.36, 360);
-    const ry = Math.min(STATE.h * 0.31, 230);
-    STATE.landmassPts = list.map((lm, i) => {
-      const ang = (i / count) * Math.PI * 2 - Math.PI / 2;
-      // Subtle organic ring radius offset so it feels like a star-map archipelago
-      const wobble = (i % 2 === 0 ? 1.0 : 0.78);
-      const x = cx + Math.cos(ang) * rx * wobble;
-      const y = cy + Math.sin(ang) * ry * wobble;
-      const weight = Math.max(1, (lm.subject_count || 0) * 2 + (lm.claim_count || 0) * 0.35);
-      const r = Math.max(28, Math.min(62, 22 + Math.sqrt(weight) * 3.1));
-      // Deterministic inner stars for visual richness (zero idle motion)
-      const stars = [];
-      const sc = Math.min(34, Math.max(8, Math.round(Math.sqrt(weight) * 2.2)));
-      for (let k = 0; k < sc; k++) {
-        const ga = k * 2.39996;
-        const rr = Math.sqrt((k + 0.5) / sc) * (r * 0.76);
-        const graded = k < Math.round((lm.graded_count || 0) / Math.max(1, (lm.claim_count || 1) + (lm.graded_count || 0)) * sc);
-        stars.push({ dx: Math.cos(ga) * rr, dy: Math.sin(ga) * rr, graded, sz: graded ? 2.1 : 1.35 });
+  function initParallaxStars() {
+    if (STATE.parallaxStars.length) return;
+    let seed = 133742;
+    const rand = () => {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return seed / 4294967296;
+    };
+    const tints = ["#fff7e6", "#d8e9ff", "#f2d59b", "#e8d8ff", "#cfe3ff"];
+    const layers = [
+      { count: 120, parallax: 0.10, minR: 0.45, maxR: 1.05, alpha: 0.34 },
+      { count: 75,  parallax: 0.24, minR: 0.85, maxR: 1.55, alpha: 0.54 },
+      { count: 38,  parallax: 0.44, minR: 1.15, maxR: 2.10, alpha: 0.76 },
+    ];
+    const out = [];
+    layers.forEach(layer => {
+      for (let i = 0; i < layer.count; i++) {
+        out.push({
+          nx: rand(),
+          ny: rand(),
+          r: layer.minR + rand() * (layer.maxR - layer.minR),
+          alpha: layer.alpha * (0.55 + rand() * 0.45),
+          parallax: layer.parallax,
+          color: tints[Math.floor(rand() * tints.length)],
+        });
       }
-      return { lm, x, y, r, stars };
     });
+    STATE.parallaxStars = out;
+  }
+
+  function gradeDotStyle(grade) {
+    const g = String(grade || "CANDIDATE").toUpperCase();
+    if (g === "DOCUMENTED") return { fill: "#f2c86b", glow: "rgba(242, 200, 107, 0.75)", halo: true };
+    if (g === "ATTESTED")   return { fill: "#58a6ff", glow: "rgba(88, 166, 255, 0.65)",  halo: true };
+    if (g === "ASSERTED")   return { fill: "#bc8cff", glow: "rgba(188, 140, 255, 0.55)", halo: true };
+    return { fill: "rgba(148, 163, 184, 0.58)", glow: null, halo: false };
+  }
+
+  function layoutLandmasses() {
+    initParallaxStars();
+    const topical = STATE.landmasses.filter(l => l.corpus_id !== "web" && l.corpus_id !== "confessionals");
+    STATE.topicalLandmasses = topical;
+    if (!topical.length) return;
+
+    const count = topical.length;
+    const rx = Math.min(STATE.w * 0.37, 390);
+    const ry = Math.min(STATE.h * 0.29, 215);
+    const baseY = 34;
+
+    STATE.landmassPts = topical.map((lm, i) => {
+      const ang = (i / count) * Math.PI * 2 - Math.PI / 2 + 0.14;
+      const wobble = (i % 2 === 0 ? 1.02 : 0.76);
+      const x = Math.cos(ang) * rx * wobble;
+      const y = baseY + Math.sin(ang) * ry * wobble;
+      const weight = Math.max(1, (lm.subject_count || 0) * 2.2 + (lm.claim_count || 0) * 0.32 + (lm.graded_count || 0) * 0.5);
+      const r = Math.max(36, Math.min(76, 28 + Math.sqrt(weight) * 3.3));
+
+      const pNodes = lm.preview_nodes || [];
+      const groups = new Map();
+      pNodes.forEach(pn => {
+        const key = pn.kinship || pn.original_kind || "subject";
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(pn);
+      });
+      const groupKeys = Array.from(groups.keys());
+      const gCount = Math.max(1, groupKeys.length);
+      const dots = [];
+
+      groupKeys.forEach((gk, gi) => {
+        const members = groups.get(gk);
+        const gAng = (gi / gCount) * Math.PI * 2 + (i * 0.7);
+        const gDist = gCount === 1 ? 0 : r * (gCount <= 3 ? 0.34 : 0.44);
+        const gcx = Math.cos(gAng) * gDist;
+        const gcy = Math.sin(gAng) * gDist;
+        const localSpread = gCount === 1 ? r * 0.66 : r * 0.30;
+
+        members.forEach((pn, mi) => {
+          const ga = mi * 2.39996 + gi * 0.9;
+          const rr = members.length === 1 ? 0 : Math.sqrt((mi + 0.4) / members.length) * localSpread;
+          const dx = Math.max(-r * 0.80, Math.min(r * 0.80, gcx + Math.cos(ga) * rr));
+          const dy = Math.max(-r * 0.80, Math.min(r * 0.80, gcy + Math.sin(ga) * rr));
+          const w = Math.max(0, pn.weight || ((pn.claim_count || 0) + (pn.child_count || 0)));
+          const sz = Math.max(2.0, Math.min(6.0, 2.0 + Math.sqrt(w) * 1.15));
+          const st = gradeDotStyle(pn.best_grade || pn.grade);
+          dots.push({
+            id: pn.id,
+            name: pn.name,
+            corpus_id: lm.corpus_id,
+            grade: pn.best_grade || pn.grade || "CANDIDATE",
+            weight: w,
+            claim_count: pn.claim_count || 0,
+            child_count: pn.child_count || 0,
+            kinship: gk,
+            dx, dy, sz,
+            fill: st.fill,
+            glow: st.glow,
+            halo: st.halo,
+          });
+        });
+      });
+
+      const lobes = [
+        { ox: -r * 0.22, oy: -r * 0.14, lr: r * 1.15 },
+        { ox:  r * 0.24, oy:  r * 0.12, lr: r * 1.05 },
+        { ox:  0,        oy: -r * 0.18, lr: r * 0.92 },
+      ];
+      return { lm, x, y, r, dots, lobes };
+    });
+
+    const wc = STATE.webConstellation;
+    if (wc) {
+      const cy = -ry - 68;
+      const spanX = Math.min(220, rx * 0.62);
+      const nodes = wc.preview_nodes || [];
+      const stars = nodes.map((pn, idx) => {
+        const t = nodes.length <= 1 ? 0.5 : idx / (nodes.length - 1);
+        const sx = (t - 0.5) * spanX * 2;
+        const sy = cy - Math.sin(t * Math.PI) * 20;
+        return {
+          id: pn.id,
+          name: pn.name,
+          corpus_id: "web",
+          grade: pn.best_grade || pn.grade || "CANDIDATE",
+          x: sx,
+          y: sy,
+          sz: 3.1,
+        };
+      });
+      STATE.webConstellationPt = {
+        x: 0,
+        y: cy - 8,
+        rx: spanX + 28,
+        ry: 32,
+        wc,
+        stars,
+      };
+    } else {
+      STATE.webConstellationPt = null;
+    }
   }
 
   /**
@@ -499,8 +631,32 @@
     STATE.ox = STATE.w / 2;
     STATE.oy = STATE.h / 2;
     if (STATE.depth === "landmass") {
-      STATE.scale = Math.min(STATE.w / 900, STATE.h / 600, 1.08);
-      if (STATE.scale < 0.65) STATE.scale = 0.65;
+      let minX = -320, maxX = 320, minY = -280, maxY = 280;
+      if (STATE.landmassPts.length) {
+        minX = Infinity; maxX = -Infinity; minY = Infinity; maxY = -Infinity;
+        for (const p of STATE.landmassPts) {
+          minX = Math.min(minX, p.x - p.r - 58);
+          maxX = Math.max(maxX, p.x + p.r + 58);
+          minY = Math.min(minY, p.y - p.r - 24);
+          maxY = Math.max(maxY, p.y + p.r + 48);
+        }
+        if (STATE.webConstellationPt) {
+          const wp = STATE.webConstellationPt;
+          minX = Math.min(minX, wp.x - wp.rx - 20);
+          maxX = Math.max(maxX, wp.x + wp.rx + 20);
+          minY = Math.min(minY, wp.y - 44);
+        }
+      }
+      const bw = Math.max(300, maxX - minX);
+      const bh = Math.max(260, maxY - minY);
+      const padTop = 58, padBottom = 46, padSide = 28;
+      const availW = Math.max(200, STATE.w - padSide * 2);
+      const availH = Math.max(200, STATE.h - padTop - padBottom);
+      STATE.scale = Math.max(0.42, Math.min(availW / bw, availH / bh, 1.08));
+      const cx = (minX + maxX) / 2;
+      const cy = (minY + maxY) / 2;
+      STATE.ox = STATE.w / 2 - cx * STATE.scale;
+      STATE.oy = padTop + availH / 2 - cy * STATE.scale;
     } else {
       let maxR = 140;
       for (const n of STATE.clusterNodes) {
@@ -523,8 +679,43 @@
     sl.value = String(v);
   }
 
+  function drawParallaxSky() {
+    if (!STATE.parallaxStars.length) initParallaxStars();
+    const panX = STATE.ox - STATE.w / 2;
+    const panY = STATE.oy - STATE.h / 2;
+    ctx.save();
+    for (let i = 0; i < STATE.parallaxStars.length; i++) {
+      const s = STATE.parallaxStars[i];
+      let x = (s.nx * STATE.w + panX * s.parallax) % STATE.w;
+      let y = (s.ny * STATE.h + panY * s.parallax) % STATE.h;
+      if (x < 0) x += STATE.w;
+      if (y < 0) y += STATE.h;
+      ctx.globalAlpha = s.alpha;
+      ctx.fillStyle = s.color;
+      ctx.beginPath();
+      ctx.arc(x, y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function drawFourPointStar(cx, cy, outerR, innerR) {
+    ctx.beginPath();
+    for (let i = 0; i < 8; i++) {
+      const r = i % 2 === 0 ? outerR : innerR;
+      const a = (i * Math.PI) / 4 - Math.PI / 2;
+      const x = cx + Math.cos(a) * r;
+      const y = cy + Math.sin(a) * r;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.closePath();
+  }
+
   function draw() {
     ctx.clearRect(0, 0, STATE.w, STATE.h);
+    drawParallaxSky();
+
     ctx.save();
     ctx.translate(STATE.ox, STATE.oy);
     ctx.scale(STATE.scale, STATE.scale);
@@ -540,69 +731,218 @@
   function drawLandmasses() {
     const byCorpus = {};
     STATE.landmassPts.forEach(p => { byCorpus[p.lm.corpus_id] = p; });
+    if (STATE.webConstellationPt) {
+      byCorpus["web"] = {
+        x: STATE.webConstellationPt.x,
+        y: STATE.webConstellationPt.y,
+        r: 22,
+        lm: { corpus_id: "web", name: "Cross-Corpus Web", color: "#f2d59b" }
+      };
+    }
 
-    // Cross-corpus graded collision arcs
-    (STATE.collisions || []).forEach(c => {
-      const sCorpus = (c.source_id || "").split(":")[0];
-      const tCorpus = (c.target_id || "").split(":")[0];
-      const a = byCorpus[sCorpus === "halflife" ? "half-life" : sCorpus];
-      const b = byCorpus[tCorpus === "halflife" ? "half-life" : tCorpus];
+    const activeHoverCorpus = STATE.hoveredConstellation
+      ? "web"
+      : (STATE.hoveredDot ? STATE.hoveredDot.corpus_id : STATE.hoveredId);
+
+    // Fix 4: Luminous, weighted curved cross-corpus collision arcs + persistent discovery gem badges
+    STATE.pairArcs = [];
+    (STATE.collisionPairs || []).forEach((pair, idx) => {
+      const a = byCorpus[pair.corpus_a];
+      const b = byCorpus[pair.corpus_b];
       if (!a || !b || a === b) return;
-      const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-      const cx = mx * 0.65, cy = my * 0.65;
+
+      const mx = (a.x + b.x) / 2;
+      const my = (a.y + b.y) / 2;
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const dist = Math.hypot(dx, dy) || 1;
+      const bend = (idx % 2 === 0 ? 1 : -1) * Math.min(68, dist * 0.22);
+      const cx = mx - (dy / dist) * bend;
+      const cy = my + (dx / dist) * bend;
+
+      const midX = 0.25 * a.x + 0.5 * cx + 0.25 * b.x;
+      const midY = 0.25 * a.y + 0.5 * cy + 0.25 * b.y;
+      const count = pair.graded_count || 1;
+      const isPairHovered = STATE.hoveredPair && STATE.hoveredPair.corpus_a === pair.corpus_a && STATE.hoveredPair.corpus_b === pair.corpus_b;
+      const isConnectedHover = activeHoverCorpus && (pair.corpus_a === activeHoverCorpus || pair.corpus_b === activeHoverCorpus);
+      const dimmed = activeHoverCorpus && !isConnectedHover && !isPairHovered;
+
+      const colA = a.lm.color || "#f2c86b";
+      const colB = b.lm.color || "#f778ba";
+      const baseW = 1.4 + Math.min(4, count) * 0.85;
+      const alphaScale = dimmed ? 0.22 : (isConnectedHover || isPairHovered ? 1.0 : 0.78);
+
       ctx.save();
+      const bloomGrad = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+      bloomGrad.addColorStop(0, hexRgba(colA, 0.24 * alphaScale));
+      bloomGrad.addColorStop(0.5, "rgba(247, 120, 186, " + (0.36 * alphaScale).toFixed(3) + ")");
+      bloomGrad.addColorStop(1, hexRgba(colB, 0.24 * alphaScale));
       ctx.beginPath();
       ctx.moveTo(a.x, a.y);
       ctx.quadraticCurveTo(cx, cy, b.x, b.y);
-      ctx.strokeStyle = c.is_graded ? "rgba(247, 120, 186, 0.52)" : "rgba(247, 120, 186, 0.24)";
-      ctx.lineWidth = c.is_graded ? 1.6 : 1.0;
-      if (!c.is_graded) ctx.setLineDash([4, 4]);
+      ctx.strokeStyle = bloomGrad;
+      ctx.lineWidth = baseW * (isConnectedHover || isPairHovered ? 4.4 : 3.2);
+      ctx.lineCap = "round";
       ctx.stroke();
+
+      const coreGrad = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
+      coreGrad.addColorStop(0, hexRgba(colA, 0.88 * alphaScale));
+      coreGrad.addColorStop(0.5, "rgba(255, 198, 229, " + (0.96 * alphaScale).toFixed(3) + ")");
+      coreGrad.addColorStop(1, hexRgba(colB, 0.88 * alphaScale));
+      ctx.beginPath();
+      ctx.moveTo(a.x, a.y);
+      ctx.quadraticCurveTo(cx, cy, b.x, b.y);
+      ctx.strokeStyle = coreGrad;
+      ctx.lineWidth = baseW * (isConnectedHover || isPairHovered ? 1.35 : 1.0);
+      ctx.stroke();
+
+      const gemR = isPairHovered || isConnectedHover ? 10.5 : 8.5;
+      const gemGlow = ctx.createRadialGradient(midX, midY, 1, midX, midY, gemR * 2.1);
+      gemGlow.addColorStop(0, "rgba(247, 120, 186, " + (0.68 * alphaScale).toFixed(3) + ")");
+      gemGlow.addColorStop(1, "rgba(247, 120, 186, 0)");
+      ctx.fillStyle = gemGlow;
+      ctx.beginPath();
+      ctx.arc(midX, midY, gemR * 2.1, 0, Math.PI * 2);
+      ctx.fill();
+
+      drawFourPointStar(midX, midY, gemR, gemR * 0.42);
+      ctx.fillStyle = dimmed ? "rgba(247, 168, 208, 0.45)" : "#ffe3f2";
+      ctx.fill();
+
+      ctx.font = "700 9px ui-monospace, Menlo, monospace";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillStyle = "#180b16";
+      ctx.fillText(String(count), midX, midY + 0.5);
       ctx.restore();
+
+      STATE.pairArcs.push({ pair, midX, midY, gemR: gemR + 4 });
     });
 
-    // 12 Topical Corpus Landmasses
+    // Fix 2 & 3: 11 Translucent Nebula Landmasses (ZERO opaque dark disks — Milky Way shines through!)
     STATE.landmassPts.forEach(p => {
-      const hovered = STATE.hoveredId === p.lm.corpus_id;
+      const hovered = STATE.hoveredId === p.lm.corpus_id || (STATE.hoveredDot && STATE.hoveredDot.corpus_id === p.lm.corpus_id);
       const col = p.lm.color || corpusColor(p.lm.corpus_id);
+      const liftY = hovered ? -2.5 : 0;
+      const py = p.y + liftY;
 
-      // Outer nebula halo
-      const grad = ctx.createRadialGradient(p.x, p.y, p.r * 0.15, p.x, p.y, p.r * 1.45);
-      grad.addColorStop(0, hexRgba(col, hovered ? 0.34 : 0.22));
-      grad.addColorStop(0.65, hexRgba(col, hovered ? 0.12 : 0.06));
-      grad.addColorStop(1, "rgba(0,0,0,0)");
-      ctx.fillStyle = grad;
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.r * 1.45, 0, Math.PI * 2);
-      ctx.fill();
-
-      // Landmass boundary ring
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(8, 12, 22, 0.62)";
-      ctx.fill();
-      ctx.lineWidth = hovered ? 2.1 : 1.2;
-      ctx.strokeStyle = hexRgba(col, hovered ? 0.92 : 0.56);
-      ctx.stroke();
-
-      // Inner star scatter
-      p.stars.forEach(st => {
+      ctx.save();
+      ctx.globalCompositeOperation = "screen";
+      p.lobes.forEach((lb, li) => {
+        const lx = p.x + lb.ox;
+        const ly = py + lb.oy;
+        const lr = lb.lr * (hovered ? 1.12 : 1.0);
+        const grad = ctx.createRadialGradient(lx, ly, lr * 0.06, lx, ly, lr);
+        const peak = (li === 0 ? 0.24 : 0.16) * (hovered ? 1.45 : 1.0);
+        grad.addColorStop(0, hexRgba(col, Math.min(0.42, peak)));
+        grad.addColorStop(0.48, hexRgba(col, peak * 0.42));
+        grad.addColorStop(1, "rgba(0,0,0,0)");
+        ctx.fillStyle = grad;
         ctx.beginPath();
-        ctx.arc(p.x + st.dx, p.y + st.dy, st.sz, 0, Math.PI * 2);
-        ctx.fillStyle = st.graded ? "#f2c86b" : hexRgba(col, 0.78);
+        ctx.arc(lx, ly, lr, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(p.x, py, p.r, 0, Math.PI * 2);
+      ctx.lineWidth = hovered ? 1.6 : 0.85;
+      ctx.strokeStyle = hexRgba(col, hovered ? 0.88 : 0.34);
+      if (!hovered) ctx.setLineDash([2, 5]);
+      ctx.stroke();
+      ctx.restore();
+
+      p.dots.forEach(dt => {
+        const dx = p.x + dt.dx;
+        const dy = py + dt.dy;
+        const dotHovered = STATE.hoveredDot && STATE.hoveredDot.id === dt.id;
+        const sz = dotHovered ? dt.sz * 1.45 : dt.sz;
+        if (dt.halo || dotHovered) {
+          const hg = ctx.createRadialGradient(dx, dy, 0.4, dx, dy, sz * 2.8);
+          hg.addColorStop(0, dotHovered ? "rgba(255, 246, 223, 0.85)" : dt.glow);
+          hg.addColorStop(1, "rgba(0,0,0,0)");
+          ctx.fillStyle = hg;
+          ctx.beginPath();
+          ctx.arc(dx, dy, sz * 2.8, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.beginPath();
+        ctx.arc(dx, dy, sz, 0, Math.PI * 2);
+        ctx.fillStyle = dotHovered ? "#fffdf5" : dt.fill;
         ctx.fill();
       });
 
-      // Labels
+      ctx.save();
       ctx.textAlign = "center";
-      ctx.font = "600 13px 'Cormorant Garamond', Georgia, serif";
-      ctx.fillStyle = hovered ? "#fff7e6" : "#f1e9d8";
-      ctx.fillText(p.lm.name, p.x, p.y + p.r + 16);
+      ctx.textBaseline = "alphabetic";
+      ctx.shadowColor = "rgba(4, 6, 12, 0.92)";
+      ctx.shadowBlur = 8;
+      ctx.font = hovered ? "700 17px 'Cormorant Garamond', Georgia, serif" : "600 15.5px 'Cormorant Garamond', Georgia, serif";
+      ctx.fillStyle = hovered ? "#fffaf0" : "#f5eedf";
+      ctx.fillText(p.lm.name, p.x, py + p.r + 18);
 
+      ctx.shadowBlur = 4;
       ctx.font = "10px ui-monospace, Menlo, monospace";
-      ctx.fillStyle = "rgba(207, 197, 177, 0.78)";
-      ctx.fillText(p.lm.subject_count + " subj · " + p.lm.claim_count + " claims", p.x, p.y + p.r + 29);
+      ctx.fillStyle = hovered ? "rgba(242, 213, 155, 0.92)" : "rgba(207, 197, 177, 0.68)";
+      ctx.fillText(p.lm.subject_count + " subj · " + p.lm.claim_count + " claims", p.x, py + p.r + 32);
+      ctx.restore();
     });
+
+    // Fix 5: Cross-Corpus Web orbital constellation crown (NO dark circle, NEVER "0 claims")
+    if (STATE.webConstellationPt) {
+      const wp = STATE.webConstellationPt;
+      const hovered = STATE.hoveredConstellation;
+      ctx.save();
+
+      ctx.beginPath();
+      ctx.ellipse(wp.x, wp.y + 10, wp.rx, wp.ry, 0, Math.PI * 1.06, Math.PI * 1.94);
+      ctx.strokeStyle = hovered ? "rgba(242, 213, 155, 0.78)" : "rgba(217, 184, 120, 0.34)";
+      ctx.lineWidth = hovered ? 1.8 : 1.0;
+      ctx.setLineDash([3, 6]);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      if (wp.stars.length > 1) {
+        ctx.beginPath();
+        wp.stars.forEach((st, idx) => {
+          if (idx === 0) ctx.moveTo(st.x, st.y);
+          else ctx.lineTo(st.x, st.y);
+        });
+        ctx.strokeStyle = hovered ? "rgba(247, 198, 224, 0.68)" : "rgba(217, 184, 120, 0.32)";
+        ctx.lineWidth = 1.0;
+        ctx.stroke();
+      }
+
+      wp.stars.forEach(st => {
+        const sg = ctx.createRadialGradient(st.x, st.y, 0.5, st.x, st.y, hovered ? 11 : 8);
+        sg.addColorStop(0, "rgba(242, 213, 155, 0.85)");
+        sg.addColorStop(1, "rgba(242, 213, 155, 0)");
+        ctx.fillStyle = sg;
+        ctx.beginPath();
+        ctx.arc(st.x, st.y, hovered ? 11 : 8, 0, Math.PI * 2);
+        ctx.fill();
+
+        drawFourPointStar(st.x, st.y, hovered ? 4.4 : 3.4, 1.5);
+        ctx.fillStyle = "#fff5dc";
+        ctx.fill();
+      });
+
+      ctx.textAlign = "center";
+      ctx.shadowColor = "rgba(4, 6, 12, 0.95)";
+      ctx.shadowBlur = 8;
+      ctx.font = "600 13px ui-monospace, Menlo, monospace";
+      ctx.fillStyle = hovered ? "#fff6df" : "#e8cd92";
+      ctx.fillText("✦ CROSS-CORPUS WEB ✦", wp.x, wp.y - 26);
+
+      ctx.font = "10.5px ui-monospace, Menlo, monospace";
+      ctx.fillStyle = hovered ? "#ffd3ea" : "rgba(207, 197, 177, 0.78)";
+      ctx.fillText(
+        wp.wc.subject_count + " cross-corpus subjects · " + wp.wc.graded_collisions + " graded collisions",
+        wp.x,
+        wp.y - 11
+      );
+      ctx.restore();
+    }
   }
 
   function drawCluster() {
@@ -728,26 +1068,114 @@
   function hitTest(px, py) {
     const w = screenToWorld(px, py);
     if (STATE.depth === "landmass") {
-      for (const p of STATE.landmassPts) {
-        if (Math.hypot(w.x - p.x, w.y - p.y) <= p.r + 8) {
+      for (let i = STATE.pairArcs.length - 1; i >= 0; i--) {
+        const pa = STATE.pairArcs[i];
+        if (Math.hypot(w.x - pa.midX, w.y - pa.midY) <= pa.gemR + 4) {
+          return { type: "pair", pair: pa.pair };
+        }
+      }
+      for (let i = STATE.landmassPts.length - 1; i >= 0; i--) {
+        const p = STATE.landmassPts[i];
+        for (let j = p.dots.length - 1; j >= 0; j--) {
+          const dt = p.dots[j];
+          if (Math.hypot(w.x - (p.x + dt.dx), w.y - (p.y + dt.dy)) <= dt.sz + 4.5) {
+            return { type: "preview_dot", dot: dt, lm: p.lm };
+          }
+        }
+      }
+      if (STATE.webConstellationPt) {
+        const wp = STATE.webConstellationPt;
+        if (Math.abs(w.x - wp.x) <= wp.rx + 10 && Math.abs(w.y - wp.y) <= wp.ry + 18) {
+          return { type: "web_constellation", wc: wp.wc };
+        }
+      }
+      for (let i = STATE.landmassPts.length - 1; i >= 0; i--) {
+        const p = STATE.landmassPts[i];
+        if (Math.hypot(w.x - p.x, w.y - p.y) <= p.r + 14) {
           return { type: "landmass", corpus_id: p.lm.corpus_id, lm: p.lm };
         }
       }
       return null;
     }
-    let best = null, bd = 18 / STATE.scale;
-    for (const n of STATE.clusterNodes) {
-      const d = Math.hypot(w.x - n.x, w.y - n.y);
-      if (d <= n.r + bd && (!best || d < best.d)) best = { type: "node", node: n, d };
+    for (let i = STATE.clusterNodes.length - 1; i >= 0; i--) {
+      const n = STATE.clusterNodes[i];
+      if (Math.hypot(w.x - n.x, w.y - n.y) <= (n.r || 8) + 6) return { type: "node", node: n };
     }
-    return best;
+    return null;
   }
 
-  /* ---------------- Depth & Navigation ---------------- */
-  async function enterLandmassDepth() {
+  function updateCanvasTooltip(hit, px, py) {
+    const tip = $("#canvas-tooltip");
+    if (!tip) return;
+    if (!hit || STATE.depth !== "landmass") {
+      tip.hidden = true;
+      return;
+    }
+    let html = "";
+    if (hit.type === "pair") {
+      const p = hit.pair;
+      html = '<div class="ct-title">' + esc(p.name_a) + ' ↔ ' + esc(p.name_b) + '</div>' +
+        '<div class="ct-sub">' + p.graded_count + ' graded collision' + (p.graded_count === 1 ? '' : 's') + ' · click to inspect</div>' +
+        (p.sample_edge ? '<div class="ct-arc-row">' + esc(p.sample_edge.source_name) + ' ↔ ' + esc(p.sample_edge.target_name) + '</div>' : '');
+    } else if (hit.type === "preview_dot") {
+      const d = hit.dot;
+      html = '<div class="ct-title">' + esc(d.name) + '</div>' +
+        '<div class="ct-sub">' + esc(hit.lm.name) + ' · ' + esc(d.grade) + ' · ' + d.claim_count + ' claims · ' + d.child_count + ' children</div>' +
+        '<div class="ct-arc-row">Click to open subject card &amp; focus</div>';
+    } else if (hit.type === "web_constellation") {
+      const wc = hit.wc;
+      const connected = (STATE.collisionPairs || []).filter(p => p.corpus_a === "web" || p.corpus_b === "web");
+      html = '<div class="ct-title">Cross-Corpus Web</div>' +
+        '<div class="ct-sub">' + wc.subject_count + ' cross-corpus subjects · ' + wc.graded_collisions + ' graded collisions</div>' +
+        (connected.length ? '<div class="ct-arcs">' + connected.map(p => {
+          const other = p.corpus_a === "web" ? p.name_b : p.name_a;
+          return '<div class="ct-arc-row">Cross-Corpus Web ↔ ' + esc(other) + ' — ' + p.graded_count + ' graded collision' + (p.graded_count === 1 ? '' : 's') + '</div>';
+        }).join("") + '</div>' : '');
+    } else if (hit.type === "landmass") {
+      const lm = hit.lm;
+      const connected = (STATE.collisionPairs || []).filter(p => p.corpus_a === lm.corpus_id || p.corpus_b === lm.corpus_id);
+      html = '<div class="ct-title">' + esc(lm.name) + '</div>' +
+        '<div class="ct-sub">' + lm.subject_count + ' subjects · ' + lm.claim_count + ' claims · ' + lm.graded_count + ' graded</div>' +
+        (connected.length ? '<div class="ct-arcs">' + connected.map(p => {
+          const other = p.corpus_a === lm.corpus_id ? p.name_b : p.name_a;
+          return '<div class="ct-arc-row">' + esc(lm.name) + ' ↔ ' + esc(other) + ' — ' + p.graded_count + ' graded collision' + (p.graded_count === 1 ? '' : 's') + '</div>';
+        }).join("") + '</div>' : '<div class="ct-sub" style="margin-top:4px">Click to zoom into dense collision cluster</div>');
+    }
+    if (!html) { tip.hidden = true; return; }
+    tip.innerHTML = html;
+    tip.hidden = false;
+    const left = Math.min(STATE.w - 312, Math.max(12, px + 16));
+    const top = Math.min(STATE.h - 140, Math.max(12, py + 16));
+    tip.style.left = left + "px";
+    tip.style.top = top + "px";
+  }
+
+  function syncUrl(opts) {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("subject");
+      url.searchParams.delete("corpus");
+      if (opts && opts.subject) {
+        url.searchParams.set("subject", opts.subject);
+      } else if (opts && opts.corpus) {
+        url.searchParams.set("corpus", opts.corpus);
+      }
+      window.history.replaceState({}, "", url.pathname + (url.search ? url.search : ""));
+    } catch (_) {}
+  }
+
+  function inferCorpusFromSubjectId(subjectId) {
+    if (!subjectId) return null;
+    const prefix = String(subjectId).split(":")[0];
+    if (prefix === "halflife") return "half-life";
+    if (STATE.landmasses.some(l => l.corpus_id === prefix)) return prefix;
+    return null;
+  }
+
+  /* ---------------- Depth Transitions ---------------- */
+  async function enterLandmassDepth(skipUrlSync) {
     STATE.depth = "landmass";
     STATE.focusSubjectId = null;
-    STATE.focusSubjectName = null;
     $("#tab-landmass").classList.add("active");
     $("#tab-landmass").setAttribute("aria-selected", "true");
     $("#tab-cluster").classList.remove("active");
@@ -755,65 +1183,71 @@
     $("#cluster-bar").hidden = true;
     $("#focus-bar").hidden = true;
     if (!STATE.heroDismissed) $("#hero-card").hidden = false;
-    updateHud();
+    if (!skipUrlSync && !STATE.activeCard) syncUrl({});
+    layoutLandmasses();
     fitView();
+    updateHud();
   }
 
-  async function enterClusterDepth(corpusId, focusSubjectId) {
-    if (corpusId) STATE.activeCorpus = corpusId;
+  async function enterClusterDepth(corpusId, focusSubjectId, skipUrlSync) {
     STATE.depth = "cluster";
+    STATE.activeCorpus = corpusId || STATE.activeCorpus || "music";
+    STATE.focusSubjectId = focusSubjectId || null;
     $("#tab-landmass").classList.remove("active");
     $("#tab-landmass").setAttribute("aria-selected", "false");
     $("#tab-cluster").classList.add("active");
     $("#tab-cluster").setAttribute("aria-selected", "true");
     $("#cluster-bar").hidden = false;
     $("#hero-card").hidden = true;
+    const tip = $("#canvas-tooltip");
+    if (tip) tip.hidden = true;
     const sel = $("#corpus-select");
     if (sel && sel.value !== STATE.activeCorpus) sel.value = STATE.activeCorpus;
 
-    if (focusSubjectId) {
-      STATE.focusSubjectId = focusSubjectId;
-      const data = await apiGetFocus(focusSubjectId, STATE.includeUngraded);
-      const center = (data.nodes || []).find(n => n.id === focusSubjectId);
-      STATE.focusSubjectName = center ? center.name : focusSubjectId;
-      $("#focus-label").textContent = STATE.focusSubjectName;
+    const data = STATE.focusSubjectId
+      ? await apiGetFocus(STATE.focusSubjectId, STATE.includeUngraded)
+      : await apiGetCluster(STATE.activeCorpus, STATE.includeUngraded);
+
+    STATE.clusterNodes = data.nodes || [];
+    STATE.clusterEdges = data.edges || [];
+    layoutDenseCircularCluster(STATE.clusterNodes, STATE.clusterEdges, Boolean(STATE.focusSubjectId));
+    fitView();
+
+    if (STATE.focusSubjectId) {
+      const center = STATE.clusterNodes.find(n => n.id === STATE.focusSubjectId);
+      $("#focus-label").textContent = center ? center.name : STATE.focusSubjectId;
       $("#focus-bar").hidden = false;
-      layoutDenseCircularCluster(data.nodes || [], data.edges || [], true);
+      if (!skipUrlSync) syncUrl({ subject: STATE.focusSubjectId });
     } else {
-      STATE.focusSubjectId = null;
-      STATE.focusSubjectName = null;
       $("#focus-bar").hidden = true;
-      const data = await apiGetCluster(STATE.activeCorpus, STATE.includeUngraded);
-      STATE.clusterData = data;
-      layoutDenseCircularCluster(data.nodes || [], data.edges || [], false);
+      if (!skipUrlSync && !STATE.activeCard) syncUrl({ corpus: STATE.activeCorpus });
     }
     updateHud();
-    fitView();
   }
 
   function updateHud() {
     const hud = $("#sky-hud");
     if (!hud) return;
-    const h = STATE.health && STATE.health.counts;
     if (STATE.depth === "landmass") {
-      hud.textContent = (h ? (h.corpora + " CORPORA · " + fmt(h.subjects) + " SUBJECTS · " + fmt(h.claims) + " CLAIMS · " + h.edges_collisions + " COLLISIONS") : "12 CORPORA");
-    } else if (STATE.focusSubjectId) {
-      hud.textContent = "FOCUS EGO-GRAPH · " + STATE.clusterNodes.length + " NEIGHBORS · " + STATE.clusterEdges.length + " EDGES";
+      const totSubj = STATE.landmasses.reduce((s, l) => s + (l.subject_count || 0), 0);
+      const totClaims = STATE.landmasses.reduce((s, l) => s + (l.claim_count || 0), 0);
+      const topicalN = STATE.topicalLandmasses.length || STATE.landmasses.length;
+      hud.textContent = "OBSERVATORY · " + topicalN + " CORPORA + WEB · " + fmt(totSubj) + " SUBJECTS · " + fmt(totClaims) + " CLAIMS · " + STATE.discoveries.length + " GRADED COLLISIONS";
     } else {
       const lm = STATE.landmasses.find(l => l.corpus_id === STATE.activeCorpus);
-      hud.textContent = (lm ? lm.name.toUpperCase() : STATE.activeCorpus.toUpperCase()) + " CLUSTER · " + STATE.clusterNodes.length + " NODES · " + STATE.clusterEdges.length + " EDGES";
+      hud.textContent = (STATE.focusSubjectId ? "FOCUS · " : "CLUSTER · ") + (lm ? lm.name.toUpperCase() : STATE.activeCorpus.toUpperCase()) + " · " + STATE.clusterNodes.length + " NODES · " + STATE.clusterEdges.length + " EDGES";
     }
   }
 
-  /* ---------------- Subject Card Pop-Up + Dig Further (B2 / B6) ---------------- */
+  /* ---------------- Subject Card (B2, B6, Fix 8 URL) ---------------- */
   async function openSubjectCard(subjectId, corpusHint) {
-    STATE.selectedId = subjectId;
-    STATE.activeCardClaimsShown = 25;
-    draw();
     try {
-      const card = await apiGetSubject(subjectId, corpusHint);
+      const card = await apiGetSubject(subjectId, corpusHint || inferCorpusFromSubjectId(subjectId) || STATE.activeCorpus);
       STATE.activeCard = card;
       renderSubjectCard(card);
+      $("#subject-card").hidden = false;
+      if (window.innerWidth <= 760) $("#sheet-backdrop").hidden = false;
+      syncUrl({ subject: card.id });
     } catch (err) {
       console.error("Failed to open subject card:", err);
     }
@@ -821,10 +1255,10 @@
 
   function closeSubjectCard() {
     STATE.activeCard = null;
-    STATE.selectedId = null;
     $("#subject-card").hidden = true;
     $("#sheet-backdrop").hidden = true;
-    draw();
+    if (STATE.depth === "cluster") syncUrl({ corpus: STATE.activeCorpus });
+    else syncUrl({});
   }
 
   function renderChildTree(children) {
@@ -1310,37 +1744,203 @@
   }
 
   /* ---------------- Local Ops / Drift Audit Modal (B8 / D8) ---------------- */
+  /* ---------------- Fix 6: Since You Were Last Here ---------------- */
+  function initSinceLastVisit() {
+    if (STATE.visitRecorded) return;
+    try {
+      STATE.prevVisitIso = localStorage.getItem("cw_last_visit");
+      localStorage.setItem("cw_last_visit", new Date().toISOString());
+    } catch (_) {
+      STATE.prevVisitIso = null;
+    }
+    STATE.visitRecorded = true;
+  }
+
+  function renderSinceStrip() {
+    const strip = $("#since-strip");
+    if (!strip) return;
+    const kicker = $("#since-kicker");
+    const summaryEl = $("#since-summary");
+    const chipsEl = $("#since-chips");
+
+    const isFirstVisit = !STATE.prevVisitIso;
+    const nowMs = Date.now();
+    const cutoffMs = isFirstVisit ? (nowMs - 7 * 24 * 3600 * 1000) : Date.parse(STATE.prevVisitIso);
+    const streamEvents = (STATE.streamData && STATE.streamData.events) || [];
+
+    const events = streamEvents.filter(ev => {
+      const t = Date.parse(ev.ts || ev.created_at || "");
+      return Number.isFinite(t) && t >= cutoffMs;
+    });
+
+    const newDiscoveries = (STATE.discoveries || []).filter(d => {
+      const t = Date.parse(d.created_at || "");
+      return Number.isFinite(t) && t >= cutoffMs;
+    });
+
+    let newSubjects = 0, completedDigs = 0, promotions = 0;
+    const chips = [];
+    const seenIds = new Set();
+
+    newDiscoveries.forEach(d => {
+      if (chips.length < 6 && !seenIds.has(d.source_id)) {
+        seenIds.add(d.source_id);
+        const targetCorp = d.source_corpus === "web" ? d.target_corpus : d.source_corpus;
+        const targetSubj = d.source_corpus === "web" ? d.target_id : d.source_id;
+        chips.push({
+          label: "✦ " + (d.source_name || d.source_id) + " ↔ " + (d.target_name || d.target_id),
+          subjectId: targetSubj,
+          corpusId: targetCorp,
+          cls: "disc",
+        });
+      }
+    });
+
+    events.forEach(ev => {
+      const cat = ev.category || "";
+      const et = ev.event_type || "";
+      if (cat === "intake" || et.includes("add") || et.includes("new")) newSubjects++;
+      else if (cat === "enrichment" || et.includes("dig")) completedDigs++;
+      else if (cat === "promotions" || et.includes("promot")) promotions++;
+
+      if (ev.subject_id && chips.length < 6 && !seenIds.has(ev.subject_id)) {
+        seenIds.add(ev.subject_id);
+        chips.push({
+          label: (ev.title || ev.subject_id).slice(0, 34),
+          subjectId: ev.subject_id,
+          corpusId: ev.corpus_id || inferCorpusFromSubjectId(ev.subject_id),
+          cls: cat === "promotions" ? "promo" : (cat === "discoveries" ? "disc" : ""),
+        });
+      }
+    });
+
+    const parts = [];
+    if (newDiscoveries.length) parts.push(newDiscoveries.length + " graded discoveries");
+    if (newSubjects) parts.push(newSubjects + " new subjects");
+    if (completedDigs) parts.push(completedDigs + " completed digs");
+    if (promotions) parts.push(promotions + " promotions");
+
+    if (isFirstVisit) {
+      kicker.textContent = "FIRST VISIT · LAST 7 DAYS";
+      summaryEl.textContent = parts.length
+        ? "First visit — showing the last 7 days: " + parts.join(" · ") + "."
+        : "First visit — showing the last 7 days of Observatory activity.";
+    } else {
+      kicker.textContent = "SINCE YOUR LAST VISIT";
+      const prevLabel = fmtTime(STATE.prevVisitIso);
+      summaryEl.textContent = parts.length
+        ? "Since your last visit (" + prevLabel + "): " + parts.join(" · ") + "."
+        : "Quiet since your last visit (" + prevLabel + ") — nothing new yet.";
+    }
+
+    chipsEl.innerHTML = chips.map(c =>
+      '<button type="button" class="since-chip ' + c.cls + '" data-sid="' + esc(c.subjectId) + '" data-cid="' + esc(c.corpusId || "") + '">' + esc(c.label) + '</button>'
+    ).join("");
+
+    chipsEl.querySelectorAll(".since-chip").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const sid = btn.getAttribute("data-sid");
+        const cid = btn.getAttribute("data-cid") || inferCorpusFromSubjectId(sid) || "music";
+        await enterClusterDepth(cid, sid);
+        await openSubjectCard(sid, cid);
+      });
+    });
+
+    strip.hidden = false;
+  }
+
+  /* ---------------- Fix 7: Permanent Discoveries Rail ---------------- */
+  function renderDiscoveriesRail(filterPair) {
+    const list = $("#discoveries-list");
+    const badge = $("#discoveries-badge");
+    const items = STATE.discoveries || [];
+    if (badge) badge.textContent = String(items.length);
+    if (!list) return;
+
+    const shown = filterPair
+      ? items.filter(d => {
+          const pk = [d.source_corpus, d.target_corpus].sort().join("|");
+          const fk = [filterPair.corpus_a, filterPair.corpus_b].sort().join("|");
+          return pk === fk;
+        })
+      : items;
+
+    if (!shown.length) {
+      list.innerHTML = '<p class="muted-text" style="padding:12px">No graded cross-corpus collisions recorded yet.</p>';
+      return;
+    }
+
+    list.innerHTML = (filterPair ? '<button type="button" class="mini-btn" id="btn-disc-show-all" style="margin-bottom:6px">← Show all ' + items.length + ' discoveries</button>' : '') +
+      shown.map(d => {
+        const focusCorpus = d.source_corpus === "web" ? d.target_corpus : d.source_corpus;
+        const focusSubject = d.source_corpus === "web" ? d.target_id : d.source_id;
+        return '<article class="disc-card">' +
+          '<div class="disc-head">' +
+            '<span class="disc-kind">' + esc(d.kind || "collision") + '</span>' +
+            '<span class="gchip ' + gradeClass(d.grade) + '">' + esc(gradeLabel(d.grade)) + '</span>' +
+          '</div>' +
+          '<div class="disc-pair">' +
+            '<span>' + esc(d.source_name || d.source_id) + '</span>' +
+            '<span class="disc-arrow">↔</span>' +
+            '<span>' + esc(d.target_name || d.target_id) + '</span>' +
+          '</div>' +
+          '<div class="disc-corpora">' + esc(d.source_corpus_name || d.source_corpus) + ' ↔ ' + esc(d.target_corpus_name || d.target_corpus) + '</div>' +
+          '<p class="disc-rationale">' + esc(d.rationale || "Graded cross-corpus collision.") + '</p>' +
+          '<div class="disc-actions">' +
+            '<span class="disc-corpora">' + esc(fmtTime(d.created_at)) + '</span>' +
+            '<button type="button" class="disc-focus-btn" data-sid="' + esc(focusSubject) + '" data-cid="' + esc(focusCorpus) + '">Focus pair in graph →</button>' +
+          '</div>' +
+        '</article>';
+      }).join("");
+
+    const allBtn = $("#btn-disc-show-all");
+    if (allBtn) allBtn.addEventListener("click", () => renderDiscoveriesRail(null));
+
+    list.querySelectorAll(".disc-focus-btn").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const sid = btn.getAttribute("data-sid");
+        const cid = btn.getAttribute("data-cid") || "music";
+        await enterClusterDepth(cid, sid);
+        await openSubjectCard(sid, cid);
+      });
+    });
+  }
+
+  /* ---------------- Fix 9: Drift Collector Modal (No Verdict Language) ---------------- */
   async function openOpsModal() {
     const modal = $("#ops-modal");
     const body = $("#ops-body");
     modal.hidden = false;
-    body.innerHTML = '<p class="muted-text">Loading latest D8 drift audit from Bee…</p>';
+    body.innerHTML = '<p class="muted-text">Loading latest D8 drift collector telemetry from Bee…</p>';
     try {
-      const ops = await fetchJson(STATE.apiBase + "/ops");
-      const s = ops.summary || {};
-      const f = ops.findings || {};
+      const data = await fetchJson(STATE.apiBase + "/ops");
+      const s = data.summary || {};
+      const f = data.findings || {};
       body.innerHTML =
-        '<div class="prov-line">Run #' + esc(ops.run_id) + ' · ' + esc(fmtTime(ops.ts)) + ' · Status: ' + esc(ops.status) + ' · Graded material mutated: ' + esc(String(s.graded_material_mutated)) + '</div>' +
-        '<div class="ops-kpis">' +
-        '<div class="ops-kpi"><b>' + fmt(s.same_corpus_duplicates) + '</b><span>Same-corpus dupes</span></div>' +
-        '<div class="ops-kpi"><b>' + fmt(s.duplicate_candidates_count) + '</b><span>Cross-corpus matches</span></div>' +
-        '<div class="ops-kpi"><b>' + fmt(s.ungraded_edge_backlog) + '</b><span>Ungraded edges</span></div>' +
-        '<div class="ops-kpi"><b>' + fmt(s.superseded_nodes) + '</b><span>Superseded (Conf.)</span></div>' +
-        '<div class="ops-kpi"><b>' + fmt(s.promotion_candidates_count) + '</b><span>Promotion queue</span></div>' +
-        '<div class="ops-kpi"><b>' + fmt(s.demotion_candidates_count) + '</b><span>Demotion watch</span></div>' +
+        '<div class="collector-note"><strong>One audit, two instruments (D8):</strong> ' +
+          esc(data.collector_note || "Bee drift collector telemetry feeding Prowler's daily drift audit (audit of record). No drift verdict is issued here.") +
         '</div>' +
-        '<div class="sc-section"><h3>Duplicate / Cross-Corpus Candidates</h3>' +
-        ((f.duplicate_candidates || []).map(d => (
-          '<div class="source-item"><strong>' + esc(d.keep_name) + ' ↔ ' + esc(d.merge_name) + '</strong>' +
-          '<div class="prov-line">' + esc((d.corpora || []).join(" / ")) + ' · ' + esc(d.reason) + ' · same_corpus=' + esc(String(d.same_corpus)) + '</div></div>'
-        )).join("") || '<p class="muted-text">None.</p>') + '</div>' +
+        '<div class="ops-kpis">' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.duplicate_candidates_count) + '</span><span class="kpi-l">Duplicate candidates</span></div>' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.same_corpus_duplicates) + '</span><span class="kpi-l">Same-corpus dupes</span></div>' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.ungraded_edge_backlog) + '</span><span class="kpi-l">Ungraded edge backlog</span></div>' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.superseded_nodes) + '</span><span class="kpi-l">Superseded (Conf dupes)</span></div>' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.promotion_candidates_count) + '</span><span class="kpi-l">Promotion queue</span></div>' +
+          '<div class="kpi"><span class="kpi-n">' + fmt(s.source_rot_count) + '</span><span class="kpi-l">Source rot claims</span></div>' +
+        '</div>' +
+        '<p class="muted-text">Collector run #' + data.run_id + ' · ' + esc(fmtTime(data.ts)) + ' · Instrument: <code>' + esc(data.instrument || "drift_collector") + '</code> · Audit of record: <strong>' + esc(data.audit_of_record || "Prowler daily drift audit") + '</strong> · Graded material mutated: <strong>' + String(Boolean(s.graded_material_mutated)) + '</strong>.</p>' +
+        '<div class="sc-section"><h3>Duplicate Candidates (Merge-Ready IDs)</h3>' +
+        ((f.duplicate_candidates || []).slice(0, 12).map(d => (
+          '<div class="claim-box"><div class="claim-stmt">' + esc(d.a_name) + ' ↔ ' + esc(d.b_name) + ' (' + esc(d.reason) + ')</div>' +
+          '<div class="prov-line">' + esc(d.a_id) + ' · ' + esc(d.b_id) + '</div></div>'
+        )).join("") || '<p class="muted-text">None detected.</p>') + '</div>' +
         '<div class="sc-section"><h3>Ungraded Edge Backlog</h3>' +
-        ((f.ungraded_edges || []).map(u => (
-          '<div class="source-item"><strong>' + esc(u.source_id) + ' → ' + esc(u.target_id) + '</strong>' +
+        ((f.ungraded_edges || []).slice(0, 12).map(u => (
+          '<div class="claim-box"><div class="claim-stmt">' + esc(u.source_id) + ' → ' + esc(u.target_id) + '</div>' +
           '<div class="prov-line">' + esc(u.kind) + ' · ' + esc(u.rationale || "") + '</div></div>'
         )).join("") || '<p class="muted-text">Empty backlog.</p>') + '</div>';
     } catch (err) {
-      body.innerHTML = '<p class="muted-text">Ops audit unavailable: ' + esc(err.message) + '</p>';
+      body.innerHTML = '<p class="muted-text">Drift collector unavailable: ' + esc(err.message) + '</p>';
     }
   }
 
@@ -1403,13 +2003,38 @@
         return;
       }
       const r = canvas.getBoundingClientRect();
-      const hit = hitTest(ev.clientX - r.left, ev.clientY - r.top);
-      const hid = hit ? (hit.type === "landmass" ? hit.corpus_id : hit.node.id) : null;
-      if (hid !== STATE.hoveredId) {
+      const px = ev.clientX - r.left, py = ev.clientY - r.top;
+      const hit = hitTest(px, py);
+      const hid = hit
+        ? (hit.type === "landmass" ? hit.corpus_id
+          : hit.type === "preview_dot" ? hit.lm.corpus_id
+          : hit.type === "web_constellation" ? "web"
+          : hit.type === "pair" ? (hit.pair.corpus_a + "|" + hit.pair.corpus_b)
+          : hit.node.id)
+        : null;
+      const nextDot = hit && hit.type === "preview_dot" ? hit.dot : null;
+      const nextPair = hit && hit.type === "pair" ? hit.pair : null;
+      const nextWeb = Boolean(hit && hit.type === "web_constellation");
+
+      if (
+        hid !== STATE.hoveredId ||
+        nextDot !== STATE.hoveredDot ||
+        nextPair !== STATE.hoveredPair ||
+        nextWeb !== STATE.hoveredConstellation
+      ) {
         STATE.hoveredId = hid;
-        canvas.style.cursor = hid ? "pointer" : "grab";
+        STATE.hoveredDot = nextDot;
+        STATE.hoveredPair = nextPair;
+        STATE.hoveredConstellation = nextWeb;
+        canvas.style.cursor = hit ? "pointer" : "grab";
         draw();
       }
+      updateCanvasTooltip(hit, px, py);
+    });
+
+    canvas.addEventListener("pointerleave", () => {
+      const tip = $("#canvas-tooltip");
+      if (tip) tip.hidden = true;
     });
 
     canvas.addEventListener("pointerup", (ev) => {
@@ -1418,7 +2043,14 @@
       if (drag && !moved) {
         const r = canvas.getBoundingClientRect();
         const hit = hitTest(ev.clientX - r.left, ev.clientY - r.top);
-        if (hit && hit.type === "landmass") {
+        if (hit && hit.type === "pair") {
+          renderDiscoveriesRail(hit.pair);
+          if (typeof window.__CW_SET_RAIL__ === "function") window.__CW_SET_RAIL__("discoveries");
+        } else if (hit && hit.type === "preview_dot") {
+          enterClusterDepth(hit.dot.corpus_id, hit.dot.id).then(() => openSubjectCard(hit.dot.id, hit.dot.corpus_id));
+        } else if (hit && hit.type === "web_constellation") {
+          enterClusterDepth("web");
+        } else if (hit && hit.type === "landmass") {
           enterClusterDepth(hit.corpus_id);
         } else if (hit && hit.type === "node") {
           openSubjectCard(hit.node.id, hit.node.corpus_id || STATE.activeCorpus);
@@ -1507,18 +2139,96 @@
       }
     });
 
-    // Stream panel toggle & filter chips
+    // Copy shareable link button (Fix 8)
+    const copyBtn = $("#sc-copy-btn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", async () => {
+        if (!STATE.activeCard) return;
+        syncUrl({ subject: STATE.activeCard.id });
+        const link = window.location.href;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(link);
+          }
+        } catch (_) {}
+        copyBtn.textContent = "Copied!";
+        copyBtn.classList.add("copied");
+        setTimeout(() => {
+          copyBtn.textContent = "Copy link";
+          copyBtn.classList.remove("copied");
+        }, 1600);
+      });
+    }
+
+    // Dismiss Since You Were Last Here strip (Fix 6)
+    const sinceDismiss = $("#btn-since-dismiss");
+    if (sinceDismiss) {
+      sinceDismiss.addEventListener("click", () => { $("#since-strip").hidden = true; });
+    }
+
+    // Crown Search example pills + rotating placeholder (Fix 8)
+    const exampleQueries = ["crossroads soul-deal", "Taylor Swift", "abductions"];
+    let exIdx = 0;
+    if (STATE.exampleTimer) clearInterval(STATE.exampleTimer);
+    STATE.exampleTimer = setInterval(() => {
+      if (document.activeElement === searchInput || searchInput.value.trim()) return;
+      exIdx = (exIdx + 1) % exampleQueries.length;
+      searchInput.placeholder = "Try: " + exampleQueries[exIdx] + " — search subjects, claims & sources…";
+    }, 4500);
+    $$(".se-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        const q = pill.getAttribute("data-q") || "";
+        searchInput.value = q;
+        searchInput.focus();
+        runSearch(q);
+      });
+    });
+
+    // Right rail manager: Activity Stream vs Permanent Discoveries Rail (Fix 7)
     const ws = $(".workspace");
     const streamBtn = $("#btn-stream-toggle");
-    function setStreamOpen(open) {
+    const discBtn = $("#btn-discoveries-toggle");
+    const streamPanel = $("#activity-stream");
+    const discPanel = $("#discoveries-panel");
+
+    function setRightRail(which) {
+      STATE.activeRail = which;
+      const open = Boolean(which);
       ws.classList.toggle("stream-collapsed", !open);
-      streamBtn.classList.toggle("active", open);
-      streamBtn.setAttribute("aria-pressed", String(open));
+      if (streamPanel) streamPanel.hidden = which !== "stream";
+      if (discPanel) discPanel.hidden = which !== "discoveries";
+      if (streamBtn) {
+        streamBtn.classList.toggle("active", which === "stream");
+        streamBtn.setAttribute("aria-pressed", String(which === "stream"));
+      }
+      if (discBtn) {
+        discBtn.classList.toggle("active", which === "discoveries");
+        discBtn.setAttribute("aria-pressed", String(which === "discoveries"));
+      }
       setTimeout(resizeCanvas, 30);
     }
-    if (window.innerWidth <= 1100) setStreamOpen(false);
-    streamBtn.addEventListener("click", () => setStreamOpen(ws.classList.contains("stream-collapsed")));
-    $("#btn-stream-close").addEventListener("click", () => setStreamOpen(false));
+    window.__CW_SET_RAIL__ = setRightRail;
+
+    if (window.innerWidth <= 1100) setRightRail(null);
+    else setRightRail("stream");
+
+    streamBtn.addEventListener("click", () => setRightRail(STATE.activeRail === "stream" ? null : "stream"));
+    $("#btn-stream-close").addEventListener("click", () => setRightRail(null));
+    if (discBtn) {
+      discBtn.addEventListener("click", () => {
+        renderDiscoveriesRail(null);
+        setRightRail(STATE.activeRail === "discoveries" ? null : "discoveries");
+      });
+    }
+    const discClose = $("#btn-discoveries-close");
+    if (discClose) discClose.addEventListener("click", () => setRightRail(null));
+    const heroDisc = $("#btn-open-discoveries");
+    if (heroDisc) {
+      heroDisc.addEventListener("click", () => {
+        renderDiscoveriesRail(null);
+        setRightRail("discoveries");
+      });
+    }
 
     $$(".sf-chip").forEach(ch => {
       ch.addEventListener("click", () => {
@@ -1576,10 +2286,14 @@
 
   /* ---------------- Boot ---------------- */
   async function boot(explicitApi) {
+    initSinceLastVisit();
     await initDataMode(explicitApi);
     const lmData = await apiGetLandmass();
     STATE.landmasses = (lmData.landmasses || []).filter(l => l.corpus_id !== "confessionals");
     STATE.collisions = lmData.collisions || [];
+    STATE.collisionPairs = lmData.collision_pairs || [];
+    STATE.discoveries = lmData.discoveries || STATE.collisions.filter(c => c.is_graded);
+    STATE.webConstellation = lmData.web_constellation || null;
 
     const sel = $("#corpus-select");
     sel.innerHTML = STATE.landmasses.map(l =>
@@ -1590,7 +2304,32 @@
 
     resizeCanvas();
     await refreshStream();
-    await enterLandmassDepth();
+    renderDiscoveriesRail(null);
+    renderSinceStrip();
+
+    // Fix 8: Resolve cold deep links (?subject=<id> or ?corpus=<id> or #subject=...)
+    const params = new URLSearchParams(window.location.search);
+    const hashParams = new URLSearchParams((window.location.hash || "").replace(/^#/, ""));
+    const deepSubject = params.get("subject") || hashParams.get("subject");
+    const deepCorpus = params.get("corpus") || hashParams.get("corpus");
+
+    if (deepSubject) {
+      let targetCorpus = inferCorpusFromSubjectId(deepSubject);
+      if (!targetCorpus) {
+        try {
+          const card = await apiGetSubject(deepSubject, null);
+          targetCorpus = card.corpus_id || "music";
+        } catch (_) {
+          targetCorpus = "music";
+        }
+      }
+      await enterClusterDepth(targetCorpus, deepSubject, true);
+      await openSubjectCard(deepSubject, targetCorpus);
+    } else if (deepCorpus && STATE.landmasses.some(l => l.corpus_id === deepCorpus)) {
+      await enterClusterDepth(deepCorpus, null, true);
+    } else {
+      await enterLandmassDepth(true);
+    }
 
     // Live polling every 25s when connected to Bee API
     if (STATE.pollTimer) clearInterval(STATE.pollTimer);
@@ -1607,7 +2346,10 @@
       triggerDig,
       submitAddToGraph,
       runSearch,
-      openOpsModal
+      openOpsModal,
+      renderDiscoveriesRail,
+      renderSinceStrip,
+      setRightRail: window.__CW_SET_RAIL__
     };
   }
 
