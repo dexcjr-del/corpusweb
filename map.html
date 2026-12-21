@@ -30,7 +30,7 @@
   </div>
   <div class="map-intro">
     <h1>Where separate corpora <em>collide</em></h1>
-    <p>Each glowing landmass is one corpus. A line between two landmasses is a <strong>bridge</strong>: the same person, place, motif, or question shows up in both. Tap a landmass or a bridge to see exactly why, and how well it is proven. <strong>Silas</strong> is sovereign — it keeps its own manuscript proof standard.</p>
+    <p>Each glowing landmass is one corpus. A line between two landmasses is a <strong>bridge</strong>: the same person, place, motif, or question shows up in both. Tap a landmass or a bridge to see exactly why, and how well it is proven. Double-tap a landmass, or press <strong>Dive in</strong>, to zoom inside its micro-universe. <strong>Silas</strong> is sovereign — it keeps its own manuscript proof standard.</p>
   </div>
 </header>
 
@@ -42,6 +42,27 @@
   <div class="counter"><span class="counter-value" id="c-themes">—</span><span class="counter-label">Silas verified themes <small id="c-themes-sub"></small></span></div>
   <div class="counter"><span class="counter-value" id="c-corpora">—</span><span class="counter-label">Corpus landmasses</span></div>
   <div class="counter-stamp" id="c-stamp">Loading snapshot…</div>
+</section>
+
+
+<section class="drill-nav" id="drill-nav" aria-label="Drilldown navigation">
+  <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
+  <div class="drill-controls">
+    <button type="button" class="drill-btn" id="btn-dive" title="Zoom inside the selected corpus or cell">&#8853; Dive in</button>
+    <button type="button" class="drill-btn" id="btn-up" title="Zoom out one level">&#8854; Up</button>
+    <button type="button" class="drill-btn" id="btn-universe" title="Back to the universe view">Universe</button>
+    <span class="depth-pill" id="depth-pill">L0 &middot; Universe</span>
+  </div>
+</section>
+
+<section class="growth" id="growth" aria-label="House Growth Pulse">
+  <button type="button" class="growth-toggle" id="growth-toggle" aria-expanded="false" aria-controls="growth-body">
+    <span class="growth-dot" aria-hidden="true"></span>
+    <strong>House Growth Pulse</strong>
+    <span class="growth-summary" id="growth-summary">Loading&hellip;</span>
+    <span class="growth-caret" aria-hidden="true">&#9662;</span>
+  </button>
+  <div class="growth-body" id="growth-body" hidden></div>
 </section>
 
 <section class="tier-bar" aria-label="Filter by proof tier">
@@ -93,5 +114,6 @@
 </footer>
 
 <script src="assets/map.js"></script>
+<script src="assets/fractal.js"></script>
 </body>
 </html>

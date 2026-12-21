@@ -207,6 +207,7 @@
         if (!linked) grp.classList.add("dim");
       }
       grp.addEventListener("click", function () { selectLand(l.id); });
+      grp.addEventListener("dblclick", function () { document.dispatchEvent(new CustomEvent("corpusweb:dive", { detail: { id: l.id } })); });
       grp.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectLand(l.id); } });
       g.appendChild(grp);
     });
@@ -417,6 +418,7 @@
       history.replaceState(null, "", u.toString());
     }
     rerender();
+    document.dispatchEvent(new CustomEvent("corpusweb:tier", { detail: { tier: t } }));
   }
 
   function init() {
@@ -439,6 +441,8 @@
       if (focus && POS[focus]) state.selected = { type: "land", id: focus };
       setTier(q, false);
       $("footer-honesty").textContent = (d.honesty_notes || []).join(" ");
+      window.__CORPUSWEB_MAP__ = { data: d, tier: function () { return state.tier; }, selected: function () { return state.selected; } };
+      document.dispatchEvent(new CustomEvent("corpusweb:snapshot", { detail: d }));
     }).catch(function (e) {
       $("c-stamp").textContent = "Snapshot unavailable: " + e.message;
     });

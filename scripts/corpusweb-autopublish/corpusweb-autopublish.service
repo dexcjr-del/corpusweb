@@ -1,0 +1,11 @@
+[Unit]
+Description=Corpus Web autopublish (read-only refresh, fail-closed privacy gate, publish only on real change)
+After=network-online.target
+
+[Service]
+Type=oneshot
+Slice=carteros-background.slice
+WorkingDirectory=/home/dex/carter-os/lanes/corpusweb-autopublish
+ExecStart=/usr/bin/python3 /home/dex/carter-os/lanes/corpusweb-autopublish/autopublish.py
+Nice=12
+TimeoutStartSec=10min
