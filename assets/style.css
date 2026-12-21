@@ -953,3 +953,32 @@ button, .mode-pill, .top-btn, .depth-tab, .mini-btn, .btn-gold, .btn-ghost, .sf-
     min-height: 520px;
   }
 }
+
+/* Clean cluster labels + pager (zero-overlap label engine) */
+#cluster-labels {
+  position: absolute; inset: 0; pointer-events: none; z-index: 6; overflow: hidden;
+}
+#cluster-labels .cl-label {
+  position: absolute; white-space: nowrap;
+  padding: 3px 9px; border-radius: 999px;
+  background: rgba(8, 12, 22, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: #efe7d6; font: 500 12.5px Inter, system-ui, sans-serif; line-height: 16px;
+  letter-spacing: 0.01em;
+  transition: opacity 160ms ease;
+}
+#cluster-labels .cl-label.stub { color: rgba(214, 204, 186, 0.82); }
+#cluster-labels .cl-label.group { color: #fff4fb; font-weight: 600; font-size: 14px; border-color: rgba(247, 120, 186, 0.35); }
+#cluster-labels .cl-label.top {
+  z-index: 9; color: #fff7e6; font-weight: 600;
+  background: rgba(8, 12, 22, 0.96); border-color: rgba(242, 213, 155, 0.7);
+  box-shadow: 0 0 14px rgba(242, 213, 155, 0.25);
+}
+#cluster-pager {
+  position: static; z-index: 20;
+  display: flex; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 999px;
+  background: rgba(8, 12, 22, 0.86); border: 1px solid rgba(255,255,255,0.1);
+  color: #e8e0cf; font: 500 12px Inter, system-ui, sans-serif;
+}
+#cluster-pager[hidden] { display: none; }
+#cluster-pager button[disabled] { opacity: 0.4; cursor: default; }

@@ -7,7 +7,7 @@
   var TIER_COLOR = { DOCUMENTED: "#f2c14e", ATTESTED: "#5ab0ff", ASSERTED: "#c39bff", CANDIDATE: "#aab4c8" };
   var TIER_LABEL = { DOCUMENTED: "DOCUMENTED", ATTESTED: "ATTESTED", ASSERTED: "ASSERTED", CANDIDATE: "CANDIDATE — UNGRADED" };
   var LEVEL_NAME = ["Universe", "Corpus", "Topic cell", "Sub-nodes", "Deep node"];
-  var PAGE = 36;
+  var PAGE = 12;
 
   var D = null, N = {}, KIDS = {}, LINKS = [], CORPUS = {};
   var F = { path: [], focus: null, tier: "ALL", page: 0, highlight: null };
@@ -174,6 +174,114 @@
     if (g) g.innerHTML = "";
   }
 
+
+  // ------------------------------------------------------------ pan & zoom camera
+  var CAM = { k: 1, x: 0, y: 0 };
+  function cameraGroup() {
+    var svg = svgRoot();
+    if (!svg) return null;
+    var cam = $("map-camera");
+    if (!cam) {
+      cam = el("g", { id: "map-camera" });
+      ["stars", "arcs", "lands"].forEach(function (id) { var n = $(id); if (n) cam.appendChild(n); });
+      svg.appendChild(cam);
+    }
+    var fr = $("fractal");
+    if (fr && fr.parentNode !== cam) cam.appendChild(fr);
+    return cam;
+  }
+  function applyCamera() {
+    var cam = cameraGroup();
+    if (cam) cam.setAttribute("transform", "translate(" + CAM.x + " " + CAM.y + ") scale(" + CAM.k + ")");
+  }
+  function resetCamera() { CAM.k = 1; CAM.x = 0; CAM.y = 0; applyCamera(); }
+  function svgPoint(evt) {
+    var svg = svgRoot();
+    var pt = svg.createSVGPoint();
+    pt.x = evt.clientX; pt.y = evt.clientY;
+    var m = svg.getScreenCTM();
+    return m ? pt.matrixTransform(m.inverse()) : { x: 0, y: 0 };
+  }
+  function zoomAt(factor, p) {
+    var nk = Math.max(0.6, Math.min(6, CAM.k * factor));
+    CAM.x = p.x - (p.x - CAM.x) * (nk / CAM.k);
+    CAM.y = p.y - (p.y - CAM.y) * (nk / CAM.k);
+    CAM.k = nk;
+    applyCamera();
+  }
+  function wireCamera() {
+    var svg = svgRoot();
+    if (!svg || svg.dataset.camera === "1") return;
+    svg.dataset.camera = "1";
+    cameraGroup();
+    svg.style.touchAction = "none";
+    svg.style.cursor = "grab";
+    svg.addEventListener("wheel", function (e) {
+      e.preventDefault();
+      zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, svgPoint(e));
+    }, { passive: false });
+    var drag = null, moved = false;
+    var pointers = new Map(), pinch = 0, pinchK = 1;
+    svg.addEventListener("pointerdown", function (e) {
+      pointers.set(e.pointerId, svgPoint(e));
+      if (pointers.size === 2) {
+        var pts = Array.from(pointers.values());
+        pinch = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y); pinchK = CAM.k; drag = null; return;
+      }
+      var p = svgPoint(e);
+      drag = { x: p.x, y: p.y, cx: CAM.x, cy: CAM.y };
+      moved = false;
+    });
+    svg.addEventListener("pointermove", function (e) {
+      if (pointers.has(e.pointerId)) pointers.set(e.pointerId, svgPoint(e));
+      if (pointers.size === 2 && pinch > 2) {
+        var pts = Array.from(pointers.values());
+        var d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        var mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
+        zoomAt((pinchK * d / pinch) / CAM.k, mid);
+        moved = true;
+        return;
+      }
+      if (!drag) return;
+      var p = svgPoint(e);
+      var dx = p.x - drag.x, dy = p.y - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3) { moved = true; svg.style.cursor = "grabbing"; }
+      if (!moved) return;
+      CAM.x = drag.cx + dx; CAM.y = drag.cy + dy;
+      applyCamera();
+    });
+    function end(e) {
+      pointers.delete(e.pointerId);
+      drag = null;
+      svg.style.cursor = "grab";
+      if (moved) {
+        // swallow the click that follows a drag so panning never selects a cell
+        var stop = function (ce) { ce.stopPropagation(); ce.preventDefault(); svg.removeEventListener("click", stop, true); };
+        svg.addEventListener("click", stop, true);
+        setTimeout(function () { svg.removeEventListener("click", stop, true); }, 0);
+      }
+      moved = false;
+    }
+    svg.addEventListener("pointerup", end);
+    svg.addEventListener("pointercancel", end);
+    svg.addEventListener("dblclick", function (e) {
+      if (e.target === svg) resetCamera();
+    });
+    var wrap = document.querySelector(".map-canvas-wrap");
+    if (wrap && !$("map-camera-controls")) {
+      var box = document.createElement("div");
+      box.id = "map-camera-controls";
+      box.innerHTML = '<button type="button" data-cam="in" title="Zoom in">+</button><button type="button" data-cam="out" title="Zoom out">−</button><button type="button" data-cam="reset" title="Reset view">Reset View</button>';
+      wrap.appendChild(box);
+      box.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-cam]");
+        if (!b) return;
+        if (b.dataset.cam === "reset") resetCamera();
+        else zoomAt(b.dataset.cam === "in" ? 1.25 : 0.8, { x: 500, y: 360 });
+      });
+    }
+  }
+
   function ensureLayer() {
     var svg = svgRoot();
     var g = $("fractal");
@@ -200,6 +308,8 @@
 
   function render() {
     renderCrumbs();
+    wireCamera();
+    resetCamera();
     if (!F.path.length) {
       setL0Visible(true);
       clearFractal();
@@ -321,9 +431,10 @@
       grp.appendChild(el("circle", { cx: p.x, cy: p.y, r: 20, fill: col, opacity: "0.35", filter: "url(#fr-glow)" }));
       grp.appendChild(el("circle", { cx: p.x, cy: p.y, r: 15, fill: "rgba(5,8,18,0.95)", stroke: col, "stroke-width": 2.5 }));
       grp.appendChild(el("text", { x: p.x, y: p.y + 4.5, "text-anchor": "middle", "class": "portal-count" }, String(list.length)));
-      var tx = p.left ? p.x + 22 : p.x - 22;
-      var ty = p.y - 22;
-      grp.appendChild(el("text", { x: tx, y: ty, "text-anchor": p.left ? "start" : "end", "class": "portal-label", fill: col }, "→ " + cname(oc)));
+      // Label sits outside the membrane, beyond the portal, so it never lands on a cell label.
+      var tx = p.left ? p.x - 22 : p.x + 22;
+      var ty = p.y + 4;
+      grp.appendChild(el("text", { x: tx, y: ty, "text-anchor": p.left ? "end" : "start", "class": "portal-label", fill: col }, "→ " + cname(oc)));
       var label = list.length + " cross-corpus link" + (list.length === 1 ? "" : "s") + " to " + cname(oc);
       grp.appendChild(el("title", null, label));
       grp.setAttribute("aria-label", label + ". Open list.");
@@ -726,7 +837,7 @@
     render();
   }
 
-  document.addEventListener("corpusweb:snapshot", function (e) { boot(e.detail); });
+  document.addEventListener("corpusweb:snapshot", function (e) { boot(e.detail); wireCamera(); });
   document.addEventListener("corpusweb:dive", function (e) { if (e.detail && N[e.detail.id]) diveInto(e.detail.id); });
   document.addEventListener("corpusweb:tier", function (e) {
     F.tier = e.detail.tier;

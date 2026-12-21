@@ -110,6 +110,7 @@
     <!-- Cluster Toolbar (shown when zoomed into a corpus cluster) -->
     <div class="cluster-bar" id="cluster-bar" hidden>
       <button type="button" class="mini-btn" id="btn-back-landmass" title="Zoom back out to the Observatory">← Observatory</button>
+      <button type="button" class="mini-btn" id="btn-back-groups" title="Back to the sub-cell groups" hidden>← All groups</button>
       <label class="corpus-select-wrap">
         <span class="sr-only">Active corpus</span>
         <select id="corpus-select" aria-label="Select corpus cluster"></select>
@@ -150,7 +151,7 @@
       <button type="button" class="zoom-btn" id="btn-zoom-in" title="Zoom in">+</button>
       <input type="range" id="zoom-slider" min="60" max="260" value="100" aria-label="Continuous zoom level">
       <button type="button" class="zoom-btn" id="btn-zoom-out" title="Zoom out">−</button>
-      <button type="button" class="zoom-btn zoom-fit" id="btn-zoom-fit" title="Reset view">Fit</button>
+      <button type="button" class="zoom-btn zoom-fit" id="btn-zoom-fit" title="Reset view">Reset View</button>
     </div>
 
     <!-- Bottom Legend Pill -->

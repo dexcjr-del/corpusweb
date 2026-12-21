@@ -409,6 +409,7 @@
     canvas.height = Math.round(STATE.h * STATE.dpr);
     ctx.setTransform(STATE.dpr, 0, 0, STATE.dpr, 0, 0);
     layoutLandmasses();
+    if (STATE.depth === "cluster" && STATE.clusterAllNodes) { layoutCleanCluster(); fitView(); return; }
     draw();
   }
 
@@ -552,79 +553,162 @@
     }
   }
 
-  /**
-   * Restores the ORIGINAL dense circular Collision cluster packing (commit b807881):
-   * golden-angle phyllotaxis disk + crisp spring-repulsion settle, zero idle jitter.
-   */
-  function layoutDenseCircularCluster(nodes, edges, isFocus) {
-    const ns = nodes.map((n, i) => {
-      const depthScore = (n.child_count || 0) * 3 + Math.min(30, (n.claim_count || 0) * 0.45) + (n.kind === "sub_corpus" ? 6 : 0);
-      const isStub = n.enrichment_state === "stub" || ((n.claim_count || 0) === 0 && (n.child_count || 0) === 0);
-      const radius = isFocus && n.id === STATE.focusSubjectId
-        ? 18
-        : Math.max(6.5, Math.min(17, 6.5 + Math.sqrt(Math.max(0, depthScore)) * 2.1));
-      let x = 0, y = 0;
-      if (isFocus && n.id === STATE.focusSubjectId) {
-        x = 0; y = 0;
-      } else {
-        // Original b807881 dense circular phyllotaxis
-        const ga = i * 2.39996;
-        const rr = isFocus ? (86 + (i % 2) * 28) : (18 + Math.sqrt(i + 0.5) * 26);
-        x = Math.cos(ga) * rr;
-        y = Math.sin(ga) * rr;
-      }
-      return Object.assign({}, n, { x, y, vx: 0, vy: 0, r: radius, isStub });
-    });
+  /* ---------------- Clean cluster layout: sub-cells, spacious rings, full-viewport fit ---------------- */
+  const CLUSTER_GROUP_AT = 13;   // more than 12 direct children -> group into sub-cells
+  const CLUSTER_PAGE = 12;       // at most 12 nodes per view inside a sub-cell
+  const FAMILY_OF = {
+    person: "people", symbol: "symbols", motif: "symbols", tradition: "symbols",
+    work: "works", external_reference: "refs", boundary: "refs"
+  };
+  function familyLabel(fam, corpus) {
+    if (fam === "people") return corpus === "music" ? "Artists" : "People";
+    if (fam === "symbols") return "Symbols & Motifs";
+    if (fam === "works") return "Works";
+    if (fam === "refs") return "Cross-Corpus References";
+    const s = String(fam || "subjects").replace(/_/g, " ");
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
 
-    const byId = {};
-    ns.forEach((n, i) => { byId[n.id] = i; });
-    const edgeIdx = [];
-    (edges || []).forEach(e => {
-      const a = byId[e.source_id], b = byId[e.target_id];
-      if (a !== undefined && b !== undefined && a !== b) edgeIdx.push([a, b, e]);
+  function clusterDegrees() {
+    const deg = {};
+    const ids = new Set((STATE.clusterAllNodes || []).map(n => n.id));
+    (STATE.clusterAllEdges || []).forEach(e => {
+      deg[e.source_id] = (deg[e.source_id] || 0) + 1;
+      deg[e.target_id] = (deg[e.target_id] || 0) + 1;
+      if (!ids.has(e.source_id) || !ids.has(e.target_id) || e.is_collision) {
+        if (ids.has(e.source_id)) deg[e.source_id] += 2;
+        if (ids.has(e.target_id)) deg[e.target_id] += 2;
+      }
     });
+    return deg;
+  }
 
-    // Tight circular force settle (b807881 feel — dense, readable, zero overlap, zero idle motion)
-    const iters = ns.length > 120 ? 110 : 180;
-    for (let it = 0; it < iters; it++) {
-      const k = 1 - it / iters;
-      for (let i = 0; i < ns.length; i++) {
-        const a = ns[i];
-        // Gentle radial gravity toward dense circle center
-        a.vx -= a.x * 0.0085 * k;
-        a.vy -= a.y * 0.0085 * k;
-        for (let j = i + 1; j < ns.length; j++) {
-          const b = ns[j];
-          let dx = a.x - b.x, dy = a.y - b.y;
-          let dist = Math.hypot(dx, dy) || 0.01;
-          const minDist = a.r + b.r + 12;
-          if (dist < minDist * 1.9) {
-            const push = (dist < minDist ? (minDist - dist) * 0.28 : (180 / (dist * dist + 20))) * k;
-            const ux = dx / dist, uy = dy / dist;
-            a.vx += ux * push; a.vy += uy * push;
-            b.vx -= ux * push; b.vy -= uy * push;
-          }
-        }
+  function clusterGroups() {
+    const all = STATE.clusterAllNodes || [];
+    if (STATE.focusSubjectId || all.length <= CLUSTER_GROUP_AT) return null;
+    const fams = {};
+    all.forEach(n => {
+      const f = FAMILY_OF[n.original_kind] || n.original_kind || "subjects";
+      (fams[f] = fams[f] || []).push(n);
+    });
+    let keys = Object.keys(fams);
+    if (keys.length < 2) {
+      // One kind only: split into balanced orbital groups of <= 12.
+      const deg = clusterDegrees();
+      const sorted = all.slice().sort((a, b) => (deg[b.id] || 0) - (deg[a.id] || 0) || String(a.name).localeCompare(String(b.name)));
+      const parts = Math.ceil(sorted.length / CLUSTER_PAGE);
+      const size = Math.ceil(sorted.length / parts);
+      const groups = [];
+      for (let p = 0; p < parts; p++) {
+        const members = sorted.slice(p * size, (p + 1) * size);
+        groups.push({ key: "part" + p, label: "Group " + (p + 1), members });
       }
-      for (const [ai, bi] of edgeIdx) {
-        const a = ns[ai], b = ns[bi];
-        const dx = b.x - a.x, dy = b.y - a.y;
-        const dist = Math.hypot(dx, dy) || 1;
-        const target = isFocus ? 96 : 64;
-        const pull = (dist - target) * 0.018 * k;
-        const ux = dx / dist, uy = dy / dist;
-        a.vx += ux * pull; a.vy += uy * pull;
-        b.vx -= ux * pull; b.vy -= uy * pull;
-      }
-      for (const a of ns) {
-        if (isFocus && a.id === STATE.focusSubjectId) { a.x = 0; a.y = 0; a.vx = 0; a.vy = 0; continue; }
-        a.vx *= 0.82; a.vy *= 0.82;
-        a.x += a.vx; a.y += a.vy;
-      }
+      return groups;
     }
+    return keys.map(k => ({ key: k, label: familyLabel(k, STATE.activeCorpus), members: fams[k] }))
+      .sort((a, b) => b.members.length - a.members.length);
+  }
 
-    STATE.clusterNodes = ns;
-    STATE.clusterEdges = edges || [];
+  function decorateNode(n) {
+    const depthScore = (n.child_count || 0) * 3 + Math.min(30, (n.claim_count || 0) * 0.45) + (n.kind === "sub_corpus" ? 6 : 0);
+    const isStub = n.enrichment_state === "stub" || ((n.claim_count || 0) === 0 && (n.child_count || 0) === 0);
+    const radius = STATE.focusSubjectId && n.id === STATE.focusSubjectId
+      ? 22
+      : Math.max(11, Math.min(22, 11 + Math.sqrt(Math.max(0, depthScore)) * 2.2));
+    return Object.assign({}, n, { x: 0, y: 0, r: radius, isStub });
+  }
+
+  /** Spacious layout in screen pixels (world units == CSS px at fit scale 1). */
+  function spaciousPlace(items, W, H) {
+    const n = items.length;
+    if (!n) return;
+    const topPad = 118, botPad = 64, sidePad = 70;
+    const aw = Math.max(240, W * 0.86 - sidePad * 0.4);
+    const ah = Math.max(220, (H - topPad - botPad) * 0.92);
+    const cx = 0, cy = (topPad - botPad) / 2;
+    if (n === 1) { items[0].x = cx; items[0].y = cy; return; }
+    const focus = STATE.focusSubjectId ? items.find(it => it.id === STATE.focusSubjectId) : null;
+    let ring = items;
+    if (focus) {
+      focus.x = cx; focus.y = cy;
+      ring = items.filter(it => it !== focus);
+    }
+    const m = ring.length;
+    if (!m) return;
+    // Choose rows x cols that best match the available aspect ratio.
+    const aspect = aw / ah;
+    let best = null;
+    for (let rows = 1; rows <= m; rows++) {
+      const cols = Math.ceil(m / rows);
+      const sx = aw / cols, sy = ah / rows;
+      const spacing = Math.min(sx, sy);
+      const score = spacing - Math.abs(Math.log((cols / rows) / aspect)) * 18;
+      if (!best || score > best.score) best = { rows, cols, sx, sy, score };
+    }
+    if (focus) {
+      // Neighbours on an ellipse around the focused subject.
+      const rx = aw / 2 - 40, ry = ah / 2 - 30;
+      ring.forEach((it, i) => {
+        const a = -Math.PI / 2 + (i / m) * Math.PI * 2;
+        it.x = cx + Math.cos(a) * rx * 0.82;
+        it.y = cy + Math.sin(a) * ry * 0.82;
+      });
+      return;
+    }
+    const { rows, cols, sx, sy } = best;
+    ring.forEach((it, i) => {
+      const row = Math.floor(i / cols), col = i % cols;
+      const inRow = Math.min(cols, m - row * cols);
+      it.x = cx + (col - (inRow - 1) / 2) * sx;
+      it.y = cy + (row - (rows - 1) / 2) * sy;
+    });
+  }
+
+  function layoutCleanCluster() {
+    const W = STATE.w || 1200, H = STATE.h || 700;
+    const groups = clusterGroups();
+    STATE.clusterGroupList = groups;
+    let visible, edges;
+    const allEdges = STATE.clusterAllEdges || [];
+    if (groups && !STATE.clusterGroup) {
+      // Sub-cell overview
+      STATE.clusterPages = 1; STATE.clusterPage = 0;
+      visible = groups.map(g => ({
+        id: "group:" + g.key, name: g.label, isGroup: true, groupKey: g.key,
+        memberCount: g.members.length, child_count: 0, claim_count: 0,
+        corpus_id: STATE.activeCorpus, x: 0, y: 0,
+        r: Math.max(34, Math.min(64, 30 + Math.sqrt(g.members.length) * 7)),
+        isStub: false
+      }));
+      edges = [];
+    } else {
+      let pool = STATE.clusterAllNodes || [];
+      if (groups && STATE.clusterGroup) {
+        const g = groups.find(x => x.key === STATE.clusterGroup);
+        if (g) pool = g.members; else STATE.clusterGroup = null;
+      }
+      const deg = clusterDegrees();
+      pool = pool.slice().sort((a, b) => (deg[b.id] || 0) - (deg[a.id] || 0) || String(a.name).localeCompare(String(b.name)));
+      const pages = Math.max(1, Math.ceil(pool.length / CLUSTER_PAGE));
+      STATE.clusterPages = pages;
+      if (STATE.clusterPage >= pages) STATE.clusterPage = pages - 1;
+      if (STATE.clusterPage < 0) STATE.clusterPage = 0;
+      visible = pool.slice(STATE.clusterPage * CLUSTER_PAGE, STATE.clusterPage * CLUSTER_PAGE + CLUSTER_PAGE).map(decorateNode);
+      const ids = new Set(visible.map(v => v.id));
+      edges = allEdges.filter(e => ids.has(e.source_id) && ids.has(e.target_id));
+    }
+    spaciousPlace(visible, W, H);
+    visible.forEach(v => { v.degree = 0; });
+    const deg = clusterDegrees();
+    visible.forEach(v => { v.degree = v.isGroup ? v.memberCount : (deg[v.id] || 0); });
+    STATE.clusterNodes = visible;
+    STATE.clusterEdges = edges;
+  }
+
+  function layoutDenseCircularCluster(nodes, edges, isFocus) {
+    STATE.clusterAllNodes = (nodes || []).slice();
+    STATE.clusterAllEdges = (edges || []).slice();
+    layoutCleanCluster();
   }
 
   function fitView() {
@@ -658,13 +742,8 @@
       STATE.ox = STATE.w / 2 - cx * STATE.scale;
       STATE.oy = padTop + availH / 2 - cy * STATE.scale;
     } else {
-      let maxR = 140;
-      for (const n of STATE.clusterNodes) {
-        const d = Math.hypot(n.x, n.y) + n.r + 36;
-        if (d > maxR) maxR = d;
-      }
-      const pad = Math.min(STATE.w, STATE.h) * 0.44;
-      STATE.scale = Math.max(0.55, Math.min(1.65, pad / maxR));
+      // Cluster layout is computed in CSS pixels for the current canvas, so fit = scale 1.
+      STATE.scale = 1;
     }
     syncZoomSlider();
     draw();
@@ -949,21 +1028,7 @@
     const byId = {};
     STATE.clusterNodes.forEach(n => { byId[n.id] = n; });
 
-    // Subtle circular cluster boundary ring
-    let maxR = 110;
-    STATE.clusterNodes.forEach(n => {
-      const d = Math.hypot(n.x, n.y) + n.r + 18;
-      if (d > maxR) maxR = d;
-    });
     const col = corpusColor(STATE.activeCorpus);
-    ctx.save();
-    ctx.beginPath();
-    ctx.arc(0, 0, maxR, 0, Math.PI * 2);
-    ctx.strokeStyle = hexRgba(col, 0.16);
-    ctx.lineWidth = 1;
-    ctx.setLineDash([4, 6]);
-    ctx.stroke();
-    ctx.restore();
 
     // Edges
     STATE.clusterEdges.forEach(e => {
@@ -989,14 +1054,34 @@
       ctx.restore();
     });
 
+    // Hovered / selected node: its connecting lines come to the top layer
+    const hot = STATE.hoveredId || STATE.selectedId;
+    if (hot) {
+      STATE.clusterEdges.forEach(e => {
+        if (e.source_id !== hot && e.target_id !== hot) return;
+        const a = byId[e.source_id], b = byId[e.target_id];
+        if (!a || !b) return;
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(a.x, a.y);
+        ctx.lineTo(b.x, b.y);
+        ctx.strokeStyle = "rgba(255, 226, 160, 0.95)";
+        ctx.lineWidth = 2.4 / Math.sqrt(STATE.scale);
+        ctx.stroke();
+        ctx.restore();
+      });
+    }
+
     // Collision membership lookup
     const colNodeIds = new Set();
     STATE.clusterEdges.forEach(e => {
       if (e.is_collision) { colNodeIds.add(e.source_id); colNodeIds.add(e.target_id); }
     });
 
-    // Nodes (dense circular collision dots)
-    STATE.clusterNodes.forEach(n => {
+    // Nodes (hovered node painted last so it sits on the top layer)
+    const paintOrder = STATE.clusterNodes.slice().sort((a, b) =>
+      ((a.id === STATE.hoveredId || a.id === STATE.selectedId) ? 1 : 0) - ((b.id === STATE.hoveredId || b.id === STATE.selectedId) ? 1 : 0));
+    paintOrder.forEach(n => {
       const hovered = STATE.hoveredId === n.id;
       const selected = STATE.selectedId === n.id;
       const nCol = corpusColor(n.corpus_id || STATE.activeCorpus);
@@ -1033,6 +1118,39 @@
       }
 
       // Core node dot
+      if (n.isGroup) {
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+        ctx.fillStyle = hexRgba(nCol, 0.16);
+        ctx.fill();
+        ctx.lineWidth = hovered ? 3 : 2;
+        ctx.strokeStyle = hexRgba(nCol, hovered ? 1 : 0.8);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, Math.max(4, n.r - 7), 0, Math.PI * 2);
+        ctx.strokeStyle = hexRgba(nCol, 0.45);
+        ctx.lineWidth = 1;
+        ctx.setLineDash([2, 6]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        // member preview dots inside the sub-cell
+        const dots = Math.min(n.memberCount, 12);
+        for (let i = 0; i < dots; i++) {
+          const a = -Math.PI / 2 + (i / dots) * Math.PI * 2;
+          ctx.beginPath();
+          ctx.arc(n.x + Math.cos(a) * n.r * 0.66, n.y + Math.sin(a) * n.r * 0.66, Math.max(2.5, 4 / Math.sqrt(STATE.scale)), 0, Math.PI * 2);
+          ctx.fillStyle = hexRgba(nCol, 0.85);
+          ctx.fill();
+        }
+        ctx.font = "600 " + Math.round(Math.max(15, n.r * 0.5)) + "px Inter, system-ui, sans-serif";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillStyle = "#fff4fb";
+        ctx.fillText(String(n.memberCount), n.x, n.y + 1);
+        ctx.textBaseline = "alphabetic";
+        return;
+      }
+      // Core node dot
       ctx.beginPath();
       ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
       ctx.fillStyle = n.isStub ? hexRgba(nCol, 0.36) : hexRgba(nCol, 0.90);
@@ -1049,17 +1167,100 @@
         ctx.fillText("+" + n.child_count, n.x, n.y + 3);
       }
 
-      // Clean non-cluttered labels
-      const showLabel = hovered || selected || isRich || isCol || STATE.clusterNodes.length <= 24 || STATE.scale > 1.1;
-      if (showLabel) {
-        ctx.font = (selected || hovered || isRich ? "600 11.5px " : "10.5px ") + "Inter, system-ui, sans-serif";
-        ctx.textAlign = "center";
-        ctx.fillStyle = (selected || hovered) ? "#fff7e6" : (n.isStub ? "rgba(207, 197, 177, 0.65)" : "#e8e0cf");
-        const label = n.name.length > 26 ? n.name.slice(0, 24) + "…" : n.name;
-        ctx.fillText(label, n.x, n.y + n.r + 13);
+    });
+    drawClusterLabels(colNodeIds);
+  }
+
+  /* ---------- HARD ZERO-OVERLAP LABEL ENGINE (screen space) ---------- */
+  const LABEL_PAD = 8;
+  function labelLayer() {
+    let layer = document.getElementById("cluster-labels");
+    if (!layer) {
+      layer = document.createElement("div");
+      layer.id = "cluster-labels";
+      layer.setAttribute("aria-hidden", "true");
+      canvas.parentElement.appendChild(layer);
+    }
+    return layer;
+  }
+  function rectsOverlap(a, b, pad) {
+    return !(a.x + a.w + pad <= b.x || b.x + b.w + pad <= a.x || a.y + a.h + pad <= b.y || b.y + b.h + pad <= a.y);
+  }
+  function rectHitsCircle(rc, c, pad) {
+    const nx = Math.max(rc.x, Math.min(c.x, rc.x + rc.w));
+    const ny = Math.max(rc.y, Math.min(c.y, rc.y + rc.h));
+    return Math.hypot(c.x - nx, c.y - ny) < c.r + pad;
+  }
+  function drawClusterLabels(colNodeIds) {
+    const layer = labelLayer();
+    layer.innerHTML = "";
+    STATE.clusterLabelRects = [];
+    if (STATE.depth !== "cluster") { layer.hidden = true; return; }
+    layer.hidden = false;
+    const k = STATE.scale;
+    const circles = STATE.clusterNodes.map(n => ({
+      id: n.id,
+      x: STATE.ox + n.x * k,
+      y: STATE.oy + n.y * k,
+      r: (n.r + 6) * k
+    }));
+    const prio = n => {
+      if (n.id === STATE.hoveredId) return 0;
+      if (n.id === STATE.selectedId) return 1;
+      if (n.isGroup) return 2;
+      if (colNodeIds && colNodeIds.has(n.id)) return 3;
+      return 4;
+    };
+    const order = STATE.clusterNodes.slice().sort((a, b) => prio(a) - prio(b) || (b.degree || 0) - (a.degree || 0));
+    const placed = [];
+    const chrome = [];
+    ["#cluster-bar", "#focus-bar", ".depth-bar", "#sky-hud", ".zoom-controls", "#stage-legend", "#cluster-pager"].forEach(sel => {
+      const elm = document.querySelector(sel);
+      if (!elm || elm.hidden || elm.offsetParent === null) return;
+      const a = elm.getBoundingClientRect(), c = canvas.getBoundingClientRect();
+      if (a.width && a.height) chrome.push({ x: a.left - c.left, y: a.top - c.top, w: a.width, h: a.height });
+    });
+    order.forEach(n => {
+      const forced = n.id === STATE.hoveredId || n.id === STATE.selectedId;
+      const full = String(n.isGroup ? n.name + " · " + n.memberCount : n.name);
+      const text = forced ? full : (full.length > 22 ? full.slice(0, 21).trimEnd() + "…" : full);
+      const elm = document.createElement("div");
+      elm.className = "cl-label" + (forced ? " top" : "") + (n.isGroup ? " group" : "") + (n.isStub && !n.isGroup ? " stub" : "");
+      elm.textContent = text;
+      elm.dataset.node = n.id;
+      elm.style.visibility = "hidden";
+      layer.appendChild(elm);
+      const w = elm.offsetWidth, h = elm.offsetHeight;
+      const c = circles.find(q => q.id === n.id);
+      const clampX = xx => Math.max(6, Math.min(STATE.w - w - 6, xx));
+      const candidates = [
+        { x: clampX(c.x - w / 2), y: c.y + c.r + 6 },
+        { x: clampX(c.x - w / 2), y: c.y - c.r - 6 - h },
+        { x: c.x + c.r + 8, y: c.y - h / 2 },
+        { x: c.x - c.r - 8 - w, y: c.y - h / 2 },
+      ];
+      const nodeOnScreen = c.x + c.r > 0 && c.x - c.r < STATE.w && c.y + c.r > 0 && c.y - c.r < STATE.h;
+      let chosen = null;
+      for (const cand of candidates) {
+        const rc = { x: cand.x, y: cand.y, w, h };
+        const inside = rc.x >= 4 && rc.y >= 4 && rc.x + w <= STATE.w - 4 && rc.y + h <= STATE.h - 4;
+        if ((!inside || !nodeOnScreen) && !forced) continue;
+        const hitsLabel = placed.some(p => rectsOverlap(rc, p, LABEL_PAD));
+        const hitsNode = circles.some(q => q.id !== n.id && rectHitsCircle(rc, q, 2));
+        const hitsChrome = chrome.some(p => rectsOverlap(rc, p, 4));
+        if (!hitsLabel && !hitsNode && (!hitsChrome || forced)) { chosen = rc; break; }
+        if (forced && !chosen) chosen = rc;
       }
+      if (!chosen) { layer.removeChild(elm); return; }
+      elm.style.left = chosen.x + "px";
+      elm.style.top = chosen.y + "px";
+      elm.style.visibility = "visible";
+      if (forced) layer.appendChild(elm);
+      placed.push(chosen);
+      STATE.clusterLabelRects.push(Object.assign({ id: n.id, text }, chosen));
     });
   }
+
 
   function screenToWorld(px, py) {
     return { x: (px - STATE.ox) / STATE.scale, y: (py - STATE.oy) / STATE.scale };
@@ -1172,6 +1373,50 @@
     return null;
   }
 
+  function enterClusterGroup(key) {
+    STATE.clusterGroup = key || null;
+    STATE.clusterPage = 0;
+    STATE.hoveredId = null;
+    layoutCleanCluster();
+    fitView();
+    updateHud();
+    syncClusterNav();
+  }
+
+  function syncClusterNav() {
+    const back = document.getElementById("btn-back-groups");
+    if (back) {
+      const groups = STATE.clusterGroupList;
+      const g = groups && STATE.clusterGroup ? groups.find(x => x.key === STATE.clusterGroup) : null;
+      back.hidden = !(STATE.depth === "cluster" && g);
+      if (g) back.textContent = "← All groups";
+    }
+    let pager = document.getElementById("cluster-pager");
+    if (!pager) {
+      pager = document.createElement("div");
+      pager.id = "cluster-pager";
+      pager.innerHTML = '<button type="button" class="mini-btn" data-pg="-1">‹ Prev</button><span id="cluster-pager-text"></span><button type="button" class="mini-btn" data-pg="1">Next ›</button>';
+      (document.getElementById("cluster-bar") || canvas.parentElement).appendChild(pager);
+      pager.addEventListener("click", (ev) => {
+        const b = ev.target.closest("[data-pg]");
+        if (!b) return;
+        STATE.clusterPage += Number(b.dataset.pg);
+        layoutCleanCluster();
+        fitView();
+        syncClusterNav();
+      });
+    }
+    const show = STATE.depth === "cluster" && (STATE.clusterPages || 1) > 1;
+    pager.hidden = !show;
+    if (show) {
+      const groups = STATE.clusterGroupList;
+      const g = groups && STATE.clusterGroup ? groups.find(x => x.key === STATE.clusterGroup) : null;
+      pager.querySelector("#cluster-pager-text").textContent = (g ? g.label + " · " : "") + "Page " + (STATE.clusterPage + 1) + " / " + STATE.clusterPages;
+      pager.querySelector('[data-pg="-1"]').disabled = STATE.clusterPage <= 0;
+      pager.querySelector('[data-pg="1"]').disabled = STATE.clusterPage >= STATE.clusterPages - 1;
+    }
+  }
+
   /* ---------------- Depth Transitions ---------------- */
   async function enterLandmassDepth(skipUrlSync) {
     STATE.depth = "landmass";
@@ -1187,10 +1432,16 @@
     layoutLandmasses();
     fitView();
     updateHud();
+    syncClusterNav();
+    const ll = document.getElementById("cluster-labels");
+    if (ll) ll.hidden = true;
   }
 
   async function enterClusterDepth(corpusId, focusSubjectId, skipUrlSync) {
     STATE.depth = "cluster";
+    STATE.clusterGroup = null;
+    STATE.clusterPage = 0;
+    STATE.selectedId = null;
     STATE.activeCorpus = corpusId || STATE.activeCorpus || "music";
     STATE.focusSubjectId = focusSubjectId || null;
     $("#tab-landmass").classList.remove("active");
@@ -1223,6 +1474,7 @@
       if (!skipUrlSync && !STATE.activeCard) syncUrl({ corpus: STATE.activeCorpus });
     }
     updateHud();
+    syncClusterNav();
   }
 
   function updateHud() {
@@ -1235,7 +1487,13 @@
       hud.textContent = "OBSERVATORY · " + topicalN + " CORPORA + WEB · " + fmt(totSubj) + " SUBJECTS · " + fmt(totClaims) + " CLAIMS · " + STATE.discoveries.length + " GRADED COLLISIONS";
     } else {
       const lm = STATE.landmasses.find(l => l.corpus_id === STATE.activeCorpus);
-      hud.textContent = (STATE.focusSubjectId ? "FOCUS · " : "CLUSTER · ") + (lm ? lm.name.toUpperCase() : STATE.activeCorpus.toUpperCase()) + " · " + STATE.clusterNodes.length + " NODES · " + STATE.clusterEdges.length + " EDGES";
+      const groups = STATE.clusterGroupList;
+      const g = groups && STATE.clusterGroup ? groups.find(x => x.key === STATE.clusterGroup) : null;
+      if (groups && !STATE.clusterGroup) {
+        hud.textContent = "CLUSTER · " + (lm ? lm.name.toUpperCase() : STATE.activeCorpus.toUpperCase()) + " · " + (STATE.clusterAllNodes || []).length + " NODES IN " + groups.length + " GROUPS · CLICK A GROUP TO OPEN";
+      } else {
+        hud.textContent = (STATE.focusSubjectId ? "FOCUS · " : "CLUSTER · ") + (lm ? lm.name.toUpperCase() : STATE.activeCorpus.toUpperCase()) + (g ? " › " + g.label.toUpperCase() : "") + " · " + STATE.clusterNodes.length + " SHOWN · " + STATE.clusterEdges.length + " EDGES";
+      }
     }
   }
 
@@ -2052,7 +2310,10 @@
           enterClusterDepth("web");
         } else if (hit && hit.type === "landmass") {
           enterClusterDepth(hit.corpus_id);
+        } else if (hit && hit.type === "node" && hit.node.isGroup) {
+          enterClusterGroup(hit.node.groupKey);
         } else if (hit && hit.type === "node") {
+          STATE.selectedId = hit.node.id;
           openSubjectCard(hit.node.id, hit.node.corpus_id || STATE.activeCorpus);
         }
       }
@@ -2082,6 +2343,7 @@
       return;
     }
     if (STATE.depth === "cluster" && !STATE.focusSubjectId && ns <= 0.48) {
+      if (STATE.clusterGroup) { enterClusterGroup(null); return; }
       enterLandmassDepth();
       return;
     }
@@ -2097,6 +2359,8 @@
     $("#tab-landmass").addEventListener("click", () => enterLandmassDepth());
     $("#tab-cluster").addEventListener("click", () => enterClusterDepth(STATE.activeCorpus));
     $("#btn-back-landmass").addEventListener("click", () => enterLandmassDepth());
+    const bbg = $("#btn-back-groups");
+    if (bbg) bbg.addEventListener("click", () => enterClusterGroup(null));
     $("#btn-enter-cluster").addEventListener("click", () => enterClusterDepth("music"));
     $("#btn-dismiss-hero").addEventListener("click", () => { STATE.heroDismissed = true; $("#hero-card").hidden = true; });
 
