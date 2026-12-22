@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T13:00:21Z",
-  "generated_at_et": "2026-12-22 8:00 AM ET",
+  "generated_at_utc": "2026-12-22T13:30:08Z",
+  "generated_at_et": "2026-12-22 8:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "38aa647fb86c7fee278b1cf8fe4b7816b8e5ada8feaaca4d692cde72195c18ea",
+    "corpus_web.db": "720e5ed96020f08ca3133c6d4e2c64501bf7914f2d5fa74c04b4da2581cec51a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 281
+      "candidates_targeted": 285
     },
     {
       "id": "history",
@@ -1357,19 +1357,20 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 7637,
-    "web_candidates_ungraded": 6829,
+    "web_candidates_total": 7641,
+    "web_candidates_ungraded": 6822,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
       "openrouter_free_intake": 2596,
+      "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 961,
       "music": 1164,
       "sigil": 579,
-      "science": 281,
+      "science": 285,
       "confessionals": 482,
       "silas": 21,
       "half-life": 254,
@@ -1385,7 +1386,7 @@
       "time": 9,
       "pop": 8
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
+    "web_candidates_latest_ingest_utc": "2026-12-22T13:21:53Z",
     "web_scout_facts_total": 513,
     "web_scout_facts_graded": 512,
     "cross_corpus_bridges": 21,
@@ -6530,6 +6531,46 @@
   ],
   "recent_candidates": [
     {
+      "id": "ownres-62d8955a5ded6df3",
+      "title": "Wccftech (Facebook, Dec 21 2026): hardware modder used an inexpensive Raspberry Pi microcontroller to roughly double the CUDA core count of an NVIDIA A30X datacenter Ampere accelerator.",
+      "url": "https://www.facebook.com/share/1J4K7Ju3FH/?mibextid=wwXIfr",
+      "channel": "owner_research_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T13:21:53Z"
+    },
+    {
+      "id": "ownres-5e027f98d211dd1f",
+      "title": "Wccftech (Sebastian Castellanos, Dec 21 2026): modder Greg Sky used a $5 Raspberry Pi Pico 2 to unlock an NVIDIA A30X, raising enabled SMs from 56 to 112 and CUDA cores from 3,584 to 7,168, more than ",
+      "url": "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
+      "channel": "owner_research_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T13:21:53Z"
+    },
+    {
+      "id": "ownres-703ed5f8932475f2",
+      "title": "Tom's Hardware (Zak Killian, Dec 21 2026): GPU Lab modder Greg Sky used a Raspberry Pi Pico for voltage fault injection on an NVIDIA A30X, enabling 56 more GA100 SMs (56 to 112), above the A100's 108 ",
+      "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "channel": "owner_research_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T13:21:53Z"
+    },
+    {
+      "id": "ownres-3df2f8f57166ea82",
+      "title": "VideoCardz (Dec 21 2026): GPU repair specialist Greg Sky enabled roughly 50 additional SMs and one more NVDEC decoder on an NVIDIA A30X using a $5 Raspberry Pi Pico, per his Dec 19 2026 X post; the ca",
+      "url": "https://videocardz.com/newz/modder-uses-5-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-core-count",
+      "channel": "owner_research_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T13:21:53Z"
+    },
+    {
       "id": "orfree-a68a6e4cc6b8a4f4",
       "title": "The Anger Management Tour (2000–2005) was co-founded by Eminem and Limp Bizkit; its 2002 leg included Xzibit and X-Ecutioners, linking the music corpus to hip-hop/pop culture history.",
       "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
@@ -6785,46 +6826,6 @@
       "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-0358e6fe103ab9a4",
-      "title": "The Eleusinian Mysteries at Eleusis, attested from the Mycenaean period (c. 1600–1100 BCE), involved initiates drinking kykeon, a barley-based beverage that modern researchers hypothesize may have con",
-      "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-efa5e23cc00f6573",
-      "title": "Ancient Celtic religion is linked to the Coligny calendar, a bronze lunisolar calendar discovered in 1897 near Coligny, France, dated to the 2nd century CE, which uses Celtic month names such as Samon",
-      "url": "https://www.wikidata.org/wiki/Q263031",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-ea07dd435d7c0f92",
-      "title": "Aradia, or the Gospel of the Witches, published in 1899 by Charles Godfrey Leland, presents Aradia as a messiah sent to teach witchcraft to the oppressed, a figure later adopted by Wiccan and neopagan",
-      "url": "https://en.wikipedia.org/wiki/Aradia%2C_or_the_Gospel_of_the_Witches",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-29d8c33d7f1ccab9",
-      "title": "Pumapunku's Gate of the Sun monolith features a central 'weeping god' flanked by 48 winged effigies arranged in a sacred-geometry grid, a motif compared by researchers to Andean cosmological diagrams;",
-      "url": "https://en.wikipedia.org/wiki/Pumapunku",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-22T10:14:43Z"
@@ -42326,9 +42327,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 8:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 7:30 AM ET",
-    "next_scheduled_et": "2026-12-22 8:30 AM ET",
+    "last_pulse_et": "2026-12-22 8:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 8:00 AM ET",
+    "next_scheduled_et": "2026-12-22 9:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -42336,11 +42337,20 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 1
     },
-    "recent_mutations": [],
+    "recent_mutations": [
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 7637,
+        "to": 7641
+      }
+    ],
     "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -42351,13 +42361,13 @@
     "version": 1,
     "cells": [
       {
-        "id": "cell-anchor-halflife-measurement-1",
+        "id": "cell-anchor-halflife-counter-case-5",
         "corpus": "half-life",
-        "title": "Protein structure prediction for a novel soluble protein — time changed from to — 1–3 years per structure via X-ray crystallography or cryo-EM -> minutes to hours of GPU compute pe",
+        "title": "New leading-edge fab construction and equipment qualification — resists acceleration because — Cleanroom construction, extreme precision utilities, lithography tool delivery, and p",
         "rail": "ANCHOR",
         "proof_tier": "DOCUMENTED",
         "source_url": null,
-        "summary": "AlphaFold2, Jumper et al. Nature 2021; CASP14 results.",
+        "summary": "TSMC Arizona and Intel Ohio public timelines.",
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
@@ -44111,6 +44121,16 @@
         "created_at": "2026-12-20T13:08:58Z"
       },
       {
+        "id": "cell-echo-bcnd-6e536f7078feaa2d",
+        "corpus": "occult",
+        "title": "'Astrology' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods and practices of other traditions, including alchemy, astrology, qabalah, tantra, tarot divination and yoga.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-21T23:57:01Z"
+      },
+      {
         "id": "cell-echo-bcnd-6f7828ff9168eeac",
         "corpus": "religion",
         "title": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Mycenaean religion'",
@@ -44649,6 +44669,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=deep-history | hop=1",
         "created_at": "2026-12-22T03:18:10Z"
+      },
+      {
+        "id": "cell-echo-bcnd-aea1ce2178f3484c",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Alchemy'; context: The Second or Inner Order, the Rosae Rubeae et Aureae Crucis, taught magic, including scrying, astral travel, and alchemy.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-21T14:43:08Z"
       },
       {
         "id": "cell-echo-bcnd-b0073120e211dc57",
@@ -45771,6 +45801,16 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
+        "id": "cell-echo-orfree-306f646a61dff275",
+        "corpus": "occult",
+        "title": "Chaos magic emerged in England in the 1970s and drew heavily from the occult beliefs of artist Austin Osman Spare, particularly his techniques of sigilization and gnosis developed in the early 20th century.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-d37a64ffb83d54e0 | snippet=Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
         "id": "cell-echo-orfree-35342c409660fd02",
         "corpus": "sigil",
         "title": "The Hermetic Order of the Golden Dawn, founded in 1888, used sigils and ritual magic that directly influenced Aleister Crowley's Thelema and later occult practices, connecting historical sigil systems to modern occultism.",
@@ -45959,16 +45999,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=consciousness | lead=bcnd-2b899ced3bb327c8 | snippet=Chaos magic is a contemporary magical practice",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-47b7e54f8ba7bbc1",
-        "corpus": "half-life",
-        "title": "The Wikipedia article on Artificial Intelligence names Demis Hassabis of DeepMind, who co-founded the company that developed AlphaFold; AlphaFold's protein structure predictions were published in Nature in 2021, advancing structural biology.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=science | lead=bcnd-f69c9f2f1c5526cb | snippet=Demis Hassabis of DeepMind hopes to \"solve intelligence, and then use that to solve everything else\".",
-        "created_at": "2026-12-22T06:13:26Z"
       },
       {
         "id": "cell-echo-orfree-47e0e92c50bae10d",
@@ -47391,6 +47421,16 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
+        "id": "cell-echo-orfree-e6cca2f372c024f9",
+        "corpus": "occult",
+        "title": "Aleister Crowley's Thelema, founded with the 1904 reception of The Book of the Law in Cairo, incorporates Qabalah and tarot divination as core practices, linking the occult corpus to the sacred-geometry corpus through the Tree of Life diagram.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sacred-geometry | lead=bcnd-6e536f7078feaa2d | snippet=most borrow freely from the methods and practices of other traditions, including alchemy, astrology, qabalah, tantra, tarot divination and yoga.",
+        "created_at": "2026-12-22T01:03:37Z"
+      },
+      {
         "id": "cell-echo-orfree-e8029e5d690dac5f",
         "corpus": "sigil",
         "title": "Mandaeism's sacred text the Ginza Rabba contains detailed descriptions of celestial beings and ritual seals that function as sigils, linking the sigil corpus to ancient religion through the 2nd-3rd century CE text preserved in the Codex Nasoraeus.",
@@ -47408,6 +47448,16 @@
         "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=sacred-geometry | lead=bcnd-321f9b722e3fa69c | snippet=Yggdrasil is an immense mythical tree that plays a central role in Norse cosmology, where it connects the Nine Worlds.",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
+        "id": "cell-echo-orfree-ea7bad471b3d84d7",
+        "corpus": "sigil",
+        "title": "The Hermetic Order of the Golden Dawn was founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, linking sigil-based ceremonial magic to a specific late-Victorian occult organization.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-aea1ce2178f3484c | snippet=The Second or Inner Order, the Rosae Rubeae et Aureae Crucis, taught magic, including scrying, astral travel, and alchemy.",
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
@@ -47683,6 +47733,16 @@
         "matched_term": "nine inch"
       },
       {
+        "id": "bond-0817b3e8125b",
+        "from_cell": "cell-echo-orfree-e6cca2f372c024f9",
+        "to_cell": "cell-echo-bcnd-6e536f7078feaa2d",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.6912,
+        "evidence_quote": "founded with the 1904 reception of The Book of the Law in Cairo, incorporates Qabalah and tarot divination as core practices, linking the occult corpus to the sacred-geometry corpus through the Tree of Life",
+        "matched_term": "divination"
+      },
+      {
         "id": "bond-083fa2f6da51",
         "from_cell": "cell-echo-bcnd-128245aeb7cd377f",
         "to_cell": "cell-anchor-music-person-nin",
@@ -47753,6 +47813,16 @@
         "matched_term": "intelligence"
       },
       {
+        "id": "bond-09a633af4f6b",
+        "from_cell": "cell-echo-orfree-55ce2a8143689663",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5135,
+        "evidence_quote": "Chaos magic is a postmodern magical tradition that emerged in England in the 1970s, heavily influenced by Austin Osman Spare's concept of sigilization and the use of belief as a malleable tool.",
+        "matched_term": "tool"
+      },
+      {
         "id": "bond-0acb06d04d81",
         "from_cell": "cell-echo-orfree-be37bfcab67fdb33",
         "to_cell": "cell-echo-bcnd-04936e9c840be3b2",
@@ -47771,16 +47841,6 @@
         "score": 0.5323,
         "evidence_quote": "Hop-2 bridge 'Aphex Twin' links to 'Limp Bizkit' on Wikipedia: Other artists to have expressed admiration or cited Aphex Twin as an influence include",
         "matched_term": "limp bizkit"
-      },
-      {
-        "id": "bond-0b07f0fb7888",
-        "from_cell": "cell-echo-orfree-62afc82d4bd2e269",
-        "to_cell": "cell-anchor-halflife-measurement-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5106,
-        "evidence_quote": "magnetoreception in European robins, with experimental work by Thorsten Ritz and colleagues published in Nature in 2004, linking science to consciousness through the hypothesis that quantum effects may underlie",
-        "matched_term": "nature"
       },
       {
         "id": "bond-0b23f549f956",
@@ -48513,6 +48573,16 @@
         "matched_term": "demis hassabis"
       },
       {
+        "id": "bond-341ec4997c2b",
+        "from_cell": "cell-echo-bcnd-1ce62231420c2b19",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5116,
+        "evidence_quote": "'Tool' is named in the Wikipedia article 'Limp Bizkit': The progressive metal band Tool provided a strong",
+        "matched_term": "tool"
+      },
+      {
         "id": "bond-3470a421d025",
         "from_cell": "cell-echo-orfree-efcab678d4c2c83d",
         "to_cell": "cell-echo-bcnd-12a4a6aa00e446e5",
@@ -48641,6 +48711,16 @@
         "score": 0.587,
         "evidence_quote": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888, a Western occult order whose Kabbalistic teachings influenced 20th-century consciousness studies and modern occultism.",
         "matched_term": "liddell macgregor"
+      },
+      {
+        "id": "bond-3d64b6458b2a",
+        "from_cell": "cell-echo-orfree-7f530874ba9d6da1",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5122,
+        "evidence_quote": "Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "matched_term": "tool"
       },
       {
         "id": "bond-4021ed67d286",
@@ -49443,6 +49523,16 @@
         "matched_term": "norse"
       },
       {
+        "id": "bond-6cec4a5b3e77",
+        "from_cell": "cell-echo-orfree-306f646a61dff275",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5109,
+        "evidence_quote": "Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "matched_term": "tool"
+      },
+      {
         "id": "bond-6d451e6c98d6",
         "from_cell": "cell-echo-orfree-22388348c50cd799",
         "to_cell": "cell-echo-bcnd-88646ce3532cb74f",
@@ -49471,6 +49561,16 @@
         "score": 0.6176,
         "evidence_quote": "Wikipedia article 'Amplituhedron' links to 'Nima Arkani-Hamed'; context: In mathematics and theoretical physics (especially twistor string theory), an",
         "matched_term": "nima arkani"
+      },
+      {
+        "id": "bond-6f7dd794b87d",
+        "from_cell": "cell-echo-orfree-478f5a627d6b5207",
+        "to_cell": "cell-echo-orfree-7f530874ba9d6da1",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7,
+        "evidence_quote": "Chaos magic emerged in England in the 1970s through artists such as Austin Osman Spare and Peter J. Carroll, linking sigil creation to consciousness studies of belief as a tool.",
+        "matched_term": "tool"
       },
       {
         "id": "bond-723352caf89b",
@@ -49561,6 +49661,16 @@
         "score": 0.5385,
         "evidence_quote": "Other claimed that \"Limp Bizkit had yet to write a good song\", and musicians Marilyn Manson and Trent Reznor criticized the band.",
         "matched_term": "trent reznor"
+      },
+      {
+        "id": "bond-779ac200034c",
+        "from_cell": "cell-echo-bcnd-0b16e754703f1862",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5114,
+        "evidence_quote": "'Tool' is named in the Wikipedia article 'Chaos magic': Chaos magicians subsequently treat belief as a tool,",
+        "matched_term": "tool"
       },
       {
         "id": "bond-77e8f6a1a767",
@@ -49863,6 +49973,16 @@
         "matched_term": "hermeticism"
       },
       {
+        "id": "bond-871c4a80ecb1",
+        "from_cell": "cell-echo-orfree-306f646a61dff275",
+        "to_cell": "cell-echo-orfree-7f530874ba9d6da1",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7656,
+        "evidence_quote": "Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "matched_term": "tool"
+      },
+      {
         "id": "bond-87af31d2c2bf",
         "from_cell": "cell-echo-orfree-e3e8a7f89e7cedff",
         "to_cell": "cell-echo-bcnd-c6e37c9eafab13e8",
@@ -50131,26 +50251,6 @@
         "score": 0.5294,
         "evidence_quote": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Ouroboros (Fear the Walking Dead)'",
         "matched_term": "ouroboros"
-      },
-      {
-        "id": "bond-967219471f92",
-        "from_cell": "cell-echo-orfree-d0c49b773ee8dd1f",
-        "to_cell": "cell-anchor-halflife-measurement-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5088,
-        "evidence_quote": "Kabbalah ... seeks to define the nature of the universe and the human being, the nature and purpose of existence, and various other ontological",
-        "matched_term": "nature"
-      },
-      {
-        "id": "bond-97667588c321",
-        "from_cell": "cell-echo-bcnd-856a439c10c20b59",
-        "to_cell": "cell-anchor-halflife-measurement-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5125,
-        "evidence_quote": "topic, Everybody's an expert... but they think that they have a particular personal authority about the nature of their own conscious experiences that can trump any hypothesis they find unacceptable.\" While quantum",
-        "matched_term": "nature"
       },
       {
         "id": "bond-98069d42cd42",
@@ -50553,14 +50653,14 @@
         "matched_term": "inch nails"
       },
       {
-        "id": "bond-ae28c11597f6",
-        "from_cell": "cell-echo-orfree-47b7e54f8ba7bbc1",
-        "to_cell": "cell-anchor-halflife-measurement-1",
+        "id": "bond-af5b403fe110",
+        "from_cell": "cell-echo-orfree-478f5a627d6b5207",
+        "to_cell": "cell-anchor-halflife-counter-case-5",
         "bond_type": "ECHOES",
         "tier": "CANDIDATE",
-        "score": 0.5405,
-        "evidence_quote": "the company that developed AlphaFold; AlphaFold's protein structure predictions were published in Nature in 2021, advancing structural biology.",
-        "matched_term": "nature"
+        "score": 0.5128,
+        "evidence_quote": "Chaos magic emerged in England in the 1970s through artists such as Austin Osman Spare and Peter J. Carroll, linking sigil creation to consciousness studies of belief as a tool.",
+        "matched_term": "tool"
       },
       {
         "id": "bond-af60de8af9c1",
@@ -50953,6 +51053,16 @@
         "matched_term": "katy perry"
       },
       {
+        "id": "bond-c82ad684220c",
+        "from_cell": "cell-echo-orfree-ea7bad471b3d84d7",
+        "to_cell": "cell-echo-bcnd-aea1ce2178f3484c",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.7353,
+        "evidence_quote": "The Hermetic Order of the Golden Dawn was founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers,",
+        "matched_term": "hermetic order"
+      },
+      {
         "id": "bond-c89bb05ec489",
         "from_cell": "cell-echo-orfree-19e1a49f6f990e3c",
         "to_cell": "cell-echo-bcnd-b85257f00e03b79d",
@@ -51031,16 +51141,6 @@
         "score": 0.5667,
         "evidence_quote": "Ronnie James Dio (1942–2010), vocalist of the band Elf and later Black Sabbath, popularized the 'horns' hand gesture in rock and pop culture, a sign with contested roots in occult and apotropaic symbolism.",
         "matched_term": "james dio"
-      },
-      {
-        "id": "bond-cedc9ba3ae35",
-        "from_cell": "cell-echo-orfree-72c2ed3806038c78",
-        "to_cell": "cell-anchor-halflife-measurement-1",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5256,
-        "evidence_quote": "Demis Hassabis co-founded DeepMind in 2010; DeepMind's AlphaFold predicted protein structures, a breakthrough published in Nature in 2021 that advanced structural biology and drug discovery.",
-        "matched_term": "nature"
       },
       {
         "id": "bond-cf929fc3d9ce",
@@ -51441,16 +51541,6 @@
         "score": 0.6154,
         "evidence_quote": "(especially twistor string theory), an amplituhedron is a geometric structure introduced in 2013 by Nima Arkani-Hamed and Jaroslav Trnka.",
         "matched_term": "nima arkani"
-      },
-      {
-        "id": "bond-e821f3335025",
-        "from_cell": "cell-echo-orfree-47b7e54f8ba7bbc1",
-        "to_cell": "cell-echo-orfree-72c2ed3806038c78",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.7031,
-        "evidence_quote": "the company that developed AlphaFold; AlphaFold's protein structure predictions were published in Nature in 2021, advancing structural biology.",
-        "matched_term": "nature"
       },
       {
         "id": "bond-e8a9f424c4ce",
@@ -52686,29 +52776,6 @@
         ]
       },
       {
-        "id": "strand-nature",
-        "title": "Motif: nature",
-        "motif": "nature",
-        "anchor_cells": [
-          "cell-anchor-halflife-measurement-1"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-856a439c10c20b59",
-          "cell-echo-orfree-47b7e54f8ba7bbc1",
-          "cell-echo-orfree-62afc82d4bd2e269",
-          "cell-echo-orfree-72c2ed3806038c78",
-          "cell-echo-orfree-d0c49b773ee8dd1f"
-        ],
-        "rung_bond_ids": [
-          "bond-97667588c321",
-          "bond-ae28c11597f6",
-          "bond-0b07f0fb7888",
-          "bond-cedc9ba3ae35",
-          "bond-967219471f92",
-          "bond-e821f3335025"
-        ]
-      },
-      {
         "id": "strand-nima-arkani",
         "title": "Motif: nima arkani",
         "motif": "nima arkani",
@@ -52994,6 +53061,32 @@
           "bond-d1f1b0606343",
           "bond-2458e039f951",
           "bond-4f2ac2f95c1f"
+        ]
+      },
+      {
+        "id": "strand-tool",
+        "title": "Motif: tool",
+        "motif": "tool",
+        "anchor_cells": [
+          "cell-anchor-halflife-counter-case-5"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-0b16e754703f1862",
+          "cell-echo-bcnd-1ce62231420c2b19",
+          "cell-echo-orfree-306f646a61dff275",
+          "cell-echo-orfree-478f5a627d6b5207",
+          "cell-echo-orfree-55ce2a8143689663",
+          "cell-echo-orfree-7f530874ba9d6da1"
+        ],
+        "rung_bond_ids": [
+          "bond-779ac200034c",
+          "bond-341ec4997c2b",
+          "bond-6cec4a5b3e77",
+          "bond-af5b403fe110",
+          "bond-09a633af4f6b",
+          "bond-3d64b6458b2a",
+          "bond-871c4a80ecb1",
+          "bond-6f7dd794b87d"
         ]
       },
       {
