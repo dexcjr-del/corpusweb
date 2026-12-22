@@ -431,6 +431,7 @@
 
     box.hidden = false;
     inp.setAttribute("aria-expanded", "true");
+    announce(matches.length + " search result" + (matches.length === 1 ? "" : "s") + " for " + qRaw);
     box._shown = shown;
   }
 
@@ -529,16 +530,45 @@
     });
 
     document.addEventListener("keydown", function (e) {
-      if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey) {
-        var tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
-        if (tag !== "input" && tag !== "textarea" && tag !== "select") {
-          e.preventDefault();
-          inp.focus();
-          inp.select();
-        }
-      } else if (e.key === "Escape") {
-        if (CURRENT_MODAL) closeModal();
-        else closeSearch();
+      var tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+      var inField = tag === "input" || tag === "textarea" || tag === "select" || (document.activeElement && document.activeElement.isContentEditable);
+
+      if (e.key === "Escape") {
+        if (CURRENT_MODAL) { e.preventDefault(); closeModal(false); return; }
+        var sr = $("cw-search-results");
+        if (sr && !sr.hidden) { e.preventDefault(); closeSearch(); if (document.activeElement === inp) inp.blur(); return; }
+        var fr = FR();
+        if (fr && fr.state && fr.state().path.length > 0) { e.preventDefault(); fr.up(); return; }
+        if (M() && M().selected && M().selected()) { e.preventDefault(); M().clearSelection(); return; }
+        return;
+      }
+
+      if (inField || e.ctrlKey || e.metaKey || e.altKey) return;
+
+      if (e.key === "/") {
+        e.preventDefault();
+        inp.focus();
+        inp.select();
+      } else if (e.key === "?") {
+        e.preventDefault();
+        if (CURRENT_MODAL === "KEYBOARD SHORTCUTS") closeModal(false);
+        else openShortcutsModal();
+      } else if (e.key === "m" || e.key === "M") {
+        e.preventDefault();
+        openMatrixModal(false);
+      } else if (e.key === "p" || e.key === "P") {
+        e.preventDefault();
+        openPathTracerModal("music", "silas", false);
+      } else if (e.key === "f" || e.key === "F" || e.key === "0") {
+        if (FR() && FR().resetCamera) { e.preventDefault(); FR().resetCamera(false); announce("Map view reset to 100%"); }
+      } else if (e.key === "+" || e.key === "=") {
+        if (FR() && FR().zoomIn) { e.preventDefault(); FR().zoomIn(); }
+      } else if (e.key === "-" || e.key === "_") {
+        if (FR() && FR().zoomOut) { e.preventDefault(); FR().zoomOut(); }
+      } else if (e.key === "[") {
+        if (stepInspector(-1)) e.preventDefault();
+      } else if (e.key === "]") {
+        if (stepInspector(1)) e.preventDefault();
       }
     });
   }
@@ -827,7 +857,9 @@
     var toColor = corpusColor(b.to_corpus);
     var fLink = findFractalLinkForBridge(b);
 
-    var html = '<div class="bridge-endpoints">' +
+    var bList = getSteppableBridges();
+    var bIdx = bList.findIndex(function (x) { return x.id === id; });
+    var html = renderStepperBar("Bridge", bIdx, bList.length) + '<div class="bridge-endpoints">' +
       '<button type="button" class="ep-card" data-ep-corpus="' + esc(b.from_corpus) + '" data-ep-label="' + esc(b.from_label) + '" style="--ep-col:' + esc(fromColor) + '">' +
         '<span class="ep-corpus">' + esc(corpusName(b.from_corpus)) + '</span>' +
         '<strong>' + esc(b.from_label) + '</strong>' +
@@ -963,15 +995,105 @@
   }
 
   // ------------------------------------------------------------- 4. PROOF-TIER MATRIX MODAL
+  var LAST_FOCUS_EL = null;
+
+  function announce(msg) {
+    var el = $("cw-live-status");
+    if (!el) return;
+    el.textContent = "";
+    setTimeout(function () { el.textContent = msg; }, 20);
+  }
+
+  function getSteppableBridges() {
+    if (!D || !D.bridges) return [];
+    var tier = (M() && M().tier) ? M().tier() : "ALL";
+    return D.bridges.filter(function (b) { return tier === "ALL" || b.tier === tier; });
+  }
+
+  function getSteppableNodes() {
+    var fr = FR();
+    if (!fr || !fr.state || !fr.kids) return [];
+    var st = fr.state();
+    if (!st.focus) return [];
+    var parentId = st.path.length ? st.path[st.path.length - 1] : null;
+    if (!parentId) return [];
+    return fr.kids(parentId) || [];
+  }
+
+  function renderStepperBar(label, idx, total) {
+    if (total <= 1 || idx < 0) return "";
+    return '<div class="stepper-bar" role="group" aria-label="Step through ' + esc(label) + 's">' +
+      '<button type="button" class="step-btn" data-step="-1" title="Previous ' + esc(label.toLowerCase()) + ' ([)" aria-label="Previous ' + esc(label.toLowerCase()) + '">‹ Prev</button>' +
+      '<span class="step-pos">' + esc(label) + ' <strong>' + (idx + 1) + '</strong> / ' + total + ' <kbd>[</kbd> <kbd>]</kbd></span>' +
+      '<button type="button" class="step-btn" data-step="1" title="Next ' + esc(label.toLowerCase()) + ' (])" aria-label="Next ' + esc(label.toLowerCase()) + '">Next ›</button>' +
+    '</div>';
+  }
+
+  function stepInspector(dir) {
+    if (!D || CURRENT_MODAL) return false;
+    var fr = FR();
+    if (fr && fr.state && fr.state().focus) {
+      var list = getSteppableNodes();
+      var cur = fr.state().focus;
+      var i = list.indexOf(cur);
+      if (i >= 0 && list.length > 1) {
+        var nextId = list[(i + dir + list.length) % list.length];
+        fr.teleport(nextId);
+        var n = fr.nodes && fr.nodes()[nextId];
+        announce("Node " + (((i + dir + list.length) % list.length) + 1) + " of " + list.length + (n ? ": " + n.name : ""));
+        return true;
+      }
+    }
+    var sel = M() && M().selected ? M().selected() : null;
+    if (!sel) return false;
+    if (sel.type === "bridge") {
+      var bridges = getSteppableBridges();
+      var bi = bridges.findIndex(function (x) { return x.id === sel.id; });
+      if (bi >= 0 && bridges.length > 1) {
+        var nb = bridges[(bi + dir + bridges.length) % bridges.length];
+        M().selectBridge(nb.id);
+        announce("Bridge " + (((bi + dir + bridges.length) % bridges.length) + 1) + " of " + bridges.length + ": " + nb.from_label);
+        return true;
+      }
+    } else if (sel.type === "land") {
+      var lands = D.landmasses || [];
+      var li = lands.findIndex(function (x) { return x.id === sel.id; });
+      if (li >= 0 && lands.length > 1) {
+        var nl = lands[(li + dir + lands.length) % lands.length];
+        M().selectLand(nl.id);
+        announce("Landmass " + (((li + dir + lands.length) % lands.length) + 1) + " of " + lands.length + ": " + nl.name);
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function injectNodeStepper() {
+    var fr = FR();
+    if (!fr || !fr.state || !fr.state().focus) return;
+    var body = $("insp-body");
+    if (!body || body.querySelector(".stepper-bar")) return;
+    var list = getSteppableNodes();
+    var idx = list.indexOf(fr.state().focus);
+    if (idx < 0 || list.length <= 1) return;
+    body.insertAdjacentHTML("afterbegin", renderStepperBar("Node", idx, list.length));
+  }
+
   function openModal(kicker, title, bodyHtml, hashStr, silent) {
     var bd = $("cw-modal");
     if (!bd) return;
+    LAST_FOCUS_EL = document.activeElement;
     $("cw-modal-kicker").textContent = kicker;
     $("cw-modal-title").textContent = title;
     $("cw-modal-body").innerHTML = bodyHtml;
+    var copyBtn = $("cw-modal-copy");
+    if (copyBtn) copyBtn.hidden = !hashStr;
     bd.hidden = false;
     CURRENT_MODAL = kicker;
     if (!silent && hashStr) setHash(hashStr);
+    var closeBtn = $("cw-modal-close");
+    if (closeBtn) setTimeout(function () { closeBtn.focus(); }, 10);
+    announce(title + " dialog opened");
   }
 
   function closeModal(silent) {
@@ -982,6 +1104,53 @@
     if (!silent && (window.location.hash === "#matrix" || window.location.hash.indexOf("#path=") === 0)) {
       setHash("");
     }
+    if (LAST_FOCUS_EL && typeof LAST_FOCUS_EL.focus === "function") {
+      try { LAST_FOCUS_EL.focus(); } catch (_) {}
+    }
+    LAST_FOCUS_EL = null;
+  }
+
+  function openShortcutsModal() {
+    var rows = [
+      ["/", "Focus global search across 2,366 nodes, bridges, themes & leads"],
+      ["Esc", "Close open modal, search results, fractal level, or inspector"],
+      ["[  ]", "Step to previous / next bridge, landmass, or sibling fractal node"],
+      ["f  or  0", "Fit / reset map zoom and pan to 100%"],
+      ["+  /  −", "Zoom map in or out smoothly"],
+      ["m", "Open Proof-Tier Matrix (corpus pairs × proof tiers)"],
+      ["p", "Open Cross-Corpus Path Tracer"],
+      ["?", "Toggle this keyboard shortcuts reference"]
+    ];
+    var html = '<p class="muted">Navigate the Collision Map without taking your hands off the keyboard. On iPad and trackpads, pinch to zoom, double-tap background sky to zoom/fit, and swipe down on drawer handles to dismiss.</p>' +
+      '<dl class="shortcuts-grid">' +
+      rows.map(function (r) {
+        return '<div class="shortcut-row"><dt><kbd>' + esc(r[0]) + '</kbd></dt><dd>' + esc(r[1]) + '</dd></div>';
+      }).join("") +
+      '</dl>';
+    openModal("KEYBOARD SHORTCUTS", "Navigation & Accessibility Controls", html, "", true);
+  }
+
+  function wireSwipeDismiss(containerEl, handleEl, onDismiss) {
+    if (!containerEl || !handleEl) return;
+    var startY = null, dy = 0;
+    handleEl.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1) return;
+      startY = e.touches[0].clientY;
+      dy = 0;
+      containerEl.style.transition = "none";
+    }, { passive: true });
+    handleEl.addEventListener("touchmove", function (e) {
+      if (startY == null || e.touches.length !== 1) return;
+      dy = Math.max(0, e.touches[0].clientY - startY);
+      if (dy > 6) containerEl.style.transform = "translateY(" + Math.min(dy, 220) + "px)";
+    }, { passive: true });
+    handleEl.addEventListener("touchend", function () {
+      if (startY == null) return;
+      containerEl.style.transition = "";
+      containerEl.style.transform = "";
+      if (dy > 70) onDismiss();
+      startY = null; dy = 0;
+    });
   }
 
   function openMatrixModal(silent) {
@@ -1365,6 +1534,30 @@
     // Wire Matrix & Path Tracer buttons
     if ($("btn-matrix")) $("btn-matrix").addEventListener("click", function () { openMatrixModal(false); });
     if ($("btn-path-tracer")) $("btn-path-tracer").addEventListener("click", function () { openPathTracerModal("music", "silas", false); });
+    if ($("btn-shortcuts")) $("btn-shortcuts").addEventListener("click", function () { openShortcutsModal(); });
+
+    // Delegate [data-step] clicks for Prev / Next stepping in Inspector
+    document.addEventListener("click", function (e) {
+      var sb = e.target.closest && e.target.closest("[data-step]");
+      if (sb) stepInspector(parseInt(sb.getAttribute("data-step"), 10) || 1);
+    });
+
+    // Focus trap inside #cw-modal
+    var modalBackdrop = $("cw-modal");
+    if (modalBackdrop) {
+      modalBackdrop.addEventListener("keydown", function (e) {
+        if (e.key !== "Tab" || modalBackdrop.hidden) return;
+        var focusables = modalBackdrop.querySelectorAll('a[href], button:not([disabled]):not([hidden]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])');
+        if (!focusables.length) return;
+        var first = focusables[0], last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
+    }
+
+    // Touch swipe-to-dismiss on modal & inspector handles
+    wireSwipeDismiss(document.querySelector(".cw-modal"), $("modal-handle"), function () { closeModal(false); });
+    wireSwipeDismiss($("inspector"), $("insp-handle"), function () { if (M() && M().clearSelection) M().clearSelection(); });
 
     // Wire Modal close & Copy Link
     if ($("cw-modal-close")) $("cw-modal-close").addEventListener("click", function () { closeModal(false); });
@@ -1392,7 +1585,10 @@
     });
 
     document.addEventListener("corpusweb:node", function (e) {
-      if (e.detail && e.detail.id) setHash("node=" + encodeURIComponent(e.detail.id));
+      if (e.detail && e.detail.id) {
+        setHash("node=" + encodeURIComponent(e.detail.id));
+        setTimeout(injectNodeStepper, 0);
+      }
     });
 
     window.addEventListener("popstate", function () { applyHashRoute(true); });
@@ -1411,7 +1607,9 @@
       return false;
     },
     openMatrix: openMatrixModal,
-    openPathTracer: openPathTracerModal
+    openPathTracer: openPathTracerModal,
+    openShortcuts: openShortcutsModal,
+    step: stepInspector
   };
 
   wireSearch();

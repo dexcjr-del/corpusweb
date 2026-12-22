@@ -77,6 +77,7 @@
     <div class="toolbar-tools">
       <button type="button" class="tool-btn" id="btn-matrix" title="Open the Proof-Tier Matrix across all corpus pairs">&#9638; Matrix</button>
       <button type="button" class="tool-btn" id="btn-path-tracer" title="Trace cross-corpus paths between any two corpora or nodes">&#8644; Path Tracer</button>
+      <button type="button" class="tool-btn tool-btn-icon" id="btn-shortcuts" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">?</button>
       <section class="growth" id="growth" aria-label="House Growth Pulse">
         <button type="button" class="growth-toggle" id="growth-toggle" aria-expanded="false" aria-controls="growth-body">
           <span class="growth-dot" aria-hidden="true"></span>
@@ -143,6 +144,7 @@
   </section>
 
   <aside class="inspector" id="inspector" aria-label="Inspector" aria-live="polite">
+    <div class="drawer-handle" id="insp-handle" aria-hidden="true"><span></span></div>
     <div class="inspector-head">
       <span class="inspector-kicker" id="insp-kicker">HOW TO READ THIS MAP</span>
       <div class="insp-head-actions">
@@ -177,6 +179,7 @@
 
 <div class="cw-modal-backdrop" id="cw-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cw-modal-title">
   <div class="cw-modal">
+    <div class="drawer-handle" id="modal-handle" aria-hidden="true"><span></span></div>
     <div class="cw-modal-head">
       <div>
         <span class="cw-modal-kicker" id="cw-modal-kicker">EXPLORER</span>
@@ -190,6 +193,8 @@
     <div class="cw-modal-body" id="cw-modal-body"></div>
   </div>
 </div>
+
+<div id="cw-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script src="assets/map.js"></script>
 <script src="assets/fractal.js"></script>

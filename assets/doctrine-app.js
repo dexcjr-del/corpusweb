@@ -2161,7 +2161,7 @@
     const d = STATE.health.confessionals_dedupe || {};
     el.innerHTML =
       '<strong>' + fmt(c.corpora) + '</strong> topical corpora · <strong>' + fmt(c.subjects) + '</strong> subjects · <strong>' + fmt(c.claims) + '</strong> active claims · <strong>' + fmt(c.edges_collisions) + '</strong> cross-corpus collisions. ' +
-      'The Confessionals corpus is retired: <strong>' + fmt(d.total_confessionals_episodes_in_snapshot) + '</strong> episodes scanned from read-only <code>conf.db</code>, <strong>' + fmt(d.total_duplicates_superseded) + '</strong> duplicates superseded (<strong>' + fmt(d.reloaded_episodes_caught) + '</strong> Reloaded + <strong>' + fmt(d.other_duplicate_episodes_caught) + '</strong> exact repeats), and <strong>' + fmt(d.unique_episodes_routed) + '</strong> unique accounts routed into topical corpora at <code>CANDIDATE — UNGRADED</code>.';
+      'The Confessionals corpus is retired: <strong>' + fmt(d.total_confessionals_episodes_in_snapshot) + '</strong> episodes scanned from the read-only Confessionals archive, <strong>' + fmt(d.total_duplicates_superseded) + '</strong> duplicates superseded (<strong>' + fmt(d.reloaded_episodes_caught) + '</strong> Reloaded + <strong>' + fmt(d.other_duplicate_episodes_caught) + '</strong> exact repeats), and <strong>' + fmt(d.unique_episodes_routed) + '</strong> unique accounts routed into topical corpora at <code>CANDIDATE — UNGRADED</code>.';
   }
 
   /* ---------------- Pointer, Wheel & Touch Interactions ---------------- */
@@ -2540,6 +2540,8 @@
       STATE.pollTimer = setInterval(() => refreshStream(), 25000);
     }
 
+    renderAtlasDeepLinks();
+
     // Expose safe test/debug hook
     window.__CORPUS_WEB__ = {
       state: STATE,
@@ -2553,6 +2555,66 @@
       renderSinceStrip,
       setRightRail: window.__CW_SET_RAIL__
     };
+  }
+
+  async function renderAtlasDeepLinks() {
+    const grid = $("#atlas-landmasses");
+    const bridgesEl = $("#atlas-bridges");
+    if (!grid && !bridgesEl) return;
+    try {
+      const snap = await fetchJson("data/corpus-map-snapshot.json");
+      const lands = snap.landmasses || [];
+      const bridges = snap.bridges || [];
+      const landMap = {};
+      lands.forEach(l => { landMap[l.id] = l; });
+
+      if (grid) {
+        grid.innerHTML = lands.map(l => {
+          const isSilas = l.id === "silas";
+          const bCount = bridges.filter(b => b.from_corpus === l.id || b.to_corpus === l.id).length;
+          const m = l.metrics || {};
+          const statParts = [];
+          if (m.nodes != null) statParts.push(fmt(m.nodes) + " nodes");
+          if (m.verified_edges != null) statParts.push(fmt(m.verified_edges) + " verified edges");
+          else if (m.claims != null) statParts.push(fmt(m.claims) + " claims");
+          else if (m.episodes != null) statParts.push(fmt(m.episodes) + " episodes");
+          else if (m.subjects != null) statParts.push(fmt(m.subjects) + " subjects");
+          statParts.push(bCount + " bridge" + (bCount === 1 ? "" : "s"));
+
+          return '<a class="atlas-card' + (isSilas ? ' atlas-card-silas' : '') + '" href="map.html#landmass=' + encodeURIComponent(l.id) + '" style="--ac:' + esc(l.color || "#f2c14e") + '">' +
+            '<div class="atlas-card-top">' +
+              '<span class="atlas-dot" aria-hidden="true"></span>' +
+              '<span class="atlas-pill">' + (isSilas ? 'SOVEREIGN' : 'CORPUS') + '</span>' +
+            '</div>' +
+            '<h3 class="atlas-card-name">' + esc(l.name) + '</h3>' +
+            '<p class="atlas-card-sub">' + esc(l.subtitle || l.description || "Explore nodes, proof tiers, and cross-corpus bridges.") + '</p>' +
+            '<div class="atlas-card-stats">' + esc(statParts.join(" · ")) + '</div>' +
+            '<span class="atlas-card-cta">Explore dossier →</span>' +
+          '</a>';
+        }).join("");
+      }
+
+      if (bridgesEl) {
+        const sorted = bridges.slice().sort((a, b) => (b.collision_score || 0) - (a.collision_score || 0)).slice(0, 4);
+        bridgesEl.innerHTML = sorted.map(b => {
+          const fromName = (landMap[b.from_corpus] && landMap[b.from_corpus].name) || b.from_corpus;
+          const toName = (landMap[b.to_corpus] && landMap[b.to_corpus].name) || b.to_corpus;
+          const title = b.from_label === b.to_label ? b.from_label : (b.from_label + " ↔ " + b.to_label);
+          const tier = (b.tier || "CANDIDATE").toUpperCase();
+          return '<a class="atlas-bridge-card" href="map.html#bridge=' + encodeURIComponent(b.id) + '">' +
+            '<div class="atlas-bridge-top">' +
+              '<span class="atlas-tier atlas-tier-' + esc(tier.toLowerCase()) + '">' + esc(tier) + '</span>' +
+              (b.collision_score != null ? '<span class="atlas-score">Score ' + esc(b.collision_score) + '/100</span>' : '') +
+            '</div>' +
+            '<strong class="atlas-bridge-title">' + esc(title) + '</strong>' +
+            '<span class="atlas-bridge-route">' + esc(fromName + " ↔ " + toName) + '</span>' +
+            '<span class="atlas-card-cta">Inspect provenance →</span>' +
+          '</a>';
+        }).join("");
+      }
+    } catch (err) {
+      if (grid) grid.innerHTML = '<p class="atlas-loading">Live snapshot unavailable — <a href="map.html" style="color:#f2c14e">open Collision Map directly →</a></p>';
+    }
   }
 
   bindCanvasEvents();

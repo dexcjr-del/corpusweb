@@ -151,6 +151,7 @@
       <div class="hero-actions">
         <button type="button" class="btn-gold" id="btn-enter-cluster">Zoom into Music Cluster →</button>
         <button type="button" class="btn-ghost" id="btn-open-discoveries">Browse Discoveries</button>
+        <a class="btn-ghost" href="map.html">Collision Map &amp; Dossiers →</a>
         <button type="button" class="btn-ghost" id="btn-dismiss-hero">Hide</button>
       </div>
     </div>
@@ -187,6 +188,7 @@
         <button type="button" class="btn-gold sc-dig-btn" id="sc-dig-btn">Dig further</button>
         <button type="button" class="btn-ghost sc-focus-btn" id="sc-focus-btn">Focus neighborhood</button>
         <button type="button" class="btn-ghost sc-copy-btn" id="sc-copy-btn" title="Copy shareable link to this subject">Copy link</button>
+        <a class="btn-ghost sc-map-btn" id="sc-map-btn" href="map.html" title="Inspect corpus dossier on the Collision Map">Map dossier →</a>
       </div>
       <div class="sc-dig-status" id="sc-dig-status" hidden></div>
       <div class="sc-body" id="sc-body"></div>
@@ -225,6 +227,30 @@
     <div class="stream-list" id="stream-list" role="feed" aria-busy="false"></div>
   </aside>
 </main>
+
+<!-- Pass 3: Seamless Deep-Link Atlas into Collision Map Dossiers & Collisions -->
+<section class="atlas-section" id="corpus-atlas" aria-label="Corpus Landmasses and Cross-Corpus Collision Dossiers">
+  <div class="atlas-head">
+    <div>
+      <p class="atlas-kicker">COLLISION MAP · DIRECT DEEP LINKS</p>
+      <h2 class="atlas-title">Explore sovereign landmasses &amp; live cross-corpus collisions</h2>
+      <p class="atlas-sub">Every card below jumps straight into its full interactive dossier, provenance drawer, or cross-corpus route on the Collision Map.</p>
+    </div>
+    <div class="atlas-tools">
+      <a class="atlas-tool-btn" href="map.html#matrix">&#9638; Proof-Tier Matrix →</a>
+      <a class="atlas-tool-btn" href="map.html#path=music__silas">&#8644; Trace Music ↔ Silas →</a>
+      <a class="atlas-tool-btn atlas-tool-gold" href="map.html#landmass=silas&amp;tab=breakdown">Silas Breakdown →</a>
+    </div>
+  </div>
+  <div class="atlas-grid" id="atlas-landmasses" aria-live="polite">
+    <p class="atlas-loading">Loading live corpus landmasses…</p>
+  </div>
+  <div class="atlas-subhead">
+    <h3>Highlighted Cross-Corpus Collisions</h3>
+    <a class="atlas-more-link" href="map.html">View all bridges on Collision Map →</a>
+  </div>
+  <div class="atlas-bridges" id="atlas-bridges" aria-live="polite"></div>
+</section>
 
 <!-- Footer: Doctrine Honesty & Confessionals Retirement Accounting -->
 <footer class="site-footer" id="about-doctrine">

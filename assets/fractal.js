@@ -175,8 +175,11 @@
   }
 
 
-  // ------------------------------------------------------------ pan & zoom camera
+  // ------------------------------------------------------------ pan & zoom camera (Pass 3)
   var CAM = { k: 1, x: 0, y: 0 };
+  var CAM_ANIM = null;
+  var REDUCED_MOTION = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
   function cameraGroup() {
     var svg = svgRoot();
     if (!svg) return null;
@@ -190,55 +193,148 @@
     if (fr && fr.parentNode !== cam) cam.appendChild(fr);
     return cam;
   }
+
+  function updateCameraUI() {
+    var pct = Math.round(CAM.k * 100);
+    var badgeEl = $("cam-zoom-badge");
+    if (badgeEl) badgeEl.textContent = pct + "%";
+    var resetBtn = document.querySelector('#map-camera-controls [data-cam="reset"]');
+    var isMoved = Math.abs(CAM.k - 1) > 0.015 || Math.abs(CAM.x) > 2 || Math.abs(CAM.y) > 2;
+    if (resetBtn) {
+      resetBtn.classList.toggle("is-zoomed", isMoved);
+      resetBtn.setAttribute("aria-disabled", isMoved ? "false" : "true");
+    }
+    var svg = svgRoot();
+    if (svg) {
+      // Allow vertical page scrolling on touch when at 100% zoom; capture drag when zoomed in
+      svg.style.touchAction = CAM.k > 1.02 ? "none" : "pan-y pinch-zoom";
+      svg.style.cursor = CAM.k > 1.02 ? "grab" : "default";
+    }
+    document.dispatchEvent(new CustomEvent("corpusweb:zoom", { detail: { k: CAM.k, percent: pct, isMoved: isMoved } }));
+  }
+
   function applyCamera() {
     var cam = cameraGroup();
-    if (cam) cam.setAttribute("transform", "translate(" + CAM.x + " " + CAM.y + ") scale(" + CAM.k + ")");
+    if (cam) cam.setAttribute("transform", "translate(" + CAM.x.toFixed(2) + " " + CAM.y.toFixed(2) + ") scale(" + CAM.k.toFixed(4) + ")");
+    updateCameraUI();
   }
-  function resetCamera() { CAM.k = 1; CAM.x = 0; CAM.y = 0; applyCamera(); }
+
+  function cancelCameraAnim() {
+    if (CAM_ANIM) { cancelAnimationFrame(CAM_ANIM); CAM_ANIM = null; }
+  }
+
+  function animateCameraTo(tk, tx, ty, duration) {
+    cancelCameraAnim();
+    if (REDUCED_MOTION || !duration) {
+      CAM.k = tk; CAM.x = tx; CAM.y = ty;
+      applyCamera();
+      return;
+    }
+    var sk = CAM.k, sx = CAM.x, sy = CAM.y;
+    var t0 = performance.now();
+    function step(now) {
+      var u = Math.min(1, (now - t0) / duration);
+      var ease = 1 - Math.pow(1 - u, 3);
+      CAM.k = sk + (tk - sk) * ease;
+      CAM.x = sx + (tx - sx) * ease;
+      CAM.y = sy + (ty - sy) * ease;
+      applyCamera();
+      if (u < 1) CAM_ANIM = requestAnimationFrame(step);
+      else CAM_ANIM = null;
+    }
+    CAM_ANIM = requestAnimationFrame(step);
+  }
+
+  function resetCamera(instant) {
+    if (instant) {
+      cancelCameraAnim();
+      CAM.k = 1; CAM.x = 0; CAM.y = 0;
+      applyCamera();
+    } else {
+      animateCameraTo(1, 0, 0, 200);
+    }
+  }
+
   function svgPoint(evt) {
     var svg = svgRoot();
     var pt = svg.createSVGPoint();
     pt.x = evt.clientX; pt.y = evt.clientY;
     var m = svg.getScreenCTM();
-    return m ? pt.matrixTransform(m.inverse()) : { x: 0, y: 0 };
+    return m ? pt.matrixTransform(m.inverse()) : { x: 500, y: 360 };
   }
-  function zoomAt(factor, p) {
-    var nk = Math.max(0.6, Math.min(6, CAM.k * factor));
-    CAM.x = p.x - (p.x - CAM.x) * (nk / CAM.k);
-    CAM.y = p.y - (p.y - CAM.y) * (nk / CAM.k);
-    CAM.k = nk;
-    applyCamera();
+
+  function zoomAt(factor, p, animated) {
+    var nk = Math.max(0.65, Math.min(6, CAM.k * factor));
+    var nx = p.x - (p.x - CAM.x) * (nk / CAM.k);
+    var ny = p.y - (p.y - CAM.y) * (nk / CAM.k);
+    if (animated) {
+      animateCameraTo(nk, nx, ny, 160);
+    } else {
+      cancelCameraAnim();
+      CAM.k = nk; CAM.x = nx; CAM.y = ny;
+      applyCamera();
+    }
   }
+
+  function zoomIn() { zoomAt(1.28, { x: 500, y: 360 }, true); }
+  function zoomOut() { zoomAt(1 / 1.28, { x: 500, y: 360 }, true); }
+
   function wireCamera() {
     var svg = svgRoot();
     if (!svg || svg.dataset.camera === "1") return;
     svg.dataset.camera = "1";
     cameraGroup();
-    svg.style.touchAction = "none";
-    svg.style.cursor = "grab";
+    updateCameraUI();
+
+    // Wheel zoom ONLY on Ctrl/Meta + wheel (including trackpad pinch-to-zoom) so page scroll is never hijacked
     svg.addEventListener("wheel", function (e) {
+      if (!(e.ctrlKey || e.metaKey)) return;
       e.preventDefault();
-      zoomAt(e.deltaY < 0 ? 1.12 : 1 / 1.12, svgPoint(e));
+      var step = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+      zoomAt(step, svgPoint(e), false);
     }, { passive: false });
+
     var drag = null, moved = false;
-    var pointers = new Map(), pinch = 0, pinchK = 1;
+    var pointers = new Map(), pinch = 0, pinchK = 1, pinchStartX = 0, pinchStartY = 0, pinchMid = null;
+    var lastTapTime = 0, lastTapPos = null;
+
     svg.addEventListener("pointerdown", function (e) {
-      pointers.set(e.pointerId, svgPoint(e));
+      if (e.button && e.button !== 0) return;
+      cancelCameraAnim();
+      var pt = svgPoint(e);
+      pointers.set(e.pointerId, pt);
       if (pointers.size === 2) {
         var pts = Array.from(pointers.values());
-        pinch = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y); pinchK = CAM.k; drag = null; return;
+        pinch = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+        pinchK = CAM.k;
+        pinchStartX = CAM.x;
+        pinchStartY = CAM.y;
+        pinchMid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
+        drag = null;
+        svg.style.touchAction = "none";
+        return;
       }
-      var p = svgPoint(e);
-      drag = { x: p.x, y: p.y, cx: CAM.x, cy: CAM.y };
+      // Only initiate drag-to-pan on touch when zoomed in; on mouse allow pan anytime
+      if (e.pointerType === "touch" && CAM.k <= 1.02) {
+        drag = null;
+        return;
+      }
+      drag = { x: pt.x, y: pt.y, cx: CAM.x, cy: CAM.y };
       moved = false;
     });
+
     svg.addEventListener("pointermove", function (e) {
       if (pointers.has(e.pointerId)) pointers.set(e.pointerId, svgPoint(e));
       if (pointers.size === 2 && pinch > 2) {
         var pts = Array.from(pointers.values());
         var d = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
         var mid = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 };
-        zoomAt((pinchK * d / pinch) / CAM.k, mid);
+        var targetK = Math.max(0.65, Math.min(6, pinchK * (d / pinch)));
+        var ratio = targetK / pinchK;
+        CAM.k = targetK;
+        CAM.x = mid.x - (pinchMid.x - pinchStartX) * ratio;
+        CAM.y = mid.y - (pinchMid.y - pinchStartY) * ratio;
+        applyCamera();
         moved = true;
         return;
       }
@@ -250,35 +346,65 @@
       CAM.x = drag.cx + dx; CAM.y = drag.cy + dy;
       applyCamera();
     });
+
     function end(e) {
+      var wasTouch = e.pointerType === "touch";
+      var wasMoved = moved;
       pointers.delete(e.pointerId);
+      if (pointers.size < 2) { pinch = 0; }
       drag = null;
-      svg.style.cursor = "grab";
-      if (moved) {
-        // swallow the click that follows a drag so panning never selects a cell
+      svg.style.cursor = CAM.k > 1.02 ? "grab" : "default";
+      if (wasMoved) {
         var stop = function (ce) { ce.stopPropagation(); ce.preventDefault(); svg.removeEventListener("click", stop, true); };
         svg.addEventListener("click", stop, true);
         setTimeout(function () { svg.removeEventListener("click", stop, true); }, 0);
+      } else if (wasTouch && e.target === svg) {
+        // Double-tap on SVG background toggles 1.85x zoom / Fit
+        var now = Date.now();
+        var pt = svgPoint(e);
+        if (lastTapTime && (now - lastTapTime) < 320 && lastTapPos && Math.hypot(pt.x - lastTapPos.x, pt.y - lastTapPos.y) < 36) {
+          if (CAM.k > 1.08) resetCamera(false);
+          else zoomAt(1.85 / CAM.k, pt, true);
+          lastTapTime = 0;
+        } else {
+          lastTapTime = now;
+          lastTapPos = pt;
+        }
       }
       moved = false;
+      updateCameraUI();
     }
+
     svg.addEventListener("pointerup", end);
     svg.addEventListener("pointercancel", end);
+
+    // Double-click on SVG background: zoom in to 1.85x centered on cursor, or reset to 100% if zoomed
     svg.addEventListener("dblclick", function (e) {
-      if (e.target === svg) resetCamera();
+      if (e.target !== svg) return;
+      if (CAM.k > 1.08) resetCamera(false);
+      else zoomAt(1.85 / CAM.k, svgPoint(e), true);
     });
+
     var wrap = document.querySelector(".map-canvas-wrap");
     if (wrap && !$("map-camera-controls")) {
       var box = document.createElement("div");
       box.id = "map-camera-controls";
-      box.innerHTML = '<button type="button" data-cam="in" title="Zoom in">+</button><button type="button" data-cam="out" title="Zoom out">−</button><button type="button" data-cam="reset" title="Reset view">Reset View</button>';
+      box.setAttribute("role", "group");
+      box.setAttribute("aria-label", "Map zoom and pan controls");
+      box.innerHTML =
+        '<button type="button" data-cam="out" title="Zoom out (-)" aria-label="Zoom out">−</button>' +
+        '<span class="cam-zoom-badge" id="cam-zoom-badge" title="Current map zoom (Ctrl+scroll or pinch to zoom)">100%</span>' +
+        '<button type="button" data-cam="in" title="Zoom in (+)" aria-label="Zoom in">+</button>' +
+        '<button type="button" data-cam="reset" class="cam-reset-btn" title="Fit / Reset view (f)" aria-label="Reset view to 100%">Fit</button>';
       wrap.appendChild(box);
       box.addEventListener("click", function (e) {
         var b = e.target.closest("[data-cam]");
         if (!b) return;
-        if (b.dataset.cam === "reset") resetCamera();
-        else zoomAt(b.dataset.cam === "in" ? 1.25 : 0.8, { x: 500, y: 360 });
+        if (b.dataset.cam === "reset") resetCamera(false);
+        else if (b.dataset.cam === "in") zoomIn();
+        else if (b.dataset.cam === "out") zoomOut();
       });
+      updateCameraUI();
     }
   }
 
@@ -883,14 +1009,7 @@
       body.hidden = !open;
       gt.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && F.path.length) {
-        var modal = $("cw-modal");
-        var sr = $("cw-search-results");
-        if ((modal && !modal.hidden) || (sr && !sr.hidden)) return;
-        goUp();
-      }
-    });
+    /* Escape stack is unified in explorer.js */
   }
   wireControls();
   if (window.__CORPUSWEB_MAP__ && window.__CORPUSWEB_MAP__.data) boot(window.__CORPUSWEB_MAP__.data);
@@ -903,6 +1022,11 @@
     universe: goUniverse,
     nodes: function () { return N; },
     links: function () { return LINKS; },
-    counts: function () { return D && D.fractal ? D.fractal.counts : null; }
+    counts: function () { return D && D.fractal ? D.fractal.counts : null; },
+    kids: function (id) { return kids(id); },
+    zoomIn: zoomIn,
+    zoomOut: zoomOut,
+    resetCamera: resetCamera,
+    getZoom: function () { return Math.round(CAM.k * 100); }
   };
 })();
