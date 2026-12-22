@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T15:32:53Z",
-  "generated_at_et": "2026-12-22 10:32 AM ET",
+  "generated_at_utc": "2026-12-22T16:00:16Z",
+  "generated_at_et": "2026-12-22 11:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "908c08244401986bb369f7854dfe44daef2da4ae7cb03077d14e4101974dc5ea",
+    "corpus_web.db": "d95684948ea62f75a5b73632111b112e135d0c3c223e4e1b3a69b7bdfebb1d9f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 86
+          "value": 90
         },
         {
           "label": "Drill-down nodes",
-          "value": 181
+          "value": 185
         }
       ],
       "candidates_targeted": 1141
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 106
+          "value": 114
         },
         {
           "label": "Drill-down nodes",
-          "value": 306
+          "value": 314
         }
       ],
       "candidates_targeted": 1202
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 58
+          "value": 62
         },
         {
           "label": "Drill-down nodes",
-          "value": 59
+          "value": 63
         }
       ],
       "candidates_targeted": 341
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 68
+          "value": 71
         },
         {
           "label": "Drill-down nodes",
-          "value": 69
+          "value": 72
         }
       ],
       "candidates_targeted": 321
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 58
+          "value": 62
         },
         {
           "label": "Drill-down nodes",
-          "value": 59
+          "value": 63
         }
       ],
       "candidates_targeted": 249
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 43
+          "value": 45
         },
         {
           "label": "Drill-down nodes",
-          "value": 44
+          "value": 46
         }
       ],
       "candidates_targeted": 494
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 31
+          "value": 32
         },
         {
           "label": "Drill-down nodes",
-          "value": 32
+          "value": 33
         }
       ],
       "candidates_targeted": 311
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 30
+          "value": 31
         },
         {
           "label": "Drill-down nodes",
-          "value": 31
+          "value": 32
         }
       ],
       "candidates_targeted": 288
@@ -1611,7 +1611,7 @@
   },
   "counters": {
     "web_candidates_total": 8782,
-    "web_candidates_ungraded": 7801,
+    "web_candidates_ungraded": 7755,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
@@ -1640,8 +1640,8 @@
       "retired-source-archive (routed into topical corpora)": 491
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T15:20:11Z",
-    "web_scout_facts_total": 626,
-    "web_scout_facts_graded": 625,
+    "web_scout_facts_total": 660,
+    "web_scout_facts_graded": 659,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -7913,6 +7913,346 @@
       "graded_at": "2026-12-22T15:09:15Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Antichrist_Superstar"
+    },
+    {
+      "id": "orfree-9f73897749f1c63f",
+      "title": "Plato's Timaeus (c. 360 BCE) describes the Platonic solids as the geometric constituents of the classical elements—earth as cube, fire as tetrahedron, air as octahedron, water as icosahedron—and assigns the dodecahedron ",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Timaeus_(dialogue)"
+    },
+    {
+      "id": "orfree-46d63b556ac1142a",
+      "title": "Tell Qaramel in Syria contains some of the oldest known towers, dated to c. 10,700 BCE, linking ancient-history to sacred-geometry through early monumental architecture.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tell_Qaramel"
+    },
+    {
+      "id": "orfree-f203a5d3685a976f",
+      "title": "Roger Penrose's Orchestrated Objective Reduction theory, developed with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum computations in microtubules within brai",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+    },
+    {
+      "id": "orfree-c8cdd0c87a784c4f",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking deep-history occultism to modern consciousness studies.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+      "id": "orfree-7311d75d2d2e6f4a",
+      "title": "Physicist Roger Penrose proposed in his 1989 book The Emperor's New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis later developed with anesthesiologist Stuar",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+    },
+    {
+      "id": "orfree-fab9e952a0aa7718",
+      "title": "Gerald Gardner claimed initiation into the New Forest coven in September 1939, an event tied to the occult revival and the Rosicrucian Order Crotona Fellowship.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gardnerian_Wicca"
+    },
+    {
+      "id": "orfree-113c532e786fb3af",
+      "title": "Anton LaVey founded the Church of Satan on Walpurgisnacht, April 30, 1966, in San Francisco, drawing on occult symbolism and ceremonial magic traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+    },
+    {
+      "id": "orfree-688bf20ba65d557b",
+      "title": "Gerald Gardner founded Gardnerian Wicca in England in the 1950s, drawing on Margaret Murray's 1921 book 'The Witch-Cult in Western Europe' which claimed witches were members of a pre-Christian pagan religion.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neopagan_witchcraft"
+    },
+    {
+      "id": "orfree-24deefa2ff0a72ea",
+      "title": "Pim van Lommel's 2001 Lancet study on near-death experiences in cardiac arrest patients measured reported consciousness during clinical death, challenging materialist neuroscience models.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pim_van_Lommel"
+    },
+    {
+      "id": "orfree-21ec849e28d04aea",
+      "title": "Hermeticism, rooted in the Corpus Hermeticum (c. 2nd–3rd century CE), influenced Renaissance religion through Marsilio Ficino's 1471 translation and the founding of the Florentine Academy, linking occult philosophy to Ch",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-3c35a5f17e78c268",
+      "title": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, linking Puranic myth to a physical Bronze A",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dwarka"
+    },
+    {
+      "id": "orfree-b375a15596c207bd",
+      "title": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus and Nut, linking the apocryphal text to an",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-0a5ec4b9ddac223d",
+      "title": "Ernst Chladni (Wikidata Q213579) was a member of the Ludlamshöhle, a Viennese literary and social club that also included Franz Schubert and Franz Grillparzer; Chladni's acoustical experiments on vibrating plates date to",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q213579"
+    },
+    {
+      "id": "orfree-940a56edc9659f1c",
+      "title": "Aleister Crowley's Thelema (1904, Liber AL vel Legis) draws on Egyptian deities such as Nuit and Hadit, connecting modern occult religion to ancient Egyptian religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-31e720917ffdaf5a",
+      "title": "The Osireion at Abydos, associated with Pharaoh Seti I of the 19th Dynasty (c. 1290–1279 BCE), features an architectural plan that some researchers compare to the Valley of the Kings royal tombs.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Osireion"
+    },
+    {
+      "id": "orfree-2ab27a480533daca",
+      "title": "AATIP contracted Bigelow Aerospace Advanced Space Studies (BAASS), run by Robert Bigelow, who also founded the National Institute for Discovery Science (NIDS) in 1995 to study UFOs, consciousness, and skinwalker ranch ph",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program"
+    },
+    {
+      "id": "orfree-6d2bcbef1f8ca944",
+      "title": "The sign of the horns gesture is used in occult contexts as a symbol of invocation or warding, and appears in Aleister Crowley's Thelemic system as the sign of Baphomet.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+    },
+    {
+      "id": "orfree-25a615ed149463cc",
+      "title": "Orchestrated Objective Reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum vibrations in microtubules, directly linking quantum physics to th",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+    },
+    {
+      "id": "orfree-2fade6056ea7976f",
+      "title": "Hoodoo (spirituality) (Q1546302) has part shamanism (P527), linking the occult corpus to the consciousness corpus through shared altered-state and spirit-work practices.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1546302"
+    },
+    {
+      "id": "orfree-acf8b34fc1eeb796",
+      "title": "William Morgan, a Batavia, New York stonemason who announced plans to publish an exposé of Freemasonry in 1826, disappeared in September 1826 after being arrested on larceny charges, an event that triggered the Anti-Maso",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/William_Morgan_(anti-Mason)"
+    },
+    {
+      "id": "orfree-c9d944c2280effc4",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts including the Gospel of Thomas, was discovered in 1945 near Nag Hammadi, Egypt, linking the religion corpus to archaeology and ancient-history.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-7487481312fb3768",
+      "title": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness to the consciousness corpus through documente",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+    },
+    {
+      "id": "orfree-b4b0e4de1da34013",
+      "title": "The Teacher of Righteousness is a figure in the Dead Sea Scrolls, specifically associated with the Community Rule (1QS) and the Damascus Document found at Qumran.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Teacher_of_Righteousness"
+    },
+    {
+      "id": "orfree-6cc1047aea0846a0",
+      "title": "The music band Tool, whose drummer Danny Carey is known for incorporating sacred geometry and mathematical concepts into his drumming and visual art, links music to sacred geometry and consciousness studies.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q184827"
+    },
+    {
+      "id": "orfree-4bd24d01bec7e946",
+      "title": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European robin's ability to sense Earth's magnetic field for navigation—linking quantum physics to biological cons",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+    },
+    {
+      "id": "orfree-88fa3a7732596744",
+      "title": "Terminal lucidity, the unexpected return of mental clarity shortly before death in patients with severe dementia, was documented by physician William Munk in 1888, connecting end-of-life consciousness phenomena to neuros",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Terminal_lucidity"
+    },
+    {
+      "id": "orfree-33ca3da21f5ff242",
+      "title": "The Condon Committee's final report, Scientific Study of Unidentified Flying Objects (1969), was authored under physicist Edward Condon and linked UAP investigations to government-funded science programs of the Cold War ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Condon_Committee"
+    },
+    {
+      "id": "orfree-acea8697d8bce926",
+      "title": "The Dartmouth Summer Research Project on Artificial Intelligence in 1956, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, is considered the founding event of AI as a field.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "id": "orfree-1867a8009d2573d0",
+      "title": "The Kelly–Hopkinsville encounter of August 21–22, 1955, in Christian County, Kentucky, is a claimed close encounter with extraterrestrial beings, linking the confessionals corpus to the uap-strangeness corpus through a f",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter"
+    },
+    {
+      "id": "orfree-8b86bf20e36df319",
+      "title": "The War Scroll (1QM), one of the Dead Sea Scrolls discovered at Qumran between 1947 and 1956, details a 40-year eschatological war between the Sons of Light and Sons of Darkness, directly influencing later apocalyptic li",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Sons_of_Light_Against_the_Sons_of_Darkness"
+    },
+    {
+      "id": "orfree-8ece748172620952",
+      "title": "The Taxil hoax (1890s), orchestrated by Léo Taxil, fabricated anti-Catholic and anti-Masonic conspiracy literature, including false claims of Satanic rites and occult conspiracies, which later influenced 20th-century occ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Taxil_hoax"
+    },
+    {
+      "id": "orfree-27aa10af50de75c4",
+      "title": "Scythian religion, practiced from the 7th to 3rd century BCE, employed the 'Scythian triad' of weapons, horse gear, and animal-style art as symbolic sigils in kurgan burials, linking religion to ancient history.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Scythian_religion"
+    },
+    {
+      "id": "orfree-c286625a2fdb2a28",
+      "title": "Molecular docking simulations were used in the structure-based design of the HIV protease inhibitor saquinavir, approved by the FDA in 1995 as the first antiretroviral drug of its class.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q403004"
+    },
+    {
+      "id": "orfree-9cf1608402e45b67",
+      "title": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-history and pop culture discourse.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T15:56:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
     }
   ],
   "recent_candidates": [
@@ -8254,7 +8594,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2660,
+      "nodes": 2694,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -8267,23 +8607,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 94,
+        "science": 98,
         "history": 72,
-        "music": 124,
-        "sigil": 142,
+        "music": 126,
+        "sigil": 143,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 217,
         "conspiracy": 71,
-        "religion": 181,
-        "occult": 306,
-        "consciousness": 59,
-        "ancient-history": 69,
-        "uap-strangeness": 59,
-        "apocrypha-myth": 44,
-        "sacred-geometry": 32,
-        "deep-history": 31
+        "religion": 185,
+        "occult": 314,
+        "consciousness": 63,
+        "ancient-history": 72,
+        "uap-strangeness": 63,
+        "apocrypha-myth": 46,
+        "sacred-geometry": 33,
+        "deep-history": 32
       }
     },
     "nodes": [
@@ -8375,7 +8715,11 @@
           "scout:orfree-263734e675224a8a",
           "scout:orfree-c58815642a49841f",
           "scout:orfree-85e62d47eb268860",
-          "scout:orfree-5821f12455f09441"
+          "scout:orfree-5821f12455f09441",
+          "scout:orfree-25a615ed149463cc",
+          "scout:orfree-4bd24d01bec7e946",
+          "scout:orfree-acea8697d8bce926",
+          "scout:orfree-c286625a2fdb2a28"
         ]
       },
       {
@@ -8469,7 +8813,9 @@
           "scout:orfree-8c93b57fa392ce97",
           "scout:orfree-b3d0f1d7c45715fa",
           "scout:orfree-bf29150fbde457f8",
-          "scout:orfree-f814e29d2fe0020b"
+          "scout:orfree-f814e29d2fe0020b",
+          "scout:orfree-0a5ec4b9ddac223d",
+          "scout:orfree-6cc1047aea0846a0"
         ]
       },
       {
@@ -8510,7 +8856,8 @@
           "scout:orfree-84c2f856c383d1f4",
           "scout:orfree-a1533679c9c15deb",
           "scout:orfree-1bd191a391423759",
-          "scout:orfree-253c28f845db3799"
+          "scout:orfree-253c28f845db3799",
+          "scout:orfree-9cf1608402e45b67"
         ]
       },
       {
@@ -37669,7 +38016,11 @@
           "scout:orfree-e11f9cd79ae40525",
           "scout:orfree-bc1989d9af7bf8bd",
           "scout:orfree-0b6e2e0e4f9c894b",
-          "scout:orfree-f7c52eb9096c188d"
+          "scout:orfree-f7c52eb9096c188d",
+          "scout:orfree-21ec849e28d04aea",
+          "scout:orfree-940a56edc9659f1c",
+          "scout:orfree-c9d944c2280effc4",
+          "scout:orfree-27aa10af50de75c4"
         ]
       },
       {
@@ -37792,7 +38143,15 @@
           "scout:orfree-8deeb489f9347978",
           "scout:orfree-afe6bff25fe58ffd",
           "scout:orfree-91ab12fe410f5fec",
-          "scout:orfree-55ce2a8143689663"
+          "scout:orfree-55ce2a8143689663",
+          "scout:orfree-c8cdd0c87a784c4f",
+          "scout:orfree-fab9e952a0aa7718",
+          "scout:orfree-113c532e786fb3af",
+          "scout:orfree-688bf20ba65d557b",
+          "scout:orfree-b375a15596c207bd",
+          "scout:orfree-6d2bcbef1f8ca944",
+          "scout:orfree-2fade6056ea7976f",
+          "scout:orfree-8ece748172620952"
         ]
       },
       {
@@ -37860,7 +38219,11 @@
           "scout:orfree-f13958228116ca7d",
           "scout:orfree-b19ef355dbe41768",
           "scout:orfree-4256a786eaeb0fd3",
-          "scout:orfree-3a6090f4aba5f7e9"
+          "scout:orfree-3a6090f4aba5f7e9",
+          "scout:orfree-f203a5d3685a976f",
+          "scout:orfree-7311d75d2d2e6f4a",
+          "scout:orfree-24deefa2ff0a72ea",
+          "scout:orfree-88fa3a7732596744"
         ]
       },
       {
@@ -37938,7 +38301,10 @@
           "scout:orfree-30be172904745ec6",
           "scout:orfree-30161b8c01ea1649",
           "scout:orfree-b4fa85693a29470d",
-          "scout:orfree-d6f17f7883fde658"
+          "scout:orfree-d6f17f7883fde658",
+          "scout:orfree-46d63b556ac1142a",
+          "scout:orfree-3c35a5f17e78c268",
+          "scout:orfree-31e720917ffdaf5a"
         ]
       },
       {
@@ -38006,7 +38372,11 @@
           "scout:orfree-2439d38dd615c7ef",
           "scout:orfree-3cac1103a13d63c4",
           "scout:orfree-3837b69f68a54ff8",
-          "scout:orfree-3e528efa90c858a7"
+          "scout:orfree-3e528efa90c858a7",
+          "scout:orfree-2ab27a480533daca",
+          "scout:orfree-7487481312fb3768",
+          "scout:orfree-33ca3da21f5ff242",
+          "scout:orfree-1867a8009d2573d0"
         ]
       },
       {
@@ -38059,7 +38429,9 @@
           "scout:orfree-a735ce4ac1d04fca",
           "scout:orfree-76c47285184a64aa",
           "scout:orfree-b398ed06eeafae56",
-          "scout:orfree-84a9a723d8fa21e3"
+          "scout:orfree-84a9a723d8fa21e3",
+          "scout:orfree-b4b0e4de1da34013",
+          "scout:orfree-8b86bf20e36df319"
         ]
       },
       {
@@ -38100,7 +38472,8 @@
           "scout:orfree-9878ca2df362841c",
           "scout:orfree-eb70e0645e3f186f",
           "scout:orfree-3d5df31facca8ad2",
-          "scout:orfree-955db4a773c43f41"
+          "scout:orfree-955db4a773c43f41",
+          "scout:orfree-9f73897749f1c63f"
         ]
       },
       {
@@ -38140,7 +38513,8 @@
           "scout:orfree-b0179772f8636004",
           "scout:orfree-1356e0c38ba142ec",
           "scout:orfree-689f0c51a1247ad9",
-          "scout:orfree-6099fb44f8226d5b"
+          "scout:orfree-6099fb44f8226d5b",
+          "scout:orfree-acf8b34fc1eeb796"
         ]
       },
       {
@@ -40199,6 +40573,50 @@
         "url": "https://en.wikipedia.org/wiki/Psilocybin"
       },
       {
+        "id": "scout:orfree-f203a5d3685a976f",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Roger Penrose's Orchestrated Objective Reduction theory, developed with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum ",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f203a5d3685a976f",
+        "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+      },
+      {
+        "id": "scout:orfree-7311d75d2d2e6f4a",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Physicist Roger Penrose proposed in his 1989 book The Emperor's New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis lat",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7311d75d2d2e6f4a",
+        "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+      },
+      {
+        "id": "scout:orfree-24deefa2ff0a72ea",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Pim van Lommel's 2001 Lancet study on near-death experiences in cardiac arrest patients measured reported consciousness during clinical death, challenging materialist neuroscience ",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-24deefa2ff0a72ea",
+        "url": "https://en.wikipedia.org/wiki/Pim_van_Lommel"
+      },
+      {
+        "id": "scout:orfree-88fa3a7732596744",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Terminal lucidity, the unexpected return of mental clarity shortly before death in patients with severe dementia, was documented by physician William Munk in 1888, connecting end-o",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-88fa3a7732596744",
+        "url": "https://en.wikipedia.org/wiki/Terminal_lucidity"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -40672,6 +41090,28 @@
         "url": "https://en.wikipedia.org/wiki/Copper_Scroll"
       },
       {
+        "id": "scout:orfree-b4b0e4de1da34013",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Teacher of Righteousness is a figure in the Dead Sea Scrolls, specifically associated with the Community Rule (1QS) and the Damascus Document found at Qumran.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b4b0e4de1da34013",
+        "url": "https://en.wikipedia.org/wiki/Teacher_of_Righteousness"
+      },
+      {
+        "id": "scout:orfree-8b86bf20e36df319",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The War Scroll (1QM), one of the Dead Sea Scrolls discovered at Qumran between 1947 and 1956, details a 40-year eschatological war between the Sons of Light and Sons of Darkness, d",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8b86bf20e36df319",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Sons_of_Light_Against_the_Sons_of_Darkness"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -41000,6 +41440,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-6099fb44f8226d5b",
         "url": "https://en.wikipedia.org/wiki/Knights_Hospitaller"
+      },
+      {
+        "id": "scout:orfree-acf8b34fc1eeb796",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "William Morgan, a Batavia, New York stonemason who announced plans to publish an exposé of Freemasonry in 1826, disappeared in September 1826 after being arrested on larceny charge",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-acf8b34fc1eeb796",
+        "url": "https://en.wikipedia.org/wiki/William_Morgan_(anti-Mason)"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -41638,6 +42089,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-3e528efa90c858a7",
         "url": "https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office"
+      },
+      {
+        "id": "scout:orfree-2ab27a480533daca",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "AATIP contracted Bigelow Aerospace Advanced Space Studies (BAASS), run by Robert Bigelow, who also founded the National Institute for Discovery Science (NIDS) in 1995 to study UFOs",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2ab27a480533daca",
+        "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program"
+      },
+      {
+        "id": "scout:orfree-7487481312fb3768",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness to th",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7487481312fb3768",
+        "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+      },
+      {
+        "id": "scout:orfree-33ca3da21f5ff242",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Condon Committee's final report, Scientific Study of Unidentified Flying Objects (1969), was authored under physicist Edward Condon and linked UAP investigations to government-",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-33ca3da21f5ff242",
+        "url": "https://en.wikipedia.org/wiki/Condon_Committee"
+      },
+      {
+        "id": "scout:orfree-1867a8009d2573d0",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Kelly–Hopkinsville encounter of August 21–22, 1955, in Christian County, Kentucky, is a claimed close encounter with extraterrestrial beings, linking the confessionals corpus t",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1867a8009d2573d0",
+        "url": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -42586,6 +43081,50 @@
         "url": "https://en.wikipedia.org/wiki/Gnosticism"
       },
       {
+        "id": "scout:orfree-21ec849e28d04aea",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Hermeticism, rooted in the Corpus Hermeticum (c. 2nd–3rd century CE), influenced Renaissance religion through Marsilio Ficino's 1471 translation and the founding of the Florentine ",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-21ec849e28d04aea",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-940a56edc9659f1c",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema (1904, Liber AL vel Legis) draws on Egyptian deities such as Nuit and Hadit, connecting modern occult religion to ancient Egyptian religion.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-940a56edc9659f1c",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-c9d944c2280effc4",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, a collection of Gnostic texts including the Gospel of Thomas, was discovered in 1945 near Nag Hammadi, Egypt, linking the religion corpus to archaeology an",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c9d944c2280effc4",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-27aa10af50de75c4",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Scythian religion, practiced from the 7th to 3rd century BCE, employed the 'Scythian triad' of weapons, horse gear, and animal-style art as symbolic sigils in kurgan burials, linki",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-27aa10af50de75c4",
+        "url": "https://en.wikipedia.org/wiki/Scythian_religion"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -43290,6 +43829,28 @@
         "url": "https://en.wikipedia.org/wiki/Antichrist_Superstar"
       },
       {
+        "id": "scout:orfree-0a5ec4b9ddac223d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Ernst Chladni (Wikidata Q213579) was a member of the Ludlamshöhle, a Viennese literary and social club that also included Franz Schubert and Franz Grillparzer; Chladni's acoustical",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0a5ec4b9ddac223d",
+        "url": "https://www.wikidata.org/wiki/Q213579"
+      },
+      {
+        "id": "scout:orfree-6cc1047aea0846a0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "The music band Tool, whose drummer Danny Carey is known for incorporating sacred geometry and mathematical concepts into his drumming and visual art, links music to sacred geometry",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6cc1047aea0846a0",
+        "url": "https://www.wikidata.org/wiki/Q184827"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -43884,6 +44445,50 @@
         "url": "https://en.wikipedia.org/wiki/Platonic_solid"
       },
       {
+        "id": "scout:orfree-25a615ed149463cc",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Orchestrated Objective Reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum vibrations in microtubules",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-25a615ed149463cc",
+        "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+      },
+      {
+        "id": "scout:orfree-4bd24d01bec7e946",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European robin's ability to sense Earth's magnetic field for navigation—li",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-4bd24d01bec7e946",
+        "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+      },
+      {
+        "id": "scout:orfree-acea8697d8bce926",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The Dartmouth Summer Research Project on Artificial Intelligence in 1956, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, is considered the foun",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-acea8697d8bce926",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
+        "id": "scout:orfree-c286625a2fdb2a28",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Molecular docking simulations were used in the structure-based design of the HIV protease inhibitor saquinavir, approved by the FDA in 1995 as the first antiretroviral drug of its ",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c286625a2fdb2a28",
+        "url": "https://www.wikidata.org/wiki/Q403004"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -44157,6 +44762,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-253c28f845db3799",
         "url": "https://www.wikidata.org/wiki/Q2155334"
+      },
+      {
+        "id": "scout:orfree-9cf1608402e45b67",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-hi",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9cf1608402e45b67",
+        "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -45325,6 +45941,94 @@
         "url": "https://en.wikipedia.org/wiki/Chaos_magic"
       },
       {
+        "id": "scout:orfree-c8cdd0c87a784c4f",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking deep-history occultism to modern c",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c8cdd0c87a784c4f",
+        "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+      },
+      {
+        "id": "scout:orfree-fab9e952a0aa7718",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Gerald Gardner claimed initiation into the New Forest coven in September 1939, an event tied to the occult revival and the Rosicrucian Order Crotona Fellowship.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fab9e952a0aa7718",
+        "url": "https://en.wikipedia.org/wiki/Gardnerian_Wicca"
+      },
+      {
+        "id": "scout:orfree-113c532e786fb3af",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Anton LaVey founded the Church of Satan on Walpurgisnacht, April 30, 1966, in San Francisco, drawing on occult symbolism and ceremonial magic traditions.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-113c532e786fb3af",
+        "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+      },
+      {
+        "id": "scout:orfree-688bf20ba65d557b",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Gerald Gardner founded Gardnerian Wicca in England in the 1950s, drawing on Margaret Murray's 1921 book 'The Witch-Cult in Western Europe' which claimed witches were members of a p",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-688bf20ba65d557b",
+        "url": "https://en.wikipedia.org/wiki/Neopagan_witchcraft"
+      },
+      {
+        "id": "scout:orfree-b375a15596c207bd",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus an",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b375a15596c207bd",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-6d2bcbef1f8ca944",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The sign of the horns gesture is used in occult contexts as a symbol of invocation or warding, and appears in Aleister Crowley's Thelemic system as the sign of Baphomet.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6d2bcbef1f8ca944",
+        "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+      },
+      {
+        "id": "scout:orfree-2fade6056ea7976f",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hoodoo (spirituality) (Q1546302) has part shamanism (P527), linking the occult corpus to the consciousness corpus through shared altered-state and spirit-work practices.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2fade6056ea7976f",
+        "url": "https://www.wikidata.org/wiki/Q1546302"
+      },
+      {
+        "id": "scout:orfree-8ece748172620952",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Taxil hoax (1890s), orchestrated by Léo Taxil, fabricated anti-Catholic and anti-Masonic conspiracy literature, including false claims of Satanic rites and occult conspiracies,",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8ece748172620952",
+        "url": "https://en.wikipedia.org/wiki/Taxil_hoax"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -46073,6 +46777,39 @@
         "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
       },
       {
+        "id": "scout:orfree-46d63b556ac1142a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Tell Qaramel in Syria contains some of the oldest known towers, dated to c. 10,700 BCE, linking ancient-history to sacred-geometry through early monumental architecture.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-46d63b556ac1142a",
+        "url": "https://en.wikipedia.org/wiki/Tell_Qaramel"
+      },
+      {
+        "id": "scout:orfree-3c35a5f17e78c268",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, lin",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3c35a5f17e78c268",
+        "url": "https://en.wikipedia.org/wiki/Dwarka"
+      },
+      {
+        "id": "scout:orfree-31e720917ffdaf5a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Osireion at Abydos, associated with Pharaoh Seti I of the 19th Dynasty (c. 1290–1279 BCE), features an architectural plan that some researchers compare to the Valley of the Kin",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-31e720917ffdaf5a",
+        "url": "https://en.wikipedia.org/wiki/Osireion"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -46412,6 +47149,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-955db4a773c43f41",
         "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+      },
+      {
+        "id": "scout:orfree-9f73897749f1c63f",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Plato's Timaeus (c. 360 BCE) describes the Platonic solids as the geometric constituents of the classical elements—earth as cube, fire as tetrahedron, air as octahedron, water as i",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9f73897749f1c63f",
+        "url": "https://en.wikipedia.org/wiki/Timaeus_(dialogue)"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -48336,25 +49084,333 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 625,
+    "graded_scout_fact_nodes_added": 659,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 10:32 AM ET",
-    "previous_snapshot_et": "2026-12-22 10:30 AM ET",
-    "next_scheduled_et": "2026-12-22 11:00 AM ET",
+    "last_pulse_et": "2026-12-22 11:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 10:32 AM ET",
+    "next_scheduled_et": "2026-12-22 11:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 34,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 34
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-f203a5d3685a976f",
+        "label": "Roger Penrose's Orchestrated Objective Reduction theory, developed with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7311d75d2d2e6f4a",
+        "label": "Physicist Roger Penrose proposed in his 1989 book The Emperor's New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis lat",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-24deefa2ff0a72ea",
+        "label": "Pim van Lommel's 2001 Lancet study on near-death experiences in cardiac arrest patients measured reported consciousness during clinical death, challenging materialist neuroscience ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-88fa3a7732596744",
+        "label": "Terminal lucidity, the unexpected return of mental clarity shortly before death in patients with severe dementia, was documented by physician William Munk in 1888, connecting end-o",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b4b0e4de1da34013",
+        "label": "The Teacher of Righteousness is a figure in the Dead Sea Scrolls, specifically associated with the Community Rule (1QS) and the Damascus Document found at Qumran.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8b86bf20e36df319",
+        "label": "The War Scroll (1QM), one of the Dead Sea Scrolls discovered at Qumran between 1947 and 1956, details a 40-year eschatological war between the Sons of Light and Sons of Darkness, d",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-acf8b34fc1eeb796",
+        "label": "William Morgan, a Batavia, New York stonemason who announced plans to publish an exposé of Freemasonry in 1826, disappeared in September 1826 after being arrested on larceny charge",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2ab27a480533daca",
+        "label": "AATIP contracted Bigelow Aerospace Advanced Space Studies (BAASS), run by Robert Bigelow, who also founded the National Institute for Discovery Science (NIDS) in 1995 to study UFOs",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7487481312fb3768",
+        "label": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness to th",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-33ca3da21f5ff242",
+        "label": "The Condon Committee's final report, Scientific Study of Unidentified Flying Objects (1969), was authored under physicist Edward Condon and linked UAP investigations to government-",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1867a8009d2573d0",
+        "label": "The Kelly–Hopkinsville encounter of August 21–22, 1955, in Christian County, Kentucky, is a claimed close encounter with extraterrestrial beings, linking the confessionals corpus t",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-21ec849e28d04aea",
+        "label": "Hermeticism, rooted in the Corpus Hermeticum (c. 2nd–3rd century CE), influenced Renaissance religion through Marsilio Ficino's 1471 translation and the founding of the Florentine ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-940a56edc9659f1c",
+        "label": "Aleister Crowley's Thelema (1904, Liber AL vel Legis) draws on Egyptian deities such as Nuit and Hadit, connecting modern occult religion to ancient Egyptian religion.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-c9d944c2280effc4",
+        "label": "The Nag Hammadi library, a collection of Gnostic texts including the Gospel of Thomas, was discovered in 1945 near Nag Hammadi, Egypt, linking the religion corpus to archaeology an",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-27aa10af50de75c4",
+        "label": "Scythian religion, practiced from the 7th to 3rd century BCE, employed the 'Scythian triad' of weapons, horse gear, and animal-style art as symbolic sigils in kurgan burials, linki",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0a5ec4b9ddac223d",
+        "label": "Ernst Chladni (Wikidata Q213579) was a member of the Ludlamshöhle, a Viennese literary and social club that also included Franz Schubert and Franz Grillparzer; Chladni's acoustical",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-6cc1047aea0846a0",
+        "label": "The music band Tool, whose drummer Danny Carey is known for incorporating sacred geometry and mathematical concepts into his drumming and visual art, links music to sacred geometry",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-25a615ed149463cc",
+        "label": "Orchestrated Objective Reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum vibrations in microtubules",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-4bd24d01bec7e946",
+        "label": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European robin's ability to sense Earth's magnetic field for navigation—li",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-acea8697d8bce926",
+        "label": "The Dartmouth Summer Research Project on Artificial Intelligence in 1956, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, is considered the foun",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-c286625a2fdb2a28",
+        "label": "Molecular docking simulations were used in the structure-based design of the HIV protease inhibitor saquinavir, approved by the FDA in 1995 as the first antiretroviral drug of its ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9cf1608402e45b67",
+        "label": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-hi",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-c8cdd0c87a784c4f",
+        "label": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking deep-history occultism to modern c",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fab9e952a0aa7718",
+        "label": "Gerald Gardner claimed initiation into the New Forest coven in September 1939, an event tied to the occult revival and the Rosicrucian Order Crotona Fellowship.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-113c532e786fb3af",
+        "label": "Anton LaVey founded the Church of Satan on Walpurgisnacht, April 30, 1966, in San Francisco, drawing on occult symbolism and ceremonial magic traditions.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-688bf20ba65d557b",
+        "label": "Gerald Gardner founded Gardnerian Wicca in England in the 1950s, drawing on Margaret Murray's 1921 book 'The Witch-Cult in Western Europe' which claimed witches were members of a p",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b375a15596c207bd",
+        "label": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus an",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-6d2bcbef1f8ca944",
+        "label": "The sign of the horns gesture is used in occult contexts as a symbol of invocation or warding, and appears in Aleister Crowley's Thelemic system as the sign of Baphomet.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2fade6056ea7976f",
+        "label": "Hoodoo (spirituality) (Q1546302) has part shamanism (P527), linking the occult corpus to the consciousness corpus through shared altered-state and spirit-work practices.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8ece748172620952",
+        "label": "The Taxil hoax (1890s), orchestrated by Léo Taxil, fabricated anti-Catholic and anti-Masonic conspiracy literature, including false claims of Satanic rites and occult conspiracies,",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-46d63b556ac1142a",
+        "label": "Tell Qaramel in Syria contains some of the oldest known towers, dated to c. 10,700 BCE, linking ancient-history to sacred-geometry through early monumental architecture.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-3c35a5f17e78c268",
+        "label": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, lin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-31e720917ffdaf5a",
+        "label": "The Osireion at Abydos, associated with Pharaoh Seti I of the 19th Dynasty (c. 1290–1279 BCE), features an architectural plan that some researchers compare to the Valley of the Kin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9f73897749f1c63f",
+        "label": "Plato's Timaeus (c. 360 BCE) describes the Platonic solids as the geometric constituents of the classical elements—earth as cube, fire as tetrahedron, air as octahedron, water as i",
+        "tier": null,
+        "value": null
+      }
+    ],
+    "changed_ids": [
+      "node:scout:orfree-f203a5d3685a976f",
+      "node:scout:orfree-7311d75d2d2e6f4a",
+      "node:scout:orfree-24deefa2ff0a72ea",
+      "node:scout:orfree-88fa3a7732596744",
+      "node:scout:orfree-b4b0e4de1da34013",
+      "node:scout:orfree-8b86bf20e36df319",
+      "node:scout:orfree-acf8b34fc1eeb796",
+      "node:scout:orfree-2ab27a480533daca",
+      "node:scout:orfree-7487481312fb3768",
+      "node:scout:orfree-33ca3da21f5ff242",
+      "node:scout:orfree-1867a8009d2573d0",
+      "node:scout:orfree-21ec849e28d04aea",
+      "node:scout:orfree-940a56edc9659f1c",
+      "node:scout:orfree-c9d944c2280effc4",
+      "node:scout:orfree-27aa10af50de75c4",
+      "node:scout:orfree-0a5ec4b9ddac223d",
+      "node:scout:orfree-6cc1047aea0846a0",
+      "node:scout:orfree-25a615ed149463cc",
+      "node:scout:orfree-4bd24d01bec7e946",
+      "node:scout:orfree-acea8697d8bce926",
+      "node:scout:orfree-c286625a2fdb2a28",
+      "node:scout:orfree-9cf1608402e45b67",
+      "node:scout:orfree-c8cdd0c87a784c4f",
+      "node:scout:orfree-fab9e952a0aa7718",
+      "node:scout:orfree-113c532e786fb3af",
+      "node:scout:orfree-688bf20ba65d557b",
+      "node:scout:orfree-b375a15596c207bd",
+      "node:scout:orfree-6d2bcbef1f8ca944",
+      "node:scout:orfree-2fade6056ea7976f",
+      "node:scout:orfree-8ece748172620952",
+      "node:scout:orfree-46d63b556ac1142a",
+      "node:scout:orfree-3c35a5f17e78c268",
+      "node:scout:orfree-31e720917ffdaf5a",
+      "node:scout:orfree-9f73897749f1c63f"
+    ],
+    "note": "34 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -49275,16 +50331,6 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
-        "id": "cell-echo-bcnd-309d99978fb41202",
-        "corpus": "music",
-        "title": "Wikipedia article 'Hybrid Theory' links to 'One More Light World Tour'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Hybrid_Theory",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-30af424aabc06c3f",
         "corpus": "sigil",
         "title": "Wikipedia article 'Annabel Jones' links to 'Black Mirror'; context: Annabel Jones (born January 1972) is a Welsh television producer, best known for producing Black Mirror with Charlie Brooker.",
@@ -49863,6 +50909,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Drug_discovery",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=science | hop=1",
         "created_at": "2026-12-20T13:28:54Z"
+      },
+      {
+        "id": "cell-echo-bcnd-608d1990fe6781f7",
+        "corpus": "consciousness",
+        "title": "'Mathematics' is named in the Wikipedia article 'Quantum mind': But since Schrödinger's time, physicists have given other interpretations of the mathematics of quantum mechanics, some of which regard the \"alive and dead\" cat superposition as quite real.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Quantum_mind",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=consciousness | hop=1",
+        "created_at": "2026-12-22T02:23:38Z"
       },
       {
         "id": "cell-echo-bcnd-62483d8c7e2a2808",
@@ -51285,6 +52341,16 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
+        "id": "cell-echo-bcnd-fc2956ae7cd05f42",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Enochian magic' links to 'Thelema' on Wikipedia",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-fdeb7e2d0775d881",
         "corpus": "sigil",
         "title": "Wikipedia article 'Chaos magic' links to 'Thelema'",
@@ -51715,6 +52781,16 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
+        "id": "cell-echo-orfree-2026b36ca35b83c0",
+        "corpus": "sigil",
+        "title": "Enochian magic, recorded by John Dee and Edward Kelley in the late 16th century, employs a system of angelic language and sigils claimed to be revealed by angels, linking sigil practices to religion through its roots in Christian mysticism and Kabbalah.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-fc2956ae7cd05f42 | snippet=Enochian magic is a system of ceremonial magic based on the evocation and commanding of various spirits.",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-20e30074b07bb44a",
         "corpus": "sigil",
         "title": "The public page for 'Divination' documents the use of sigils in ceremonial magic, specifically referencing the 'Lesser Key of Solomon' (17th-century grimoire) and its use of demonic seals for evocation, linking the sigil corpus to the occult corpus.",
@@ -52059,7 +53135,7 @@
         "corpus": "science",
         "title": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European robin's ability to sense Earth's magnetic field for navigation—linking quantum physics to biological consciousness and sensory perception.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Quantum_biology",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-5bc7267ea1768023 | snippet=Quantum biology refers to applications of quantum mechanics and theoretical chemistry to biological objects and problems.",
         "created_at": "2026-12-22T06:13:26Z"
@@ -52092,16 +53168,6 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Transcendentalism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=apocrypha-myth | lead=bcnd-757ddf0aae167cdf | snippet=Transcendentalism is a philosophical movement that developed in the late 1820s and 1830s in New England",
-        "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-4e5ebcc902802e7e",
-        "corpus": "music",
-        "title": "The music album Hybrid Theory by Linkin Park (2000) features artwork and themes connected to sacred geometry, specifically the use of geometric patterns and symbols in its visual design that echo sacred geometry concepts.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Hybrid_Theory",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=sacred-geometry | lead=bcnd-309d99978fb41202 | snippet=Hybrid Theory is the debut studio album by American rock band Linkin Park, released on October 24, 2000, by Warner Bros. Records.",
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
@@ -52469,7 +53535,7 @@
         "corpus": "science",
         "title": "Physicist Roger Penrose proposed in his 1989 book The Emperor's New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis later developed with anesthesiologist Stuart Hameroff as the Orch-OR theory.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Quantum_mind",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-856a439c10c20b59 | snippet=The quantum mind or quantum consciousness ... proposes that classical mechanics cannot explain consciousness ... Roger Penrose ... The Emperor's New Mind.",
         "created_at": "2026-12-22T06:13:26Z"
@@ -52979,7 +54045,7 @@
         "corpus": "apocrypha-myth",
         "title": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus and Nut, linking the apocryphal text to ancient Egyptian religion.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=religion | lead=bcnd-30e1e74a1b829d46 | snippet=Thelema ... is a Western esoteric and occult social or spiritual philosophy ... developed by the British writer and ceremonial magician Aleister Crowley ... in the early 1900s ...",
         "created_at": "2026-12-22T10:14:43Z"
@@ -53435,6 +54501,16 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
+        "id": "cell-echo-orfree-f203a5d3685a976f",
+        "corpus": "science",
+        "title": "Roger Penrose's Orchestrated Objective Reduction theory, developed with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum computations in microtubules within brain neurons.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Quantum_mind",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-608d1990fe6781f7 | snippet=Penrose and Hameroff ... propose that consciousness originates at the quantum level inside neurons, rather than the conventional view that it is a product of connections between neurons.",
+        "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
         "id": "cell-echo-orfree-f299c62127a8edb1",
         "corpus": "music",
         "title": "Ozzfest 1997 featured Marilyn Manson, whose stage persona and imagery draw on Aleister Crowley's Thelema and the sigil of Baphomet associated with the Church of Satan.",
@@ -53622,7 +54698,7 @@
         "to_cell": "cell-echo-bcnd-30e1e74a1b829d46",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5143,
+        "score": 0.5139,
         "evidence_quote": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography",
         "matched_term": "thelema"
       },
@@ -53645,16 +54721,6 @@
         "score": 0.5789,
         "evidence_quote": "Wikipedia article 'Nine Inch Nails' links to 'Antichrist Superstar'; context: After contributing to remixes of Nine Inch Nails",
         "matched_term": "nine inch"
-      },
-      {
-        "id": "bond-07813e33dac7",
-        "from_cell": "cell-echo-orfree-4e5ebcc902802e7e",
-        "to_cell": "cell-anchor-music-work-hybrid-theory",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5345,
-        "evidence_quote": "The music album Hybrid Theory by Linkin Park (2000) features artwork and themes connected to sacred geometry, specifically the use",
-        "matched_term": "hybrid theory"
       },
       {
         "id": "bond-07b093a591bb",
@@ -53795,16 +54861,6 @@
         "score": 0.5294,
         "evidence_quote": "Marilyn Manson's 2017 Heaven Upside Down Tour used imagery derived from Aleister Crowley's Thelemic system, including the sigil of Baphomet and",
         "matched_term": "upside down"
-      },
-      {
-        "id": "bond-0b9886079178",
-        "from_cell": "cell-echo-bcnd-2d48f4ea3aa1c808",
-        "to_cell": "cell-echo-bcnd-309d99978fb41202",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6154,
-        "evidence_quote": "Wikipedia 'Living Things World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Living Things World Tour was the eighth concert tour by the American rock band Linkin Park.",
-        "matched_term": "hybrid theory"
       },
       {
         "id": "bond-0c3faee6ce61",
@@ -54487,16 +55543,6 @@
         "matched_term": "upside down"
       },
       {
-        "id": "bond-2f13e4e746fc",
-        "from_cell": "cell-echo-bcnd-1f8b22894feffad3",
-        "to_cell": "cell-echo-bcnd-309d99978fb41202",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6429,
-        "evidence_quote": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The One More Light World Tour was the ninth headlining (eleventh overall) concert tour by the American rock band Linkin Park.",
-        "matched_term": "hybrid theory"
-      },
-      {
         "id": "bond-2f3f87afa2a9",
         "from_cell": "cell-echo-orfree-aa082e6b9e186f90",
         "to_cell": "cell-echo-bcnd-f4eb602c303cb4e4",
@@ -54675,6 +55721,16 @@
         "score": 0.5652,
         "evidence_quote": "Marilyn Manson's 1996–1997 Dead to the World Tour featured stage designs inspired by the Church of Satan and Anton LaVey's The Satanic Bible (1969), linking shock-rock performance to modern occult religion.",
         "matched_term": "marilyn manson"
+      },
+      {
+        "id": "bond-3bf010515b0a",
+        "from_cell": "cell-echo-orfree-f203a5d3685a976f",
+        "to_cell": "cell-echo-bcnd-608d1990fe6781f7",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5102,
+        "evidence_quote": "with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum computations in microtubules within brain neurons.",
+        "matched_term": "quantum"
       },
       {
         "id": "bond-3fdff68eea2e",
@@ -55387,16 +56443,6 @@
         "matched_term": "marilyn manson"
       },
       {
-        "id": "bond-6543fd612344",
-        "from_cell": "cell-echo-bcnd-309d99978fb41202",
-        "to_cell": "cell-anchor-music-work-hybrid-theory",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.75,
-        "evidence_quote": "Wikipedia article 'Hybrid Theory' links to 'One More Light World Tour'",
-        "matched_term": "hybrid theory"
-      },
-      {
         "id": "bond-6548c0e1fc53",
         "from_cell": "cell-echo-bcnd-4734868b462c4d1b",
         "to_cell": "cell-echo-bcnd-7eaf806e8205ffa8",
@@ -55487,16 +56533,6 @@
         "matched_term": "antichrist superstar"
       },
       {
-        "id": "bond-6a6812100e48",
-        "from_cell": "cell-echo-orfree-4e5ebcc902802e7e",
-        "to_cell": "cell-echo-bcnd-309d99978fb41202",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5323,
-        "evidence_quote": "The music album Hybrid Theory by Linkin Park (2000) features artwork and themes connected to sacred geometry, specifically the use",
-        "matched_term": "hybrid theory"
-      },
-      {
         "id": "bond-6b9a3e3d9970",
         "from_cell": "cell-echo-bcnd-5cc0b872de17a55c",
         "to_cell": "cell-echo-bcnd-920cb905fb557717",
@@ -55575,6 +56611,16 @@
         "score": 0.625,
         "evidence_quote": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
         "matched_term": "nine inch"
+      },
+      {
+        "id": "bond-7237b01e5f58",
+        "from_cell": "cell-echo-orfree-2026b36ca35b83c0",
+        "to_cell": "cell-echo-bcnd-fc2956ae7cd05f42",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5333,
+        "evidence_quote": "Enochian magic, recorded by John Dee and Edward Kelley in the late 16th century, employs a system of angelic",
+        "matched_term": "enochian"
       },
       {
         "id": "bond-73536ef4c5a5",
@@ -55682,7 +56728,7 @@
         "to_cell": "cell-echo-bcnd-856a439c10c20b59",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5444,
+        "score": 0.5408,
         "evidence_quote": "New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis later developed with anesthesiologist Stuart Hameroff as the Orch-OR theory.",
         "matched_term": "hypothesis"
       },
@@ -56162,7 +57208,7 @@
         "to_cell": "cell-echo-bcnd-5bc7267ea1768023",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5323,
+        "score": 0.5303,
         "evidence_quote": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European",
         "matched_term": "biology"
       },
@@ -58133,18 +59179,11 @@
         ],
         "echo_cells": [
           "cell-echo-bcnd-1f8b22894feffad3",
-          "cell-echo-bcnd-2d48f4ea3aa1c808",
-          "cell-echo-bcnd-309d99978fb41202",
-          "cell-echo-orfree-4e5ebcc902802e7e"
+          "cell-echo-bcnd-2d48f4ea3aa1c808"
         ],
         "rung_bond_ids": [
           "bond-67687e5c36c2",
-          "bond-402d773c70f6",
-          "bond-6543fd612344",
-          "bond-07813e33dac7",
-          "bond-2f13e4e746fc",
-          "bond-0b9886079178",
-          "bond-6a6812100e48"
+          "bond-402d773c70f6"
         ]
       },
       {
