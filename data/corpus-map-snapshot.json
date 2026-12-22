@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T05:00:10Z",
-  "generated_at_et": "2026-12-22 12:00 AM ET",
+  "generated_at_utc": "2026-12-22T05:30:29Z",
+  "generated_at_et": "2026-12-22 12:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "09e68961a6a2e8128656e8f742cbda9178c1809277a21e327da027a363d42272",
+    "corpus_web.db": "28c069bf9ca9d9373c41cd4f216e9ce998e86b44e93e46c5e26a48a836a75244",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1334,7 +1334,7 @@
   },
   "counters": {
     "web_candidates_total": 5850,
-    "web_candidates_ungraded": 5659,
+    "web_candidates_ungraded": 5651,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1416,7 +1416,7 @@
     {
       "id": "orfree-31ba46bc2d30bd2c",
       "title": "Taş Tepeler, a Neolithic archaeological region in southeastern Turkey dated to c. 9500–8000 BCE, has part Gürcütepe, one of the pre-pottery Neolithic sites in the Şanlıurfa province.",
-      "target_corpus": "ancient-history",
+      "target_corpus": "deep-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1476,7 +1476,7 @@
     {
       "id": "orfree-b3e1bf9c188d10b5",
       "title": "Gordon E. Moore's 1965 paper 'Cramming more components onto integrated circuits' in Electronics magazine observed that the number of components in an integrated circuit doubled approximately every year, a time-based scal",
-      "target_corpus": "time",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1486,7 +1486,7 @@
     {
       "id": "orfree-40cbfedf16ef6bc7",
       "title": "Sam Altman's Wikipedia article names METR (Model Evaluation and Threat Research), an AI safety organization he has supported, connecting the half-life corpus's concern with existential risk and technological timelines to",
-      "target_corpus": "half-life",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1496,7 +1496,7 @@
     {
       "id": "orfree-f318df48fe8b0414",
       "title": "The Wikipedia article for Big Legend states the filmmakers cited Jaws and Spielberg's technique of withholding the monster, a narrative confession of cinematic influence that ties the confessionals corpus to pop culture ",
-      "target_corpus": "confessionals",
+      "target_corpus": "pop",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1506,7 +1506,7 @@
     {
       "id": "orfree-1cd3a09f67e98ceb",
       "title": "Theosophy names Biblical figures such as Abraham, Moses, Solomon, and Jesus among the Masters believed in by early Theosophists.",
-      "target_corpus": "silas",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1526,7 +1526,7 @@
     {
       "id": "orfree-44730f859f0d865f",
       "title": "Wikipedia article 'Dario Amodei' states he is an American artificial intelligence researcher and entrepreneur",
-      "target_corpus": "technology",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1536,7 +1536,7 @@
     {
       "id": "bcnd-1f16d570b6f64f02",
       "title": "Wikidata Q1862094 states 'Island of Lost Souls (1932 film)' composer 'Arthur Johnston' (P86)",
-      "target_corpus": "unknown",
+      "target_corpus": "music",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1566,7 +1566,7 @@
     {
       "id": "orfree-46a241ffdd6e5506",
       "title": "The legend of Christian Rosenkreuz, purportedly founded in the early 17th century, connects deep-history to occult through the publication of the Fama Fraternitatis (1614) and Confessio Fraternitatis (1615), which establ",
-      "target_corpus": "deep-history",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1576,7 +1576,7 @@
     {
       "id": "orfree-a041ea09831ec133",
       "title": "The Lion Gate at Mycenae, dated to c. 1250 BCE, is a monumental sculpture associated with Mycenaean religion, which the Greek mythology article identifies as the mother of classical Greek religion and its pantheon.",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1606,7 +1606,7 @@
     {
       "id": "orfree-d46666a663643f82",
       "title": "Accelerating change discusses Ray Kurzweil's 2005 book The Singularity Is Near, which predicts technological progress will reach a singularity around 2045, linking time to consciousness through claims about machine intel",
-      "target_corpus": "time",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1626,7 +1626,7 @@
     {
       "id": "orfree-c9561794d421772e",
       "title": "Angels & Demons (2009 film) is based on Dan Brown's 2000 novel involving the Illuminati, antimatter, and Vatican City, connecting popular film to apocryphal myth and religious conspiracy narratives.",
-      "target_corpus": "confessionals",
+      "target_corpus": "pop",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1636,7 +1636,7 @@
     {
       "id": "orfree-da7c714e34ee999c",
       "title": "The Kabbalah's Sefer Yetzirah describes the 22 Hebrew letters and 10 sefirot, a system later mapped onto sacred-geometry diagrams such as the Tree of Life.",
-      "target_corpus": "silas",
+      "target_corpus": "sacred-geometry",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1646,7 +1646,7 @@
     {
       "id": "orfree-97dcd35a48ebecb1",
       "title": "Bigfoot folklore is traced in part to the European 'wild man' figure, a medieval and early modern mythic and symbolic motif appearing in art, literature, and folklore from the 14th to 17th centuries.",
-      "target_corpus": "sigil",
+      "target_corpus": "uap-strangeness",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1656,7 +1656,7 @@
     {
       "id": "orfree-b738044766025433",
       "title": "AI observability research draws on control theory, including the Kalman filter developed by Rudolf E. Kálmán in 1960, which is used to estimate hidden system states from noisy measurements.",
-      "target_corpus": "half-life",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1676,7 +1676,7 @@
     {
       "id": "orfree-c6d2cfec6b37679f",
       "title": "Klaus Schmidt led excavations at Göbekli Tepe from 1995 until his death in 2014, linking the archaeologist to the deep-history corpus through the Pre-Pottery Neolithic site dated c. 9500–8000 BCE.",
-      "target_corpus": "ancient-history",
+      "target_corpus": "deep-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1686,7 +1686,7 @@
     {
       "id": "orfree-3e21e4a2ecb76714",
       "title": "Wikipedia article 'Dario Amodei' states he co-founded Anthropic",
-      "target_corpus": "technology",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1696,7 +1696,7 @@
     {
       "id": "orfree-30c0e571eb18b242",
       "title": "The War Scroll (1QM) from the Dead Sea Scrolls details a final eschatological battle between the 'Sons of Light' and 'Sons of Darkness,' reflecting Second Temple Jewish apocalyptic dualism.",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1716,7 +1716,7 @@
     {
       "id": "orfree-845c2bcb81d19577",
       "title": "The Fama Fraternitatis, published in 1614, announced the Rosicrucian brotherhood and linked occult symbolism to the deep history of European esoteric movements.",
-      "target_corpus": "deep-history",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1726,7 +1726,7 @@
     {
       "id": "orfree-6c0915b91c0db2ea",
       "title": "The Hermetic Order of the Golden Dawn, founded in 1888, used Hermeticism and its sigils in ritual magic, influencing Aleister Crowley's 1904 text The Book of the Law, linking the pop corpus to the occult corpus through a",
-      "target_corpus": "pop",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1736,7 +1736,7 @@
     {
       "id": "orfree-6acdf1ec41871a45",
       "title": "Symbolic AI underpinned the 1980s expert system XCON (R1), developed at Carnegie Mellon University and deployed by Digital Equipment Corporation to configure VAX computers.",
-      "target_corpus": "half-life",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1756,7 +1756,7 @@
     {
       "id": "orfree-b6ddb9af68ed4503",
       "title": "Fire in the Sky (1993) is a film based on the alleged 1975 UFO abduction of logger Travis Walton in the Apache-Sitgreaves National Forest, Arizona.",
-      "target_corpus": "confessionals",
+      "target_corpus": "uap-strangeness",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1766,7 +1766,7 @@
     {
       "id": "orfree-a14dc8a87ec675db",
       "title": "Taş Tepeler, including Çakmaktepe, dates to the Pre-Pottery Neolithic A (c. 9500–8000 BCE), placing its megalithic enclosures in the same deep-historical horizon as Göbekli Tepe and challenging the standard sequence of s",
-      "target_corpus": "ancient-history",
+      "target_corpus": "deep-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1776,7 +1776,7 @@
     {
       "id": "orfree-97643a06edfe9c19",
       "title": "The Confessio Fraternitatis (1615) is a Rosicrucian manifesto that influenced the development of occult and esoteric traditions in early modern Europe.",
-      "target_corpus": "deep-history",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T03:42:43Z",
@@ -1806,7 +1806,7 @@
     {
       "id": "orfree-aa50378a3caf7c53",
       "title": "The Chymical Wedding of Christian Rosenkreutz, published in 1616 by Johann Valentin Andreae, is a foundational Rosicrucian text linking deep-history to the occult corpus through its alchemical symbolism and influence on ",
-      "target_corpus": "deep-history",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1826,7 +1826,7 @@
     {
       "id": "orfree-4c62a62a5f925a77",
       "title": "The Sayburç site, part of the Taş Tepeler region, features a Neolithic relief (c. 9th millennium BCE) depicting a human figure flanked by leopards, providing archaeological evidence for early symbolic narrative in ancien",
-      "target_corpus": "ancient-history",
+      "target_corpus": "deep-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1856,7 +1856,7 @@
     {
       "id": "orfree-f3f1306433096bd3",
       "title": "Ray Kurzweil's 2005 book The Singularity Is Near predicts machine intelligence will surpass human intelligence around 2045, linking the time corpus to the consciousness corpus through a dated forecast of artificial gener",
-      "target_corpus": "time",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1866,7 +1866,7 @@
     {
       "id": "orfree-c1dfe37d0758ab0d",
       "title": "Beyoncé's 2016 visual album Lemonade draws on Yoruba religion and Hoodoo symbolism, particularly the orisha Oshun, linking the music corpus to religion through its use of African diasporic spiritual imagery.",
-      "target_corpus": "music",
+      "target_corpus": "pop",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1886,7 +1886,7 @@
     {
       "id": "orfree-f3ea42b6be3dd860",
       "title": "A∴A∴ (Argenteum Astrum) is the occult order founded by Aleister Crowley in 1907, whose sigil system draws on Enochian magic and the Tree of Life.",
-      "target_corpus": "sigil",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1896,7 +1896,7 @@
     {
       "id": "orfree-9c3ff8b0417c1ce0",
       "title": "The Sworn Book of Honorius (Liber Iuratus Honorii), a 13th-century Latin grimoire attributed to Honorius of Thebes, claims to compile the works of Solomon and includes rituals for invoking angels, linking occult apocryph",
-      "target_corpus": "silas",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1906,7 +1906,7 @@
     {
       "id": "orfree-26e1882a3f043a50",
       "title": "The 1917 Miracle of the Sun at Fátima, witnessed by thousands, is often cited in UAP-strangeness discussions as a historical mass sighting of unexplained aerial phenomena, linking the uap-strangeness corpus to the religi",
-      "target_corpus": "uap-strangeness",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1926,7 +1926,7 @@
     {
       "id": "orfree-4fec4fdd7c520ee7",
       "title": "The 1962 Marsh Chapel Experiment (Good Friday Experiment) administered psilocybin to divinity students to study mystical consciousness, linking the consciousness corpus to religion through a documented psychedelic study.",
-      "target_corpus": "consciousness",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1946,7 +1946,7 @@
     {
       "id": "orfree-5adeedfd85d30106",
       "title": "The Premier Grand Lodge of England, founded in London in 1717, is the first Grand Lodge of Freemasonry and marks the institutional emergence of speculative Masonry from operative stonemason guilds of the medieval period.",
-      "target_corpus": "deep-history",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1976,7 +1976,7 @@
     {
       "id": "orfree-c6b48d094c9544d0",
       "title": "Psychedelic drugs such as psilocybin have been studied in clinical trials for their effects on consciousness and ego dissolution, linking the consciousness corpus to the science corpus.",
-      "target_corpus": "consciousness",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1986,7 +1986,7 @@
     {
       "id": "orfree-972b1fd627bf4d18",
       "title": "The Miracle of the Sun occurred at Cova da Iria, Fátima, Portugal, on 13 October 1917, witnessed by a crowd estimated at 30,000 to 100,000 people, including reporters.",
-      "target_corpus": "uap-strangeness",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -1996,7 +1996,7 @@
     {
       "id": "orfree-c6643c78425a4d96",
       "title": "The Knights Templar were officially endorsed by the Catholic Church at the Council of Troyes in 1129, linking deep-history to religion.",
-      "target_corpus": "deep-history",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -2016,7 +2016,7 @@
     {
       "id": "orfree-5df1f719ce3f847d",
       "title": "The Zohar, the foundational text of Kabbalah, was first published in Mantua in 1558–1560, spreading Lurianic and earlier mystical symbolism across Jewish communities.",
-      "target_corpus": "sigil",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -2026,7 +2026,7 @@
     {
       "id": "orfree-5ab24790f6c41227",
       "title": "GraphCast, developed by Google DeepMind and published in 2023, produces 10-day global weather forecasts in under a minute, linking computational time-scales to meteorological prediction.",
-      "target_corpus": "time",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:13:32Z",
@@ -2046,7 +2046,7 @@
     {
       "id": "orfree-44352e54078e24e2",
       "title": "Christopher Nolan's 2014 film Interstellar depicts a wormhole near Saturn and a tesseract inside a black hole, with theoretical physicist Kip Thorne serving as executive producer and scientific consultant, linking pop cu",
-      "target_corpus": "pop",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2066,7 +2066,7 @@
     {
       "id": "orfree-12ea8ec144a33e9a",
       "title": "Ray Kurzweil's 2005 book 'The Singularity Is Near' predicts human-AI merger by 2045, linking computer science to consciousness studies about mind uploading and digital immortality.",
-      "target_corpus": "half-life",
+      "target_corpus": "consciousness",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2076,7 +2076,7 @@
     {
       "id": "orfree-19ec33e1772cac33",
       "title": "Adam Weishaupt founded the Order of the Illuminati on 1 May 1776 at the University of Ingolstadt, Bavaria.",
-      "target_corpus": "deep-history",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2096,7 +2096,7 @@
     {
       "id": "orfree-b32e22d2e9715fbb",
       "title": "The Marsh Chapel Experiment (Good Friday Experiment) of April 20, 1962, administered psilocybin to divinity students to study mystical experiences, linking psilocybin research to the study of consciousness.",
-      "target_corpus": "consciousness",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2106,7 +2106,7 @@
     {
       "id": "orfree-52daf43fb3c31dc6",
       "title": "The Second Treatise of the Great Seth (Nag Hammadi Codex VII, 2nd–3rd century CE) names Solomon among biblical figures mocked by the realm of seven, connecting Gnostic apocrypha to the biblical wisdom tradition.",
-      "target_corpus": "silas",
+      "target_corpus": "apocrypha-myth",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2116,7 +2116,7 @@
     {
       "id": "orfree-09fc504cb4cc0342",
       "title": "Zosimos of Panopolis, a 4th-century CE alchemist, is linked to the apocryphal Book of Enoch as a source of forbidden alchemical knowledge in Fraser, \"Zosimos of Panopolis and the Book of Enoch: Alchemy as Forbidden Knowl",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:19:23Z",
@@ -2166,7 +2166,7 @@
     {
       "id": "orfree-68ecad96d8041b18",
       "title": "Pumapunku's H-shaped blocks and precise stonework at Tiwanaku (c. 536–600 CE) are cited in sacred-geometry literature as examples of pre-Columbian geometric planning.",
-      "target_corpus": "ancient-history",
+      "target_corpus": "sacred-geometry",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2206,7 +2206,7 @@
     {
       "id": "orfree-2992e52729c059f6",
       "title": "Frank Olson, a US Army bioweapons researcher, died in 1953 after being covertly dosed with LSD under the CIA's MKUltra program; the 1975 Rockefeller Commission report documented the program's mind-control experiments.",
-      "target_corpus": "deep-history",
+      "target_corpus": "science",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2216,7 +2216,7 @@
     {
       "id": "orfree-a8825712b26942c4",
       "title": "In 1962, the Marsh Chapel Experiment administered psilocybin to divinity students to study mystical experiences, linking LSD-class psychedelics to consciousness research.",
-      "target_corpus": "consciousness",
+      "target_corpus": "religion",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2226,7 +2226,7 @@
     {
       "id": "orfree-e577a94af6c68d03",
       "title": "The Eleusinian Mysteries, an ancient Greek religious initiation cult centered at Eleusis, promised initiates a blessed afterlife and were tied to the myth of Demeter and Persephone as described in the Homeric Hymn to Dem",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2256,7 +2256,7 @@
     {
       "id": "orfree-3437e171868c0451",
       "title": "The Zohar, a foundational Kabbalistic text first circulated in 13th-century Spain by Moses de León, describes fallen angels such as Samael and Azazel, linking Jewish mysticism to apocryphal angelology.",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2266,7 +2266,7 @@
     {
       "id": "orfree-8590e0c7a8c0a201",
       "title": "The Etruscan religion corpus includes the Liber Linteus, a linen book dated to the 3rd century BCE discovered in Egypt and now housed in the Zagreb Archaeological Museum, linking Etruscan religious practice to ancient-hi",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2326,7 +2326,7 @@
     {
       "id": "orfree-3e7d5d7604acbeb9",
       "title": "Psychology's historical roots include the work of Carl Jung, whose theory of archetypes and the collective unconscious influenced later occult and sigil-based practices that treat symbolic images as psychological activat",
-      "target_corpus": "sigil",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2346,7 +2346,7 @@
     {
       "id": "orfree-622e067e86d6b2a3",
       "title": "The Copper Scroll (3Q15, dated c. 25–100 CE, found at Qumran Cave 3) lists hidden treasure locations and is an apocryphal Jewish text linked to ancient-history archaeology.",
-      "target_corpus": "ancient-history",
+      "target_corpus": "apocrypha-myth",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2376,7 +2376,7 @@
     {
       "id": "orfree-1dbcc5569257dd3d",
       "title": "Mycenaean religion is classified as part of Ancient Greek religion, linking Bronze Age archaeological culture to classical religious tradition.",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2406,7 +2406,7 @@
     {
       "id": "orfree-64681d9e30991668",
       "title": "Vic Tandy's 1998 investigation of a 'haunted' laboratory at Coventry University linked infrasound at approximately 19 Hz to ghost sightings and anxiety, a physical measurement relevant to UAP-strangeness reports.",
-      "target_corpus": "uap-strangeness",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2436,7 +2436,7 @@
     {
       "id": "orfree-267a85eba46f5d7d",
       "title": "Kabbalistic texts such as the Zohar (13th century) describe fallen angels like Samael and Azazel, linking apocryphal angelology to Jewish mystical tradition.",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2446,7 +2446,7 @@
     {
       "id": "orfree-0665a57922928d35",
       "title": "Kabbalah describes the Nephilim as offspring of the 'sons of God' and 'daughters of men' in Genesis 6:1-4, connecting apocryphal myth to ancient-history textual traditions.",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "occult",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -2466,7 +2466,7 @@
     {
       "id": "orfree-0e030407953bad18",
       "title": "The Etruscan religion corpus, centered on the sacred texts known as the Etrusca Disciplina, was absorbed into Roman state religion during the Roman Kingdom and Republic, linking Etruscan religious practice to ancient Rom",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "graded_outcome": "CORPUS_FACT",
       "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
       "graded_at": "2026-12-22T04:52:59Z",
@@ -38310,9 +38310,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 12:00 AM ET",
-    "previous_snapshot_et": "2026-12-21 11:30 PM ET",
-    "next_scheduled_et": "2026-12-22 12:30 AM ET",
+    "last_pulse_et": "2026-12-22 12:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 12:00 AM ET",
+    "next_scheduled_et": "2026-12-22 1:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
