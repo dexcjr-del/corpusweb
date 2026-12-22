@@ -804,8 +804,8 @@
   function renderUniverseInspector() {
     // add Dive in buttons to the L0 inspector when a landmass is selected
     var sel = window.__CORPUSWEB_MAP__ && window.__CORPUSWEB_MAP__.selected();
-    if (sel && sel.type === "land" && N[sel.id] && !body.querySelector("[data-dive]")) {
-      var body = $("insp-body");
+    var body = $("insp-body");
+    if (sel && sel.type === "land" && N[sel.id] && body && !body.querySelector("[data-dive]")) {
       if (body && !body.querySelector("[data-dive]")) {
         var div = document.createElement("div");
         div.className = "dive-cta";
