@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T20:00:22Z",
-  "generated_at_et": "2026-12-22 3:00 PM ET",
+  "generated_at_utc": "2026-12-22T20:30:10Z",
+  "generated_at_et": "2026-12-22 3:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e305ed316f60ac53e9480ba82dbafb4f96289e1739dc638761f55db206fe0cb1",
+    "corpus_web.db": "76cb3c14e62a4b1833cc6c7e33dd4458aa04028bfd6ee3e0d6e3277680247b18",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 122
+          "value": 124
         },
         {
           "label": "Drill-down nodes",
-          "value": 217
+          "value": 219
         }
       ],
-      "candidates_targeted": 1164
+      "candidates_targeted": 1166
     },
     {
       "id": "occult",
@@ -436,14 +436,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 130
+          "value": 131
         },
         {
           "label": "Drill-down nodes",
-          "value": 330
+          "value": 331
         }
       ],
-      "candidates_targeted": 1249
+      "candidates_targeted": 1253
     },
     {
       "id": "consciousness",
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 77
+          "value": 79
         },
         {
           "label": "Drill-down nodes",
-          "value": 78
+          "value": 80
         }
       ],
       "candidates_targeted": 359
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 93
+          "value": 94
         },
         {
           "label": "Drill-down nodes",
-          "value": 94
+          "value": 95
         }
       ],
       "candidates_targeted": 348
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 59
+          "value": 60
         },
         {
           "label": "Drill-down nodes",
-          "value": 60
+          "value": 61
         }
       ],
       "candidates_targeted": 512
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 43
+          "value": 44
         },
         {
           "label": "Drill-down nodes",
-          "value": 44
+          "value": 45
         }
       ],
       "candidates_targeted": 289
@@ -1610,13 +1610,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 9231,
-    "web_candidates_ungraded": 7960,
+    "web_candidates_total": 9237,
+    "web_candidates_ungraded": 7952,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
       "openrouter_free_intake": 3591,
-      "oracle_discovery_mission": 20,
+      "oracle_discovery_mission": 26,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
@@ -1627,8 +1627,8 @@
       "science": 304,
       "silas": 21,
       "half-life": 254,
-      "religion": 1164,
-      "occult": 1249,
+      "religion": 1166,
+      "occult": 1253,
       "technology": 4,
       "consciousness": 359,
       "ancient-history": 348,
@@ -1640,9 +1640,9 @@
       "pop": 8,
       "retired-source-archive (routed into topical corpora)": 522
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T19:44:35Z",
-    "web_scout_facts_total": 834,
-    "web_scout_facts_graded": 833,
+    "web_candidates_latest_ingest_utc": "2026-12-22T20:14:57Z",
+    "web_scout_facts_total": 843,
+    "web_scout_facts_graded": 842,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -9996,9 +9996,139 @@
       "graded_at": "2026-12-22T19:21:58Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q421"
+    },
+    {
+      "id": "orfree-9cfd87f9e6500ac0",
+      "title": "Sirius A, the brightest star in the night sky with an apparent magnitude of -1.46, was used by ancient Egyptians to predict the annual flooding of the Nile, as recorded in the Cairo Calendar (circa 1200 BCE), linking the",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sirius"
+    },
+    {
+      "id": "orfree-a1b3698d910c17d2",
+      "title": "COINTELPRO, the FBI counterintelligence program active from 1956 to 1971, targeted domestic political groups including the Communist Party USA, the Socialist Workers Party, and the Black Panther Party, using infiltration",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/COINTELPRO"
+    },
+    {
+      "id": "orfree-d42ad95b67b66ddb",
+      "title": "Michael Gazzaniga's split-brain research with Roger Sperry at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+    },
+    {
+      "id": "orfree-3ffea0e650da2a0a",
+      "title": "Seiðr is a Norse magical practice described in the 13th-century sagas such as Ynglinga saga, where practitioners used cords and trance states, linking the occult corpus to ancient-history through pre-Christian Scandinavi",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
+    },
+    {
+      "id": "orfree-ef66f94b224daa1f",
+      "title": "Gnosticism, a 2nd-century CE religious movement, shares cosmological dualism and salvific knowledge themes with Manichaeism, a distinct religion founded by Mani in the 3rd century CE.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-65529829021c27ac",
+      "title": "The Inca Empire used quipus, knotted-string recording devices, for numerical accounting and census data, representing a non-written mathematical information system.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+    },
+    {
+      "id": "orfree-3b0e35b65011260c",
+      "title": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q232305"
+    },
+    {
+      "id": "orfree-a74520c7915a7fe1",
+      "title": "The Catholic Church's 1917 Code of Canon Law (canon 2335) explicitly prohibited Catholics from joining Masonic associations under pain of excommunication, linking institutional Catholicism to occult/fraternal sigil use.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Catholic_Church"
+    },
+    {
+      "id": "orfree-bfa9b893cf094c67",
+      "title": "The Aztec 'Five Suns' creation myth describes successive world ages ending in catastrophe, a cyclical cosmology echoed in deep-history theories of cyclical civilizational collapse.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:06:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q786836"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-ad8fd539cacedb8a",
+      "title": "Corpus Hermeticum XI",
+      "url": "https://doi.org/10.1017/cbo9781107050075.014",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:14:57Z"
+    },
+    {
+      "id": "odm-094aa4b2fb0aad5d",
+      "title": "Corpus Hermeticum VI",
+      "url": "https://doi.org/10.1017/cbo9781107050075.009",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:14:57Z"
+    },
+    {
+      "id": "odm-9bd5f1406dee0053",
+      "title": "Corpus Hermeticum XI",
+      "url": "https://doi.org/10.1017/cbo9781107050075.014",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:14:57Z"
+    },
+    {
+      "id": "odm-d9169da0a53bfdb7",
+      "title": "Corpus Hermeticum VI",
+      "url": "https://doi.org/10.1017/cbo9781107050075.009",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:14:57Z"
+    },
     {
       "id": "odm-38ec705c672bdc7f",
       "title": "Enhancing Remote Viewing Accuracy through Ritual Methodology",
@@ -10260,46 +10390,6 @@
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-22T18:01:06Z",
       "routed_from_retired_corpus": true
-    },
-    {
-      "id": "orfree-4ff2252853b4b097",
-      "title": "Hermeticism, a religious and philosophical tradition based on writings attributed to Hermes Trismegistus (c. 2nd-3rd century CE), influenced Renaissance occultism and Western esotericism.",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-9dc6d5482852cc4f",
-      "title": "Louisiana Voodoo (Q4016589) developed from West African Vodun traditions brought by enslaved people to Louisiana in the 18th century, blending with Catholic and Haitian influences.",
-      "url": "https://www.wikidata.org/wiki/Q4016589",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-bdfcac895698fc66",
-      "title": "Michael Gazzaniga served on the President's Council on Bioethics from 2001 to 2009, advising on neuroethics and consciousness research.",
-      "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-90518e6db2978b3a",
-      "title": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
     }
   ],
   "discovery_engine": {
@@ -10339,7 +10429,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2868,
+      "nodes": 2877,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -10352,7 +10442,7 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 114,
+        "science": 115,
         "history": 72,
         "music": 130,
         "sigil": 151,
@@ -10361,14 +10451,14 @@
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 217,
-        "occult": 330,
-        "consciousness": 78,
-        "ancient-history": 94,
+        "religion": 219,
+        "occult": 331,
+        "consciousness": 80,
+        "ancient-history": 95,
         "uap-strangeness": 89,
-        "apocrypha-myth": 60,
+        "apocrypha-myth": 61,
         "sacred-geometry": 40,
-        "deep-history": 44
+        "deep-history": 45
       }
     },
     "nodes": [
@@ -10480,7 +10570,8 @@
           "scout:orfree-710123876f1f6580",
           "scout:orfree-d97ad0b3c4174490",
           "scout:orfree-7f7203aa60ad4d61",
-          "scout:orfree-017d428f73f364e5"
+          "scout:orfree-017d428f73f364e5",
+          "scout:orfree-9cfd87f9e6500ac0"
         ]
       },
       {
@@ -39827,7 +39918,9 @@
           "scout:orfree-5100ade8bcc00b4a",
           "scout:orfree-f6b9563edddf0761",
           "scout:orfree-575d612df9941f65",
-          "scout:orfree-b738eb3a9b6da179"
+          "scout:orfree-b738eb3a9b6da179",
+          "scout:orfree-ef66f94b224daa1f",
+          "scout:orfree-a74520c7915a7fe1"
         ]
       },
       {
@@ -39974,7 +40067,8 @@
           "scout:orfree-5b932e36087f11b6",
           "scout:orfree-a9c0b13c99337254",
           "scout:orfree-ff2d2f86ce632eba",
-          "scout:orfree-e5c78de9ac9d592e"
+          "scout:orfree-e5c78de9ac9d592e",
+          "scout:orfree-3ffea0e650da2a0a"
         ]
       },
       {
@@ -40061,7 +40155,9 @@
           "scout:orfree-bdfcac895698fc66",
           "scout:orfree-a4ba30c1f39fc64e",
           "scout:orfree-be241b5fa08ef972",
-          "scout:orfree-0a28cb6504cd712b"
+          "scout:orfree-0a28cb6504cd712b",
+          "scout:orfree-d42ad95b67b66ddb",
+          "scout:orfree-3b0e35b65011260c"
         ]
       },
       {
@@ -40164,7 +40260,8 @@
           "scout:orfree-dca499445176058f",
           "scout:orfree-7d81616f19068406",
           "scout:orfree-83c65bc19dd1fbe6",
-          "scout:orfree-d697b083edaa3a6f"
+          "scout:orfree-d697b083edaa3a6f",
+          "scout:orfree-65529829021c27ac"
         ]
       },
       {
@@ -40331,7 +40428,8 @@
           "scout:orfree-87006153d1f0afd6",
           "scout:orfree-06f89cc8f8b8916b",
           "scout:orfree-d4b80e617dcb6bab",
-          "scout:orfree-f6f05025dc99cca0"
+          "scout:orfree-f6f05025dc99cca0",
+          "scout:orfree-bfa9b893cf094c67"
         ]
       },
       {
@@ -40433,7 +40531,8 @@
           "scout:orfree-1eb03985297eb2e6",
           "scout:orfree-f29c863566be699d",
           "scout:orfree-bd385bffc972dd48",
-          "scout:orfree-f6efaa2829fe9f7e"
+          "scout:orfree-f6efaa2829fe9f7e",
+          "scout:orfree-a1b3698d910c17d2"
         ]
       },
       {
@@ -42701,6 +42800,28 @@
         "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry"
       },
       {
+        "id": "scout:orfree-d42ad95b67b66ddb",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Michael Gazzaniga's split-brain research with Roger Sperry at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d42ad95b67b66ddb",
+        "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+      },
+      {
+        "id": "scout:orfree-3b0e35b65011260c",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3b0e35b65011260c",
+        "url": "https://www.wikidata.org/wiki/Q232305"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -43350,6 +43471,17 @@
         "url": "https://en.wikipedia.org/wiki/Norse_mythology"
       },
       {
+        "id": "scout:orfree-bfa9b893cf094c67",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Aztec 'Five Suns' creation myth describes successive world ages ending in catastrophe, a cyclical cosmology echoed in deep-history theories of cyclical civilizational collapse.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bfa9b893cf094c67",
+        "url": "https://www.wikidata.org/wiki/Q786836"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -43821,6 +43953,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f6efaa2829fe9f7e",
         "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun"
+      },
+      {
+        "id": "scout:orfree-a1b3698d910c17d2",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "COINTELPRO, the FBI counterintelligence program active from 1956 to 1971, targeted domestic political groups including the Communist Party USA, the Socialist Workers Party, and the",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a1b3698d910c17d2",
+        "url": "https://en.wikipedia.org/wiki/COINTELPRO"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -46133,6 +46276,28 @@
         "url": "https://en.wikipedia.org/wiki/Din%C3%A9_Bahane%CA%BC"
       },
       {
+        "id": "scout:orfree-ef66f94b224daa1f",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Gnosticism, a 2nd-century CE religious movement, shares cosmological dualism and salvific knowledge themes with Manichaeism, a distinct religion founded by Mani in the 3rd century ",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ef66f94b224daa1f",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-a74520c7915a7fe1",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Catholic Church's 1917 Code of Canon Law (canon 2335) explicitly prohibited Catholics from joining Masonic associations under pain of excommunication, linking institutional Cat",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a74520c7915a7fe1",
+        "url": "https://en.wikipedia.org/wiki/Catholic_Church"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -47715,6 +47880,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-017d428f73f364e5",
         "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
+        "id": "scout:orfree-9cfd87f9e6500ac0",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Sirius A, the brightest star in the night sky with an apparent magnitude of -1.46, was used by ancient Egyptians to predict the annual flooding of the Nile, as recorded in the Cair",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9cfd87f9e6500ac0",
+        "url": "https://en.wikipedia.org/wiki/Sirius"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -49521,6 +49697,17 @@
         "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
       },
       {
+        "id": "scout:orfree-3ffea0e650da2a0a",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Seiðr is a Norse magical practice described in the 13th-century sagas such as Ynglinga saga, where practitioners used cords and trance states, linking the occult corpus to ancient-",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3ffea0e650da2a0a",
+        "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -50542,6 +50729,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-d697b083edaa3a6f",
         "url": "https://en.wikipedia.org/wiki/Linear_A"
+      },
+      {
+        "id": "scout:orfree-65529829021c27ac",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Inca Empire used quipus, knotted-string recording devices, for numerical accounting and census data, representing a non-written mathematical information system.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-65529829021c27ac",
+        "url": "https://en.wikipedia.org/wiki/Inca_Empire"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -52902,6 +53100,7 @@
         "20261221-discovery-batch-001/verdict.json",
         "20261221-discovery-engine-corpus-silas/verdict.json",
         "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
+        "20261222-adversarial-discovery-engine/verdict.json",
         "20261222-host-discovery-engine-fix/verdict.json"
       ],
       "promotions_applied": []
@@ -52918,38 +53117,121 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 833,
+    "graded_scout_fact_nodes_added": 842,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 3:00 PM ET",
-    "previous_snapshot_et": "2026-12-22 2:30 PM ET",
-    "next_scheduled_et": "2026-12-22 3:30 PM ET",
+    "last_pulse_et": "2026-12-22 3:30 PM ET",
+    "previous_snapshot_et": "2026-12-22 3:00 PM ET",
+    "next_scheduled_et": "2026-12-22 4:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 9,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 10
     },
     "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d42ad95b67b66ddb",
+        "label": "Michael Gazzaniga's split-brain research with Roger Sperry at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-3b0e35b65011260c",
+        "label": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bfa9b893cf094c67",
+        "label": "The Aztec 'Five Suns' creation myth describes successive world ages ending in catastrophe, a cyclical cosmology echoed in deep-history theories of cyclical civilizational collapse.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a1b3698d910c17d2",
+        "label": "COINTELPRO, the FBI counterintelligence program active from 1956 to 1971, targeted domestic political groups including the Communist Party USA, the Socialist Workers Party, and the",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ef66f94b224daa1f",
+        "label": "Gnosticism, a 2nd-century CE religious movement, shares cosmological dualism and salvific knowledge themes with Manichaeism, a distinct religion founded by Mani in the 3rd century ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a74520c7915a7fe1",
+        "label": "The Catholic Church's 1917 Code of Canon Law (canon 2335) explicitly prohibited Catholics from joining Masonic associations under pain of excommunication, linking institutional Cat",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9cfd87f9e6500ac0",
+        "label": "Sirius A, the brightest star in the night sky with an apparent magnitude of -1.46, was used by ancient Egyptians to predict the annual flooding of the Nile, as recorded in the Cair",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-3ffea0e650da2a0a",
+        "label": "Seiðr is a Norse magical practice described in the 13th-century sagas such as Ynglinga saga, where practitioners used cords and trance states, linking the occult corpus to ancient-",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-65529829021c27ac",
+        "label": "The Inca Empire used quipus, knotted-string recording devices, for numerical accounting and census data, representing a non-written mathematical information system.",
+        "tier": null,
+        "value": null
+      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 9211,
-        "to": 9231
+        "from": 9231,
+        "to": 9237
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:scout:orfree-d42ad95b67b66ddb",
+      "node:scout:orfree-3b0e35b65011260c",
+      "node:scout:orfree-bfa9b893cf094c67",
+      "node:scout:orfree-a1b3698d910c17d2",
+      "node:scout:orfree-ef66f94b224daa1f",
+      "node:scout:orfree-a74520c7915a7fe1",
+      "node:scout:orfree-9cfd87f9e6500ac0",
+      "node:scout:orfree-3ffea0e650da2a0a",
+      "node:scout:orfree-65529829021c27ac"
+    ],
+    "note": "10 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
       "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
+      "20261222-adversarial-discovery-engine/verdict.json",
       "20261222-host-discovery-engine-fix/verdict.json"
     ]
   },
@@ -54695,16 +54977,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Marilyn_Manson",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-73eb67b44c377c5d",
-        "corpus": "occult",
-        "title": "'Seiðr' is linked in the Wikipedia article 'Chaos magic'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
-        "created_at": "2026-12-22T09:17:20Z"
       },
       {
         "id": "cell-echo-bcnd-757ddf0aae167cdf",
@@ -58087,16 +58359,6 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
-        "id": "cell-echo-orfree-c2072c23d2aeed09",
-        "corpus": "occult",
-        "title": "Chaos magic, formalized by Peter J. Carroll in the 1978 book Liber Null, employs sigilization techniques that parallel the symbolic operations described in sacred geometry traditions.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sacred-geometry | lead=bcnd-73eb67b44c377c5d | snippet=Chaos magic ... is a contemporary magical practice ... emphasized the use of belief as a tool and the creation of personal sigils.",
-        "created_at": "2026-12-22T18:01:06Z"
-      },
-      {
         "id": "cell-echo-orfree-c3e01f3b3e6481e3",
         "corpus": "music",
         "title": "Nine Inch Nails' frontman Trent Reznor co-composed the score for the 2010 film \"The Social Network\" with Atticus Ross, winning the Academy Award for Best Original Score, linking industrial music to pop culture and film.",
@@ -60177,16 +60439,6 @@
         "score": 0.7885,
         "evidence_quote": "Zim Zum (Tim Linton) opened for Nine Inch Nails at Nothing Records' \"A Night of Nothing\" showcase at Irving Plaza, New York, on September 5, 1996; Nine Inch Nails'",
         "matched_term": "nothing records"
-      },
-      {
-        "id": "bond-55d4f3083df6",
-        "from_cell": "cell-echo-orfree-c2072c23d2aeed09",
-        "to_cell": "cell-echo-bcnd-73eb67b44c377c5d",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5357,
-        "evidence_quote": "Chaos magic, formalized by Peter J. Carroll in the 1978 book Liber Null, employs sigilization techniques that parallel the symbolic operations described in sacred geometry traditions.",
-        "matched_term": "chaos"
       },
       {
         "id": "bond-5692012b9139",
