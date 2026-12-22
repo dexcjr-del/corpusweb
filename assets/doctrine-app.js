@@ -105,7 +105,7 @@
   function gradeLabel(g) {
     const u = String(g || "CANDIDATE").toUpperCase();
     if (u === "DOCUMENTED" || u === "ATTESTED" || u === "ASSERTED") return u;
-    return "CANDIDATE — UNGRADED";
+    return "New Lead";
   }
 
   function corpusColor(cid) {
@@ -1726,7 +1726,7 @@
         if (job.status === "no_new_findings") {
           statusBox.textContent = "Dig complete: no new candidate claims found (" + (job.result_summary || "honest empty return") + ").";
         } else {
-          statusBox.textContent = "Dig complete: +" + (job.candidates_added || 0) + " CANDIDATE — UNGRADED claim(s) returned. " + (job.result_summary || "");
+          statusBox.textContent = "Dig complete: +" + (job.candidates_added || 0) + " New Lead claim(s) returned. " + (job.result_summary || "");
         }
         await refreshStream();
         if (STATE.activeCard && STATE.activeCard.id === subjectId) {
@@ -1737,7 +1737,7 @@
           const sb = $("#sc-dig-status");
           sb.hidden = false;
           sb.className = "sc-dig-status done";
-          sb.textContent = "Dig complete: +" + (job.candidates_added || 0) + " CANDIDATE — UNGRADED claim(s) added via triage.";
+          sb.textContent = "Dig complete: +" + (job.candidates_added || 0) + " New Lead claim(s) added via triage.";
         }
       });
     } catch (err) {
@@ -2161,7 +2161,7 @@
     const d = STATE.health.confessionals_dedupe || {};
     el.innerHTML =
       '<strong>' + fmt(c.corpora) + '</strong> topical corpora · <strong>' + fmt(c.subjects) + '</strong> subjects · <strong>' + fmt(c.claims) + '</strong> active claims · <strong>' + fmt(c.edges_collisions) + '</strong> cross-corpus collisions. ' +
-      'The Confessionals corpus is retired: <strong>' + fmt(d.total_confessionals_episodes_in_snapshot) + '</strong> episodes scanned from the read-only Confessionals archive, <strong>' + fmt(d.total_duplicates_superseded) + '</strong> duplicates superseded (<strong>' + fmt(d.reloaded_episodes_caught) + '</strong> Reloaded + <strong>' + fmt(d.other_duplicate_episodes_caught) + '</strong> exact repeats), and <strong>' + fmt(d.unique_episodes_routed) + '</strong> unique accounts routed into topical corpora at <code>CANDIDATE — UNGRADED</code>.';
+      'The Confessionals corpus is retired: <strong>' + fmt(d.total_confessionals_episodes_in_snapshot) + '</strong> episodes scanned from the read-only Confessionals archive, <strong>' + fmt(d.total_duplicates_superseded) + '</strong> duplicates superseded (<strong>' + fmt(d.reloaded_episodes_caught) + '</strong> Reloaded + <strong>' + fmt(d.other_duplicate_episodes_caught) + '</strong> exact repeats), and <strong>' + fmt(d.unique_episodes_routed) + '</strong> unique accounts routed into topical corpora at <code>New Lead</code>.';
   }
 
   /* ---------------- Pointer, Wheel & Touch Interactions ---------------- */
@@ -2584,7 +2584,7 @@
           return '<a class="atlas-card' + (isSilas ? ' atlas-card-silas' : '') + '" href="map.html#landmass=' + encodeURIComponent(l.id) + '" style="--ac:' + esc(l.color || "#f2c14e") + '">' +
             '<div class="atlas-card-top">' +
               '<span class="atlas-dot" aria-hidden="true"></span>' +
-              '<span class="atlas-pill">' + (isSilas ? 'SOVEREIGN' : 'CORPUS') + '</span>' +
+              '<span class="atlas-pill">' + (isSilas ? 'Core Anchor' : 'Corpus') + '</span>' +
             '</div>' +
             '<h3 class="atlas-card-name">' + esc(l.name) + '</h3>' +
             '<p class="atlas-card-sub">' + esc(l.subtitle || l.description || "Explore nodes, proof tiers, and cross-corpus bridges.") + '</p>' +

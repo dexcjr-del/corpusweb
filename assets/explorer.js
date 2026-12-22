@@ -46,6 +46,15 @@
     var lbl = (M() && M().TIER_LABEL && M().TIER_LABEL[t]) || t;
     return '<span class="badge ' + esc(t) + '">' + esc(lbl) + "</span>";
   }
+  function plainTier(tier) {
+    var t = String(tier || "CANDIDATE").toUpperCase().replace(/\s*—\s*UNGRADED/i, "").trim();
+    var map = { DOCUMENTED: "Verified", ATTESTED: "Cited", ASSERTED: "Claimed", CANDIDATE: "New Lead", SOVEREIGN: "Core Anchor", Fact: "Fact", PROMOTED: "Approved" };
+    return map[t] || t;
+  }
+  function wikiUrl(label) {
+    var clean = String(label || "").replace(/\s*—.*$/, "").trim().slice(0, 80);
+    return "https://en.wikipedia.org/w/index.php?search=" + encodeURIComponent(clean);
+  }
   function cleanPublicText(s) {
     if (!s) return "";
     return String(s).replace(/\bBee(?:'s)?\s+discovery engine\b/gi, "Discovery engine");
@@ -333,7 +342,7 @@
         subtitle: "Scout fact · " + (sf.target_corpus || "unassigned") + " · " + (sf.graded_outcome || sf.status || "graded"),
         corpus: sf.target_corpus || "other",
         kind: "scout_fact",
-        tier: sf.graded_outcome === "CORPUS_FACT" ? "ATTESTED" : "CANDIDATE",
+        tier: sf.graded_outcome === "Fact" ? "ATTESTED" : "CANDIDATE",
         url: safeUrl(sf.url),
         searchText: (sf.title + " " + (sf.target_corpus || "") + " " + (sf.graded_outcome || "")).toLowerCase()
       });
@@ -662,7 +671,7 @@
     var silasLeads = id === "silas" ? (D.silas.candidate_leads || []) : [];
     var leadsCount = silasLeads.length + sfMatches.length + rcMatches.length;
 
-    $("insp-kicker").textContent = l.sovereign ? "SOVEREIGN LANDMASS DOSSIER" : "CORPUS LANDMASS DOSSIER";
+    $("insp-kicker").textContent = l.sovereign ? "CORE ANCHOR CORPUS" : "CORPUS SUMMARY";
     $("insp-close").hidden = false;
     $("insp-copy-link").hidden = false;
 
@@ -670,7 +679,7 @@
     html += '<h2><span class="corpus-dot" style="background:' + esc(l.color) + '"></span>' + esc(l.name) + "</h2>";
     html += '<p class="dossier-sub">' + esc(l.subtitle || "") + "</p>";
     html += '<div class="dossier-actions">' +
-      '<button type="button" class="btn-dive-big" data-dive="' + esc(l.id) + '">⊕ Dive into ' + esc(l.name) + '</button>' +
+      '<button type="button" class="btn-dive-big" data-dive-cell="' + esc(l.id) + '">◎ Dive Inside Cell →</button>' +
       '<button type="button" class="btn-outline" data-trace-from="' + esc(l.id) + '">⇄ Trace path</button>' +
       '</div>';
     html += '<div class="dossier-tabs" role="tablist" aria-label="Landmass dossier sections">' +
@@ -693,7 +702,7 @@
         }).join("") + "</div>";
       }
       if (typeof l.candidates_targeted === "number") {
-        html += '<p class="muted">' + fmt(l.candidates_targeted) + ' intake candidates name this corpus as their target — all <strong>CANDIDATE — UNGRADED</strong>.</p>';
+        html += '<p class="muted">' + fmt(l.candidates_targeted) + ' intake candidates name this corpus as their target — all <strong>New Lead</strong>.</p>';
       }
       if (id === "science" || id === "history" || id === "confessionals") {
         html += renderWeatherHonestyCard();
@@ -704,7 +713,7 @@
           '<div class="kpi-card"><strong>' + fmt(eng.silas_open_thematic_leads) + '</strong><span>Open thematic leads</span></div>' +
           '<div class="kpi-card"><strong>' + fmt(eng.silas_rare_lemma_leads) + '</strong><span>Rare lemma leads</span></div>' +
           '<div class="kpi-card"><strong>' + fmt(eng.silas_cooccurrence_leads) + '</strong><span>Co-occurrence leads</span></div>' +
-          '</div><p class="muted">All engine leads remain CANDIDATE — UNGRADED until Local House Nemo grades them.</p>';
+          '</div><p class="muted">All engine leads remain New Lead until Local House Nemo grades them.</p>';
       }
     } else if (tab === "breakdown") {
       if (id === "silas" && l.detail) {
@@ -807,9 +816,18 @@
         setHash("landmass=" + encodeURIComponent(id) + (nextTab !== "overview" ? "&tab=" + encodeURIComponent(nextTab) : ""), true);
       });
     });
+    body.querySelectorAll("[data-dive-cell]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var cid = btn.getAttribute("data-dive-cell");
+        if (HX() && HX().setMode) HX().setMode("cell", { cellId: cid, resetTrail: true });
+        else if (HX() && HX().openCell) HX().openCell(cid);
+      });
+    });
     body.querySelectorAll("[data-dive]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        if (FR()) FR().dive(btn.getAttribute("data-dive"));
+        var cid = btn.getAttribute("data-dive");
+        if (HX() && HX().setMode) HX().setMode("cell", { cellId: cid, resetTrail: true });
+        else if (FR()) FR().dive(cid);
       });
     });
     body.querySelectorAll("[data-open-bridge]").forEach(function (btn) {
@@ -1567,7 +1585,7 @@
       '</div>' +
       '<div class="subtab-controls">' +
         '<input type="search" id="cand-search" class="cw-search-input" placeholder="Filter ' + fmt(rcAll.length) + ' newest candidates…">' +
-        '<span class="muted">All items below are <strong>CANDIDATE — UNGRADED</strong></span>' +
+        '<span class="muted">All items below are <strong>New Lead</strong></span>' +
       '</div><ol class="explorer-grid" id="cand-grid"></ol>';
 
       function drawCand(q) {
@@ -1706,49 +1724,51 @@
     var copyBtn = $("insp-copy-link");
     if (!body) return;
 
-    if (kicker) kicker.textContent = pt.isDna ? "ORBITAL DNA CELL" : "ORBITAL CORPUS NODE";
+    if (kicker) kicker.textContent = pt.isDna ? "LEARN MORE · LIVING CELL" : "LEARN MORE · CORPUS ITEM";
     if (closeBtn) closeBtn.hidden = false;
     if (copyBtn) copyBtn.hidden = true;
 
     var links = Array.isArray(nodeLinks) ? nodeLinks : [];
     var badges =
-      '<span class="badge" style="border-color:' + esc(pt.color) + ';color:' + esc(pt.color) + '">' + esc(pt.corpus.toUpperCase()) + '</span>' +
-      (pt.tier ? '<span class="badge ' + esc(pt.tier) + '">' + esc(pt.tier) + '</span>' : '') +
-      (pt.isDna && pt.rail ? '<span class="badge">' + esc(pt.rail) + '</span>' : '');
+      '<span class="badge" style="border-color:' + esc(pt.color) + ';color:' + esc(pt.color) + '">' + esc(corpusName(pt.corpus)) + '</span>' +
+      (pt.tier ? '<span class="badge ' + esc(pt.tier) + '">' + esc(plainTier(pt.tier)) + '</span>' : '') +
+      (pt.isDna && pt.rail ? '<span class="badge">' + esc(pt.rail === "ANCHOR" ? "Core Anchor" : "Real-World Echo") + '</span>' : '');
 
-    var srcLinkHtml = "";
     var safeSrc = M() && M().safeUrl ? M().safeUrl(pt.sourceUrl) : "";
-    if (safeSrc) {
-      srcLinkHtml = '<p><a href="' + esc(safeSrc) + '" target="_blank" rel="noopener noreferrer">Open primary source ↗</a></p>';
-    }
 
     var linksHtml = "";
     if (links.length) {
-      linksHtml = '<h3>Connected Orbital Links (' + links.length + ')</h3><ul class="bridge-list">' +
+      linksHtml = '<h3>Connected Links (' + links.length + ')</h3><ul class="bridge-list">' +
         links.slice(0, 12).map(function (lk) {
           var other = (lk.a && lk.a.id === pt.id) ? lk.b : lk.a;
           var oTitle = other ? other.title : (lk.label || lk.id);
-          var oCorp = other ? other.corpus : "";
+          var oCorp = other ? corpusName(other.corpus) : "";
           return '<li><button type="button" data-orb-jump="' + esc(other ? other.id : "") + '">' +
             '<strong>' + esc(oTitle) + '</strong>' +
-            '<span class="bl-route">' + esc((oCorp ? oCorp.toUpperCase() + " · " : "") + (lk.tier || lk.kind)) + (lk.label ? ' · ' + esc(lk.label) : '') + '</span>' +
+            '<span class="bl-route">' + esc((oCorp ? oCorp + " · " : "") + plainTier(lk.tier || "CANDIDATE")) + (lk.label ? ' · ' + esc(lk.label) : '') + '</span>' +
           '</button></li>';
         }).join("") + '</ul>';
     } else {
-      linksHtml = '<p class="muted">No direct cross-links recorded for this item in the current snapshot.</p>';
+      linksHtml = '<p class="muted">No direct cross-links recorded for this item yet — enter its cell to explore its surrounding corpus.</p>';
     }
 
     body.innerHTML =
       '<h2>' + esc(pt.title) + '</h2>' +
       '<div class="badge-row">' + badges + '</div>' +
-      (pt.subtitle ? '<p>' + esc(pt.subtitle) + '</p>' : '') +
-      srcLinkHtml +
+      (pt.subtitle ? '<p>' + esc(cleanPublicText(pt.subtitle)) + '</p>' : '') +
       '<div class="orb-insp-actions">' +
-        '<button type="button" class="btn-outline" data-orb-cell="' + esc(pt.id) + '">◎ Inspect Cell</button>' +
-        '<button type="button" class="btn-outline" data-orb-helix="' + esc(pt.id) + '">🧬 Open in Helix</button>' +
-        '<button type="button" class="btn-outline" data-orb-land="' + esc(pt.clusterId) + '">✦ Landmass Dossier</button>' +
+        '<button type="button" class="btn-dive-big" data-orb-cell="' + esc(pt.id) + '">◎ Enter Cell →</button>' +
+        '<button type="button" class="btn-outline" data-orb-helix="' + esc(pt.id) + '">⇄ Connections</button>' +
+        '<button type="button" class="btn-outline" data-orb-land="' + esc(pt.clusterId) + '">✦ Corpus Summary</button>' +
+        (safeSrc ? '<a class="btn-outline" href="' + esc(safeSrc) + '" target="_blank" rel="noopener noreferrer">Read Source ↗</a>' : '') +
+        '<a class="btn-outline" href="' + esc(wikiUrl(pt.title)) + '" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>' +
       '</div>' +
-      linksHtml;
+      linksHtml +
+      '<details class="cw-audit-details"><summary>Audit &amp; provenance</summary>' +
+        '<dl class="kv"><dt>Record ID</dt><dd><code>' + esc(pt.id) + '</code></dd>' +
+        '<dt>Corpus</dt><dd>' + esc(corpusName(pt.corpus)) + '</dd>' +
+        '<dt>Kind</dt><dd>' + esc(pt.kind || "item") + '</dd></dl>' +
+      '</details>';
 
     body.querySelectorAll("[data-orb-cell]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -1807,6 +1827,12 @@
       },
       onSelectNode: function (pt, nodeLinks) {
         renderOrbitalParticleInspector(pt, nodeLinks);
+      },
+      onDblClickCluster: function (clusterId) {
+        if (HX() && HX().setMode) HX().setMode("cell", { cellId: clusterId, resetTrail: true });
+      },
+      onDblClickNode: function (pt) {
+        if (pt && HX() && HX().openCell) HX().openCell(pt.id);
       },
     });
 

@@ -5,7 +5,7 @@
   var SVGNS = "http://www.w3.org/2000/svg";
   var TIERS = ["DOCUMENTED", "ATTESTED", "ASSERTED", "CANDIDATE"];
   var TIER_COLOR = { DOCUMENTED: "#f2c14e", ATTESTED: "#5ab0ff", ASSERTED: "#c39bff", CANDIDATE: "#aab4c8" };
-  var TIER_LABEL = { DOCUMENTED: "DOCUMENTED", ATTESTED: "ATTESTED", ASSERTED: "ASSERTED", CANDIDATE: "CANDIDATE — UNGRADED" };
+  var TIER_LABEL = { DOCUMENTED: "Verified", ATTESTED: "Cited", ASSERTED: "Claimed", CANDIDATE: "New Lead", SOVEREIGN: "Core Anchor", CORPUS_FACT: "Fact", PROMOTED: "Approved" };
   var LEVEL_NAME = ["Universe", "Corpus", "Topic cell", "Sub-nodes", "Deep node"];
   var PAGE = 12;
 
@@ -503,7 +503,7 @@
     if (ch[id] || pr[id]) {
       var bw = 84;
       grp.appendChild(el("rect", { x: x - bw / 2, y: y - r - 22, width: bw, height: 20, rx: 10, "class": "pulse-badge" }));
-      grp.appendChild(el("text", { x: x, y: y - r - 8, "text-anchor": "middle", "class": "pulse-badge-text" }, pr[id] ? "PROMOTED" : "NEW"));
+      grp.appendChild(el("text", { x: x, y: y - r - 8, "text-anchor": "middle", "class": "pulse-badge-text" }, pr[id] ? "Approved" : "New"));
     }
     grp.appendChild(el("title", null, n.name + (hasKids ? " — click to inspect, double-click to dive in" : " — click to inspect")));
     grp.setAttribute("aria-label", n.name + (hasKids ? ". Click to inspect, double-click to dive in." : ". Click to inspect."));
@@ -593,7 +593,7 @@
   function renderCell(g, node, children) {
     var d = depthOf(node.id);
     var lvl = node.kind === "corpus" ? "L1 · topic cells inside " + node.name : "L2 · inside " + node.name;
-    membrane(g, node, node.name + (node.corpus === "silas" && node.kind === "corpus" ? "  ·  SOVEREIGN" : ""), lvl + (node.count != null && node.kind !== "corpus" ? " · " + fmt(node.count) + " items" : ""));
+    membrane(g, node, node.name + (node.corpus === "silas" && node.kind === "corpus" ? "  ·  Core Anchor" : ""), lvl + (node.count != null && node.kind !== "corpus" ? " · " + fmt(node.count) + " items" : ""));
     var total = children.length;
     var pages = Math.ceil(total / PAGE);
     if (F.page >= pages) F.page = Math.max(0, pages - 1);
@@ -781,7 +781,7 @@
   function linkRow(l, from) {
     var other = l.a === from ? l.b : l.a;
     var on = N[other] || {};
-    return '<li class="worm-row"><div class="badge-row">' + badge(tierOf(l)) + (l.nemo_promoted ? '<span class="badge PROMOTED">PROMOTED</span>' : "") + "</div>" +
+    return '<li class="worm-row"><div class="badge-row">' + badge(tierOf(l)) + (l.nemo_promoted ? '<span class="badge PROMOTED">Approved</span>' : "") + "</div>" +
       "<div><strong>" + esc(l.label || "") + "</strong> — " + esc(on.name || other) + ' <span class="muted">(' + esc(cname(on.corpus)) + ")</span></div>" +
       '<p class="muted">' + esc(l.why || "") + "</p>" +
       '<p class="muted">Source: ' + esc((l.sources || []).join(" · ")) + "</p>" +
@@ -826,7 +826,7 @@
     $("insp-close").hidden = false;
     var ch = kids(id);
     var html = "<h2>" + esc(n.name) + "</h2>";
-    html += '<div class="badge-row">' + (n.corpus === "silas" && n.kind === "corpus" ? '<span class="badge SOVEREIGN">SOVEREIGN</span>' : "") + (n.tier ? badge(n.tier) : "") + '<span class="muted">' + esc(cname(n.corpus)) + "</span></div>";
+    html += '<div class="badge-row">' + (n.corpus === "silas" && n.kind === "corpus" ? '<span class="badge SOVEREIGN">Core Anchor</span>' : "") + (n.tier ? badge(n.tier) : "") + '<span class="muted">' + esc(cname(n.corpus)) + "</span></div>";
     if (n.note) html += "<p>" + esc(n.note) + "</p>";
     html += '<dl class="kv">';
     if (n.count != null) html += "<dt>Items</dt><dd>" + fmt(n.count) + "</dd>";
@@ -858,7 +858,7 @@
     var cpBtn = $("insp-copy-link"); if (cpBtn) cpBtn.hidden = false;
     if (!highlightOnly) document.dispatchEvent(new CustomEvent("corpusweb:node", { detail: { id: id } }));
     var html = "<h2>" + esc(n.name) + "</h2>";
-    html += '<div class="badge-row">' + badge(n.tier) + (n.nemo_promoted ? '<span class="badge PROMOTED">PROMOTED</span>' : "") + '<span class="muted">' + esc(cname(n.corpus)) + " · " + esc(n.kind) + "</span></div>";
+    html += '<div class="badge-row">' + badge(n.tier) + (n.nemo_promoted ? '<span class="badge PROMOTED">Approved</span>' : "") + '<span class="muted">' + esc(cname(n.corpus)) + " · " + esc(n.kind) + "</span></div>";
     if (n.note) html += "<p>" + esc(n.note) + "</p>";
     if (n.meaning) html += "<p>" + esc(n.meaning) + "</p>";
     if (n.desc) html += "<p>" + esc(n.desc) + "</p>";

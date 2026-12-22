@@ -4,7 +4,7 @@
 
   var TIERS = ["DOCUMENTED", "ATTESTED", "ASSERTED", "CANDIDATE"];
   var TIER_COLOR = { DOCUMENTED: "#f2c14e", ATTESTED: "#5ab0ff", ASSERTED: "#c39bff", CANDIDATE: "#aab4c8" };
-  var TIER_LABEL = { DOCUMENTED: "DOCUMENTED", ATTESTED: "ATTESTED", ASSERTED: "ASSERTED", CANDIDATE: "CANDIDATE — UNGRADED" };
+  var TIER_LABEL = { DOCUMENTED: "Verified", ATTESTED: "Cited", ASSERTED: "Claimed", CANDIDATE: "New Lead", SOVEREIGN: "Core Anchor", CORPUS_FACT: "Fact", PROMOTED: "Approved", NEGATIVE: "Counter-case" };
   var SVGNS = "http://www.w3.org/2000/svg";
 
   // Fixed, non-overlapping layout (viewBox 0 0 1000 720). Silas sits at the crown.
@@ -54,8 +54,8 @@
     $("c-bridges").textContent = fmt(c.cross_corpus_bridges);
     var tc = d.bridge_tier_counts || {};
     var drawn = (d.bridges || []).filter(function (b) { return POS[b.from_corpus] && POS[b.to_corpus]; }).length;
-    $("c-bridges-sub").textContent = drawn + " drawn · " + ((d.bridges || []).length - drawn) + " to external reference · " + fmt(tc.DOCUMENTED || 0) + " documented · " + fmt(tc.ATTESTED || 0) + " attested · " +
-      fmt(tc.ASSERTED || 0) + " asserted · " + fmt(tc.CANDIDATE || 0) + " ungraded";
+    $("c-bridges-sub").textContent = drawn + " drawn · " + ((d.bridges || []).length - drawn) + " to external reference · " + fmt(tc.DOCUMENTED || 0) + " verified · " + fmt(tc.ATTESTED || 0) + " cited · " +
+      fmt(tc.ASSERTED || 0) + " claimed · " + fmt(tc.CANDIDATE || 0) + " new leads";
     $("c-silas-edges").textContent = fmt(s.edges_verified);
     $("c-silas-sub").textContent = "of " + fmt(s.edges) + " Silas edges · " + fmt(s.edges_open) + " open";
     $("c-themes").textContent = fmt(s.themes_verified);
@@ -194,7 +194,7 @@
       var y0 = p.y;
       if (l.sovereign) {
         grp.appendChild(el("rect", { x: p.x - 62, y: p.y - p.ry + 12, width: 124, height: 22, rx: 11, "class": "sovereign-badge" }));
-        grp.appendChild(el("text", { x: p.x, y: p.y - p.ry + 27.5, "text-anchor": "middle", "class": "sovereign-badge-text" }, "SOVEREIGN"));
+        grp.appendChild(el("text", { x: p.x, y: p.y - p.ry + 27.5, "text-anchor": "middle", "class": "sovereign-badge-text" }, "Core Anchor"));
         y0 = p.y + 8;
       }
       grp.appendChild(el("text", { x: p.x, y: y0 - 8, "text-anchor": "middle", "class": "ln-name" }, l.name));
@@ -262,10 +262,10 @@
     var d = state.data;
     var l = d.landmasses.find(function (x) { return x.id === id; });
     if (!l) return renderDefaultInspector();
-    $("insp-kicker").textContent = l.sovereign ? "SOVEREIGN LANDMASS" : "CORPUS LANDMASS";
+    $("insp-kicker").textContent = l.sovereign ? "Core Anchor LANDMASS" : "CORPUS LANDMASS";
     $("insp-close").hidden = false;
     var html = "<h2>" + esc(l.name) + "</h2>";
-    html += '<div class="badge-row">' + (l.sovereign ? '<span class="badge SOVEREIGN">SOVEREIGN</span>' : "") + '<span class="muted">' + esc(l.subtitle || "") + "</span></div>";
+    html += '<div class="badge-row">' + (l.sovereign ? '<span class="badge SOVEREIGN">Core Anchor</span>' : "") + '<span class="muted">' + esc(l.subtitle || "") + "</span></div>";
     html += "<p>" + esc(l.blurb || "") + "</p>";
     if (l.sovereign) html += '<p class="callout">' + esc(d.silas.proof_standard) + "</p>";
     html += '<div class="stat-grid">' + (l.stats || []).map(function (s) {

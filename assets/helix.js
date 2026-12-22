@@ -37,6 +37,7 @@
     ledgerSort: "helix",
     cellId: null,
     cellTrail: [],
+    cellHistory: [],
     cellTopology: "1hop",
     portQuery: "",
     portBondType: "ALL",
@@ -175,10 +176,45 @@
     return names[c] || c || "Unknown";
   }
 
+  var TIER_PLAIN = {
+    DOCUMENTED: "Verified",
+    ATTESTED: "Cited",
+    ASSERTED: "Claimed",
+    CANDIDATE: "New Lead",
+    SOVEREIGN: "Core Anchor",
+    CORPUS_FACT: "Fact",
+    PROMOTED: "Approved",
+    NEGATIVE: "Counter-case"
+  };
+  var BOND_PLAIN = {
+    SHARED_MOTIF: "Shared Motif",
+    SHARED_TERM: "Shared Concept",
+    DERIVES_FROM: "Roots & Lineage",
+    CITES: "Direct Citation",
+    PATTERN: "Pattern Match",
+    ECHOES: "Echoes",
+    CONTRADICTS: "Counter-case",
+    WEATHER_BRIDGE: "Weather Wormhole",
+    CLAIM: "Claim Link",
+    CROSS_CORPUS: "Cross-Corpus Link",
+    BOND: "Connection"
+  };
+  function plainTier(tier) {
+    var k = String(tier || "CANDIDATE").toUpperCase().replace(/\s*—\s*UNGRADED/i, "").trim();
+    return TIER_PLAIN[k] || k;
+  }
+  function plainBondType(bt) {
+    var k = String(bt || "BOND").toUpperCase().replace(/[\s-]+/g, "_");
+    return BOND_PLAIN[k] || String(bt || "Connection").replace(/_/g, " ");
+  }
+  function wikiUrl(label) {
+    var clean = String(label || "").replace(/\s*—.*$/, "").trim().slice(0, 80);
+    return "https://en.wikipedia.org/w/index.php?search=" + encodeURIComponent(clean);
+  }
   function badge(tier) {
-    var t = String(tier || "CANDIDATE").toUpperCase();
+    var t = String(tier || "CANDIDATE").toUpperCase().replace(/\s*—\s*UNGRADED/i, "").trim();
     var cls = t === "NEGATIVE" ? "badge-negative" : "badge-" + t.toLowerCase();
-    var label = t === "NEGATIVE" ? "0 ROWS · NEGATIVE CHECK" : t;
+    var label = t === "NEGATIVE" ? "0 rows · Counter-case" : plainTier(t);
     return '<span class="badge ' + cls + '">' + esc(label) + "</span>";
   }
 
@@ -708,6 +744,62 @@
       return a.name.localeCompare(b.name);
     });
 
+    var parentMap = {};
+    var childrenMap = {};
+    Object.keys(nodeMap).forEach(function (pid) {
+      var pn = nodeMap[pid];
+      var kids = Array.isArray(pn && pn.children) ? pn.children : [];
+      if (kids.length) {
+        var validKids = [];
+        kids.forEach(function (cid) {
+          if (nodeMap[cid] && cid !== pid) {
+            validKids.push(cid);
+            if (!parentMap[cid]) parentMap[cid] = pid;
+          }
+        });
+        if (validKids.length) childrenMap[pid] = validKids;
+      }
+    });
+
+    var descendantCount = {};
+    var proofCounts = {};
+    var visiting = {};
+    function computeStats(nid) {
+      if (descendantCount[nid] != null) return;
+      if (visiting[nid]) {
+        descendantCount[nid] = 0;
+        proofCounts[nid] = { DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, CANDIDATE: 0 };
+        return;
+      }
+      visiting[nid] = true;
+      var kids = childrenMap[nid] || [];
+      var total = 0;
+      var pc = { DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, CANDIDATE: 0 };
+      if (!kids.length) {
+        var n0 = nodeMap[nid];
+        var t0 = String((n0 && (n0.tier || n0.grade || n0.proof_tier)) || "CANDIDATE").toUpperCase();
+        if (pc[t0] != null) pc[t0]++;
+        else pc.CANDIDATE++;
+      } else {
+        for (var i = 0; i < kids.length; i++) {
+          var cid = kids[i];
+          computeStats(cid);
+          total += 1 + (descendantCount[cid] || 0);
+          var cpc = proofCounts[cid];
+          if (cpc) {
+            pc.DOCUMENTED += cpc.DOCUMENTED;
+            pc.ATTESTED += cpc.ATTESTED;
+            pc.ASSERTED += cpc.ASSERTED;
+            pc.CANDIDATE += cpc.CANDIDATE;
+          }
+        }
+      }
+      visiting[nid] = false;
+      descendantCount[nid] = total;
+      proofCounts[nid] = pc;
+    }
+    Object.keys(nodeMap).forEach(computeStats);
+
     return {
       sourceMode: sourceMode,
       strands: strands,
@@ -718,8 +810,161 @@
       nodeMap: nodeMap,
       adjMap: adjMap,
       hubIds: hubIds,
-      allCells: allCells
+      allCells: allCells,
+      parentMap: parentMap,
+      childrenMap: childrenMap,
+      descendantCount: descendantCount,
+      proofCounts: proofCounts
     };
+  }
+
+  function getCellScale(node) {
+    if (!node || !MODEL) return { level: "L3", label: "L3 · Nucleus Cell", shortLabel: "Nucleus" };
+    var kids = (MODEL.childrenMap && MODEL.childrenMap[node.id]) || [];
+    if (node.kind === "corpus") return { level: "L1", label: "L1 · Corpus Cell", shortLabel: "Corpus" };
+    if (kids.length > 0) return { level: "L2", label: "L2 · Topic Cell", shortLabel: "Topic" };
+    return { level: "L3", label: "L3 · Nucleus Cell", shortLabel: "Nucleus" };
+  }
+
+  function getCellAncestors(nodeId) {
+    if (!MODEL || !nodeId) return [];
+    var chain = [];
+    var seen = {};
+    var cur = nodeId;
+    while (cur && !seen[cur] && chain.length < 8) {
+      seen[cur] = true;
+      var n = MODEL.nodeMap[cur];
+      if (!n) break;
+      chain.unshift({ id: n.id, name: n.name || n.id, corpus: n.corpus });
+      cur = MODEL.parentMap && MODEL.parentMap[cur];
+    }
+    if (chain.length && chain[0].corpus && MODEL.nodeMap[chain[0].corpus] && chain[0].id !== chain[0].corpus) {
+      var cn = MODEL.nodeMap[chain[0].corpus];
+      chain.unshift({ id: cn.id, name: cn.name || cn.id, corpus: cn.corpus });
+    }
+    return chain;
+  }
+
+  function getCellChildrenList(nodeId) {
+    if (!MODEL || !MODEL.childrenMap) return [];
+    var kids = MODEL.childrenMap[nodeId] || [];
+    return kids.map(function (cid) {
+      var cn = MODEL.nodeMap[cid];
+      if (!cn) return null;
+      var subKids = (MODEL.childrenMap[cid] || []).length;
+      return {
+        id: cid,
+        name: cn.name || cid,
+        corpus: cn.corpus,
+        kind: cn.kind || "topic",
+        tier: String(cn.tier || cn.grade || cn.proof_tier || "CANDIDATE").toUpperCase(),
+        childCount: subKids,
+        descendantCount: (MODEL.descendantCount && MODEL.descendantCount[cid]) || subKids,
+        color: cn.color || corpusColor(cn.corpus)
+      };
+    }).filter(Boolean).sort(function (a, b) {
+      if (b.descendantCount !== a.descendantCount) return b.descendantCount - a.descendantCount;
+      return a.name.localeCompare(b.name);
+    });
+  }
+
+  function getCellEdgesWithWormholes(node) {
+    if (!MODEL || !node) return [];
+    var direct = (MODEL.adjMap[node.id] || []).slice();
+    var seen = {};
+    direct.forEach(function (e) { seen[e.targetId] = true; });
+
+    var kids = (MODEL.childrenMap && MODEL.childrenMap[node.id]) || [];
+    if (kids.length > 0 && direct.length < 18) {
+      var queue = kids.slice(0, 120);
+      var visited = {};
+      var extra = [];
+      for (var qi = 0; qi < queue.length && extra.length < 24; qi++) {
+        var id = queue[qi];
+        if (visited[id]) continue;
+        visited[id] = true;
+        var eds = MODEL.adjMap[id] || [];
+        for (var ei = 0; ei < eds.length; ei++) {
+          var ed = eds[ei];
+          if (ed.targetCorpus && ed.targetCorpus !== node.corpus && !seen[ed.targetId]) {
+            seen[ed.targetId] = true;
+            extra.push(Object.assign({}, ed, { scope: "cross", viaChildName: (MODEL.nodeMap[id] && MODEL.nodeMap[id].name) || "" }));
+            if (extra.length >= 24) break;
+          }
+        }
+        var gkids = (MODEL.childrenMap && MODEL.childrenMap[id]) || [];
+        if (gkids.length && queue.length < 360) {
+          for (var gi = 0; gi < Math.min(gkids.length, 25); gi++) queue.push(gkids[gi]);
+        }
+      }
+      if (node.kind === "corpus" && D && Array.isArray(D.bridges)) {
+        D.bridges.forEach(function (b) {
+          var isFrom = b.from_corpus === node.id;
+          var isTo = b.to_corpus === node.id;
+          if (!isFrom && !isTo) return;
+          var otherCorpus = isFrom ? b.to_corpus : b.from_corpus;
+          var otherLabel = isFrom ? b.to_label : b.from_label;
+          var targetNode = findNodeMatch((D.fractal && D.fractal.nodes) || [], otherCorpus, otherLabel) || MODEL.nodeMap[otherCorpus];
+          if (targetNode && !seen[targetNode.id]) {
+            seen[targetNode.id] = true;
+            extra.push({
+              targetId: targetNode.id,
+              targetName: otherLabel || targetNode.name || targetNode.id,
+              targetCorpus: otherCorpus,
+              scope: "cross",
+              tier: String(b.tier || "CANDIDATE").toUpperCase(),
+              bondType: deriveBondType(b.kind, b.tier, "cross"),
+              score: b.score != null ? Math.round(b.score <= 1 ? b.score * 100 : b.score) : null,
+              why: b.tier_reason || ((b.from_label || "") + " ↔ " + (b.to_label || ""))
+            });
+          }
+        });
+      }
+      direct = direct.concat(extra);
+    }
+
+    direct.sort(function (a, b) {
+      var wa = (a.scope === "cross" || a.targetCorpus !== node.corpus) ? 1 : 0;
+      var wb = (b.scope === "cross" || b.targetCorpus !== node.corpus) ? 1 : 0;
+      if (wb !== wa) return wb - wa;
+      var tr = (TIER_RANK[b.tier] || 0) - (TIER_RANK[a.tier] || 0);
+      if (tr !== 0) return tr;
+      return String(a.targetName).localeCompare(String(b.targetName));
+    });
+    return direct;
+  }
+
+  function renderProofMeterHtml(node, edges) {
+    var pc = (MODEL && MODEL.proofCounts && MODEL.proofCounts[node.id]) || null;
+    var counts = { DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, CANDIDATE: 0 };
+    if (pc && (pc.DOCUMENTED + pc.ATTESTED + pc.ASSERTED + pc.CANDIDATE) > 0) {
+      counts = { DOCUMENTED: pc.DOCUMENTED, ATTESTED: pc.ATTESTED, ASSERTED: pc.ASSERTED, CANDIDATE: pc.CANDIDATE };
+    } else {
+      var nt = String(node.tier || node.grade || node.proof_tier || "").toUpperCase();
+      if (counts[nt] != null) counts[nt]++;
+      (edges || []).forEach(function (e) {
+        var et = String(e.tier || "CANDIDATE").toUpperCase();
+        if (counts[et] != null) counts[et]++;
+      });
+    }
+    var total = counts.DOCUMENTED + counts.ATTESTED + counts.ASSERTED + counts.CANDIDATE;
+    if (!total) return "";
+    function pct(v) { return Math.round((v / total) * 1000) / 10; }
+    return '<div class="cw-proof-meter" aria-label="Evidence strength breakdown">' +
+      '<div class="cw-pm-head"><span>Evidence Strength</span><small>' + total.toLocaleString() + ' items scored</small></div>' +
+      '<div class="cw-pm-bar">' +
+        (counts.DOCUMENTED ? '<i class="pm-seg pm-doc" style="width:' + pct(counts.DOCUMENTED) + '%" title="Verified: ' + counts.DOCUMENTED + '"></i>' : '') +
+        (counts.ATTESTED ? '<i class="pm-seg pm-att" style="width:' + pct(counts.ATTESTED) + '%" title="Cited: ' + counts.ATTESTED + '"></i>' : '') +
+        (counts.ASSERTED ? '<i class="pm-seg pm-ass" style="width:' + pct(counts.ASSERTED) + '%" title="Claimed: ' + counts.ASSERTED + '"></i>' : '') +
+        (counts.CANDIDATE ? '<i class="pm-seg pm-cand" style="width:' + pct(counts.CANDIDATE) + '%" title="New Lead: ' + counts.CANDIDATE + '"></i>' : '') +
+      '</div>' +
+      '<div class="cw-pm-legend">' +
+        (counts.DOCUMENTED ? '<span class="pm-k pm-doc"><i></i>Verified <b>' + counts.DOCUMENTED + '</b></span>' : '') +
+        (counts.ATTESTED ? '<span class="pm-k pm-att"><i></i>Cited <b>' + counts.ATTESTED + '</b></span>' : '') +
+        (counts.ASSERTED ? '<span class="pm-k pm-ass"><i></i>Claimed <b>' + counts.ASSERTED + '</b></span>' : '') +
+        (counts.CANDIDATE ? '<span class="pm-k pm-cand"><i></i>New Lead <b>' + counts.CANDIDATE + '</b></span>' : '') +
+      '</div>' +
+    '</div>';
   }
 
   function getStrandsForNode(nodeId) {
@@ -878,7 +1123,7 @@
           : ("helix=" + encodeURIComponent(STATE.strandId) + (STATE.selectedRungId ? "&rung=" + encodeURIComponent(STATE.selectedRungId) : ""));
         setHash(h, !!opts.replace);
       }
-      announce("Double-Helix DNA Workbench: " + (MODEL.strandMap[STATE.strandId] ? MODEL.strandMap[STATE.strandId].name : ""));
+      announce("Connections Explorer: " + (MODEL.strandMap[STATE.strandId] ? MODEL.strandMap[STATE.strandId].name : ""));
     } else if (mode === "cell") {
       var targetId = opts.cellId || STATE.cellId || pickDefaultCellId();
       openCell(targetId, { silent: !!opts.silent, replace: !!opts.replace, resetTrail: !!opts.resetTrail });
@@ -886,13 +1131,15 @@
       if (M() && M().clearSelection && !opts.silent) {
         M().clearSelection();
       }
-      announce("Atlas Collision Map view");
+      announce("3D Galaxy Orbit view");
     }
   }
 
   function pickDefaultCellId() {
     if (!MODEL) return null;
-    if (MODEL.nodeMap["silas:node:person:The-serpent"]) return "silas:node:person:The-serpent";
+    if (MODEL.nodeMap["cryptids"]) return "cryptids";
+    if (MODEL.nodeMap["extraterrestrial-life"]) return "extraterrestrial-life";
+    if (MODEL.nodeMap["silas"]) return "silas";
     if (MODEL.hubIds && MODEL.hubIds.length) return MODEL.hubIds[0];
     var keys = Object.keys(MODEL.nodeMap);
     return keys[0] || null;
@@ -1062,7 +1309,7 @@
         '<div class="bp-row-head">' +
           '<span class="bp-idx">#' + (item.origIdx + 1) + '</span>' +
           badge(r.tier) +
-          '<span class="bp-bond-pill">' + esc(r.bondType) + '</span>' +
+          '<span class="bp-bond-pill">' + esc(plainBondType(r.bondType)) + '</span>' +
           (r.term ? '<span class="bp-term-chip">' + esc(truncate(r.term, 36)) + '</span>' : '') +
           (r.score != null ? '<span class="bp-score">' + esc(r.score) + '/100</span>' : '') +
         '</div>' +
@@ -1085,197 +1332,135 @@
   function renderHelixView() {
     var stage = $("helix-stage");
     if (!stage || !MODEL) return;
+    destroyHelix3D();
 
-    var strand = MODEL.strandMap[STATE.strandId] || MODEL.strands[0];
+    var strand = MODEL.strandMap[STATE.strandId] || MODEL.allStrands[0];
     if (!strand) return;
     STATE.strandId = strand.id;
 
-    var counts = { ALL: strand.rungs.length, DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, CANDIDATE: 0, NEGATIVE: 0 };
-    var corpusCounts = {};
-    var bondCounts = {};
-    strand.rungs.forEach(function (r) {
-      if (counts[r.tier] != null) counts[r.tier]++;
-      corpusCounts[r.left.corpus] = (corpusCounts[r.left.corpus] || 0) + 1;
-      if (r.right.corpus !== r.left.corpus) {
-        corpusCounts[r.right.corpus] = (corpusCounts[r.right.corpus] || 0) + 1;
-      }
-      bondCounts[r.bondType] = (bondCounts[r.bondType] || 0) + 1;
-    });
+    var allItems = getFilteredSortedRungs(strand);
+    var visibleRungs = allItems.map(function (x) { return x.rung; });
 
-    var activeRung = null;
-    if (STATE.selectedRungId) {
-      activeRung = strand.rungs.find(function (r) { return r.id === STATE.selectedRungId; }) || null;
+    if (!STATE.selectedRungId || !visibleRungs.some(function (r) { return r.id === STATE.selectedRungId; })) {
+      STATE.selectedRungId = visibleRungs.length ? visibleRungs[0].id : null;
     }
-    if (!activeRung && strand.rungs.length) {
-      activeRung = strand.rungs[0];
-      STATE.selectedRungId = activeRung.id;
-    }
-
-    var strandPillsHtml = MODEL.strands.map(function (st) {
-      var active = st.id === strand.id;
-      return '<button type="button" class="helix-strand-pill' + (active ? " active" : "") + '" data-strand-id="' + esc(st.id) + '" aria-pressed="' + (active ? "true" : "false") + '">' +
-        '<span>' + esc(st.name) + '</span>' +
-        '<span class="helix-pill-count">' + st.rungs.length + '</span>' +
-      '</button>';
-    }).join("");
 
     var totalStrands = MODEL.allStrands.length;
-    var browseBtnHtml =
-      '<button type="button" id="btn-genome-browser" class="helix-strand-pill gb-trigger' + (STATE.genomeBrowserOpen || strand.isDnaSpine ? " active" : "") + '" aria-expanded="' + (STATE.genomeBrowserOpen ? "true" : "false") + '">' +
-        '<span>\ud83e\uddec Browse ' + totalStrands + ' Strands</span>' +
-        '<span class="helix-pill-count">' + (STATE.genomeBrowserOpen ? "\u25b4" : "\u25be") + '</span>' +
-      '</button>';
+    var quickStrands = MODEL.allStrands.slice(0, 7);
+    if (quickStrands.every(function (x) { return x.id !== strand.id; })) {
+      quickStrands = [strand].concat(quickStrands.slice(0, 6));
+    }
 
-    var tierOrder = ["ALL", "DOCUMENTED", "ATTESTED", "ASSERTED", "CANDIDATE"];
-    if (counts.NEGATIVE > 0) tierOrder.push("NEGATIVE");
-    var tierBtnsHtml = tierOrder.map(function (t) {
-      var active = STATE.tierFilter === t;
-      var label = t === "ALL" ? "All" : (t === "NEGATIVE" ? "0-Row Checks" : t);
-      return '<button type="button" class="helix-tier-btn ht-' + t.toLowerCase() + (active ? " active" : "") + '" data-helix-tier="' + t + '" aria-pressed="' + (active ? "true" : "false") + '">' +
-        (t !== "ALL" ? '<i class="swatch"></i>' : "") +
-        esc(label) + ' <span class="tier-count">' + counts[t] + '</span>' +
-      '</button>';
+    var pillsHtml = quickStrands.map(function (st) {
+      var active = st.id === strand.id;
+      return '<button type="button" class="helix-pill' + (active ? " active" : "") + '" data-strand-id="' + esc(st.id) + '" aria-pressed="' + (active ? "true" : "false") + '">' +
+        esc(truncate(st.name, 26)) + '<span class="helix-pill-count">' + st.rungs.length + '</span></button>';
+    }).join("") +
+      '<button type="button" class="helix-pill helix-pill-browser' + (STATE.genomeBrowserOpen ? " active" : "") + '" id="btn-genome-browser" aria-expanded="' + (STATE.genomeBrowserOpen ? "true" : "false") + '">' +
+        'All ' + totalStrands + ' Strands <span class="helix-pill-count">' + (STATE.genomeBrowserOpen ? "▴" : "▾") + '</span></button>';
+
+    var tierCounts = { ALL: strand.rungs.length, DOCUMENTED: 0, ATTESTED: 0, ASSERTED: 0, CANDIDATE: 0 };
+    strand.rungs.forEach(function (r) {
+      var t = String(r.tier || "CANDIDATE").toUpperCase();
+      if (tierCounts[t] != null) tierCounts[t]++;
+    });
+
+    var tierBtns = ["ALL", "DOCUMENTED", "ATTESTED", "ASSERTED", "CANDIDATE"].map(function (tk) {
+      var label = tk === "ALL" ? "All" : plainTier(tk);
+      var active = STATE.tierFilter === tk;
+      return '<button type="button" class="conn-tier-btn' + (active ? " active" : "") + ' t-' + tk.toLowerCase() + '" data-conn-tier="' + tk + '" aria-pressed="' + (active ? "true" : "false") + '">' +
+        esc(label) + ' <span>' + tierCounts[tk] + '</span></button>';
     }).join("");
 
-    var badgeText = MODEL.dnaMeta
-      ? ("Live D.dna · " + MODEL.dnaMeta.cells + " Cells · " + MODEL.dnaMeta.bonds + " Bonds · " + MODEL.dnaMeta.strands + " Motifs")
-      : "Live Snapshot · DNA Ready";
-
-    var corpusOpts = Object.keys(corpusCounts).sort(function (a, b) { return corpusCounts[b] - corpusCounts[a]; }).map(function (c) {
-      return '<option value="' + esc(c) + '"' + (STATE.ledgerCorpus === c ? " selected" : "") + '>' + esc(corpusName(c) + " (" + corpusCounts[c] + ")") + '</option>';
-    }).join("");
-
-    var bondOpts = Object.keys(bondCounts).sort(function (a, b) { return bondCounts[b] - bondCounts[a]; }).map(function (bt) {
-      return '<option value="' + esc(bt) + '"' + (STATE.ledgerBondType === bt ? " selected" : "") + '>' + esc(bt + " (" + bondCounts[bt] + ")") + '</option>';
-    }).join("");
-
-    var genomePanelHtml =
-      '<section id="genome-browser-panel" class="gb-panel"' + (STATE.genomeBrowserOpen ? "" : " hidden") + ' aria-label="Genome Browser across all strands">' +
-        '<div class="gb-head">' +
-          '<div>' +
-            '<span class="gb-kicker">GENOME BROWSER · ' + totalStrands + ' LIVE STRANDS</span>' +
-            '<strong id="gb-match-count"></strong>' +
+    var cardsHtml = "";
+    if (!visibleRungs.length) {
+      cardsHtml = '<div class="bp-empty">No connections match your current search or trust filter. Try clearing the search box or choosing <strong>All</strong>.</div>';
+    } else {
+      cardsHtml = visibleRungs.map(function (r) {
+        var isSel = r.id === STATE.selectedRungId;
+        var colL = corpusColor(r.left.corpus);
+        var colR = corpusColor(r.right.corpus);
+        var whyText = r.why ? cleanPublicText(truncate(r.why, 180)) : (r.term ? 'Shared motif: "' + r.term + '"' : "Cross-corpus link recorded in the snapshot.");
+        return '<article class="conn-card' + (isSel ? " active" : "") + '" data-conn-rung="' + esc(r.id) + '" tabindex="0">' +
+          '<div class="conn-side conn-anchor" style="--side-col:' + esc(colL) + '">' +
+            '<div class="conn-side-head"><i style="background:' + esc(colL) + '"></i><span class="conn-side-role">Core Anchor</span><span class="conn-side-corpus">' + esc(corpusName(r.left.corpus)) + '</span></div>' +
+            '<h4 class="conn-side-title">' + esc(r.left.label) + '</h4>' +
+            (r.left.nodeId ? '<button type="button" class="conn-cell-btn" data-conn-open-cell="' + esc(r.left.nodeId) + '">◎ Open Cell →</button>' : '') +
           '</div>' +
-          '<button type="button" id="gb-close" class="insp-close" aria-label="Close Genome Browser">\u2715</button>' +
-        '</div>' +
-        '<div class="gb-controls">' +
-          '<input type="search" id="gb-search" class="cw-search-input gb-search" value="' + esc(STATE.genomeQuery) + '" placeholder="Search ' + totalStrands + ' strands by motif, title, corpus, or term\u2026" autocomplete="off">' +
-          '<div class="gb-scope-pills" role="group" aria-label="Filter strand source">' +
-            '<button type="button" class="gb-pill' + (STATE.genomeScope === "all" ? " active" : "") + '" data-gb-scope="all">All (' + totalStrands + ')</button>' +
-            '<button type="button" class="gb-pill' + (STATE.genomeScope === "canonical" ? " active" : "") + '" data-gb-scope="canonical">Canonical (' + MODEL.strands.length + ')</button>' +
-            '<button type="button" class="gb-pill' + (STATE.genomeScope === "dna" ? " active" : "") + '" data-gb-scope="dna">DNA Spine (' + MODEL.dnaStrands.length + ')</button>' +
+          '<div class="conn-bridge">' +
+            '<div class="conn-bridge-badges">' + badge(r.tier) + '<span class="conn-bond-pill">' + esc(plainBondType(r.bondType)) + '</span>' +
+              (r.score != null ? '<span class="conn-score-pill">' + esc(r.score) + '/100</span>' : '') +
+            '</div>' +
+            '<div class="conn-bridge-arrow" aria-hidden="true">↔</div>' +
+            '<p class="conn-bridge-why">' + highlightTermHtml(whyText, r.term) + '</p>' +
           '</div>' +
-          '<div class="gb-sort-pills" role="group" aria-label="Sort strands">' +
-            '<button type="button" class="gb-pill' + (STATE.genomeSort === "rungs" ? " active" : "") + '" data-gb-sort="rungs">Most Rungs</button>' +
-            '<button type="button" class="gb-pill' + (STATE.genomeSort === "score" ? " active" : "") + '" data-gb-sort="score">Highest Score</button>' +
-            '<button type="button" class="gb-pill' + (STATE.genomeSort === "documented" ? " active" : "") + '" data-gb-sort="documented">Most Documented</button>' +
-            '<button type="button" class="gb-pill' + (STATE.genomeSort === "span" ? " active" : "") + '" data-gb-sort="span">Corpus Span</button>' +
+          '<div class="conn-side conn-echo" style="--side-col:' + esc(colR) + '">' +
+            '<div class="conn-side-head"><i style="background:' + esc(colR) + '"></i><span class="conn-side-role">Real-World Echo</span><span class="conn-side-corpus">' + esc(corpusName(r.right.corpus)) + '</span></div>' +
+            '<h4 class="conn-side-title">' + esc(r.right.label) + '</h4>' +
+            (r.right.nodeId ? '<button type="button" class="conn-cell-btn" data-conn-open-cell="' + esc(r.right.nodeId) + '">◎ Open Cell →</button>' : '') +
           '</div>' +
-        '</div>' +
-        '<div id="gb-card-grid" class="gb-card-grid"></div>' +
-      '</section>';
-
-    destroyHelix3D();
-    var use3D = STATE.renderMode === "3d" && !!window.__CORPUSWEB_HELIX3D__;
-    var filteredFor2D = getFilteredSortedRungs(strand).map(function (x) { return x.rung; });
-
-    var stageBodyHtml = use3D
-      ? '<div id="helix-3d-host" class="helix-3d-host"></div>'
-      : '<div class="helix-2d-bar">' +
-          '<span class="helix-2d-note">2D Schematic View</span>' +
-          '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D and 2D view">' +
-            '<button type="button" class="h3d-dim-btn" data-helix-dim="3d" aria-pressed="false">3D</button>' +
-            '<button type="button" class="h3d-dim-btn active" data-helix-dim="2d" aria-pressed="true">2D</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="helix-canvas-scroll">' + buildHelixSvg(filteredFor2D, activeRung ? activeRung.id : null) + '</div>';
-
-    var ledgerHtml =
-      '<section class="bp-ledger" id="bp-ledger" aria-label="Synchronized Base-Pair Evidence Ledger">' +
-        '<div class="bp-ledger-head">' +
-          '<div>' +
-            '<span class="bp-kicker">SYNCHRONIZED BASE-PAIR LEDGER</span>' +
-            '<span class="bp-count" id="bp-ledger-count"></span>' +
-          '</div>' +
-          '<button type="button" id="bp-ledger-clear" class="bp-clear-btn" hidden>Clear filters</button>' +
-        '</div>' +
-        '<div class="bp-ledger-filters">' +
-          '<input type="search" id="bp-search" class="cw-search-input bp-search" value="' + esc(STATE.ledgerQuery) + '" placeholder="Filter base pairs by quote, cell, or matched term\u2026" autocomplete="off">' +
-          '<select id="bp-corpus" class="cw-select" aria-label="Filter ledger by corpus">' +
-            '<option value="ALL">All corpora</option>' + corpusOpts +
-          '</select>' +
-          '<select id="bp-bond" class="cw-select" aria-label="Filter ledger by bond type">' +
-            '<option value="ALL">All bond types</option>' + bondOpts +
-          '</select>' +
-          '<select id="bp-sort" class="cw-select" aria-label="Sort ledger">' +
-            '<option value="helix"' + (STATE.ledgerSort === "helix" ? " selected" : "") + '>Sort: Helix Order</option>' +
-            '<option value="score"' + (STATE.ledgerSort === "score" ? " selected" : "") + '>Sort: Highest Score</option>' +
-            '<option value="tier"' + (STATE.ledgerSort === "tier" ? " selected" : "") + '>Sort: Proof Tier</option>' +
-          '</select>' +
-        '</div>' +
-        '<div class="bp-ledger-list" id="bp-ledger-list"></div>' +
-      '</section>';
+        '</article>';
+      }).join("");
+    }
 
     stage.innerHTML =
-      '<div class="helix-controls">' +
-        '<div class="helix-strand-bar" role="group" aria-label="Select DNA strand">' + strandPillsHtml + browseBtnHtml + '</div>' +
-        '<div class="helix-filter-row">' +
-          '<div class="helix-tier-bar" role="group" aria-label="Filter helix rungs by proof tier">' + tierBtnsHtml + '</div>' +
-          '<span class="helix-source-badge">' + esc(badgeText) + '</span>' +
+      '<div class="conn-shell">' +
+        '<div class="helix-strand-bar" role="region" aria-label="Connection strands">' +
+          '<span class="helix-bar-kicker">Strands (' + totalStrands + ')</span>' +
+          '<div class="helix-pills">' + pillsHtml + '</div>' +
         '</div>' +
-        '<div class="helix-summary-strip">' +
-          '<strong>' + esc(strand.name) + '</strong>' +
-          '<span class="helix-summary-sep" aria-hidden="true">\u00b7</span>' +
-          '<span>' + strand.rungs.length + ' rungs · ' + strand.corpusSpan + ' corpora' + (strand.topScore != null ? ' · Top ' + strand.topScore + '/100' : '') + '</span>' +
-          '<span class="helix-summary-sub">' + esc(strand.subtitle) + '</span>' +
+        '<div id="genome-browser-panel" class="genome-browser-panel"' + (STATE.genomeBrowserOpen ? "" : " hidden") + '>' +
+          '<div class="gb-head">' +
+            '<input type="search" id="gb-search" class="cw-search-input gb-search" value="' + esc(STATE.genomeQuery) + '" placeholder="Filter all ' + totalStrands + ' strands by motif, corpus, or keyword…" aria-label="Filter strands">' +
+            '<div class="gb-scopes" role="group" aria-label="Strand scope">' +
+              '<button type="button" class="gb-scope-btn' + (STATE.genomeScope === "all" ? " active" : "") + '" data-gb-scope="all">All (' + totalStrands + ')</button>' +
+              '<button type="button" class="gb-scope-btn' + (STATE.genomeScope === "dna" ? " active" : "") + '" data-gb-scope="dna">Motif Strands (' + MODEL.dnaStrands.length + ')</button>' +
+              '<button type="button" class="gb-scope-btn' + (STATE.genomeScope === "curated" ? " active" : "") + '" data-gb-scope="curated">Curated (' + MODEL.strands.length + ')</button>' +
+            '</div>' +
+          '</div>' +
+          '<div id="gb-grid" class="gb-grid"></div>' +
         '</div>' +
-      '</div>' +
-      genomePanelHtml +
-      stageBodyHtml +
-      ledgerHtml;
+        '<div class="conn-toolbar">' +
+          '<div class="conn-title-block">' +
+            '<h2>' + esc(strand.name) + '</h2>' +
+            '<p class="muted">' + esc(cleanPublicText(strand.subtitle || "Side-by-side Core Anchor and Real-World Echo connections. Click any card to inspect or open either side in 3D Cell.")) + '</p>' +
+          '</div>' +
+          '<div class="conn-filters">' +
+            '<input type="search" id="conn-search-input" class="cw-search-input conn-search-input" value="' + esc(STATE.ledgerQuery) + '" placeholder="Search anchors, echoes, or why they link…" aria-label="Search connections">' +
+            '<div class="conn-tier-group" role="group" aria-label="Filter connections by trust level">' + tierBtns + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="conn-col-headers" aria-hidden="true">' +
+          '<span>Core Anchor</span><span>Why They Link</span><span>Real-World Echo</span>' +
+        '</div>' +
+        '<div class="conn-list" id="conn-list">' + cardsHtml + '</div>' +
+      '</div>';
 
     stage.querySelectorAll("[data-strand-id]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         STATE.strandId = btn.getAttribute("data-strand-id");
         STATE.tierFilter = "ALL";
         STATE.ledgerQuery = "";
-        STATE.ledgerCorpus = "ALL";
-        STATE.ledgerBondType = "ALL";
         STATE.selectedRungId = null;
         STATE.genomeBrowserOpen = false;
         renderHelixView();
-        setHash("helix=" + encodeURIComponent(STATE.strandId));
-        var st = MODEL.strandMap[STATE.strandId];
-        if (st && st.rungs.length) selectHelixRung(st.rungs[0].id, true);
+        setHash(STATE.strandId === "all-bridges" ? "view=helix" : ("helix=" + encodeURIComponent(STATE.strandId)), false);
       });
     });
 
-    var gbTrigger = $("btn-genome-browser");
-    var gbPanel = $("genome-browser-panel");
-    var gbClose = $("gb-close");
-    if (gbTrigger && gbPanel) {
-      gbTrigger.addEventListener("click", function () {
+    var gbBtn = $("btn-genome-browser");
+    if (gbBtn) {
+      gbBtn.addEventListener("click", function () {
         STATE.genomeBrowserOpen = !STATE.genomeBrowserOpen;
-        gbPanel.hidden = !STATE.genomeBrowserOpen;
-        gbTrigger.setAttribute("aria-expanded", STATE.genomeBrowserOpen ? "true" : "false");
-        gbTrigger.querySelector(".helix-pill-count").textContent = STATE.genomeBrowserOpen ? "\u25b4" : "\u25be";
-        if (STATE.genomeBrowserOpen) {
-          renderGenomeBrowserCards();
-          var inp = $("gb-search");
-          if (inp) inp.focus();
-        }
+        var panel = $("genome-browser-panel");
+        if (panel) panel.hidden = !STATE.genomeBrowserOpen;
+        gbBtn.classList.toggle("active", STATE.genomeBrowserOpen);
+        gbBtn.setAttribute("aria-expanded", STATE.genomeBrowserOpen ? "true" : "false");
+        if (STATE.genomeBrowserOpen) renderGenomeBrowserCards();
       });
     }
-    if (gbClose && gbPanel) {
-      gbClose.addEventListener("click", function () {
-        STATE.genomeBrowserOpen = false;
-        gbPanel.hidden = true;
-        if (gbTrigger) {
-          gbTrigger.setAttribute("aria-expanded", "false");
-          gbTrigger.querySelector(".helix-pill-count").textContent = "\u25be";
-        }
-      });
-    }
+    if (STATE.genomeBrowserOpen) renderGenomeBrowserCards();
+
     var gbSearch = $("gb-search");
     if (gbSearch) {
       gbSearch.addEventListener("input", function () {
@@ -1283,110 +1468,53 @@
         renderGenomeBrowserCards();
       });
     }
-    stage.querySelectorAll("[data-gb-scope]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        STATE.genomeScope = btn.getAttribute("data-gb-scope");
-        stage.querySelectorAll("[data-gb-scope]").forEach(function (b) { b.classList.toggle("active", b === btn); });
+    stage.querySelectorAll("[data-gb-scope]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        STATE.genomeScope = b.getAttribute("data-gb-scope");
+        stage.querySelectorAll("[data-gb-scope]").forEach(function (x) { x.classList.toggle("active", x === b); });
         renderGenomeBrowserCards();
       });
     });
-    stage.querySelectorAll("[data-gb-sort]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        STATE.genomeSort = btn.getAttribute("data-gb-sort");
-        stage.querySelectorAll("[data-gb-sort]").forEach(function (b) { b.classList.toggle("active", b === btn); });
-        renderGenomeBrowserCards();
-      });
-    });
-    if (STATE.genomeBrowserOpen) renderGenomeBrowserCards();
 
-    stage.querySelectorAll("[data-helix-tier]").forEach(function (btn) {
+    stage.querySelectorAll("[data-conn-tier]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        STATE.tierFilter = btn.getAttribute("data-helix-tier");
-        stage.querySelectorAll("[data-helix-tier]").forEach(function (b) {
-          var on = b === btn;
-          b.classList.toggle("active", on);
-          b.setAttribute("aria-pressed", on ? "true" : "false");
-        });
-        renderBasePairLedger(strand);
-        if (!use3D) renderHelixView();
+        STATE.tierFilter = btn.getAttribute("data-conn-tier");
+        STATE.selectedRungId = null;
+        renderHelixView();
       });
     });
 
-    var bpSearch = $("bp-search");
-    var bpCorpus = $("bp-corpus");
-    var bpBond = $("bp-bond");
-    var bpSort = $("bp-sort");
-    var bpClear = $("bp-ledger-clear");
-    if (bpSearch) bpSearch.addEventListener("input", function () { STATE.ledgerQuery = bpSearch.value; renderBasePairLedger(strand); });
-    if (bpCorpus) bpCorpus.addEventListener("change", function () { STATE.ledgerCorpus = bpCorpus.value; renderBasePairLedger(strand); });
-    if (bpBond) bpBond.addEventListener("change", function () { STATE.ledgerBondType = bpBond.value; renderBasePairLedger(strand); });
-    if (bpSort) bpSort.addEventListener("change", function () { STATE.ledgerSort = bpSort.value; renderBasePairLedger(strand); });
-    if (bpClear) {
-      bpClear.addEventListener("click", function () {
-        STATE.tierFilter = "ALL";
-        STATE.ledgerQuery = "";
-        STATE.ledgerCorpus = "ALL";
-        STATE.ledgerBondType = "ALL";
-        if (bpSearch) bpSearch.value = "";
-        if (bpCorpus) bpCorpus.value = "ALL";
-        if (bpBond) bpBond.value = "ALL";
-        stage.querySelectorAll("[data-helix-tier]").forEach(function (b) {
-          var on = b.getAttribute("data-helix-tier") === "ALL";
-          b.classList.toggle("active", on);
-          b.setAttribute("aria-pressed", on ? "true" : "false");
-        });
-        renderBasePairLedger(strand);
+    var cSearch = $("conn-search-input");
+    if (cSearch) {
+      cSearch.addEventListener("input", function () {
+        STATE.ledgerQuery = cSearch.value;
+        var selStart = cSearch.selectionStart;
+        renderHelixView();
+        var nextIn = $("conn-search-input");
+        if (nextIn) { nextIn.focus(); try { nextIn.setSelectionRange(selStart, selStart); } catch (_) {} }
       });
     }
 
-    if (use3D) {
-      var host3d = $("helix-3d-host");
-      activeHelix3D = window.__CORPUSWEB_HELIX3D__.mountHelix3D(host3d, {
-        rungs: strand.rungs,
-        activeRungId: activeRung ? activeRung.id : null,
-        corpusColor: corpusColor,
-        corpusName: corpusName,
-        onSelectRung: function (rid) { selectHelixRung(rid, false); },
-        onSwitch2D: function () {
-          STATE.renderMode = "2d";
-          renderHelixView();
-        }
+    stage.querySelectorAll("[data-conn-open-cell]").forEach(function (btn) {
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var cid = btn.getAttribute("data-conn-open-cell");
+        if (cid) setMode("cell", { cellId: cid });
       });
-    } else {
-      stage.querySelectorAll("[data-helix-dim]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          if (btn.getAttribute("data-helix-dim") === "3d") {
-            STATE.renderMode = "3d";
-            renderHelixView();
-          }
-        });
+    });
+    stage.querySelectorAll("[data-conn-rung]").forEach(function (card) {
+      card.addEventListener("click", function () {
+        var rid = card.getAttribute("data-conn-rung");
+        STATE.selectedRungId = rid;
+        stage.querySelectorAll("[data-conn-rung]").forEach(function (c) { c.classList.toggle("active", c === card); });
+        var found = strand.rungs.find(function (x) { return x.id === rid; });
+        if (found) renderRungInspector(found, strand);
       });
-      stage.querySelectorAll("[data-rung-id]").forEach(function (el) {
-        var activate = function (e) {
-          if (e.target && e.target.closest && e.target.closest("[data-jump-cell]")) return;
-          selectHelixRung(el.getAttribute("data-rung-id"), false);
-        };
-        el.addEventListener("click", activate);
-        el.addEventListener("keydown", function (e) {
-          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(e); }
-        });
-      });
-      stage.querySelectorAll("[data-jump-cell]").forEach(function (el) {
-        el.addEventListener("click", function (e) {
-          e.stopPropagation();
-          var cid = el.getAttribute("data-jump-cell");
-          if (cid) setMode("cell", { cellId: cid });
-        });
-      });
-    }
+    });
 
-    renderBasePairLedger(strand);
-
-    if (activeRung) {
-      renderRungInspector(activeRung, strand);
-    } else {
-      renderEmptyHelixInspector(strand);
-    }
+    var activeRung = visibleRungs.find(function (r) { return r.id === STATE.selectedRungId; }) || visibleRungs[0] || null;
+    if (activeRung) renderRungInspector(activeRung, strand);
+    else renderEmptyHelixInspector(strand);
   }
 
   function buildHelixSvg(rungs, activeRungId) {
@@ -1551,7 +1679,7 @@
   }
 
   function renderRungInspector(r, strand) {
-    $("insp-kicker").textContent = r.isNegative ? "NEGATIVE HONESTY CHECK" : "RUNG PROVENANCE WORKBENCH";
+    $("insp-kicker").textContent = r.isNegative ? "COUNTER-CASE CHECK" : "CONNECTION DETAILS";
     $("insp-close").hidden = true;
     $("insp-copy-link").hidden = false;
 
@@ -1602,7 +1730,7 @@
 
     html += '<div class="dossier-actions">' +
       '<button type="button" class="btn-dive-big" id="wb-copy-brief">Copy Evidence Brief</button>' +
-      '<button type="button" class="btn-outline" data-hx-atlas="' + esc(r.bridgeId || r.left.nodeId || "") + '" data-hx-atlas-kind="' + (r.bridgeId ? "bridge" : "node") + '">\u2726 View on Atlas</button>' +
+      '<button type="button" class="btn-outline" data-hx-atlas="' + esc(r.bridgeId || r.left.nodeId || "") + '" data-hx-atlas-kind="' + (r.bridgeId ? "bridge" : "node") + '">\u2726 Show in Orbit</button>' +
     '</div>';
 
     if (r.why) {
@@ -1710,6 +1838,14 @@
     var node = MODEL.nodeMap[nodeId] || MODEL.nodeMap[pickDefaultCellId()];
     if (!node) return;
 
+    if (!opts.fromBack && STATE.cellId && STATE.cellId !== node.id) {
+      STATE.cellHistory.push(STATE.cellId);
+      if (STATE.cellHistory.length > 24) STATE.cellHistory = STATE.cellHistory.slice(-24);
+    }
+    if (opts.resetTrail) {
+      STATE.cellHistory = [];
+    }
+
     STATE.cellId = node.id;
     STATE.selectedPortKey = null;
 
@@ -1742,13 +1878,13 @@
     var filtered = edges.filter(function (ed) {
       if (STATE.portBondType !== "ALL" && ed.bondType !== STATE.portBondType) return false;
       if (q) {
-        var hay = (ed.targetName + " " + corpusName(ed.targetCorpus) + " " + ed.bondType + " " + ed.tier + " " + (ed.why || "")).toLowerCase();
+        var hay = (ed.targetName + " " + corpusName(ed.targetCorpus) + " " + plainBondType(ed.bondType) + " " + plainTier(ed.tier) + " " + (ed.why || "")).toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
       return true;
     });
 
-    if (countEl) countEl.textContent = filtered.length + " of " + edges.length + " membrane bonds";
+    if (countEl) countEl.textContent = filtered.length + " of " + edges.length + " connections";
 
     if (!filtered.length) {
       host.innerHTML = '<div class="bp-empty">No connections match this filter on the active cell.</div>';
@@ -1766,7 +1902,7 @@
 
     host.innerHTML = keys.map(function (gk) {
       var items = groups[gk];
-      var gTitle = STATE.portGroupBy === "corpus" ? corpusName(gk) : gk;
+      var gTitle = STATE.portGroupBy === "corpus" ? corpusName(gk) : plainBondType(gk);
       var gDot = STATE.portGroupBy === "corpus" ? '<i class="pm-gdot" style="background:' + esc(corpusColor(gk)) + '"></i>' : '';
       return '<div class="pm-group">' +
         '<div class="pm-group-head">' + gDot + '<strong>' + esc(gTitle) + '</strong><span>' + items.length + '</span></div>' +
@@ -1774,21 +1910,22 @@
           items.map(function (ed) {
             var pKey = ed.targetId + "::" + ed.bondType;
             var isSel = STATE.selectedPortKey === pKey;
+            var isWorm = ed.scope === "cross" || ed.targetCorpus !== node.corpus;
             return '<div class="pm-row' + (isSel ? " active" : "") + '" data-pm-key="' + esc(pKey) + '" data-pm-target="' + esc(ed.targetId) + '">' +
               '<div class="pm-row-main">' +
                 '<div class="pm-row-top">' +
                   '<i style="background:' + esc(corpusColor(ed.targetCorpus)) + '"></i>' +
                   '<strong>' + esc(ed.targetName) + '</strong>' +
-                  '<span class="pm-corpus">' + esc(corpusName(ed.targetCorpus)) + '</span>' +
+                  '<span class="pm-corpus">' + esc(corpusName(ed.targetCorpus)) + (isWorm ? ' · Wormhole' : '') + '</span>' +
                   badge(ed.tier) +
-                  '<span class="bp-bond-pill">' + esc(ed.bondType) + '</span>' +
+                  '<span class="bp-bond-pill">' + esc(plainBondType(ed.bondType)) + '</span>' +
                   (ed.score != null ? '<span class="bp-score">' + esc(ed.score) + '/100</span>' : '') +
                 '</div>' +
                 (ed.why ? '<p class="pm-why">' + esc(cleanPublicText(truncate(ed.why, 180))) + '</p>' : '') +
               '</div>' +
               '<div class="pm-row-actions">' +
-                '<button type="button" class="pm-act-btn" data-pm-inspect="' + esc(pKey) + '">Inspect</button>' +
-                '<button type="button" class="pm-act-btn primary" data-pm-hop="' + esc(ed.targetId) + '">Hop \u2192</button>' +
+                '<button type="button" class="pm-act-btn" data-pm-inspect="' + esc(pKey) + '">Learn More</button>' +
+                '<button type="button" class="pm-act-btn pm-hop-btn" data-pm-hop="' + esc(ed.targetId) + '">Jump →</button>' +
               '</div>' +
             '</div>';
           }).join("") +
@@ -1797,23 +1934,24 @@
     }).join("");
 
     host.querySelectorAll("[data-pm-inspect]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var key = btn.getAttribute("data-pm-inspect");
-        STATE.selectedPortKey = key;
-        var ed = edges.find(function (x) { return (x.targetId + "::" + x.bondType) === key; });
-        host.querySelectorAll(".pm-row").forEach(function (r) {
-          r.classList.toggle("active", r.getAttribute("data-pm-key") === key);
-        });
-        if (ed && activeCell3D && activeCell3D.highlightTarget) {
-          activeCell3D.highlightTarget(ed.targetId);
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var pk = btn.getAttribute("data-pm-inspect");
+        STATE.selectedPortKey = pk;
+        var found = edges.find(function (e) { return (e.targetId + "::" + e.bondType) === pk; });
+        if (found) {
+          renderCellInspector(node, edges, found);
+          if (activeCell3D && activeCell3D.highlightTarget) activeCell3D.highlightTarget(found.targetId);
         }
-        if (ed) renderCellInspector(node, edges, ed);
+        renderPortMatrix(node, edges);
       });
     });
 
     host.querySelectorAll("[data-pm-hop]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        openCell(btn.getAttribute("data-pm-hop"));
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var tid = btn.getAttribute("data-pm-hop");
+        if (tid) openCell(tid);
       });
     });
   }
@@ -1822,288 +1960,277 @@
     var stage = $("cell-stage");
     if (!stage || !MODEL) return;
 
-    var edges = (MODEL.adjMap[node.id] || []).slice();
-    edges.sort(function (a, b) {
-      var sc = (b.scope === "cross" ? 1 : 0) - (a.scope === "cross" ? 1 : 0);
-      if (sc !== 0) return sc;
-      var tr = (TIER_RANK[b.tier] || 0) - (TIER_RANK[a.tier] || 0);
-      if (tr !== 0) return tr;
-      return String(a.targetName).localeCompare(String(b.targetName));
-    });
+    var scale = getCellScale(node);
+    var children = getCellChildrenList(node.id);
+    var edges = getCellEdgesWithWormholes(node);
+    var ancestors = getCellAncestors(node.id);
+    var wormholes = edges.filter(function (e) { return e.scope === "cross" || e.targetCorpus !== node.corpus; });
 
     var bondCounts = {};
     edges.forEach(function (e) { bondCounts[e.bondType] = (bondCounts[e.bondType] || 0) + 1; });
     var bondOpts = Object.keys(bondCounts).sort(function (a, b) { return bondCounts[b] - bondCounts[a]; }).map(function (bt) {
-      return '<option value="' + esc(bt) + '"' + (STATE.portBondType === bt ? " selected" : "") + '>' + esc(bt + " (" + bondCounts[bt] + ")") + '</option>';
+      return '<option value="' + esc(bt) + '"' + (STATE.portBondType === bt ? " selected" : "") + '>' + esc(plainBondType(bt) + " (" + bondCounts[bt] + ")") + '</option>';
     }).join("");
 
-    var trailHtml = STATE.cellTrail.map(function (step, idx) {
-      var isLast = idx === STATE.cellTrail.length - 1;
-      return (idx > 0 ? '<span class="cell-trail-sep" aria-hidden="true">\u2192</span>' : "") +
-        '<button type="button" class="cell-trail-btn' + (isLast ? " active" : "") + '" data-trail-id="' + esc(step.id) + '">' +
-          '<i class="cell-dot" style="background:' + esc(corpusColor(step.corpus)) + '"></i>' +
-          esc(truncate(step.name, 22)) +
-        '</button>';
-    }).join("");
+    var crumbsHtml =
+      '<button type="button" class="cell-crumb-btn cell-crumb-universe" id="cell-crumb-universe" title="Zoom back out to 3D Galaxy Orbit">🌌 Universe</button>' +
+      ancestors.map(function (step, idx) {
+        var isLast = idx === ancestors.length - 1;
+        return '<span class="cell-trail-sep" aria-hidden="true">›</span>' +
+          '<button type="button" class="cell-crumb-btn' + (isLast ? " active" : "") + '" data-trail-id="' + esc(step.id) + '" title="' + esc(step.name) + '">' +
+            '<i class="cell-dot" style="background:' + esc(corpusColor(step.corpus)) + '"></i>' +
+            esc(truncate(step.name, 28)) +
+          '</button>';
+      }).join("");
 
     var tissue = buildTissueGraph(node.id);
-    var crossCount = edges.filter(function (e) { return e.scope === "cross"; }).length;
+    var canBack = STATE.cellHistory.length > 0;
 
     destroyCell3D();
-    var use3D = STATE.renderMode === "3d" && !!window.__CORPUSWEB_HELIX3D__;
-    var cellBodyHtml = use3D
-      ? '<div id="cell-3d-host" class="cell-3d-host"></div>'
-      : '<div class="helix-2d-bar">' +
-          '<span class="helix-2d-note">2D Cell Schematic</span>' +
-          '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D and 2D view">' +
-            '<button type="button" class="h3d-dim-btn" data-cell-dim="3d" aria-pressed="false">3D</button>' +
-            '<button type="button" class="h3d-dim-btn active" data-cell-dim="2d" aria-pressed="true">2D</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="cell-canvas-wrap">' + buildCellSvg(node, edges) + '</div>';
+    var cellBodyHtml = '<div id="cell-3d-host" class="cell-3d-host"></div>';
+
+    var summaryPills = (children.length ? (children.length + ' sub-cells · ') : '') +
+      edges.length + ' links' + (wormholes.length ? ' · ' + wormholes.length + ' wormholes' : '');
 
     stage.innerHTML =
       '<div class="cell-controls">' +
-        '<div class="cell-trail" aria-label="Cell walk trail"><span class="cell-trail-kicker">Cell Walk:</span>' + trailHtml + '</div>' +
+        '<div class="cell-nav-row">' +
+          '<button type="button" class="cell-back-btn" id="cell-back-btn"' + (canBack ? '' : ' disabled') + ' title="Back to previous cell">← Back</button>' +
+          '<nav class="cell-trail" aria-label="Micro-universe breadcrumb">' + crumbsHtml + '</nav>' +
+          '<span class="cell-scale-pill">' + esc(scale.label) + '</span>' +
+        '</div>' +
         '<div class="cell-workbench-bar">' +
           '<div class="cell-picker-wrap">' +
-            '<input type="search" id="cell-picker-input" class="cw-search-input cell-picker-input" placeholder="Jump to any of ' + MODEL.allCells.length + ' cells (514 DNA + 2,367 fractal)\u2026" autocomplete="off" aria-label="Search and jump to any cell">' +
+            '<input type="search" id="cell-picker-input" class="cw-search-input cell-picker-input" placeholder="Jump to any of ' + MODEL.allCells.length.toLocaleString() + ' cells (corpora, topics, subjects)…" autocomplete="off" aria-label="Search and jump to any cell">' +
             '<div id="cell-picker-results" class="cell-picker-results" hidden role="listbox"></div>' +
           '</div>' +
-          '<div class="cell-topo-toggle" role="group" aria-label="Switch between 1-Hop Cell and 2-Hop Tissue">' +
-            '<button type="button" class="topo-btn' + (STATE.cellTopology === "1hop" ? " active" : "") + '" data-cell-topo="1hop" aria-pressed="' + (STATE.cellTopology === "1hop" ? "true" : "false") + '">1-Hop Cell</button>' +
-            '<button type="button" class="topo-btn' + (STATE.cellTopology === "2hop" ? " active" : "") + '" data-cell-topo="2hop" aria-pressed="' + (STATE.cellTopology === "2hop" ? "true" : "false") + '">2-Hop Tissue (' + tissue.hop2.length + ')</button>' +
+          '<div class="cell-topo-toggle" role="group" aria-label="Switch between Direct Links and Extended Web">' +
+            '<button type="button" class="topo-btn' + (STATE.cellTopology === "1hop" ? " active" : "") + '" data-cell-topo="1hop" aria-pressed="' + (STATE.cellTopology === "1hop" ? "true" : "false") + '">Direct Links</button>' +
+            '<button type="button" class="topo-btn' + (STATE.cellTopology === "2hop" ? " active" : "") + '" data-cell-topo="2hop" aria-pressed="' + (STATE.cellTopology === "2hop" ? "true" : "false") + '">Extended Web (' + tissue.hop2.length + ')</button>' +
           '</div>' +
-          '<span class="cell-port-summary">' + edges.length + ' ports · ' + crossCount + ' cross-corpus</span>' +
+          '<span class="cell-port-summary">' + esc(summaryPills) + '</span>' +
         '</div>' +
       '</div>' +
       cellBodyHtml +
-      '<section class="bp-ledger cell-matrix-section" aria-label="Grouped Port Matrix">' +
+      '<section class="bp-ledger cell-matrix-section" aria-label="Cell Connections & Wormholes">' +
         '<div class="bp-ledger-head">' +
           '<div>' +
-            '<span class="bp-kicker">GROUPED PORT MATRIX</span>' +
-            '<span class="bp-count" id="pm-count"></span>' +
+            '<h3>Connections &amp; Wormholes</h3>' +
+            '<span id="pm-count" class="bp-count"></span>' +
           '</div>' +
-          '<div class="gb-scope-pills" role="group" aria-label="Group ports by">' +
-            '<button type="button" class="gb-pill' + (STATE.portGroupBy === "bondType" ? " active" : "") + '" data-pm-group="bondType">By Bond Type</button>' +
-            '<button type="button" class="gb-pill' + (STATE.portGroupBy === "corpus" ? " active" : "") + '" data-pm-group="corpus">By Corpus</button>' +
+          '<div class="bp-filters">' +
+            '<input type="search" id="pm-search" class="cw-search-input bp-search" value="' + esc(STATE.portQuery) + '" placeholder="Filter links by topic, corpus, or reason…" aria-label="Filter cell connections">' +
+            '<select id="pm-bond" class="cw-select" aria-label="Filter by link type"><option value="ALL">All link types</option>' + bondOpts + '</select>' +
+            '<select id="pm-group" class="cw-select" aria-label="Group connections by">' +
+              '<option value="corpus"' + (STATE.portGroupBy === "corpus" ? " selected" : "") + '>Group by Corpus</option>' +
+              '<option value="bondType"' + (STATE.portGroupBy === "bondType" ? " selected" : "") + '>Group by Link Type</option>' +
+            '</select>' +
           '</div>' +
         '</div>' +
-        '<div class="bp-ledger-filters">' +
-          '<input type="search" id="pm-search" class="cw-search-input bp-search" value="' + esc(STATE.portQuery) + '" placeholder="Filter connected cells by name, corpus, or evidence\u2026" autocomplete="off">' +
-          '<select id="pm-bond" class="cw-select" aria-label="Filter ports by bond type">' +
-            '<option value="ALL">All bond types</option>' + bondOpts +
-          '</select>' +
-        '</div>' +
-        '<div id="cell-port-matrix" class="pm-matrix"></div>' +
+        '<div id="cell-port-matrix" class="pm-host"></div>' +
       '</section>';
 
+    var host3d = $("cell-3d-host");
+    if (host3d && window.__CORPUSWEB_HELIX3D__ && window.__CORPUSWEB_HELIX3D__.mountCell3D) {
+      activeCell3D = window.__CORPUSWEB_HELIX3D__.mountCell3D(host3d, {
+        node: node,
+        edges: edges,
+        children: children,
+        scaleLabel: scale.label,
+        topology: STATE.cellTopology,
+        tissue: tissue,
+        corpusColor: corpusColor,
+        corpusName: corpusName,
+        onDiveChild: function (childId) { openCell(childId); },
+        onHopCell: function (targetId) { openCell(targetId); }
+      });
+    }
+
+    var backBtn = $("cell-back-btn");
+    if (backBtn) {
+      backBtn.addEventListener("click", function () {
+        if (!STATE.cellHistory.length) return;
+        var prev = STATE.cellHistory.pop();
+        openCell(prev, { fromBack: true });
+      });
+    }
+    var uniBtn = $("cell-crumb-universe");
+    if (uniBtn) {
+      uniBtn.addEventListener("click", function () { setMode("atlas"); });
+    }
     stage.querySelectorAll("[data-trail-id]").forEach(function (btn) {
-      btn.addEventListener("click", function () { openCell(btn.getAttribute("data-trail-id")); });
+      btn.addEventListener("click", function () {
+        var tid = btn.getAttribute("data-trail-id");
+        if (tid && tid !== node.id) openCell(tid);
+      });
     });
 
     stage.querySelectorAll("[data-cell-topo]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var topo = btn.getAttribute("data-cell-topo");
-        if (topo !== STATE.cellTopology) {
-          STATE.cellTopology = topo;
-          renderCellView(node);
-        }
+        STATE.cellTopology = btn.getAttribute("data-cell-topo");
+        renderCellView(node);
       });
     });
 
-    var pickerInp = $("cell-picker-input");
-    var pickerBox = $("cell-picker-results");
-    function renderPickerDropdown(query) {
-      if (!pickerBox) return;
-      var q = String(query || "").trim().toLowerCase();
-      var matches = q
-        ? MODEL.allCells.filter(function (c) { return c.searchText.indexOf(q) >= 0; }).slice(0, 18)
-        : MODEL.allCells.slice(0, 14);
-      if (!matches.length) {
-        pickerBox.innerHTML = '<div class="cp-empty">No matching cells found.</div>';
-      } else {
-        pickerBox.innerHTML = matches.map(function (c) {
-          return '<button type="button" class="cp-item' + (c.id === node.id ? " active" : "") + '" data-cp-id="' + esc(c.id) + '">' +
-            '<i style="background:' + esc(corpusColor(c.corpus)) + '"></i>' +
-            '<span class="cp-item-body"><strong>' + esc(truncate(c.name, 46)) + '</strong><small>' + esc(corpusName(c.corpus)) + ' · ' + c.tier + '</small></span>' +
-            '<span class="cp-bonds">' + c.bondCount + ' bonds</span>' +
-          '</button>';
-        }).join("");
-        pickerBox.querySelectorAll("[data-cp-id]").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            pickerBox.hidden = true;
-            openCell(btn.getAttribute("data-cp-id"), { resetTrail: true });
-          });
-        });
-      }
-      pickerBox.hidden = false;
-    }
-    if (pickerInp && pickerBox) {
-      pickerInp.addEventListener("focus", function () { renderPickerDropdown(pickerInp.value); });
-      pickerInp.addEventListener("input", function () { renderPickerDropdown(pickerInp.value); });
-      pickerInp.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") { pickerBox.hidden = true; pickerInp.blur(); }
-      });
-      document.addEventListener("click", function onDocClick(e) {
-        if (!$("cell-picker-results")) { document.removeEventListener("click", onDocClick); return; }
-        if (!pickerBox.contains(e.target) && e.target !== pickerInp) pickerBox.hidden = true;
-      });
+    var pickerIn = $("cell-picker-input");
+    if (pickerIn) {
+      pickerIn.addEventListener("input", function () { renderPickerDropdown(pickerIn.value); });
+      pickerIn.addEventListener("focus", function () { renderPickerDropdown(pickerIn.value); });
     }
 
     var pmSearch = $("pm-search");
-    var pmBond = $("pm-bond");
     if (pmSearch) pmSearch.addEventListener("input", function () { STATE.portQuery = pmSearch.value; renderPortMatrix(node, edges); });
+    var pmBond = $("pm-bond");
     if (pmBond) pmBond.addEventListener("change", function () { STATE.portBondType = pmBond.value; renderPortMatrix(node, edges); });
-    stage.querySelectorAll("[data-pm-group]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        STATE.portGroupBy = btn.getAttribute("data-pm-group");
-        stage.querySelectorAll("[data-pm-group]").forEach(function (b) { b.classList.toggle("active", b === btn); });
-        renderPortMatrix(node, edges);
-      });
-    });
-
-    if (use3D) {
-      var host3d = $("cell-3d-host");
-      activeCell3D = window.__CORPUSWEB_HELIX3D__.mountCell3D(host3d, {
-        node: node,
-        edges: edges,
-        viewMode: STATE.cellTopology,
-        tissue: tissue,
-        corpusColor: corpusColor,
-        corpusName: corpusName,
-        onHopCell: function (tid) { openCell(tid); },
-        onSwitch2D: function () {
-          STATE.renderMode = "2d";
-          renderCellView(node);
-        }
-      });
-    } else {
-      stage.querySelectorAll("[data-cell-dim]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          if (btn.getAttribute("data-cell-dim") === "3d") {
-            STATE.renderMode = "3d";
-            renderCellView(node);
-          }
-        });
-      });
-      stage.querySelectorAll("[data-hop-cell]").forEach(function (el) {
-        el.addEventListener("click", function () { openCell(el.getAttribute("data-hop-cell")); });
-      });
-    }
+    var pmGroup = $("pm-group");
+    if (pmGroup) pmGroup.addEventListener("change", function () { STATE.portGroupBy = pmGroup.value; renderPortMatrix(node, edges); });
 
     renderPortMatrix(node, edges);
     renderCellInspector(node, edges, null);
   }
 
-  function buildCellSvg(node, edges) {
-    var W = 760, H = 560, cx = W / 2, cy = H / 2;
-    var rMem = 176, rOuter = 236, rNuc = 66;
-    var col = corpusColor(node.corpus);
-    var visibleEdges = edges.slice(0, 18);
-    var count = visibleEdges.length;
+  function renderPickerDropdown(query) {
+    var box = $("cell-picker-results");
+    if (!box || !MODEL) return;
+    var q = String(query || "").trim().toLowerCase();
+    var matches = q
+      ? MODEL.allCells.filter(function (c) { return c.searchText.indexOf(q) >= 0; }).slice(0, 24)
+      : MODEL.allCells.slice(0, 18);
 
-    var portsSvg = visibleEdges.map(function (ed, idx) {
-      var angle = (idx / Math.max(1, count)) * Math.PI * 2 - Math.PI / 2;
-      var mx = cx + Math.cos(angle) * rMem;
-      var my = cy + Math.sin(angle) * rMem;
-      var ox = cx + Math.cos(angle) * rOuter;
-      var oy = cy + Math.sin(angle) * rOuter;
-      var onRight = Math.cos(angle) >= -0.05;
-      var tCol = TIER_COLORS[ed.tier] || "#8fa2c9";
-      var cCol = corpusColor(ed.targetCorpus);
-      return '<g class="cell-port" data-hop-cell="' + esc(ed.targetId) + '" tabindex="0" role="button">' +
-        '<line class="cell-filament" x1="' + cx + '" y1="' + cy + '" x2="' + mx.toFixed(1) + '" y2="' + my.toFixed(1) + '" stroke="' + tCol + '" stroke-width="1.3" opacity=".42"/>' +
-        '<line x1="' + mx.toFixed(1) + '" y1="' + my.toFixed(1) + '" x2="' + ox.toFixed(1) + '" y2="' + oy.toFixed(1) + '" stroke="' + tCol + '" stroke-width="2.2"/>' +
-        '<circle cx="' + ox.toFixed(1) + '" cy="' + oy.toFixed(1) + '" r="8" fill="' + esc(cCol) + '" stroke="#0b1122" stroke-width="2"/>' +
-        '<text x="' + (ox + (onRight ? 14 : -14)).toFixed(1) + '" y="' + (oy + 3).toFixed(1) + '" text-anchor="' + (onRight ? "start" : "end") + '" class="cell-port-name">' + esc(truncate(ed.targetName, 20)) + '</text>' +
-      '</g>';
+    if (!matches.length) {
+      box.innerHTML = '<div class="picker-empty">No cells match "' + esc(query) + '".</div>';
+      box.hidden = false;
+      return;
+    }
+
+    box.innerHTML = matches.map(function (c) {
+      var sub = (MODEL.descendantCount && MODEL.descendantCount[c.id]) || 0;
+      return '<button type="button" class="picker-row" data-pick-cell="' + esc(c.id) + '">' +
+        '<i style="background:' + esc(corpusColor(c.corpus)) + '"></i>' +
+        '<span class="picker-name">' + esc(truncate(c.name, 46)) + '</span>' +
+        '<span class="picker-meta">' + esc(corpusName(c.corpus)) + (sub ? ' · ' + sub + ' inside' : ' · ' + c.bondCount + ' links') + '</span>' +
+      '</button>';
     }).join("");
+    box.hidden = false;
 
-    return '<svg class="cell-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="2D Living Cell Schematic">' +
-      '<circle cx="' + cx + '" cy="' + cy + '" r="' + rMem + '" fill="rgba(18,26,52,0.45)" stroke="' + esc(col) + '" stroke-opacity=".55" stroke-width="2.4" stroke-dasharray="10 5"/>' +
-      portsSvg +
-      '<circle cx="' + cx + '" cy="' + cy + '" r="' + rNuc + '" fill="' + esc(col) + '" fill-opacity=".22" stroke="' + esc(col) + '" stroke-width="2.4"/>' +
-      '<text x="' + cx + '" y="' + (cy + 4) + '" text-anchor="middle" class="cell-nuc-name">' + esc(truncate(node.name || node.id, 18)) + '</text>' +
-    '</svg>';
+    box.querySelectorAll("[data-pick-cell]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        box.hidden = true;
+        var cid = btn.getAttribute("data-pick-cell");
+        if (cid) openCell(cid);
+      });
+    });
   }
 
   function buildCellBriefText(node, edges, strands) {
     var lines = [
-      "CORPUS WEB — CELL BRIEF",
-      "Cell: " + (node.name || node.id),
-      "ID: " + node.id,
-      "Corpus: " + corpusName(node.corpus) + " | Kind: " + (node.kind || "cell") + (node.grade ? " | Proof Tier: " + node.grade : ""),
-      "Membrane Ports: " + edges.length + " (" + edges.filter(function (e) { return e.scope === "cross"; }).length + " cross-corpus)",
-      "Strands Passing Through: " + strands.length
+      "CORPUS WEB — LIVING CELL BRIEF",
+      "Cell: " + (node.name || node.id) + " (" + corpusName(node.corpus) + ")",
+      "Trust: " + plainTier(node.tier || node.grade || "CANDIDATE"),
+      "Connections: " + edges.length + " | Strands: " + strands.length,
+      ""
     ];
-    if (node.summary || node.desc) lines.push("Summary: " + cleanPublicText(node.summary || node.desc));
-    if (node.source_url) lines.push("Source URL: " + node.source_url);
-    lines.push("Deep Link: https://corpusweb.org/map.html#cell=" + encodeURIComponent(node.id));
+    edges.slice(0, 15).forEach(function (e) {
+      lines.push("  -> [" + plainTier(e.tier) + " | " + plainBondType(e.bondType) + "] " + e.targetName + " (" + corpusName(e.targetCorpus) + ")");
+    });
+    lines.push("", "Link: " + window.location.href);
     return lines.join("\n");
   }
 
   function renderCellInspector(node, edges, focusedEdge) {
-    $("insp-kicker").textContent = focusedEdge ? "MEMBRANE BOND PROVENANCE" : "LIVING CELL WORKBENCH";
+    var scale = getCellScale(node);
+    var children = getCellChildrenList(node.id);
+    var wormholes = edges.filter(function (e) { return e.scope === "cross" || e.targetCorpus !== node.corpus; });
+    var strands = getStrandsForNode(node.id);
+    var col = corpusColor(node.corpus);
+    var descCount = (MODEL.descendantCount && MODEL.descendantCount[node.id]) || children.length;
+
+    $("insp-kicker").textContent = focusedEdge ? "CONNECTION DETAILS" : ("LEARN MORE · " + scale.label.toUpperCase());
     $("insp-close").hidden = true;
     $("insp-copy-link").hidden = false;
 
-    var col = corpusColor(node.corpus);
-    var strands = getStrandsForNode(node.id);
-    var crossCount = edges.filter(function (e) { return e.scope === "cross"; }).length;
-
     var html =
       '<div class="cell-insp-head" style="--cell-col:' + esc(col) + '">' +
-        '<span class="cell-insp-corpus">' + esc(corpusName(node.corpus)) + ' · ' + esc(node.kind || "cell") + (node.rail ? " · " + esc(node.rail) : "") + '</span>' +
+        '<span class="cell-insp-corpus">' + esc(corpusName(node.corpus)) + ' · ' + esc(scale.shortLabel) + (node.sovereign ? ' · Core Anchor' : '') + '</span>' +
         '<h2>' + esc(node.name || node.id) + '</h2>' +
         (node.subtitle ? '<p class="muted">' + esc(cleanPublicText(node.subtitle)) + '</p>' : "") +
       '</div>';
 
     if (focusedEdge) {
       html += '<div class="wb-focused-bond">' +
-        '<div class="wb-fb-head"><strong>Selected Bond \u2192 ' + esc(focusedEdge.targetName) + '</strong>' + badge(focusedEdge.tier) + '</div>' +
-        '<div class="prov-badges"><span class="meta-pill">' + esc(focusedEdge.bondType) + '</span><span class="meta-pill">' + esc(corpusName(focusedEdge.targetCorpus)) + '</span>' +
-          (focusedEdge.score != null ? '<span class="score-pill big">Score ' + esc(focusedEdge.score) + '/100</span>' : '') +
+        '<div class="wb-fb-head"><strong>Selected Link → ' + esc(focusedEdge.targetName) + '</strong>' + badge(focusedEdge.tier) + '</div>' +
+        '<div class="prov-badges"><span class="meta-pill">' + esc(plainBondType(focusedEdge.bondType)) + '</span><span class="meta-pill">' + esc(corpusName(focusedEdge.targetCorpus)) + '</span>' +
+          (focusedEdge.score != null ? '<span class="score-pill big">Strength ' + esc(focusedEdge.score) + '/100</span>' : '') +
         '</div>' +
-        (focusedEdge.why ? '<p class="wb-quote">' + esc(cleanPublicText(focusedEdge.why)) + '</p>' : '<p class="muted">No additional rationale text recorded on this bond.</p>') +
+        (focusedEdge.why ? '<p class="wb-quote">' + esc(cleanPublicText(focusedEdge.why)) + '</p>' : '<p class="muted">Direct connection recorded between these two cells.</p>') +
         '<div class="dossier-actions">' +
-          '<button type="button" class="btn-dive-big" data-cell-hop-btn="' + esc(focusedEdge.targetId) + '">Hop to ' + esc(truncate(focusedEdge.targetName, 22)) + ' \u2192</button>' +
+          '<button type="button" class="btn-dive-big" data-cell-hop-btn="' + esc(focusedEdge.targetId) + '">Jump to ' + esc(truncate(focusedEdge.targetName, 24)) + ' →</button>' +
         '</div>' +
       '</div>';
     }
 
-    html += '<div class="prov-badges">' +
-      (node.grade ? badge(node.grade) : "") +
-      '<span class="meta-pill">' + edges.length + ' membrane ports</span>' +
-      '<span class="meta-pill">' + crossCount + ' cross-corpus</span>' +
-      '<span class="meta-pill">' + strands.length + ' strands</span>' +
-    '</div>';
+    html += renderProofMeterHtml(node, edges);
 
-    html += '<div class="dossier-actions">' +
-      '<button type="button" class="btn-dive-big" id="wb-copy-cell-brief">Copy Cell Brief</button>' +
-      (node.source_url && isHttpUrl(node.source_url) ? '<a class="btn-outline" href="' + esc(node.source_url) + '" target="_blank" rel="noopener noreferrer">Open Source \u2197</a>' : '') +
-      '<button type="button" class="btn-outline" data-cell-open-atlas="' + esc(node.id) + '">\u2726 Open on Atlas</button>' +
+    html += '<div class="dossier-actions cw-learn-actions">' +
+      (node.source_url && isHttpUrl(node.source_url) ? '<a class="btn-dive-big" href="' + esc(node.source_url) + '" target="_blank" rel="noopener noreferrer">Read Original Source ↗</a>' : '') +
+      '<a class="btn-outline" href="' + esc(wikiUrl(node.name || node.id)) + '" target="_blank" rel="noopener noreferrer">Wikipedia Lookup ↗</a>' +
+      '<button type="button" class="btn-outline" data-cell-open-atlas="' + esc(node.id) + '">✦ Show in Orbit</button>' +
     '</div>';
 
     if (node.summary || node.desc || node.note) {
-      html += '<div class="prov-section"><h3>Cell Summary</h3><p>' + esc(cleanPublicText(node.summary || node.desc || node.note)) + '</p></div>';
+      html += '<div class="prov-section"><h3>About This Cell</h3><p>' + esc(cleanPublicText(node.summary || node.desc || node.note)) + '</p></div>';
+    }
+
+    if (children.length) {
+      html += '<div class="prov-section"><h3>Inside This Cell (' + children.length + (descCount > children.length ? ' · ' + descCount.toLocaleString() + ' total' : '') + ')</h3>' +
+        '<div class="cw-subcell-list">' +
+        children.slice(0, 16).map(function (ch) {
+          var subLabel = ch.childCount > 0 ? (ch.descendantCount.toLocaleString() + ' inside') : plainTier(ch.tier);
+          return '<button type="button" class="cw-subcell-btn" data-cell-dive="' + esc(ch.id) + '">' +
+            '<i style="background:' + esc(ch.color) + '"></i>' +
+            '<span class="cw-subcell-name">' + esc(truncate(ch.name, 54)) + '</span>' +
+            '<small>' + esc(subLabel) + ' →</small>' +
+          '</button>';
+        }).join("") +
+        '</div>' +
+        (children.length > 16 ? '<p class="muted" style="margin-top:6px">Showing top 16 of ' + children.length + ' nested cells. Use the cell search bar to jump to any item.</p>' : '') +
+      '</div>';
+    }
+
+    if (wormholes.length) {
+      html += '<div class="prov-section"><h3>Cross-Corpus Wormholes (' + wormholes.length + ')</h3>' +
+        '<div class="cw-wormhole-list">' +
+        wormholes.slice(0, 10).map(function (w) {
+          var wCol = corpusColor(w.targetCorpus);
+          return '<button type="button" class="cw-wormhole-btn" style="--worm-col:' + esc(wCol) + '" data-cell-hop-btn="' + esc(w.targetId) + '">' +
+            '<span class="cw-worm-kicker"><i style="background:' + esc(wCol) + '"></i>Jump to ' + esc(corpusName(w.targetCorpus)) + '</span>' +
+            '<strong>' + esc(truncate(w.targetName, 48)) + ' ↗</strong>' +
+            (w.why ? '<small>' + esc(cleanPublicText(truncate(w.why, 96))) + '</small>' : '') +
+          '</button>';
+        }).join("") +
+        '</div></div>';
     }
 
     if (strands.length) {
-      html += '<div class="prov-section"><h3>Strands Passing Through This Cell (' + strands.length + ')</h3>' +
-        '<div class="cell-strand-list">' + strands.map(function (hit) {
+      html += '<div class="prov-section"><h3>Connections Passing Through (' + strands.length + ')</h3>' +
+        '<div class="cell-strand-list">' + strands.slice(0, 6).map(function (hit) {
           return '<button type="button" class="cell-strand-jump" data-jump-strand="' + esc(hit.strand.id) + '" data-jump-rung="' + esc(hit.rung.id) + '">' +
-            '<strong>\ud83e\uddec ' + esc(hit.strand.name) + '</strong>' +
-            '<small>Rung: ' + esc(truncate(hit.rung.left.label + " \u21c4 " + hit.rung.right.label, 42)) + '</small>' +
+            '<strong>⇄ ' + esc(hit.strand.name) + '</strong>' +
+            '<small>' + esc(truncate(hit.rung.left.label + " ↔ " + hit.rung.right.label, 48)) + '</small>' +
           '</button>';
         }).join("") + '</div></div>';
     }
 
-    html += '<dl class="kv">' +
-      '<dt>Cell ID</dt><dd><code>' + esc(node.id) + '</code></dd>' +
-      '<dt>Corpus</dt><dd>' + esc(corpusName(node.corpus)) + '</dd>' +
-      (node.cite ? '<dt>Citation</dt><dd>' + esc(cleanPublicText(node.cite)) + '</dd>' : "") +
-    '</dl>';
+    html += '<details class="cw-audit-details">' +
+      '<summary>Audit &amp; provenance</summary>' +
+      '<dl class="kv">' +
+        '<dt>Record ID</dt><dd><code>' + esc(node.id) + '</code></dd>' +
+        '<dt>Corpus</dt><dd>' + esc(corpusName(node.corpus)) + '</dd>' +
+        '<dt>Kind</dt><dd>' + esc(node.kind || "cell") + '</dd>' +
+        (node.cite ? '<dt>Citation</dt><dd>' + esc(cleanPublicText(node.cite)) + '</dd>' : "") +
+      '</dl>' +
+      '<button type="button" class="btn-outline" id="wb-copy-cell-brief" style="margin-top:8px">Copy Cell Brief</button>' +
+    '</details>';
 
     var body = $("insp-body");
     body.innerHTML = html;
@@ -2114,30 +2241,30 @@
         copyToClipboard(buildCellBriefText(node, edges, strands), copyBtn);
       });
     }
-
-    body.querySelectorAll("[data-cell-hop-btn]").forEach(function (btn) {
-      btn.addEventListener("click", function () { openCell(btn.getAttribute("data-cell-hop-btn")); });
-    });
-
-    body.querySelectorAll("[data-jump-strand]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        setMode("helix", {
-          strandId: btn.getAttribute("data-jump-strand"),
-          rungId: btn.getAttribute("data-jump-rung")
-        });
+    body.querySelectorAll("[data-cell-dive]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var cid = b.getAttribute("data-cell-dive");
+        if (cid) openCell(cid);
       });
     });
-
-    body.querySelectorAll("[data-cell-open-atlas]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var nid = btn.getAttribute("data-cell-open-atlas");
-        setMode("atlas", { silent: true });
-        if (FR() && FR().teleport) FR().teleport(nid);
+    body.querySelectorAll("[data-cell-hop-btn]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var tid = b.getAttribute("data-cell-hop-btn");
+        if (tid) openCell(tid);
+      });
+    });
+    body.querySelectorAll("[data-jump-strand]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        setMode("helix", { strandId: b.getAttribute("data-jump-strand"), rungId: b.getAttribute("data-jump-rung") });
+      });
+    });
+    body.querySelectorAll("[data-cell-open-atlas]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        setMode("atlas");
       });
     });
   }
 
-  // ------------------------------------------------------------- 5. BRIDGE & HASH INTEGRATION
   function openBridgeInHelix(bridgeId) {
     if (!MODEL) return;
     var strandId = "all-bridges";

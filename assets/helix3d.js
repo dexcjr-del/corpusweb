@@ -15,6 +15,21 @@
     CANDIDATE: "#e0a458",
     NEGATIVE: "#e06c75"
   };
+  var TIER_PLAIN = {
+    DOCUMENTED: "Verified",
+    ATTESTED: "Cited",
+    ASSERTED: "Claimed",
+    CANDIDATE: "New Lead",
+    SOVEREIGN: "Core Anchor",
+    CORPUS_FACT: "Fact",
+    PROMOTED: "Approved",
+    NEGATIVE: "Counter-case"
+  };
+  function plainTier(t) {
+    var k = String(t || "CANDIDATE").toUpperCase().replace(/\s*—\s*UNGRADED/i, "").trim();
+    return TIER_PLAIN[k] || k;
+  }
+
 
   function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
 
@@ -1149,7 +1164,7 @@
 
       var legendHtml =
         '<span class="h3d-leg-item"><i style="background:' + nucColor + '"></i>' +
-          truncate(node.name || node.id, 24) + ' <small>2-Hop Tissue · ' + hop1Pts.length + ' 1-hop · ' + hop2Pts.length + ' 2-hop cells</small></span>';
+          truncate(node.name || node.id, 24) + ' <small>Extended Web · ' + hop1Pts.length + ' direct · ' + hop2Pts.length + ' extended</small></span>';
 
       var stage2 = createStage3D(container, {
         yaw: 0.48,
@@ -1158,7 +1173,7 @@
         minDist: 340,
         maxDist: 1600,
         legendHtml: legendHtml,
-        hintText: "2-Hop Tissue · Drag to orbit · Scroll to zoom · Click any 1-hop or 2-hop cell to center it",
+        hintText: "Extended Web · Drag to orbit · Scroll to zoom · Click any cell to center it",
         ariaLabel: "Interactive 3D 2-hop cellular tissue network",
         onSwitch2D: opts.onSwitch2D,
         onSelect: function (hit) {
@@ -1318,7 +1333,7 @@
             var rCell2 = Math.max(4.5, (isHot2 ? 10.5 : 7.0) * p2.scale);
 
             var tip2 =
-              '<div class="h3d-tip-kicker" style="color:' + tCol2b + '">2-HOP TISSUE CELL · ' + h2.tier + '</div>' +
+              '<div class="h3d-tip-kicker" style="color:' + tCol2b + '">EXTENDED WEB · ' + plainTier(h2.tier) + '</div>' +
               '<div class="h3d-tip-title">' + truncate(h2.name, 40) + '</div>' +
               '<div class="h3d-tip-sub">' + corpusName(h2.corpus) + ' · via ' + truncate(h2.viaName || "", 26) + ' · Click to hop</div>';
 
@@ -1340,7 +1355,7 @@
                 depth: p2.depth,
                 sx: p2.sx, sy: p2.sy, rad: rCell2 + 2,
                 onLeft: p2.sx < pRoot.sx,
-                text: truncate(h2.name, isHot2 ? 24 : 15),
+                text: truncate(h2.name, isHot2 ? 36 : 20),
                 color: cCol2,
                 hot: isHot2
               });
@@ -1360,59 +1375,106 @@
       };
     }
 
-    // ---- MODE B: 1-HOP LIVING CELL MEMBRANE ----
-    var R_MEM = 188;
-    var R_EXT = 228;
-    var R_NUC = 50;
+    // ---- MODE B: NESTED LIVING CELL MICRO-UNIVERSE (L1 Corpus -> L2 Topic -> L3 Nucleus) ----
+    var children = Array.isArray(opts.children) ? opts.children.slice(0, 28) : [];
+    var scaleLabel = opts.scaleLabel || (children.length ? "Micro-Universe Cell" : "Nucleus Cell");
+    var hasChildren = children.length > 0;
+    var R_MEM = hasChildren ? 204 : 188;
+    var R_EXT = hasChildren ? 256 : 236;
+    var R_NUC = hasChildren ? 42 : 50;
 
-    var ports = edges.map(function (ed, idx) {
-      var n = Math.max(1, edges.length);
+    // Nested child sub-cells orbiting INSIDE the translucent cell membrane
+    var maxDesc = 1;
+    for (var ci0 = 0; ci0 < children.length; ci0++) {
+      var dc0 = children[ci0].descendantCount || children[ci0].childCount || 0;
+      if (dc0 > maxDesc) maxDesc = dc0;
+    }
+    var childPts = children.map(function (ch, idx) {
+      var n = Math.max(1, children.length);
+      var y = n === 1 ? 0 : (1 - (2 * (idx + 0.5)) / n);
+      var rad = Math.sqrt(Math.max(0, 1 - y * y));
+      var theta = golden * idx + 0.6;
+      var ux = Math.cos(theta) * rad;
+      var uy = y;
+      var uz = Math.sin(theta) * rad;
+      var weight = Math.log(1 + (ch.descendantCount || ch.childCount || 0)) / Math.log(1 + maxDesc);
+      var orbitR = 104 + (idx % 3) * 18 + (1 - weight) * 18;
+      var baseRad = 8.5 + weight * 11.5;
+      return {
+        child: ch,
+        idx: idx,
+        orbitR: orbitR,
+        baseRad: baseRad,
+        x: ux * orbitR,
+        y: uy * orbitR,
+        z: uz * orbitR,
+        speed: 0.00009 + (idx % 4) * 0.000025
+      };
+    });
+
+    // External membrane ports & cross-corpus wormholes
+    var visibleEdges = edges.slice(0, hasChildren ? 22 : 34);
+    var ports = visibleEdges.map(function (ed, idx) {
+      var n = Math.max(1, visibleEdges.length);
       var y = n === 1 ? 0 : (1 - (2 * (idx + 0.5)) / n);
       var rad = Math.sqrt(Math.max(0, 1 - y * y));
       var theta = golden * idx;
       var ux = Math.cos(theta) * rad;
       var uy = y;
       var uz = Math.sin(theta) * rad;
+      var isWormhole = ed.scope === "cross" || (ed.targetCorpus && ed.targetCorpus !== node.corpus);
+      var extR = isWormhole ? (R_EXT + 14) : R_EXT;
       return {
         edge: ed,
         idx: idx,
+        isWormhole: isWormhole,
         ux: ux, uy: uy, uz: uz,
         mx: ux * R_MEM, my: uy * R_MEM, mz: uz * R_MEM,
-        ex: ux * R_EXT, ey: uy * R_EXT, ez: uz * R_EXT
+        ex: ux * extR, ey: uy * extR, ez: uz * extR
       };
     });
 
     var motes = [];
-    for (var m = 0; m < 24; m++) {
+    for (var m = 0; m < 26; m++) {
       var s = (m * 1103515245 + 12345) >>> 0;
       motes.push({
-        r: 70 + ((s & 255) / 255) * 96,
+        r: 68 + ((s & 255) / 255) * (R_MEM - 86),
         theta: (((s >> 8) & 1023) / 1023) * Math.PI * 2,
         phi: ((((s >> 18) & 511) / 511) - 0.5) * Math.PI * 0.85,
-        speed: 0.00025 + (m % 5) * 0.00009,
-        size: 1.5 + (m % 3) * 0.75
+        speed: 0.00022 + (m % 5) * 0.00008,
+        size: 1.4 + (m % 3) * 0.7
       });
     }
 
     var latRings = [-0.66, -0.34, 0, 0.34, 0.66];
     var lonCount = 8;
+    var wormCount = ports.filter(function (p) { return p.isWormhole; }).length;
+
+    var legendSub = hasChildren
+      ? (scaleLabel + " · " + children.length + " nested sub-cells" + (wormCount ? " · " + wormCount + " wormholes" : ""))
+      : (scaleLabel + " · " + corpusName(node.corpus) + " · " + visibleEdges.length + " links" + (wormCount ? " (" + wormCount + " wormholes)" : ""));
 
     var legendHtml1 =
       '<span class="h3d-leg-item"><i style="background:' + nucColor + '"></i>' +
-        truncate(node.name || node.id, 28) + ' <small>1-Hop Cell · ' + corpusName(node.corpus) + ' · ' + edges.length + ' ports</small></span>';
+        truncate(node.name || node.id, 34) + ' <small>' + legendSub + '</small></span>';
 
     var stage = createStage3D(container, {
       yaw: 0.45,
       pitch: 0.22,
-      distance: 650,
+      distance: hasChildren ? 700 : 650,
       minDist: 310,
-      maxDist: 1350,
+      maxDist: 1420,
       legendHtml: legendHtml1,
-      hintText: "1-Hop Cell · Drag to orbit · Scroll/Pinch to zoom · Click any membrane port to hop",
-      ariaLabel: "Interactive 3D living cell model with membrane ports and nucleus",
+      hintText: hasChildren
+        ? "Drag to orbit · Scroll to zoom · Click any inner sub-cell to dive deeper · Click outer rings to jump wormholes"
+        : "Drag to orbit · Scroll to zoom · Click any satellite or wormhole ring to jump to its cell",
+      ariaLabel: "Interactive 3D nested living cell micro-universe",
       onSwitch2D: opts.onSwitch2D,
       onSelect: function (hit) {
-        if (hit && hit.targetId && opts.onHopCell) {
+        if (!hit) return;
+        if (hit.childId && opts.onDiveChild) {
+          opts.onDiveChild(hit.childId);
+        } else if (hit.targetId && opts.onHopCell) {
           opts.onHopCell(hit.targetId);
         }
       },
@@ -1420,7 +1482,7 @@
         var ctx = f.ctx;
         var drawList = [];
         var labelCandidates = [];
-        var hovTargetId = f.hoverTarget ? f.hoverTarget.targetId : null;
+        var hovTargetId = f.hoverTarget ? (f.hoverTarget.childId || f.hoverTarget.targetId) : null;
 
         var pCenter = f.project(0, 0, 0);
         if (!pCenter) return;
@@ -1428,85 +1490,85 @@
 
         // 1. Translucent outer membrane Fresnel sphere
         drawList.push({
-          depth: R_MEM + 120,
+          depth: R_MEM + 140,
           draw: function () {
             ctx.save();
             var g = ctx.createRadialGradient(
               pCenter.sx - memScreenR * 0.22, pCenter.sy - memScreenR * 0.25, memScreenR * 0.08,
               pCenter.sx, pCenter.sy, memScreenR
             );
-            g.addColorStop(0, rgba(nucColor, 0.06));
+            g.addColorStop(0, rgba(nucColor, 0.07));
             g.addColorStop(0.68, rgba(nucColor, 0.03));
-            g.addColorStop(0.90, rgba(nucColor, 0.14));
-            g.addColorStop(1, rgba(nucColor, 0.36));
+            g.addColorStop(0.90, rgba(nucColor, 0.15));
+            g.addColorStop(1, rgba(nucColor, 0.38));
             ctx.fillStyle = g;
             ctx.beginPath();
             ctx.arc(pCenter.sx, pCenter.sy, memScreenR, 0, Math.PI * 2);
             ctx.fill();
 
-            ctx.strokeStyle = rgba(nucColor, 0.48);
+            ctx.strokeStyle = rgba(nucColor, 0.50);
             ctx.lineWidth = 1.6;
             ctx.beginPath();
             ctx.arc(pCenter.sx, pCenter.sy, memScreenR, 0, Math.PI * 2);
             ctx.stroke();
 
-            ctx.strokeStyle = "rgba(255,255,255,0.16)";
-            ctx.lineWidth = 2.2;
+            ctx.strokeStyle = rgba(nucColor, 0.14);
+            ctx.lineWidth = 5;
             ctx.beginPath();
-            ctx.arc(pCenter.sx, pCenter.sy, memScreenR * 0.96, -Math.PI * 0.82, -Math.PI * 0.34);
+            ctx.arc(pCenter.sx, pCenter.sy, memScreenR + 3, 0, Math.PI * 2);
             ctx.stroke();
             ctx.restore();
           }
         });
 
-        // 2. Geodesic wireframe rings
-        var segSteps = 28;
-        for (var lr = 0; lr < latRings.length; lr++) {
-          var sinPhi = latRings[lr];
-          var cosPhi = Math.sqrt(Math.max(0, 1 - sinPhi * sinPhi));
-          for (var sIdx = 0; sIdx < segSteps; sIdx++) {
-            var a0 = (sIdx / segSteps) * Math.PI * 2;
-            var a1 = ((sIdx + 1) / segSteps) * Math.PI * 2;
-            var q0 = f.project(R_MEM * cosPhi * Math.cos(a0), R_MEM * sinPhi, R_MEM * cosPhi * Math.sin(a0));
-            var q1 = f.project(R_MEM * cosPhi * Math.cos(a1), R_MEM * sinPhi, R_MEM * cosPhi * Math.sin(a1));
-            if (!q0 || !q1) continue;
-            var md = (q0.depth + q1.depth) * 0.5;
+        // 2. Wireframe membrane latitude & longitude arcs
+        for (var li = 0; li < latRings.length; li++) {
+          var yFrac = latRings[li];
+          var rLat = Math.sqrt(Math.max(0, 1 - yFrac * yFrac)) * R_MEM;
+          var yLat = yFrac * R_MEM;
+          var segs = 32;
+          for (var si = 0; si < segs; si++) {
+            var a1 = (si / segs) * Math.PI * 2;
+            var a2 = ((si + 1) / segs) * Math.PI * 2;
+            var p1 = f.project(Math.cos(a1) * rLat, yLat, Math.sin(a1) * rLat);
+            var p2 = f.project(Math.cos(a2) * rLat, yLat, Math.sin(a2) * rLat);
+            if (!p1 || !p2) continue;
             drawList.push({
-              depth: md + 4,
-              draw: (function (p0, p1, dep) {
+              depth: (p1.depth + p2.depth) * 0.5 + 4,
+              draw: (function (q1, q2) {
                 return function () {
-                  ctx.strokeStyle = rgba(nucColor, f.depthAlpha(dep, R_MEM) * 0.16);
-                  ctx.lineWidth = 0.85;
+                  ctx.strokeStyle = rgba(nucColor, f.depthAlpha(q1.depth, R_MEM) * 0.14);
+                  ctx.lineWidth = 0.8;
                   ctx.beginPath();
-                  ctx.moveTo(p0.sx, p0.sy);
-                  ctx.lineTo(p1.sx, p1.sy);
+                  ctx.moveTo(q1.sx, q1.sy);
+                  ctx.lineTo(q2.sx, q2.sy);
                   ctx.stroke();
                 };
-              })(q0, q1, md)
+              })(p1, p2)
             });
           }
         }
         for (var lo = 0; lo < lonCount; lo++) {
-          var lonA = (lo / lonCount) * Math.PI;
-          for (var lStep = 0; lStep < 22; lStep++) {
-            var p0a = (lStep / 22) * Math.PI * 2;
-            var p1a = ((lStep + 1) / 22) * Math.PI * 2;
-            var v0 = f.project(R_MEM * Math.sin(p0a) * Math.cos(lonA), R_MEM * Math.cos(p0a), R_MEM * Math.sin(p0a) * Math.sin(lonA));
-            var v1 = f.project(R_MEM * Math.sin(p1a) * Math.cos(lonA), R_MEM * Math.cos(p1a), R_MEM * Math.sin(p1a) * Math.sin(lonA));
-            if (!v0 || !v1) continue;
-            var mld = (v0.depth + v1.depth) * 0.5;
+          var phiL = (lo / lonCount) * Math.PI * 2;
+          var steps = 20;
+          for (var st = 0; st < steps; st++) {
+            var b1 = -Math.PI * 0.5 + (st / steps) * Math.PI;
+            var b2 = -Math.PI * 0.5 + ((st + 1) / steps) * Math.PI;
+            var q1 = f.project(Math.cos(b1) * Math.cos(phiL) * R_MEM, Math.sin(b1) * R_MEM, Math.cos(b1) * Math.sin(phiL) * R_MEM);
+            var q2 = f.project(Math.cos(b2) * Math.cos(phiL) * R_MEM, Math.sin(b2) * R_MEM, Math.cos(b2) * Math.sin(phiL) * R_MEM);
+            if (!q1 || !q2) continue;
             drawList.push({
-              depth: mld + 4,
-              draw: (function (p0, p1, dep) {
+              depth: (q1.depth + q2.depth) * 0.5 + 4,
+              draw: (function (u1, u2) {
                 return function () {
-                  ctx.strokeStyle = rgba(nucColor, f.depthAlpha(dep, R_MEM) * 0.12);
-                  ctx.lineWidth = 0.75;
+                  ctx.strokeStyle = rgba(nucColor, f.depthAlpha(u1.depth, R_MEM) * 0.11);
+                  ctx.lineWidth = 0.7;
                   ctx.beginPath();
-                  ctx.moveTo(p0.sx, p0.sy);
-                  ctx.lineTo(p1.sx, p1.sy);
+                  ctx.moveTo(u1.sx, u1.sy);
+                  ctx.lineTo(u2.sx, u2.sy);
                   ctx.stroke();
                 };
-              })(v0, v1, mld)
+              })(q1, q2)
             });
           }
         }
@@ -1525,7 +1587,7 @@
             depth: pm.depth,
             draw: (function (pt, sz) {
               return function () {
-                ctx.fillStyle = rgba(nucColor, f.depthAlpha(pt.depth, R_MEM) * 0.36);
+                ctx.fillStyle = rgba(nucColor, f.depthAlpha(pt.depth, R_MEM) * 0.34);
                 ctx.beginPath();
                 ctx.arc(pt.sx, pt.sy, Math.max(1, sz * pt.scale), 0, Math.PI * 2);
                 ctx.fill();
@@ -1535,14 +1597,14 @@
         }
 
         // 4. Central 3D Nucleus
-        var nucScreenR = Math.max(18, R_NUC * pCenter.scale);
+        var nucScreenR = Math.max(16, R_NUC * pCenter.scale);
         drawList.push({
           depth: pCenter.depth,
           draw: function () {
             var pulse = 1 + 0.04 * Math.sin(f.time * 0.0026);
             ctx.save();
             var h = ctx.createRadialGradient(pCenter.sx, pCenter.sy, nucScreenR * 0.35, pCenter.sx, pCenter.sy, nucScreenR * 2.1 * pulse);
-            h.addColorStop(0, rgba(nucColor, 0.36));
+            h.addColorStop(0, rgba(nucColor, 0.38));
             h.addColorStop(1, rgba(nucColor, 0));
             ctx.fillStyle = h;
             ctx.beginPath();
@@ -1553,7 +1615,93 @@
           }
         });
 
-        // 5. Membrane ports & external receptors
+        // 4b. Nested Child Sub-Cells orbiting INSIDE the membrane (Micro-Universes!)
+        for (var ci = 0; ci < childPts.length; ci++) {
+          var cp = childPts[ci];
+          var ch = cp.child;
+          var ang = f.time * cp.speed;
+          var cosA = Math.cos(ang), sinA = Math.sin(ang);
+          var cx3 = cp.x * cosA - cp.z * sinA;
+          var cz3 = cp.x * sinA + cp.z * cosA;
+          var pCh = f.project(cx3, cp.y, cz3);
+          if (!pCh) continue;
+
+          var isHotCh = hovTargetId === ch.id || highlightedTargetId === ch.id;
+          var chCol = ch.color || corpusColor(ch.corpus || node.corpus);
+          var chRad = Math.max(5.5, (isHotCh ? cp.baseRad * 1.25 : cp.baseRad) * pCh.scale);
+          var hasSub = (ch.childCount || 0) > 0;
+          var subCount = ch.descendantCount || ch.childCount || 0;
+
+          var chTip =
+            '<div class="h3d-tip-kicker" style="color:' + chCol + '">' +
+              (hasSub ? 'NESTED SUB-CELL · ' + subCount + ' INSIDE' : 'CELL ITEM · ' + plainTier(ch.tier || "CANDIDATE")) +
+            '</div>' +
+            '<div class="h3d-tip-title">' + truncate(ch.name, 64) + '</div>' +
+            '<div class="h3d-tip-sub">' + (hasSub ? 'Click to dive inside this micro-universe →' : 'Click to inspect at nuclear level →') + '</div>';
+
+          f.pushHit({ kind: "sphere", sx: pCh.sx, sy: pCh.sy, r: Math.max(12, chRad + (hasSub ? 6 : 3)), depth: pCh.depth, childId: ch.id, tooltipHtml: chTip });
+
+          // Soft filament from nucleus to child sub-cell
+          drawList.push({
+            depth: (pCenter.depth + pCh.depth) * 0.5 + 2,
+            draw: (function (c0, c1, col, hot) {
+              return function () {
+                var a = hot ? 0.78 : f.depthAlpha(c1.depth, R_MEM) * 0.28;
+                ctx.save();
+                ctx.strokeStyle = rgba(col, a);
+                ctx.lineWidth = hot ? 2.0 : 0.9;
+                ctx.beginPath();
+                ctx.moveTo(c0.sx, c0.sy);
+                ctx.lineTo(c1.sx, c1.sy);
+                ctx.stroke();
+                ctx.restore();
+              };
+            })(pCenter, pCh, chCol, isHotCh)
+          });
+
+          // Mini-membrane halo for budding sub-cells that contain their own children
+          drawList.push({
+            depth: pCh.depth - 0.5,
+            draw: (function (pt0, rad0, col, hot, nested) {
+              return function () {
+                var al = hot ? 1 : f.depthAlpha(pt0.depth, R_MEM) * 0.94;
+                if (nested) {
+                  var haloR = rad0 * 1.62;
+                  ctx.save();
+                  var mg = ctx.createRadialGradient(pt0.sx, pt0.sy, rad0 * 0.4, pt0.sx, pt0.sy, haloR);
+                  mg.addColorStop(0, rgba(col, 0.14 * al));
+                  mg.addColorStop(0.75, rgba(col, 0.06 * al));
+                  mg.addColorStop(1, rgba(col, 0.40 * al));
+                  ctx.fillStyle = mg;
+                  ctx.beginPath();
+                  ctx.arc(pt0.sx, pt0.sy, haloR, 0, Math.PI * 2);
+                  ctx.fill();
+                  ctx.strokeStyle = rgba(col, (hot ? 0.95 : 0.55) * al);
+                  ctx.lineWidth = hot ? 1.6 : 1.0;
+                  ctx.beginPath();
+                  ctx.arc(pt0.sx, pt0.sy, haloR, 0, Math.PI * 2);
+                  ctx.stroke();
+                  ctx.restore();
+                }
+                drawLitSphere(ctx, pt0.sx, pt0.sy, rad0, col, al, hot);
+              };
+            })(pCh, chRad, chCol, isHotCh, hasSub)
+          });
+
+          if (isHotCh || pCh.depth < R_MEM * 0.35 || hasSub) {
+            labelCandidates.push({
+              priority: isHotCh ? 4 : (hasSub ? 2 : 1),
+              depth: pCh.depth,
+              sx: pCh.sx, sy: pCh.sy, rad: hasSub ? chRad * 1.55 : chRad,
+              onLeft: pCh.sx < pCenter.sx,
+              text: truncate(ch.name, isHotCh ? 42 : 24) + (hasSub && !isHotCh ? " (" + subCount + ")" : ""),
+              color: chCol,
+              hot: isHotCh
+            });
+          }
+        }
+
+        // 5. Membrane ports & Cross-Corpus Wormholes
         for (var pi = 0; pi < ports.length; pi++) {
           var pt = ports[pi];
           var ed = pt.edge;
@@ -1564,50 +1712,56 @@
           var isHot = hovTargetId === ed.targetId || highlightedTargetId === ed.targetId;
           var cCol = corpusColor(ed.targetCorpus);
           var tCol = TIER_COLORS[ed.tier] || "#8fa2c9";
-          var extRad = Math.max(5.0, (isHot ? 11.2 : 8.0) * pExt.scale);
+          var extRad = Math.max(5.0, (isHot ? 11.5 : (pt.isWormhole ? 9.0 : 7.8)) * pExt.scale);
 
           var tipHtml =
-            '<div class="h3d-tip-kicker" style="color:' + tCol + '">' + ed.tier + ' · ' + (ed.bondType || "BOND") + (ed.score != null ? " · " + ed.score + "/100" : "") + '</div>' +
-            '<div class="h3d-tip-title">' + truncate(ed.targetName, 38) + '</div>' +
-            '<div class="h3d-tip-sub">' + corpusName(ed.targetCorpus) + ' · Click to hop to cell</div>';
+            '<div class="h3d-tip-kicker" style="color:' + (pt.isWormhole ? cCol : tCol) + '">' +
+              (pt.isWormhole ? 'WORMHOLE → ' + corpusName(ed.targetCorpus).toUpperCase() : 'DIRECT LINK') +
+              ' · ' + plainTier(ed.tier) + (ed.score != null ? " · " + ed.score + "/100" : "") +
+            '</div>' +
+            '<div class="h3d-tip-title">' + truncate(ed.targetName, 58) + '</div>' +
+            '<div class="h3d-tip-sub">' + corpusName(ed.targetCorpus) + ' · Click to jump into this cell →</div>';
 
-          f.pushHit({ kind: "sphere", sx: pExt.sx, sy: pExt.sy, r: Math.max(11, extRad + 3), depth: pExt.depth, targetId: ed.targetId, tooltipHtml: tipHtml });
+          f.pushHit({ kind: "sphere", sx: pExt.sx, sy: pExt.sy, r: Math.max(12, extRad + (pt.isWormhole ? 6 : 3)), depth: pExt.depth, targetId: ed.targetId, tooltipHtml: tipHtml });
           f.pushHit({ kind: "segment", x1: pMem.sx, y1: pMem.sy, x2: pExt.sx, y2: pExt.sy, tol: 10, depth: (pMem.depth + pExt.depth) * 0.5, targetId: ed.targetId, tooltipHtml: tipHtml });
 
-          // Internal cytoskeletal filament
-          drawList.push({
-            depth: (pCenter.depth + pMem.depth) * 0.5 + 1,
-            draw: (function (c0, m0, col, hot) {
-              return function () {
-                var a = hot ? 0.90 : f.depthAlpha(m0.depth, R_MEM) * 0.42;
-                ctx.save();
-                ctx.strokeStyle = rgba(col, a);
-                ctx.lineWidth = hot ? 2.4 : 1.1;
-                ctx.beginPath();
-                ctx.moveTo(c0.sx, c0.sy);
-                ctx.lineTo(m0.sx, m0.sy);
-                ctx.stroke();
-                ctx.restore();
-              };
-            })(pCenter, pMem, tCol, isHot)
-          });
+          // Internal cytoskeletal filament (skip clutter when inner sub-cells are shown unless hovered)
+          if (!hasChildren || isHot) {
+            drawList.push({
+              depth: (pCenter.depth + pMem.depth) * 0.5 + 1,
+              draw: (function (c0, m0, col, hot) {
+                return function () {
+                  var a = hot ? 0.90 : f.depthAlpha(m0.depth, R_MEM) * 0.40;
+                  ctx.save();
+                  ctx.strokeStyle = rgba(col, a);
+                  ctx.lineWidth = hot ? 2.4 : 1.1;
+                  ctx.beginPath();
+                  ctx.moveTo(c0.sx, c0.sy);
+                  ctx.lineTo(m0.sx, m0.sy);
+                  ctx.stroke();
+                  ctx.restore();
+                };
+              })(pCenter, pMem, pt.isWormhole ? cCol : tCol, isHot)
+            });
+          }
 
-          // Port stalk
+          // Port stalk / Wormhole beam
           drawList.push({
             depth: (pMem.depth + pExt.depth) * 0.5,
-            draw: (function (m0, e0, col, hot, sc) {
+            draw: (function (m0, e0, col, hot, sc, worm) {
               return function () {
-                var a = hot ? 1 : f.depthAlpha(e0.depth, R_EXT) * 0.90;
+                var a = hot ? 1 : f.depthAlpha(e0.depth, R_EXT) * (worm ? 0.92 : 0.85);
                 ctx.save();
                 ctx.strokeStyle = rgba(col, a);
-                ctx.lineWidth = Math.max(1.5, (hot ? 3.5 : 2.1) * sc);
+                ctx.lineWidth = Math.max(1.5, (hot ? 3.6 : (worm ? 2.4 : 1.9)) * sc);
+                if (worm && !hot) ctx.setLineDash([5, 4]);
                 ctx.beginPath();
                 ctx.moveTo(m0.sx, m0.sy);
                 ctx.lineTo(e0.sx, e0.sy);
                 ctx.stroke();
                 ctx.restore();
               };
-            })(pMem, pExt, tCol, isHot, pExt.scale)
+            })(pMem, pExt, pt.isWormhole ? cCol : tCol, isHot, pExt.scale, pt.isWormhole)
           });
 
           // Membrane pore ring
@@ -1627,26 +1781,42 @@
                 ctx.stroke();
                 ctx.restore();
               };
-            })(pMem, tCol, isHot)
+            })(pMem, pt.isWormhole ? cCol : tCol, isHot)
           });
 
-          // External receptor sphere
+          // External receptor sphere + color-coded Wormhole Portal Ring for cross-corpus links
           drawList.push({
             depth: pExt.depth - 1,
-            draw: (function (e0, rad, col, hot) {
+            draw: (function (e0, rad, col, tierCol, hot, worm) {
               return function () {
-                drawLitSphere(ctx, e0.sx, e0.sy, rad, col, hot ? 1 : f.depthAlpha(e0.depth, R_EXT), hot);
+                var al = hot ? 1 : f.depthAlpha(e0.depth, R_EXT);
+                if (worm) {
+                  var pulse = 1 + 0.08 * Math.sin(f.time * 0.004 + e0.sx * 0.02);
+                  ctx.save();
+                  ctx.strokeStyle = rgba(col, (hot ? 0.98 : 0.72) * al);
+                  ctx.lineWidth = hot ? 2.2 : 1.4;
+                  ctx.beginPath();
+                  ctx.arc(e0.sx, e0.sy, rad * 1.65 * pulse, 0, Math.PI * 2);
+                  ctx.stroke();
+                  ctx.strokeStyle = rgba(tierCol, (hot ? 0.75 : 0.36) * al);
+                  ctx.lineWidth = 1;
+                  ctx.beginPath();
+                  ctx.arc(e0.sx, e0.sy, rad * 2.15 * pulse, 0, Math.PI * 2);
+                  ctx.stroke();
+                  ctx.restore();
+                }
+                drawLitSphere(ctx, e0.sx, e0.sy, rad, col, al, hot);
               };
-            })(pExt, extRad, cCol, isHot)
+            })(pExt, extRad, cCol, tCol, isHot, pt.isWormhole)
           });
 
-          if (isHot || pExt.depth < R_EXT * 0.35) {
+          if (isHot || pExt.depth < R_EXT * 0.32) {
             labelCandidates.push({
-              priority: isHot ? 3 : 0,
+              priority: isHot ? 4 : (pt.isWormhole ? 2 : 0),
               depth: pExt.depth,
-              sx: pExt.sx, sy: pExt.sy, rad: extRad,
+              sx: pExt.sx, sy: pExt.sy, rad: pt.isWormhole ? extRad * 1.7 : extRad,
               onLeft: pExt.sx < pCenter.sx,
-              text: truncate(ed.targetName, isHot ? 26 : 18),
+              text: truncate(ed.targetName, isHot ? 42 : 24),
               color: cCol,
               hot: isHot
             });
@@ -1671,7 +1841,7 @@
       return a.depth - b.depth;
     });
     var usedBoxes = [];
-    var maxLabels = Math.min(12, Math.max(6, Math.floor(f.H / 48)));
+    var maxLabels = Math.min(14, Math.max(7, Math.floor(f.H / 44)));
     var drawn = 0;
     for (var lc = 0; lc < labelCandidates.length && drawn < maxLabels; lc++) {
       var lb = labelCandidates[lc];
@@ -2676,9 +2846,9 @@
         var cl = clusterMap[hoveredClusterId];
         if (cl) {
           tip.innerHTML =
-            '<div class="h3d-tip-kicker" style="color:' + cl.color + '">' + (cl.sovereign ? 'SOVEREIGN CORPUS' : 'CORPUS CLUSTER') + '</div>' +
+            '<div class="h3d-tip-kicker" style="color:' + cl.color + '">' + (cl.sovereign ? 'CORE ANCHOR CORPUS' : 'CORPUS') + '</div>' +
             '<div class="h3d-tip-title">' + truncate(cl.name, 48) + '</div>' +
-            '<div class="h3d-tip-sub">' + cl.count.toLocaleString() + ' live items' + (cl.dnaCount ? ' · ' + cl.dnaCount + ' DNA cells' : '') + ' · Click for Dossier</div>';
+            '<div class="h3d-tip-sub">' + cl.count.toLocaleString() + ' live items' + (cl.dnaCount ? ' · ' + cl.dnaCount + ' DNA cells' : '') + ' · Click for Summary · Double-click to Dive Inside Cell</div>';
           tip.hidden = false;
           var tx = clamp(mx + 14, 10, W - 270);
           var ty = clamp(my - 14, 10, H - 90);
@@ -2692,7 +2862,7 @@
         tip.innerHTML =
           '<div class="h3d-tip-kicker" style="color:' + hp.color + '">' +
             (hp.isDna ? ('DNA CELL · ' + hp.corpus.toUpperCase()) : (hp.corpus.toUpperCase() + ' · ' + hp.kind.toUpperCase())) +
-            (hp.tier ? ' · ' + hp.tier : '') +
+            (hp.tier ? ' · ' + plainTier(hp.tier) : '') +
           '</div>' +
           '<div class="h3d-tip-title">' + truncate(hp.title, 72) + '</div>' +
           '<div class="h3d-tip-sub">' +
@@ -2719,6 +2889,21 @@
         topHint.classList.add("faded");
       }
     }
+
+    canvas.addEventListener("dblclick", function (ev) {
+      var rect = canvas.getBoundingClientRect();
+      var mx = ev.clientX - rect.left;
+      var my = ev.clientY - rect.top;
+      var chip = hitTestChip(mx, my);
+      if (chip && opts.onDblClickCluster) {
+        opts.onDblClickCluster(chip.id);
+        return;
+      }
+      var part = hitTestParticle(mx, my);
+      if (part && opts.onDblClickNode) {
+        opts.onDblClickNode(part);
+      }
+    });
 
     canvas.addEventListener("pointerdown", function (ev) {
       if (ev.button !== 0) return;

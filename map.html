@@ -42,32 +42,32 @@
   </div>
   <div class="map-intro">
     <div class="map-intro-row">
-      <h1>Where separate corpora <em>collide</em></h1>
+      <h1>Galaxy to nucleus: where ideas <em>collide</em></h1>
       <details class="how-to-read">
         <summary>How to read</summary>
-        <p>Each glowing landmass is one corpus. A line between two landmasses is a <strong>bridge</strong>: the same person, place, motif, or question appears in both. Tap a landmass or bridge to inspect its dossier, provenance, and proof tier. Press <strong>/</strong> to search all 2,366 nodes, bridges, themes, and leads, or open <strong>Matrix</strong> and <strong>Path Tracer</strong> to explore cross-corpus routes. <strong>Silas</strong> is sovereign and keeps its own manuscript proof standard.</p>
+        <p>Start in <strong>Orbit</strong> to see all 18 topical corpora and their cross-corpus links. Click any corpus or item to learn more, then <strong>Dive Inside Cell</strong> to zoom from Corpus → Topic → Subject down to the nuclear level. Switch to <strong>Connections</strong> for side-by-side anchor-to-echo links. Press <strong>/</strong> to search everything.</p>
       </details>
     </div>
-    <p class="map-tagline">Sovereign corpus landmasses joined by proof-tiered bridges — click anything to drill down, trace paths, or copy a deep link.</p>
+    <p class="map-tagline">Explore 18 topical corpora in 3D Orbit, dive inside nested Living Cells, or browse side-by-side Connections.</p>
   </div>
 </header>
 
 <section class="counters" id="counters" aria-label="Honest live counters" aria-live="polite">
-  <div class="counter"><span class="counter-value" id="c-candidates">—</span><span class="counter-label">Candidates <small>UNGRADED</small></span></div>
-  <div class="counter"><span class="counter-value" id="c-scout">—</span><span class="counter-label">Scout facts graded</span></div>
+  <div class="counter"><span class="counter-value" id="c-candidates">—</span><span class="counter-label">New Leads <small>UNGRADED</small></span></div>
+  <div class="counter"><span class="counter-value" id="c-scout">—</span><span class="counter-label">Graded Facts</span></div>
   <div class="counter"><span class="counter-value" id="c-bridges">—</span><span class="counter-label">Cross-corpus bridges <small id="c-bridges-sub"></small></span></div>
   <div class="counter counter-silas"><span class="counter-value" id="c-silas-edges">—</span><span class="counter-label">Silas verified edges <small id="c-silas-sub"></small></span></div>
   <div class="counter"><span class="counter-value" id="c-themes">—</span><span class="counter-label">Silas themes <small id="c-themes-sub"></small></span></div>
-  <div class="counter"><span class="counter-value" id="c-corpora">—</span><span class="counter-label">Landmasses</span></div>
+  <div class="counter"><span class="counter-value" id="c-corpora">—</span><span class="counter-label">Corpora</span></div>
   <div class="counter-stamp" id="c-stamp">Loading snapshot…</div>
 </section>
 
 <div class="map-toolbar" id="map-toolbar" role="region" aria-label="Map navigation, search, and filters">
   <div class="toolbar-row toolbar-primary">
     <div class="mode-switcher" id="cw-mode-switcher" role="tablist" aria-label="View mode">
-      <button type="button" class="mode-btn active" role="tab" id="mode-atlas" data-mode="atlas" aria-selected="true" title="Macro Collision Map (1)">✦ Atlas</button>
-      <button type="button" class="mode-btn" role="tab" id="mode-helix" data-mode="helix" aria-selected="false" title="Double-Helix DNA Strand View (2)">🧬 Helix</button>
-      <button type="button" class="mode-btn" role="tab" id="mode-cell" data-mode="cell" aria-selected="false" title="Microscopic Living Cell View (3)">◎ Cell</button>
+      <button type="button" class="mode-btn active" role="tab" id="mode-atlas" data-mode="atlas" aria-selected="true" title="3D Galaxy Orbit (1)">✦ Orbit</button>
+      <button type="button" class="mode-btn" role="tab" id="mode-cell" data-mode="cell" aria-selected="false" title="Nested Living Cell Micro-Universes (2)">◎ Cell</button>
+      <button type="button" class="mode-btn" role="tab" id="mode-helix" data-mode="helix" aria-selected="false" title="Side-by-Side Connections Explorer (3)">⇄ Connections</button>
     </div>
     <section class="drill-nav" id="drill-nav" aria-label="Drilldown navigation">
       <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
@@ -99,7 +99,7 @@
   <section class="search-bar" id="cw-search-bar" aria-label="Global search and filters">
     <div class="search-input-wrap">
       <span class="search-icon" aria-hidden="true">&#8981;</span>
-      <input type="search" id="cw-search-input" class="cw-search-input" placeholder="Search 2,366 nodes, bridges, themes, scout facts, leads… (press /)" autocomplete="off" aria-label="Search nodes, bridges, themes, scout facts, and candidates" aria-controls="cw-search-results" aria-expanded="false">
+      <input type="search" id="cw-search-input" class="cw-search-input" placeholder="Search corpora, topics, facts, bridges, and leads… (press /)" autocomplete="off" aria-label="Search nodes, bridges, themes, scout facts, and candidates" aria-controls="cw-search-results" aria-expanded="false">
       <button type="button" id="cw-search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
       <kbd class="search-kbd" aria-hidden="true">/</kbd>
     </div>
@@ -110,27 +110,27 @@
       <select id="cw-filter-kind" class="cw-select" aria-label="Filter search by kind">
         <option value="ALL">All kinds</option>
       </select>
-      <select id="cw-filter-tier" class="cw-select" aria-label="Filter search by proof tier">
-        <option value="ALL">All tiers</option>
-        <option value="DOCUMENTED">Documented</option>
-        <option value="ATTESTED">Attested</option>
-        <option value="ASSERTED">Asserted</option>
-        <option value="CANDIDATE">Candidate (ungraded)</option>
+      <select id="cw-filter-tier" class="cw-select" aria-label="Filter search by evidence strength">
+        <option value="ALL">All trust levels</option>
+        <option value="DOCUMENTED">Verified</option>
+        <option value="ATTESTED">Cited</option>
+        <option value="ASSERTED">Claimed</option>
+        <option value="CANDIDATE">New Lead</option>
       </select>
     </div>
     <div class="search-results" id="cw-search-results" role="listbox" aria-label="Search results" hidden></div>
   </section>
 
-  <section class="tier-bar" aria-label="Filter by proof tier">
-    <span class="tier-bar-label">Tier:</span>
-    <div class="tier-buttons" role="group" aria-label="Proof tier filter">
-      <button type="button" class="tier-btn active" data-tier="ALL" aria-pressed="true">ALL <span class="tier-count" data-count-for="ALL"></span></button>
-      <button type="button" class="tier-btn t-documented" data-tier="DOCUMENTED" aria-pressed="false"><i class="swatch"></i>DOCUMENTED <span class="tier-count" data-count-for="DOCUMENTED"></span></button>
-      <button type="button" class="tier-btn t-attested" data-tier="ATTESTED" aria-pressed="false"><i class="swatch"></i>ATTESTED <span class="tier-count" data-count-for="ATTESTED"></span></button>
-      <button type="button" class="tier-btn t-asserted" data-tier="ASSERTED" aria-pressed="false"><i class="swatch"></i>ASSERTED <span class="tier-count" data-count-for="ASSERTED"></span></button>
-      <button type="button" class="tier-btn t-candidate" data-tier="CANDIDATE" aria-pressed="false"><i class="swatch"></i>CANDIDATE <span class="tier-count" data-count-for="CANDIDATE"></span></button>
+  <section class="tier-bar" aria-label="Filter by evidence strength">
+    <span class="tier-bar-label">Trust:</span>
+    <div class="tier-buttons" role="group" aria-label="Evidence strength filter">
+      <button type="button" class="tier-btn active" data-tier="ALL" aria-pressed="true">All <span class="tier-count" data-count-for="ALL"></span></button>
+      <button type="button" class="tier-btn t-documented" data-tier="DOCUMENTED" aria-pressed="false"><i class="swatch"></i>Verified <span class="tier-count" data-count-for="DOCUMENTED"></span></button>
+      <button type="button" class="tier-btn t-attested" data-tier="ATTESTED" aria-pressed="false"><i class="swatch"></i>Cited <span class="tier-count" data-count-for="ATTESTED"></span></button>
+      <button type="button" class="tier-btn t-asserted" data-tier="ASSERTED" aria-pressed="false"><i class="swatch"></i>Claimed <span class="tier-count" data-count-for="ASSERTED"></span></button>
+      <button type="button" class="tier-btn t-candidate" data-tier="CANDIDATE" aria-pressed="false"><i class="swatch"></i>New Lead <span class="tier-count" data-count-for="CANDIDATE"></span></button>
     </div>
-    <p class="tier-help" id="tier-help">Gold Documented · Blue Attested · Violet Asserted · Dashed Candidate (ungraded)</p>
+    <p class="tier-help" id="tier-help">Gold Verified · Blue Cited · Violet Claimed · Dashed New Lead</p>
   </section>
 </div>
 
@@ -147,7 +147,7 @@
     </svg>
     <div class="map-empty" id="map-empty" hidden></div>
     <ul class="landmass-list" id="landmass-list" aria-label="Landmasses (keyboard accessible list)"></ul>
-    <div id="helix-stage" class="helix-stage" hidden aria-label="Double-Helix DNA Strand View"></div>
+    <div id="helix-stage" class="helix-stage" hidden aria-label="Side-by-Side Connections Explorer"></div>
     <div id="cell-stage" class="cell-stage" hidden aria-label="Microscopic Living Cell View"></div>
   </section>
 
@@ -168,8 +168,8 @@
   <div class="ticker-head">
     <div class="ticker-tabs" role="tablist" aria-label="Explore bridges, scout facts, and candidates">
       <button type="button" class="ticker-tab active" role="tab" id="tab-bridges" aria-selected="true" aria-controls="panel-bridges">Bridges <span class="tab-count" id="tab-count-bridges"></span></button>
-      <button type="button" class="ticker-tab" role="tab" id="tab-scout" aria-selected="false" aria-controls="panel-scout">Scout Facts <span class="tab-count" id="tab-count-scout"></span></button>
-      <button type="button" class="ticker-tab" role="tab" id="tab-candidates" aria-selected="false" aria-controls="panel-candidates">Recent Candidates <span class="tab-count" id="tab-count-candidates"></span></button>
+      <button type="button" class="ticker-tab" role="tab" id="tab-scout" aria-selected="false" aria-controls="panel-scout">Graded Facts <span class="tab-count" id="tab-count-scout"></span></button>
+      <button type="button" class="ticker-tab" role="tab" id="tab-candidates" aria-selected="false" aria-controls="panel-candidates">New Leads <span class="tab-count" id="tab-count-candidates"></span></button>
     </div>
     <span class="ticker-note" id="ticker-note"></span>
   </div>
