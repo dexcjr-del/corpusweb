@@ -806,7 +806,7 @@
     // add Dive in buttons to the L0 inspector when a landmass is selected
     var sel = window.__CORPUSWEB_MAP__ && window.__CORPUSWEB_MAP__.selected();
     var body = $("insp-body");
-    if (sel && sel.type === "land" && N[sel.id] && body && !body.querySelector("[data-dive]")) {
+    if (sel && sel.type === "land" && N[sel.id] && body && !body.querySelector("[data-dive]") && !body.querySelector(".btn-dive-big")) {
       if (body && !body.querySelector("[data-dive]")) {
         var div = document.createElement("div");
         div.className = "dive-cta";
@@ -899,6 +899,9 @@
     if (n.corpus === "silas") html += '<p class="callout">Silas keeps its own manuscript proof standard; a wormhole touching Silas never promotes anything inside Silas.</p>';
     $("insp-body").innerHTML = html;
     bindInspector($("insp-body"));
+    if (window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.enhanceNodeInspector) {
+      window.__CORPUSWEB_DEPTH__.enhanceNodeInspector(id, $("insp-body"));
+    }
   }
 
   function inspectLinks(list, destName) {

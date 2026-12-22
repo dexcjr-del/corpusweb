@@ -2281,6 +2281,9 @@
         setMode("atlas");
       });
     });
+    if (window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.enhanceCellInspector) {
+      window.__CORPUSWEB_DEPTH__.enhanceCellInspector(node.id, body);
+    }
   }
 
   function openBridgeInHelix(bridgeId) {

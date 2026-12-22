@@ -1,6 +1,6 @@
 /* Corpus Web — Pass 2 Interactive Explorer
  * Global Search & Filters, Tabbed Landmass Dossiers, Bridge Provenance,
- * Proof-Tier Matrix, Cross-Corpus Path Tracer, Scout/Candidate Tabs,
+ * Evidence Matrix, Cross-Corpus Path Tracer, Scout/Candidate Tabs,
  * and Shareable Deep Links with Browser History.
  * Pure client-side reads from data/corpus-map-snapshot.json. Zero fabricated data.
  */
@@ -328,7 +328,7 @@
         type: "silas_lead",
         id: c.id,
         title: c.title,
-        subtitle: "Silas · Candidate lead (ungraded)",
+        subtitle: "Silas · New Lead",
         corpus: "silas",
         kind: "candidate",
         tier: "CANDIDATE",
@@ -575,9 +575,9 @@
       if (e.key === "1") {
         if (HX()) { e.preventDefault(); HX().setMode("atlas"); }
       } else if (e.key === "2") {
-        if (HX()) { e.preventDefault(); HX().setMode("helix"); }
-      } else if (e.key === "3") {
         if (HX()) { e.preventDefault(); HX().setMode("cell"); }
+      } else if (e.key === "3") {
+        if (HX()) { e.preventDefault(); HX().setMode("collisions"); }
       } else if (e.key === "/") {
         e.preventDefault();
         inp.focus();
@@ -705,7 +705,7 @@
         }).join("") + "</div>";
       }
       if (typeof l.candidates_targeted === "number") {
-        html += '<p class="muted">' + fmt(l.candidates_targeted) + ' intake candidates name this corpus as their target — all <strong>New Lead</strong>.</p>';
+        html += '<p class="muted">' + fmt(l.candidates_targeted) + ' incoming leads name this corpus as their target — all <strong>New Lead</strong>.</p>';
       }
       if (id === "science" || id === "history" || id === "confessionals") {
         html += renderWeatherHonestyCard();
@@ -716,7 +716,7 @@
           '<div class="kpi-card"><strong>' + fmt(eng.silas_open_thematic_leads) + '</strong><span>Open thematic leads</span></div>' +
           '<div class="kpi-card"><strong>' + fmt(eng.silas_rare_lemma_leads) + '</strong><span>Rare lemma leads</span></div>' +
           '<div class="kpi-card"><strong>' + fmt(eng.silas_cooccurrence_leads) + '</strong><span>Co-occurrence leads</span></div>' +
-          '</div><p class="muted">All engine leads remain New Lead until Local House Nemo grades them.</p>';
+          '</div><p class="muted">All automated leads remain New Lead until editorial review.</p>';
       }
     } else if (tab === "breakdown") {
       if (id === "silas" && l.detail) {
@@ -779,7 +779,7 @@
         : '<p class="muted">No cross-corpus bridges touch ' + esc(l.name) + (tier !== "ALL" ? " at the " + esc(tier) + " tier" : " in this snapshot") + '.</p>';
     } else if (tab === "leads") {
       if (silasLeads.length) {
-        html += '<h3>Silas Candidate Leads (' + silasLeads.length + ')</h3><ul class="lead-list">' + silasLeads.map(function (c) {
+        html += '<h3>Silas New Leads (' + silasLeads.length + ')</h3><ul class="lead-list">' + silasLeads.map(function (c) {
           var u = safeUrl(c.url);
           return '<li class="lead-card"><div class="lead-top">' + badge("CANDIDATE") + '<span class="muted">' + esc(shortDate(c.ingested_at)) + '</span></div>' +
             '<p class="lead-title">' + esc(c.title) + '</p>' +
@@ -884,6 +884,9 @@
           });
         });
       });
+    }
+    if (window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.enhanceLandDossier) {
+      window.__CORPUSWEB_DEPTH__.enhanceLandDossier(id, body);
     }
     return true;
   }
@@ -1197,7 +1200,7 @@
       ["[  ]", "Step to previous / next bridge, landmass, or sibling fractal node"],
       ["f  or  0", "Fit / reset map zoom and pan to 100%"],
       ["+  /  −", "Zoom map in or out smoothly"],
-      ["m", "Open Proof-Tier Matrix (corpus pairs × proof tiers)"],
+      ["m", "Open Evidence Matrix (corpus pairs × proof tiers)"],
       ["p", "Open Cross-Corpus Path Tracer"],
       ["?", "Toggle this keyboard shortcuts reference"]
     ];
@@ -1262,11 +1265,11 @@
       '<div>' + badge("DOCUMENTED") + '<p>Primary-source or direct verified store citation.</p></div>' +
       '<div>' + badge("ATTESTED") + '<p>Corroborated across independent public records.</p></div>' +
       '<div>' + badge("ASSERTED") + '<p>Explicitly claimed by a source; awaiting corroboration.</p></div>' +
-      '<div>' + badge("CANDIDATE") + '<p>Shared name, motif, or automated lead — ungraded until Local House Nemo reviews it.</p></div>' +
+      '<div>' + badge("CANDIDATE") + '<p>Shared name, motif, or automated lead awaiting editorial review.</p></div>' +
     '</div>';
 
     html += '<div class="matrix-table-wrap"><table class="matrix-table">' +
-      '<thead><tr><th>Corpus Pair</th><th>Documented</th><th>Attested</th><th>Asserted</th><th>Candidate</th><th>Bridges</th><th>Graph Links</th></tr></thead><tbody>' +
+      '<thead><tr><th>Corpus Pair</th><th>Verified</th><th>Cited</th><th>Claimed</th><th>New Lead</th><th>Bridges</th><th>Graph Links</th></tr></thead><tbody>' +
       rows.map(function (r) {
         var pk = M().pairKey(r.a, r.b);
         function cell(n, cls) {
@@ -1686,6 +1689,9 @@
     window.addEventListener("hashchange", function () { applyHashRoute(true); });
 
     // Pass 9: Mount Unified Collision & Evidence Engine + update live nav counts
+    if (window.__CORPUSWEB_DEPTH__ && typeof window.__CORPUSWEB_DEPTH__.boot === "function") {
+      window.__CORPUSWEB_DEPTH__.boot(data);
+    }
     if (window.__CORPUSWEB_COLLISIONS__ && typeof window.__CORPUSWEB_COLLISIONS__.mount === "function") {
       window.__CORPUSWEB_COLLISIONS__.mount(data);
     }
@@ -1950,6 +1956,7 @@
 
   window.__CORPUSWEB_EXPLORER__ = {
     syncAtlasDisplay: syncAtlasDisplay,
+    jumpToNode: jumpToNode,
     jumpToUniverseCollision: jumpToUniverseCollision,
     orbital: function () { return ORBITAL_HANDLE; },
     renderInspector: function (sel) {

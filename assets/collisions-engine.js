@@ -158,6 +158,8 @@
         reason: ti.desc,
         source: "Cross-corpus evidence index",
         matchedTerm: term,
+        evidenceQuote: quote,
+        bondType: bd.bond_type || "",
         score: typeof bd.score === "number" ? bd.score : 0.5,
         touchesSilas: (fromC === "silas" || toC === "silas"),
         rawBridge: null
@@ -423,6 +425,7 @@
           '<p class="ce-why-text">' + esc(item.why) + '</p>' +
           '<p class="ce-why-sub"><strong>Evidence status:</strong> ' + esc(item.reason) + ' · <span>Source: ' + esc(item.source) + '</span></p>' +
         '</div>' +
+        ((window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.renderCollisionEnrichmentHtml) ? window.__CORPUSWEB_DEPTH__.renderCollisionEnrichmentHtml(item) : "") +
 
         '<div class="ce-actions">' +
           '<button type="button" class="ce-btn-primary" data-jump-universe="' + esc(item.id) + '">✦ Jump into 3D Universe on this Collision</button>' +
@@ -572,7 +575,38 @@
     host.querySelectorAll("[data-select-id]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         STATE.selectedId = btn.getAttribute("data-select-id");
+        var picked = ITEMS.find(function (x) { return x.id === STATE.selectedId; });
+        if (picked && window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.recordCollisionStep) {
+          window.__CORPUSWEB_DEPTH__.recordCollisionStep(picked);
+        }
         render();
+      });
+    });
+
+    host.querySelectorAll("[data-ce-filter-query]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        STATE.query = btn.getAttribute("data-ce-filter-query") || "";
+        STATE.scope = "all";
+        STATE.corpus = "ALL";
+        render();
+      });
+    });
+
+    host.querySelectorAll("[data-ce-jump-id]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var jid = btn.getAttribute("data-ce-jump-id");
+        if (jid && ITEMS.some(function (x) { return x.id === jid; })) {
+          STATE.selectedId = jid;
+          STATE.scope = "all";
+          STATE.corpus = "ALL";
+          STATE.tier = "ALL";
+          STATE.query = "";
+          var picked = ITEMS.find(function (x) { return x.id === jid; });
+          if (picked && window.__CORPUSWEB_DEPTH__ && window.__CORPUSWEB_DEPTH__.recordCollisionStep) {
+            window.__CORPUSWEB_DEPTH__.recordCollisionStep(picked);
+          }
+          render();
+        }
       });
     });
 
@@ -627,6 +661,13 @@
     },
     filterByCorpus: function (cid) {
       STATE.corpus = cid || "ALL";
+      STATE.query = "";
+      render();
+    },
+    filterByQuery: function (q, cid) {
+      STATE.query = String(q || "").trim();
+      STATE.corpus = cid || "ALL";
+      STATE.scope = "all";
       render();
     },
     getItems: function () { return ITEMS; }
