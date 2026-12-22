@@ -193,6 +193,8 @@
     CITES: "Direct Citation",
     PATTERN: "Pattern Match",
     ECHOES: "Echoes",
+    CORROBORATES: "Corroborates",
+    SUPPORTING_LINK: "Supporting Link",
     CONTRADICTS: "Counter-case",
     WEATHER_BRIDGE: "Weather Wormhole",
     CLAIM: "Claim Link",

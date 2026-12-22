@@ -3328,3 +3328,62 @@ body[data-cw-mode="cell"] #map-camera-controls {
   }
   .cell-scale-pill { margin-left: 0; }
 }
+
+/* Pass 8b polish: dark obsidian strand pills in Connections */
+.helix-strand-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(11, 17, 34, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+.helix-bar-kicker {
+  font: 700 11px/1 Inter, system-ui, sans-serif;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #9bb0d4;
+  margin-right: 4px;
+}
+.helix-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.helix-pill {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 23, 44, 0.88);
+  color: #dbe5fa;
+  font: 600 12px/1.15 Inter, system-ui, sans-serif;
+  padding: 6px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.helix-pill:hover {
+  background: rgba(255, 255, 255, 0.10);
+  border-color: rgba(201, 168, 106, 0.45);
+  color: #ffffff;
+}
+.helix-pill.active {
+  background: rgba(201, 168, 106, 0.20);
+  border-color: rgba(201, 168, 106, 0.75);
+  color: #fff6df;
+}
+.helix-pill-count {
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #b7c6e4;
+}
+.helix-pill.active .helix-pill-count {
+  background: rgba(201, 168, 106, 0.28);
+  color: #fff6df;
+}

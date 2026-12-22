@@ -63,7 +63,7 @@
     $("c-corpora").textContent = fmt(c.landmasses);
     var eng = d.discovery_engine || {};
     $("c-stamp").textContent = "Snapshot taken " + d.generated_at_et + " · Read-only snapshot of the corpus stores" +
-      (eng.present ? " · includes automated discovery leads (CANDIDATE — UNGRADED)" : "") +
+      (eng.present ? " · includes automated discovery leads (New Lead)" : "") +
       " · static snapshot";
   }
 
@@ -252,7 +252,7 @@
     var html = "<h2>" + ((d.landmasses || []).length || 0) + " corpora, one map</h2>" +
       "<p>Each landmass is a separate corpus. Its evidence stays in its own store — nothing is merged. A numbered circle on a line counts the bridges between those two corpora.</p>" +
       "<h3>Proof tiers</h3><div class=\"badge-row\">" + TIERS.map(badge).join("") + "</div>" +
-      "<p class=\"muted\">Use the filter at the top to isolate one tier. Proposed store edges stay <strong>CANDIDATE — UNGRADED</strong> until Local House Nemo grades them.</p>" +
+      "<p class=\"muted\">Use the filter at the top to isolate one tier. Proposed store edges stay <strong>New Lead</strong> until Local House Nemo grades them.</p>" +
       "<h3>Silas is sovereign</h3><p class=\"callout\">" + esc(d.silas.proof_standard) + "</p>" +
       "<p class=\"muted\">Tap the gold <strong>Silas</strong> landmass to see its real counts, verified themes, and every bridge that touches it.</p>";
     $("insp-body").innerHTML = html;
@@ -282,7 +282,7 @@
       }).join("") + "</dl>";
     }
     if (typeof l.candidates_targeted === "number") {
-      html += '<p class="muted">' + fmt(l.candidates_targeted) + ' intake candidates name this corpus as their target — all <strong>CANDIDATE — UNGRADED</strong>.</p>';
+      html += '<p class="muted">' + fmt(l.candidates_targeted) + ' intake candidates name this corpus as their target — all <strong>New Lead</strong>.</p>';
     }
     if (l.sample_entities && l.sample_entities.length) {
       html += "<h3>Sample entities</h3><p class=\"muted\">" + l.sample_entities.map(esc).join(" · ") + "</p>";
@@ -312,7 +312,7 @@
           "<dt>Open thematic-edge leads</dt><dd>" + esc(fmt(eng.silas_open_thematic_leads)) + "</dd>" +
           "<dt>Rare cross-book lemma leads</dt><dd>" + esc(fmt(eng.silas_rare_lemma_leads)) + "</dd>" +
           "<dt>Rare lemma co-occurrence leads</dt><dd>" + esc(fmt(eng.silas_cooccurrence_leads)) + "</dd></dl>" +
-          '<p class="muted">All engine leads are CANDIDATE — UNGRADED until Local House Nemo grades them.</p>';
+          '<p class="muted">All engine leads are New Lead until Local House Nemo grades them.</p>';
       }
       var themes = d.silas.public_themes || [];
       html += "<h3>Verified Silas themes (" + themes.length + " public-safe of " + fmt(d.silas.counts.themes_verified) + ")</h3>";
@@ -399,7 +399,7 @@
     }).join("") || '<li class="muted">No bridges at this tier.</li>';
     bindBridgeButtons(ol);
     $("ticker-note").textContent = items.length + " shown" + (state.tier !== "ALL" ? " · filter " + TIER_LABEL[state.tier] : "") +
-      " · " + (d.recent_candidates || []).length + " newest intake candidates listed in snapshot, all CANDIDATE — UNGRADED";
+      " · " + (d.recent_candidates || []).length + " newest intake candidates listed in snapshot, all New Lead";
   }
 
   // ------------------------------------------------------------- selection + filter
