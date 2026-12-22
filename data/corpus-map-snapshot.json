@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T19:00:21Z",
-  "generated_at_et": "2026-12-22 2:00 PM ET",
+  "generated_at_utc": "2026-12-22T19:30:25Z",
+  "generated_at_et": "2026-12-22 2:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e720f0b09ae14bf361ec8599d2cfd06e63f10644bd4a49f2324f2840f38b8df8",
+    "corpus_web.db": "a74b1f9225565e3ff4bebc880bd45579381f89072724057da8bbc23be218737d",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 115
+          "value": 122
         },
         {
           "label": "Drill-down nodes",
-          "value": 210
+          "value": 217
         }
       ],
       "candidates_targeted": 1160
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 126
+          "value": 130
         },
         {
           "label": "Drill-down nodes",
-          "value": 326
+          "value": 330
         }
       ],
       "candidates_targeted": 1243
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 74
+          "value": 77
         },
         {
           "label": "Drill-down nodes",
-          "value": 75
+          "value": 78
         }
       ],
       "candidates_targeted": 357
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 86
+          "value": 93
         },
         {
           "label": "Drill-down nodes",
-          "value": 87
+          "value": 94
         }
       ],
       "candidates_targeted": 344
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 82
+          "value": 88
         },
         {
           "label": "Drill-down nodes",
-          "value": 83
+          "value": 89
         }
       ],
       "candidates_targeted": 256
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 58
+          "value": 59
         },
         {
           "label": "Drill-down nodes",
-          "value": 59
+          "value": 60
         }
       ],
       "candidates_targeted": 512
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 41
+          "value": 43
         },
         {
           "label": "Drill-down nodes",
-          "value": 42
+          "value": 44
         }
       ],
       "candidates_targeted": 289
@@ -1611,7 +1611,7 @@
   },
   "counters": {
     "web_candidates_total": 9211,
-    "web_candidates_ungraded": 7994,
+    "web_candidates_ungraded": 7949,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
@@ -1640,8 +1640,8 @@
       "retired-source-archive (routed into topical corpora)": 522
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T18:01:06Z",
-    "web_scout_facts_total": 799,
-    "web_scout_facts_graded": 798,
+    "web_scout_facts_total": 834,
+    "web_scout_facts_graded": 833,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -9645,6 +9645,356 @@
       "graded_at": "2026-12-22T18:40:21Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+    },
+    {
+      "id": "orfree-f6f05025dc99cca0",
+      "title": "The 13th-century Prose Edda by Snorri Sturluson records the Norse myth of Ragnarök, which scholars compare via comparative mythology to Indo-European apocalyptic motifs found in Zoroastrian and Vedic texts.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-4176dccda2138152",
+      "title": "Aleister Crowley founded Thelema in 1904 after receiving 'The Book of the Law' from a praeterhuman intelligence named Aiwass, linking the religion corpus to occult through ceremonial magic and Enochian sigil work.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-710123876f1f6580",
+      "title": "Cognitive neuroscientist Michael Gazzaniga co-authored split-brain research with Roger Sperry at Caltech in the 1960s; Sperry later argued that consciousness cannot be reduced to neural mechanisms, a position debated in ",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+    },
+    {
+      "id": "orfree-a4ba30c1f39fc64e",
+      "title": "Roger Wolcott Sperry (1913–1994) conducted split-brain research on corpus callosum patients, including the 1960s studies with Michael Gazzaniga demonstrating lateralized consciousness in separated hemispheres.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q232305"
+    },
+    {
+      "id": "orfree-e6378631790a464d",
+      "title": "Cretan hieroglyphs appear on the Malia Pendant, a gold amulet inscribed with a sequence of signs dated to Middle Minoan II (ca. 1800–1700 BCE), linking an undeciphered symbolic script to a dated Bronze Age artifact.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cretan_hieroglyphs"
+    },
+    {
+      "id": "orfree-82da237e0fad5280",
+      "title": "The Inca Empire practiced capacocha, a ritual involving child sacrifice on high Andean peaks such as Llullaillaco, where mummified children were found in 1999 by Johan Reinhard.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+    },
+    {
+      "id": "orfree-be241b5fa08ef972",
+      "title": "Michael Gazzaniga's split-brain research at the University of California, Santa Barbara, produced the 'left-brain interpreter' concept, which Julian Jaynes used in his 1976 book The Origin of Consciousness in the Breakdo",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+    },
+    {
+      "id": "orfree-bd385bffc972dd48",
+      "title": "Project MKUltra, a CIA mind-control program launched on April 13, 1953 under Director Allen Dulles and overseen by Sidney Gottlieb, involved research into LSD and altered states, linking deep-history to consciousness thr",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sidney_Gottlieb"
+    },
+    {
+      "id": "orfree-c611b928602c287e",
+      "title": "Inca religion centered on the Coricancha temple in Cusco, where the golden disc of Inti was housed until Spanish looting in the 1530s, connecting Inca state religion to sacred-geometry through the temple's trapezoidal st",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_the_Inca_Empire"
+    },
+    {
+      "id": "orfree-d97ad0b3c4174490",
+      "title": "The Indus Valley Civilisation site of Mohenjo-daro, dated to circa 2500 BCE, features the Great Bath with precisely laid brickwork and waterproofing measured by modern archaeologists, representing early hydraulic enginee",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "orfree-5b932e36087f11b6",
+      "title": "Cunning folk in Britain, active from the medieval period through the early 20th century, were frequently consulted to identify witches, a practice that intersected with the legal and religious framework of the Witchcraft",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cunning_folk_in_Britain"
+    },
+    {
+      "id": "orfree-f8603fd848804038",
+      "title": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, coined the term 'flying saucer' and triggered the modern UAP phenomenon.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+    },
+    {
+      "id": "orfree-4fe7f9672fde4f8f",
+      "title": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, popularized the term 'flying saucer' and initiated the modern UFO era, later reclassified by the U.S. military as Unidentified Anomalous Phenomena (UAP).",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+    },
+    {
+      "id": "orfree-e412a8acf88a082b",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Apocryphon of John, which describes a complex cosmology of aeons and the Demiurge.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-1978c5d2ad2ee2bd",
+      "title": "The Indus Valley Civilisation (c. 3300–1300 BCE) produced standardized fired-brick weights and the Great Bath at Mohenjo-daro, archaeological evidence studied within deep-history frameworks for early urban measurement an",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "orfree-a9c0b13c99337254",
+      "title": "Louisiana Voodoo incorporates Catholic saints and the veneration of figures such as Saint Expedite, syncretizing West African Vodun with Roman Catholicism in 18th-19th century New Orleans.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+    },
+    {
+      "id": "orfree-0a28cb6504cd712b",
+      "title": "Roger Wolcott Sperry's split-brain research in the 1960s at Caltech demonstrated that the severed corpus callosum prevents interhemispheric communication, providing empirical evidence for lateralized consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry"
+    },
+    {
+      "id": "orfree-5100ade8bcc00b4a",
+      "title": "Aleister Crowley's Liber AL vel Legis, received in Cairo in 1904, establishes Thelema as a religious system linking religion to occult through its doctrine of 'Do what thou wilt shall be the whole of the Law'.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-dca499445176058f",
+      "title": "The Indus Valley Civilisation used standardized fired-brick weights based on a binary-decimal system, with the smallest weight approximately 0.856 grams, excavated at Mohenjo-daro and Harappa between 1922 and 1934.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "orfree-7d81616f19068406",
+      "title": "The Indus Valley Civilisation featured standardized fired-brick weights and measures at sites such as Mohenjo-daro and Harappa (c. 2600–1900 BCE), reflecting early sacred-geometry principles in urban planning.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "orfree-6c666f42f569a13c",
+      "title": "On July 19-20, 1952, radar at Washington National Airport and Andrews Air Force Base tracked unidentified objects, prompting the U.S. Air Force to initiate Project Blue Book's official investigation into the Washington f",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/1952_Washington%2C_D.C.%2C_UFO_incident"
+    },
+    {
+      "id": "orfree-83c65bc19dd1fbe6",
+      "title": "Hermeticism traces its philosophical roots to the Hermetic Corpus, texts attributed to Hermes Trismegistus and dated to the 2nd and 3rd centuries CE in Roman Egypt, linking Hellenistic religious thought to late antiquity",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-f6b9563edddf0761",
+      "title": "Roman crossroads (compita) were sites of ritual music and song during the Compitalia festival, linking religious practice to musical performance.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_ancient_Rome"
+    },
+    {
+      "id": "orfree-0a0d12985ab3376e",
+      "title": "AARO was established in 2022 by the U.S. Department of Defense to succeed the Airborne Object Identification and Management Synchronization Group (AOIMSG), itself created in 2021 to replace the UAP Task Force (2020), whi",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office"
+    },
+    {
+      "id": "orfree-f6efaa2829fe9f7e",
+      "title": "Wernher von Braun cited Jules Verne's 1865 novel From the Earth to the Moon as a childhood inspiration for his later work on rocketry and the Apollo program.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun"
+    },
+    {
+      "id": "orfree-8264425ebe3f6ba7",
+      "title": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights and a landed craft in Suffolk, England, linking UAP strangeness to Col",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+    },
+    {
+      "id": "orfree-575d612df9941f65",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-physical entity named Aiwass in Cairo.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q2155334"
+    },
+    {
+      "id": "orfree-7f7203aa60ad4d61",
+      "title": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, where automated theorem proving was a central topic, was organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon; the prop",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Automated_theorem_proving"
+    },
+    {
+      "id": "orfree-b738eb3a9b6da179",
+      "title": "Diné Bahaneʼ is a Navajo creation story describing the prehistoric emergence of the Navajo as part of Navajo religious beliefs.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Din%C3%A9_Bahane%CA%BC"
+    },
+    {
+      "id": "orfree-d697b083edaa3a6f",
+      "title": "Linear A remains undeciphered, and its disappearance around 1450 BCE coincides with the Mycenaean takeover of Crete, an archaeological event studied in ancient history.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Linear_A"
+    },
+    {
+      "id": "orfree-ff2d2f86ce632eba",
+      "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), incorporates the concept of the Aeon of Horus, which draws on ancient Egyptian religion and the god Horus, a ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-e5c78de9ac9d592e",
+      "title": "Louisiana Voodoo developed in the 18th century among enslaved Africans in New Orleans through syncretism with Roman Catholicism, where Voodoo spirits (lwa) were identified with Catholic saints.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+    },
+    {
+      "id": "orfree-58b9bff431feb6e8",
+      "title": "Louisiana Voodoo uses veves, ritual drawings that function as sigils to summon specific loa, such as the veve for Papa Legba documented in ethnographic studies of Haitian and Louisiana Vodou.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+    },
+    {
+      "id": "orfree-017d428f73f364e5",
+      "title": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational event that coined the term 'artificial intel",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "id": "orfree-7dc8a835357b491d",
+      "title": "The 1947 Roswell incident, in which the U.S. Army Air Forces issued a press release about a recovered 'flying disc' on July 8, 1947, is a foundational UFO event that intersects with occult and esoteric narratives of hidd",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T19:21:58Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q421"
     }
   ],
   "recent_candidates": [
@@ -9989,7 +10339,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2833,
+      "nodes": 2868,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -10002,23 +10352,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 110,
+        "science": 114,
         "history": 72,
         "music": 130,
-        "sigil": 150,
+        "sigil": 151,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 210,
-        "occult": 326,
-        "consciousness": 75,
-        "ancient-history": 87,
-        "uap-strangeness": 83,
-        "apocrypha-myth": 59,
+        "religion": 217,
+        "occult": 330,
+        "consciousness": 78,
+        "ancient-history": 94,
+        "uap-strangeness": 89,
+        "apocrypha-myth": 60,
         "sacred-geometry": 40,
-        "deep-history": 42
+        "deep-history": 44
       }
     },
     "nodes": [
@@ -10126,7 +10476,11 @@
           "scout:orfree-554f41f56e48a98b",
           "scout:orfree-3d7fc78b457e7b89",
           "scout:orfree-ce6b90f09269f030",
-          "scout:orfree-5768f56fd4083c3a"
+          "scout:orfree-5768f56fd4083c3a",
+          "scout:orfree-710123876f1f6580",
+          "scout:orfree-d97ad0b3c4174490",
+          "scout:orfree-7f7203aa60ad4d61",
+          "scout:orfree-017d428f73f364e5"
         ]
       },
       {
@@ -10275,7 +10629,8 @@
           "scout:orfree-c1fae592090c8e56",
           "scout:orfree-52425ffed4b1ca23",
           "scout:orfree-d5aa1a863449b8d8",
-          "scout:orfree-32fb2ea896cde903"
+          "scout:orfree-32fb2ea896cde903",
+          "scout:orfree-58b9bff431feb6e8"
         ]
       },
       {
@@ -39465,7 +39820,14 @@
           "scout:orfree-6349e31fba7c5604",
           "scout:orfree-59ca241071c6068d",
           "scout:orfree-4ff2252853b4b097",
-          "scout:orfree-b7de3abb7054fba0"
+          "scout:orfree-b7de3abb7054fba0",
+          "scout:orfree-4176dccda2138152",
+          "scout:orfree-82da237e0fad5280",
+          "scout:orfree-c611b928602c287e",
+          "scout:orfree-5100ade8bcc00b4a",
+          "scout:orfree-f6b9563edddf0761",
+          "scout:orfree-575d612df9941f65",
+          "scout:orfree-b738eb3a9b6da179"
         ]
       },
       {
@@ -39608,7 +39970,11 @@
           "scout:orfree-e332540c75a7580d",
           "scout:orfree-b8c88e0a93bee5f2",
           "scout:orfree-0117df0697fa1762",
-          "scout:orfree-4ab78fd0a1e07f32"
+          "scout:orfree-4ab78fd0a1e07f32",
+          "scout:orfree-5b932e36087f11b6",
+          "scout:orfree-a9c0b13c99337254",
+          "scout:orfree-ff2d2f86ce632eba",
+          "scout:orfree-e5c78de9ac9d592e"
         ]
       },
       {
@@ -39692,7 +40058,10 @@
           "scout:orfree-5a5e4c681850f750",
           "scout:orfree-86e76a383230a661",
           "scout:orfree-fdf69eefa075f375",
-          "scout:orfree-bdfcac895698fc66"
+          "scout:orfree-bdfcac895698fc66",
+          "scout:orfree-a4ba30c1f39fc64e",
+          "scout:orfree-be241b5fa08ef972",
+          "scout:orfree-0a28cb6504cd712b"
         ]
       },
       {
@@ -39788,7 +40157,14 @@
           "scout:orfree-4fb5c93280265813",
           "scout:orfree-47c5b6cab5f364f8",
           "scout:orfree-773bc0f297094e36",
-          "scout:orfree-8368777e1bb2a10a"
+          "scout:orfree-8368777e1bb2a10a",
+          "scout:orfree-e6378631790a464d",
+          "scout:orfree-e412a8acf88a082b",
+          "scout:orfree-1978c5d2ad2ee2bd",
+          "scout:orfree-dca499445176058f",
+          "scout:orfree-7d81616f19068406",
+          "scout:orfree-83c65bc19dd1fbe6",
+          "scout:orfree-d697b083edaa3a6f"
         ]
       },
       {
@@ -39880,7 +40256,13 @@
           "scout:orfree-18584d2a0ce35d9a",
           "scout:orfree-d59619a6088c7f9f",
           "scout:orfree-1c98ccc8f5851d0a",
-          "scout:orfree-2756ecb177b4db7d"
+          "scout:orfree-2756ecb177b4db7d",
+          "scout:orfree-f8603fd848804038",
+          "scout:orfree-4fe7f9672fde4f8f",
+          "scout:orfree-6c666f42f569a13c",
+          "scout:orfree-0a0d12985ab3376e",
+          "scout:orfree-8264425ebe3f6ba7",
+          "scout:orfree-7dc8a835357b491d"
         ]
       },
       {
@@ -39948,7 +40330,8 @@
           "scout:orfree-7f4bfe832acdd53c",
           "scout:orfree-87006153d1f0afd6",
           "scout:orfree-06f89cc8f8b8916b",
-          "scout:orfree-d4b80e617dcb6bab"
+          "scout:orfree-d4b80e617dcb6bab",
+          "scout:orfree-f6f05025dc99cca0"
         ]
       },
       {
@@ -40048,7 +40431,9 @@
           "scout:orfree-6ac74084a27db04b",
           "scout:orfree-1c897c306a3a3aad",
           "scout:orfree-1eb03985297eb2e6",
-          "scout:orfree-f29c863566be699d"
+          "scout:orfree-f29c863566be699d",
+          "scout:orfree-bd385bffc972dd48",
+          "scout:orfree-f6efaa2829fe9f7e"
         ]
       },
       {
@@ -42283,6 +42668,39 @@
         "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
       },
       {
+        "id": "scout:orfree-a4ba30c1f39fc64e",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Roger Wolcott Sperry (1913–1994) conducted split-brain research on corpus callosum patients, including the 1960s studies with Michael Gazzaniga demonstrating lateralized consciousn",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a4ba30c1f39fc64e",
+        "url": "https://www.wikidata.org/wiki/Q232305"
+      },
+      {
+        "id": "scout:orfree-be241b5fa08ef972",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Michael Gazzaniga's split-brain research at the University of California, Santa Barbara, produced the 'left-brain interpreter' concept, which Julian Jaynes used in his 1976 book Th",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-be241b5fa08ef972",
+        "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+      },
+      {
+        "id": "scout:orfree-0a28cb6504cd712b",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Roger Wolcott Sperry's split-brain research in the 1960s at Caltech demonstrated that the severed corpus callosum prevents interhemispheric communication, providing empirical evide",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0a28cb6504cd712b",
+        "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -42921,6 +43339,17 @@
         "url": "https://en.wikipedia.org/wiki/Norse_mythology"
       },
       {
+        "id": "scout:orfree-f6f05025dc99cca0",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The 13th-century Prose Edda by Snorri Sturluson records the Norse myth of Ragnarök, which scholars compare via comparative mythology to Indo-European apocalyptic motifs found in Zo",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f6f05025dc99cca0",
+        "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -43370,6 +43799,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f29c863566be699d",
         "url": "https://www.wikidata.org/wiki/Q3354769"
+      },
+      {
+        "id": "scout:orfree-bd385bffc972dd48",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Project MKUltra, a CIA mind-control program launched on April 13, 1953 under Director Allen Dulles and overseen by Sidney Gottlieb, involved research into LSD and altered states, l",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bd385bffc972dd48",
+        "url": "https://en.wikipedia.org/wiki/Sidney_Gottlieb"
+      },
+      {
+        "id": "scout:orfree-f6efaa2829fe9f7e",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Wernher von Braun cited Jules Verne's 1865 novel From the Earth to the Moon as a childhood inspiration for his later work on rocketry and the Apollo program.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f6efaa2829fe9f7e",
+        "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -44272,6 +44723,72 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-2756ecb177b4db7d",
         "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:orfree-f8603fd848804038",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, coined the term 'flying saucer' and triggered the modern UAP phenomenon.",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f8603fd848804038",
+        "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:orfree-4fe7f9672fde4f8f",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, popularized the term 'flying saucer' and initiated the modern UFO era, later reclassified by the U.S. military as U",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-4fe7f9672fde4f8f",
+        "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:orfree-6c666f42f569a13c",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "On July 19-20, 1952, radar at Washington National Airport and Andrews Air Force Base tracked unidentified objects, prompting the U.S. Air Force to initiate Project Blue Book's offi",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6c666f42f569a13c",
+        "url": "https://en.wikipedia.org/wiki/1952_Washington%2C_D.C.%2C_UFO_incident"
+      },
+      {
+        "id": "scout:orfree-0a0d12985ab3376e",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "AARO was established in 2022 by the U.S. Department of Defense to succeed the Airborne Object Identification and Management Synchronization Group (AOIMSG), itself created in 2021 t",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0a0d12985ab3376e",
+        "url": "https://en.wikipedia.org/wiki/All-domain_Anomaly_Resolution_Office"
+      },
+      {
+        "id": "scout:orfree-8264425ebe3f6ba7",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights and a landed craft in Suffolk,",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8264425ebe3f6ba7",
+        "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+      },
+      {
+        "id": "scout:orfree-7dc8a835357b491d",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 1947 Roswell incident, in which the U.S. Army Air Forces issued a press release about a recovered 'flying disc' on July 8, 1947, is a foundational UFO event that intersects wit",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7dc8a835357b491d",
+        "url": "https://www.wikidata.org/wiki/Q421"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -45537,6 +46054,83 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-b7de3abb7054fba0",
         "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+      },
+      {
+        "id": "scout:orfree-4176dccda2138152",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema in 1904 after receiving 'The Book of the Law' from a praeterhuman intelligence named Aiwass, linking the religion corpus to occult through ceremoni",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-4176dccda2138152",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-82da237e0fad5280",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Inca Empire practiced capacocha, a ritual involving child sacrifice on high Andean peaks such as Llullaillaco, where mummified children were found in 1999 by Johan Reinhard.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-82da237e0fad5280",
+        "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+      },
+      {
+        "id": "scout:orfree-c611b928602c287e",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Inca religion centered on the Coricancha temple in Cusco, where the golden disc of Inti was housed until Spanish looting in the 1530s, connecting Inca state religion to sacred-geom",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c611b928602c287e",
+        "url": "https://en.wikipedia.org/wiki/Religion_in_the_Inca_Empire"
+      },
+      {
+        "id": "scout:orfree-5100ade8bcc00b4a",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Liber AL vel Legis, received in Cairo in 1904, establishes Thelema as a religious system linking religion to occult through its doctrine of 'Do what thou wilt sh",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5100ade8bcc00b4a",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-f6b9563edddf0761",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Roman crossroads (compita) were sites of ritual music and song during the Compitalia festival, linking religious practice to musical performance.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f6b9563edddf0761",
+        "url": "https://en.wikipedia.org/wiki/Religion_in_ancient_Rome"
+      },
+      {
+        "id": "scout:orfree-575d612df9941f65",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-physical entity named Aiwass in Cairo.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-575d612df9941f65",
+        "url": "https://www.wikidata.org/wiki/Q2155334"
+      },
+      {
+        "id": "scout:orfree-b738eb3a9b6da179",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Diné Bahaneʼ is a Navajo creation story describing the prehistoric emergence of the Navajo as part of Navajo religious beliefs.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b738eb3a9b6da179",
+        "url": "https://en.wikipedia.org/wiki/Din%C3%A9_Bahane%CA%BC"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -47079,6 +47673,50 @@
         "url": "https://www.wikidata.org/wiki/Q193803"
       },
       {
+        "id": "scout:orfree-710123876f1f6580",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Cognitive neuroscientist Michael Gazzaniga co-authored split-brain research with Roger Sperry at Caltech in the 1960s; Sperry later argued that consciousness cannot be reduced to n",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-710123876f1f6580",
+        "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
+      },
+      {
+        "id": "scout:orfree-d97ad0b3c4174490",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The Indus Valley Civilisation site of Mohenjo-daro, dated to circa 2500 BCE, features the Great Bath with precisely laid brickwork and waterproofing measured by modern archaeologis",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d97ad0b3c4174490",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "id": "scout:orfree-7f7203aa60ad4d61",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, where automated theorem proving was a central topic, was organized by John McCarthy, Marvin Minsky, Nathaniel",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7f7203aa60ad4d61",
+        "url": "https://en.wikipedia.org/wiki/Automated_theorem_proving"
+      },
+      {
+        "id": "scout:orfree-017d428f73f364e5",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational even",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-017d428f73f364e5",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -47440,6 +48078,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-32fb2ea896cde903",
         "url": "https://en.wikipedia.org/wiki/Cunning_folk_in_Britain"
+      },
+      {
+        "id": "scout:orfree-58b9bff431feb6e8",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Louisiana Voodoo uses veves, ritual drawings that function as sigils to summon specific loa, such as the veve for Papa Legba documented in ethnographic studies of Haitian and Louis",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-58b9bff431feb6e8",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -48828,6 +49477,50 @@
         "url": "https://en.wikipedia.org/wiki/Chaos_magic"
       },
       {
+        "id": "scout:orfree-5b932e36087f11b6",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Cunning folk in Britain, active from the medieval period through the early 20th century, were frequently consulted to identify witches, a practice that intersected with the legal a",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5b932e36087f11b6",
+        "url": "https://en.wikipedia.org/wiki/Cunning_folk_in_Britain"
+      },
+      {
+        "id": "scout:orfree-a9c0b13c99337254",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Louisiana Voodoo incorporates Catholic saints and the veneration of figures such as Saint Expedite, syncretizing West African Vodun with Roman Catholicism in 18th-19th century New ",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a9c0b13c99337254",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+      },
+      {
+        "id": "scout:orfree-ff2d2f86ce632eba",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), incorporates the concept of the Aeon of Horus, which draws on ancient",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ff2d2f86ce632eba",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-e5c78de9ac9d592e",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Louisiana Voodoo developed in the 18th century among enslaved Africans in New Orleans through syncretism with Roman Catholicism, where Voodoo spirits (lwa) were identified with Cat",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e5c78de9ac9d592e",
+        "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -49772,6 +50465,83 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-8368777e1bb2a10a",
         "url": "https://en.wikipedia.org/wiki/Linear_B"
+      },
+      {
+        "id": "scout:orfree-e6378631790a464d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Cretan hieroglyphs appear on the Malia Pendant, a gold amulet inscribed with a sequence of signs dated to Middle Minoan II (ca. 1800–1700 BCE), linking an undeciphered symbolic scr",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e6378631790a464d",
+        "url": "https://en.wikipedia.org/wiki/Cretan_hieroglyphs"
+      },
+      {
+        "id": "scout:orfree-e412a8acf88a082b",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Apocryphon of John, which describes a complex cosmology of aeons and the Demiurge.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e412a8acf88a082b",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-1978c5d2ad2ee2bd",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Indus Valley Civilisation (c. 3300–1300 BCE) produced standardized fired-brick weights and the Great Bath at Mohenjo-daro, archaeological evidence studied within deep-history f",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1978c5d2ad2ee2bd",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "id": "scout:orfree-dca499445176058f",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Indus Valley Civilisation used standardized fired-brick weights based on a binary-decimal system, with the smallest weight approximately 0.856 grams, excavated at Mohenjo-daro ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dca499445176058f",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "id": "scout:orfree-7d81616f19068406",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Indus Valley Civilisation featured standardized fired-brick weights and measures at sites such as Mohenjo-daro and Harappa (c. 2600–1900 BCE), reflecting early sacred-geometry ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7d81616f19068406",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "id": "scout:orfree-83c65bc19dd1fbe6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Hermeticism traces its philosophical roots to the Hermetic Corpus, texts attributed to Hermes Trismegistus and dated to the 2nd and 3rd centuries CE in Roman Egypt, linking Helleni",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-83c65bc19dd1fbe6",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-d697b083edaa3a6f",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Linear A remains undeciphered, and its disappearance around 1450 BCE coincides with the Mycenaean takeover of Crete, an archaeological event studied in ancient history.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d697b083edaa3a6f",
+        "url": "https://en.wikipedia.org/wiki/Linear_A"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -52148,387 +52918,342 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 798,
+    "graded_scout_fact_nodes_added": 833,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 2:00 PM ET",
-    "previous_snapshot_et": "2026-12-22 1:30 PM ET",
-    "next_scheduled_et": "2026-12-22 2:30 PM ET",
+    "last_pulse_et": "2026-12-22 2:30 PM ET",
+    "previous_snapshot_et": "2026-12-22 2:00 PM ET",
+    "next_scheduled_et": "2026-12-22 3:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 40,
+      "new_sub_nodes": 35,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 40
+      "total_changes": 35
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-80533fdf3335534b",
-        "label": "Michael Gazzaniga, a cognitive neuroscientist, was a principal investigator in split-brain research at the California Institute of Technology in the 1960s, studying patients who ha",
+        "id": "node:scout:orfree-a4ba30c1f39fc64e",
+        "label": "Roger Wolcott Sperry (1913–1994) conducted split-brain research on corpus callosum patients, including the 1960s studies with Michael Gazzaniga demonstrating lateralized consciousn",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-5a5e4c681850f750",
-        "label": "Roger Wolcott Sperry's split-brain research at the California Institute of Technology in the 1960s demonstrated lateralized brain function, linking neuroscience to the study of con",
+        "id": "node:scout:orfree-be241b5fa08ef972",
+        "label": "Michael Gazzaniga's split-brain research at the University of California, Santa Barbara, produced the 'left-brain interpreter' concept, which Julian Jaynes used in his 1976 book Th",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-86e76a383230a661",
-        "label": "Roger Wolcott Sperry's split-brain research, conducted at Caltech in the 1960s and recognized with the 1981 Nobel Prize, is a cornerstone of consciousness studies concerning hemisp",
+        "id": "node:scout:orfree-0a28cb6504cd712b",
+        "label": "Roger Wolcott Sperry's split-brain research in the 1960s at Caltech demonstrated that the severed corpus callosum prevents interhemispheric communication, providing empirical evide",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-fdf69eefa075f375",
-        "label": "Roger Sperry's split-brain experiments at Caltech in the 1960s, conducted with Joseph Bogen and Michael Gazzaniga, demonstrated that the disconnected right hemisphere could process",
+        "id": "node:scout:orfree-f6f05025dc99cca0",
+        "label": "The 13th-century Prose Edda by Snorri Sturluson records the Norse myth of Ragnarök, which scholars compare via comparative mythology to Indo-European apocalyptic motifs found in Zo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-bdfcac895698fc66",
-        "label": "Michael Gazzaniga served on the President's Council on Bioethics from 2001 to 2009, advising on neuroethics and consciousness research.",
+        "id": "node:scout:orfree-bd385bffc972dd48",
+        "label": "Project MKUltra, a CIA mind-control program launched on April 13, 1953 under Director Allen Dulles and overseen by Sidney Gottlieb, involved research into LSD and altered states, l",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7f4bfe832acdd53c",
-        "label": "The 1871 book 'Primitive Culture' by Edward Burnett Tylor, cited in the Greek mythology article as influencing Carl Jung and Joseph Campbell, established the animism theory later c",
+        "id": "node:scout:orfree-f6efaa2829fe9f7e",
+        "label": "Wernher von Braun cited Jules Verne's 1865 novel From the Earth to the Moon as a childhood inspiration for his later work on rocketry and the Apollo program.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-87006153d1f0afd6",
-        "label": "The Eranos Foundation conferences, beginning in 1933 at Ascona, Switzerland, linked apocrypha-myth to consciousness through Carl Gustav Jung's presentations on archetypes and the c",
+        "id": "node:scout:orfree-f8603fd848804038",
+        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, coined the term 'flying saucer' and triggered the modern UAP phenomenon.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-06f89cc8f8b8916b",
-        "label": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' outlines the monomyth, a structural pattern found in myths across cultures, linking comparative mythology to the study ",
+        "id": "node:scout:orfree-4fe7f9672fde4f8f",
+        "label": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, popularized the term 'flying saucer' and initiated the modern UFO era, later reclassified by the U.S. military as U",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d4b80e617dcb6bab",
-        "label": "The 13th-century Prose Edda by Snorri Sturluson records that the Norse god Odin hung himself on Yggdrasil for nine nights to gain knowledge of the runes, a self-sacrifice motif par",
+        "id": "node:scout:orfree-6c666f42f569a13c",
+        "label": "On July 19-20, 1952, radar at Washington National Airport and Andrews Air Force Base tracked unidentified objects, prompting the U.S. Air Force to initiate Project Blue Book's offi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1c897c306a3a3aad",
-        "label": "The U.S. Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities (Church Committee, 1975) investigated CIA mind-control programs including ",
+        "id": "node:scout:orfree-0a0d12985ab3376e",
+        "label": "AARO was established in 2022 by the U.S. Department of Defense to succeed the Airborne Object Identification and Management Synchronization Group (AOIMSG), itself created in 2021 t",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1eb03985297eb2e6",
-        "label": "Project ARTICHOKE was a CIA mind-control program launched April 20, 1951, that researched interrogation methods including hypnosis, drug addiction, and withdrawal, building on earl",
+        "id": "node:scout:orfree-8264425ebe3f6ba7",
+        "label": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights and a landed craft in Suffolk,",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f29c863566be699d",
-        "label": "Operation Midnight Climax was a sub-project of Project MKUltra, a CIA program running from the early 1950s to 1973 that used unwitting subjects and LSD to study mind control and al",
+        "id": "node:scout:orfree-7dc8a835357b491d",
+        "label": "The 1947 Roswell incident, in which the U.S. Army Air Forces issued a press release about a recovered 'flying disc' on July 8, 1947, is a foundational UFO event that intersects wit",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-08f98d8817522732",
-        "label": "Vic Tandy's 1998 paper 'Ghosts in the Machine' linked 18.9 Hz infrasound from a factory extractor fan to reported ghostly apparitions and anxiety, offering a physical explanation f",
+        "id": "node:scout:orfree-4176dccda2138152",
+        "label": "Aleister Crowley founded Thelema in 1904 after receiving 'The Book of the Law' from a praeterhuman intelligence named Aiwass, linking the religion corpus to occult through ceremoni",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-699f8cda624faafb",
-        "label": "In 1998, Vic Tandy and Tony Lawrence published 'Ghosts in the machine' in the Journal of the Society for Psychical Research, linking 18.9 Hz infrasound from a factory extractor fan",
+        "id": "node:scout:orfree-82da237e0fad5280",
+        "label": "The Inca Empire practiced capacocha, a ritual involving child sacrifice on high Andean peaks such as Llullaillaco, where mummified children were found in 1999 by Johan Reinhard.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e1d1b92f9e7be721",
-        "label": "The 1952 Washington, D.C. UFO incident involved radar and visual sightings over the capital from July 12–29, 1952, which prompted Project Blue Book, the U.S. Air Force's official U",
+        "id": "node:scout:orfree-c611b928602c287e",
+        "label": "Inca religion centered on the Coricancha temple in Cusco, where the golden disc of Inti was housed until Spanish looting in the 1530s, connecting Inca state religion to sacred-geom",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8a9d4551bef128c9",
-        "label": "Kenneth Arnold's 1947 sighting near Mount Rainier, described as saucer-like objects, launched the modern flying saucer/UFO era and is central to UAP-strangeness discourse.",
+        "id": "node:scout:orfree-5100ade8bcc00b4a",
+        "label": "Aleister Crowley's Liber AL vel Legis, received in Cairo in 1904, establishes Thelema as a religious system linking religion to occult through its doctrine of 'Do what thou wilt sh",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e723e753eb0f38d0",
-        "label": "On June 24, 1947, pilot Kenneth Arnold reported seeing nine crescent-shaped objects near Mount Rainier, Washington, coining the term 'flying saucer' and triggering the modern UAP e",
+        "id": "node:scout:orfree-f6b9563edddf0761",
+        "label": "Roman crossroads (compita) were sites of ritual music and song during the Compitalia festival, linking religious practice to musical performance.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-18584d2a0ce35d9a",
-        "label": "The Majestic 12 conspiracy narrative draws on alleged declassified U.S. government documents first circulated by ufologists in 1984, linking UFO secrecy to claims of recovered alie",
+        "id": "node:scout:orfree-575d612df9941f65",
+        "label": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-physical entity named Aiwass in Cairo.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d59619a6088c7f9f",
-        "label": "The term 'flying saucer' originated from Kenneth Arnold's 1947 sighting near Mount Rainier, which launched the modern UAP era.",
+        "id": "node:scout:orfree-b738eb3a9b6da179",
+        "label": "Diné Bahaneʼ is a Navajo creation story describing the prehistoric emergence of the Navajo as part of Navajo religious beliefs.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1c98ccc8f5851d0a",
-        "label": "Donald Keyhoe's 1955 book 'The Flying Saucer Conspiracy' linked the disappearance of Flight 19 in the Bermuda Triangle to UFO theories, connecting a historical disappearance to con",
+        "id": "node:scout:orfree-710123876f1f6580",
+        "label": "Cognitive neuroscientist Michael Gazzaniga co-authored split-brain research with Roger Sperry at Caltech in the 1960s; Sperry later argued that consciousness cannot be reduced to n",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2756ecb177b4db7d",
-        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered a wave of UAP reports across the United States.",
+        "id": "node:scout:orfree-d97ad0b3c4174490",
+        "label": "The Indus Valley Civilisation site of Mohenjo-daro, dated to circa 2500 BCE, features the Great Bath with precisely laid brickwork and waterproofing measured by modern archaeologis",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4f6edc8918e90fee",
-        "label": "The Inuit religion article describes the Sedna myth, a central Inuit sea goddess narrative, which shares structural parallels with the descent-to-the-underworld motif in the Sumeri",
+        "id": "node:scout:orfree-7f7203aa60ad4d61",
+        "label": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, where automated theorem proving was a central topic, was organized by John McCarthy, Marvin Minsky, Nathaniel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7ba7b76846be8ee1",
-        "label": "Inuit angakkuq (shamans) used soul-journey and trance states to retrieve lost souls, a consciousness practice paralleled by Siberian shamanism documented by ethnographer Waldemar J",
+        "id": "node:scout:orfree-017d428f73f364e5",
+        "label": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational even",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3fcd25ad68cc6f4e",
-        "label": "Neopagan witchcraft, particularly Wicca founded by Gerald Gardner in the 1940s-1950s, links to music through its influence on folk rock and pagan-themed music by artists such as St",
+        "id": "node:scout:orfree-58b9bff431feb6e8",
+        "label": "Louisiana Voodoo uses veves, ritual drawings that function as sigils to summon specific loa, such as the veve for Papa Legba documented in ethnographic studies of Haitian and Louis",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9dc6d5482852cc4f",
-        "label": "Louisiana Voodoo (Q4016589) developed from West African Vodun traditions brought by enslaved people to Louisiana in the 18th century, blending with Catholic and Haitian influences.",
+        "id": "node:scout:orfree-5b932e36087f11b6",
+        "label": "Cunning folk in Britain, active from the medieval period through the early 20th century, were frequently consulted to identify witches, a practice that intersected with the legal a",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-6349e31fba7c5604",
-        "label": "The crossroads is a liminal threshold central to Vodou, where Papa Legba stands at the gate between the human and spirit worlds; this mirrors sacred-geometry treatments of the cros",
+        "id": "node:scout:orfree-a9c0b13c99337254",
+        "label": "Louisiana Voodoo incorporates Catholic saints and the veneration of figures such as Saint Expedite, syncretizing West African Vodun with Roman Catholicism in 18th-19th century New ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-59ca241071c6068d",
-        "label": "Diné Bahaneʼ, the Navajo creation narrative recorded in the early 20th century, describes the emergence of the people through successive worlds, paralleling ancient Near Eastern co",
+        "id": "node:scout:orfree-ff2d2f86ce632eba",
+        "label": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), incorporates the concept of the Aeon of Horus, which draws on ancient",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4ff2252853b4b097",
-        "label": "Hermeticism, a religious and philosophical tradition based on writings attributed to Hermes Trismegistus (c. 2nd-3rd century CE), influenced Renaissance occultism and Western esote",
+        "id": "node:scout:orfree-e5c78de9ac9d592e",
+        "label": "Louisiana Voodoo developed in the 18th century among enslaved Africans in New Orleans through syncretism with Roman Catholicism, where Voodoo spirits (lwa) were identified with Cat",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b7de3abb7054fba0",
-        "label": "L. Ron Hubbard, a practitioner of Aleister Crowley's Thelema and pulp author in Raymond Palmer's magazines, founded Scientology in 1953, connecting occult practice to UFO conspirac",
+        "id": "node:scout:orfree-e6378631790a464d",
+        "label": "Cretan hieroglyphs appear on the Malia Pendant, a gold amulet inscribed with a sequence of signs dated to Middle Minoan II (ca. 1800–1700 BCE), linking an undeciphered symbolic scr",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ede210df14b1efea",
-        "label": "Yazidi sacred music performed by the qawwals includes the daf (frame drum) and the şeb (flute), with hymns called qawls preserved orally since at least the 12th century CE and tied",
+        "id": "node:scout:orfree-e412a8acf88a082b",
+        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Apocryphon of John, which describes a complex cosmology of aeons and the Demiurge.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-373d24839b4c8c66",
-        "label": "Taylor Swift's 'Look What You Made Me Do' samples the bassline and chord progression from Right Said Fred's 1991 hit 'I'm Too Sexy', credited to songwriters Fred Fairbrass, Richard",
+        "id": "node:scout:orfree-1978c5d2ad2ee2bd",
+        "label": "The Indus Valley Civilisation (c. 3300–1300 BCE) produced standardized fired-brick weights and the Great Bath at Mohenjo-daro, archaeological evidence studied within deep-history f",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-52425ffed4b1ca23",
-        "label": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' explicitly influenced George Lucas in the creation of the 1977 film 'Star Wars', linking comparative mythology to pop c",
+        "id": "node:scout:orfree-dca499445176058f",
+        "label": "The Indus Valley Civilisation used standardized fired-brick weights based on a binary-decimal system, with the smallest weight approximately 0.856 grams, excavated at Mohenjo-daro ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d5aa1a863449b8d8",
-        "label": "Cunning folk in Britain used sigils and charms documented in grimoires such as 'The Key of Solomon,' linking the sigil corpus to occult practices from the medieval period through t",
+        "id": "node:scout:orfree-7d81616f19068406",
+        "label": "The Indus Valley Civilisation featured standardized fired-brick weights and measures at sites such as Mohenjo-daro and Harappa (c. 2600–1900 BCE), reflecting early sacred-geometry ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-32fb2ea896cde903",
-        "label": "Cunning folk in early modern Britain used written charms and sigils such as the Sator Square to protect against witchcraft, a practice documented in Reginald Scot’s The Discoverie ",
+        "id": "node:scout:orfree-83c65bc19dd1fbe6",
+        "label": "Hermeticism traces its philosophical roots to the Hermetic Corpus, texts attributed to Hermes Trismegistus and dated to the 2nd and 3rd centuries CE in Roman Egypt, linking Helleni",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4ab78fd0a1e07f32",
-        "label": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, employs sigilization—a method of distilling desire into abstract symbols—directly linking occult prax",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4fb5c93280265813",
-        "label": "The Uluburun shipwreck, dated to the late 14th century BCE, contained ten tons of copper ingots and one ton of tin ingots, providing measurable archaeometallurgical evidence for Br",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-47c5b6cab5f364f8",
-        "label": "The Babylonian tablet Plimpton 322, dated to c. 1800 BCE during the Bronze Age, contains a table of Pythagorean triples, demonstrating advanced mathematics in ancient Mesopotamia.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-773bc0f297094e36",
-        "label": "The Southeastern Ceremonial Complex (SECC), a Mississippian culture phenomenon dated roughly 1200–1650 CE, shares the cross-in-circle and serpent motifs with sacred-geometry tradit",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8368777e1bb2a10a",
-        "label": "Linear B, deciphered by Michael Ventris in 1952, records the Mycenaean Greek language on clay tablets from Knossos and Pylos dated to c. 1450–1200 BCE, linking Bronze Age script to",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-29898d3eecbcf0f3",
-        "label": "The Sri Yantra described in the Yantra article consists of nine interlocking triangles surrounding a central point (bindu), a geometric construction analyzed in sacred geometry for",
+        "id": "node:scout:orfree-d697b083edaa3a6f",
+        "label": "Linear A remains undeciphered, and its disappearance around 1450 BCE coincides with the Mycenaean takeover of Crete, an archaeological event studied in ancient history.",
         "tier": null,
         "value": null
       }
     ],
     "changed_ids": [
-      "node:scout:orfree-80533fdf3335534b",
-      "node:scout:orfree-5a5e4c681850f750",
-      "node:scout:orfree-86e76a383230a661",
-      "node:scout:orfree-fdf69eefa075f375",
-      "node:scout:orfree-bdfcac895698fc66",
-      "node:scout:orfree-7f4bfe832acdd53c",
-      "node:scout:orfree-87006153d1f0afd6",
-      "node:scout:orfree-06f89cc8f8b8916b",
-      "node:scout:orfree-d4b80e617dcb6bab",
-      "node:scout:orfree-1c897c306a3a3aad",
-      "node:scout:orfree-1eb03985297eb2e6",
-      "node:scout:orfree-f29c863566be699d",
-      "node:scout:orfree-08f98d8817522732",
-      "node:scout:orfree-699f8cda624faafb",
-      "node:scout:orfree-e1d1b92f9e7be721",
-      "node:scout:orfree-8a9d4551bef128c9",
-      "node:scout:orfree-e723e753eb0f38d0",
-      "node:scout:orfree-18584d2a0ce35d9a",
-      "node:scout:orfree-d59619a6088c7f9f",
-      "node:scout:orfree-1c98ccc8f5851d0a",
-      "node:scout:orfree-2756ecb177b4db7d",
-      "node:scout:orfree-4f6edc8918e90fee",
-      "node:scout:orfree-7ba7b76846be8ee1",
-      "node:scout:orfree-3fcd25ad68cc6f4e",
-      "node:scout:orfree-9dc6d5482852cc4f",
-      "node:scout:orfree-6349e31fba7c5604",
-      "node:scout:orfree-59ca241071c6068d",
-      "node:scout:orfree-4ff2252853b4b097",
-      "node:scout:orfree-b7de3abb7054fba0",
-      "node:scout:orfree-ede210df14b1efea",
-      "node:scout:orfree-373d24839b4c8c66",
-      "node:scout:orfree-52425ffed4b1ca23",
-      "node:scout:orfree-d5aa1a863449b8d8",
-      "node:scout:orfree-32fb2ea896cde903",
-      "node:scout:orfree-4ab78fd0a1e07f32",
-      "node:scout:orfree-4fb5c93280265813",
-      "node:scout:orfree-47c5b6cab5f364f8",
-      "node:scout:orfree-773bc0f297094e36",
-      "node:scout:orfree-8368777e1bb2a10a",
-      "node:scout:orfree-29898d3eecbcf0f3"
+      "node:scout:orfree-a4ba30c1f39fc64e",
+      "node:scout:orfree-be241b5fa08ef972",
+      "node:scout:orfree-0a28cb6504cd712b",
+      "node:scout:orfree-f6f05025dc99cca0",
+      "node:scout:orfree-bd385bffc972dd48",
+      "node:scout:orfree-f6efaa2829fe9f7e",
+      "node:scout:orfree-f8603fd848804038",
+      "node:scout:orfree-4fe7f9672fde4f8f",
+      "node:scout:orfree-6c666f42f569a13c",
+      "node:scout:orfree-0a0d12985ab3376e",
+      "node:scout:orfree-8264425ebe3f6ba7",
+      "node:scout:orfree-7dc8a835357b491d",
+      "node:scout:orfree-4176dccda2138152",
+      "node:scout:orfree-82da237e0fad5280",
+      "node:scout:orfree-c611b928602c287e",
+      "node:scout:orfree-5100ade8bcc00b4a",
+      "node:scout:orfree-f6b9563edddf0761",
+      "node:scout:orfree-575d612df9941f65",
+      "node:scout:orfree-b738eb3a9b6da179",
+      "node:scout:orfree-710123876f1f6580",
+      "node:scout:orfree-d97ad0b3c4174490",
+      "node:scout:orfree-7f7203aa60ad4d61",
+      "node:scout:orfree-017d428f73f364e5",
+      "node:scout:orfree-58b9bff431feb6e8",
+      "node:scout:orfree-5b932e36087f11b6",
+      "node:scout:orfree-a9c0b13c99337254",
+      "node:scout:orfree-ff2d2f86ce632eba",
+      "node:scout:orfree-e5c78de9ac9d592e",
+      "node:scout:orfree-e6378631790a464d",
+      "node:scout:orfree-e412a8acf88a082b",
+      "node:scout:orfree-1978c5d2ad2ee2bd",
+      "node:scout:orfree-dca499445176058f",
+      "node:scout:orfree-7d81616f19068406",
+      "node:scout:orfree-83c65bc19dd1fbe6",
+      "node:scout:orfree-d697b083edaa3a6f"
     ],
-    "note": "40 real change(s) since the previous snapshot.",
+    "note": "35 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -55734,7 +56459,7 @@
         "corpus": "half-life",
         "title": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational event that coined the term 'artificial intelligence' and launched the field as a discrete research program.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=consciousness | lead=bcnd-7192e7483e334f20 | snippet=Specific problems include speech recognition, speech synthesis, machine translation, information extraction, information retrieval, and question answering.",
         "created_at": "2026-12-22T02:10:10Z"
@@ -56374,7 +57099,7 @@
         "corpus": "religion",
         "title": "Aleister Crowley founded Thelema in 1904 after receiving 'The Book of the Law' from a praeterhuman intelligence named Aiwass, linking the religion corpus to occult through ceremonial magic and Enochian sigil work.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-88a7b3f823b27fc3 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -56524,7 +57249,7 @@
         "corpus": "religion",
         "title": "Aleister Crowley's Liber AL vel Legis, received in Cairo in 1904, establishes Thelema as a religious system linking religion to occult through its doctrine of 'Do what thou wilt shall be the whole of the Law'.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-b454084798cc1291 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -58224,7 +58949,7 @@
         "corpus": "ancient-history",
         "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), incorporates the concept of the Aeon of Horus, which draws on ancient Egyptian religion and the god Horus, a central deity of ancient Egyptian history.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=occult | lead=bcnd-ef916465e97109c4 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -60547,7 +61272,7 @@
         "to_cell": "cell-echo-bcnd-b454084798cc1291",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5435,
+        "score": 0.5417,
         "evidence_quote": "Aleister Crowley's Liber AL vel Legis, received in Cairo in 1904, establishes Thelema as a religious system linking religion to occult through its doctrine of 'Do what thou wilt shall be the whole of the Law'.",
         "matched_term": "religion"
       },
@@ -61067,7 +61792,7 @@
         "to_cell": "cell-echo-bcnd-88a7b3f823b27fc3",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5385,
+        "score": 0.537,
         "evidence_quote": "Aleister Crowley founded Thelema in 1904 after receiving 'The Book of the Law' from a praeterhuman intelligence named Aiwass, linking the religion corpus to occult through ceremonial magic and Enochian sigil work.",
         "matched_term": "religion"
       },
