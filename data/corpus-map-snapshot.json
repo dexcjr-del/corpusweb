@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T14:06:30Z",
-  "generated_at_et": "2026-12-22 9:06 AM ET",
+  "generated_at_utc": "2026-12-22T14:30:05Z",
+  "generated_at_et": "2026-12-22 9:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b3e316a9008e168617632fe0f5d105cffd2fef3747edc934ce082bdb70e0eb3f",
+    "corpus_web.db": "e9f0e5df9efc8f7ff692cf6cd9bcb321ef046f10c4a766a851170654dc238150",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 1164
+      "candidates_targeted": 1463
     },
     {
       "id": "sigil",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 579
+      "candidates_targeted": 837
     },
     {
       "id": "cryptids",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 79
+          "value": 83
         },
         {
           "label": "Drill-down nodes",
-          "value": 174
+          "value": 178
         }
       ],
       "candidates_targeted": 1027
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 99
+          "value": 101
         },
         {
           "label": "Drill-down nodes",
-          "value": 299
+          "value": 301
         }
       ],
       "candidates_targeted": 1069
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 52
+          "value": 55
         },
         {
           "label": "Drill-down nodes",
-          "value": 53
+          "value": 56
         }
       ],
       "candidates_targeted": 253
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 61
+          "value": 65
         },
         {
           "label": "Drill-down nodes",
-          "value": 62
+          "value": 66
         }
       ],
       "candidates_targeted": 295
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 48
+          "value": 55
         },
         {
           "label": "Drill-down nodes",
-          "value": 49
+          "value": 56
         }
       ],
       "candidates_targeted": 224
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 40
+          "value": 41
         },
         {
           "label": "Drill-down nodes",
-          "value": 41
+          "value": 42
         }
       ],
       "candidates_targeted": 462
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 28
+          "value": 29
         },
         {
           "label": "Drill-down nodes",
-          "value": 29
+          "value": 30
         }
       ],
       "candidates_targeted": 287
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 28
+          "value": 30
         },
         {
           "label": "Drill-down nodes",
-          "value": 29
+          "value": 31
         }
       ],
       "candidates_targeted": 257
@@ -1610,19 +1610,19 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 7641,
-    "web_candidates_ungraded": 6743,
+    "web_candidates_total": 8207,
+    "web_candidates_ungraded": 7269,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
-      "openrouter_free_intake": 2596,
+      "openrouter_free_intake": 3162,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 961,
-      "music": 1164,
-      "sigil": 579,
+      "music": 1463,
+      "sigil": 837,
       "science": 285,
       "silas": 21,
       "half-life": 254,
@@ -1637,11 +1637,11 @@
       "uap-strangeness": 224,
       "time": 9,
       "pop": 8,
-      "retired-source-archive (routed into topical corpora)": 482
+      "retired-source-archive (routed into topical corpora)": 491
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T13:21:53Z",
-    "web_scout_facts_total": 564,
-    "web_scout_facts_graded": 563,
+    "web_candidates_latest_ingest_utc": "2026-12-22T14:09:51Z",
+    "web_scout_facts_total": 596,
+    "web_scout_facts_graded": 595,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -7293,310 +7293,637 @@
       "graded_at": "2026-12-22T13:58:21Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "orfree-93983576c7a3dfb1",
+      "title": "Jacques Vallée co-developed the Intermediary Control Hypothesis with J. Allen Hynek, proposing UFO phenomena may be a non-human control system manipulating human consciousness, linking UAP-strangeness to consciousness st",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e"
+    },
+    {
+      "id": "orfree-d257ba5af2dedbca",
+      "title": "Scientific pitch sets middle C (C4) at 256 Hz, a power of two, linking the sacred geometry concept of octave doubling to the music corpus through a measurable acoustic frequency standard proposed by Joseph Sauveur in 171",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Scientific_pitch"
+    },
+    {
+      "id": "orfree-09900f847006dbf9",
+      "title": "Yazidi veneration of Melek Taus, the Peacock Angel, parallels the Islamic and apocryphal figure of Iblis/Shaitan who refused to bow to Adam, linking Yazidism to shared Abrahamic-apocryphal narratives.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Yazidism"
+    },
+    {
+      "id": "orfree-9d153f7ffe4fc0c7",
+      "title": "Marilyn Manson's 1998 album Mechanical Animals includes the track \"I Don't Like the Drugs (But the Drugs Like Me)\", whose music video features Manson as the androgynous alien Omega, directly invoking the UAP/alien-contac",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson"
+    },
+    {
+      "id": "orfree-2e8614cdb00433d7",
+      "title": "Thelema, founded by Aleister Crowley in 1904, is based on The Book of the Law (Liber AL vel Legis), which Crowley claimed was dictated to him by a non-corporeal entity named Aiwass in Cairo.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-fe04c08ac0102e9d",
+      "title": "Chaos magic's use of sigils connects to Austin Osman Spare's 1913 publication 'Earth Inferno', which describes sigilization techniques.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-eff52c1aa205bcf8",
+      "title": "Ronnie James Dio popularized the 'sign of the horns' hand gesture in heavy metal after joining Black Sabbath in 1979, stating he learned it from his Italian grandmother as a ward against the evil eye.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio"
+    },
+    {
+      "id": "orfree-a88d2b8fd6d1abbe",
+      "title": "Platonic solids, described by Plato in Timaeus (circa 360 BCE), were associated with the classical elements and later used by Johannes Kepler in Mysterium Cosmographicum (1596) to model planetary orbits, linking science ",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+    },
+    {
+      "id": "orfree-dea8a901b7e0e22c",
+      "title": "In December 1980, U.S. Air Force Lieutenant Colonel Charles Halt recorded a memo describing unexplained lights near Rendlesham Forest, Suffolk, an official government document later cited in UAP-strangeness and conscious",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+    },
+    {
+      "id": "orfree-7982ff03599a7eff",
+      "title": "Geologist Robert M. Schoch proposed in 1991 that the Great Sphinx of Giza shows water erosion patterns dating it to a much earlier period than the conventional 4th Dynasty attribution to Khafre.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sphinx_water_erosion_hypothesis"
+    },
+    {
+      "id": "orfree-2b0d5db70d13203f",
+      "title": "In March 1967, U.S. Air Force personnel at Malmstrom Air Force Base in Montana reported that UFOs hovered over nuclear missile launch facilities and caused ten Minuteman missiles to go into a 'no-go' (launch-inhibited) s",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Malmstrom_UFO_incident"
+    },
+    {
+      "id": "orfree-b9af1a2d17b465c5",
+      "title": "Bruce Springsteen's 1982 album 'Nebraska' was recorded on a 4-track Tascam Portastudio in his home, linking music production to DIY analog technology culture.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Bruce_Springsteen"
+    },
+    {
+      "id": "orfree-635f3cbc5388a061",
+      "title": "Cotard's syndrome was first described by French neurologist Jules Cotard in an 1880 clinical lecture, linking the delusion of being dead to specific brain pathology.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cotard's_syndrome"
+    },
+    {
+      "id": "orfree-76c47285184a64aa",
+      "title": "The Poetic Edda, compiled in Iceland in the 13th century from older oral sources, records the Norse myth of Ragnarök, the prophesied battle and destruction of the gods including Odin and Thor.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-bcbc31802328b7bb",
+      "title": "The Yajurveda contains the Shatapatha Brahmana, which describes the fire altar (vedi) construction using geometric measurements, linking apocrypha-myth Vedic text to sacred-geometry ritual design.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Yajurveda"
+    },
+    {
+      "id": "orfree-e11f9cd79ae40525",
+      "title": "The Mari people's traditional religion centers on the worship of nature and the sacred groves (küsoto) of Mari El, a practice documented by ethnographers in the 19th century.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q786221"
+    },
+    {
+      "id": "orfree-1adfad9d0090e1d3",
+      "title": "René Descartes' 'Meditations on First Philosophy' (1641) argues for mind-body dualism, positing the pineal gland as the seat of the soul, linking consciousness studies to 17th-century philosophy.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism"
+    },
+    {
+      "id": "orfree-b63d75545ccf9497",
+      "title": "The Lesser Key of Solomon, a 17th-century grimoire, contains sigils for the 72 demons of the Ars Goetia, used in occult ceremonial magic.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sigil"
+    },
+    {
+      "id": "orfree-357118a67ee39657",
+      "title": "The National Institute for Discovery Science (NIDSci), founded by Robert Bigelow in 1995 and directed by Colm Kelleher, investigated UFO/UAP phenomena and cattle mutilations at Skinwalker Ranch in Utah, later transferrin",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_for_Discovery_Science"
+    },
+    {
+      "id": "orfree-689f0c51a1247ad9",
+      "title": "The Order of the Golden Fleece was founded in 1430 by Philip the Good, Duke of Burgundy, at his marriage to Isabella of Portugal in Bruges, establishing a chivalric order whose golden fleece emblem drew on the myth of Ja",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Order_of_the_Golden_Fleece"
+    },
+    {
+      "id": "orfree-eb70e0645e3f186f",
+      "title": "Musica universalis (Music of the Spheres) is an ancient philosophical concept that regards proportions in the movements of celestial bodies—the Sun, Moon, and planets—as a form of music, linking sacred geometry to astron",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Musica_universalis"
+    },
+    {
+      "id": "orfree-f13958228116ca7d",
+      "title": "Johnjoe McFadden's conscious electromagnetic information (cemi) field theory proposes that consciousness is the brain's electromagnetic field, linking neural firing patterns measured by EEG to subjective experience.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Electromagnetic_theories_of_consciousness"
+    },
+    {
+      "id": "orfree-e00a6d535fa216db",
+      "title": "Neuropsychopharmacology studies psychoactive drugs such as LSD and psilocybin, which act on serotonin 5-HT2A receptors and are central to modern consciousness research into altered states and ego dissolution.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neuropsychopharmacology"
+    },
+    {
+      "id": "orfree-fc7d5adb6e4c790d",
+      "title": "The Etruscan 'libri haruspicini' and 'libri fulgurales' prescribed divination by inspecting animal entrails and lightning, practices described by Cicero in 'De Divinatione' (c. 44 BCE) and integrated into Roman state rel",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Etruscan_religion"
+    },
+    {
+      "id": "orfree-59af9ba7127b6d18",
+      "title": "Wikidata Q118948370 states 'Kaymakli underground city' is part of 'Göreme National Park and the Rock Sites of Cappadocia' (P361), linking an ancient subterranean settlement to the deep-history corpus via UNESCO World Her",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q118948370"
+    },
+    {
+      "id": "orfree-544a5d87beebfebd",
+      "title": "Ghost lights such as the Marfa Lights in Texas have been documented since the 19th century and are frequently classified as UAP-strangeness due to their unexplained aerial behavior and lack of conventional scientific exp",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ghost_light"
+    },
+    {
+      "id": "orfree-263734e675224a8a",
+      "title": "The ACM Code of Ethics was updated in 2018 to address artificial intelligence and Big Data, following decades of ACM SIGART AI research since the 1960s.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Association_for_Computing_Machinery"
+    },
+    {
+      "id": "orfree-22220dbe41c88b9e",
+      "title": "The Flatwoods monster, reported in Flatwoods, West Virginia on September 12, 1952, is described as a tall, man-like figure with a glowing face and a spade-shaped head, and is listed among cryptids whose emergence coincid",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_cryptids"
+    },
+    {
+      "id": "orfree-6099fb44f8226d5b",
+      "title": "The Knights Hospitaller were expelled from Rhodes by Suleiman the Magnificent in 1522 after the Siege of Rhodes, then relocated to Malta in 1530.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Knights_Hospitaller"
+    },
+    {
+      "id": "orfree-fb8deeea052a1a8d",
+      "title": "Destiny's Child has been cited as a musical influence by Lady Gaga, linking the music corpus to the pop corpus through documented artist influence.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child"
+    },
+    {
+      "id": "orfree-30be172904745ec6",
+      "title": "OCR technology was used in the 1990s to digitize the Dead Sea Scrolls fragments, enabling computerized textual analysis of ancient religious manuscripts, linking optical character recognition to ancient-history scholarsh",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+    },
+    {
+      "id": "orfree-2439d38dd615c7ef",
+      "title": "Hessdalen lights (Norway, since 1980s) were measured by Project Hessdalen using spectrographs and magnetometers, recording unexplained aerial phenomena.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T14:12:13Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hessdalen_lights"
     }
   ],
   "recent_candidates": [
     {
-      "id": "ownres-62d8955a5ded6df3",
-      "title": "Wccftech (Facebook, Dec 21 2026): hardware modder used an inexpensive Raspberry Pi microcontroller to roughly double the CUDA core count of an NVIDIA A30X datacenter Ampere accelerator.",
-      "url": "https://www.facebook.com/share/1J4K7Ju3FH/?mibextid=wwXIfr",
-      "channel": "owner_research_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T13:21:53Z"
-    },
-    {
-      "id": "ownres-5e027f98d211dd1f",
-      "title": "Wccftech (Sebastian Castellanos, Dec 21 2026): modder Greg Sky used a $5 Raspberry Pi Pico 2 to unlock an NVIDIA A30X, raising enabled SMs from 56 to 112 and CUDA cores from 3,584 to 7,168, more than ",
-      "url": "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
-      "channel": "owner_research_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T13:21:53Z"
-    },
-    {
-      "id": "ownres-703ed5f8932475f2",
-      "title": "Tom's Hardware (Zak Killian, Dec 21 2026): GPU Lab modder Greg Sky used a Raspberry Pi Pico for voltage fault injection on an NVIDIA A30X, enabling 56 more GA100 SMs (56 to 112), above the A100's 108 ",
-      "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-      "channel": "owner_research_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T13:21:53Z"
-    },
-    {
-      "id": "ownres-3df2f8f57166ea82",
-      "title": "VideoCardz (Dec 21 2026): GPU repair specialist Greg Sky enabled roughly 50 additional SMs and one more NVDEC decoder on an NVIDIA A30X using a $5 Raspberry Pi Pico, per his Dec 19 2026 X post; the ca",
-      "url": "https://videocardz.com/newz/modder-uses-5-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-core-count",
-      "channel": "owner_research_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T13:21:53Z"
-    },
-    {
-      "id": "orfree-a68a6e4cc6b8a4f4",
-      "title": "The Anger Management Tour (2000–2005) was co-founded by Eminem and Limp Bizkit; its 2002 leg included Xzibit and X-Ecutioners, linking the music corpus to hip-hop/pop culture history.",
-      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "id": "orfree-5e20942c62ca5f99",
+      "title": "Taylor Swift's 2019 single \"ME!\" featuring Brendon Urie of Panic! at the Disco reached number two on the US Billboard Hot 100, illustrating a cross-genre pop collaboration.",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-b8ebc81a12be9054",
-      "title": "Psilocybin was isolated from Psilocybe mexicana by Albert Hofmann at Sandoz Laboratories in 1958, linking the science corpus to the history of chemistry and consciousness research.",
-      "url": "https://en.wikipedia.org/wiki/Psilocybin",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-77e1a58cb191cdde",
-      "title": "Medieval and Renaissance astrology was closely linked with alchemy, sharing symbolic systems and practitioners such as Paracelsus in the 16th century, linking the sigil corpus to occult and esoteric h",
-      "url": "https://en.wikipedia.org/wiki/Astrology",
+      "id": "orfree-d6f17f7883fde658",
+      "title": "Sumerian religion centered on city-states such as Uruk and Ur in Mesopotamia during the 4th and 3rd millennia BCE, with deities including An, Enlil, and Inanna.",
+      "url": "https://en.wikipedia.org/wiki/Sumerian_religion",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-9cf1608402e45b67",
-      "title": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-history and pop cultur",
-      "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
+      "id": "orfree-3837b69f68a54ff8",
+      "title": "The Mothman legend is tied to the 1967 collapse of the Silver Bridge in Point Pleasant, West Virginia, where witnesses linked sightings of the creature to the disaster that killed 46 people.",
+      "url": "https://en.wikipedia.org/wiki/Mothman",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-f814e29d2fe0020b",
+      "title": "Marilyn Manson's Antichrist Superstar debuted at number three on the US Billboard 200 in 1996 and was certified platinum by the RIAA.",
+      "url": "https://en.wikipedia.org/wiki/Antichrist_Superstar",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-5e4ec437677e31fd",
+      "title": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
+      "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-4c7a96cb2c4e511d",
+      "title": "Oliver Fox described astral projection and out-of-body experiences in his 1920 essays published in The Occult Review, contributing to early 20th-century consciousness literature.",
+      "url": "https://en.wikipedia.org/wiki/Out-of-body_experience",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z",
       "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-6cdf3e1c189cf4e9",
-      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking the religion corpus to occult and consciousness phenom",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "id": "orfree-f4e3bcd981a5eb57",
+      "title": "Manichaeism, founded by the prophet Mani in the 3rd century CE, used the 'Column of Glory' as a central sigil representing the liberation of light from matter, linking the religion corpus to the sigil",
+      "url": "https://en.wikipedia.org/wiki/Manichaeism",
       "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-86b087e6929d4a94",
-      "title": "Cochrane's Craft, founded by Roy Bowers in the 1960s, is a tradition of Neopagan witchcraft that emphasizes the Horned God and the Mother Goddess, linking the occult corpus to modern pagan religious h",
-      "url": "https://www.wikidata.org/wiki/Q11899858",
+      "id": "orfree-894a37a2e2438a6f",
+      "title": "Pumapunku, part of the Tiwanaku archaeological site in Bolivia dated to c. 536–600 CE, is cited by ancient astronaut theorists as evidence of extraterrestrial intervention, linking the confessionals c",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku",
       "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-433f754bb6773896",
-      "title": "A 2012 study by Carhart-Harris et al. found psilocybin decreases activity in the brain's default mode network, a neural system linked to self-referential thought and ego dissolution.",
-      "url": "https://en.wikipedia.org/wiki/Psilocybin",
+      "id": "orfree-c19542f180496611",
+      "title": "Manichaean cosmology employed the sigil of the 'Column of Glory' to depict the structure of the universe and the struggle between light and darkness in the 3rd century CE, linking the sigil corpus to ",
+      "url": "https://en.wikipedia.org/wiki/Manichaeism",
       "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-0b467a309068ec6f",
-      "title": "The Akapana pyramid at Tiwanaku, Bolivia, was constructed between 500 and 1000 CE and exhibits precise astronomical alignments with solstice sunrises.",
+      "id": "orfree-d361d17c2fe09d41",
+      "title": "Tiwanaku, a pre-Columbian archaeological site in western Bolivia flourishing c. 300–1000 CE, is frequently cited by ancient alien theorists as evidence of extraterrestrial intervention, linking the co",
       "url": "https://en.wikipedia.org/wiki/Tiwanaku",
       "channel": "openrouter_free_intake",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-5e8d7048dcab7fe0",
-      "title": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
-      "url": "https://en.wikipedia.org/wiki/Stranger_Things",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-61e695472ef31937",
-      "title": "The Book of Enoch, an ancient Jewish apocryphal text dated to roughly the 3rd–1st century BCE, describes the Watchers, angelic beings who descended to Mount Hermon.",
-      "url": "https://en.wikipedia.org/wiki/Book_of_Enoch",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-ee2214d0a457643c",
-      "title": "The Beatles' 1966 album Revolver includes the track 'Tomorrow Never Knows,' which features reversed tape loops, an early pop-music use of backmasking.",
-      "url": "https://en.wikipedia.org/wiki/Backmasking",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-40d2f97de47218e3",
-      "title": "The Tavistock Institute of Human Relations was founded in London in 1947 and was involved in early British military psychiatry and group dynamics research during World War II.",
-      "url": "https://en.wikipedia.org/wiki/Tavistock_Institute_of_Human_Relations",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-aaa365e3b6b8998e",
-      "title": "Lady Gaga's 2011 song 'Judas' explicitly references the biblical figure Judas Iscariot and the betrayal of Jesus, using the New Testament narrative as a metaphor for a destructive romantic relationshi",
-      "url": "https://en.wikipedia.org/wiki/Lady_Gaga",
+      "id": "orfree-4e5ebcc902802e7e",
+      "title": "The music album Hybrid Theory by Linkin Park (2000) features artwork and themes connected to sacred geometry, specifically the use of geometric patterns and symbols in its visual design that echo sacr",
+      "url": "https://en.wikipedia.org/wiki/Hybrid_Theory",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-1c91c2f74de9ce51",
-      "title": "Wilfred Bion's development of the 'theory of thinking' during the 1950s and 1960s intersects with consciousness studies through his focus on the phenomenology of the analytic hour and the emergence of",
-      "url": "https://en.wikipedia.org/wiki/Wilfred_Bion",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-3046fd11f10f469d",
-      "title": "Early French occultists claimed tarot cards had esoteric links to Kabbalah, connecting the sigil system of tarot to Jewish mystical tradition.",
-      "url": "https://en.wikipedia.org/wiki/Tarot",
+      "id": "orfree-660778c74961df07",
+      "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law, employs sigils as magical symbols, linking the sigil corpus to occult religious practice.",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-59fd572fee365df7",
-      "title": "The U.S. Department of Defense established the All-domain Anomaly Resolution Office (AARO) to collect and analyze UAP data, linking the phenomenon of UFOs to government confessionals and official disc",
-      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+      "id": "orfree-3d5df31facca8ad2",
+      "title": "Johannes Kepler's 1596 work Mysterium Cosmographicum proposed that the five Platonic solids correspond to the orbits of the six known planets, connecting sacred geometry to early modern astronomy and ",
+      "url": "https://en.wikipedia.org/wiki/Platonic_solid",
       "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z",
+      "ingested_at": "2026-12-22T14:09:51Z",
       "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-626d8ccb7d5bbf22",
-      "title": "Hermeticism, a religious tradition based on writings attributed to Hermes Trismegistus, influenced Renaissance occultism and shares conceptual ground with Druidic traditions through its emphasis on hi",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
+      "id": "orfree-6cc1047aea0846a0",
+      "title": "The music band Tool, whose drummer Danny Carey is known for incorporating sacred geometry and mathematical concepts into his drumming and visual art, links music to sacred geometry and consciousness s",
+      "url": "https://www.wikidata.org/wiki/Q184827",
       "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-3c79ce9a07a55457",
-      "title": "Neopagan witchcraft traditions often reference the Salem witch trials of 1692 as a foundational historical persecution narrative, linking modern pagan practice to early American colonial history.",
-      "url": "https://en.wikipedia.org/wiki/Neopagan_witchcraft",
+      "id": "orfree-21b883b44858da62",
+      "title": "Mandaeism, an ancient Gnostic religion, uses sacred sigils and seals in its religious texts and rituals, connecting the sigil corpus to ancient religious practice and apocryphal traditions.",
+      "url": "https://en.wikipedia.org/wiki/Mandaeism",
       "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-3a6090f4aba5f7e9",
-      "title": "Psilocybin is the active compound studied in the Marsh Chapel Experiment (Good Friday Experiment, 1962), conducted by Walter Pahnke under Timothy Leary at Harvard Divinity School to investigate whethe",
-      "url": "https://en.wikipedia.org/wiki/Psilocybin",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-8938f6f754f30ed8",
-      "title": "The Gateway of the Sun at Tiwanaku (c. 500–900 CE) features the 'Staff God' iconography, which appears in later Andean religious traditions and is compared by researchers to creator-deity imagery in a",
-      "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "id": "orfree-c1de8cc57fbb3926",
+      "title": "Scythian religious practices involved shamanic trance states and religious experiences documented by Herodotus in the 5th century BCE, connecting confessionals to ancient history and consciousness stu",
+      "url": "https://en.wikipedia.org/wiki/Scythian_religion",
       "channel": "openrouter_free_intake",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-b375a15596c207bd",
-      "title": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus and Nut, linking the a",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "id": "orfree-5821f12455f09441",
+      "title": "Johannes Kepler's 1596 work Mysterium Cosmographicum proposed that the five Platonic solids (tetrahedron, cube, octahedron, dodecahedron, icosahedron) determined the spacing of the six known planetary",
+      "url": "https://en.wikipedia.org/wiki/Platonic_solid",
       "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "orfree-f8d97a45da918d1a",
-      "title": "The vesica piscis geometry of the overlapping circles grid underlies the ground plan and architectural proportions of Chartres Cathedral (begun 1194 CE), a sacred-geometry principle applied in medieva",
-      "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-6349479e3b86166e",
-      "title": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888, a Western occult order whose Kabbalistic teachings influenced 20th-century consciousness studies and modern o",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-45ae784c80111a14",
-      "title": "Sam Altman co-founded OpenAI, which released the AI music-generation model Jukebox in 2020, trained on a dataset of 1.2 million songs including artists such as Katy Perry and the Beatles.",
-      "url": "https://en.wikipedia.org/wiki/Sam_Altman",
+      "id": "orfree-009b81f499a0b773",
+      "title": "Skinny Puppy's 1987 track \"Lines\" samples dialogue from the 1977 film \"The Man Who Fell to Earth\" starring David Bowie, linking industrial music to science-fiction cinema.",
+      "url": "https://en.wikipedia.org/wiki/Skinny_Puppy",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
     },
     {
-      "id": "orfree-d0c4029caf802d27",
-      "title": "Hopi emergence mythology describes a sipapu, a small hole in the floor of kivas, through which ancestors entered the Fourth World; archaeologists identify sipapus in Ancestral Puebloan kivas at Mesa V",
-      "url": "https://en.wikipedia.org/wiki/Hopi_mythology",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
-    },
-    {
-      "id": "orfree-12a7c80d64065c59",
-      "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gospel of Philip, which describes the bridal chamber as a sacred sigil-like seal of spiritual union.",
-      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "id": "orfree-1e58aa034f787f6f",
+      "title": "The Babylonian god Marduk is associated with the number 50 in Mesopotamian numerology, a sacred number later adopted in occult sigil systems such as Thelema.",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T10:14:43Z"
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-fab9e952a0aa7718",
+      "title": "Gerald Gardner claimed initiation into the New Forest coven in September 1939, an event tied to the occult revival and the Rosicrucian Order Crotona Fellowship.",
+      "url": "https://en.wikipedia.org/wiki/Gardnerian_Wicca",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-bf29150fbde457f8",
+      "title": "Linkin Park's 2000 debut album Hybrid Theory fused nu-metal with hip-hop, citing The Roots as an influence, linking music to pop culture.",
+      "url": "https://www.wikidata.org/wiki/Q261",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-b5c075f3fefa4a31",
+      "title": "The Ars Goetia, the first section of The Lesser Key of Solomon (17th-century grimoire), lists 72 demons each with a unique sigil used for evocation.",
+      "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-39de36650df3996f",
+      "title": "The 2014 Vans Warped Tour included a surprise appearance by Linkin Park at Ventura, California on June 22, 2014, linking the music touring corpus to the pop corpus via the pop-culture band Linkin Park",
+      "url": "https://en.wikipedia.org/wiki/Warped_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-534a94df337a1ebb",
+      "title": "The Wikipedia article on Canaanite religion links to Gnosticism, connecting the sigil corpus to the religion corpus through shared mystical and esoteric traditions.",
+      "url": "https://en.wikipedia.org/wiki/Canaanite_religion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-1867a8009d2573d0",
+      "title": "The Kelly–Hopkinsville encounter of August 21–22, 1955, in Christian County, Kentucky, is a claimed close encounter with extraterrestrial beings, linking the confessionals corpus to the uap-strangenes",
+      "url": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "uap-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-3a3e4f8195bc64cb",
+      "title": "Wikidata Q254138 identifies Slipknot as having part Jim Root (P527), linking the music corpus to the pop corpus through the guitarist's crossover pop-culture presence.",
+      "url": "https://www.wikidata.org/wiki/Q254138",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-30d765166fc22013",
+      "title": "The Wikipedia article on Zoroastrianism links to Hermeticism, connecting the sigil corpus to the religion corpus through shared esoteric and symbolic traditions.",
+      "url": "https://en.wikipedia.org/wiki/Zoroastrianism",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-b630018d31a458b3",
+      "title": "The Wikipedia article on Taylor Swift links to Taylor Swift: The Eras Tour, connecting the music corpus to the pop corpus through a major pop-culture concert phenomenon.",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-3fbfb41315b6a1eb",
+      "title": "The Canaanite god Baal Hadad is depicted with a thunderbolt symbol in the Ugaritic Baal Cycle (c. 14th–13th century BCE), a sigil-like motif later adopted in Western occult grimoires such as the Lesse",
+      "url": "https://en.wikipedia.org/wiki/Canaanite_religion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
+    },
+    {
+      "id": "orfree-3def92b6ef8534a6",
+      "title": "The 1979 progressive rock album 'In the Court of the Crimson King' by King Crimson uses astrophysical imagery of black holes and relativistic time dilation in its lyrics, mirroring concepts discussed ",
+      "url": "https://en.wikipedia.org/wiki/Astrophysics",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T14:09:51Z"
     }
   ],
   "discovery_engine": {
@@ -7636,7 +7963,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2598,
+      "nodes": 2630,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -7649,23 +7976,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 88,
+        "science": 91,
         "history": 72,
-        "music": 113,
+        "music": 118,
         "sigil": 142,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 217,
         "conspiracy": 71,
-        "religion": 174,
-        "occult": 299,
-        "consciousness": 53,
-        "ancient-history": 62,
-        "uap-strangeness": 49,
-        "apocrypha-myth": 41,
-        "sacred-geometry": 29,
-        "deep-history": 29
+        "religion": 178,
+        "occult": 301,
+        "consciousness": 56,
+        "ancient-history": 66,
+        "uap-strangeness": 56,
+        "apocrypha-myth": 42,
+        "sacred-geometry": 30,
+        "deep-history": 31
       }
     },
     "nodes": [
@@ -7751,7 +8078,10 @@
           "scout:ownres-3df2f8f57166ea82",
           "scout:ownres-62d8955a5ded6df3",
           "scout:orfree-50d183cfcfdbcf6e",
-          "scout:orfree-11c3bf3a9b17bd0e"
+          "scout:orfree-11c3bf3a9b17bd0e",
+          "scout:orfree-a88d2b8fd6d1abbe",
+          "scout:orfree-e00a6d535fa216db",
+          "scout:orfree-263734e675224a8a"
         ]
       },
       {
@@ -7834,7 +8164,12 @@
           "scout:orfree-58b0d88245f9fe41",
           "scout:orfree-fc558ad73f215951",
           "scout:orfree-570a3d0b19d48a8f",
-          "scout:orfree-bd289de74b54eb98"
+          "scout:orfree-bd289de74b54eb98",
+          "scout:orfree-d257ba5af2dedbca",
+          "scout:orfree-9d153f7ffe4fc0c7",
+          "scout:orfree-eff52c1aa205bcf8",
+          "scout:orfree-b9af1a2d17b465c5",
+          "scout:orfree-fb8deeea052a1a8d"
         ]
       },
       {
@@ -37027,7 +37362,11 @@
           "scout:orfree-30617680a1902766",
           "scout:orfree-690ee98aaa828e49",
           "scout:orfree-9845c451e57456c2",
-          "scout:orfree-60fae85f5d269d9e"
+          "scout:orfree-60fae85f5d269d9e",
+          "scout:orfree-09900f847006dbf9",
+          "scout:orfree-2e8614cdb00433d7",
+          "scout:orfree-bcbc31802328b7bb",
+          "scout:orfree-e11f9cd79ae40525"
         ]
       },
       {
@@ -37143,7 +37482,9 @@
           "scout:orfree-86cd76801a27676c",
           "scout:orfree-574d8aa74ecc3512",
           "scout:orfree-f8bbbc853d0e51ca",
-          "scout:orfree-e0916e37d3f0baa2"
+          "scout:orfree-e0916e37d3f0baa2",
+          "scout:orfree-fe04c08ac0102e9d",
+          "scout:orfree-b63d75545ccf9497"
         ]
       },
       {
@@ -37205,7 +37546,10 @@
           "scout:orfree-85c10b590705fefd",
           "scout:orfree-c15bdf193a288915",
           "scout:orfree-0e28416c0e475557",
-          "scout:orfree-d7a6b22120a4a0a0"
+          "scout:orfree-d7a6b22120a4a0a0",
+          "scout:orfree-635f3cbc5388a061",
+          "scout:orfree-1adfad9d0090e1d3",
+          "scout:orfree-f13958228116ca7d"
         ]
       },
       {
@@ -37276,7 +37620,11 @@
           "scout:orfree-5e9d92ff4a1478dd",
           "scout:orfree-6b636a908cd850fa",
           "scout:orfree-708e2fc7ada76f96",
-          "scout:orfree-d0c4029caf802d27"
+          "scout:orfree-d0c4029caf802d27",
+          "scout:orfree-7982ff03599a7eff",
+          "scout:orfree-fc7d5adb6e4c790d",
+          "scout:orfree-59af9ba7127b6d18",
+          "scout:orfree-30be172904745ec6"
         ]
       },
       {
@@ -37334,7 +37682,14 @@
           "scout:orfree-d89e5ec7a69ffebc",
           "scout:orfree-fd09dd2fa2a200c3",
           "scout:orfree-82ecb83e1ec531f8",
-          "scout:orfree-13519d64c55f1e14"
+          "scout:orfree-13519d64c55f1e14",
+          "scout:orfree-93983576c7a3dfb1",
+          "scout:orfree-dea8a901b7e0e22c",
+          "scout:orfree-2b0d5db70d13203f",
+          "scout:orfree-357118a67ee39657",
+          "scout:orfree-544a5d87beebfebd",
+          "scout:orfree-22220dbe41c88b9e",
+          "scout:orfree-2439d38dd615c7ef"
         ]
       },
       {
@@ -37384,7 +37739,8 @@
           "scout:orfree-6510bb148eddc837",
           "scout:orfree-4c60bda862e55ef2",
           "scout:orfree-576df0d81d4d1ea9",
-          "scout:orfree-a735ce4ac1d04fca"
+          "scout:orfree-a735ce4ac1d04fca",
+          "scout:orfree-76c47285184a64aa"
         ]
       },
       {
@@ -37422,7 +37778,8 @@
           "scout:orfree-df7bf7c02e244323",
           "scout:orfree-df24dd1a4ffe3ab4",
           "scout:orfree-6d95b04da78556df",
-          "scout:orfree-9878ca2df362841c"
+          "scout:orfree-9878ca2df362841c",
+          "scout:orfree-eb70e0645e3f186f"
         ]
       },
       {
@@ -37460,7 +37817,9 @@
           "scout:orfree-8e6a809a50b39b16",
           "scout:orfree-62bf6f3a10765b52",
           "scout:orfree-b0179772f8636004",
-          "scout:orfree-1356e0c38ba142ec"
+          "scout:orfree-1356e0c38ba142ec",
+          "scout:orfree-689f0c51a1247ad9",
+          "scout:orfree-6099fb44f8226d5b"
         ]
       },
       {
@@ -39453,6 +39812,39 @@
         "url": "https://en.wikipedia.org/wiki/Panpsychism"
       },
       {
+        "id": "scout:orfree-635f3cbc5388a061",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Cotard's syndrome was first described by French neurologist Jules Cotard in an 1880 clinical lecture, linking the delusion of being dead to specific brain pathology.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-635f3cbc5388a061",
+        "url": "https://en.wikipedia.org/wiki/Cotard's_syndrome"
+      },
+      {
+        "id": "scout:orfree-1adfad9d0090e1d3",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "René Descartes' 'Meditations on First Philosophy' (1641) argues for mind-body dualism, positing the pineal gland as the seat of the soul, linking consciousness studies to 17th-cent",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1adfad9d0090e1d3",
+        "url": "https://en.wikipedia.org/wiki/Mind%E2%80%93body_dualism"
+      },
+      {
+        "id": "scout:orfree-f13958228116ca7d",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Johnjoe McFadden's conscious electromagnetic information (cemi) field theory proposes that consciousness is the brain's electromagnetic field, linking neural firing patterns measur",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f13958228116ca7d",
+        "url": "https://en.wikipedia.org/wiki/Electromagnetic_theories_of_consciousness"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -39893,6 +40285,17 @@
         "url": "https://en.wikipedia.org/wiki/Norse_mythology"
       },
       {
+        "id": "scout:orfree-76c47285184a64aa",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Poetic Edda, compiled in Iceland in the 13th century from older oral sources, records the Norse myth of Ragnarök, the prophesied battle and destruction of the gods including Od",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-76c47285184a64aa",
+        "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -40199,6 +40602,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-1356e0c38ba142ec",
         "url": "https://en.wikipedia.org/wiki/Order_of_the_Holy_Sepulchre"
+      },
+      {
+        "id": "scout:orfree-689f0c51a1247ad9",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Order of the Golden Fleece was founded in 1430 by Philip the Good, Duke of Burgundy, at his marriage to Isabella of Portugal in Bruges, establishing a chivalric order whose gol",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-689f0c51a1247ad9",
+        "url": "https://en.wikipedia.org/wiki/Order_of_the_Golden_Fleece"
+      },
+      {
+        "id": "scout:orfree-6099fb44f8226d5b",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Knights Hospitaller were expelled from Rhodes by Suleiman the Magnificent in 1522 after the Siege of Rhodes, then relocated to Malta in 1530.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6099fb44f8226d5b",
+        "url": "https://en.wikipedia.org/wiki/Knights_Hospitaller"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -40727,6 +41152,83 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-13519d64c55f1e14",
         "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+      },
+      {
+        "id": "scout:orfree-93983576c7a3dfb1",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Jacques Vallée co-developed the Intermediary Control Hypothesis with J. Allen Hynek, proposing UFO phenomena may be a non-human control system manipulating human consciousness, lin",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-93983576c7a3dfb1",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e"
+      },
+      {
+        "id": "scout:orfree-dea8a901b7e0e22c",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "In December 1980, U.S. Air Force Lieutenant Colonel Charles Halt recorded a memo describing unexplained lights near Rendlesham Forest, Suffolk, an official government document late",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dea8a901b7e0e22c",
+        "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+      },
+      {
+        "id": "scout:orfree-2b0d5db70d13203f",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "In March 1967, U.S. Air Force personnel at Malmstrom Air Force Base in Montana reported that UFOs hovered over nuclear missile launch facilities and caused ten Minuteman missiles t",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2b0d5db70d13203f",
+        "url": "https://en.wikipedia.org/wiki/Malmstrom_UFO_incident"
+      },
+      {
+        "id": "scout:orfree-357118a67ee39657",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The National Institute for Discovery Science (NIDSci), founded by Robert Bigelow in 1995 and directed by Colm Kelleher, investigated UFO/UAP phenomena and cattle mutilations at Ski",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-357118a67ee39657",
+        "url": "https://en.wikipedia.org/wiki/National_Institute_for_Discovery_Science"
+      },
+      {
+        "id": "scout:orfree-544a5d87beebfebd",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Ghost lights such as the Marfa Lights in Texas have been documented since the 19th century and are frequently classified as UAP-strangeness due to their unexplained aerial behavior",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-544a5d87beebfebd",
+        "url": "https://en.wikipedia.org/wiki/Ghost_light"
+      },
+      {
+        "id": "scout:orfree-22220dbe41c88b9e",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Flatwoods monster, reported in Flatwoods, West Virginia on September 12, 1952, is described as a tall, man-like figure with a glowing face and a spade-shaped head, and is liste",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-22220dbe41c88b9e",
+        "url": "https://en.wikipedia.org/wiki/List_of_cryptids"
+      },
+      {
+        "id": "scout:orfree-2439d38dd615c7ef",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Hessdalen lights (Norway, since 1980s) were measured by Project Hessdalen using spectrographs and magnetometers, recording unexplained aerial phenomena.",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2439d38dd615c7ef",
+        "url": "https://en.wikipedia.org/wiki/Hessdalen_lights"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -41598,6 +42100,50 @@
         "url": "https://en.wikipedia.org/wiki/Thelema"
       },
       {
+        "id": "scout:orfree-09900f847006dbf9",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Yazidi veneration of Melek Taus, the Peacock Angel, parallels the Islamic and apocryphal figure of Iblis/Shaitan who refused to bow to Adam, linking Yazidism to shared Abrahamic-ap",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-09900f847006dbf9",
+        "url": "https://en.wikipedia.org/wiki/Yazidism"
+      },
+      {
+        "id": "scout:orfree-2e8614cdb00433d7",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Thelema, founded by Aleister Crowley in 1904, is based on The Book of the Law (Liber AL vel Legis), which Crowley claimed was dictated to him by a non-corporeal entity named Aiwass",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2e8614cdb00433d7",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-bcbc31802328b7bb",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Yajurveda contains the Shatapatha Brahmana, which describes the fire altar (vedi) construction using geometric measurements, linking apocrypha-myth Vedic text to sacred-geometr",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bcbc31802328b7bb",
+        "url": "https://en.wikipedia.org/wiki/Yajurveda"
+      },
+      {
+        "id": "scout:orfree-e11f9cd79ae40525",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Mari people's traditional religion centers on the worship of nature and the sacred groves (küsoto) of Mari El, a practice documented by ethnographers in the 19th century.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e11f9cd79ae40525",
+        "url": "https://www.wikidata.org/wiki/Q786221"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -42181,6 +42727,61 @@
         "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
       },
       {
+        "id": "scout:orfree-d257ba5af2dedbca",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Scientific pitch sets middle C (C4) at 256 Hz, a power of two, linking the sacred geometry concept of octave doubling to the music corpus through a measurable acoustic frequency st",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d257ba5af2dedbca",
+        "url": "https://en.wikipedia.org/wiki/Scientific_pitch"
+      },
+      {
+        "id": "scout:orfree-9d153f7ffe4fc0c7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Marilyn Manson's 1998 album Mechanical Animals includes the track \"I Don't Like the Drugs (But the Drugs Like Me)\", whose music video features Manson as the androgynous alien Omega",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9d153f7ffe4fc0c7",
+        "url": "https://en.wikipedia.org/wiki/Marilyn_Manson"
+      },
+      {
+        "id": "scout:orfree-eff52c1aa205bcf8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Ronnie James Dio popularized the 'sign of the horns' hand gesture in heavy metal after joining Black Sabbath in 1979, stating he learned it from his Italian grandmother as a ward a",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-eff52c1aa205bcf8",
+        "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio"
+      },
+      {
+        "id": "scout:orfree-b9af1a2d17b465c5",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Bruce Springsteen's 1982 album 'Nebraska' was recorded on a 4-track Tascam Portastudio in his home, linking music production to DIY analog technology culture.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b9af1a2d17b465c5",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Springsteen"
+      },
+      {
+        "id": "scout:orfree-fb8deeea052a1a8d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Destiny's Child has been cited as a musical influence by Lady Gaga, linking the music corpus to the pop corpus through documented artist influence.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fb8deeea052a1a8d",
+        "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -42707,6 +43308,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-11c3bf3a9b17bd0e",
         "url": "https://en.wikipedia.org/wiki/Self-driving_car"
+      },
+      {
+        "id": "scout:orfree-a88d2b8fd6d1abbe",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Platonic solids, described by Plato in Timaeus (circa 360 BCE), were associated with the classical elements and later used by Johannes Kepler in Mysterium Cosmographicum (1596) to ",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a88d2b8fd6d1abbe",
+        "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+      },
+      {
+        "id": "scout:orfree-e00a6d535fa216db",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Neuropsychopharmacology studies psychoactive drugs such as LSD and psilocybin, which act on serotonin 5-HT2A receptors and are central to modern consciousness research into altered",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e00a6d535fa216db",
+        "url": "https://en.wikipedia.org/wiki/Neuropsychopharmacology"
+      },
+      {
+        "id": "scout:orfree-263734e675224a8a",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The ACM Code of Ethics was updated in 2018 to address artificial intelligence and Big Data, following decades of ACM SIGART AI research since the 1960s.",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-263734e675224a8a",
+        "url": "https://en.wikipedia.org/wiki/Association_for_Computing_Machinery"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -44073,6 +44707,28 @@
         "url": "https://en.wikipedia.org/wiki/Stregheria"
       },
       {
+        "id": "scout:orfree-fe04c08ac0102e9d",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Chaos magic's use of sigils connects to Austin Osman Spare's 1913 publication 'Earth Inferno', which describes sigilization techniques.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fe04c08ac0102e9d",
+        "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+      },
+      {
+        "id": "scout:orfree-b63d75545ccf9497",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Lesser Key of Solomon, a 17th-century grimoire, contains sigils for the 72 demons of the Ars Goetia, used in occult ceremonial magic.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b63d75545ccf9497",
+        "url": "https://en.wikipedia.org/wiki/Sigil"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -44744,6 +45400,50 @@
         "url": "https://en.wikipedia.org/wiki/Hopi_mythology"
       },
       {
+        "id": "scout:orfree-7982ff03599a7eff",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Geologist Robert M. Schoch proposed in 1991 that the Great Sphinx of Giza shows water erosion patterns dating it to a much earlier period than the conventional 4th Dynasty attribut",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7982ff03599a7eff",
+        "url": "https://en.wikipedia.org/wiki/Sphinx_water_erosion_hypothesis"
+      },
+      {
+        "id": "scout:orfree-fc7d5adb6e4c790d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Etruscan 'libri haruspicini' and 'libri fulgurales' prescribed divination by inspecting animal entrails and lightning, practices described by Cicero in 'De Divinatione' (c. 44 ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fc7d5adb6e4c790d",
+        "url": "https://en.wikipedia.org/wiki/Etruscan_religion"
+      },
+      {
+        "id": "scout:orfree-59af9ba7127b6d18",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q118948370 states 'Kaymakli underground city' is part of 'Göreme National Park and the Rock Sites of Cappadocia' (P361), linking an ancient subterranean settlement to the ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-59af9ba7127b6d18",
+        "url": "https://www.wikidata.org/wiki/Q118948370"
+      },
+      {
+        "id": "scout:orfree-30be172904745ec6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "OCR technology was used in the 1990s to digitize the Dead Sea Scrolls fragments, enabling computerized textual analysis of ancient religious manuscripts, linking optical character ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-30be172904745ec6",
+        "url": "https://en.wikipedia.org/wiki/Optical_character_recognition"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -45050,6 +45750,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-9878ca2df362841c",
         "url": "https://en.wikipedia.org/wiki/Sacred_geometry"
+      },
+      {
+        "id": "scout:orfree-eb70e0645e3f186f",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Musica universalis (Music of the Spheres) is an ancient philosophical concept that regards proportions in the movements of celestial bodies—the Sun, Moon, and planets—as a form of ",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-eb70e0645e3f186f",
+        "url": "https://en.wikipedia.org/wiki/Musica_universalis"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -46974,25 +47685,323 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 563,
+    "graded_scout_fact_nodes_added": 595,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 9:06 AM ET",
-    "previous_snapshot_et": "2026-12-22 9:04 AM ET",
-    "next_scheduled_et": "2026-12-22 9:30 AM ET",
+    "last_pulse_et": "2026-12-22 9:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 9:06 AM ET",
+    "next_scheduled_et": "2026-12-22 10:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 32,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 33
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-635f3cbc5388a061",
+        "label": "Cotard's syndrome was first described by French neurologist Jules Cotard in an 1880 clinical lecture, linking the delusion of being dead to specific brain pathology.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1adfad9d0090e1d3",
+        "label": "René Descartes' 'Meditations on First Philosophy' (1641) argues for mind-body dualism, positing the pineal gland as the seat of the soul, linking consciousness studies to 17th-cent",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-f13958228116ca7d",
+        "label": "Johnjoe McFadden's conscious electromagnetic information (cemi) field theory proposes that consciousness is the brain's electromagnetic field, linking neural firing patterns measur",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-76c47285184a64aa",
+        "label": "The Poetic Edda, compiled in Iceland in the 13th century from older oral sources, records the Norse myth of Ragnarök, the prophesied battle and destruction of the gods including Od",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-689f0c51a1247ad9",
+        "label": "The Order of the Golden Fleece was founded in 1430 by Philip the Good, Duke of Burgundy, at his marriage to Isabella of Portugal in Bruges, establishing a chivalric order whose gol",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-6099fb44f8226d5b",
+        "label": "The Knights Hospitaller were expelled from Rhodes by Suleiman the Magnificent in 1522 after the Siege of Rhodes, then relocated to Malta in 1530.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-93983576c7a3dfb1",
+        "label": "Jacques Vallée co-developed the Intermediary Control Hypothesis with J. Allen Hynek, proposing UFO phenomena may be a non-human control system manipulating human consciousness, lin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-dea8a901b7e0e22c",
+        "label": "In December 1980, U.S. Air Force Lieutenant Colonel Charles Halt recorded a memo describing unexplained lights near Rendlesham Forest, Suffolk, an official government document late",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2b0d5db70d13203f",
+        "label": "In March 1967, U.S. Air Force personnel at Malmstrom Air Force Base in Montana reported that UFOs hovered over nuclear missile launch facilities and caused ten Minuteman missiles t",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-357118a67ee39657",
+        "label": "The National Institute for Discovery Science (NIDSci), founded by Robert Bigelow in 1995 and directed by Colm Kelleher, investigated UFO/UAP phenomena and cattle mutilations at Ski",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-544a5d87beebfebd",
+        "label": "Ghost lights such as the Marfa Lights in Texas have been documented since the 19th century and are frequently classified as UAP-strangeness due to their unexplained aerial behavior",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-22220dbe41c88b9e",
+        "label": "The Flatwoods monster, reported in Flatwoods, West Virginia on September 12, 1952, is described as a tall, man-like figure with a glowing face and a spade-shaped head, and is liste",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2439d38dd615c7ef",
+        "label": "Hessdalen lights (Norway, since 1980s) were measured by Project Hessdalen using spectrographs and magnetometers, recording unexplained aerial phenomena.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-09900f847006dbf9",
+        "label": "Yazidi veneration of Melek Taus, the Peacock Angel, parallels the Islamic and apocryphal figure of Iblis/Shaitan who refused to bow to Adam, linking Yazidism to shared Abrahamic-ap",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2e8614cdb00433d7",
+        "label": "Thelema, founded by Aleister Crowley in 1904, is based on The Book of the Law (Liber AL vel Legis), which Crowley claimed was dictated to him by a non-corporeal entity named Aiwass",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bcbc31802328b7bb",
+        "label": "The Yajurveda contains the Shatapatha Brahmana, which describes the fire altar (vedi) construction using geometric measurements, linking apocrypha-myth Vedic text to sacred-geometr",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e11f9cd79ae40525",
+        "label": "The Mari people's traditional religion centers on the worship of nature and the sacred groves (küsoto) of Mari El, a practice documented by ethnographers in the 19th century.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d257ba5af2dedbca",
+        "label": "Scientific pitch sets middle C (C4) at 256 Hz, a power of two, linking the sacred geometry concept of octave doubling to the music corpus through a measurable acoustic frequency st",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9d153f7ffe4fc0c7",
+        "label": "Marilyn Manson's 1998 album Mechanical Animals includes the track \"I Don't Like the Drugs (But the Drugs Like Me)\", whose music video features Manson as the androgynous alien Omega",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-eff52c1aa205bcf8",
+        "label": "Ronnie James Dio popularized the 'sign of the horns' hand gesture in heavy metal after joining Black Sabbath in 1979, stating he learned it from his Italian grandmother as a ward a",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b9af1a2d17b465c5",
+        "label": "Bruce Springsteen's 1982 album 'Nebraska' was recorded on a 4-track Tascam Portastudio in his home, linking music production to DIY analog technology culture.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fb8deeea052a1a8d",
+        "label": "Destiny's Child has been cited as a musical influence by Lady Gaga, linking the music corpus to the pop corpus through documented artist influence.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a88d2b8fd6d1abbe",
+        "label": "Platonic solids, described by Plato in Timaeus (circa 360 BCE), were associated with the classical elements and later used by Johannes Kepler in Mysterium Cosmographicum (1596) to ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e00a6d535fa216db",
+        "label": "Neuropsychopharmacology studies psychoactive drugs such as LSD and psilocybin, which act on serotonin 5-HT2A receptors and are central to modern consciousness research into altered",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-263734e675224a8a",
+        "label": "The ACM Code of Ethics was updated in 2018 to address artificial intelligence and Big Data, following decades of ACM SIGART AI research since the 1960s.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fe04c08ac0102e9d",
+        "label": "Chaos magic's use of sigils connects to Austin Osman Spare's 1913 publication 'Earth Inferno', which describes sigilization techniques.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b63d75545ccf9497",
+        "label": "The Lesser Key of Solomon, a 17th-century grimoire, contains sigils for the 72 demons of the Ars Goetia, used in occult ceremonial magic.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7982ff03599a7eff",
+        "label": "Geologist Robert M. Schoch proposed in 1991 that the Great Sphinx of Giza shows water erosion patterns dating it to a much earlier period than the conventional 4th Dynasty attribut",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fc7d5adb6e4c790d",
+        "label": "The Etruscan 'libri haruspicini' and 'libri fulgurales' prescribed divination by inspecting animal entrails and lightning, practices described by Cicero in 'De Divinatione' (c. 44 ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-59af9ba7127b6d18",
+        "label": "Wikidata Q118948370 states 'Kaymakli underground city' is part of 'Göreme National Park and the Rock Sites of Cappadocia' (P361), linking an ancient subterranean settlement to the ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-30be172904745ec6",
+        "label": "OCR technology was used in the 1990s to digitize the Dead Sea Scrolls fragments, enabling computerized textual analysis of ancient religious manuscripts, linking optical character ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-eb70e0645e3f186f",
+        "label": "Musica universalis (Music of the Spheres) is an ancient philosophical concept that regards proportions in the movements of celestial bodies—the Sun, Moon, and planets—as a form of ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 7641,
+        "to": 8207
+      }
+    ],
+    "changed_ids": [
+      "node:scout:orfree-635f3cbc5388a061",
+      "node:scout:orfree-1adfad9d0090e1d3",
+      "node:scout:orfree-f13958228116ca7d",
+      "node:scout:orfree-76c47285184a64aa",
+      "node:scout:orfree-689f0c51a1247ad9",
+      "node:scout:orfree-6099fb44f8226d5b",
+      "node:scout:orfree-93983576c7a3dfb1",
+      "node:scout:orfree-dea8a901b7e0e22c",
+      "node:scout:orfree-2b0d5db70d13203f",
+      "node:scout:orfree-357118a67ee39657",
+      "node:scout:orfree-544a5d87beebfebd",
+      "node:scout:orfree-22220dbe41c88b9e",
+      "node:scout:orfree-2439d38dd615c7ef",
+      "node:scout:orfree-09900f847006dbf9",
+      "node:scout:orfree-2e8614cdb00433d7",
+      "node:scout:orfree-bcbc31802328b7bb",
+      "node:scout:orfree-e11f9cd79ae40525",
+      "node:scout:orfree-d257ba5af2dedbca",
+      "node:scout:orfree-9d153f7ffe4fc0c7",
+      "node:scout:orfree-eff52c1aa205bcf8",
+      "node:scout:orfree-b9af1a2d17b465c5",
+      "node:scout:orfree-fb8deeea052a1a8d",
+      "node:scout:orfree-a88d2b8fd6d1abbe",
+      "node:scout:orfree-e00a6d535fa216db",
+      "node:scout:orfree-263734e675224a8a",
+      "node:scout:orfree-fe04c08ac0102e9d",
+      "node:scout:orfree-b63d75545ccf9497",
+      "node:scout:orfree-7982ff03599a7eff",
+      "node:scout:orfree-fc7d5adb6e4c790d",
+      "node:scout:orfree-59af9ba7127b6d18",
+      "node:scout:orfree-30be172904745ec6",
+      "node:scout:orfree-eb70e0645e3f186f"
+    ],
+    "note": "33 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
