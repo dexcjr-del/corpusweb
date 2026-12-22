@@ -1843,6 +1843,7 @@ _HOST_SCRUB = [
     (re.compile(r"\bBee's discovery engine\b"), "the discovery engine"),
     (re.compile(r"\bBee corpusweb-autopublish\b"), "corpusweb autopublish"),
     (re.compile(r"\bBee\b"), "the discovery host"),
+    (re.compile(r"(?<![A-Za-z])bee(?=[-_])|(?<=[-_])bee(?![A-Za-z])"), "host"),
 ]
 
 
@@ -1851,7 +1852,7 @@ def scrub_internal_hostnames(obj):
         return {k: scrub_internal_hostnames(v) for k, v in obj.items()}
     if isinstance(obj, list):
         return [scrub_internal_hostnames(v) for v in obj]
-    if isinstance(obj, str) and re.search(r"\bBee\b", obj):
+    if isinstance(obj, str) and (re.search(r"\bBee\b", obj) or re.search(r"(?<![A-Za-z])bee(?=[-_])|(?<=[-_])bee(?![A-Za-z])", obj)):
         for rx, repl in _HOST_SCRUB:
             obj = rx.sub(repl, obj)
         return obj
@@ -1879,7 +1880,7 @@ def audit(snap: dict) -> list[str]:
         if n.get("corpus") == RETIRED_CORPUS or n.get("id") == RETIRED_CORPUS:
             problems.append("retired corpus still a fractal corpus: " + n["id"])
             break
-    if re.search(r"\bBee\b", json.dumps(snap, ensure_ascii=False)):
+    if re.search(r"\bBee\b", json.dumps(snap, ensure_ascii=False)) or re.search(r"(?<![A-Za-z])bee(?=[-_])|(?<=[-_])bee(?![A-Za-z])", json.dumps(snap, ensure_ascii=False)):
         problems.append("internal hostname present")
     return problems
 
