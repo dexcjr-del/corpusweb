@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T09:00:22Z",
-  "generated_at_et": "2026-12-22 4:00 AM ET",
+  "generated_at_utc": "2026-12-22T09:30:24Z",
+  "generated_at_et": "2026-12-22 4:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "99a8fa2408b9c1d963f21a25e1eb57b78777b6c3065642e816cbd18891b01d74",
+    "corpus_web.db": "864e67f59fa9844c0b43e1fcae76ff2b524262275ecb173561922c85b1aefe75",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 433
+      "candidates_targeted": 434
     },
     {
       "id": "confessionals",
@@ -1357,37 +1357,37 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 6576,
-    "web_candidates_ungraded": 6074,
+    "web_candidates_total": 6910,
+    "web_candidates_ungraded": 6361,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 4494,
+      "node_breadcrumber": 4828,
       "openrouter_free_intake": 1869,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 961,
       "music": 1030,
-      "sigil": 433,
+      "sigil": 434,
       "science": 259,
       "confessionals": 334,
       "silas": 21,
       "half-life": 254,
-      "religion": 867,
-      "occult": 869,
+      "religion": 923,
+      "occult": 971,
       "technology": 4,
-      "consciousness": 207,
-      "ancient-history": 237,
-      "sacred-geometry": 267,
-      "apocrypha-myth": 399,
-      "deep-history": 236,
-      "uap-strangeness": 181,
+      "consciousness": 238,
+      "ancient-history": 283,
+      "sacred-geometry": 280,
+      "apocrypha-myth": 441,
+      "deep-history": 239,
+      "uap-strangeness": 221,
       "time": 9,
       "pop": 8
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T06:13:26Z",
-    "web_scout_facts_total": 313,
-    "web_scout_facts_graded": 312,
+    "web_candidates_latest_ingest_utc": "2026-12-22T09:17:20Z",
+    "web_scout_facts_total": 345,
+    "web_scout_facts_graded": 344,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -4526,308 +4526,628 @@
       "graded_at": "2026-12-22T08:48:50Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q39950"
+    },
+    {
+      "id": "orfree-4d6dc8137dc49b00",
+      "title": "William John Warner, known as Cheiro, was a society palmist whose clients included Mark Twain and Oscar Wilde, connecting occult palmistry to late-19th-century pop culture figures.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Palmistry"
+    },
+    {
+      "id": "orfree-a166cb2b5e4945c6",
+      "title": "Jacques Vallée, who received an MS in astrophysics from the University of Lille in 1961, later co-developed the interdimensional hypothesis linking UFO phenomena to consciousness studies and non-physical realities.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e"
+    },
+    {
+      "id": "orfree-91e98779597600a6",
+      "title": "Thelema, founded by Aleister Crowley in 1904 after he claimed to receive The Book of the Law from a non-corporeal entity named Aiwass, shares the concept of a revealed sacred text delivered by an intermediary with apocry",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-22388348c50cd799",
+      "title": "Anton LaVey's The Satanic Bible (published 1969) codified LaVeyan Satanism and includes Enochian keys and sigils drawn from John Dee and Edward Kelley's 16th-century occult system, linking modern Satanism to Renaissance ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+    },
+    {
+      "id": "orfree-e0863f1cf68e602c",
+      "title": "Helena Blavatsky's Theosophy (1875) describes Atlantis as a continent inhabited by the fourth Root Race with advanced technology and psychic powers.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Theosophy"
+    },
+    {
+      "id": "orfree-f66605ac8594009d",
+      "title": "Johannes Kepler's 1596 Mysterium Cosmographicum proposed that the six known planets orbited on spheres separated by the five Platonic solids, an early modern sacred-geometry model of the solar system.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mysterium_Cosmographicum"
+    },
+    {
+      "id": "orfree-3bdf511c0f1fc231",
+      "title": "The 1994 study by Devereux and Jahn, 'Resonant Sound in Ancient Chambers,' measured acoustic resonance in megalithic chambers such as Newgrange (Ireland, c. 3200 BCE), finding strong resonances between 95 and 120 Hz that",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Acoustic_resonance"
+    },
+    {
+      "id": "orfree-b0044ca07ab2d689",
+      "title": "Michael Jackson's 1982 album Thriller links music to occult imagery through the Vincent Price-narrated spoken-word segment in the title track 'Thriller', which references demons and creatures from horror and apocryphal m",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "id": "orfree-13f8c97aefed029e",
+      "title": "The Sigillum Dei Aemeth, a magical sigil used by John Dee and Edward Kelley in the 1580s, incorporates Kabbalistic divine names and Hebrew letter structures from the Sefer Yetzirah, linking Jewish mysticism to Renaissanc",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-a47af538c397a34e",
+      "title": "Taylor Swift's 'Look What You Made Me Do' (released 25 August 2017) samples the chorus of Right Said Fred's 'I'm Too Sexy' (1991), creating a direct pop-music link between two chart-topping singles across decades.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do"
+    },
+    {
+      "id": "orfree-093c839ab4d193bf",
+      "title": "Physicist Erwin Schrödinger cited the Upanishads as a direct influence on his formulation of quantum mechanics, specifically the concept of the unity of consciousness.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Upanishads"
+    },
+    {
+      "id": "orfree-095e0d8f1b83cf4a",
+      "title": "Beyoncé's 2016 visual album Lemonade, released through Parkwood Entertainment and Columbia Records, incorporates Yoruba religious imagery and references to the orisha Oshun, connecting pop music to African diasporic reli",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    },
+    {
+      "id": "orfree-d9461ce12d661141",
+      "title": "Albert K. Bender founded the International Flying Saucer Bureau in 1952 and claimed in 1953 that three men in black silenced him after he was close to solving the flying saucer mystery, linking UAP strangeness to pop cul",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Men_in_black"
+    },
+    {
+      "id": "orfree-7cc2ff72972a7332",
+      "title": "The Enuma Elish, the Babylonian creation myth composed in the first millennium BCE, describes Marduk creating the heavens and earth from the body of Tiamat.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion"
+    },
+    {
+      "id": "orfree-b9c192c6ed426c70",
+      "title": "Research cited in the NCC article identifies measurable fetal brain structure changes at the end of the second trimester facilitating early consciousness emergence, linking neuroscience to consciousness studies.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neural_correlates_of_consciousness"
+    },
+    {
+      "id": "orfree-5f6831eff5f8564b",
+      "title": "Sigmund Freud's 1899 book The Interpretation of Dreams established dream analysis as a method for accessing unconscious mental content.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dream"
+    },
+    {
+      "id": "orfree-a58233ba3ae7b94f",
+      "title": "The Eye of Providence appears on the reverse of the Great Seal of the United States, adopted in 1782, linking deep-history symbolism to American national iconography.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eye_of_Providence"
+    },
+    {
+      "id": "orfree-e82731cb939e3d47",
+      "title": "The Grand Lodge of England was founded in London in 1717, linking Freemasonry to early modern occult and esoteric networks.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "orfree-86978886c2dea57e",
+      "title": "The Plain of Jars in Laos consists of thousands of megalithic stone jars dated to the Iron Age (500 BCE to 500 CE), which archaeologists link to ancient burial practices in Southeast Asia.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Plain_of_Jars"
+    },
+    {
+      "id": "orfree-6942dfa6f6166a69",
+      "title": "The Pistis Sophia, a 2nd- or 3rd-century Coptic Gnostic text discovered as part of the Askew Codex, describes complex cosmological hierarchies and aeons, linking apocryphal myth to the structural symbolism studied in sac",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-309bef264a0437ad",
+      "title": "Salvador Dalí used hypnagogic imagery in his paranoiac-critical method for surrealist paintings such as The Persistence of Memory (1931).",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hypnagogia"
+    },
+    {
+      "id": "orfree-7e936d28d3395d38",
+      "title": "The Jersey Devil legend, originating in the Pine Barrens of New Jersey in the 18th century with reported sightings dating to 1735, shares cryptid characteristics with modern UAP encounters involving non-human entities an",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jersey_Devil"
+    },
+    {
+      "id": "orfree-5c4e85ae51afb237",
+      "title": "Divination practices such as cartomancy were systematized in 18th-century France through the publication of Etteilla's tarot manuals, linking occult divination to printed esoteric texts.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1043197"
+    },
+    {
+      "id": "orfree-be8753751a4f862a",
+      "title": "Standing waves in the King's Chamber of the Great Pyramid (c. 2560 BCE) have been proposed to resonate at specific frequencies tied to sacred geometry, linking sacred-geometry to ancient-history.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Standing_wave"
+    },
+    {
+      "id": "orfree-9a2b971299d83200",
+      "title": "Hermeticism influenced the development of Rosicrucianism, a religious and esoteric movement that emerged in early 17th-century Europe through manifestos such as the Fama Fraternitatis (1614).",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-4d0bc33aabd9c31a",
+      "title": "Katy Perry's 2010 song 'E.T.' features Kanye West and uses extraterrestrial visitation imagery, directly engaging UAP-strangeness themes in mainstream pop music.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Katy_Perry"
+    },
+    {
+      "id": "orfree-fa83095bb36e11da",
+      "title": "Freemasonry utilizes the Square and Compasses as a sigil, a symbol with roots in operative stonemasonry of the medieval period that was adopted by speculative lodges in the 17th and 18th centuries.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "orfree-c6cd1fcd427af1ba",
+      "title": "Pink Floyd's 1973 album 'The Dark Side of the Moon' explores themes of mental illness and existential pressure, intersecting with studies of human consciousness and altered states.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pink_Floyd"
+    },
+    {
+      "id": "orfree-53db971030346b68",
+      "title": "The Sea Peoples are linked to the reign of Ramesses III (1186–1155 BCE) and the Battle of the Delta, connecting ancient-history to religion through the Medinet Habu inscriptions.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sea_Peoples"
+    },
+    {
+      "id": "orfree-8d0d22a913450b60",
+      "title": "The Book of Giants, an apocryphal text found among the Dead Sea Scrolls, expands on the Genesis 6:1-4 narrative of the Nephilim, linking apocryphal myth to biblical scripture.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q5399452"
+    },
+    {
+      "id": "orfree-7dd3033eeff0eea5",
+      "title": "Bernard Baars' Global Workspace Theory (1988) proposes a cognitive architecture for conscious awareness, linking the consciousness corpus to the science corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Global_workspace_theory"
+    },
+    {
+      "id": "orfree-34bcfd83f7d19bdb",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T09:29:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
     }
   ],
   "recent_candidates": [
     {
-      "id": "orfree-9225d398706cbd8b",
-      "title": "C. Peter Wagner's 1990s spiritual mapping methodology targeted Freemasons and occult practitioners, linking the music corpus (Wagner's association with spiritual warfare music) to the occult corpus vi",
-      "url": "https://en.wikipedia.org/wiki/Spiritual_mapping",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-a31c3aa8c9635b94",
-      "title": "The Orch-OR theory of consciousness, formulated by Stuart Hameroff and Roger Penrose in the 1990s, proposes quantum computations in brain microtubules, linking the science corpus to the consciousness ",
-      "url": "https://en.wikipedia.org/wiki/Consciousness",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-dc5853cf47980ea4",
-      "title": "Solomon's Seal, associated with King Solomon in medieval and Renaissance magic, functions as a sigil in occult traditions, linking the sigil corpus to the religion corpus through a specific symbolic a",
-      "url": "https://en.wikipedia.org/wiki/Solomon",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-87762fc0a3aa076d",
-      "title": "Black Sabbath's album 'Heaven and Hell' (1980) features occult and apocalyptic themes in its lyrics, linking the music corpus to the apocrypha-myth corpus through shared eschatological imagery.",
-      "url": "https://www.wikidata.org/wiki/Q383462",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-1f5f6e63c2fc4afa",
-      "title": "Gnosticism incorporates elements from Ancient Mesopotamian religion, particularly in its cosmological dualism, linking the religion corpus to the ancient-history corpus through specific religious sync",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-3f4800a5383129d2",
-      "title": "The Zohar, a foundational Kabbalistic text first circulated in Spain in the 1280s by Moses de León, is central to Jewish mysticism and occult traditions.",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-2f4f6c3f77024474",
-      "title": "The myth of Prometheus, who stole fire from the gods and was punished by Zeus, appears in Hesiod's Theogony (c. 700 BCE) and Works and Days.",
-      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-0f91b39fd76eb50f",
-      "title": "Pythagoreanism's musica universalis, the mathematical harmony of celestial spheres, influenced Johannes Kepler's Harmonices Mundi (1619), which linked planetary orbits to musical intervals.",
-      "url": "https://en.wikipedia.org/wiki/Pythagoreanism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-5e21fd30bae22bee",
-      "title": "The Corpus Hermeticum, a collection of Greek texts attributed to Hermes Trismegistus, was translated into Latin by Marsilio Ficino in 1460 for Cosimo de' Medici, linking Renaissance occultism to class",
+      "id": "bcnd-0364e6f0a48e5c2c",
+      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Hermeticism'",
       "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-ae6311e79492ffcc",
-      "title": "The Temple of Jupiter at Baalbek contains the Trilithon, three megalithic blocks each estimated at over 800 tons, dating to the Roman Imperial period (1st century CE).",
-      "url": "https://en.wikipedia.org/wiki/Baalbek",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "silas",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-c463a5f1244f14d4",
-      "title": "Aleister Crowley founded the magical order A∴A∴ in 1907 after receiving The Book of the Law in Cairo in 1904, linking the order to Thelemic religion.",
-      "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-2f309fdb9f9f819d",
-      "title": "Ernst Chladni published 'Entdeckungen uber die Theorie des Klanges' in 1787, documenting nodal patterns on vibrating plates now called Chladni figures.",
-      "url": "https://en.wikipedia.org/wiki/Cymatics",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-1dbbe6831b256137",
-      "title": "The term 'occult sciences' was used in 16th-century Europe to refer to astrology, alchemy, and natural magic, linking occultism to early modern science history.",
-      "url": "https://en.wikipedia.org/wiki/Occult",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-d42455512dce409e",
-      "title": "Elon Musk co-founded OpenAI in December 2015, an artificial intelligence research organization linked to consciousness studies through artificial general intelligence research.",
-      "url": "https://en.wikipedia.org/wiki/Elon_Musk",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-7a72ffc53914d4da",
-      "title": "The crossroads figure in Kongo-Atlantic folklore is linked to Robert Johnson's 1936 recording 'Cross Road Blues', which popularized the myth that the blues guitarist sold his soul to the Devil at a cr",
-      "url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-a970b92a14e86c2a",
-      "title": "Gnosticism is linked to Canaanite religion through the figure of Sophia, whose mythological descent and redemption parallels the Canaanite goddess Asherah's role as consort of El in the Ugaritic texts",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-7aa3046570ba414d",
-      "title": "Kabbalah's Tree of Life diagram, with its ten sefirot and twenty-two paths, is structurally linked to sacred geometry through its use of the hexagram and interlocking circles, a pattern also found in ",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-b4578080b6e99a11",
-      "title": "Sleep paralysis is linked to apocrypha-myth through the incubus legend, documented in the Malleus Maleficarum (1486) by Heinrich Kramer, which describes demons that sit on sleepers' chests and cause n",
-      "url": "https://en.wikipedia.org/wiki/Sleep_paralysis",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
-    },
-    {
-      "id": "orfree-ed95b4dd614d7990",
-      "title": "The Flood myth is linked to ancient-history through the Atra-Hasis epic, an Akkadian text dated to the 18th century BCE that predates the biblical Genesis flood narrative and describes a divine decisi",
-      "url": "https://www.wikidata.org/wiki/Q134052",
-      "channel": "openrouter_free_intake",
+      "channel": "node_breadcrumber",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-d63cf1bc1b112ed1",
-      "title": "Close encounter is linked to uap-strangeness through the 1961 Hill abduction case, in which Betty and Barney Hill reported a UFO encounter in New Hampshire, one of the first widely publicized alien ab",
-      "url": "https://www.wikidata.org/wiki/Q612596",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
+      "id": "bcnd-41dd59b4d387a766",
+      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Thelema'",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-ae2d03d946378af5",
-      "title": "Wikidata Q6113985 (Upanishads) has part Mukhya Upanishads (P527), linking apocrypha-myth to religion via the Vedic corpus.",
-      "url": "https://www.wikidata.org/wiki/Q6113985",
-      "channel": "openrouter_free_intake",
+      "id": "bcnd-42bb2ad15413838d",
+      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Gnosticism'",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-51d5920bbd21518d",
+      "title": "Wikipedia article 'Indus script' links to 'Indus Valley Civilisation'; context: The Indus script, also known as the Harappan script and the Indus Valley script, is a corpus of symbols produced by the ",
+      "url": "https://en.wikipedia.org/wiki/Indus_script",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-7f50fcfe3dc8c501",
+      "title": "Hop-2 bridge 'Bronze Age' links to 'Mathematics' on Wikipedia: Societies in the region laid the foundations for astronomy, mathematics, and astrology.",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-8be3c2709090f30d",
+      "title": "Hop-2 bridge 'Bronze Age' links to 'Emergence' on Wikipedia: The last implication is that there may have been an emergence of infectious diseases that evolved into a more virulent form in the metal pe",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-a5efa93966aa3ff5",
+      "title": "'Emergence' is named in the Wikipedia article 'Indus Valley Civilisation': 2500 BCE) mountain site in the Balochistan province of Pakistan, which gave new insights on the emergence of the Indus Valley",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-d348db6f52bbb8a7",
+      "title": "Wikidata Q42534 states 'Indus Valley Civilisation' part of 'Bronze Age' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q42534",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-ef916465e97109c4",
+      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Thelema'",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-f1d4bd7cfc20b328",
+      "title": "'Indus script' is named in the Wikipedia article 'Indus Valley Civilisation': The Harappan language is not directly attested, and its affiliations are uncertain, as the Indus script has remained undec",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "cand:person/bronze-age",
+      "title": "Bronze Age",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-1744756adb66e0bb",
+      "title": "'Joseph Campbell' is named in the Wikipedia article 'Comparative mythology': Structure of hero narratives Folklorists such as Antti Aarne (Aarne-Thompson classification systems), Joseph Campbell (mono",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-aa27f51b67dd87b9",
-      "title": "Hermeticism draws on Pythagoreanism, linking sacred-geometry to occult through the mathematical-mystical tradition attributed to Pythagoras (6th century BCE).",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
+      "id": "bcnd-176c6804948227e9",
+      "title": "Wikipedia article 'Comparative mythology' links to 'Ouroboros'; context: Ouroboros Originating in ancient Egyptian iconography, the Ouroboros or uroborus is an ancient symbol depicting a serpent or dr",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-a016576e4be41e66",
-      "title": "The Fama Fraternitatis (1614), named in the Hermeticism article, states the Brothers of the Rosy Cross are to cure the sick gratis, linking deep-history to religion via the Rosicrucian manifesto.",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
+      "id": "bcnd-1f10a6918d52926d",
+      "title": "'Kabbalah' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd Yog",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-9c626fe3ae550f68",
-      "title": "Bibliomancy often uses the Bible or the Quran; the Wikipedia article names the Sortes Sanctorum and the practice of opening sacred texts at random, linking apocrypha-myth to religion.",
-      "url": "https://en.wikipedia.org/wiki/Bibliomancy",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "silas",
+      "id": "bcnd-21025290f7d0848c",
+      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Gnosticism': This transition is evident in the East in Buddhism, Vedanta, and philosophical Taoism; and in the Wes",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-130980f5b506673a",
-      "title": "Tina Turner's 1984 album Private Dancer includes the song \"I Might Have Been Queen,\" linking music to pop culture via her mainstream crossover success.",
-      "url": "https://en.wikipedia.org/wiki/Tina_Turner",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-2e7ae64e57afbeaa",
+      "title": "Hop-2 (via existing node 'Greek myth'): Wikipedia 'Greek mythology' links/names 'Joseph Campbell': Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures ",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-1f059534549a1ab0",
-      "title": "Ernst Chladni's 1787 Entdeckungen über die Theorie des Klangs documented Chladni figures, linking science to music through the acoustic visualization of sound vibration on metal plates.",
-      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
+      "id": "bcnd-2f40dc9861dec46c",
+      "title": "Wikipedia article 'Comparative mythology' links to 'Ouroboros'; context: Ouroboros Originating in ancient Egyptian iconography, the Ouroboros or uroborus is an ancient symbol depicting a serpent or dr",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-e2d4a061fe705160",
-      "title": "The lyric video for Taylor Swift's \"Look What You Made Me Do\" (released August 2017) features an ouroboros motif during the chorus, connecting the ancient symbol of the snake eating its own tail to co",
-      "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-4319ffba1b65e07b",
+      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'Delta Tau Delta' (P463)",
+      "url": "https://www.wikidata.org/wiki/Q295516",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-850ce4bcd65ba536",
-      "title": "Cattle mutilation cases reported in the 1970s United States were frequently attributed by conspiracy theorists to UFOs and aliens, linking the phenomenon to UAP strangeness narratives.",
-      "url": "https://en.wikipedia.org/wiki/Cattle_mutilation",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
+      "id": "bcnd-6915c686fc4bd50c",
+      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Emergence': In The Power of Myth as well as the \"Occidental Mythology\" volume of The Masks of God, Campbell descri",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-45a56c156560d113",
-      "title": "Wikidata Q131165 records that Manichaeism (3rd century CE) was influenced by the Elcesaites, a Jewish-Christian sect, connecting an ancient religious movement to apocryphal and early Christian traditi",
-      "url": "https://www.wikidata.org/wiki/Q131165",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
+      "id": "bcnd-715d77c3b80e0d04",
+      "title": "Hop-2 bridge 'Eranos' links to 'Comparative mythology' on Wikipedia: Participants over the years have included Heinrich Zimmer (Indian religious art), Karl Kerényi (Greek mythology), Mircea Eliade (hi",
+      "url": "https://en.wikipedia.org/wiki/Eranos_Foundation",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
     },
     {
-      "id": "orfree-69679f64f09a5ed2",
-      "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law, is a Western esoteric and occult philosophy that draws on ceremonial magic and religious symbolism.",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
+      "id": "bcnd-7e244c155c84470d",
+      "title": "'Joseph Campbell' is named in the Wikipedia article 'Greek mythology': Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures influenced both Carl Jung an",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T06:13:26Z"
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-92950737666be4e2",
+      "title": "Wikipedia article 'Joseph Campbell' links to 'Comparative mythology'; context: He was a professor of literature at Sarah Lawrence College who worked in comparative mythology and comparative religion.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-a0d4a1ade1874cf3",
+      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'Eranos' (P463)",
+      "url": "https://www.wikidata.org/wiki/Q295516",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-a9109d6c35434911",
+      "title": "'Theosophy' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd Yo",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-c5c73f032afab7d8",
+      "title": "'Comparative mythology' is named in the Wikipedia article 'Norse mythology': By way of comparative mythology and historical linguistics, scholars have identified elements of Germanic mythology reachin",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-c80559052e366b30",
+      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Mathematics': In 1921, Campbell graduated from the Canterbury School in New Milford, Connecticut and enrolled at D",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-cd08dd2483651b11",
+      "title": "'Greek myth' is named in the Wikipedia article 'Comparative mythology': In the Greek myth of the Titanomachy, the Olympian gods defeat the Titans, an older and more primitive divine race, and establis",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-ced5ff742b85d989",
+      "title": "'Hermeticism' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd ",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-d297e62892a604cd",
+      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'American Academy of Arts and Letters' (P463)",
+      "url": "https://www.wikidata.org/wiki/Q295516",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
+    },
+    {
+      "id": "bcnd-d6113bd9cfff61b1",
+      "title": "'Norse myth' is named in the Wikipedia article 'Comparative mythology': The Chinese myth of Pangu, the Indian Vedic myth of Purusha, and the Norse myth of Ymir all tell of a cosmic giant who is killed",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T09:17:20Z"
     }
   ],
   "discovery_engine": {
@@ -40326,9 +40646,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 4:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 3:30 AM ET",
-    "next_scheduled_et": "2026-12-22 4:30 AM ET",
+    "last_pulse_et": "2026-12-22 4:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 4:00 AM ET",
+    "next_scheduled_et": "2026-12-22 5:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -40336,11 +40656,20 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 1
     },
-    "recent_mutations": [],
+    "recent_mutations": [
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 6576,
+        "to": 6910
+      }
+    ],
     "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
