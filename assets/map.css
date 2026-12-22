@@ -1742,3 +1742,279 @@ body[data-cw-mode="cell"] .zoom-controls,
 body[data-cw-mode="cell"] #map-camera-controls {
   display: none !important;
 }
+
+
+/* =====================================================================
+   PASS 5 — INTERACTIVE 3D DOUBLE-HELIX DNA & 3D LIVING CELL STAGE
+   ===================================================================== */
+.helix-3d-host,
+.cell-3d-host {
+  width: 100%;
+  position: relative;
+}
+
+.helix3d-viewport {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: 0 0 14px 14px;
+  background: radial-gradient(circle at 50% 45%, #121a34 0%, #0a0f21 60%, #060914 100%);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.helix3d-viewport.is-dragging .helix3d-canvas {
+  cursor: grabbing !important;
+}
+
+.helix3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+.helix3d-legend {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  pointer-events: none;
+  max-width: calc(100% - 310px);
+}
+
+.h3d-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: rgba(8, 13, 28, 0.72);
+  border: 1px solid rgba(154, 178, 232, 0.24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #edf2ff;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.h3d-leg-item i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.h3d-leg-item small {
+  color: #a6b4d6;
+  font-weight: 500;
+  font-size: 10.5px;
+}
+
+.helix3d-hud {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(10, 16, 34, 0.78);
+  border: 1px solid rgba(154, 178, 232, 0.28);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+}
+
+.h3d-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e6eeff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0 10px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.h3d-btn:hover,
+.h3d-btn:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(242, 193, 78, 0.48);
+  color: #ffffff;
+  outline: none;
+}
+.h3d-btn.active {
+  background: rgba(56, 217, 192, 0.16);
+  border-color: rgba(56, 217, 192, 0.46);
+  color: #9bf3e5;
+}
+
+.h3d-sep {
+  width: 1px;
+  height: 22px;
+  background: rgba(154, 178, 232, 0.22);
+  margin: 0 2px;
+}
+
+.h3d-dim-toggle {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(154, 178, 232, 0.22);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+.h3d-dim-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #a9b7d8;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 0 9px;
+  height: 30px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.h3d-dim-btn.active {
+  background: rgba(242, 193, 78, 0.22);
+  color: #fff6dc;
+  box-shadow: inset 0 0 0 1px rgba(242, 193, 78, 0.55);
+}
+
+.helix3d-hint {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 4;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(8, 13, 28, 0.7);
+  border: 1px solid rgba(154, 178, 232, 0.2);
+  color: #a9b8db;
+  font-size: 11.5px;
+  font-weight: 500;
+  pointer-events: none;
+  backdrop-filter: blur(8px);
+}
+
+.helix3d-tooltip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 6;
+  max-width: 280px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: rgba(11, 17, 36, 0.94);
+  border: 1px solid rgba(242, 193, 78, 0.42);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  will-change: transform;
+}
+.h3d-tip-kicker {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+.h3d-tip-title {
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+.h3d-tip-sub {
+  color: #a8b7d9;
+  font-size: 11px;
+}
+
+.helix-dna-select {
+  height: 36px;
+  max-width: 230px;
+  font-size: 12px;
+  border-radius: 999px;
+  padding: 0 12px;
+  background: rgba(56, 217, 192, 0.10);
+  border: 1px solid rgba(56, 217, 192, 0.36);
+  color: #dffcf6;
+}
+.helix-dna-select.active {
+  background: rgba(242, 193, 78, 0.18);
+  border-color: rgba(242, 193, 78, 0.55);
+  color: #fff6dc;
+}
+
+.helix-2d-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: rgba(8, 13, 28, 0.65);
+  border-bottom: 1px solid rgba(154, 178, 232, 0.16);
+}
+.helix-2d-note {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #9fb0d6;
+}
+
+@media (hover: none), (pointer: coarse), (max-width: 1100px) {
+  .h3d-btn {
+    height: 44px;
+    min-width: 44px;
+    padding: 0 12px;
+  }
+  .h3d-dim-btn {
+    height: 38px;
+    min-width: 40px;
+  }
+  .helix-dna-select {
+    height: 44px;
+  }
+}
+
+@media (max-width: 720px) {
+  .helix3d-viewport {
+    height: 500px;
+    min-height: 440px;
+  }
+  .helix3d-legend {
+    position: static;
+    max-width: 100%;
+    padding: 10px 10px 0;
+    background: rgba(8, 13, 28, 0.85);
+  }
+  .helix3d-hud {
+    top: auto;
+    bottom: 10px;
+    right: 10px;
+    left: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .helix3d-hint {
+    display: none;
+  }
+}

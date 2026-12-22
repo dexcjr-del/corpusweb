@@ -21,12 +21,21 @@
   var MODEL = null; // { sourceMode, strands, strandMap, nodeMap, adjMap, hubIds }
   var STATE = {
     mode: "atlas", // "atlas" | "helix" | "cell"
+    renderMode: "3d", // "3d" | "2d"
     strandId: "all-bridges",
     tierFilter: "ALL",
     selectedRungId: null,
     cellId: null,
     cellTrail: [] // [{ id, name, corpus }]
   };
+  var activeHelix3D = null;
+  var activeCell3D = null;
+  function destroyHelix3D() {
+    if (activeHelix3D) { try { activeHelix3D.destroy(); } catch (_) {} activeHelix3D = null; }
+  }
+  function destroyCell3D() {
+    if (activeCell3D) { try { activeCell3D.destroy(); } catch (_) {} activeCell3D = null; }
+  }
 
   function $(id) { return document.getElementById(id); }
   function M() { return window.__CORPUSWEB_MAP__; }
@@ -212,53 +221,120 @@
       });
     }
 
-    // Check forward-compatible D.dna schema first
+    // Parse Trainer's live D.dna v1 spine (if present) without replacing canonical bridge/weather strands
+    var dnaStrands = [];
+    var dnaMeta = null;
     if (data.dna && Array.isArray(data.dna.strands) && data.dna.strands.length) {
       var dnaCellMap = {};
-      (data.dna.cells || []).forEach(function (c) { dnaCellMap[c.id] = c; });
+      (data.dna.cells || []).forEach(function (c) {
+        dnaCellMap[c.id] = c;
+        if (!nodeMap[c.id]) {
+          nodeMap[c.id] = {
+            id: c.id,
+            name: c.title || c.label || c.name || c.id,
+            corpus: c.corpus || "external",
+            kind: "dna-cell",
+            grade: c.proof_tier || "CANDIDATE",
+            summary: c.summary || "",
+            source_url: c.source_url || null
+          };
+        }
+      });
       var dnaBondMap = {};
-      (data.dna.bonds || []).forEach(function (bo) { dnaBondMap[bo.id] = bo; });
+      (data.dna.bonds || []).forEach(function (bo) {
+        dnaBondMap[bo.id] = bo;
+        var fc = dnaCellMap[bo.from_cell || bo.left_cell_id || bo.from_cell_id];
+        var tc = dnaCellMap[bo.to_cell || bo.right_cell_id || bo.to_cell_id];
+        if (fc && tc && fc.id !== tc.id) {
+          var bt = bo.bond_type || bo.type || deriveBondType(bo.kind, bo.tier, "cross");
+          var bTier = String(bo.tier || bo.proof_tier || "CANDIDATE").toUpperCase();
+          var bScore = bo.score != null ? (bo.score <= 1 ? Math.round(bo.score * 100) : Math.round(bo.score)) : null;
+          addEdge(fc.id, tc.id, {
+            id: bo.id,
+            targetId: tc.id,
+            targetName: tc.title || tc.name || tc.id,
+            targetCorpus: tc.corpus || "external",
+            tier: bTier,
+            bondType: bt,
+            scope: fc.corpus !== tc.corpus ? "cross" : "internal",
+            kind: "dna-bond",
+            label: bo.matched_term || bt,
+            why: bo.evidence_quote || bo.why || "",
+            sources: fc.source_url ? [fc.source_url] : [],
+            bridgeId: bo.bridge_id || null,
+            score: bScore
+          });
+          addEdge(tc.id, fc.id, {
+            id: bo.id,
+            targetId: fc.id,
+            targetName: fc.title || fc.name || fc.id,
+            targetCorpus: fc.corpus || "external",
+            tier: bTier,
+            bondType: bt,
+            scope: fc.corpus !== tc.corpus ? "cross" : "internal",
+            kind: "dna-bond",
+            label: bo.matched_term || bt,
+            why: bo.evidence_quote || bo.why || "",
+            sources: tc.source_url ? [tc.source_url] : [],
+            bridgeId: bo.bridge_id || null,
+            score: bScore
+          });
+        }
+      });
 
-      var dnaStrands = data.dna.strands.map(function (st) {
-        var rungs = (st.rungs || st.bond_ids || []).map(function (r, idx) {
+      dnaStrands = data.dna.strands.map(function (st) {
+        var rawRungs = st.rung_bond_ids || st.rungs || st.bond_ids || [];
+        var rungs = rawRungs.map(function (r, idx) {
           var bond = typeof r === "string" ? dnaBondMap[r] : r;
           if (!bond) return null;
-          var lc = dnaCellMap[bond.left_cell_id || bond.from_cell_id] || {};
-          var rc = dnaCellMap[bond.right_cell_id || bond.to_cell_id] || {};
+          var lc = dnaCellMap[bond.from_cell || bond.left_cell_id || bond.from_cell_id] || {};
+          var rc = dnaCellMap[bond.to_cell || bond.right_cell_id || bond.to_cell_id] || {};
+          // Respect cell.rail ("ANCHOR" vs "ECHO") when orienting left/right
+          if (lc.rail === "ECHO" && rc.rail === "ANCHOR") {
+            var tmp = lc; lc = rc; rc = tmp;
+          }
+          var rawScore = bond.collision_score != null ? bond.collision_score : bond.score;
+          var normScore = rawScore != null ? (rawScore <= 1 ? Math.round(rawScore * 100) : Math.round(rawScore)) : null;
           return {
             id: bond.id || (st.id + ":rung:" + idx),
             tier: String(bond.tier || bond.proof_tier || "CANDIDATE").toUpperCase(),
             bondType: bond.bond_type || bond.type || deriveBondType(bond.kind, bond.tier, "cross"),
-            score: bond.collision_score != null ? bond.collision_score : null,
-            term: bond.label || bond.motif || bond.bond_type || "",
-            why: bond.why || bond.evidence_quote || "",
+            score: normScore,
+            term: bond.matched_term || bond.label || bond.motif || bond.bond_type || "",
+            why: bond.evidence_quote || bond.why || "",
             tierReason: bond.tier_reason || "",
-            source: bond.source || "",
+            source: bond.source || lc.source_url || rc.source_url || "",
             evidence: bond.evidence || [],
             bridgeId: bond.bridge_id || null,
             left: {
               corpus: lc.corpus || bond.left_corpus || "silas",
-              label: lc.label || lc.name || bond.left_label || "Anchor",
+              label: lc.title || lc.label || lc.name || bond.left_label || "Anchor",
               nodeId: lc.fractal_node_id || lc.id || null,
-              ref: lc.citation || lc.ref || null
+              ref: lc.source_url || lc.citation || lc.ref || null
             },
             right: {
               corpus: rc.corpus || bond.right_corpus || "sigil",
-              label: rc.label || rc.name || bond.right_label || "Echo",
+              label: rc.title || rc.label || rc.name || bond.right_label || "Echo",
               nodeId: rc.fractal_node_id || rc.id || null,
-              ref: rc.citation || rc.ref || null
+              ref: rc.source_url || rc.citation || rc.ref || null
             }
           };
         }).filter(Boolean);
         return {
           id: st.id,
-          name: st.name || st.title || st.id,
-          subtitle: st.subtitle || st.description || "",
-          rungs: rungs
+          name: st.title || st.name || st.id,
+          subtitle: st.motif ? ("Live SQLite DNA motif strand: " + st.motif + " (" + rungs.length + " graded bonds)") : (st.subtitle || ""),
+          rungs: rungs,
+          isDnaSpine: true
         };
-      });
+      }).filter(function (st) { return st.rungs.length > 0; });
 
-      return finalizeModel("dna-schema", dnaStrands, nodeMap, adjMap);
+      dnaStrands.sort(function (a, b) { return b.rungs.length - a.rungs.length; });
+      dnaMeta = {
+        cells: (data.dna.cells || []).length,
+        bonds: (data.dna.bonds || []).length,
+        strands: dnaStrands.length
+      };
     }
 
     // Synthesize strictly from live snapshot data (bridges + fractal links + weather_report)
@@ -471,9 +547,10 @@
     return finalizeModel("snapshot-live", strands, nodeMap, adjMap);
   }
 
-  function finalizeModel(sourceMode, strands, nodeMap, adjMap) {
+  function finalizeModel(sourceMode, strands, nodeMap, adjMap, dnaStrands, dnaMeta) {
     var strandMap = {};
     strands.forEach(function (st) { strandMap[st.id] = st; });
+    (dnaStrands || []).forEach(function (st) { strandMap[st.id] = st; });
 
     // Rank top hub cells by cross-corpus connectivity + total bonds
     var hubIds = Object.keys(adjMap).sort(function (a, b) {
@@ -489,6 +566,8 @@
     return {
       sourceMode: sourceMode,
       strands: strands,
+      dnaStrands: dnaStrands || [],
+      dnaMeta: dnaMeta || null,
       strandMap: strandMap,
       nodeMap: nodeMap,
       adjMap: adjMap,
@@ -641,14 +720,46 @@
     if (counts.CANDIDATE) summaryParts.push(counts.CANDIDATE + " CANDIDATE");
     if (counts.NEGATIVE) summaryParts.push(counts.NEGATIVE + " NEGATIVE CHECKS");
 
-    var svgHtml = buildHelixSvg(filteredRungs, activeRung ? activeRung.id : null);
+    destroyHelix3D();
+
+    // Optional compact selector for live D.dna motif strands
+    var dnaSelectHtml = "";
+    if (MODEL.dnaStrands && MODEL.dnaStrands.length) {
+      var isDnaSelected = !!strand.isDnaSpine;
+      var dnaOpts = MODEL.dnaStrands.map(function (ds) {
+        return '<option value="' + esc(ds.id) + '"' + (ds.id === strand.id ? " selected" : "") + '>' +
+          esc(ds.name + " (" + ds.rungs.length + ")") +
+        '</option>';
+      }).join("");
+      dnaSelectHtml =
+        '<select id="helix-dna-select" class="cw-select helix-dna-select' + (isDnaSelected ? " active" : "") + '" aria-label="Select live SQLite DNA motif strand">' +
+          '<option value="">DNA Spine Motifs (' + MODEL.dnaStrands.length + ')…</option>' +
+          dnaOpts +
+        '</select>';
+    }
+
+    var badgeText = MODEL.dnaMeta
+      ? ("Live D.dna · " + MODEL.dnaMeta.cells + " Cells · " + MODEL.dnaMeta.strands + " Strands")
+      : "Live Snapshot · DNA Ready";
+
+    var use3D = STATE.renderMode === "3d" && !!window.__CORPUSWEB_HELIX3D__;
+    var bodyHtml = use3D
+      ? '<div id="helix-3d-host" class="helix-3d-host"></div>'
+      : '<div class="helix-2d-bar">' +
+          '<span class="helix-2d-note">2D Schematic View</span>' +
+          '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D and 2D view">' +
+            '<button type="button" class="h3d-dim-btn" data-helix-dim="3d" aria-pressed="false">3D</button>' +
+            '<button type="button" class="h3d-dim-btn active" data-helix-dim="2d" aria-pressed="true">2D</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="helix-canvas-scroll">' + buildHelixSvg(filteredRungs, activeRung ? activeRung.id : null) + '</div>';
 
     stage.innerHTML =
       '<div class="helix-controls">' +
-        '<div class="helix-strand-bar" role="group" aria-label="Select DNA strand">' + strandPillsHtml + '</div>' +
+        '<div class="helix-strand-bar" role="group" aria-label="Select DNA strand">' + strandPillsHtml + dnaSelectHtml + '</div>' +
         '<div class="helix-filter-row">' +
           '<div class="helix-tier-bar" role="group" aria-label="Filter helix rungs by proof tier">' + tierBtnsHtml + '</div>' +
-          '<span class="helix-source-badge">' + (MODEL.sourceMode === "dna-schema" ? "Live D.dna Spine" : "Live Snapshot · DNA Ready") + '</span>' +
+          '<span class="helix-source-badge">' + esc(badgeText) + '</span>' +
         '</div>' +
         '<div class="helix-summary-strip">' +
           '<strong>' + esc(strand.name) + '</strong>' +
@@ -657,7 +768,7 @@
           '<span class="helix-summary-sub">' + esc(strand.subtitle) + '</span>' +
         '</div>' +
       '</div>' +
-      '<div class="helix-canvas-scroll">' + svgHtml + '</div>';
+      bodyHtml;
 
     // Bind strand pills
     stage.querySelectorAll("[data-strand-id]").forEach(function (btn) {
@@ -672,6 +783,21 @@
       });
     });
 
+    // Bind DNA spine motif selector
+    var dnaSel = $("helix-dna-select");
+    if (dnaSel) {
+      dnaSel.addEventListener("change", function () {
+        if (!dnaSel.value) return;
+        STATE.strandId = dnaSel.value;
+        STATE.tierFilter = "ALL";
+        STATE.selectedRungId = null;
+        renderHelixView();
+        setHash("helix=" + encodeURIComponent(STATE.strandId));
+        var st = MODEL.strandMap[STATE.strandId];
+        if (st && st.rungs.length) selectHelixRung(st.rungs[0].id, true);
+      });
+    }
+
     // Bind tier filter buttons
     stage.querySelectorAll("[data-helix-tier]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -680,30 +806,54 @@
       });
     });
 
-    // Bind rung clicks
-    stage.querySelectorAll("[data-rung-id]").forEach(function (el) {
-      var activate = function (e) {
-        if (e.target && e.target.closest && e.target.closest("[data-cell-jump]")) return;
-        selectHelixRung(el.getAttribute("data-rung-id"), false);
-      };
-      el.addEventListener("click", activate);
-      el.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(e); }
+    if (use3D) {
+      var host3d = $("helix-3d-host");
+      var initRungId = activeRung ? activeRung.id : (filteredRungs.length ? filteredRungs[0].id : null);
+      activeHelix3D = window.__CORPUSWEB_HELIX3D__.mountHelix3D(host3d, {
+        rungs: filteredRungs,
+        activeRungId: initRungId,
+        corpusColor: corpusColor,
+        corpusName: corpusName,
+        onSelectRung: function (rid) { selectHelixRung(rid, false); },
+        onSwitch2D: function () {
+          STATE.renderMode = "2d";
+          renderHelixView();
+        }
       });
-    });
+    } else {
+      // Bind 2D -> 3D button
+      stage.querySelectorAll('[data-helix-dim="3d"]').forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          STATE.renderMode = "3d";
+          renderHelixView();
+        });
+      });
 
-    // Bind nucleotide endpoint clicks -> jump to Cell View
-    stage.querySelectorAll("[data-cell-jump]").forEach(function (el) {
-      var jump = function (e) {
-        e.stopPropagation();
-        var nid = el.getAttribute("data-cell-jump");
-        if (nid) setMode("cell", { cellId: nid });
-      };
-      el.addEventListener("click", jump);
-      el.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); jump(e); }
+      // Bind 2D rung clicks
+      stage.querySelectorAll("[data-rung-id]").forEach(function (el) {
+        var activate = function (e) {
+          if (e.target && e.target.closest && e.target.closest("[data-cell-jump]")) return;
+          selectHelixRung(el.getAttribute("data-rung-id"), false);
+        };
+        el.addEventListener("click", activate);
+        el.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(e); }
+        });
       });
-    });
+
+      // Bind 2D nucleotide endpoint clicks -> jump to Cell View
+      stage.querySelectorAll("[data-cell-jump]").forEach(function (el) {
+        var jump = function (e) {
+          e.stopPropagation();
+          var nid = el.getAttribute("data-cell-jump");
+          if (nid) setMode("cell", { cellId: nid });
+        };
+        el.addEventListener("click", jump);
+        el.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); jump(e); }
+        });
+      });
+    }
 
     // Sync inspector with active rung (or first rung so inspector is immediately informative)
     if (activeRung) {
@@ -877,6 +1027,7 @@
     if (!rung) return;
     STATE.selectedRungId = rung.id;
     highlightActiveRungSvg(rung.id);
+    if (activeHelix3D && activeHelix3D.setActiveRung) activeHelix3D.setActiveRung(rung.id);
     renderRungInspector(rung, strand);
     if (!silent) {
       setHash("helix=" + encodeURIComponent(strand.id) + "&rung=" + encodeURIComponent(rung.id));
@@ -1058,7 +1209,18 @@
       '</option>';
     }).join("");
 
-    var svgHtml = buildCellSvg(node, edges);
+    destroyCell3D();
+    var use3D = STATE.renderMode === "3d" && !!window.__CORPUSWEB_HELIX3D__;
+    var cellBodyHtml = use3D
+      ? '<div id="cell-3d-host" class="cell-3d-host"></div>'
+      : '<div class="helix-2d-bar">' +
+          '<span class="helix-2d-note">2D Schematic View</span>' +
+          '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D and 2D view">' +
+            '<button type="button" class="h3d-dim-btn" data-cell-dim="3d" aria-pressed="false">3D</button>' +
+            '<button type="button" class="h3d-dim-btn active" data-cell-dim="2d" aria-pressed="true">2D</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="cell-canvas-wrap">' + buildCellSvg(node, edges) + '</div>';
 
     stage.innerHTML =
       '<div class="cell-controls">' +
@@ -1074,7 +1236,7 @@
           '<span class="cell-port-summary">' + edges.length + ' live membrane ' + (edges.length === 1 ? "port" : "ports") + '</span>' +
         '</div>' +
       '</div>' +
-      '<div class="cell-canvas-wrap">' + svgHtml + '</div>';
+      cellBodyHtml;
 
     // Bind breadcrumb buttons
     stage.querySelectorAll("[data-trail-id]").forEach(function (btn) {
@@ -1091,17 +1253,39 @@
       });
     }
 
-    // Bind membrane port clicks -> hop to neighboring cell!
-    stage.querySelectorAll("[data-port-target]").forEach(function (el) {
-      var hop = function () {
-        var tid = el.getAttribute("data-port-target");
-        if (tid) openCell(tid);
-      };
-      el.addEventListener("click", hop);
-      el.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); hop(); }
+    if (use3D) {
+      var cellHost = $("cell-3d-host");
+      activeCell3D = window.__CORPUSWEB_HELIX3D__.mountCell3D(cellHost, {
+        node: node,
+        edges: edges,
+        corpusColor: corpusColor,
+        corpusName: corpusName,
+        onHopCell: function (tid) { openCell(tid); },
+        onSwitch2D: function () {
+          STATE.renderMode = "2d";
+          renderCellView(node);
+        }
       });
-    });
+    } else {
+      stage.querySelectorAll('[data-cell-dim="3d"]').forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          STATE.renderMode = "3d";
+          renderCellView(node);
+        });
+      });
+
+      // Bind 2D membrane port clicks -> hop to neighboring cell!
+      stage.querySelectorAll("[data-port-target]").forEach(function (el) {
+        var hop = function () {
+          var tid = el.getAttribute("data-port-target");
+          if (tid) openCell(tid);
+        };
+        el.addEventListener("click", hop);
+        el.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); hop(); }
+        });
+      });
+    }
 
     renderCellInspector(node, edges);
   }
