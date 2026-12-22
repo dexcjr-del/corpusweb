@@ -847,7 +847,7 @@
     if (EX() && typeof EX().syncAtlasDisplay === "function") {
       EX().syncAtlasDisplay(isAtlas);
     } else {
-      if (mapSvg) mapSvg.hidden = !isAtlas;
+      if (mapSvg) { mapSvg.style.display = isAtlas ? "" : "none"; if (isAtlas) mapSvg.removeAttribute("hidden"); else mapSvg.setAttribute("hidden", ""); }
       if (orbStage) orbStage.hidden = true;
       if (pill2d) pill2d.hidden = true;
     }

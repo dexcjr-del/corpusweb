@@ -1673,7 +1673,11 @@
     var showOrbital = isAtlasMode && ATLAS_DIM === "3d" && !drilled && !!ORBITAL_HANDLE;
 
     if (orbStage) orbStage.hidden = !showOrbital;
-    if (mapSvg) mapSvg.hidden = !isAtlasMode || showOrbital;
+    if (mapSvg) {
+      var hideSvg = !isAtlasMode || showOrbital;
+      mapSvg.style.display = hideSvg ? "none" : "";
+      if (hideSvg) mapSvg.setAttribute("hidden", ""); else mapSvg.removeAttribute("hidden");
+    }
     if (pill2d) pill2d.hidden = !isAtlasMode || showOrbital;
     if (zoomBar) zoomBar.hidden = !isAtlasMode || showOrbital;
     if (ORBITAL_HANDLE) ORBITAL_HANDLE.setActive(showOrbital);
