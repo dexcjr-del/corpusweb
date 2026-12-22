@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T04:30:16Z",
-  "generated_at_et": "2026-12-21 11:30 PM ET",
+  "generated_at_utc": "2026-12-22T05:00:10Z",
+  "generated_at_et": "2026-12-22 12:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "a0b6e0058f8a7e257b14922970b59e73d1a83852900d835471ff2c31ccafe34d",
+    "corpus_web.db": "09e68961a6a2e8128656e8f742cbda9178c1809277a21e327da027a363d42272",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1334,7 +1334,7 @@
   },
   "counters": {
     "web_candidates_total": 5850,
-    "web_candidates_ungraded": 5719,
+    "web_candidates_ungraded": 5659,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1362,8 +1362,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T03:18:10Z",
-    "web_scout_facts_total": 78,
-    "web_scout_facts_graded": 77,
+    "web_scout_facts_total": 115,
+    "web_scout_facts_graded": 114,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 18,
@@ -2152,6 +2152,376 @@
       "graded_at": "2026-12-22T04:19:23Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Spiritualism_%28movement%29"
+    },
+    {
+      "id": "orfree-12fca4536570bf97",
+      "title": "Ronnie James Dio popularized the 'horns' hand gesture in heavy metal from 1979 with Black Sabbath, a sign rooted in the Italian 'malocchio' (evil eye) protective gesture his grandmother used, linking music to the sigil c",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio"
+    },
+    {
+      "id": "orfree-68ecad96d8041b18",
+      "title": "Pumapunku's H-shaped blocks and precise stonework at Tiwanaku (c. 536–600 CE) are cited in sacred-geometry literature as examples of pre-Columbian geometric planning.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku"
+    },
+    {
+      "id": "orfree-79211d8f0a10c3f3",
+      "title": "In the late 1960s, Leonard Baum developed the mathematics of Markov chains at the Institute for Defense Analyses, providing the statistical foundation for hidden Markov models used in speech recognition and later in comp",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Speech_recognition"
+    },
+    {
+      "id": "orfree-366bcb1a94fa98ee",
+      "title": "Rick Strassman's 1990–1995 DMT studies at the University of New Mexico, documented in his 2000 book DMT: The Spirit Molecule, measured subjective consciousness effects and linked them to reports of entity contact and nea",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    },
+    {
+      "id": "orfree-8cb93cf39a97d3c2",
+      "title": "Western esotericism includes the Hermetic Order of the Golden Dawn, founded in 1888, whose rituals and symbolism drew directly on apocryphal and mythic traditions such as the Enochian system attributed to John Dee and Ed",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Western_esotericism"
+    },
+    {
+      "id": "orfree-2992e52729c059f6",
+      "title": "Frank Olson, a US Army bioweapons researcher, died in 1953 after being covertly dosed with LSD under the CIA's MKUltra program; the 1975 Rockefeller Commission report documented the program's mind-control experiments.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Frank_Olson"
+    },
+    {
+      "id": "orfree-a8825712b26942c4",
+      "title": "In 1962, the Marsh Chapel Experiment administered psilocybin to divinity students to study mystical experiences, linking LSD-class psychedelics to consciousness research.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LSD"
+    },
+    {
+      "id": "orfree-e577a94af6c68d03",
+      "title": "The Eleusinian Mysteries, an ancient Greek religious initiation cult centered at Eleusis, promised initiates a blessed afterlife and were tied to the myth of Demeter and Persephone as described in the Homeric Hymn to Dem",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion"
+    },
+    {
+      "id": "orfree-a3e57b25da14196c",
+      "title": "Sacsayhuamán's megalithic walls were constructed by the Inca under Pachacuti in the 15th century CE and feature precisely fitted stones without mortar, a construction method comparable to sacred-geometry principles appli",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+    },
+    {
+      "id": "orfree-f2d9662cb581cf2b",
+      "title": "Enochian magic includes Choronzon as a part, linking occult ceremonial practice to the specific demonic entity described in John Dee's 16th-century angelic conversations.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1115585"
+    },
+    {
+      "id": "orfree-3437e171868c0451",
+      "title": "The Zohar, a foundational Kabbalistic text first circulated in 13th-century Spain by Moses de León, describes fallen angels such as Samael and Azazel, linking Jewish mysticism to apocryphal angelology.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-8590e0c7a8c0a201",
+      "title": "The Etruscan religion corpus includes the Liber Linteus, a linen book dated to the 3rd century BCE discovered in Egypt and now housed in the Zagreb Archaeological Museum, linking Etruscan religious practice to ancient-hi",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11884379"
+    },
+    {
+      "id": "orfree-c3e9b06758dad7e0",
+      "title": "Hermeticism's Corpus Hermeticum, dating to the 2nd-3rd century CE, influenced Renaissance religious thought and shares gnostic themes with Mandaeism, linking esoteric religion to ancient mystical traditions.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-0fca83fe98ee73a7",
+      "title": "C. Peter Wagner's spiritual mapping methodology, described in the article, targets occult practitioners such as witches and Freemasons, linking spiritual warfare to occultism.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spiritual_mapping"
+    },
+    {
+      "id": "orfree-fe7ccbe953c036ca",
+      "title": "In the 1994 Ariel School UFO incident in Ruwa, Zimbabwe, over 60 schoolchildren reported seeing a landed craft and beings, linking the uap-strangeness corpus to consciousness through contemporaneous Harvard psychiatrist ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ariel_School_UFO_incident"
+    },
+    {
+      "id": "orfree-95c5bdfacbba569b",
+      "title": "Samuel Liddell MacGregor Mathers (1854–1918), co-founder of the Hermetic Order of the Golden Dawn, translated The Key of Solomon (1888), a medieval grimoire whose sigils and angelic invocations bridge deep-history occult",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Liddell_MacGregor_Mathers"
+    },
+    {
+      "id": "orfree-824b6ba9be1f893b",
+      "title": "Lady Gaga's 2011 single 'Born This Way' samples the melody of Madonna's 1989 song 'Express Yourself', linking pop music to pop music history and copyright disputes.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19848"
+    },
+    {
+      "id": "orfree-3e7d5d7604acbeb9",
+      "title": "Psychology's historical roots include the work of Carl Jung, whose theory of archetypes and the collective unconscious influenced later occult and sigil-based practices that treat symbolic images as psychological activat",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psychology"
+    },
+    {
+      "id": "orfree-b9620b05640e4c64",
+      "title": "Hermeticism, rooted in the Corpus Hermeticum attributed to Hermes Trismegistus (c. 2nd–3rd century CE), directly influenced Renaissance ceremonial magic through figures such as Marsilio Ficino and Heinrich Cornelius Agri",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-622e067e86d6b2a3",
+      "title": "The Copper Scroll (3Q15, dated c. 25–100 CE, found at Qumran Cave 3) lists hidden treasure locations and is an apocryphal Jewish text linked to ancient-history archaeology.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Copper_Scroll"
+    },
+    {
+      "id": "orfree-31b4b22932ede7bb",
+      "title": "The Wikipedia article 'Crossroads (folklore)' names Hecate, the Greek goddess of crossroads, magic, and witchcraft, linking the occult corpus to the religion corpus through a specific deity associated with liminal spaces",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29"
+    },
+    {
+      "id": "orfree-0e59afb63436bf58",
+      "title": "The Book of Enoch, an apocryphal text dated to the 3rd–1st century BCE, describes the Watchers and fallen angels, a mythic framework echoed in later occult and religious traditions and preserved in the Ethiopian Orthodox",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q220890"
+    },
+    {
+      "id": "orfree-1dbcc5569257dd3d",
+      "title": "Mycenaean religion is classified as part of Ancient Greek religion, linking Bronze Age archaeological culture to classical religious tradition.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q20949661"
+    },
+    {
+      "id": "orfree-09ec53ef21fb6653",
+      "title": "Operation CHAOS (1967–1974) was a CIA domestic surveillance program targeting anti-war and civil-rights groups, placing U.S. intelligence operations inside 20th-century American social history.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Operation_CHAOS"
+    },
+    {
+      "id": "orfree-b3ea423bc07f0874",
+      "title": "Roger Sperry's split-brain research at Caltech in the 1960s demonstrated lateralized consciousness, earning him the 1981 Nobel Prize in Physiology or Medicine.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Split-brain"
+    },
+    {
+      "id": "orfree-64681d9e30991668",
+      "title": "Vic Tandy's 1998 investigation of a 'haunted' laboratory at Coventry University linked infrasound at approximately 19 Hz to ghost sightings and anxiety, a physical measurement relevant to UAP-strangeness reports.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vic_Tandy"
+    },
+    {
+      "id": "orfree-bc695390d33470c8",
+      "title": "The 1947 Roswell incident involved Project Mogul, a classified U.S. Army Air Forces program using high-altitude balloon arrays to detect Soviet nuclear tests, linking UAP strangeness to a declassified Cold War science pr",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roswell_incident"
+    },
+    {
+      "id": "orfree-e45a3bff2bd1dfb8",
+      "title": "Roger Wolcott Sperry's split-brain research (1960s, Caltech) demonstrated hemispheric lateralization of consciousness, providing an empirical basis for studies of divided awareness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry"
+    },
+    {
+      "id": "orfree-267a85eba46f5d7d",
+      "title": "Kabbalistic texts such as the Zohar (13th century) describe fallen angels like Samael and Azazel, linking apocryphal angelology to Jewish mystical tradition.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-0665a57922928d35",
+      "title": "Kabbalah describes the Nephilim as offspring of the 'sons of God' and 'daughters of men' in Genesis 6:1-4, connecting apocryphal myth to ancient-history textual traditions.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-52a0159a05e9a0fb",
+      "title": "The Wikipedia article on Kabbalah notes Elijah Benamozegh explicitly praised Zoroastrianism alongside Christianity, Islam, and Hinduism, linking Jewish mysticism to Zoroastrian religious concepts.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-0e030407953bad18",
+      "title": "The Etruscan religion corpus, centered on the sacred texts known as the Etrusca Disciplina, was absorbed into Roman state religion during the Roman Kingdom and Republic, linking Etruscan religious practice to ancient Rom",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Etruscan_religion"
+    },
+    {
+      "id": "orfree-bd22a3ec6478bb3b",
+      "title": "The Temple of Jupiter at Baalbek contains the Trilithon, three megalithic blocks each estimated at over 800 tons, quarried and moved during the Roman Imperial period (1st century CE).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Baalbek"
+    },
+    {
+      "id": "orfree-77eb281b64fd77d5",
+      "title": "Chaos magic draws on ceremonial magic, linking the occult corpus to the religion corpus through shared ritual practices.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-9d03f9be47402f6a",
+      "title": "The American Academy of Arts and Sciences was founded in 1780 during the American Revolutionary War; its 1780 charter incorporated John Adams, James Bowdoin, and John Hancock among its founders.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/American_Academy_of_Arts_and_Sciences"
+    },
+    {
+      "id": "orfree-15d42ee48b0e0b88",
+      "title": "Kabbalah describes the demonic realm as illusory in origin but apparent in material Creation, linking Jewish mysticism to concepts of consciousness and perception.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-d2c6e611ff5bd667",
+      "title": "The Watchers are described in the Book of Enoch (1 Enoch), an apocryphal text, as angels who descended to Mount Hermon and took human wives.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:52:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Watcher_%28angel%29"
     }
   ],
   "recent_candidates": [
@@ -37940,9 +38310,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 11:30 PM ET",
-    "previous_snapshot_et": "2026-12-21 10:43 PM ET",
-    "next_scheduled_et": "2026-12-22 12:00 AM ET",
+    "last_pulse_et": "2026-12-22 12:00 AM ET",
+    "previous_snapshot_et": "2026-12-21 11:30 PM ET",
+    "next_scheduled_et": "2026-12-22 12:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
