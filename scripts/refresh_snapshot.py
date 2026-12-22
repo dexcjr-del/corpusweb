@@ -1836,6 +1836,28 @@ def retire_confessionals(snap: dict, routing: dict) -> dict:
     return snap
 
 
+# Public-safety scrub: internal fleet hostnames must never appear in the public snapshot.
+_HOST_SCRUB = [
+    (re.compile(r"\bBee discovery engine\b"), "Discovery engine"),
+    (re.compile(r"\bBee discovery-engine\b"), "Discovery engine"),
+    (re.compile(r"\bBee's discovery engine\b"), "the discovery engine"),
+    (re.compile(r"\bBee corpusweb-autopublish\b"), "corpusweb autopublish"),
+    (re.compile(r"\bBee\b"), "the discovery host"),
+]
+
+
+def scrub_internal_hostnames(obj):
+    if isinstance(obj, dict):
+        return {k: scrub_internal_hostnames(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [scrub_internal_hostnames(v) for v in obj]
+    if isinstance(obj, str) and re.search(r"\bBee\b", obj):
+        for rx, repl in _HOST_SCRUB:
+            obj = rx.sub(repl, obj)
+        return obj
+    return obj
+
+
 def audit(snap: dict) -> list[str]:
     problems = []
     txt = json.dumps(snap, ensure_ascii=False)
@@ -1857,6 +1879,8 @@ def audit(snap: dict) -> list[str]:
         if n.get("corpus") == RETIRED_CORPUS or n.get("id") == RETIRED_CORPUS:
             problems.append("retired corpus still a fractal corpus: " + n["id"])
             break
+    if re.search(r"\bBee\b", json.dumps(snap, ensure_ascii=False)):
+        problems.append("internal hostname present")
     return problems
 
 
@@ -1886,6 +1910,7 @@ def main() -> None:
     now_et = datetime.now(timezone.utc).astimezone(ET)
     snap["growth"] = compute_growth(prev, snap, now_et)
     snap["growth"]["nemo_verdict_files"] = nemo.get("files", [])
+    snap = scrub_internal_hostnames(snap)
     problems = audit(snap)
     summary = {
         "generated_at_et": snap["generated_at_et"],
