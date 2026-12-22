@@ -1713,7 +1713,7 @@
 
 
   /* ========================================================================
-   * 3D ORBITAL BRAIN ATLAS (Pass 7 — folded into Atlas 3D | 2D)
+   * 3D ORBITAL BRAIN ATLAS (Pass 7 — folded into Atlas; Pass 7b — sole Atlas view, N corpora)
    * Renders all live fractal.nodes + dna.cells in concentric tilted orbital
    * ring-galaxies with live cross-corpus arcs, frosted cluster chips, and
    * Overview / Orbit / Pan camera controls.
@@ -1755,6 +1755,86 @@
     return validSet["confessionals"] ? "confessionals" : Object.keys(validSet)[0] || "silas";
   }
 
+  // Golden-angle distinct palette for corpora that arrive without a color or share one
+  var ORBITAL_PALETTE = [
+    "#f2c14e", "#3fd27a", "#ff9f43", "#ff6fb5", "#b28dff", "#4cc9f0",
+    "#ff7a6b", "#9be15d", "#6ea8ff", "#f7e06e", "#e58cff", "#4fe0c4",
+    "#ffb38a", "#c3d64a", "#8f9bff", "#ff8fd0", "#7fd8ff", "#d9b38c",
+    "#b5f2a8", "#ffa3a3", "#a0c4ff", "#f4d35e", "#c77dff", "#80ed99"
+  ];
+
+  function ensureDistinctClusterColors(clusters) {
+    var used = {};
+    var pi = 0;
+    clusters.forEach(function (c) {
+      var col = String(c.color || "").toLowerCase();
+      if (!col || used[col]) {
+        while (pi < ORBITAL_PALETTE.length && used[ORBITAL_PALETTE[pi].toLowerCase()]) pi++;
+        if (pi < ORBITAL_PALETTE.length) { col = ORBITAL_PALETTE[pi].toLowerCase(); pi++; }
+        else {
+          var hue = (c._idx * 137.508 + 20) % 360;
+          col = "hsl(" + Math.round(hue) + ", 78%, 66%)";
+        }
+        c.color = col;
+        c.particles.forEach(function (p) { if (p.isDna || !p.color) p.color = col; });
+      }
+      used[col] = true;
+    });
+  }
+
+  // Concentric orbital layout for any number of corpora.
+  // Largest corpora sit toward the middle; the rest fill successive rings whose
+  // capacity grows with circumference, so clusters never overlap.
+  function layoutOrbitalClusters(clusters) {
+    var n = clusters.length;
+    var order = clusters.map(function (c, i) { c._idx = i; return c; }).sort(function (a, b) {
+      if (!!b.sovereign !== !!a.sovereign) return b.sovereign ? 1 : -1;
+      if (b.count !== a.count) return b.count - a.count;
+      return a._idx - b._idx;
+    });
+    var GAP = 26;
+    order.forEach(function (c) {
+      var k = Math.sqrt(Math.max(1, c.count));
+      c.radius = clamp(30 + k * 2.6, 34, 120);
+      c.dome = clamp(c.radius * 0.26, 10, 30);
+    });
+    if (n === 1) { order[0].cx = 0; order[0].cz = 0; return; }
+
+    // Decide ring membership
+    var rings = [];
+    var idx = 0;
+    // rings hold 5..8 clusters; first ring sized to count
+    while (idx < n) {
+      var ringNo = rings.length;
+      var cap = ringNo === 0 ? Math.min(n, n <= 8 ? n : 6) : Math.min(n - idx, 6 + ringNo * 3);
+      rings.push(order.slice(idx, idx + cap));
+      idx += cap;
+    }
+    var prevOuter = 0;
+    rings.forEach(function (ring, ri) {
+      var maxR = 0;
+      ring.forEach(function (c) { maxR = Math.max(maxR, c.radius); });
+      var m = ring.length;
+      var ringR;
+      if (m === 1 && ri === 0) {
+        ring[0].cx = 0; ring[0].cz = 0;
+        prevOuter = ring[0].radius + GAP;
+        return;
+      }
+      // radius needed so neighbours on this ring don't touch
+      var needNeighbour = m > 1 ? (2 * maxR + GAP) / (2 * Math.sin(Math.PI / m)) : 0;
+      ringR = Math.max(needNeighbour, prevOuter + maxR + (ri === 0 ? 0 : GAP));
+      if (ri === 0) ringR = Math.max(ringR, maxR * 1.35);
+      var phase = -Math.PI / 2 + ri * (Math.PI / Math.max(1, m)) * 0.5;
+      ring.forEach(function (c, j) {
+        var a = phase + (j / m) * Math.PI * 2;
+        c.cx = Math.cos(a) * ringR;
+        c.cz = Math.sin(a) * ringR;
+      });
+      prevOuter = ringR + maxR;
+    });
+  }
+
   function mountOrbitalBrain3D(container, opts) {
     opts = opts || {};
     var snap = opts.snapshot || {};
@@ -1784,11 +1864,7 @@
       var lm = landmasses[li];
       var lid = lm.id;
       validClusters[lid] = true;
-      var preset = PRESET_POS[lid];
-      if (!preset) {
-        var ang = (li / Math.max(1, landmasses.length)) * Math.PI * 2;
-        preset = { x: Math.cos(ang) * 165, z: Math.sin(ang) * 145, r: 68, dome: 20 };
-      }
+      var preset = PRESET_POS[lid] || { x: 0, z: 0, r: 68, dome: 20 };
       var cl = {
         id: lid,
         name: lm.name || lid,
@@ -1874,6 +1950,25 @@
       dclObj.count++;
       dclObj.dnaCount++;
     }
+
+    // 2b. Layout: keep the hand-tuned Pass 7 arrangement only for the exact original six;
+    // any other corpus set (e.g. 12-18+ expanded topical corpora) gets a computed
+    // concentric orbital layout sized by item count, with distinct colors.
+    var ORIGINAL_SIX = ["silas", "science", "history", "music", "sigil", "confessionals"];
+    var usePreset = clusters.length === 6 && ORIGINAL_SIX.every(function (k) { return !!validClusters[k]; });
+    var sceneExtent = 360;
+    if (!usePreset && clusters.length) {
+      layoutOrbitalClusters(clusters);
+    }
+    ensureDistinctClusterColors(clusters);
+    (function () {
+      var ext = 0;
+      clusters.forEach(function (c) {
+        ext = Math.max(ext, Math.sqrt(c.cx * c.cx + c.cz * c.cz) + c.radius + 14);
+      });
+      sceneExtent = Math.max(360, ext);
+    })();
+    var fitFactor = 360 / sceneExtent;
 
     // 3. Position each cluster's particles in concentric terraced orbital rings (Company Brain signature!)
     var GOLDEN_ANGLE = 2.399963229728653;
@@ -2061,7 +2156,7 @@
     topHint.textContent = "Drag to orbit · Shift+drag to pan · Scroll to zoom · Click cluster or particle";
     container.appendChild(topHint);
 
-    // Bottom-left frosted camera pill (Overview | Orbit | Pan  |  3D | 2D)
+    // Bottom-left frosted camera pill (Overview | Orbit | Pan | − +)
     var hud = document.createElement("div");
     hud.className = "orb3d-hud";
     hud.setAttribute("role", "toolbar");
@@ -2071,10 +2166,8 @@
       '<button type="button" class="h3d-btn" data-orb-nav="orbit" title="Drag to orbit in 3D">Orbit</button>' +
       '<button type="button" class="h3d-btn" data-orb-nav="pan" title="Drag to pan across the orbital disc">Pan</button>' +
       '<span class="h3d-sep" aria-hidden="true"></span>' +
-      '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D Orbital Brain and 2D Classic Atlas">' +
-        '<button type="button" class="h3d-dim-btn active" data-orb-dim="3d" aria-pressed="true">3D</button>' +
-        '<button type="button" class="h3d-dim-btn" data-orb-dim="2d" aria-pressed="false">2D</button>' +
-      '</div>';
+      '<button type="button" class="h3d-btn orb3d-zoom-btn" data-orb-zoom="out" title="Zoom out" aria-label="Zoom out">&minus;</button>' +
+      '<button type="button" class="h3d-btn orb3d-zoom-btn" data-orb-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>';
     container.appendChild(hud);
 
     // Hover tooltip (reuses existing .helix3d-tooltip)
@@ -2141,12 +2234,11 @@
         updateNavButtons();
         return;
       }
-      var dimBtn = ev.target.closest("[data-orb-dim]");
-      if (dimBtn) {
-        var dim = dimBtn.getAttribute("data-orb-dim");
-        if (dim === "2d" && typeof opts.onSwitchTo2D === "function") {
-          opts.onSwitchTo2D();
-        }
+      var zoomBtn = ev.target.closest("[data-orb-zoom]");
+      if (zoomBtn) {
+        markInteracted();
+        var zf = zoomBtn.getAttribute("data-orb-zoom") === "in" ? 1.22 : 1 / 1.22;
+        cam.tZoom = clamp(cam.tZoom * zf, 0.55, 2.65);
       }
     });
 
@@ -2305,15 +2397,16 @@
       var sinY = Math.sin(cam.yaw), cosY = Math.cos(cam.yaw);
       var sinP = Math.sin(cam.pitch), cosP = Math.cos(cam.pitch);
       var fov = 920;
-      var baseScale = (Math.min(W, H) / 620) * cam.zoom;
+      // Scale down proportionally when expanded corpora push the disc past the original extent
+      var baseScale = (Math.min(W, H) / 620) * cam.zoom * fitFactor;
       var cx = W * 0.5 + cam.panX;
       var cy = H * 0.53 + cam.panY;
 
       // 2. Architectural concentric orbital guide rings
-      drawGuideRing(355, -2, "rgba(255, 255, 255, 0.14)", 1.0, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
-      drawGuideRing(340, -2, "rgba(255, 255, 255, 0.06)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true);
-      drawGuideRing(235, -2, "rgba(255, 255, 255, 0.075)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
-      drawGuideRing(122, -2, "rgba(242, 193, 78, 0.11)", 0.85, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+      drawGuideRing(0.9861 * sceneExtent, -2, "rgba(255, 255, 255, 0.14)", 1.0, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+      drawGuideRing(0.9444 * sceneExtent, -2, "rgba(255, 255, 255, 0.06)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true);
+      drawGuideRing(0.6528 * sceneExtent, -2, "rgba(255, 255, 255, 0.075)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+      drawGuideRing(0.3389 * sceneExtent, -2, "rgba(242, 193, 78, 0.11)", 0.85, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
 
       var activeCluster = hoveredClusterId || selectedClusterId;
       for (var cri = 0; cri < clusters.length; cri++) {
@@ -2441,10 +2534,23 @@
         }
       }
 
-      // 6. Floating dark frosted cluster label chips (collision-free!)
+      // 6. Floating dark frosted cluster label chips (collision-resolved for any corpus count)
       chipRects = [];
       var placed = [];
-      ctx.font = "600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+      var dense = W < 560 && clusters.length > 8;
+      var compact = clusters.length > 10 || W < 560;
+      var chipFont = dense ? 9 : (compact ? (W < 560 ? 10 : 10.5) : 11.5);
+      var chipH = dense ? 17 : (compact ? 20 : 24);
+      ctx.font = "600 " + chipFont + "px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+      var maxLabelW = dense ? 70 : (W < 560 ? 92 : 150);
+
+      function chipHits(x, y, w, h) {
+        for (var pl = 0; pl < placed.length; pl++) {
+          var r0 = placed[pl];
+          if (!(x + w + 4 < r0.x || x > r0.x + r0.w + 4 || y + h + 3 < r0.y || y > r0.y + r0.h + 3)) return true;
+        }
+        return false;
+      }
 
       // Sort clusters front-to-back so front chips get priority
       var sortedClusters = clusters.map(function (c) {
@@ -2457,27 +2563,38 @@
         var c = scItem.clu;
         var isChipHot = (hoveredClusterId === c.id || selectedClusterId === c.id);
         var labelText = c.name;
+        while (labelText.length > 3 && ctx.measureText(labelText).width > maxLabelW) labelText = labelText.slice(0, -1);
+        if (labelText !== c.name) labelText = labelText.replace(/\s+$/, "") + "…";
         var countText = c.count.toLocaleString();
         var lw = ctx.measureText(labelText).width;
         var cw = ctx.measureText(countText).width;
-        var pw = Math.round(12 + 7 + 7 + lw + 10 + cw + 11);
-        var ph = 24;
+        var pw = dense ? Math.round(9 + 5 + 5 + lw + 8) : Math.round(12 + 7 + 7 + lw + 10 + cw + 11);
+        var ph = chipH;
 
-        var bx = clamp(Math.round(scItem.sx - pw * 0.5), 10, W - pw - 10);
-        var by = clamp(Math.round(scItem.sy - ph * 0.5), 38, H - ph - 52);
-
-        // Collision avoidance against already-placed chips
-        for (var tries = 0; tries < 6; tries++) {
-          var overlap = false;
-          for (var pl = 0; pl < placed.length; pl++) {
-            var r0 = placed[pl];
-            if (!(bx + pw + 6 < r0.x || bx > r0.x + r0.w + 6 || by + ph + 5 < r0.y || by > r0.y + r0.h + 5)) {
-              overlap = true;
-              by = clamp(by - (ph + 6), 38, H - ph - 52);
-              break;
+        var x0 = clamp(Math.round(scItem.sx - pw * 0.5), 6, W - pw - 6);
+        var y0 = clamp(Math.round(scItem.sy - ph * 0.5), 36, H - ph - 50);
+        var bx = x0, by = y0;
+        if (chipHits(bx, by, pw, ph)) {
+          // Spiral search for the nearest free slot (up, down, sideways)
+          var found = false;
+          var stepY = ph + 4;
+          for (var ring = 1; ring <= 14 && !found; ring++) {
+            var cands = [];
+            for (var k = -ring; k <= ring; k++) {
+              cands.push([0, -ring * stepY + 0]);
+              cands.push([k * (pw * 0.35), -ring * stepY]);
+              cands.push([k * (pw * 0.35), ring * stepY]);
+            }
+            cands.push([-ring * (pw * 0.3), 0]);
+            cands.push([ring * (pw * 0.3), 0]);
+            cands.sort(function (a, b2) { return (a[0] * a[0] + a[1] * a[1]) - (b2[0] * b2[0] + b2[1] * b2[1]); });
+            for (var ci2 = 0; ci2 < cands.length; ci2++) {
+              var tx = Math.round(x0 + cands[ci2][0]);
+              var ty = Math.round(y0 + cands[ci2][1]);
+              if (tx < 6 || tx + pw > W - 6 || ty < 36 || ty + ph > H - 50) continue;
+              if (!chipHits(tx, ty, pw, ph)) { bx = tx; by = ty; found = true; break; }
             }
           }
-          if (!overlap) break;
         }
 
         placed.push({ x: bx, y: by, w: pw, h: ph });
@@ -2504,19 +2621,21 @@
         // Corpus color dot
         ctx.fillStyle = c.color;
         ctx.beginPath();
-        ctx.arc(bx + 12, by + ph * 0.5, 3.5, 0, Math.PI * 2);
+        ctx.arc(bx + (dense ? 9 : 12), by + ph * 0.5, dense ? 3 : 3.5, 0, Math.PI * 2);
         ctx.fill();
 
         // Label text
         ctx.fillStyle = isChipHot ? "#ffffff" : "#eef2ff";
         ctx.textAlign = "left";
         ctx.textBaseline = "middle";
-        ctx.fillText(labelText, bx + 21, by + ph * 0.5 + 0.5);
+        ctx.fillText(labelText, bx + (dense ? 16 : 21), by + ph * 0.5 + 0.5);
 
         // Muted live count
-        ctx.fillStyle = isChipHot ? rgba(c.color, 0.95) : "rgba(186, 199, 232, 0.72)";
-        ctx.textAlign = "right";
-        ctx.fillText(countText, bx + pw - 9, by + ph * 0.5 + 0.5);
+        if (!dense) {
+          ctx.fillStyle = isChipHot ? rgba(c.color, 0.95) : "rgba(186, 199, 232, 0.72)";
+          ctx.textAlign = "right";
+          ctx.fillText(countText, bx + pw - 9, by + ph * 0.5 + 0.5);
+        }
         ctx.restore();
       }
 

@@ -249,7 +249,7 @@
     $("insp-kicker").textContent = "HOW TO READ THIS MAP";
     $("insp-close").hidden = true;
     var d = state.data;
-    var html = "<h2>Six corpora, one map</h2>" +
+    var html = "<h2>" + ((d.landmasses || []).length || 0) + " corpora, one map</h2>" +
       "<p>Each landmass is a separate corpus. Its evidence stays in its own store — nothing is merged. A numbered circle on a line counts the bridges between those two corpora.</p>" +
       "<h3>Proof tiers</h3><div class=\"badge-row\">" + TIERS.map(badge).join("") + "</div>" +
       "<p class=\"muted\">Use the filter at the top to isolate one tier. Proposed store edges stay <strong>CANDIDATE — UNGRADED</strong> until Local House Nemo grades them.</p>" +

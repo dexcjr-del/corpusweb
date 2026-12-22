@@ -433,6 +433,7 @@
   function current() { return F.path.length ? F.path[F.path.length - 1] : null; }
 
   function render() {
+    document.dispatchEvent(new CustomEvent("corpusweb:fractal-render", { detail: { depth: F.path.length } }));
     renderCrumbs();
     wireCamera();
     resetCamera();

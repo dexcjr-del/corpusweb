@@ -843,13 +843,13 @@
 
     var isAtlas = mode === "atlas";
     var orbStage = $("atlas-orbital-stage");
-    var pill2d = $("atlas-2d-pill");
     if (EX() && typeof EX().syncAtlasDisplay === "function") {
       EX().syncAtlasDisplay(isAtlas);
     } else {
-      if (mapSvg) { mapSvg.style.display = isAtlas ? "" : "none"; if (isAtlas) mapSvg.removeAttribute("hidden"); else mapSvg.setAttribute("hidden", ""); }
-      if (orbStage) orbStage.hidden = true;
-      if (pill2d) pill2d.hidden = true;
+      var frDrilled = !!(window.__CORPUSWEB_FRACTAL__ && window.__CORPUSWEB_FRACTAL__.state && window.__CORPUSWEB_FRACTAL__.state().path.length > 0);
+      var showDrillSvg = isAtlas && frDrilled;
+      if (mapSvg) { mapSvg.style.display = showDrillSvg ? "" : "none"; if (showDrillSvg) mapSvg.removeAttribute("hidden"); else mapSvg.setAttribute("hidden", ""); }
+      if (orbStage) orbStage.hidden = !(isAtlas && !frDrilled);
     }
     if (landList) landList.hidden = !isAtlas;
     if (mapEmpty && !isAtlas) mapEmpty.hidden = true;

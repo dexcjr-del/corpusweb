@@ -122,7 +122,12 @@
         if (idx > 0) extra[decodeURIComponent(kv.slice(0, idx))] = decodeURIComponent(kv.slice(idx + 1));
       });
 
-      if (main === "view=helix" || main.indexOf("helix=") === 0 || main === "view=cell" || main.indexOf("cell=") === 0) {
+      if (main === "view=atlas") {
+        closeModal(true);
+        if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
+        if (FR() && FR().state().path.length) FR().universe();
+        syncAtlasDisplay(true);
+      } else if (main === "view=helix" || main.indexOf("helix=") === 0 || main === "view=cell" || main.indexOf("cell=") === 0) {
         closeModal(true);
         if (HX()) HX().applyHash(raw);
       } else if (main === "matrix") {
@@ -1393,15 +1398,26 @@
     var html = '<form class="pt-form" id="pt-form">' +
       '<div class="pt-inputs">' +
         '<label><span>Start (corpus or node ID)</span><input type="text" id="pt-from" list="pt-datalist" value="' + esc(fromVal || "music") + '" placeholder="e.g. music, silas, or node id"></label>' +
-        '<label><span>Destination (corpus or node ID)</span><input type="text" id="pt-to" list="pt-datalist" value="' + esc(toVal || "silas") + '" placeholder="e.g. silas, confessionals, history"></label>' +
+        '<label><span>Destination (corpus or node ID)</span><input type="text" id="pt-to" list="pt-datalist" value="' + esc(toVal || "silas") + '" placeholder="e.g. silas, music, history"></label>' +
         '<button type="submit" class="btn-dive-big">Trace Path</button>' +
       '</div>' +
       '<datalist id="pt-datalist">' + corpusOpts + nodeOpts + '</datalist>' +
       '<div class="pt-presets"><span class="muted">Quick routes:</span>' +
         '<button type="button" class="chip-btn" data-pt-preset="music|silas">Music → Silas</button>' +
         '<button type="button" class="chip-btn" data-pt-preset="sigil|silas">Pop / Culture → Silas</button>' +
-        '<button type="button" class="chip-btn" data-pt-preset="confessionals|history">Confessionals → History</button>' +
-        '<button type="button" class="chip-btn" data-pt-preset="music|confessionals">Music → Confessionals</button>' +
+        (function () {
+          var ids = {};
+          ((D && D.landmasses) || []).forEach(function (l) { ids[l.id] = l.name || l.id; });
+          if (ids["confessionals"]) {
+            return '<button type="button" class="chip-btn" data-pt-preset="confessionals|history">Confessionals → History</button>' +
+              '<button type="button" class="chip-btn" data-pt-preset="music|confessionals">Music → Confessionals</button>';
+          }
+          var pick = ["cryptids", "occult", "history", "science", "religion"].filter(function (k) { return ids[k]; });
+          var out = "";
+          if (pick[0] && ids["history"]) out += '<button type="button" class="chip-btn" data-pt-preset="' + esc(pick[0]) + '|history">' + esc(ids[pick[0]]) + ' → History</button>';
+          if (ids["music"] && pick[1]) out += '<button type="button" class="chip-btn" data-pt-preset="music|' + esc(pick[1]) + '">Music → ' + esc(ids[pick[1]]) + '</button>';
+          return out;
+        })() +
       '</div>' +
     '</form><div id="pt-output" class="pt-output"></div>';
 
@@ -1648,7 +1664,7 @@
     window.addEventListener("popstate", function () { applyHashRoute(true); });
     window.addEventListener("hashchange", function () { applyHashRoute(true); });
 
-    // Pass 7: Mount 3D Orbital Brain folded directly into Atlas (3D | 2D)
+    // Pass 7/7b: Mount 3D Orbital Brain as the Atlas view
     initAtlasOrbital(data);
 
     // Apply initial hash route after fractal.js finishes booting
@@ -1658,38 +1674,28 @@
   /* ========================================================================
    * PASS 7: 3D ORBITAL BRAIN ATLAS FOLD-IN (zero extra tabs or drawers)
    * ======================================================================== */
-  var ATLAS_DIM = "3d";
   var ORBITAL_HANDLE = null;
 
+  // Pass 7b: Atlas is always the 3D Orbital Brain. The classic 2D SVG atlas is retired;
+  // #map-svg is only shown for fractal drill-downs (Dive in) inside a corpus.
   function syncAtlasDisplay(isAtlasMode) {
     if (typeof isAtlasMode === "undefined") {
       isAtlasMode = !HX() || HX().getMode() === "atlas";
     }
     var orbStage = $("atlas-orbital-stage");
     var mapSvg = $("map-svg");
-    var pill2d = $("atlas-2d-pill");
     var zoomBar = document.querySelector(".zoom-controls, [aria-label='Map zoom and pan controls']");
     var drilled = !!(FR() && FR().state && FR().state().path && FR().state().path.length > 0);
-    var showOrbital = isAtlasMode && ATLAS_DIM === "3d" && !drilled && !!ORBITAL_HANDLE;
+    var showOrbital = isAtlasMode && !drilled && !!ORBITAL_HANDLE;
+    var showDrillSvg = isAtlasMode && drilled;
 
-    if (orbStage) orbStage.hidden = !showOrbital;
+    if (orbStage) orbStage.hidden = isAtlasMode ? (drilled || !ORBITAL_HANDLE) : true;
     if (mapSvg) {
-      var hideSvg = !isAtlasMode || showOrbital;
-      mapSvg.style.display = hideSvg ? "none" : "";
-      if (hideSvg) mapSvg.setAttribute("hidden", ""); else mapSvg.removeAttribute("hidden");
+      mapSvg.style.display = showDrillSvg ? "" : "none";
+      if (showDrillSvg) mapSvg.removeAttribute("hidden"); else mapSvg.setAttribute("hidden", "");
     }
-    if (pill2d) pill2d.hidden = !isAtlasMode || showOrbital;
-    if (zoomBar) { var hideZoom = !isAtlasMode || showOrbital; zoomBar.hidden = hideZoom; zoomBar.style.display = hideZoom ? "none" : ""; }
+    if (zoomBar) { zoomBar.hidden = !showDrillSvg; zoomBar.style.display = showDrillSvg ? "" : "none"; }
     if (ORBITAL_HANDLE) ORBITAL_HANDLE.setActive(showOrbital);
-  }
-
-  function setAtlasDim(dim) {
-    ATLAS_DIM = dim === "2d" ? "2d" : "3d";
-    if (ATLAS_DIM === "3d" && FR() && FR().state && FR().state().path && FR().state().path.length > 0) {
-      FR().universe();
-    }
-    syncAtlasDisplay();
-    announce(ATLAS_DIM === "3d" ? "Atlas 3D Orbital Brain view" : "Atlas 2D Classic flat map view");
   }
 
   function renderOrbitalParticleInspector(pt, nodeLinks) {
@@ -1802,20 +1808,7 @@
       onSelectNode: function (pt, nodeLinks) {
         renderOrbitalParticleInspector(pt, nodeLinks);
       },
-      onSwitchTo2D: function () {
-        setAtlasDim("2d");
-      }
     });
-
-    // Wire 2D->3D toggle pill
-    var pill2d = $("atlas-2d-pill");
-    if (pill2d && !pill2d.dataset.wired) {
-      pill2d.dataset.wired = "1";
-      pill2d.addEventListener("click", function (ev) {
-        var btn = ev.target.closest("[data-atlas-dim]");
-        if (btn) setAtlasDim(btn.getAttribute("data-atlas-dim"));
-      });
-    }
 
     // Wire existing search & filter controls into 3D particle dimming
     ["cw-search-input", "cw-filter-corpus", "cw-filter-kind", "cw-filter-tier"].forEach(function (id) {
@@ -1854,6 +1847,11 @@
     document.addEventListener("corpusweb:dive", function () {
       setTimeout(function () { syncAtlasDisplay(); }, 20);
     });
+    if (!document.documentElement.dataset.orbFractalWired) {
+      document.documentElement.dataset.orbFractalWired = "1";
+      // Any fractal navigation (inspector Dive buttons, crumbs, Up, Universe, ?dive=)
+      document.addEventListener("corpusweb:fractal-render", function () { syncAtlasDisplay(); });
+    }
     var btnUni = $("btn-universe");
     if (btnUni && !btnUni.dataset.orbWired) {
       btnUni.dataset.orbWired = "1";
@@ -1873,8 +1871,6 @@
   }
 
   window.__CORPUSWEB_EXPLORER__ = {
-    setAtlasDim: setAtlasDim,
-    getAtlasDim: function () { return ATLAS_DIM; },
     syncAtlasDisplay: syncAtlasDisplay,
     orbital: function () { return ORBITAL_HANDLE; },
     renderInspector: function (sel) {
