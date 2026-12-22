@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T08:00:06Z",
-  "generated_at_et": "2026-12-22 3:00 AM ET",
+  "generated_at_utc": "2026-12-22T08:30:10Z",
+  "generated_at_et": "2026-12-22 3:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b6c4a1a98eda57d44e38540f64ae7a8bce355da907dbf0ae4fb8f7ac6a84ddf2",
+    "corpus_web.db": "ce7a788479b1b61a77048747e70f41859db299f9fa73e3bba727d9b554f831b4",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 6576,
-    "web_candidates_ungraded": 6173,
+    "web_candidates_ungraded": 6120,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T06:13:26Z",
-    "web_scout_facts_total": 252,
-    "web_scout_facts_graded": 251,
+    "web_scout_facts_total": 284,
+    "web_scout_facts_graded": 283,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -3916,6 +3916,326 @@
       "graded_at": "2026-12-22T07:32:00Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
+    },
+    {
+      "id": "orfree-716a2d643d3c5243",
+      "title": "Johannes Kepler's Harmonices Mundi (1619) proposed that planetary motions produce musical intervals and formulated his third law of planetary motion.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Musica_universalis"
+    },
+    {
+      "id": "orfree-d2bff31492fcdcbe",
+      "title": "Johannes Kepler's Mysterium Cosmographicum (1596) proposed that the distances between the six known planets could be explained by the five Platonic solids nested within one another, linking sacred geometry to early moder",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Kepler"
+    },
+    {
+      "id": "orfree-e432a182d9b0a551",
+      "title": "Gnosticism incorporates the figure of Yaldabaoth, the ignorant demiurge from the Apocryphon of John (2nd–3rd century CE), linking Gnostic religion to apocryphal myth.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-6e43d15a86e775c5",
+      "title": "The Rigveda (composed c. 1500–1200 BCE) contains the Nasadiya Sukta (Rigveda 10.129), a creation hymn questioning the origins of the universe, which is cited in consciousness studies as an early speculative inquiry into ",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vedas"
+    },
+    {
+      "id": "orfree-5fe130f6b19ec515",
+      "title": "The Hypogeum of Ħal Saflieni in Malta, a subterranean structure dating to c. 3600–2500 BCE, exhibits a strong acoustic resonance at 110 Hz in the Oracle Chamber, linking architectural acoustics to deep history through me",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hypogeum_of_%C5%90al_Saflieni"
+    },
+    {
+      "id": "orfree-46ec0a97011ac4d9",
+      "title": "Aleister Crowley's Thelema draws on the Enochian magical system recorded by John Dee and Edward Kelley in the late 16th century, linking occult practice to Renaissance angelic magic documented in Dee's diaries.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-bce5e14f96e5ed23",
+      "title": "Plato's dialogues Timaeus and Critias (c. 360 BCE) describe Atlantis as a naval power that sank into the ocean 'in a single day and night of misfortune', a narrative later treated as a lost civilization in occult and apo",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Atlantis"
+    },
+    {
+      "id": "orfree-08c7a4229352eff1",
+      "title": "The Lemuria concept was proposed by zoologist Philip Sclater in 1864 to explain lemur fossil distribution in India and Madagascar, linking ancient-history lost-land myth to 19th-century biogeography.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lemuria"
+    },
+    {
+      "id": "orfree-84c2d425b687509c",
+      "title": "The sign of the horns is used in Wiccan rituals to represent the Horned God, a symbol linking the occult corpus to modern pagan religion.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+    },
+    {
+      "id": "orfree-7027a75d0d144579",
+      "title": "The Rhine Research Center grew out of J. B. Rhine's Duke University parapsychology laboratory, where in 1930 he began standardized card-guessing experiments claiming to measure extrasensory perception, linking consciousn",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rhine_Research_Center"
+    },
+    {
+      "id": "orfree-f853198d21f40c8c",
+      "title": "The ancient Pythagorean tuning system, attributed to Pythagoras in the 6th century BCE, bases musical intervals on the 3:2 frequency ratio of the perfect fifth, a mathematical ratio also central to sacred geometry and th",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Concert_pitch"
+    },
+    {
+      "id": "orfree-068cec7ac9839eb5",
+      "title": "Thelema, founded by Aleister Crowley in the early 20th century, features a cosmology with deities inspired by ancient Egyptian religion, including Nuit, Hadit, and Ra-Hoor-Khuit.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-275767d5c8421e3b",
+      "title": "The Black Sabbath album 'Heaven and Hell' (1980) features Ronnie James Dio replacing Ozzy Osbourne, linking the music corpus to pop culture through its influence on heavy metal and subsequent tours like the Born Again To",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Heaven_and_Hell_%28Black_Sabbath_album%29"
+    },
+    {
+      "id": "orfree-8867616f8bc60f35",
+      "title": "The Genesis flood narrative in the Book of Genesis shares structural parallels with the Epic of Gilgamesh, preserved on Assyrian clay tablets from the library of Ashurbanipal in the 7th century BCE.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q5532837"
+    },
+    {
+      "id": "orfree-6d1fc113c42ef7e7",
+      "title": "The 2002 film 8 Mile, produced by Brian Grazer, features Eminem's \"Lose Yourself\", which won the 2003 Academy Award for Best Original Song, marking the first rap song to win in that category.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/8_Mile"
+    },
+    {
+      "id": "orfree-64578c0ad03b906c",
+      "title": "The Ouroboros appears in the 14th–15th century alchemical text \"The Aurora\" by Paracelsus and was adopted as a sigil in Hermeticism and alchemy, linking the symbol to Western esoteric tradition.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ouroboros"
+    },
+    {
+      "id": "orfree-a4d9171d554452e0",
+      "title": "The Zohar, the foundational text of Kabbalah first circulated in 13th-century Spain by Moses de León, describes fallen angels such as Samael and Azazel, linking Jewish mysticism to apocryphal and religious demonology.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-c34cfb099b6305ae",
+      "title": "The 1979 book 'Godel, Escher, Bach' by Douglas Hofstadter discusses meditation and consciousness in the context of strange loops and self-reference, linking contemplative practice to cognitive science and formal systems.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Meditation"
+    },
+    {
+      "id": "orfree-4c8a98ef61ee9736",
+      "title": "On 17 November 1986, JAL Cargo Flight 1628 crew reported a massive UFO over Alaska, and the FAA later acknowledged radar confirmation of an unidentified object, making it a declassified-adjacent UAP case.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Cargo_Flight_1628"
+    },
+    {
+      "id": "orfree-e95c9d6fdd39424b",
+      "title": "Le Corbusier's Modulor (1948) is a scale of architectural proportions based on the golden ratio and human measurements, explicitly intended to harmonize mathematics, the human form, and building design.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Modulor"
+    },
+    {
+      "id": "orfree-673dc1cb7ae8ab60",
+      "title": "Mandaeism, a Gnostic religion originating in Mesopotamia in the first centuries CE, reveres John the Baptist as a prophet, linking it to apocryphal and early Christian traditions about John found in apocrypha-myth texts.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mandaeism"
+    },
+    {
+      "id": "orfree-d3ea8b3ed69f5ec2",
+      "title": "The Orchestrated objective reduction (Orch-OR) hypothesis, proposed by physicist Roger Penrose and anesthesiologist Stuart Hameroff, posits that consciousness originates from quantum vibrations in microtubules within bra",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+    },
+    {
+      "id": "orfree-5903c4d1921ad719",
+      "title": "The National Institute for Discovery Science (NIDSci), founded by Robert Bigelow in 1995, purchased Skinwalker Ranch in Utah after journalist George Knapp's 1996 Las Vegas Review-Journal series on the property; NIDSci's ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/National_Institute_for_Discovery_Science"
+    },
+    {
+      "id": "orfree-5c2486dfcf3d8b85",
+      "title": "The Fox sisters of Hydesville, New York, publicized spirit rappings in 1848, launching the Spiritualist movement and linking confessionals-style spirit communication to 19th-century American religious history.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spiritualism_%28beliefs%29"
+    },
+    {
+      "id": "orfree-f4bd4893e7dda7bf",
+      "title": "The Belgian Air Force investigated the Belgian UFO wave of November 1989 to April 1990, during which F-16 fighters attempted to intercept radar-confirmed unidentified aerial phenomena over Belgium, linking military aviat",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Belgian_Air_Force"
+    },
+    {
+      "id": "orfree-9ee3a771109d448f",
+      "title": "Ancient Egyptian religion is documented in the Pyramid Texts, inscribed in the pyramids of Saqqara during the Fifth and Sixth Dynasties (c. 24th–23rd centuries BCE), linking religious belief to archaeological remains.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q447131"
+    },
+    {
+      "id": "orfree-130980f5b506673a",
+      "title": "Tina Turner's 1984 album Private Dancer includes the song \"I Might Have Been Queen,\" linking music to pop culture via her mainstream crossover success.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+      "id": "orfree-dc5853cf47980ea4",
+      "title": "Solomon's Seal, associated with King Solomon in medieval and Renaissance magic, functions as a sigil in occult traditions, linking the sigil corpus to the religion corpus through a specific symbolic artifact.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Solomon"
+    },
+    {
+      "id": "orfree-87762fc0a3aa076d",
+      "title": "Black Sabbath's album 'Heaven and Hell' (1980) features occult and apocalyptic themes in its lyrics, linking the music corpus to the apocrypha-myth corpus through shared eschatological imagery.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q383462"
+    },
+    {
+      "id": "orfree-10c3e6fc07f9d5ae",
+      "title": "Rigveda Mandala 10, Hymn 90 (the Purusha Sukta) describes the cosmic sacrifice of Purusha, from whose body the four varnas (social classes) were created, a text dated by scholars such as Michael Witzel to between 1500 an",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "id": "orfree-53fde24a9496b72c",
+      "title": "The Emerald Tablet, a foundational Hermetic text attributed to Hermes Trismegistus and central to alchemical tradition, contains the axiom 'As above, so below,' which expresses the principle of correspondence between mac",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-678062f604524bb3",
+      "title": "Spiritualism connects to consciousness through the 1882 founding of the Society for Psychical Research, which studied mediumship and altered states of consciousness; William James, a member, published 'The Varieties of R",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:10:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spiritualism_%28beliefs%29"
     }
   ],
   "recent_candidates": [
@@ -39716,9 +40036,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 3:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 2:30 AM ET",
-    "next_scheduled_et": "2026-12-22 3:30 AM ET",
+    "last_pulse_et": "2026-12-22 3:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 3:00 AM ET",
+    "next_scheduled_et": "2026-12-22 4:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
