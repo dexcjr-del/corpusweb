@@ -842,7 +842,15 @@
     var cellStage = $("cell-stage");
 
     var isAtlas = mode === "atlas";
-    if (mapSvg) mapSvg.hidden = !isAtlas;
+    var orbStage = $("atlas-orbital-stage");
+    var pill2d = $("atlas-2d-pill");
+    if (EX() && typeof EX().syncAtlasDisplay === "function") {
+      EX().syncAtlasDisplay(isAtlas);
+    } else {
+      if (mapSvg) mapSvg.hidden = !isAtlas;
+      if (orbStage) orbStage.hidden = true;
+      if (pill2d) pill2d.hidden = true;
+    }
     if (landList) landList.hidden = !isAtlas;
     if (mapEmpty && !isAtlas) mapEmpty.hidden = true;
     if (drillNav) drillNav.hidden = !isAtlas;

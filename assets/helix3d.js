@@ -1711,8 +1711,1089 @@
     }
   }
 
+
+  /* ========================================================================
+   * 3D ORBITAL BRAIN ATLAS (Pass 7 — folded into Atlas 3D | 2D)
+   * Renders all live fractal.nodes + dna.cells in concentric tilted orbital
+   * ring-galaxies with live cross-corpus arcs, frosted cluster chips, and
+   * Overview / Orbit / Pan camera controls.
+   * ======================================================================== */
+  function hashStr(s) {
+    s = String(s || "");
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) {
+      h ^= s.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0) / 4294967295;
+  }
+
+  var DNA_CORPUS_TO_CLUSTER = {
+    "silas": "silas",
+    "religion": "silas",
+    "apocrypha-myth": "silas",
+    "sacred-geometry": "silas",
+    "science": "science",
+    "half-life": "science",
+    "history": "history",
+    "deep-history": "history",
+    "ancient-history": "history",
+    "music": "music",
+    "sigil": "sigil",
+    "occult": "sigil",
+    "uap-strangeness": "sigil",
+    "consciousness": "sigil",
+    "confessionals": "confessionals",
+    "unassigned": "confessionals"
+  };
+
+  function resolveClusterId(rawCorpus, validSet) {
+    var k = String(rawCorpus || "").toLowerCase().trim();
+    if (validSet[k]) return k;
+    var mapped = DNA_CORPUS_TO_CLUSTER[k];
+    if (mapped && validSet[mapped]) return mapped;
+    return validSet["confessionals"] ? "confessionals" : Object.keys(validSet)[0] || "silas";
+  }
+
+  function mountOrbitalBrain3D(container, opts) {
+    opts = opts || {};
+    var snap = opts.snapshot || {};
+    var landmasses = Array.isArray(snap.landmasses) ? snap.landmasses : [];
+    var bridges = Array.isArray(snap.bridges) ? snap.bridges : [];
+    var fractalNodes = (snap.fractal && Array.isArray(snap.fractal.nodes)) ? snap.fractal.nodes : [];
+    var fractalLinks = (snap.fractal && Array.isArray(snap.fractal.links)) ? snap.fractal.links : [];
+    var dnaCells = (snap.dna && Array.isArray(snap.dna.cells)) ? snap.dna.cells : [];
+    var dnaBonds = (snap.dna && Array.isArray(snap.dna.bonds)) ? snap.dna.bonds : [];
+
+    // 1. Build canonical cluster anchors on the XZ orbital disc
+    var validClusters = {};
+    var clusterMap = {};
+    var clusters = [];
+
+    // Balanced organic layout on the orbital plane (y = 0)
+    var PRESET_POS = {
+      silas:         { x: -32,  z: -24,  r: 84,  dome: 26 },
+      confessionals: { x: 112,  z: 74,   r: 142, dome: 32 },
+      sigil:         { x: -168, z: 68,   r: 88,  dome: 24 },
+      music:         { x: -152, z: -116, r: 72,  dome: 20 },
+      history:       { x: 156,  z: -118, r: 62,  dome: 18 },
+      science:       { x: 18,   z: -178, r: 64,  dome: 18 }
+    };
+
+    for (var li = 0; li < landmasses.length; li++) {
+      var lm = landmasses[li];
+      var lid = lm.id;
+      validClusters[lid] = true;
+      var preset = PRESET_POS[lid];
+      if (!preset) {
+        var ang = (li / Math.max(1, landmasses.length)) * Math.PI * 2;
+        preset = { x: Math.cos(ang) * 165, z: Math.sin(ang) * 145, r: 68, dome: 20 };
+      }
+      var cl = {
+        id: lid,
+        name: lm.name || lid,
+        subtitle: lm.subtitle || "",
+        color: lm.color || "#8fa2c9",
+        sovereign: !!lm.sovereign,
+        cx: preset.x,
+        cz: preset.z,
+        radius: preset.r,
+        dome: preset.dome,
+        particles: [],
+        count: 0,
+        dnaCount: 0,
+        bridgeCount: lm.bridge_count || 0
+      };
+      clusters.push(cl);
+      clusterMap[lid] = cl;
+    }
+
+    // 2. Collect all live particles (fractal.nodes + dna.cells)
+    var particles = [];
+    var particleById = {};
+
+    for (var fi = 0; fi < fractalNodes.length; fi++) {
+      var fn = fractalNodes[fi];
+      var cid = resolveClusterId(fn.corpus, validClusters);
+      var clObj = clusterMap[cid];
+      if (!clObj) continue;
+      var p = {
+        id: fn.id,
+        source: "fractal",
+        title: fn.name || fn.id,
+        subtitle: fn.subtitle || "",
+        corpus: fn.corpus || cid,
+        clusterId: cid,
+        kind: fn.kind || "node",
+        tier: String(fn.tier || fn.proof_tier || "").toUpperCase(),
+        isDna: false,
+        isHub: fn.kind === "corpus" || fn.kind === "group" || fn.kind === "theme",
+        color: fn.color || clObj.color,
+        x: 0, y: 0, z: 0,
+        size: 1.5,
+        tintMode: 0,
+        searchBlob: ((fn.name || "") + " " + (fn.subtitle || "") + " " + (fn.corpus || "") + " " + (fn.kind || "") + " " + (fn.tier || "")).toLowerCase(),
+        matched: true,
+        sx: 0, sy: 0, depth: 0, scale: 1
+      };
+      particles.push(p);
+      particleById[p.id] = p;
+      clObj.particles.push(p);
+      clObj.count++;
+    }
+
+    for (var di = 0; di < dnaCells.length; di++) {
+      var dc = dnaCells[di];
+      var dcid = resolveClusterId(dc.corpus, validClusters);
+      var dclObj = clusterMap[dcid];
+      if (!dclObj) continue;
+      var dp = {
+        id: dc.id,
+        source: "dna",
+        title: dc.title || dc.id,
+        subtitle: dc.summary || "",
+        corpus: dc.corpus || dcid,
+        clusterId: dcid,
+        kind: "dna-cell",
+        rail: dc.rail || "",
+        tier: String(dc.proof_tier || "").toUpperCase(),
+        sourceUrl: dc.source_url || "",
+        isDna: true,
+        isHub: dc.rail === "ANCHOR",
+        color: dclObj.color,
+        x: 0, y: 0, z: 0,
+        size: 1.9,
+        tintMode: 1,
+        searchBlob: ((dc.title || "") + " " + (dc.summary || "") + " " + (dc.corpus || "") + " " + (dc.proof_tier || "") + " " + (dc.rail || "") + " dna cell").toLowerCase(),
+        matched: true,
+        sx: 0, sy: 0, depth: 0, scale: 1
+      };
+      particles.push(dp);
+      particleById[dp.id] = dp;
+      dclObj.particles.push(dp);
+      dclObj.count++;
+      dclObj.dnaCount++;
+    }
+
+    // 3. Position each cluster's particles in concentric terraced orbital rings (Company Brain signature!)
+    var GOLDEN_ANGLE = 2.399963229728653;
+    for (var ci = 0; ci < clusters.length; ci++) {
+      var clu = clusters[ci];
+      var list = clu.particles;
+      // Sort hubs & DNA anchors toward inner rings, fractal items spiraling outward
+      list.sort(function (a, b) {
+        var sa = (a.isHub ? 0 : (a.isDna ? 1 : 2));
+        var sb = (b.isHub ? 0 : (b.isDna ? 1 : 2));
+        if (sa !== sb) return sa - sb;
+        return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
+      });
+      var n = list.length;
+      // Number of crisp concentric rings inside this cluster
+      var ringCount = Math.max(4, Math.min(18, Math.round(Math.sqrt(n) * 0.52)));
+      for (var pi = 0; pi < n; pi++) {
+        var pt = list[pi];
+        var h1 = hashStr(pt.id + ":r");
+        var h2 = hashStr(pt.id + ":a");
+        var h3 = hashStr(pt.id + ":t");
+
+        if (pi === 0) {
+          pt.x = clu.cx;
+          pt.z = clu.cz;
+          pt.y = clu.dome + 4;
+          pt.size = 2.7;
+        } else {
+          // Quantize radius onto terraced concentric rings with subtle organic jitter
+          var tNorm = Math.sqrt((pi + 0.5) / Math.max(1, n));
+          var ringIdx = Math.min(ringCount - 1, Math.floor(tNorm * ringCount));
+          var ringFrac = (ringIdx + 0.65) / ringCount;
+          var jitterR = (h1 - 0.5) * (clu.radius / ringCount) * 0.34;
+          var rad = clamp(ringFrac * clu.radius + jitterR, 5, clu.radius * 1.04);
+
+          // Evenly distribute angle along each ring with slight deterministic phase
+          var theta = pi * GOLDEN_ANGLE + (h2 - 0.5) * 0.14;
+          pt.x = clu.cx + Math.cos(theta) * rad;
+          pt.z = clu.cz + Math.sin(theta) * rad;
+
+          // Subtle dome/amphitheater elevation + gentle DNA lift
+          var domeY = Math.cos(ringFrac * Math.PI * 0.5) * clu.dome;
+          pt.y = domeY + (pt.isDna ? (4 + h1 * 7) : ((h2 - 0.5) * 3.2));
+          pt.size = pt.isHub ? 2.3 : (pt.isDna ? 1.85 : (1.18 + h1 * 0.72));
+        }
+
+        // Visual palette mix matching Company Brain:
+        // 0 = crisp luminous warm white, 1 = soft rose-blush, 2 = corpus-tinted jewel
+        if (pt.isDna) {
+          pt.tintMode = h3 < 0.55 ? 1 : (h3 < 0.80 ? 0 : 2);
+        } else {
+          pt.tintMode = h3 < 0.54 ? 0 : (h3 < 0.78 ? 1 : 2);
+        }
+      }
+    }
+
+    // 4. Build all live links (bridges + fractal.links + dna.bonds)
+    var links = [];
+    var linksByNode = {};
+    var linksByCluster = {};
+
+    function registerLink(lk) {
+      links.push(lk);
+      if (lk.a) {
+        if (!linksByNode[lk.a.id]) linksByNode[lk.a.id] = [];
+        linksByNode[lk.a.id].push(lk);
+      }
+      if (lk.b) {
+        if (!linksByNode[lk.b.id]) linksByNode[lk.b.id] = [];
+        linksByNode[lk.b.id].push(lk);
+      }
+      if (lk.fromCluster) {
+        if (!linksByCluster[lk.fromCluster]) linksByCluster[lk.fromCluster] = [];
+        linksByCluster[lk.fromCluster].push(lk);
+      }
+      if (lk.toCluster && lk.toCluster !== lk.fromCluster) {
+        if (!linksByCluster[lk.toCluster]) linksByCluster[lk.toCluster] = [];
+        linksByCluster[lk.toCluster].push(lk);
+      }
+    }
+
+    // 4a. Bridges
+    for (var bi = 0; bi < bridges.length; bi++) {
+      var br = bridges[bi];
+      var fc = resolveClusterId(br.from_corpus, validClusters);
+      var tc = resolveClusterId(br.to_corpus, validClusters);
+      var clA = clusterMap[fc];
+      var clB = clusterMap[tc];
+      if (!clA || !clB) continue;
+      // Pick deterministic representative particle near the inner ring of each cluster
+      var pA = clA.particles[Math.min(clA.particles.length - 1, Math.floor(hashStr(br.id + ":a") * Math.min(24, clA.particles.length)))] || null;
+      var pB = clB.particles[Math.min(clB.particles.length - 1, Math.floor(hashStr(br.id + ":b") * Math.min(24, clB.particles.length)))] || null;
+      if (!pA || !pB) continue;
+      registerLink({
+        id: br.id,
+        kind: "bridge",
+        a: pA,
+        b: pB,
+        fromCluster: fc,
+        toCluster: tc,
+        crossCluster: fc !== tc,
+        tier: String(br.tier || "CANDIDATE").toUpperCase(),
+        label: (br.from_label || fc) + " ↔ " + (br.to_label || tc),
+        priority: 3
+      });
+    }
+
+    // 4b. Fractal links
+    for (var fli = 0; fli < fractalLinks.length; fli++) {
+      var fl = fractalLinks[fli];
+      var fa = particleById[fl.a];
+      var fb = particleById[fl.b];
+      if (!fa || !fb) continue;
+      registerLink({
+        id: fl.id || ("fl-" + fli),
+        kind: "fractal",
+        a: fa,
+        b: fb,
+        fromCluster: fa.clusterId,
+        toCluster: fb.clusterId,
+        crossCluster: fa.clusterId !== fb.clusterId,
+        tier: String(fl.tier || "CANDIDATE").toUpperCase(),
+        label: fl.label || "",
+        priority: fa.clusterId !== fb.clusterId ? 2 : 1
+      });
+    }
+
+    // 4c. DNA bonds
+    for (var dbi = 0; dbi < dnaBonds.length; dbi++) {
+      var db = dnaBonds[dbi];
+      var da = particleById[db.from_cell];
+      var dbNode = particleById[db.to_cell];
+      if (!da || !dbNode) continue;
+      registerLink({
+        id: db.id || ("db-" + dbi),
+        kind: "dna",
+        a: da,
+        b: dbNode,
+        fromCluster: da.clusterId,
+        toCluster: dbNode.clusterId,
+        crossCluster: da.clusterId !== dbNode.clusterId,
+        tier: String(db.tier || "CANDIDATE").toUpperCase(),
+        label: db.matched_term || db.bond_type || "",
+        priority: da.clusterId !== dbNode.clusterId ? 2 : 1
+      });
+    }
+
+    var totalItems = particles.length;
+    var totalLinks = links.length;
+    var matchedItems = totalItems;
+    var filterActive = false;
+
+    // Pre-select ambient resting arcs (all 21 bridges + up to 90 cross-cluster DNA/fractal arcs)
+    var ambientArcs = [];
+    for (var ai = 0; ai < links.length; ai++) {
+      if (links[ai].kind === "bridge") ambientArcs.push(links[ai]);
+    }
+    var crossCount = 0;
+    for (var ai2 = 0; ai2 < links.length && crossCount < 85; ai2++) {
+      if (links[ai2].kind !== "bridge" && links[ai2].crossCluster) {
+        ambientArcs.push(links[ai2]);
+        crossCount++;
+      }
+    }
+
+    // 5. DOM Structure (folded cleanly inside container — zero extra floating panels!)
+    container.innerHTML = "";
+    container.classList.add("orb3d-host");
+
+    var canvas = document.createElement("canvas");
+    canvas.className = "orb3d-canvas";
+    canvas.setAttribute("role", "img");
+    canvas.setAttribute("aria-label", "3D Orbital Brain Atlas: " + totalItems + " live items and " + totalLinks + " live links across " + clusters.length + " corpus clusters");
+    container.appendChild(canvas);
+
+    // Top-right subtle live readout (Company Brain style: "2,884 items · 583 links")
+    var readout = document.createElement("div");
+    readout.className = "orb3d-readout";
+    readout.textContent = totalItems.toLocaleString() + " items · " + totalLinks.toLocaleString() + " links";
+    container.appendChild(readout);
+
+    // Subtle top-center interaction hint (auto-fades on first interaction)
+    var topHint = document.createElement("div");
+    topHint.className = "orb3d-top-hint";
+    topHint.textContent = "Drag to orbit · Shift+drag to pan · Scroll to zoom · Click cluster or particle";
+    container.appendChild(topHint);
+
+    // Bottom-left frosted camera pill (Overview | Orbit | Pan  |  3D | 2D)
+    var hud = document.createElement("div");
+    hud.className = "orb3d-hud";
+    hud.setAttribute("role", "toolbar");
+    hud.setAttribute("aria-label", "Orbital Brain camera controls");
+    hud.innerHTML =
+      '<button type="button" class="h3d-btn active" data-orb-nav="overview" title="Reset to angled orbital overview">Overview</button>' +
+      '<button type="button" class="h3d-btn" data-orb-nav="orbit" title="Drag to orbit in 3D">Orbit</button>' +
+      '<button type="button" class="h3d-btn" data-orb-nav="pan" title="Drag to pan across the orbital disc">Pan</button>' +
+      '<span class="h3d-sep" aria-hidden="true"></span>' +
+      '<div class="h3d-dim-toggle" role="group" aria-label="Switch between 3D Orbital Brain and 2D Classic Atlas">' +
+        '<button type="button" class="h3d-dim-btn active" data-orb-dim="3d" aria-pressed="true">3D</button>' +
+        '<button type="button" class="h3d-dim-btn" data-orb-dim="2d" aria-pressed="false">2D</button>' +
+      '</div>';
+    container.appendChild(hud);
+
+    // Hover tooltip (reuses existing .helix3d-tooltip)
+    var tip = document.createElement("div");
+    tip.className = "helix3d-tooltip";
+    tip.hidden = true;
+    container.appendChild(tip);
+
+    // 6. Camera & Interaction State
+    var ctx = canvas.getContext("2d");
+    var W = 900, H = 600, DPR = Math.min(window.devicePixelRatio || 1, 2);
+    var active = true;
+    var destroyed = false;
+    var rafId = 0;
+
+    var cam = {
+      yaw: -0.36,
+      pitch: 0.64,
+      zoom: 1.0,
+      panX: 0,
+      panY: 0,
+      tYaw: -0.36,
+      tPitch: 0.64,
+      tZoom: 1.0,
+      tPanX: 0,
+      tPanY: 0,
+      autoSpin: true,
+      navMode: "overview"
+    };
+
+    var hoveredClusterId = null;
+    var selectedClusterId = opts.selectedClusterId || null;
+    var hoveredParticle = null;
+    var selectedParticle = opts.selectedNodeId ? (particleById[opts.selectedNodeId] || null) : null;
+    var chipRects = [];
+    var pulsePhase = 0;
+    var interacted = false;
+
+    function updateNavButtons() {
+      hud.querySelectorAll("[data-orb-nav]").forEach(function (b) {
+        var m = b.getAttribute("data-orb-nav");
+        var isOn = m === cam.navMode;
+        b.classList.toggle("active", isOn);
+        b.setAttribute("aria-pressed", isOn ? "true" : "false");
+      });
+    }
+
+    hud.addEventListener("click", function (ev) {
+      var navBtn = ev.target.closest("[data-orb-nav]");
+      if (navBtn) {
+        var mode = navBtn.getAttribute("data-orb-nav");
+        cam.navMode = mode;
+        if (mode === "overview") {
+          cam.tPitch = 0.64;
+          cam.tZoom = 1.0;
+          cam.tPanX = 0;
+          cam.tPanY = 0;
+          cam.autoSpin = true;
+        } else if (mode === "orbit") {
+          cam.autoSpin = true;
+        } else if (mode === "pan") {
+          cam.autoSpin = false;
+        }
+        updateNavButtons();
+        return;
+      }
+      var dimBtn = ev.target.closest("[data-orb-dim]");
+      if (dimBtn) {
+        var dim = dimBtn.getAttribute("data-orb-dim");
+        if (dim === "2d" && typeof opts.onSwitchTo2D === "function") {
+          opts.onSwitchTo2D();
+        }
+      }
+    });
+
+    function resize() {
+      if (destroyed) return;
+      var rect = container.getBoundingClientRect();
+      W = Math.max(300, Math.round(rect.width || 900));
+      H = Math.max(360, Math.round(rect.height || 580));
+      DPR = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(W * DPR);
+      canvas.height = Math.round(H * DPR);
+      canvas.style.width = W + "px";
+      canvas.style.height = H + "px";
+    }
+
+    var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(resize) : null;
+    if (ro) ro.observe(container);
+    window.addEventListener("resize", resize);
+    resize();
+
+    // 3D Perspective projection
+    function project(x, y, z, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale) {
+      var rx = x * cosY - z * sinY;
+      var rz = x * sinY + z * cosY;
+      var ry = y * cosP - rz * sinP;
+      var rz2 = y * sinP + rz * cosP;
+      var depth = rz2 + fov;
+      if (depth < 80) depth = 80;
+      var sc = (fov / depth) * baseScale;
+      return {
+        sx: cx + rx * sc,
+        sy: cy - ry * sc,
+        depth: rz2,
+        scale: sc
+      };
+    }
+
+    function updateReadout() {
+      if (filterActive) {
+        readout.textContent = matchedItems.toLocaleString() + " / " + totalItems.toLocaleString() + " items · " + totalLinks.toLocaleString() + " links";
+      } else {
+        readout.textContent = totalItems.toLocaleString() + " items · " + totalLinks.toLocaleString() + " links";
+      }
+    }
+
+    // Draw concentric architectural orbital guide rings on the XZ plane
+    function drawGuideRing(radius, yPos, strokeStyle, lineWidth, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, dashed) {
+      ctx.save();
+      ctx.strokeStyle = strokeStyle;
+      ctx.lineWidth = lineWidth;
+      if (dashed) ctx.setLineDash([4, 6]);
+      ctx.beginPath();
+      var steps = 84;
+      for (var i = 0; i <= steps; i++) {
+        var a = (i / steps) * Math.PI * 2;
+        var p = project(Math.cos(a) * radius, yPos, Math.sin(a) * radius, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        if (i === 0) ctx.moveTo(p.sx, p.sy); else ctx.lineTo(p.sx, p.sy);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawClusterRing(clu, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, isHot) {
+      ctx.save();
+      ctx.strokeStyle = isHot ? rgba(clu.color, 0.48) : "rgba(255, 255, 255, 0.085)";
+      ctx.lineWidth = isHot ? 1.4 : 0.85;
+      ctx.beginPath();
+      var steps = 48;
+      for (var i = 0; i <= steps; i++) {
+        var a = (i / steps) * Math.PI * 2;
+        var p = project(clu.cx + Math.cos(a) * (clu.radius + 5), 0, clu.cz + Math.sin(a) * (clu.radius + 5), sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        if (i === 0) ctx.moveTo(p.sx, p.sy); else ctx.lineTo(p.sx, p.sy);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawArc3D(lk, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, isHot, alphaMult) {
+      var a = lk.a, b = lk.b;
+      var mx = (a.x + b.x) * 0.5;
+      var mz = (a.z + b.z) * 0.5;
+      var dx = a.x - b.x, dz = a.z - b.z;
+      var dist = Math.sqrt(dx * dx + dz * dz);
+      var archY = Math.max(a.y, b.y) + clamp(dist * 0.24, 18, 108);
+
+      var p0 = { sx: a.sx, sy: a.sy };
+      var p1 = project(mx, archY, mz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+      var p2 = { sx: b.sx, sy: b.sy };
+
+      var col = TIER_COLOR[lk.tier] || (lk.kind === "dna" ? "#f4b8cb" : "#9db4e6");
+      var alpha = (isHot ? 0.82 : (lk.kind === "bridge" ? 0.24 : 0.11)) * alphaMult;
+      if (alpha <= 0.015) return;
+
+      ctx.save();
+      ctx.strokeStyle = rgba(col, alpha);
+      ctx.lineWidth = isHot ? (lk.kind === "bridge" ? 2.0 : 1.35) : (lk.kind === "bridge" ? 1.05 : 0.7);
+      ctx.beginPath();
+      ctx.moveTo(p0.sx, p0.sy);
+      ctx.quadraticCurveTo(p1.sx, p1.sy, p2.sx, p2.sy);
+      ctx.stroke();
+
+      // Subtle animated light pulse on highlighted arcs
+      if (isHot) {
+        var t = (pulsePhase + hashStr(lk.id)) % 1;
+        var it = 1 - t;
+        var qx = it * it * p0.sx + 2 * it * t * p1.sx + t * t * p2.sx;
+        var qy = it * it * p0.sy + 2 * it * t * p1.sy + t * t * p2.sy;
+        ctx.fillStyle = "rgba(255, 250, 240, 0.92)";
+        ctx.beginPath();
+        ctx.arc(qx, qy, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+
+    function render() {
+      if (destroyed) return;
+      if (!active) { rafId = 0; return; }
+
+      // Smooth camera easing
+      if (cam.autoSpin && !dragging) {
+        cam.tYaw += 0.0014;
+      }
+      cam.yaw += (cam.tYaw - cam.yaw) * 0.12;
+      cam.pitch += (cam.tPitch - cam.pitch) * 0.12;
+      cam.zoom += (cam.tZoom - cam.zoom) * 0.14;
+      cam.panX += (cam.tPanX - cam.panX) * 0.16;
+      cam.panY += (cam.tPanY - cam.panY) * 0.16;
+      pulsePhase = (pulsePhase + 0.0045) % 1;
+
+      ctx.save();
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+
+      // 1. Deep atmospheric cosmic backdrop (Company Brain dark-room warmth)
+      var bg = ctx.createRadialGradient(W * 0.5, H * 0.44, 24, W * 0.5, H * 0.5, Math.max(W, H) * 0.72);
+      bg.addColorStop(0, "#12172a");
+      bg.addColorStop(0.45, "#090d1b");
+      bg.addColorStop(1, "#04060e");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle atmospheric rose-gold & indigo nebula haze behind the orbital disc
+      var neb1 = ctx.createRadialGradient(W * 0.56, H * 0.52, 10, W * 0.56, H * 0.52, W * 0.38);
+      neb1.addColorStop(0, "rgba(235, 168, 190, 0.085)");
+      neb1.addColorStop(0.55, "rgba(178, 141, 255, 0.04)");
+      neb1.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = neb1;
+      ctx.fillRect(0, 0, W, H);
+
+      var neb2 = ctx.createRadialGradient(W * 0.34, H * 0.46, 10, W * 0.34, H * 0.46, W * 0.32);
+      neb2.addColorStop(0, "rgba(242, 193, 78, 0.065)");
+      neb2.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = neb2;
+      ctx.fillRect(0, 0, W, H);
+
+      var sinY = Math.sin(cam.yaw), cosY = Math.cos(cam.yaw);
+      var sinP = Math.sin(cam.pitch), cosP = Math.cos(cam.pitch);
+      var fov = 920;
+      var baseScale = (Math.min(W, H) / 620) * cam.zoom;
+      var cx = W * 0.5 + cam.panX;
+      var cy = H * 0.53 + cam.panY;
+
+      // 2. Architectural concentric orbital guide rings
+      drawGuideRing(355, -2, "rgba(255, 255, 255, 0.14)", 1.0, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+      drawGuideRing(340, -2, "rgba(255, 255, 255, 0.06)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true);
+      drawGuideRing(235, -2, "rgba(255, 255, 255, 0.075)", 0.8, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+      drawGuideRing(122, -2, "rgba(242, 193, 78, 0.11)", 0.85, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false);
+
+      var activeCluster = hoveredClusterId || selectedClusterId;
+      for (var cri = 0; cri < clusters.length; cri++) {
+        drawClusterRing(clusters[cri], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, activeCluster === clusters[cri].id);
+      }
+
+      // 3. Project all live particles once
+      for (var pi = 0; pi < particles.length; pi++) {
+        var pt = particles[pi];
+        var pr = project(pt.x, pt.y, pt.z, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        pt.sx = pr.sx;
+        pt.sy = pr.sy;
+        pt.depth = pr.depth;
+        pt.scale = pr.scale;
+      }
+
+      // 4. Draw live cross-corpus arcs
+      var focusNode = hoveredParticle || selectedParticle;
+      if (focusNode) {
+        // Dim ambient bridges slightly, illuminate all arcs connected to focusNode
+        for (var ai0 = 0; ai0 < ambientArcs.length; ai0++) {
+          if (ambientArcs[ai0].kind === "bridge") {
+            drawArc3D(ambientArcs[ai0], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.45);
+          }
+        }
+        var nodeArcs = linksByNode[focusNode.id] || [];
+        for (var na = 0; na < nodeArcs.length; na++) {
+          drawArc3D(nodeArcs[na], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
+        }
+      } else if (activeCluster) {
+        for (var ai1 = 0; ai1 < ambientArcs.length; ai1++) {
+          drawArc3D(ambientArcs[ai1], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.30);
+        }
+        var clArcs = linksByCluster[activeCluster] || [];
+        var maxHot = Math.min(clArcs.length, 95);
+        for (var ca = 0; ca < maxHot; ca++) {
+          if (clArcs[ca].crossCluster || clArcs[ca].kind === "bridge") {
+            drawArc3D(clArcs[ca], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
+          }
+        }
+      } else {
+        for (var ai2 = 0; ai2 < ambientArcs.length; ai2++) {
+          drawArc3D(ambientArcs[ai2], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, filterActive ? 0.42 : 1.0);
+        }
+      }
+
+      // 5. Render all 2,884 live particles in 3 blazing-fast passes (dimmed -> normal -> bright/focused)
+      var dimList = [];
+      var normList = [];
+      var hotList = [];
+
+      for (var p2 = 0; p2 < particles.length; p2++) {
+        var item = particles[p2];
+        if (item.sx < -20 || item.sx > W + 20 || item.sy < -20 || item.sy > H + 20) continue;
+        var isPicked = (item === hoveredParticle || item === selectedParticle);
+        var inActiveCluster = activeCluster ? (item.clusterId === activeCluster) : false;
+
+        if (isPicked) {
+          hotList.push(item);
+        } else if (filterActive) {
+          if (item.matched) hotList.push(item); else dimList.push(item);
+        } else if (activeCluster) {
+          if (inActiveCluster) normList.push(item); else dimList.push(item);
+        } else {
+          if (item.isHub) hotList.push(item); else normList.push(item);
+        }
+      }
+
+      // Pass A: dimmed particles
+      for (var iA = 0; iA < dimList.length; iA++) {
+        var pA = dimList[iA];
+        var rA = Math.max(0.85, pA.size * pA.scale * 0.78);
+        ctx.fillStyle = "rgba(180, 194, 224, 0.14)";
+        ctx.beginPath();
+        ctx.arc(pA.sx, pA.sy, rA, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Pass B: normal luminous orbital particles (warm white + soft rose + corpus tint)
+      for (var iB = 0; iB < normList.length; iB++) {
+        var pB = normList[iB];
+        var depthFade = clamp(1.08 - (pB.depth + 340) / 1150, 0.34, 1.0);
+        var rB = Math.max(1.05, pB.size * pB.scale * 0.92);
+        if (activeCluster && pB.clusterId === activeCluster) {
+          ctx.fillStyle = pB.tintMode === 0
+            ? "rgba(255, 250, 242, " + (0.94 * depthFade).toFixed(3) + ")"
+            : rgba(pB.color, 0.88 * depthFade);
+        } else if (pB.tintMode === 0) {
+          ctx.fillStyle = "rgba(255, 249, 240, " + (0.88 * depthFade).toFixed(3) + ")";
+        } else if (pB.tintMode === 1) {
+          ctx.fillStyle = "rgba(246, 186, 206, " + (0.84 * depthFade).toFixed(3) + ")";
+        } else {
+          ctx.fillStyle = rgba(pB.color, 0.82 * depthFade);
+        }
+        ctx.beginPath();
+        ctx.arc(pB.sx, pB.sy, rB, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Pass C: hubs, search matches, and hovered/selected particles (with luminous glow halo)
+      for (var iC = 0; iC < hotList.length; iC++) {
+        var pC = hotList[iC];
+        var isExact = (pC === hoveredParticle || pC === selectedParticle);
+        var rC = Math.max(1.6, pC.size * pC.scale * (isExact ? 1.85 : (filterActive ? 1.35 : 1.15)));
+        var colC = isExact ? "#ffffff" : (pC.isDna ? "#ffd4e2" : pC.color);
+
+        // Soft halo
+        ctx.fillStyle = rgba(isExact ? "#f2c14e" : pC.color, isExact ? 0.36 : 0.22);
+        ctx.beginPath();
+        ctx.arc(pC.sx, pC.sy, rC * (isExact ? 3.4 : 2.3), 0, Math.PI * 2);
+        ctx.fill();
+
+        // Crisp core
+        ctx.fillStyle = colC;
+        ctx.beginPath();
+        ctx.arc(pC.sx, pC.sy, rC, 0, Math.PI * 2);
+        ctx.fill();
+
+        if (isExact) {
+          ctx.strokeStyle = "rgba(242, 193, 78, 0.92)";
+          ctx.lineWidth = 1.5;
+          ctx.beginPath();
+          ctx.arc(pC.sx, pC.sy, rC * 2.1, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+
+      // 6. Floating dark frosted cluster label chips (collision-free!)
+      chipRects = [];
+      var placed = [];
+      ctx.font = "600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif";
+
+      // Sort clusters front-to-back so front chips get priority
+      var sortedClusters = clusters.map(function (c) {
+        var pr = project(c.cx, c.dome + 26, c.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        return { clu: c, sx: pr.sx, sy: pr.sy, depth: pr.depth };
+      }).sort(function (a, b) { return a.depth - b.depth; });
+
+      for (var sci = 0; sci < sortedClusters.length; sci++) {
+        var scItem = sortedClusters[sci];
+        var c = scItem.clu;
+        var isChipHot = (hoveredClusterId === c.id || selectedClusterId === c.id);
+        var labelText = c.name;
+        var countText = c.count.toLocaleString();
+        var lw = ctx.measureText(labelText).width;
+        var cw = ctx.measureText(countText).width;
+        var pw = Math.round(12 + 7 + 7 + lw + 10 + cw + 11);
+        var ph = 24;
+
+        var bx = clamp(Math.round(scItem.sx - pw * 0.5), 10, W - pw - 10);
+        var by = clamp(Math.round(scItem.sy - ph * 0.5), 38, H - ph - 52);
+
+        // Collision avoidance against already-placed chips
+        for (var tries = 0; tries < 6; tries++) {
+          var overlap = false;
+          for (var pl = 0; pl < placed.length; pl++) {
+            var r0 = placed[pl];
+            if (!(bx + pw + 6 < r0.x || bx > r0.x + r0.w + 6 || by + ph + 5 < r0.y || by > r0.y + r0.h + 5)) {
+              overlap = true;
+              by = clamp(by - (ph + 6), 38, H - ph - 52);
+              break;
+            }
+          }
+          if (!overlap) break;
+        }
+
+        placed.push({ x: bx, y: by, w: pw, h: ph });
+        chipRects.push({ id: c.id, clu: c, x: bx, y: by, w: pw, h: ph });
+
+        // Subtle stem line down to cluster crown
+        var crown = project(c.cx, c.dome + 4, c.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        ctx.save();
+        ctx.strokeStyle = isChipHot ? rgba(c.color, 0.72) : "rgba(255, 255, 255, 0.16)";
+        ctx.lineWidth = isChipHot ? 1.2 : 0.8;
+        ctx.beginPath();
+        ctx.moveTo(bx + pw * 0.5, by + ph);
+        ctx.lineTo(crown.sx, crown.sy);
+        ctx.stroke();
+
+        // Dark frosted pill chip
+        drawRoundedRect(ctx, bx, by, pw, ph, 7);
+        ctx.fillStyle = isChipHot ? "rgba(18, 24, 44, 0.94)" : "rgba(10, 14, 26, 0.82)";
+        ctx.fill();
+        ctx.strokeStyle = isChipHot ? rgba(c.color, 0.88) : "rgba(255, 255, 255, 0.17)";
+        ctx.lineWidth = isChipHot ? 1.4 : 0.9;
+        ctx.stroke();
+
+        // Corpus color dot
+        ctx.fillStyle = c.color;
+        ctx.beginPath();
+        ctx.arc(bx + 12, by + ph * 0.5, 3.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Label text
+        ctx.fillStyle = isChipHot ? "#ffffff" : "#eef2ff";
+        ctx.textAlign = "left";
+        ctx.textBaseline = "middle";
+        ctx.fillText(labelText, bx + 21, by + ph * 0.5 + 0.5);
+
+        // Muted live count
+        ctx.fillStyle = isChipHot ? rgba(c.color, 0.95) : "rgba(186, 199, 232, 0.72)";
+        ctx.textAlign = "right";
+        ctx.fillText(countText, bx + pw - 9, by + ph * 0.5 + 0.5);
+        ctx.restore();
+      }
+
+      ctx.restore();
+      rafId = window.requestAnimationFrame(render);
+    }
+
+    // 7. Pointer Hit-Testing & Drag/Zoom Controls
+    function hitTestChip(mx, my) {
+      for (var i = chipRects.length - 1; i >= 0; i--) {
+        var r = chipRects[i];
+        if (mx >= r.x && mx <= r.x + r.w && my >= r.y && my <= r.y + r.h) {
+          return r;
+        }
+      }
+      return null;
+    }
+
+    function hitTestParticle(mx, my) {
+      var best = null;
+      var bestDist = 11 * 11;
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        if (filterActive && !p.matched) continue;
+        var dx = p.sx - mx;
+        var dy = p.sy - my;
+        var d2 = dx * dx + dy * dy;
+        if (d2 < bestDist) {
+          bestDist = d2;
+          best = p;
+        }
+      }
+      return best;
+    }
+
+    function updateTooltip(mx, my) {
+      if (hoveredClusterId) {
+        var cl = clusterMap[hoveredClusterId];
+        if (cl) {
+          tip.innerHTML =
+            '<div class="h3d-tip-kicker" style="color:' + cl.color + '">' + (cl.sovereign ? 'SOVEREIGN CORPUS' : 'CORPUS CLUSTER') + '</div>' +
+            '<div class="h3d-tip-title">' + truncate(cl.name, 48) + '</div>' +
+            '<div class="h3d-tip-sub">' + cl.count.toLocaleString() + ' live items' + (cl.dnaCount ? ' · ' + cl.dnaCount + ' DNA cells' : '') + ' · Click for Dossier</div>';
+          tip.hidden = false;
+          var tx = clamp(mx + 14, 10, W - 270);
+          var ty = clamp(my - 14, 10, H - 90);
+          tip.style.transform = "translate(" + Math.round(tx) + "px," + Math.round(ty) + "px)";
+          return;
+        }
+      }
+      if (hoveredParticle) {
+        var hp = hoveredParticle;
+        var lCount = (linksByNode[hp.id] || []).length;
+        tip.innerHTML =
+          '<div class="h3d-tip-kicker" style="color:' + hp.color + '">' +
+            (hp.isDna ? ('DNA CELL · ' + hp.corpus.toUpperCase()) : (hp.corpus.toUpperCase() + ' · ' + hp.kind.toUpperCase())) +
+            (hp.tier ? ' · ' + hp.tier : '') +
+          '</div>' +
+          '<div class="h3d-tip-title">' + truncate(hp.title, 72) + '</div>' +
+          '<div class="h3d-tip-sub">' +
+            (lCount ? (lCount + ' live link' + (lCount === 1 ? '' : 's') + ' · ') : '') +
+            'Click to inspect' +
+          '</div>';
+        tip.hidden = false;
+        var tx2 = clamp(mx + 14, 10, W - 270);
+        var ty2 = clamp(my - 14, 10, H - 95);
+        tip.style.transform = "translate(" + Math.round(tx2) + "px," + Math.round(ty2) + "px)";
+        return;
+      }
+      tip.hidden = true;
+    }
+
+    var dragging = false;
+    var dragMoved = false;
+    var lastX = 0, lastY = 0;
+    var pinchDist = 0;
+
+    function markInteracted() {
+      if (!interacted) {
+        interacted = true;
+        topHint.classList.add("faded");
+      }
+    }
+
+    canvas.addEventListener("pointerdown", function (ev) {
+      if (ev.button !== 0) return;
+      markInteracted();
+      dragging = true;
+      dragMoved = false;
+      lastX = ev.clientX;
+      lastY = ev.clientY;
+      canvas.setPointerCapture(ev.pointerId);
+      canvas.style.cursor = (cam.navMode === "pan" || ev.shiftKey) ? "grabbing" : "grabbing";
+    });
+
+    canvas.addEventListener("pointermove", function (ev) {
+      var rect = canvas.getBoundingClientRect();
+      var mx = ev.clientX - rect.left;
+      var my = ev.clientY - rect.top;
+
+      if (dragging) {
+        var dx = ev.clientX - lastX;
+        var dy = ev.clientY - lastY;
+        if (Math.abs(dx) + Math.abs(dy) > 3) dragMoved = true;
+        lastX = ev.clientX;
+        lastY = ev.clientY;
+
+        if (cam.navMode === "pan" || ev.shiftKey) {
+          cam.tPanX = clamp(cam.tPanX + dx, -380, 380);
+          cam.tPanY = clamp(cam.tPanY + dy, -280, 280);
+          cam.autoSpin = false;
+        } else {
+          cam.tYaw += dx * 0.0068;
+          cam.tPitch = clamp(cam.tPitch + dy * 0.0055, 0.16, 1.38);
+          cam.autoSpin = false;
+          if (cam.navMode === "overview") {
+            cam.navMode = "orbit";
+            updateNavButtons();
+          }
+        }
+        tip.hidden = true;
+        return;
+      }
+
+      var chip = hitTestChip(mx, my);
+      if (chip) {
+        hoveredClusterId = chip.id;
+        hoveredParticle = null;
+        canvas.style.cursor = "pointer";
+      } else {
+        hoveredClusterId = null;
+        hoveredParticle = hitTestParticle(mx, my);
+        canvas.style.cursor = hoveredParticle ? "pointer" : (cam.navMode === "pan" ? "grab" : "grab");
+      }
+      updateTooltip(mx, my);
+    });
+
+    canvas.addEventListener("pointerup", function (ev) {
+      if (!dragging) return;
+      dragging = false;
+      try { canvas.releasePointerCapture(ev.pointerId); } catch (e) {}
+      canvas.style.cursor = "grab";
+
+      if (!dragMoved) {
+        var rect = canvas.getBoundingClientRect();
+        var mx = ev.clientX - rect.left;
+        var my = ev.clientY - rect.top;
+        var chip = hitTestChip(mx, my);
+        if (chip) {
+          selectedClusterId = chip.id;
+          selectedParticle = null;
+          cam.autoSpin = false;
+          if (typeof opts.onSelectCluster === "function") opts.onSelectCluster(chip.id);
+          return;
+        }
+        var pt = hitTestParticle(mx, my);
+        if (pt) {
+          selectedParticle = pt;
+          selectedClusterId = pt.clusterId;
+          cam.autoSpin = false;
+          if (typeof opts.onSelectNode === "function") {
+            opts.onSelectNode(pt, linksByNode[pt.id] || []);
+          }
+          return;
+        }
+      }
+    });
+
+    canvas.addEventListener("pointerleave", function () {
+      if (!dragging) {
+        hoveredClusterId = null;
+        hoveredParticle = null;
+        tip.hidden = true;
+      }
+    });
+
+    canvas.addEventListener("wheel", function (ev) {
+      ev.preventDefault();
+      markInteracted();
+      var factor = ev.deltaY > 0 ? 0.91 : 1.10;
+      cam.tZoom = clamp(cam.tZoom * factor, 0.55, 2.65);
+    }, { passive: false });
+
+    canvas.addEventListener("dblclick", function () {
+      cam.navMode = "overview";
+      cam.tPitch = 0.64;
+      cam.tZoom = 1.0;
+      cam.tPanX = 0;
+      cam.tPanY = 0;
+      cam.autoSpin = true;
+      selectedClusterId = null;
+      selectedParticle = null;
+      updateNavButtons();
+    });
+
+    // Two-finger touch pinch zoom
+    canvas.addEventListener("touchstart", function (ev) {
+      if (ev.touches.length === 2) {
+        var dx = ev.touches[0].clientX - ev.touches[1].clientX;
+        var dy = ev.touches[0].clientY - ev.touches[1].clientY;
+        pinchDist = Math.sqrt(dx * dx + dy * dy);
+      }
+    }, { passive: true });
+    canvas.addEventListener("touchmove", function (ev) {
+      if (ev.touches.length === 2 && pinchDist > 0) {
+        var dx = ev.touches[0].clientX - ev.touches[1].clientX;
+        var dy = ev.touches[0].clientY - ev.touches[1].clientY;
+        var nd = Math.sqrt(dx * dx + dy * dy);
+        if (nd > 10) {
+          cam.tZoom = clamp(cam.tZoom * (nd / pinchDist), 0.55, 2.65);
+          pinchDist = nd;
+        }
+      }
+    }, { passive: true });
+
+    // Start RAF loop
+    rafId = window.requestAnimationFrame(render);
+
+    return {
+      setFilter: function (f) {
+        f = f || {};
+        var q = String(f.query || "").trim().toLowerCase();
+        var corpus = String(f.corpus || "ALL").toLowerCase();
+        var kind = String(f.kind || "ALL").toLowerCase();
+        var tier = String(f.tier || "ALL").toUpperCase();
+
+        filterActive = !!(q || corpus !== "all" || kind !== "all" || tier !== "ALL");
+        matchedItems = 0;
+        for (var i = 0; i < particles.length; i++) {
+          var p = particles[i];
+          var ok = true;
+          if (corpus !== "all" && p.corpus.toLowerCase() !== corpus && p.clusterId !== corpus) ok = false;
+          if (ok && kind !== "all" && p.kind.toLowerCase() !== kind) ok = false;
+          if (ok && tier !== "ALL" && p.tier !== tier) ok = false;
+          if (ok && q && p.searchBlob.indexOf(q) === -1) ok = false;
+          p.matched = ok;
+          if (ok) matchedItems++;
+        }
+        updateReadout();
+      },
+      setSelectedCluster: function (cid) {
+        selectedClusterId = cid || null;
+        if (!cid) selectedParticle = null;
+      },
+      setSelectedNode: function (nid) {
+        selectedParticle = nid ? (particleById[nid] || null) : null;
+        if (selectedParticle) selectedClusterId = selectedParticle.clusterId;
+      },
+      setActive: function (isOn) {
+        active = !!isOn;
+        if (active && !rafId && !destroyed) {
+          resize();
+          rafId = window.requestAnimationFrame(render);
+        }
+      },
+      getStats: function () {
+        return {
+          totalItems: totalItems,
+          totalLinks: totalLinks,
+          matchedItems: matchedItems,
+          clusters: clusters.map(function (c) { return { id: c.id, name: c.name, count: c.count, dnaCount: c.dnaCount }; })
+        };
+      },
+      destroy: function () {
+        destroyed = true;
+        active = false;
+        if (rafId) window.cancelAnimationFrame(rafId);
+        if (ro) ro.disconnect();
+        window.removeEventListener("resize", resize);
+        container.innerHTML = "";
+      }
+    };
+  }
+
   window.__CORPUSWEB_HELIX3D__ = {
     mountHelix3D: mountHelix3D,
-    mountCell3D: mountCell3D
+    mountCell3D: mountCell3D,
+    mountOrbitalBrain3D: mountOrbitalBrain3D
   };
 })();

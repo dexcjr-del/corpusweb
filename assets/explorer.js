@@ -1648,11 +1648,231 @@
     window.addEventListener("popstate", function () { applyHashRoute(true); });
     window.addEventListener("hashchange", function () { applyHashRoute(true); });
 
+    // Pass 7: Mount 3D Orbital Brain folded directly into Atlas (3D | 2D)
+    initAtlasOrbital(data);
+
     // Apply initial hash route after fractal.js finishes booting
     setTimeout(function () { applyHashRoute(true); }, 60);
   }
 
+  /* ========================================================================
+   * PASS 7: 3D ORBITAL BRAIN ATLAS FOLD-IN (zero extra tabs or drawers)
+   * ======================================================================== */
+  var ATLAS_DIM = "3d";
+  var ORBITAL_HANDLE = null;
+
+  function syncAtlasDisplay(isAtlasMode) {
+    if (typeof isAtlasMode === "undefined") {
+      isAtlasMode = !HX() || HX().getMode() === "atlas";
+    }
+    var orbStage = $("atlas-orbital-stage");
+    var mapSvg = $("map-svg");
+    var pill2d = $("atlas-2d-pill");
+    var zoomBar = document.querySelector(".zoom-controls");
+    var drilled = !!(FR() && FR().state && FR().state().path && FR().state().path.length > 0);
+    var showOrbital = isAtlasMode && ATLAS_DIM === "3d" && !drilled && !!ORBITAL_HANDLE;
+
+    if (orbStage) orbStage.hidden = !showOrbital;
+    if (mapSvg) mapSvg.hidden = !isAtlasMode || showOrbital;
+    if (pill2d) pill2d.hidden = !isAtlasMode || showOrbital;
+    if (zoomBar) zoomBar.hidden = !isAtlasMode || showOrbital;
+    if (ORBITAL_HANDLE) ORBITAL_HANDLE.setActive(showOrbital);
+  }
+
+  function setAtlasDim(dim) {
+    ATLAS_DIM = dim === "2d" ? "2d" : "3d";
+    if (ATLAS_DIM === "3d" && FR() && FR().state && FR().state().path && FR().state().path.length > 0) {
+      FR().universe();
+    }
+    syncAtlasDisplay();
+    announce(ATLAS_DIM === "3d" ? "Atlas 3D Orbital Brain view" : "Atlas 2D Classic flat map view");
+  }
+
+  function renderOrbitalParticleInspector(pt, nodeLinks) {
+    if (!pt) return;
+    var kicker = $("insp-kicker");
+    var body = $("insp-body");
+    var closeBtn = $("insp-close");
+    var copyBtn = $("insp-copy-link");
+    if (!body) return;
+
+    if (kicker) kicker.textContent = pt.isDna ? "ORBITAL DNA CELL" : "ORBITAL CORPUS NODE";
+    if (closeBtn) closeBtn.hidden = false;
+    if (copyBtn) copyBtn.hidden = true;
+
+    var links = Array.isArray(nodeLinks) ? nodeLinks : [];
+    var badges =
+      '<span class="badge" style="border-color:' + esc(pt.color) + ';color:' + esc(pt.color) + '">' + esc(pt.corpus.toUpperCase()) + '</span>' +
+      (pt.tier ? '<span class="badge ' + esc(pt.tier) + '">' + esc(pt.tier) + '</span>' : '') +
+      (pt.isDna && pt.rail ? '<span class="badge">' + esc(pt.rail) + '</span>' : '');
+
+    var srcLinkHtml = "";
+    var safeSrc = M() && M().safeUrl ? M().safeUrl(pt.sourceUrl) : "";
+    if (safeSrc) {
+      srcLinkHtml = '<p><a href="' + esc(safeSrc) + '" target="_blank" rel="noopener noreferrer">Open primary source ↗</a></p>';
+    }
+
+    var linksHtml = "";
+    if (links.length) {
+      linksHtml = '<h3>Connected Orbital Links (' + links.length + ')</h3><ul class="bridge-list">' +
+        links.slice(0, 12).map(function (lk) {
+          var other = (lk.a && lk.a.id === pt.id) ? lk.b : lk.a;
+          var oTitle = other ? other.title : (lk.label || lk.id);
+          var oCorp = other ? other.corpus : "";
+          return '<li><button type="button" data-orb-jump="' + esc(other ? other.id : "") + '">' +
+            '<strong>' + esc(oTitle) + '</strong>' +
+            '<span class="bl-route">' + esc((oCorp ? oCorp.toUpperCase() + " · " : "") + (lk.tier || lk.kind)) + (lk.label ? ' · ' + esc(lk.label) : '') + '</span>' +
+          '</button></li>';
+        }).join("") + '</ul>';
+    } else {
+      linksHtml = '<p class="muted">No direct cross-links recorded for this item in the current snapshot.</p>';
+    }
+
+    body.innerHTML =
+      '<h2>' + esc(pt.title) + '</h2>' +
+      '<div class="badge-row">' + badges + '</div>' +
+      (pt.subtitle ? '<p>' + esc(pt.subtitle) + '</p>' : '') +
+      srcLinkHtml +
+      '<div class="orb-insp-actions">' +
+        '<button type="button" class="btn-outline" data-orb-cell="' + esc(pt.id) + '">◎ Inspect Cell</button>' +
+        '<button type="button" class="btn-outline" data-orb-helix="' + esc(pt.id) + '">🧬 Open in Helix</button>' +
+        '<button type="button" class="btn-outline" data-orb-land="' + esc(pt.clusterId) + '">✦ Landmass Dossier</button>' +
+      '</div>' +
+      linksHtml;
+
+    body.querySelectorAll("[data-orb-cell]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.getAttribute("data-orb-cell");
+        if (HX() && HX().openCell) HX().openCell(id);
+      });
+    });
+    body.querySelectorAll("[data-orb-helix]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var id = b.getAttribute("data-orb-helix");
+        if (HX() && HX().openNodeInHelix) HX().openNodeInHelix(id);
+        else if (HX() && HX().setMode) HX().setMode("helix");
+      });
+    });
+    body.querySelectorAll("[data-orb-land]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var cid = b.getAttribute("data-orb-land");
+        if (M() && M().selectLand) M().selectLand(cid);
+      });
+    });
+    body.querySelectorAll("[data-orb-jump]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var nid = b.getAttribute("data-orb-jump");
+        if (nid && ORBITAL_HANDLE) {
+          ORBITAL_HANDLE.setSelectedNode(nid);
+          if (HX() && HX().openCell) HX().openCell(nid);
+        }
+      });
+    });
+  }
+
+  function pushOrbitalFilter() {
+    if (!ORBITAL_HANDLE) return;
+    var qEl = $("cw-search-input");
+    var cEl = $("cw-filter-corpus");
+    var kEl = $("cw-filter-kind");
+    var tEl = $("cw-filter-tier");
+    var tierVal = (tEl && tEl.value !== "ALL") ? tEl.value : ((M() && M().tier) ? M().tier() : "ALL");
+    ORBITAL_HANDLE.setFilter({
+      query: qEl ? qEl.value : "",
+      corpus: cEl ? cEl.value : "ALL",
+      kind: kEl ? kEl.value : "ALL",
+      tier: tierVal
+    });
+  }
+
+  function initAtlasOrbital(snapshot) {
+    var host = $("atlas-orbital-stage");
+    if (!host || !window.__CORPUSWEB_HELIX3D__ || !window.__CORPUSWEB_HELIX3D__.mountOrbitalBrain3D) return;
+    if (ORBITAL_HANDLE) { ORBITAL_HANDLE.destroy(); ORBITAL_HANDLE = null; }
+
+    ORBITAL_HANDLE = window.__CORPUSWEB_HELIX3D__.mountOrbitalBrain3D(host, {
+      snapshot: snapshot,
+      onSelectCluster: function (clusterId) {
+        if (M() && M().selectLand) M().selectLand(clusterId);
+      },
+      onSelectNode: function (pt, nodeLinks) {
+        renderOrbitalParticleInspector(pt, nodeLinks);
+      },
+      onSwitchTo2D: function () {
+        setAtlasDim("2d");
+      }
+    });
+
+    // Wire 2D->3D toggle pill
+    var pill2d = $("atlas-2d-pill");
+    if (pill2d && !pill2d.dataset.wired) {
+      pill2d.dataset.wired = "1";
+      pill2d.addEventListener("click", function (ev) {
+        var btn = ev.target.closest("[data-atlas-dim]");
+        if (btn) setAtlasDim(btn.getAttribute("data-atlas-dim"));
+      });
+    }
+
+    // Wire existing search & filter controls into 3D particle dimming
+    ["cw-search-input", "cw-filter-corpus", "cw-filter-kind", "cw-filter-tier"].forEach(function (id) {
+      var el = $(id);
+      if (el && !el.dataset.orbWired) {
+        el.dataset.orbWired = "1";
+        el.addEventListener(id === "cw-search-input" ? "input" : "change", pushOrbitalFilter);
+      }
+    });
+    var clearBtn = $("cw-search-clear");
+    if (clearBtn && !clearBtn.dataset.orbWired) {
+      clearBtn.dataset.orbWired = "1";
+      clearBtn.addEventListener("click", function () { setTimeout(pushOrbitalFilter, 0); });
+    }
+    document.addEventListener("corpusweb:tier", pushOrbitalFilter);
+
+    // Sync with landmass list buttons, inspector close, and fractal drilldown
+    var landList = $("landmass-list");
+    if (landList && !landList.dataset.orbWired) {
+      landList.dataset.orbWired = "1";
+      landList.addEventListener("click", function () {
+        setTimeout(function () {
+          var sel = M() && M().selected ? M().selected() : null;
+          if (ORBITAL_HANDLE) ORBITAL_HANDLE.setSelectedCluster(sel && sel.type === "land" ? sel.id : null);
+        }, 10);
+      });
+    }
+    var inspClose = $("insp-close");
+    if (inspClose && !inspClose.dataset.orbWired) {
+      inspClose.dataset.orbWired = "1";
+      inspClose.addEventListener("click", function () {
+        if (ORBITAL_HANDLE) ORBITAL_HANDLE.setSelectedCluster(null);
+        setTimeout(function () { syncAtlasDisplay(); }, 20);
+      });
+    }
+    document.addEventListener("corpusweb:dive", function () {
+      setTimeout(function () { syncAtlasDisplay(); }, 20);
+    });
+    var btnUni = $("btn-universe");
+    if (btnUni && !btnUni.dataset.orbWired) {
+      btnUni.dataset.orbWired = "1";
+      btnUni.addEventListener("click", function () {
+        setTimeout(function () { syncAtlasDisplay(); }, 20);
+      });
+    }
+    var btnDive = $("btn-dive");
+    if (btnDive && !btnDive.dataset.orbWired) {
+      btnDive.dataset.orbWired = "1";
+      btnDive.addEventListener("click", function () {
+        setTimeout(function () { syncAtlasDisplay(); }, 30);
+      });
+    }
+
+    syncAtlasDisplay();
+  }
+
   window.__CORPUSWEB_EXPLORER__ = {
+    setAtlasDim: setAtlasDim,
+    getAtlasDim: function () { return ATLAS_DIM; },
+    syncAtlasDisplay: syncAtlasDisplay,
+    orbital: function () { return ORBITAL_HANDLE; },
     renderInspector: function (sel) {
       if (!D || !sel) return false;
       if (sel.type === "land") return renderLandDossier(sel.id, sel.tab || "overview");
