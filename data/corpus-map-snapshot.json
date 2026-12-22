@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T16:00:16Z",
-  "generated_at_et": "2026-12-22 11:00 AM ET",
+  "generated_at_utc": "2026-12-22T17:00:18Z",
+  "generated_at_et": "2026-12-22 12:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "d95684948ea62f75a5b73632111b112e135d0c3c223e4e1b3a69b7bdfebb1d9f",
+    "corpus_web.db": "50f7784a4af92d1d07278f0a93d2f3c5e8afa337c37da16e37222c50b196ed40",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1
+          "value": 3
         },
         {
           "label": "Drill-down nodes",
-          "value": 217
+          "value": 219
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 90
+          "value": 97
         },
         {
           "label": "Drill-down nodes",
-          "value": 185
+          "value": 192
         }
       ],
       "candidates_targeted": 1141
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 114
+          "value": 118
         },
         {
           "label": "Drill-down nodes",
-          "value": 314
+          "value": 318
         }
       ],
       "candidates_targeted": 1202
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 62
+          "value": 63
         },
         {
           "label": "Drill-down nodes",
-          "value": 63
+          "value": 64
         }
       ],
       "candidates_targeted": 341
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 71
+          "value": 75
         },
         {
           "label": "Drill-down nodes",
-          "value": 72
+          "value": 76
         }
       ],
       "candidates_targeted": 321
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 62
+          "value": 66
         },
         {
           "label": "Drill-down nodes",
-          "value": 63
+          "value": 67
         }
       ],
       "candidates_targeted": 249
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 45
+          "value": 48
         },
         {
           "label": "Drill-down nodes",
-          "value": 46
+          "value": 49
         }
       ],
       "candidates_targeted": 494
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 32
+          "value": 35
         },
         {
           "label": "Drill-down nodes",
-          "value": 33
+          "value": 36
         }
       ],
       "candidates_targeted": 311
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 31
+          "value": 32
         },
         {
           "label": "Drill-down nodes",
-          "value": 32
+          "value": 33
         }
       ],
       "candidates_targeted": 288
@@ -1611,7 +1611,7 @@
   },
   "counters": {
     "web_candidates_total": 8782,
-    "web_candidates_ungraded": 7755,
+    "web_candidates_ungraded": 7711,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
@@ -1640,8 +1640,8 @@
       "retired-source-archive (routed into topical corpora)": 491
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T15:20:11Z",
-    "web_scout_facts_total": 660,
-    "web_scout_facts_graded": 659,
+    "web_scout_facts_total": 696,
+    "web_scout_facts_graded": 695,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -8253,6 +8253,368 @@
       "graded_at": "2026-12-22T15:56:31Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
+    },
+    {
+      "id": "orfree-1e043aab7cdad2fe",
+      "title": "Plato's Timaeus (c. 360 BCE) associates the five Platonic solids with the classical elements—cube with earth, tetrahedron with fire, octahedron with air, icosahedron with water, dodecahedron with the cosmos—linking sacre",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+    },
+    {
+      "id": "orfree-6d636fdd10768311",
+      "title": "Inanna's descent into the Kur (the Sumerian underworld) is recorded in the ancient poem 'Inanna's Descent to the Netherworld', dated to the Old Babylonian period (c. 1900–1600 BCE), where she passes through seven gates a",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Inanna"
+    },
+    {
+      "id": "orfree-7c35577391a9886c",
+      "title": "Sophia, the Aeon of Wisdom in Gnostic apocrypha, is linked to the Nag Hammadi library (discovered 1945), specifically the text 'Apocryphon of John' (2nd-3rd century CE), which describes her fall and the creation of the m",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sophia_(Gnosticism)"
+    },
+    {
+      "id": "orfree-6a45934257796da8",
+      "title": "Orchestrated objective reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the 1990s, posits that consciousness arises from quantum computations in microtubules, linking science to the consciousness cor",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+    },
+    {
+      "id": "orfree-90722c4153b7ec9e",
+      "title": "John Dee and Edward Kelley recorded Enochian magic in their private spiritual diaries from 1582 to 1587, linking confessionals to occult practice.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Enochian_magic",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-f4dd9e94e99eb864",
+      "title": "The Society for Psychical Research, founded in London in 1882, conducted early systematic investigations into telepathy, including the 1894 'Census of Hallucinations' by Edmund Gurney, Frederic Myers, and Frank Podmore, ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Telepathy"
+    },
+    {
+      "id": "orfree-1b711abb00b0d23f",
+      "title": "The Dead Sea Scrolls, discovered between 1946 and 1956 in Qumran caves, include the Community Rule (1QS), an apocryphal sectarian text describing ritual purification and communal confession practices.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-bb830eb34d1e69ad",
+      "title": "The overlapping circles grid pattern known as the Seed of Life appears in the Temple of Osiris at Abydos, Egypt, dated to at least the 2nd–4th century CE, linking sacred geometry to ancient-history archaeology.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid"
+    },
+    {
+      "id": "orfree-1d8de88032b9934f",
+      "title": "The U.S. Atomic Energy Commission's declassification of Project Vela in the 1960s revealed nuclear detonation detection satellites (Vela Hotel series, first launch October 17, 1963) whose sensors later recorded unexplain",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Declassification"
+    },
+    {
+      "id": "orfree-dde084c800d46793",
+      "title": "The Enuma Elish, the Babylonian creation epic central to Ancient Mesopotamian religion, was recovered from the library of Ashurbanipal at Nineveh (7th century BCE) and shares the motif of a primordial watery chaos (Tiama",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Mesopotamian_religion"
+    },
+    {
+      "id": "orfree-87cd0791754ff738",
+      "title": "Chaos magic, emerging in West Yorkshire, England, in the 1970s, was influenced by the work of artist Austin Osman Spare, particularly his techniques of sigilization.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-343f9ab234c649ba",
+      "title": "The Sumerian King List, a cuneiform text tied to Sumerian religious ideology, records pre-flood kings reigning for tens of thousands of years (e.g., Alulim of Eridu for 28,800 years), a chronology later echoed in the apo",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+    },
+    {
+      "id": "orfree-bd34a44bd7817d7c",
+      "title": "The Demiurge appears in the Apocryphon of John, a 2nd-century Sethian Gnostic text from the Nag Hammadi library, as an ignorant creator of the material world.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Demiurge"
+    },
+    {
+      "id": "orfree-14c83ea27112fc10",
+      "title": "Demis Hassabis co-founded DeepMind, whose AlphaFold program (2020) predicted protein structures, linking artificial intelligence research to structural biology and the science corpus.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3022141"
+    },
+    {
+      "id": "orfree-bc24da546ddcfa9e",
+      "title": "The golden ratio (φ ≈ 1.618), defined by Euclid in his Elements (c. 300 BCE) as the 'extreme and mean ratio,' appears in the proportions of the Parthenon and is claimed in sacred-geometry traditions to underlie the desig",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Golden_ratio"
+    },
+    {
+      "id": "orfree-89741639e460c0ed",
+      "title": "The Ugaritic texts discovered at Ras Shamra (modern Syria) in 1928, dating to the 14th–13th centuries BCE, contain the Baal Cycle describing Canaanite deity Baal Hadad, linking religion corpus to ancient-history archaeol",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Canaanite_religion"
+    },
+    {
+      "id": "orfree-f6170f1c2e26dbfe",
+      "title": "The Genesis flood narrative shares structural parallels with the Epic of Gilgamesh, including the 11th tablet of the Standard Babylonian version dating to the 7th century BCE library of Ashurbanipal at Nineveh.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative"
+    },
+    {
+      "id": "orfree-184a0a4819b5cd1b",
+      "title": "The Corpus Hermeticum, a collection of Hermetic texts translated into Latin by Marsilio Ficino in 1471, underpins Hermeticism and influenced Renaissance occult thought.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-807dac1bfdbbf23d",
+      "title": "The Pentagon UFO videos, released by the U.S. Department of Defense in 2020, include USS Theodore Roosevelt UFO incidents from 2014–2015, linking UAP strangeness to declassified military records.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q96398762"
+    },
+    {
+      "id": "orfree-b521ed322728d4c1",
+      "title": "Nine Inch Nails frontman Trent Reznor contributed to the soundtrack of the 2020 film 'Mank', directed by David Fincher, linking the music act to the pop corpus through film score work.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11647"
+    },
+    {
+      "id": "orfree-ea654ce841a623be",
+      "title": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' resigned from Google in May 2023 to warn publicly about the existential risks of artificial intelligence.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "orfree-32c754e05492acfe",
+      "title": "Doggerland was a Mesolithic land bridge connecting Britain to continental Europe, submerged by rising sea levels around 6200 BCE following the Storegga Slide tsunami, linking ancient-history to deep-history through paleo",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Doggerland"
+    },
+    {
+      "id": "orfree-f37b024e8796f0ca",
+      "title": "Austin Osman Spare developed sigilization and the theory of inhibition in the early 20th century, forming a direct lineage from occult to sigil.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-294c2a75e28683ec",
+      "title": "The Serapeum of Saqqara contains massive granite sarcophagi for the Apis bulls, some weighing an estimated 70 tons, dating to the Ptolemaic period.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+    },
+    {
+      "id": "orfree-c1cb91e3552c0e19",
+      "title": "The ancient Greek theatre of Epidaurus (4th century BCE) exhibits architectural acoustics where its limestone seating acts as an acoustic filter, suppressing low-frequency crowd noise while reflecting high-frequency acto",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Architectural_acoustics"
+    },
+    {
+      "id": "orfree-c6c526e6981a5a93",
+      "title": "The 2020 U.S. Department of Defense release of the 'Gimbal' and 'Go Fast' UAP videos documents encounters by USS Theodore Roosevelt carrier strike group personnel in 2014–2015, linking UAP strangeness to declassified mil",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q96398762"
+    },
+    {
+      "id": "orfree-dbfe245824d32aae",
+      "title": "The Grand Lodge of Pennsylvania was founded in Philadelphia in 1731, with Benjamin Franklin serving as Provincial Grand Master in 1734, linking deep-history institutional formation to occult fraternal symbolism.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry_in_the_United_States"
+    },
+    {
+      "id": "orfree-b449f1cde7b1ed4e",
+      "title": "The sign of the horns is used during religious rituals in Wicca to invoke or represent the Horned God, a deity central to the religion founded by Gerald Gardner in the 1950s.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+    },
+    {
+      "id": "orfree-5e4ec437677e31fd",
+      "title": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon"
+    },
+    {
+      "id": "orfree-70cc5a8dc355d990",
+      "title": "The Phoenix Lights mass UFO sighting occurred on March 13, 1997, over Phoenix, Arizona, witnessed by thousands including then-Arizona Governor Fife Symington, linking uap-strangeness to pop culture through subsequent med",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Phoenix_Lights"
+    },
+    {
+      "id": "orfree-2ba8d8eb7e3cd06b",
+      "title": "The 2017 New York Times article 'Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program' revealed the Advanced Aerospace Threat Identification Program (AATIP), linking UAP strangeness to declassified g",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q96398762"
+    },
+    {
+      "id": "orfree-78f251d3425fe96a",
+      "title": "Edward Kelley (1555–1597/8) was an English Renaissance occultist and scryer who, with John Dee, claimed to receive the Enochian language from angels through crystal-gazing sessions in the 1580s.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Edward_Kelley"
+    },
+    {
+      "id": "orfree-5baca515a8b6b41b",
+      "title": "IBM’s 1962 Shoebox machine, described in the speech-recognition article, performed early voice-activated computation and is cited in histories of human–machine interaction relevant to consciousness studies.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Speech_recognition"
+    },
+    {
+      "id": "orfree-024599179057ac43",
+      "title": "The Enuma Elish, the Babylonian creation myth dating to the first millennium BCE, describes Marduk's victory over Tiamat and the creation of the world from her body.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion"
+    },
+    {
+      "id": "orfree-0af69b31569c9372",
+      "title": "Sundaland, the submerged continental shelf of Southeast Asia during the Pleistocene, is proposed by some researchers as the location of the lost civilization of Mu, linking ancient history to apocryphal myth.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sundaland"
+    },
+    {
+      "id": "orfree-9574678de6a4a1bd",
+      "title": "Gerald Gardner founded Wicca in the 1940s-1950s, drawing on the writings of Aleister Crowley and Hermetic Order of the Golden Dawn, linking modern pagan religion to occultism.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T16:38:29Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Wicca"
     }
   ],
   "recent_candidates": [
@@ -8594,7 +8956,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2694,
+      "nodes": 2730,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -8607,23 +8969,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 98,
+        "science": 103,
         "history": 72,
-        "music": 126,
-        "sigil": 143,
+        "music": 127,
+        "sigil": 144,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
-        "high-strangeness": 217,
+        "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 185,
-        "occult": 314,
-        "consciousness": 63,
-        "ancient-history": 72,
-        "uap-strangeness": 63,
-        "apocrypha-myth": 46,
-        "sacred-geometry": 33,
-        "deep-history": 32
+        "religion": 192,
+        "occult": 318,
+        "consciousness": 64,
+        "ancient-history": 76,
+        "uap-strangeness": 67,
+        "apocrypha-myth": 49,
+        "sacred-geometry": 36,
+        "deep-history": 33
       }
     },
     "nodes": [
@@ -8719,7 +9081,12 @@
           "scout:orfree-25a615ed149463cc",
           "scout:orfree-4bd24d01bec7e946",
           "scout:orfree-acea8697d8bce926",
-          "scout:orfree-c286625a2fdb2a28"
+          "scout:orfree-c286625a2fdb2a28",
+          "scout:orfree-6a45934257796da8",
+          "scout:orfree-1d8de88032b9934f",
+          "scout:orfree-14c83ea27112fc10",
+          "scout:orfree-ea654ce841a623be",
+          "scout:orfree-5baca515a8b6b41b"
         ]
       },
       {
@@ -8815,7 +9182,8 @@
           "scout:orfree-bf29150fbde457f8",
           "scout:orfree-f814e29d2fe0020b",
           "scout:orfree-0a5ec4b9ddac223d",
-          "scout:orfree-6cc1047aea0846a0"
+          "scout:orfree-6cc1047aea0846a0",
+          "scout:orfree-b521ed322728d4c1"
         ]
       },
       {
@@ -8857,7 +9225,8 @@
           "scout:orfree-a1533679c9c15deb",
           "scout:orfree-1bd191a391423759",
           "scout:orfree-253c28f845db3799",
-          "scout:orfree-9cf1608402e45b67"
+          "scout:orfree-9cf1608402e45b67",
+          "scout:orfree-5e4ec437677e31fd"
         ]
       },
       {
@@ -37904,7 +38273,9 @@
           "subject:portals-time-slips",
           "subject:simulation-glitches",
           "high-strangeness:archive-places",
-          "scout:orfree-00b983f2b639e3e8"
+          "scout:orfree-00b983f2b639e3e8",
+          "scout:orfree-90722c4153b7ec9e",
+          "scout:orfree-1b711abb00b0d23f"
         ]
       },
       {
@@ -38020,7 +38391,14 @@
           "scout:orfree-21ec849e28d04aea",
           "scout:orfree-940a56edc9659f1c",
           "scout:orfree-c9d944c2280effc4",
-          "scout:orfree-27aa10af50de75c4"
+          "scout:orfree-27aa10af50de75c4",
+          "scout:orfree-dde084c800d46793",
+          "scout:orfree-343f9ab234c649ba",
+          "scout:orfree-89741639e460c0ed",
+          "scout:orfree-f6170f1c2e26dbfe",
+          "scout:orfree-b449f1cde7b1ed4e",
+          "scout:orfree-024599179057ac43",
+          "scout:orfree-9574678de6a4a1bd"
         ]
       },
       {
@@ -38151,7 +38529,11 @@
           "scout:orfree-b375a15596c207bd",
           "scout:orfree-6d2bcbef1f8ca944",
           "scout:orfree-2fade6056ea7976f",
-          "scout:orfree-8ece748172620952"
+          "scout:orfree-8ece748172620952",
+          "scout:orfree-87cd0791754ff738",
+          "scout:orfree-184a0a4819b5cd1b",
+          "scout:orfree-f37b024e8796f0ca",
+          "scout:orfree-78f251d3425fe96a"
         ]
       },
       {
@@ -38223,7 +38605,8 @@
           "scout:orfree-f203a5d3685a976f",
           "scout:orfree-7311d75d2d2e6f4a",
           "scout:orfree-24deefa2ff0a72ea",
-          "scout:orfree-88fa3a7732596744"
+          "scout:orfree-88fa3a7732596744",
+          "scout:orfree-f4dd9e94e99eb864"
         ]
       },
       {
@@ -38304,7 +38687,11 @@
           "scout:orfree-d6f17f7883fde658",
           "scout:orfree-46d63b556ac1142a",
           "scout:orfree-3c35a5f17e78c268",
-          "scout:orfree-31e720917ffdaf5a"
+          "scout:orfree-31e720917ffdaf5a",
+          "scout:orfree-32c754e05492acfe",
+          "scout:orfree-294c2a75e28683ec",
+          "scout:orfree-c1cb91e3552c0e19",
+          "scout:orfree-0af69b31569c9372"
         ]
       },
       {
@@ -38376,7 +38763,11 @@
           "scout:orfree-2ab27a480533daca",
           "scout:orfree-7487481312fb3768",
           "scout:orfree-33ca3da21f5ff242",
-          "scout:orfree-1867a8009d2573d0"
+          "scout:orfree-1867a8009d2573d0",
+          "scout:orfree-807dac1bfdbbf23d",
+          "scout:orfree-c6c526e6981a5a93",
+          "scout:orfree-70cc5a8dc355d990",
+          "scout:orfree-2ba8d8eb7e3cd06b"
         ]
       },
       {
@@ -38431,7 +38822,10 @@
           "scout:orfree-b398ed06eeafae56",
           "scout:orfree-84a9a723d8fa21e3",
           "scout:orfree-b4b0e4de1da34013",
-          "scout:orfree-8b86bf20e36df319"
+          "scout:orfree-8b86bf20e36df319",
+          "scout:orfree-6d636fdd10768311",
+          "scout:orfree-7c35577391a9886c",
+          "scout:orfree-bd34a44bd7817d7c"
         ]
       },
       {
@@ -38473,7 +38867,10 @@
           "scout:orfree-eb70e0645e3f186f",
           "scout:orfree-3d5df31facca8ad2",
           "scout:orfree-955db4a773c43f41",
-          "scout:orfree-9f73897749f1c63f"
+          "scout:orfree-9f73897749f1c63f",
+          "scout:orfree-1e043aab7cdad2fe",
+          "scout:orfree-bb830eb34d1e69ad",
+          "scout:orfree-bc24da546ddcfa9e"
         ]
       },
       {
@@ -38514,7 +38911,8 @@
           "scout:orfree-1356e0c38ba142ec",
           "scout:orfree-689f0c51a1247ad9",
           "scout:orfree-6099fb44f8226d5b",
-          "scout:orfree-acf8b34fc1eeb796"
+          "scout:orfree-acf8b34fc1eeb796",
+          "scout:orfree-dbfe245824d32aae"
         ]
       },
       {
@@ -40617,6 +41015,17 @@
         "url": "https://en.wikipedia.org/wiki/Terminal_lucidity"
       },
       {
+        "id": "scout:orfree-f4dd9e94e99eb864",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The Society for Psychical Research, founded in London in 1882, conducted early systematic investigations into telepathy, including the 1894 'Census of Hallucinations' by Edmund Gur",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f4dd9e94e99eb864",
+        "url": "https://en.wikipedia.org/wiki/Telepathy"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -41112,6 +41521,39 @@
         "url": "https://en.wikipedia.org/wiki/War_of_the_Sons_of_Light_Against_the_Sons_of_Darkness"
       },
       {
+        "id": "scout:orfree-6d636fdd10768311",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Inanna's descent into the Kur (the Sumerian underworld) is recorded in the ancient poem 'Inanna's Descent to the Netherworld', dated to the Old Babylonian period (c. 1900–1600 BCE)",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6d636fdd10768311",
+        "url": "https://en.wikipedia.org/wiki/Inanna"
+      },
+      {
+        "id": "scout:orfree-7c35577391a9886c",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Sophia, the Aeon of Wisdom in Gnostic apocrypha, is linked to the Nag Hammadi library (discovered 1945), specifically the text 'Apocryphon of John' (2nd-3rd century CE), which desc",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7c35577391a9886c",
+        "url": "https://en.wikipedia.org/wiki/Sophia_(Gnosticism)"
+      },
+      {
+        "id": "scout:orfree-bd34a44bd7817d7c",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Demiurge appears in the Apocryphon of John, a 2nd-century Sethian Gnostic text from the Nag Hammadi library, as an ignorant creator of the material world.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bd34a44bd7817d7c",
+        "url": "https://en.wikipedia.org/wiki/Demiurge"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -41451,6 +41893,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-acf8b34fc1eeb796",
         "url": "https://en.wikipedia.org/wiki/William_Morgan_(anti-Mason)"
+      },
+      {
+        "id": "scout:orfree-dbfe245824d32aae",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Grand Lodge of Pennsylvania was founded in Philadelphia in 1731, with Benjamin Franklin serving as Provincial Grand Master in 1734, linking deep-history institutional formation",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dbfe245824d32aae",
+        "url": "https://en.wikipedia.org/wiki/Freemasonry_in_the_United_States"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -42133,6 +42586,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-1867a8009d2573d0",
         "url": "https://en.wikipedia.org/wiki/Kelly%E2%80%93Hopkinsville_encounter"
+      },
+      {
+        "id": "scout:orfree-807dac1bfdbbf23d",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Pentagon UFO videos, released by the U.S. Department of Defense in 2020, include USS Theodore Roosevelt UFO incidents from 2014–2015, linking UAP strangeness to declassified mi",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-807dac1bfdbbf23d",
+        "url": "https://www.wikidata.org/wiki/Q96398762"
+      },
+      {
+        "id": "scout:orfree-c6c526e6981a5a93",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 2020 U.S. Department of Defense release of the 'Gimbal' and 'Go Fast' UAP videos documents encounters by USS Theodore Roosevelt carrier strike group personnel in 2014–2015, lin",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c6c526e6981a5a93",
+        "url": "https://www.wikidata.org/wiki/Q96398762"
+      },
+      {
+        "id": "scout:orfree-70cc5a8dc355d990",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Phoenix Lights mass UFO sighting occurred on March 13, 1997, over Phoenix, Arizona, witnessed by thousands including then-Arizona Governor Fife Symington, linking uap-strangene",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-70cc5a8dc355d990",
+        "url": "https://en.wikipedia.org/wiki/Phoenix_Lights"
+      },
+      {
+        "id": "scout:orfree-2ba8d8eb7e3cd06b",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 2017 New York Times article 'Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program' revealed the Advanced Aerospace Threat Identification Program (AATIP), l",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2ba8d8eb7e3cd06b",
+        "url": "https://www.wikidata.org/wiki/Q96398762"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -43125,6 +43622,83 @@
         "url": "https://en.wikipedia.org/wiki/Scythian_religion"
       },
       {
+        "id": "scout:orfree-dde084c800d46793",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Enuma Elish, the Babylonian creation epic central to Ancient Mesopotamian religion, was recovered from the library of Ashurbanipal at Nineveh (7th century BCE) and shares the m",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dde084c800d46793",
+        "url": "https://en.wikipedia.org/wiki/Ancient_Mesopotamian_religion"
+      },
+      {
+        "id": "scout:orfree-343f9ab234c649ba",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Sumerian King List, a cuneiform text tied to Sumerian religious ideology, records pre-flood kings reigning for tens of thousands of years (e.g., Alulim of Eridu for 28,800 year",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-343f9ab234c649ba",
+        "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+      },
+      {
+        "id": "scout:orfree-89741639e460c0ed",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Ugaritic texts discovered at Ras Shamra (modern Syria) in 1928, dating to the 14th–13th centuries BCE, contain the Baal Cycle describing Canaanite deity Baal Hadad, linking rel",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-89741639e460c0ed",
+        "url": "https://en.wikipedia.org/wiki/Canaanite_religion"
+      },
+      {
+        "id": "scout:orfree-f6170f1c2e26dbfe",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Genesis flood narrative shares structural parallels with the Epic of Gilgamesh, including the 11th tablet of the Standard Babylonian version dating to the 7th century BCE libra",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f6170f1c2e26dbfe",
+        "url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative"
+      },
+      {
+        "id": "scout:orfree-b449f1cde7b1ed4e",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The sign of the horns is used during religious rituals in Wicca to invoke or represent the Horned God, a deity central to the religion founded by Gerald Gardner in the 1950s.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b449f1cde7b1ed4e",
+        "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+      },
+      {
+        "id": "scout:orfree-024599179057ac43",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Enuma Elish, the Babylonian creation myth dating to the first millennium BCE, describes Marduk's victory over Tiamat and the creation of the world from her body.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-024599179057ac43",
+        "url": "https://en.wikipedia.org/wiki/Babylonian_religion"
+      },
+      {
+        "id": "scout:orfree-9574678de6a4a1bd",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Gerald Gardner founded Wicca in the 1940s-1950s, drawing on the writings of Aleister Crowley and Hermetic Order of the Golden Dawn, linking modern pagan religion to occultism.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9574678de6a4a1bd",
+        "url": "https://en.wikipedia.org/wiki/Wicca"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -43851,6 +44425,17 @@
         "url": "https://www.wikidata.org/wiki/Q184827"
       },
       {
+        "id": "scout:orfree-b521ed322728d4c1",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Nine Inch Nails frontman Trent Reznor contributed to the soundtrack of the 2020 film 'Mank', directed by David Fincher, linking the music act to the pop corpus through film score w",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b521ed322728d4c1",
+        "url": "https://www.wikidata.org/wiki/Q11647"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -44489,6 +45074,61 @@
         "url": "https://www.wikidata.org/wiki/Q403004"
       },
       {
+        "id": "scout:orfree-6a45934257796da8",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Orchestrated objective reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the 1990s, posits that consciousness arises from quantum computations in microtubules, ",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6a45934257796da8",
+        "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+      },
+      {
+        "id": "scout:orfree-1d8de88032b9934f",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The U.S. Atomic Energy Commission's declassification of Project Vela in the 1960s revealed nuclear detonation detection satellites (Vela Hotel series, first launch October 17, 1963",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1d8de88032b9934f",
+        "url": "https://en.wikipedia.org/wiki/Declassification"
+      },
+      {
+        "id": "scout:orfree-14c83ea27112fc10",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Demis Hassabis co-founded DeepMind, whose AlphaFold program (2020) predicted protein structures, linking artificial intelligence research to structural biology and the science corp",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-14c83ea27112fc10",
+        "url": "https://www.wikidata.org/wiki/Q3022141"
+      },
+      {
+        "id": "scout:orfree-ea654ce841a623be",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' resigned from Google in May 2023 to warn publicly about the existential risks of artificial intelligence.",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ea654ce841a623be",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+      },
+      {
+        "id": "scout:orfree-5baca515a8b6b41b",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "IBM’s 1962 Shoebox machine, described in the speech-recognition article, performed early voice-activated computation and is cited in histories of human–machine interaction relevant",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5baca515a8b6b41b",
+        "url": "https://en.wikipedia.org/wiki/Speech_recognition"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -44773,6 +45413,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-9cf1608402e45b67",
         "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
+      },
+      {
+        "id": "scout:orfree-5e4ec437677e31fd",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5e4ec437677e31fd",
+        "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -46029,6 +46680,50 @@
         "url": "https://en.wikipedia.org/wiki/Taxil_hoax"
       },
       {
+        "id": "scout:orfree-87cd0791754ff738",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Chaos magic, emerging in West Yorkshire, England, in the 1970s, was influenced by the work of artist Austin Osman Spare, particularly his techniques of sigilization.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-87cd0791754ff738",
+        "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+      },
+      {
+        "id": "scout:orfree-184a0a4819b5cd1b",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Corpus Hermeticum, a collection of Hermetic texts translated into Latin by Marsilio Ficino in 1471, underpins Hermeticism and influenced Renaissance occult thought.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-184a0a4819b5cd1b",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-f37b024e8796f0ca",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Austin Osman Spare developed sigilization and the theory of inhibition in the early 20th century, forming a direct lineage from occult to sigil.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f37b024e8796f0ca",
+        "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+      },
+      {
+        "id": "scout:orfree-78f251d3425fe96a",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Edward Kelley (1555–1597/8) was an English Renaissance occultist and scryer who, with John Dee, claimed to receive the Enochian language from angels through crystal-gazing sessions",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-78f251d3425fe96a",
+        "url": "https://en.wikipedia.org/wiki/Edward_Kelley"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -46810,6 +47505,50 @@
         "url": "https://en.wikipedia.org/wiki/Osireion"
       },
       {
+        "id": "scout:orfree-32c754e05492acfe",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Doggerland was a Mesolithic land bridge connecting Britain to continental Europe, submerged by rising sea levels around 6200 BCE following the Storegga Slide tsunami, linking ancie",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-32c754e05492acfe",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      {
+        "id": "scout:orfree-294c2a75e28683ec",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Serapeum of Saqqara contains massive granite sarcophagi for the Apis bulls, some weighing an estimated 70 tons, dating to the Ptolemaic period.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-294c2a75e28683ec",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      {
+        "id": "scout:orfree-c1cb91e3552c0e19",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The ancient Greek theatre of Epidaurus (4th century BCE) exhibits architectural acoustics where its limestone seating acts as an acoustic filter, suppressing low-frequency crowd no",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c1cb91e3552c0e19",
+        "url": "https://en.wikipedia.org/wiki/Architectural_acoustics"
+      },
+      {
+        "id": "scout:orfree-0af69b31569c9372",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Sundaland, the submerged continental shelf of Southeast Asia during the Pleistocene, is proposed by some researchers as the location of the lost civilization of Mu, linking ancient",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0af69b31569c9372",
+        "url": "https://en.wikipedia.org/wiki/Sundaland"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -47162,6 +47901,39 @@
         "url": "https://en.wikipedia.org/wiki/Timaeus_(dialogue)"
       },
       {
+        "id": "scout:orfree-1e043aab7cdad2fe",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Plato's Timaeus (c. 360 BCE) associates the five Platonic solids with the classical elements—cube with earth, tetrahedron with fire, octahedron with air, icosahedron with water, do",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1e043aab7cdad2fe",
+        "url": "https://en.wikipedia.org/wiki/Platonic_solid"
+      },
+      {
+        "id": "scout:orfree-bb830eb34d1e69ad",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "The overlapping circles grid pattern known as the Seed of Life appears in the Temple of Osiris at Abydos, Egypt, dated to at least the 2nd–4th century CE, linking sacred geometry t",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bb830eb34d1e69ad",
+        "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid"
+      },
+      {
+        "id": "scout:orfree-bc24da546ddcfa9e",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "The golden ratio (φ ≈ 1.618), defined by Euclid in his Elements (c. 300 BCE) as the 'extreme and mean ratio,' appears in the proportions of the Parthenon and is claimed in sacred-g",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bc24da546ddcfa9e",
+        "url": "https://en.wikipedia.org/wiki/Golden_ratio"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -47182,6 +47954,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-00b983f2b639e3e8",
         "url": "https://en.wikipedia.org/wiki/Crop_circle"
+      },
+      {
+        "id": "scout:orfree-90722c4153b7ec9e",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "John Dee and Edward Kelley recorded Enochian magic in their private spiritual diaries from 1582 to 1587, linking confessionals to occult practice.",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-90722c4153b7ec9e",
+        "url": "https://en.wikipedia.org/wiki/Enochian_magic"
+      },
+      {
+        "id": "scout:orfree-1b711abb00b0d23f",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "The Dead Sea Scrolls, discovered between 1946 and 1956 in Qumran caves, include the Community Rule (1QS), an apocryphal sectarian text describing ritual purification and communal c",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1b711abb00b0d23f",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
       }
     ],
     "links": [
@@ -49084,333 +49878,351 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 659,
+    "graded_scout_fact_nodes_added": 695,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 11:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 10:32 AM ET",
-    "next_scheduled_et": "2026-12-22 11:30 AM ET",
+    "last_pulse_et": "2026-12-22 12:00 PM ET",
+    "previous_snapshot_et": "2026-12-22 11:00 AM ET",
+    "next_scheduled_et": "2026-12-22 12:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 34,
+      "new_sub_nodes": 36,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 34
+      "total_changes": 36
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f203a5d3685a976f",
-        "label": "Roger Penrose's Orchestrated Objective Reduction theory, developed with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum ",
+        "id": "node:scout:orfree-f4dd9e94e99eb864",
+        "label": "The Society for Psychical Research, founded in London in 1882, conducted early systematic investigations into telepathy, including the 1894 'Census of Hallucinations' by Edmund Gur",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7311d75d2d2e6f4a",
-        "label": "Physicist Roger Penrose proposed in his 1989 book The Emperor's New Mind that human consciousness involves quantum gravitational effects within brain microtubules, a hypothesis lat",
+        "id": "node:scout:orfree-6d636fdd10768311",
+        "label": "Inanna's descent into the Kur (the Sumerian underworld) is recorded in the ancient poem 'Inanna's Descent to the Netherworld', dated to the Old Babylonian period (c. 1900–1600 BCE)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-24deefa2ff0a72ea",
-        "label": "Pim van Lommel's 2001 Lancet study on near-death experiences in cardiac arrest patients measured reported consciousness during clinical death, challenging materialist neuroscience ",
+        "id": "node:scout:orfree-7c35577391a9886c",
+        "label": "Sophia, the Aeon of Wisdom in Gnostic apocrypha, is linked to the Nag Hammadi library (discovered 1945), specifically the text 'Apocryphon of John' (2nd-3rd century CE), which desc",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-88fa3a7732596744",
-        "label": "Terminal lucidity, the unexpected return of mental clarity shortly before death in patients with severe dementia, was documented by physician William Munk in 1888, connecting end-o",
+        "id": "node:scout:orfree-bd34a44bd7817d7c",
+        "label": "The Demiurge appears in the Apocryphon of John, a 2nd-century Sethian Gnostic text from the Nag Hammadi library, as an ignorant creator of the material world.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b4b0e4de1da34013",
-        "label": "The Teacher of Righteousness is a figure in the Dead Sea Scrolls, specifically associated with the Community Rule (1QS) and the Damascus Document found at Qumran.",
+        "id": "node:scout:orfree-dbfe245824d32aae",
+        "label": "The Grand Lodge of Pennsylvania was founded in Philadelphia in 1731, with Benjamin Franklin serving as Provincial Grand Master in 1734, linking deep-history institutional formation",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8b86bf20e36df319",
-        "label": "The War Scroll (1QM), one of the Dead Sea Scrolls discovered at Qumran between 1947 and 1956, details a 40-year eschatological war between the Sons of Light and Sons of Darkness, d",
+        "id": "node:scout:orfree-807dac1bfdbbf23d",
+        "label": "The Pentagon UFO videos, released by the U.S. Department of Defense in 2020, include USS Theodore Roosevelt UFO incidents from 2014–2015, linking UAP strangeness to declassified mi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-acf8b34fc1eeb796",
-        "label": "William Morgan, a Batavia, New York stonemason who announced plans to publish an exposé of Freemasonry in 1826, disappeared in September 1826 after being arrested on larceny charge",
+        "id": "node:scout:orfree-c6c526e6981a5a93",
+        "label": "The 2020 U.S. Department of Defense release of the 'Gimbal' and 'Go Fast' UAP videos documents encounters by USS Theodore Roosevelt carrier strike group personnel in 2014–2015, lin",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2ab27a480533daca",
-        "label": "AATIP contracted Bigelow Aerospace Advanced Space Studies (BAASS), run by Robert Bigelow, who also founded the National Institute for Discovery Science (NIDS) in 1995 to study UFOs",
+        "id": "node:scout:orfree-70cc5a8dc355d990",
+        "label": "The Phoenix Lights mass UFO sighting occurred on March 13, 1997, over Phoenix, Arizona, witnessed by thousands including then-Arizona Governor Fife Symington, linking uap-strangene",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7487481312fb3768",
-        "label": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness to th",
+        "id": "node:scout:orfree-2ba8d8eb7e3cd06b",
+        "label": "The 2017 New York Times article 'Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program' revealed the Advanced Aerospace Threat Identification Program (AATIP), l",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-33ca3da21f5ff242",
-        "label": "The Condon Committee's final report, Scientific Study of Unidentified Flying Objects (1969), was authored under physicist Edward Condon and linked UAP investigations to government-",
+        "id": "node:scout:orfree-dde084c800d46793",
+        "label": "The Enuma Elish, the Babylonian creation epic central to Ancient Mesopotamian religion, was recovered from the library of Ashurbanipal at Nineveh (7th century BCE) and shares the m",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1867a8009d2573d0",
-        "label": "The Kelly–Hopkinsville encounter of August 21–22, 1955, in Christian County, Kentucky, is a claimed close encounter with extraterrestrial beings, linking the confessionals corpus t",
+        "id": "node:scout:orfree-343f9ab234c649ba",
+        "label": "The Sumerian King List, a cuneiform text tied to Sumerian religious ideology, records pre-flood kings reigning for tens of thousands of years (e.g., Alulim of Eridu for 28,800 year",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-21ec849e28d04aea",
-        "label": "Hermeticism, rooted in the Corpus Hermeticum (c. 2nd–3rd century CE), influenced Renaissance religion through Marsilio Ficino's 1471 translation and the founding of the Florentine ",
+        "id": "node:scout:orfree-89741639e460c0ed",
+        "label": "The Ugaritic texts discovered at Ras Shamra (modern Syria) in 1928, dating to the 14th–13th centuries BCE, contain the Baal Cycle describing Canaanite deity Baal Hadad, linking rel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-940a56edc9659f1c",
-        "label": "Aleister Crowley's Thelema (1904, Liber AL vel Legis) draws on Egyptian deities such as Nuit and Hadit, connecting modern occult religion to ancient Egyptian religion.",
+        "id": "node:scout:orfree-f6170f1c2e26dbfe",
+        "label": "The Genesis flood narrative shares structural parallels with the Epic of Gilgamesh, including the 11th tablet of the Standard Babylonian version dating to the 7th century BCE libra",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c9d944c2280effc4",
-        "label": "The Nag Hammadi library, a collection of Gnostic texts including the Gospel of Thomas, was discovered in 1945 near Nag Hammadi, Egypt, linking the religion corpus to archaeology an",
+        "id": "node:scout:orfree-b449f1cde7b1ed4e",
+        "label": "The sign of the horns is used during religious rituals in Wicca to invoke or represent the Horned God, a deity central to the religion founded by Gerald Gardner in the 1950s.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-27aa10af50de75c4",
-        "label": "Scythian religion, practiced from the 7th to 3rd century BCE, employed the 'Scythian triad' of weapons, horse gear, and animal-style art as symbolic sigils in kurgan burials, linki",
+        "id": "node:scout:orfree-024599179057ac43",
+        "label": "The Enuma Elish, the Babylonian creation myth dating to the first millennium BCE, describes Marduk's victory over Tiamat and the creation of the world from her body.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-0a5ec4b9ddac223d",
-        "label": "Ernst Chladni (Wikidata Q213579) was a member of the Ludlamshöhle, a Viennese literary and social club that also included Franz Schubert and Franz Grillparzer; Chladni's acoustical",
+        "id": "node:scout:orfree-9574678de6a4a1bd",
+        "label": "Gerald Gardner founded Wicca in the 1940s-1950s, drawing on the writings of Aleister Crowley and Hermetic Order of the Golden Dawn, linking modern pagan religion to occultism.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-6cc1047aea0846a0",
-        "label": "The music band Tool, whose drummer Danny Carey is known for incorporating sacred geometry and mathematical concepts into his drumming and visual art, links music to sacred geometry",
+        "id": "node:scout:orfree-b521ed322728d4c1",
+        "label": "Nine Inch Nails frontman Trent Reznor contributed to the soundtrack of the 2020 film 'Mank', directed by David Fincher, linking the music act to the pop corpus through film score w",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-25a615ed149463cc",
-        "label": "Orchestrated Objective Reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum vibrations in microtubules",
+        "id": "node:scout:orfree-6a45934257796da8",
+        "label": "Orchestrated objective reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the 1990s, posits that consciousness arises from quantum computations in microtubules, ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4bd24d01bec7e946",
-        "label": "Quantum biology proposes that quantum effects such as coherence play a role in avian magnetoreception—the European robin's ability to sense Earth's magnetic field for navigation—li",
+        "id": "node:scout:orfree-1d8de88032b9934f",
+        "label": "The U.S. Atomic Energy Commission's declassification of Project Vela in the 1960s revealed nuclear detonation detection satellites (Vela Hotel series, first launch October 17, 1963",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-acea8697d8bce926",
-        "label": "The Dartmouth Summer Research Project on Artificial Intelligence in 1956, organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, is considered the foun",
+        "id": "node:scout:orfree-14c83ea27112fc10",
+        "label": "Demis Hassabis co-founded DeepMind, whose AlphaFold program (2020) predicted protein structures, linking artificial intelligence research to structural biology and the science corp",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c286625a2fdb2a28",
-        "label": "Molecular docking simulations were used in the structure-based design of the HIV protease inhibitor saquinavir, approved by the FDA in 1995 as the first antiretroviral drug of its ",
+        "id": "node:scout:orfree-ea654ce841a623be",
+        "label": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' resigned from Google in May 2023 to warn publicly about the existential risks of artificial intelligence.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9cf1608402e45b67",
-        "label": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-hi",
+        "id": "node:scout:orfree-5baca515a8b6b41b",
+        "label": "IBM’s 1962 Shoebox machine, described in the speech-recognition article, performed early voice-activated computation and is cited in histories of human–machine interaction relevant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c8cdd0c87a784c4f",
-        "label": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking deep-history occultism to modern c",
+        "id": "node:scout:orfree-5e4ec437677e31fd",
+        "label": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-fab9e952a0aa7718",
-        "label": "Gerald Gardner claimed initiation into the New Forest coven in September 1939, an event tied to the occult revival and the Rosicrucian Order Crotona Fellowship.",
+        "id": "node:scout:orfree-87cd0791754ff738",
+        "label": "Chaos magic, emerging in West Yorkshire, England, in the 1970s, was influenced by the work of artist Austin Osman Spare, particularly his techniques of sigilization.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-113c532e786fb3af",
-        "label": "Anton LaVey founded the Church of Satan on Walpurgisnacht, April 30, 1966, in San Francisco, drawing on occult symbolism and ceremonial magic traditions.",
+        "id": "node:scout:orfree-184a0a4819b5cd1b",
+        "label": "The Corpus Hermeticum, a collection of Hermetic texts translated into Latin by Marsilio Ficino in 1471, underpins Hermeticism and influenced Renaissance occult thought.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-688bf20ba65d557b",
-        "label": "Gerald Gardner founded Gardnerian Wicca in England in the 1950s, drawing on Margaret Murray's 1921 book 'The Witch-Cult in Western Europe' which claimed witches were members of a p",
+        "id": "node:scout:orfree-f37b024e8796f0ca",
+        "label": "Austin Osman Spare developed sigilization and the theory of inhibition in the early 20th century, forming a direct lineage from occult to sigil.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b375a15596c207bd",
-        "label": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus an",
+        "id": "node:scout:orfree-78f251d3425fe96a",
+        "label": "Edward Kelley (1555–1597/8) was an English Renaissance occultist and scryer who, with John Dee, claimed to receive the Enochian language from angels through crystal-gazing sessions",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-6d2bcbef1f8ca944",
-        "label": "The sign of the horns gesture is used in occult contexts as a symbol of invocation or warding, and appears in Aleister Crowley's Thelemic system as the sign of Baphomet.",
+        "id": "node:scout:orfree-32c754e05492acfe",
+        "label": "Doggerland was a Mesolithic land bridge connecting Britain to continental Europe, submerged by rising sea levels around 6200 BCE following the Storegga Slide tsunami, linking ancie",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2fade6056ea7976f",
-        "label": "Hoodoo (spirituality) (Q1546302) has part shamanism (P527), linking the occult corpus to the consciousness corpus through shared altered-state and spirit-work practices.",
+        "id": "node:scout:orfree-294c2a75e28683ec",
+        "label": "The Serapeum of Saqqara contains massive granite sarcophagi for the Apis bulls, some weighing an estimated 70 tons, dating to the Ptolemaic period.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8ece748172620952",
-        "label": "The Taxil hoax (1890s), orchestrated by Léo Taxil, fabricated anti-Catholic and anti-Masonic conspiracy literature, including false claims of Satanic rites and occult conspiracies,",
+        "id": "node:scout:orfree-c1cb91e3552c0e19",
+        "label": "The ancient Greek theatre of Epidaurus (4th century BCE) exhibits architectural acoustics where its limestone seating acts as an acoustic filter, suppressing low-frequency crowd no",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-46d63b556ac1142a",
-        "label": "Tell Qaramel in Syria contains some of the oldest known towers, dated to c. 10,700 BCE, linking ancient-history to sacred-geometry through early monumental architecture.",
+        "id": "node:scout:orfree-0af69b31569c9372",
+        "label": "Sundaland, the submerged continental shelf of Southeast Asia during the Pleistocene, is proposed by some researchers as the location of the lost civilization of Mu, linking ancient",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3c35a5f17e78c268",
-        "label": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, lin",
+        "id": "node:scout:orfree-1e043aab7cdad2fe",
+        "label": "Plato's Timaeus (c. 360 BCE) associates the five Platonic solids with the classical elements—cube with earth, tetrahedron with fire, octahedron with air, icosahedron with water, do",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-31e720917ffdaf5a",
-        "label": "The Osireion at Abydos, associated with Pharaoh Seti I of the 19th Dynasty (c. 1290–1279 BCE), features an architectural plan that some researchers compare to the Valley of the Kin",
+        "id": "node:scout:orfree-bb830eb34d1e69ad",
+        "label": "The overlapping circles grid pattern known as the Seed of Life appears in the Temple of Osiris at Abydos, Egypt, dated to at least the 2nd–4th century CE, linking sacred geometry t",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9f73897749f1c63f",
-        "label": "Plato's Timaeus (c. 360 BCE) describes the Platonic solids as the geometric constituents of the classical elements—earth as cube, fire as tetrahedron, air as octahedron, water as i",
+        "id": "node:scout:orfree-bc24da546ddcfa9e",
+        "label": "The golden ratio (φ ≈ 1.618), defined by Euclid in his Elements (c. 300 BCE) as the 'extreme and mean ratio,' appears in the proportions of the Parthenon and is claimed in sacred-g",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-90722c4153b7ec9e",
+        "label": "John Dee and Edward Kelley recorded Enochian magic in their private spiritual diaries from 1582 to 1587, linking confessionals to occult practice.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1b711abb00b0d23f",
+        "label": "The Dead Sea Scrolls, discovered between 1946 and 1956 in Qumran caves, include the Community Rule (1QS), an apocryphal sectarian text describing ritual purification and communal c",
         "tier": null,
         "value": null
       }
     ],
     "changed_ids": [
-      "node:scout:orfree-f203a5d3685a976f",
-      "node:scout:orfree-7311d75d2d2e6f4a",
-      "node:scout:orfree-24deefa2ff0a72ea",
-      "node:scout:orfree-88fa3a7732596744",
-      "node:scout:orfree-b4b0e4de1da34013",
-      "node:scout:orfree-8b86bf20e36df319",
-      "node:scout:orfree-acf8b34fc1eeb796",
-      "node:scout:orfree-2ab27a480533daca",
-      "node:scout:orfree-7487481312fb3768",
-      "node:scout:orfree-33ca3da21f5ff242",
-      "node:scout:orfree-1867a8009d2573d0",
-      "node:scout:orfree-21ec849e28d04aea",
-      "node:scout:orfree-940a56edc9659f1c",
-      "node:scout:orfree-c9d944c2280effc4",
-      "node:scout:orfree-27aa10af50de75c4",
-      "node:scout:orfree-0a5ec4b9ddac223d",
-      "node:scout:orfree-6cc1047aea0846a0",
-      "node:scout:orfree-25a615ed149463cc",
-      "node:scout:orfree-4bd24d01bec7e946",
-      "node:scout:orfree-acea8697d8bce926",
-      "node:scout:orfree-c286625a2fdb2a28",
-      "node:scout:orfree-9cf1608402e45b67",
-      "node:scout:orfree-c8cdd0c87a784c4f",
-      "node:scout:orfree-fab9e952a0aa7718",
-      "node:scout:orfree-113c532e786fb3af",
-      "node:scout:orfree-688bf20ba65d557b",
-      "node:scout:orfree-b375a15596c207bd",
-      "node:scout:orfree-6d2bcbef1f8ca944",
-      "node:scout:orfree-2fade6056ea7976f",
-      "node:scout:orfree-8ece748172620952",
-      "node:scout:orfree-46d63b556ac1142a",
-      "node:scout:orfree-3c35a5f17e78c268",
-      "node:scout:orfree-31e720917ffdaf5a",
-      "node:scout:orfree-9f73897749f1c63f"
+      "node:scout:orfree-f4dd9e94e99eb864",
+      "node:scout:orfree-6d636fdd10768311",
+      "node:scout:orfree-7c35577391a9886c",
+      "node:scout:orfree-bd34a44bd7817d7c",
+      "node:scout:orfree-dbfe245824d32aae",
+      "node:scout:orfree-807dac1bfdbbf23d",
+      "node:scout:orfree-c6c526e6981a5a93",
+      "node:scout:orfree-70cc5a8dc355d990",
+      "node:scout:orfree-2ba8d8eb7e3cd06b",
+      "node:scout:orfree-dde084c800d46793",
+      "node:scout:orfree-343f9ab234c649ba",
+      "node:scout:orfree-89741639e460c0ed",
+      "node:scout:orfree-f6170f1c2e26dbfe",
+      "node:scout:orfree-b449f1cde7b1ed4e",
+      "node:scout:orfree-024599179057ac43",
+      "node:scout:orfree-9574678de6a4a1bd",
+      "node:scout:orfree-b521ed322728d4c1",
+      "node:scout:orfree-6a45934257796da8",
+      "node:scout:orfree-1d8de88032b9934f",
+      "node:scout:orfree-14c83ea27112fc10",
+      "node:scout:orfree-ea654ce841a623be",
+      "node:scout:orfree-5baca515a8b6b41b",
+      "node:scout:orfree-5e4ec437677e31fd",
+      "node:scout:orfree-87cd0791754ff738",
+      "node:scout:orfree-184a0a4819b5cd1b",
+      "node:scout:orfree-f37b024e8796f0ca",
+      "node:scout:orfree-78f251d3425fe96a",
+      "node:scout:orfree-32c754e05492acfe",
+      "node:scout:orfree-294c2a75e28683ec",
+      "node:scout:orfree-c1cb91e3552c0e19",
+      "node:scout:orfree-0af69b31569c9372",
+      "node:scout:orfree-1e043aab7cdad2fe",
+      "node:scout:orfree-bb830eb34d1e69ad",
+      "node:scout:orfree-bc24da546ddcfa9e",
+      "node:scout:orfree-90722c4153b7ec9e",
+      "node:scout:orfree-1b711abb00b0d23f"
     ],
-    "note": "34 real change(s) since the previous snapshot.",
+    "note": "36 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -50409,6 +51221,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
         "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
+        "id": "cell-echo-bcnd-3623bdeb56c644dd",
+        "corpus": "unassigned",
+        "title": "Wikidata Q11647 states 'Nine Inch Nails' influenced by 'Skinny Puppy' (P737)",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://www.wikidata.org/wiki/Q11647",
+        "summary": "CANDIDATE — UNGRADED | influenced_by | strength=strong | target_corpus=None | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-369c1e1c658ec3ff",
@@ -52341,16 +53163,6 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
-        "id": "cell-echo-bcnd-fc2956ae7cd05f42",
-        "corpus": "occult",
-        "title": "Hop-2 bridge 'Enochian magic' links to 'Thelema' on Wikipedia",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
-        "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
         "id": "cell-echo-bcnd-fdeb7e2d0775d881",
         "corpus": "sigil",
         "title": "Wikipedia article 'Chaos magic' links to 'Thelema'",
@@ -52779,16 +53591,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Grimoire",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-e5ce64588fae52fb | snippet=A grimoire is a textbook of magic, typically including instructions on how to create magical objects like talismans and amulets, how to perform magical spells, charms and divination, and how to summon or invoke supernatural entities.",
         "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-2026b36ca35b83c0",
-        "corpus": "sigil",
-        "title": "Enochian magic, recorded by John Dee and Edward Kelley in the late 16th century, employs a system of angelic language and sigils claimed to be revealed by angels, linking sigil practices to religion through its roots in Christian mysticism and Kabbalah.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-fc2956ae7cd05f42 | snippet=Enochian magic is a system of ceremonial magic based on the evocation and commanding of various spirits.",
-        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-20e30074b07bb44a",
@@ -53315,7 +54117,7 @@
         "corpus": "sigil",
         "title": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-c9e0a8ccacfc1072 | snippet=The Lesser Key of Solomon ... is an anonymous grimoire on demonology",
         "created_at": "2026-12-22T14:09:51Z"
@@ -53725,7 +54527,7 @@
         "corpus": "occult",
         "title": "Chaos magic, emerging in West Yorkshire, England, in the 1970s, was influenced by the work of artist Austin Osman Spare, particularly his techniques of sigilization.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-df17b8fe07d81dd0 | snippet=Chaos magic, also spelled chaos magick, is a contemporary magical practice.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -54049,6 +54851,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=religion | lead=bcnd-30e1e74a1b829d46 | snippet=Thelema ... is a Western esoteric and occult social or spiritual philosophy ... developed by the British writer and ceremonial magician Aleister Crowley ... in the early 1900s ...",
         "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
+        "id": "cell-echo-orfree-b521ed322728d4c1",
+        "corpus": "music",
+        "title": "Nine Inch Nails frontman Trent Reznor contributed to the soundtrack of the 2020 film 'Mank', directed by David Fincher, linking the music act to the pop corpus through film score work.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://www.wikidata.org/wiki/Q11647",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-3623bdeb56c644dd | snippet=Nine Inch Nails",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-b63d75545ccf9497",
@@ -54525,7 +55337,7 @@
         "corpus": "occult",
         "title": "Austin Osman Spare developed sigilization and the theory of inhibition in the early 20th century, forming a direct lineage from occult to sigil.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-f05a92dd8868d380 | snippet=Chaos magic ... emphasizes the pragmatic use of belief systems and the creation of new and unorthodox methods ... Austin Osman Spare ... developed sigilization.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -55558,7 +56370,7 @@
         "to_cell": "cell-echo-bcnd-df17b8fe07d81dd0",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5435,
+        "score": 0.54,
         "evidence_quote": "Chaos magic, emerging in West Yorkshire, England, in the 1970s, was influenced by the work of artist Austin Osman Spare, particularly his techniques of sigilization.",
         "matched_term": "chaos"
       },
@@ -55731,6 +56543,16 @@
         "score": 0.5102,
         "evidence_quote": "with anesthesiologist Stuart Hameroff starting in the mid-1990s, proposes that consciousness arises from quantum computations in microtubules within brain neurons.",
         "matched_term": "quantum"
+      },
+      {
+        "id": "bond-3f0e4b8f613b",
+        "from_cell": "cell-echo-bcnd-3623bdeb56c644dd",
+        "to_cell": "cell-anchor-music-person-nin",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.625,
+        "evidence_quote": "Wikidata Q11647 states 'Nine Inch Nails' influenced by 'Skinny Puppy' (P737)",
+        "matched_term": "nine inch"
       },
       {
         "id": "bond-3fdff68eea2e",
@@ -56473,6 +57295,16 @@
         "matched_term": "lead=bcnd-7bf9cf7e20df7bd6"
       },
       {
+        "id": "bond-65f0a9afe022",
+        "from_cell": "cell-echo-orfree-b521ed322728d4c1",
+        "to_cell": "cell-echo-bcnd-3623bdeb56c644dd",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5577,
+        "evidence_quote": "Nine Inch Nails frontman Trent Reznor contributed to the soundtrack of the 2020 film 'Mank', directed by David Fincher, linking the music act to the pop corpus through film score work.",
+        "matched_term": "inch nails"
+      },
+      {
         "id": "bond-6667f7acd4e2",
         "from_cell": "cell-echo-orfree-638cc628ed7f4efe",
         "to_cell": "cell-echo-bcnd-f753b7b0c021f876",
@@ -56611,16 +57443,6 @@
         "score": 0.625,
         "evidence_quote": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
         "matched_term": "nine inch"
-      },
-      {
-        "id": "bond-7237b01e5f58",
-        "from_cell": "cell-echo-orfree-2026b36ca35b83c0",
-        "to_cell": "cell-echo-bcnd-fc2956ae7cd05f42",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5333,
-        "evidence_quote": "Enochian magic, recorded by John Dee and Edward Kelley in the late 16th century, employs a system of angelic",
-        "matched_term": "enochian"
       },
       {
         "id": "bond-73536ef4c5a5",
@@ -56891,16 +57713,6 @@
         "score": 0.5217,
         "evidence_quote": "In the context of occultism, a sigil is a symbolic representation of a desired outcome or entity.",
         "matched_term": "sigil"
-      },
-      {
-        "id": "bond-83659a36adf0",
-        "from_cell": "cell-echo-bcnd-74e27e9d7480634c",
-        "to_cell": "cell-anchor-music-person-nin",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.625,
-        "evidence_quote": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Limp Bizkit'",
-        "matched_term": "nine inch"
       },
       {
         "id": "bond-838526d4ccdd",
@@ -58827,8 +59639,8 @@
         "from_cell": "cell-echo-orfree-5e4ec437677e31fd",
         "to_cell": "cell-anchor-sigil-claim-37",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5606,
+        "tier": "ASSERTED",
+        "score": 0.5588,
         "evidence_quote": "The Lesser Key of Solomon, compiled in the 17th century, contains sigils for 72 demons in its Ars Goetia section, used in occult ceremonial magic.",
         "matched_term": "ars goetia"
       },
@@ -59660,21 +60472,21 @@
         "echo_cells": [
           "cell-echo-bcnd-0bf69047ce0dd4a2",
           "cell-echo-bcnd-128245aeb7cd377f",
+          "cell-echo-bcnd-3623bdeb56c644dd",
           "cell-echo-bcnd-48f9ca339cdd75a5",
           "cell-echo-bcnd-49568f1e9e1e46f7",
           "cell-echo-bcnd-5551716675e47af0",
           "cell-echo-bcnd-5a0181f9a583ead9",
           "cell-echo-bcnd-5e5fcd3817eaa2fb",
-          "cell-echo-bcnd-74e27e9d7480634c",
           "cell-echo-bcnd-e2acac7fb1c2d1a4"
         ],
         "rung_bond_ids": [
+          "bond-3f0e4b8f613b",
           "bond-5b9873ad6964",
           "bond-723352caf89b",
           "bond-07b1393eafbf",
           "bond-933783dd32fc",
           "bond-06f613531dcb",
-          "bond-83659a36adf0",
           "bond-3402194406a9",
           "bond-9d8f3f49cb94"
         ]
