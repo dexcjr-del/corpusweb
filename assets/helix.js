@@ -851,7 +851,7 @@
     if (helixStage) helixStage.hidden = mode !== "helix";
     if (cellStage) cellStage.hidden = mode !== "cell";
 
-    if (mode !== "helix") destroyHelix3D();
+    if (mode !== "helix") { destroyHelix3D(); STATE.genomeBrowserOpen = false; }
     if (mode !== "cell") destroyCell3D();
 
     if (mode === "helix") {
