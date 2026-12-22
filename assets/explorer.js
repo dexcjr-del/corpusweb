@@ -1668,7 +1668,7 @@
     var orbStage = $("atlas-orbital-stage");
     var mapSvg = $("map-svg");
     var pill2d = $("atlas-2d-pill");
-    var zoomBar = document.querySelector(".zoom-controls");
+    var zoomBar = document.querySelector(".zoom-controls, [aria-label='Map zoom and pan controls']");
     var drilled = !!(FR() && FR().state && FR().state().path && FR().state().path.length > 0);
     var showOrbital = isAtlasMode && ATLAS_DIM === "3d" && !drilled && !!ORBITAL_HANDLE;
 
@@ -1679,7 +1679,7 @@
       if (hideSvg) mapSvg.setAttribute("hidden", ""); else mapSvg.removeAttribute("hidden");
     }
     if (pill2d) pill2d.hidden = !isAtlasMode || showOrbital;
-    if (zoomBar) zoomBar.hidden = !isAtlasMode || showOrbital;
+    if (zoomBar) { var hideZoom = !isAtlasMode || showOrbital; zoomBar.hidden = hideZoom; zoomBar.style.display = hideZoom ? "none" : ""; }
     if (ORBITAL_HANDLE) ORBITAL_HANDLE.setActive(showOrbital);
   }
 
