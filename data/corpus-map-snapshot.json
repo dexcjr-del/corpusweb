@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T00:30:25Z",
-  "generated_at_et": "2026-12-21 7:30 PM ET",
+  "generated_at_utc": "2026-12-22T01:00:08Z",
+  "generated_at_et": "2026-12-21 8:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "f69a5764780acadd324979acb850f01f452ca0a796267dda878c5bc1bf08f067",
+    "corpus_web.db": "734f77038ec7958f078031799b1a7aa1e32e32ab29f026b3947ed2c5498a1e7e",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1221,12 +1221,12 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 3000,
-    "web_candidates_ungraded": 3000,
+    "web_candidates_total": 3655,
+    "web_candidates_ungraded": 3655,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 2751,
-      "openrouter_free_intake": 36,
+      "node_breadcrumber": 3389,
+      "openrouter_free_intake": 53,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
@@ -1237,11 +1237,17 @@
       "confessionals": 163,
       "silas": 4,
       "half-life": 132,
-      "religion": 321,
-      "occult": 224,
-      "technology": 4
+      "religion": 459,
+      "occult": 320,
+      "technology": 4,
+      "consciousness": 54,
+      "ancient-history": 61,
+      "sacred-geometry": 100,
+      "apocrypha-myth": 141,
+      "deep-history": 28,
+      "uap-strangeness": 37
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T00:13:01Z",
+    "web_candidates_latest_ingest_utc": "2026-12-22T00:53:22Z",
     "web_scout_facts_total": 1,
     "web_scout_facts_graded": 0,
     "cross_corpus_bridges": 21,
@@ -1266,304 +1272,304 @@
   ],
   "recent_candidates": [
     {
-      "id": "orfree-43b07ae4bbd236ed",
-      "title": "Machine learning is a field of study that gives computers the ability to learn without being explicitly programmed.",
-      "url": "https://en.wikipedia.org/wiki/Machine_learning",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "half-life",
+      "id": "bcnd-1ec7708fdefaebd6",
+      "title": "Wikidata Q1190360 states 'Pre-Pottery Neolithic' has part 'Pre-Pottery Neolithic A' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q1190360",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-cb98f22670685d65",
-      "title": "Arthur Samuel coined the term \"machine learning\" in 1959.",
-      "url": "https://en.wikipedia.org/wiki/Machine_learning",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "half-life",
+      "id": "bcnd-218ef84f34e61df7",
+      "title": "Wikidata Q1190360 states 'Pre-Pottery Neolithic' has part 'Pre-Pottery Neolithic C' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q1190360",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-e234c015cea8bc33",
-      "title": "Kabbalah is a set of esoteric teachings meant to explain the relationship between the unchanging, eternal God—the mysterious Ein Sof—and the mortal, finite universe.",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
+      "id": "bcnd-6638e7eddd4f0631",
+      "title": "Hop-2 bridge 'Pre-Pottery Neolithic A' links to 'Emergence' on Wikipedia: This practice \"precedes the emergence of domestication and large-scale sedentary communities by at least 1,000 years\".",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_A",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-333339c1c9393bd4",
-      "title": "The Zohar is the foundational text in the literature of Kabbalah.",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
+      "id": "bcnd-96f6ff65f6ea4368",
+      "title": "Wikidata Q1190360 states 'Pre-Pottery Neolithic' has part 'Pre-Pottery Neolithic B' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q1190360",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-166c9721686eab15",
-      "title": "Ronnie James Dio was an American heavy metal singer-songwriter and composer.",
-      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-9f8789df5680a7b6",
+      "title": "Wikidata Q180548 states 'Neolithic Revolution' part of 'Neolithic' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q180548",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-8ceb6f15ec94e2c1",
-      "title": "Ronnie James Dio fronted the bands Elf, Rainbow, Black Sabbath, Dio, and Heaven & Hell.",
-      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-a6e1a42964649cf1",
+      "title": "Hop-2 bridge 'Pre-Pottery Neolithic B' links to 'Neolithic Revolution' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-81e02d6ec0b2953c",
-      "title": "Destiny's Child was an American girl group whose final and best-known lineup comprised Beyoncé Knowles, Kelly Rowland, and Michelle Williams.",
-      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-cb3bedc14cde9585",
+      "title": "Hop-2 bridge 'Pre-Pottery Neolithic B' links to 'Emergence' on Wikipedia: This practice \"precedes the emergence of domestication and large-scale sedentary communities by at least 1,000 years\".",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-b58f862b27caee40",
-      "title": "Destiny's Child was formed in Houston, Texas, in 1997.",
-      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-cf57fb6366d0014a",
+      "title": "'Pre-Pottery Neolithic' is named in the Wikipedia article 'Neolithic Revolution': He dated this industry to the Epipaleolithic or Pre-Pottery Neolithic as it is evidently not Paleolithic, Mesolithic o",
+      "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-086d15c040ea9173",
-      "title": "Mark Isham is an American trumpeter, synthesist, and film composer.",
-      "url": "https://en.wikipedia.org/wiki/Mark_Isham",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-cfc9e77edc52bc4b",
+      "title": "Wikipedia article 'Pre-Pottery Neolithic' links to 'Neolithic Revolution'",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-38d0f4c9d787422e",
-      "title": "Mark Isham has composed music for films such as A River Runs Through It and The Spiderwick Chronicles.",
-      "url": "https://en.wikipedia.org/wiki/Mark_Isham",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-e57cb07e1c156344",
+      "title": "Wikidata Q1190360 states 'Pre-Pottery Neolithic' part of 'Prehistoric Asia' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q1190360",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-d8bec6677c733e64",
-      "title": "Madonna is an American singer, songwriter, and actress, known as the \"Queen of Pop\".",
-      "url": "https://en.wikipedia.org/wiki/Madonna",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-f039411c40cafc56",
+      "title": "'Emergence' is named in the Wikipedia article 'Neolithic Revolution': 6,500 BP); its emergence also heralded the beginning of the Bronze Age.",
+      "url": "https://en.wikipedia.org/wiki/Neolithic_Revolution",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-5e2d1de219997e31",
-      "title": "Madonna's debut studio album, Madonna, was released in 1983 by Sire Records.",
-      "url": "https://en.wikipedia.org/wiki/Madonna",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-f450e1711be282bd",
+      "title": "Hop-2 bridge 'Pre-Pottery Neolithic C' links to 'Neolithic Revolution' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-c803107dcda66b95",
-      "title": "Wikidata Q19848 states 'Lady Gaga' instance of 'human' (P31)",
-      "url": "https://www.wikidata.org/wiki/Q19848",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-f5187c1b80566644",
+      "title": "Hop-2 bridge 'Neolithic' links to 'Pre-Pottery Neolithic' on Wikipedia: The Natufian period or \"proto-Neolithic\" lasted from 12,500 to 9,500 BC, and is taken to overlap with the Pre-Pottery Neolithic ",
+      "url": "https://en.wikipedia.org/wiki/Neolithic",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-5fdfc17d28347081",
-      "title": "Wikidata Q19848 states 'Lady Gaga' country of citizenship 'United States of America' (P27)",
-      "url": "https://www.wikidata.org/wiki/Q19848",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-fa04e45d530d12a5",
+      "title": "Hop-2 bridge 'Pre-Pottery Neolithic A' links to 'Neolithic Revolution' on Wikipedia: As of 2013, Gesher, modern Israel, became the earliest known of all known Neolithic sites (PPNA), with a calibrated",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_A",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-295bf61e166d95a5",
-      "title": "Wikipedia article 'Beyoncé' states she is an American singer and songwriter",
-      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "cand:person/neolithic",
+      "title": "Neolithic",
+      "url": "https://en.wikipedia.org/wiki/Neolithic",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-d781fb9ab27d93c6",
-      "title": "Wikipedia article 'Beyoncé' states she rose to fame in the late 1990s as the lead singer of Destiny's Child",
-      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "cand:person/pre-pottery-neolithic-a",
+      "title": "Pre-Pottery Neolithic A",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_A",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-44730f859f0d865f",
-      "title": "Wikipedia article 'Dario Amodei' states he is an American artificial intelligence researcher and entrepreneur",
-      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "technology",
+      "id": "cand:person/pre-pottery-neolithic-b",
+      "title": "Pre-Pottery Neolithic B",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_B",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-3e21e4a2ecb76714",
-      "title": "Wikipedia article 'Dario Amodei' states he co-founded Anthropic",
-      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "technology",
+      "id": "cand:person/pre-pottery-neolithic-c",
+      "title": "Pre-Pottery Neolithic C",
+      "url": "https://en.wikipedia.org/wiki/Pre-Pottery_Neolithic_C",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-753c7fac6d3de35b",
-      "title": "Wikipedia 'Anger Management Tour' states it was a concert tour headlined by Eminem",
-      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "cand:person/prehistoric-asia",
+      "title": "Prehistoric Asia",
+      "url": "https://en.wikipedia.org/wiki/Prehistoric_Asia",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-288204a8cbe798bf",
-      "title": "Wikipedia 'Anger Management Tour' states it took place from 2000 to 2005",
-      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-0969bbb74ba3dc0b",
+      "title": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices Ketef Hinnom scrolls (7th/6th century ",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-7a772512a03d021b",
-      "title": "Wikidata Q3571662 states 'Yann LeCun' instance of 'human' (P31)",
-      "url": "https://www.wikidata.org/wiki/Q3571662",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "technology",
+      "id": "bcnd-0ac0e9a37a403201",
+      "title": "Wikipedia article 'Nag Hammadi library' links to 'Theosophy'",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-06ea6b490c43dc31",
-      "title": "Wikidata Q3571662 states 'Yann LeCun' country of citizenship 'France' (P27)",
-      "url": "https://www.wikidata.org/wiki/Q3571662",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "technology",
+      "id": "bcnd-0e0493527c9468ae",
+      "title": "'Nag Hammadi library' is named in the Wikipedia article 'Gnosticism': There has been a renewed interest in Gnosticism since the 1945 discovery in Egypt of the Nag Hammadi library, a collection of rare",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-d3003067c8aa9e91",
-      "title": "Wikipedia article 'Eminem' states he is an American rapper, songwriter, and record producer",
-      "url": "https://en.wikipedia.org/wiki/Eminem",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-11d26263cb2bc9ef",
+      "title": "Hop-2 bridge 'First Apocalypse of James' links to 'Gnosticism' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/First_Apocalypse_of_James",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-87a60acded6470d5",
-      "title": "Wikipedia article 'Eminem' states he popularized hip hop in Middle America",
-      "url": "https://en.wikipedia.org/wiki/Eminem",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-11e7fc1c18a337e2",
+      "title": "Hop-2 bridge 'First Apocalypse of James' links to 'Theosophy' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/First_Apocalypse_of_James",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-f8fbc8028a5484ed",
-      "title": "The Anger Management Tour featured Eminem as headliner with supporting acts including Papa Roach, Xzibit, and X-Ecutioners.",
-      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-13e1cc4be4616cfd",
+      "title": "Wikipedia article 'Dead Sea Scrolls' links to 'Solomon'",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-abebb0c1a83b9c7e",
-      "title": "The Anger Management Tour took place in 2000 and 2001 across North America and Europe.",
-      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-1b083430e790d9c5",
+      "title": "Wikidata Q222999 states 'Nag Hammadi library' has part 'Treatise on the Resurrection' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q222999",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-e7b4935e6f680931",
-      "title": "Eminem appeared as an extra in Korn's 1998 music video for \"Got the Life\" and gave the band a demo tape during filming.",
-      "url": "https://en.wikipedia.org/wiki/Eminem",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-1d3a8f51996ef5a0",
+      "title": "Wikidata Q222999 states 'Nag Hammadi library' has part 'Gospel of Truth' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q222999",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-fea0c35e6b0f7aa7",
-      "title": "Eminem's semi-autobiographical film 8 Mile was released in 2002.",
-      "url": "https://en.wikipedia.org/wiki/Eminem",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-1d94e8aea1570753",
+      "title": "Hop-2 bridge 'Second Treatise of the Great Seth' links to 'Solomon' on Wikipedia: Jesus also speaks of Adam, Abraham, Isaac, Jacob, David, Solomon, the twelve prophets, and Moses, who were all made to",
+      "url": "https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-079c994e6d7bbb6f",
-      "title": "Aleister Crowley's thought was influenced by Western esotericism, Hindu yoga, Buddhism, and scientific naturalism.",
-      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-21d44bf2710bb32e",
+      "title": "Motif/figure 'hermeticism' is referenced in the Wikipedia article 'Nag Hammadi library': The writings in these codices comprise 52 mostly Gnostic treatises, along with three works belonging to the Cor",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     },
     {
-      "id": "orfree-3d7de0456fdc7379",
-      "title": "Aleister Crowley founded the religious philosophy of Thelema.",
-      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-258f2a6593cbd73d",
+      "title": "Hop-2 bridge 'Coptic Apocalypse of Paul' links to 'Gnosticism' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coptic_Apocalypse_of_Paul",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T00:13:01Z"
+      "ingested_at": "2026-12-22T00:53:22Z"
     }
   ],
   "discovery_engine": {
@@ -37038,9 +37044,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 7:30 PM ET",
-    "previous_snapshot_et": "2026-12-21 7:00 PM ET",
-    "next_scheduled_et": "2026-12-21 8:00 PM ET",
+    "last_pulse_et": "2026-12-21 8:00 PM ET",
+    "previous_snapshot_et": "2026-12-21 7:30 PM ET",
+    "next_scheduled_et": "2026-12-21 8:30 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -37056,8 +37062,8 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 2964,
-        "to": 3000
+        "from": 3000,
+        "to": 3655
       }
     ],
     "changed_ids": [],
