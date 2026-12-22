@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T03:30:13Z",
-  "generated_at_et": "2026-12-21 10:30 PM ET",
+  "generated_at_utc": "2026-12-22T03:43:16Z",
+  "generated_at_et": "2026-12-21 10:43 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "49552925d6415739cec10a1f16e1d9bfa97799edfd1887fdcf4e6ce6cc1d2f73",
+    "corpus_web.db": "d6c5ceb66a223f8d365bb5d3ce537ab59020f9dd34350d5f49e71c30d60ab9c9",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1334,7 +1334,7 @@
   },
   "counters": {
     "web_candidates_total": 5850,
-    "web_candidates_ungraded": 5850,
+    "web_candidates_ungraded": 5786,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1362,8 +1362,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T03:18:10Z",
-    "web_scout_facts_total": 1,
-    "web_scout_facts_graded": 0,
+    "web_scout_facts_total": 43,
+    "web_scout_facts_graded": 42,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 18,
@@ -1382,6 +1382,426 @@
       "graded_at": "2026-12-20T03:25:41.507Z",
       "status": "candidate",
       "url": "https://exoplanetarchive.ipac.caltech.edu/"
+    },
+    {
+      "id": "orfree-1310d832911b3c1a",
+      "title": "Roger Penrose co-developed the Orch-OR theory of consciousness with anesthesiologist Stuart Hameroff, proposing that quantum computations in microtubules within brain neurons give rise to conscious experience, linking co",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:38:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "id": "orfree-30f1861e349c1acd",
+      "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Apocryphon of James and other Gnostic texts, linking apocrypha-myth to ancient-history through Coptic manuscripts dated to the 4th century",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:38:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q222999"
+    },
+    {
+      "id": "orfree-543798a4c33d3607",
+      "title": "Stuart Hameroff co-developed the Orch-OR theory of consciousness with Roger Penrose, proposing that quantum computations occur in microtubules within brain neurons.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Stuart_Hameroff"
+    },
+    {
+      "id": "orfree-31ba46bc2d30bd2c",
+      "title": "Taş Tepeler, a Neolithic archaeological region in southeastern Turkey dated to c. 9500–8000 BCE, has part Gürcütepe, one of the pre-pottery Neolithic sites in the Şanlıurfa province.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q112144214"
+    },
+    {
+      "id": "orfree-de6a1e96e312ef8b",
+      "title": "John Keel authored The Mothman Prophecies (1975), linking the 1966–1967 Point Pleasant West Virginia sightings to UFOs and paranormal strangeness.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/John_Keel"
+    },
+    {
+      "id": "orfree-2071dbb52cce4ae9",
+      "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains Gnostic texts including the Gospel of Thomas, linking early Christian apocrypha to a specific archaeological find.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-6d2bf9da1814041e",
+      "title": "The Ouroboros article names Mycenaean religion as an early context for the serpent symbol, linking the religion corpus to ancient-history through the Late Bronze Age Aegean civilization (c. 1600–1100 BCE).",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ouroboros"
+    },
+    {
+      "id": "orfree-f16c297508e8b315",
+      "title": "Frank Church chaired the U.S. Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities (the Church Committee), which in 1975 investigated and exposed CIA and NSA domestic surveilla",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Frank_Church"
+    },
+    {
+      "id": "orfree-5074431e744f83ae",
+      "title": "MusicBrainz lists Eminem as a member of the Detroit hip-hop group Outsidaz, active from 1997 onward, linking the music corpus to pop culture through Eminem's later mainstream celebrity.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b95ce3ff-3d05-4e87-9e01-c97b66af13d4"
+    },
+    {
+      "id": "orfree-b3e1bf9c188d10b5",
+      "title": "Gordon E. Moore's 1965 paper 'Cramming more components onto integrated circuits' in Electronics magazine observed that the number of components in an integrated circuit doubled approximately every year, a time-based scal",
+      "target_corpus": "time",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+    },
+    {
+      "id": "orfree-40cbfedf16ef6bc7",
+      "title": "Sam Altman's Wikipedia article names METR (Model Evaluation and Threat Research), an AI safety organization he has supported, connecting the half-life corpus's concern with existential risk and technological timelines to",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+    },
+    {
+      "id": "orfree-f318df48fe8b0414",
+      "title": "The Wikipedia article for Big Legend states the filmmakers cited Jaws and Spielberg's technique of withholding the monster, a narrative confession of cinematic influence that ties the confessionals corpus to pop culture ",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Big_Legend"
+    },
+    {
+      "id": "orfree-1cd3a09f67e98ceb",
+      "title": "Theosophy names Biblical figures such as Abraham, Moses, Solomon, and Jesus among the Masters believed in by early Theosophists.",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Theosophy"
+    },
+    {
+      "id": "orfree-73c6b94ff912ef6d",
+      "title": "Taş Tepeler includes Karahan Tepe, dated to the Pre-Pottery Neolithic (c. 9000 BCE), linking the ancient-history corpus to the sacred-geometry corpus through its T-shaped pillar architecture.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ta%C5%9F_Tepeler"
+    },
+    {
+      "id": "orfree-44730f859f0d865f",
+      "title": "Wikipedia article 'Dario Amodei' states he is an American artificial intelligence researcher and entrepreneur",
+      "target_corpus": "technology",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "id": "bcnd-1f16d570b6f64f02",
+      "title": "Wikidata Q1862094 states 'Island of Lost Souls (1932 film)' composer 'Arthur Johnston' (P86)",
+      "target_corpus": "unknown",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1862094"
+    },
+    {
+      "id": "orfree-852b435644b0d8bd",
+      "title": "The Mothman legend is linked to the 1967 collapse of the Silver Bridge in Point Pleasant, West Virginia, where witnesses claimed sightings of the creature preceded the disaster that killed 46 people.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mothman"
+    },
+    {
+      "id": "orfree-c190657b47a47b1e",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in 1945 near Nag Hammadi, Egypt, includes the Gospel of Thomas, linking apocryphal Christian literature to early religious history.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
+    },
+    {
+      "id": "orfree-46a241ffdd6e5506",
+      "title": "The legend of Christian Rosenkreuz, purportedly founded in the early 17th century, connects deep-history to occult through the publication of the Fama Fraternitatis (1614) and Confessio Fraternitatis (1615), which establ",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Christian_Rosenkreuz"
+    },
+    {
+      "id": "orfree-a041ea09831ec133",
+      "title": "The Lion Gate at Mycenae, dated to c. 1250 BCE, is a monumental sculpture associated with Mycenaean religion, which the Greek mythology article identifies as the mother of classical Greek religion and its pantheon.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-9e5211ebac7fad13",
+      "title": "The Kabbalah article names the angels Aza and Azazel as transmitters of esoteric knowledge including astrology, linking to Genesis 6:4, an apocryphal-adjacent biblical passage about fallen angels.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-f5b9396903c1506a",
+      "title": "Queen's 1975 song 'Bohemian Rhapsody' contains the line 'Bismillah', an Arabic Islamic invocation meaning 'in the name of God', linking the rock band's work to religious language and practice.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Queen_%28band%29"
+    },
+    {
+      "id": "orfree-d46666a663643f82",
+      "title": "Accelerating change discusses Ray Kurzweil's 2005 book The Singularity Is Near, which predicts technological progress will reach a singularity around 2045, linking time to consciousness through claims about machine intel",
+      "target_corpus": "time",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Accelerating_change"
+    },
+    {
+      "id": "orfree-323d49538e48582a",
+      "title": "The 1956 Logic Theorist program by Allen Newell, J. C. Shaw, and Herbert A. Simon automatically proved 38 of the first 52 theorems in Principia Mathematica, connecting automated theorem proving to early computer science ",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Automated_theorem_proving"
+    },
+    {
+      "id": "orfree-c9561794d421772e",
+      "title": "Angels & Demons (2009 film) is based on Dan Brown's 2000 novel involving the Illuminati, antimatter, and Vatican City, connecting popular film to apocryphal myth and religious conspiracy narratives.",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q192934"
+    },
+    {
+      "id": "orfree-da7c714e34ee999c",
+      "title": "The Kabbalah's Sefer Yetzirah describes the 22 Hebrew letters and 10 sefirot, a system later mapped onto sacred-geometry diagrams such as the Tree of Life.",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-97dcd35a48ebecb1",
+      "title": "Bigfoot folklore is traced in part to the European 'wild man' figure, a medieval and early modern mythic and symbolic motif appearing in art, literature, and folklore from the 14th to 17th centuries.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Bigfoot"
+    },
+    {
+      "id": "orfree-b738044766025433",
+      "title": "AI observability research draws on control theory, including the Kalman filter developed by Rudolf E. Kálmán in 1960, which is used to estimate hidden system states from noisy measurements.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/AI_observability"
+    },
+    {
+      "id": "orfree-a7eb381e963e148d",
+      "title": "Oneironautics, the practice of lucid dreaming, was scientifically validated by psychophysiologist Stephen LaBerge at Stanford University in the 1980s using pre-determined eye-movement signals during REM sleep.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Oneironautics"
+    },
+    {
+      "id": "orfree-c6d2cfec6b37679f",
+      "title": "Klaus Schmidt led excavations at Göbekli Tepe from 1995 until his death in 2014, linking the archaeologist to the deep-history corpus through the Pre-Pottery Neolithic site dated c. 9500–8000 BCE.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q88419"
+    },
+    {
+      "id": "orfree-3e21e4a2ecb76714",
+      "title": "Wikipedia article 'Dario Amodei' states he co-founded Anthropic",
+      "target_corpus": "technology",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "id": "orfree-30c0e571eb18b242",
+      "title": "The War Scroll (1QM) from the Dead Sea Scrolls details a final eschatological battle between the 'Sons of Light' and 'Sons of Darkness,' reflecting Second Temple Jewish apocalyptic dualism.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q145780"
+    },
+    {
+      "id": "orfree-64817aa60bb22b2d",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive 'The Book of the Law' from a non-corporeal entity named Aiwass in Cairo.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-845c2bcb81d19577",
+      "title": "The Fama Fraternitatis, published in 1614, announced the Rosicrucian brotherhood and linked occult symbolism to the deep history of European esoteric movements.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis"
+    },
+    {
+      "id": "orfree-6c0915b91c0db2ea",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888, used Hermeticism and its sigils in ritual magic, influencing Aleister Crowley's 1904 text The Book of the Law, linking the pop corpus to the occult corpus through a",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-6acdf1ec41871a45",
+      "title": "Symbolic AI underpinned the 1980s expert system XCON (R1), developed at Carnegie Mellon University and deployed by Digital Equipment Corporation to configure VAX computers.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence"
+    },
+    {
+      "id": "orfree-eee6f34cb38a0dda",
+      "title": "The technological singularity is a hypothetical future point at which technological growth becomes uncontrollable and irreversible, resulting in unforeseeable changes to human civilization, a concept popularized by Verno",
+      "target_corpus": "time",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Technological_singularity"
+    },
+    {
+      "id": "orfree-b6ddb9af68ed4503",
+      "title": "Fire in the Sky (1993) is a film based on the alleged 1975 UFO abduction of logger Travis Walton in the Apache-Sitgreaves National Forest, Arizona.",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1740909"
+    },
+    {
+      "id": "orfree-a14dc8a87ec675db",
+      "title": "Taş Tepeler, including Çakmaktepe, dates to the Pre-Pottery Neolithic A (c. 9500–8000 BCE), placing its megalithic enclosures in the same deep-historical horizon as Göbekli Tepe and challenging the standard sequence of s",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ta%C5%9F_Tepeler"
+    },
+    {
+      "id": "orfree-97643a06edfe9c19",
+      "title": "The Confessio Fraternitatis (1615) is a Rosicrucian manifesto that influenced the development of occult and esoteric traditions in early modern Europe.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Confessio_Fraternitatis"
+    },
+    {
+      "id": "orfree-5464e8e8eb25b4a9",
+      "title": "The Silver Bridge collapse of 15 December 1967 at Point Pleasant, West Virginia, is linked in John Keel's 1975 book The Mothman Prophecies to sightings of the Mothman entity, making the bridge a central node in UAP-stran",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Silver_Bridge"
+    },
+    {
+      "id": "orfree-4baf6950b256574f",
+      "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains apocryphal Christian texts such as the Gospel of Thomas, linking the apocrypha-myth corpus to ancient-history through the Coptic codices now housed in the Co",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T03:42:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q222999"
     }
   ],
   "recent_candidates": [
@@ -37170,8 +37590,8 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 10:30 PM ET",
-    "previous_snapshot_et": "2026-12-21 9:30 PM ET",
+    "last_pulse_et": "2026-12-21 10:43 PM ET",
+    "previous_snapshot_et": "2026-12-21 10:30 PM ET",
     "next_scheduled_et": "2026-12-21 11:00 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
@@ -37180,20 +37600,11 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 5346,
-        "to": 5850
-      }
-    ],
+    "recent_mutations": [],
     "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
