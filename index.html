@@ -21,7 +21,19 @@
 <title>Corpus Web — The Claim-Sky Observatory</title>
 <link rel="preload" href="assets/milky-way-sky.jpg" as="image">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2305070d' stroke='%23b99a62' stroke-opacity='.6'/%3E%3Cpath d='M16 4 L18 14 L28 16 L18 18 L16 28 L14 18 L4 16 L14 14 Z' fill='%23e6c98a'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://corpusweb.org/index.html">
+<meta property="og:site_name" content="Corpus Web">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corpus Web — The Claim-Sky Observatory">
+<meta property="og:description" content="Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, and transparent graded provenance.">
+<meta property="og:url" content="https://corpusweb.org/index.html">
+<meta property="og:image" content="https://corpusweb.org/assets/og-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Corpus Web — The Claim-Sky Observatory">
+<meta name="twitter:description" content="Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, and graded provenance.">
+<meta name="twitter:image" content="https://corpusweb.org/assets/og-preview.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
 </head>
 <body>
 <a class="skip-link" href="#observatory">Skip to Observatory</a>
@@ -72,9 +84,6 @@
     </button>
     <button type="button" class="top-btn active" id="btn-stream-toggle" aria-pressed="true" aria-controls="activity-stream">
       Stream <span class="count-chip" id="stream-badge">0</span>
-    </button>
-    <button type="button" class="top-btn" id="btn-ops" hidden aria-haspopup="dialog" title="Bee Drift Collector (feeds Prowler daily drift audit)">
-      Drift Collector
     </button>
   </div>
 </header>
@@ -230,24 +239,11 @@
     </div>
     <div class="footer-col">
       <h3>API, Citations &amp; Audit of Record</h3>
-      <p id="footer-api-note">Live swarm API at <code>api.corpusweb.org</code> (backed by Bee <code>:8890/api/corpus-web/*</code>) with static snapshot fallback. Bee's Drift Collector feeds Prowler's daily drift audit (audit of record).</p>
+      <p id="footer-api-note">Static snapshot mode with optional live API support at <code>api.corpusweb.org</code>. All ungraded claims remain labeled <code>CANDIDATE — UNGRADED</code> until verified.</p>
     </div>
   </div>
 </footer>
 
-<!-- Fix 9: Local Drift Collector Modal (Tailscale / Local only — no verdict language) -->
-<div class="modal-overlay" id="ops-modal" hidden role="dialog" aria-modal="true" aria-labelledby="ops-title">
-  <div class="modal-card">
-    <div class="modal-head">
-      <div>
-        <div class="stream-kicker">OPERATOR INSTRUMENT · D8 DRIFT COLLECTOR</div>
-        <h2 id="ops-title">Drift Collector (Feeds Prowler's Daily Audit)</h2>
-      </div>
-      <button type="button" class="sc-close" id="ops-close" aria-label="Close Drift Collector">✕</button>
-    </div>
-    <div class="modal-body" id="ops-body">Loading collector telemetry…</div>
-  </div>
-</div>
 
 <!-- API Connection Popover -->
 <div class="modal-overlay" id="api-modal" hidden role="dialog" aria-modal="true" aria-labelledby="api-modal-title">

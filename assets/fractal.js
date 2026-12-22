@@ -365,7 +365,7 @@
     if (n.count != null) meta.push(fmt(n.count) + (n.kind === "theme" ? " verse links" : ""));
     else if (kc) meta.push(kc + " inside");
     if (n.store_grade) meta.push(n.store_grade);
-    if (meta.length) grp.appendChild(el("text", { x: x, y: startY + lines.length * (fs + 2) + 1, "text-anchor": "middle", "class": "fcell-meta", "font-size": Math.max(10, fs - 3) }, meta.join(" · ")));
+    if (meta.length) grp.appendChild(el("text", { x: x, y: startY + lines.length * (fs + 2) + 1, "text-anchor": "middle", "class": "fcell-meta", "font-size": Math.max(12, fs - 2) }, meta.join(" · ")));
     if (n.tier && n.kind !== "corpus") {
       grp.appendChild(el("circle", { cx: x + r * 0.7, cy: y - r * 0.7, r: 6, fill: n.tier === "CANDIDATE" ? "rgba(5,8,18,0.9)" : TIER_COLOR[n.tier], stroke: TIER_COLOR[n.tier], "stroke-width": 2 }));
     }
@@ -374,9 +374,9 @@
     }
     var ch = changedSet(), pr = promotedSet();
     if (ch[id] || pr[id]) {
-      var bw = 74;
-      grp.appendChild(el("rect", { x: x - bw / 2, y: y - r - 20, width: bw, height: 18, rx: 9, "class": "pulse-badge" }));
-      grp.appendChild(el("text", { x: x, y: y - r - 7, "text-anchor": "middle", "class": "pulse-badge-text" }, pr[id] ? "PROMOTED" : "NEW"));
+      var bw = 84;
+      grp.appendChild(el("rect", { x: x - bw / 2, y: y - r - 22, width: bw, height: 20, rx: 10, "class": "pulse-badge" }));
+      grp.appendChild(el("text", { x: x, y: y - r - 8, "text-anchor": "middle", "class": "pulse-badge-text" }, pr[id] ? "PROMOTED" : "NEW"));
     }
     grp.appendChild(el("title", null, n.name + (hasKids ? " — click to inspect, double-click to dive in" : " — click to inspect")));
     grp.setAttribute("aria-label", n.name + (hasKids ? ". Click to inspect, double-click to dive in." : ". Click to inspect."));
@@ -560,7 +560,7 @@
       lines.forEach(function (ln, k) {
         grp.appendChild(el("text", { x: x, y: y - 6 + (k - (lines.length - 1) / 2) * 15, "text-anchor": "middle", "class": "fcell-name", "font-size": 13 }, ln));
       });
-      grp.appendChild(el("text", { x: x, y: y + 36, "text-anchor": "middle", "class": "fcell-meta", "font-size": 11 }, cname(on.corpus)));
+      grp.appendChild(el("text", { x: x, y: y + 36, "text-anchor": "middle", "class": "fcell-meta", "font-size": 12 }, cname(on.corpus)));
       grp.appendChild(el("title", null, "Teleport to " + on.name + " in " + cname(on.corpus)));
       grp.setAttribute("aria-label", "Teleport to " + on.name + " in " + cname(on.corpus));
       grp.addEventListener("click", function () { teleport(other); });
@@ -777,13 +777,14 @@
   function renderGrowth() {
     var g = D.growth || {};
     var d = g.delta || {};
-    var summary = "Last local-house snapshot " + (D.generated_at_et || "—") +
+    var drivenSafe = "Automated discovery & grading pipeline";
+    var summary = "Snapshot " + (D.generated_at_et || "—") +
       (g.previous_snapshot_et && !g.baseline ? " · compared with " + g.previous_snapshot_et : "") +
       " · " + (g.baseline ? "baseline" : (d.total_changes ? d.total_changes + " change" + (d.total_changes === 1 ? "" : "s") : "no changes")) +
       (g.next_scheduled_et ? " · next sweep " + g.next_scheduled_et : "");
     $("growth-summary").textContent = summary;
     var html = '<dl class="kv">' +
-      "<dt>Driven by</dt><dd>" + esc(g.driven_by || "—") + "</dd>" +
+      "<dt>Driven by</dt><dd>" + esc(drivenSafe) + "</dd>" +
       "<dt>Last pulse</dt><dd>" + esc(g.last_pulse_et || D.generated_at_et || "—") + "</dd>" +
       "<dt>Next scheduled</dt><dd>" + esc(g.next_scheduled_et || "not scheduled") + "</dd>" +
       "<dt>New bridges</dt><dd>" + fmt(d.new_bridges || 0) + "</dd>" +

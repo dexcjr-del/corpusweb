@@ -22,7 +22,6 @@
   const STATE = {
     apiBase: null,         // null => static snapshot mode
     live: false,
-    opsAvailable: false,
     health: null,
     landmasses: [],
     topicalLandmasses: [],
@@ -172,11 +171,7 @@
       const saved = localStorage.getItem("corpusweb.apiBase");
       if (saved) return saved.replace(/\/+$/, "");
     } catch (_) {}
-    const host = window.location.hostname;
-    if (host === "localhost" || host === "127.0.0.1" || host === "100.119.81.116" || host.endsWith(".ts.net")) {
-      return "http://100.119.81.116:8890/api/corpus-web";
-    }
-    // Fix 1: Default public live API probe (falls back cleanly to static snapshot if tunnel rule is not yet active)
+    // Default public live API probe (falls back cleanly to static snapshot when offline)
     return "https://api.corpusweb.org/api/corpus-web";
   }
 
@@ -189,16 +184,6 @@
         STATE.live = true;
         STATE.health = health;
         updateModeUI();
-        // Probe Drift Collector ops endpoint quietly (local/Tailscale only)
-        fetchJson(candidate + "/ops", {}, 2500).then(() => {
-          STATE.opsAvailable = true;
-          const btn = $("#btn-ops");
-          if (btn) btn.hidden = false;
-        }).catch(() => {
-          STATE.opsAvailable = false;
-          const btn = $("#btn-ops");
-          if (btn) btn.hidden = true;
-        });
         return;
       } catch (_) {
         // Fall through cleanly to static snapshot (zero uncaught errors)
@@ -206,9 +191,6 @@
     }
     STATE.apiBase = null;
     STATE.live = false;
-    STATE.opsAvailable = false;
-    const btn = $("#btn-ops");
-    if (btn) btn.hidden = true;
     STATE.health = await fetchJson("data/doctrine/health.json");
     updateModeUI();
   }
@@ -220,7 +202,7 @@
     if (STATE.live) {
       pill.classList.add("live");
       lbl.textContent = "LIVE";
-      pill.title = "Connected to live Bee swarm API: " + STATE.apiBase;
+      pill.title = "Connected to live Corpus Web API: " + STATE.apiBase;
     } else {
       pill.classList.remove("live");
       lbl.textContent = "SNAPSHOT";
@@ -1720,7 +1702,7 @@
     statusBox.className = "sc-dig-status";
 
     if (!STATE.live) {
-      statusBox.innerHTML = 'Live swarm writes require the Bee API. <button type="button" class="edge-link" id="open-api-from-dig">Connect Live API →</button>';
+      statusBox.innerHTML = 'Live research writes require the live API. <button type="button" class="edge-link" id="open-api-from-dig">Connect Live API →</button>';
       const b = $("#open-api-from-dig");
       if (b) b.addEventListener("click", openApiModal);
       return;
@@ -1961,7 +1943,7 @@
     if (!fb) return;
 
     if (!STATE.live) {
-      fb.innerHTML = '<div class="sr-add-result">Snapshot mode is read-only. Connect the live Bee API to queue intake seeds. <button type="button" class="edge-link" id="open-api-from-add">Connect Live API →</button></div>';
+      fb.innerHTML = '<div class="sr-add-result">Snapshot mode is read-only. Connect the live API to queue intake seeds. <button type="button" class="edge-link" id="open-api-from-add">Connect Live API →</button></div>';
       const b = $("#open-api-from-add");
       if (b) b.addEventListener("click", openApiModal);
       return;
@@ -2001,7 +1983,6 @@
     }
   }
 
-  /* ---------------- Local Ops / Drift Audit Modal (B8 / D8) ---------------- */
   /* ---------------- Fix 6: Since You Were Last Here ---------------- */
   function initSinceLastVisit() {
     if (STATE.visitRecorded) return;
@@ -2164,49 +2145,11 @@
     });
   }
 
-  /* ---------------- Fix 9: Drift Collector Modal (No Verdict Language) ---------------- */
-  async function openOpsModal() {
-    const modal = $("#ops-modal");
-    const body = $("#ops-body");
-    modal.hidden = false;
-    body.innerHTML = '<p class="muted-text">Loading latest D8 drift collector telemetry from Bee…</p>';
-    try {
-      const data = await fetchJson(STATE.apiBase + "/ops");
-      const s = data.summary || {};
-      const f = data.findings || {};
-      body.innerHTML =
-        '<div class="collector-note"><strong>One audit, two instruments (D8):</strong> ' +
-          esc(data.collector_note || "Bee drift collector telemetry feeding Prowler's daily drift audit (audit of record). No drift verdict is issued here.") +
-        '</div>' +
-        '<div class="ops-kpis">' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.duplicate_candidates_count) + '</span><span class="kpi-l">Duplicate candidates</span></div>' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.same_corpus_duplicates) + '</span><span class="kpi-l">Same-corpus dupes</span></div>' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.ungraded_edge_backlog) + '</span><span class="kpi-l">Ungraded edge backlog</span></div>' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.superseded_nodes) + '</span><span class="kpi-l">Superseded (Conf dupes)</span></div>' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.promotion_candidates_count) + '</span><span class="kpi-l">Promotion queue</span></div>' +
-          '<div class="kpi"><span class="kpi-n">' + fmt(s.source_rot_count) + '</span><span class="kpi-l">Source rot claims</span></div>' +
-        '</div>' +
-        '<p class="muted-text">Collector run #' + data.run_id + ' · ' + esc(fmtTime(data.ts)) + ' · Instrument: <code>' + esc(data.instrument || "drift_collector") + '</code> · Audit of record: <strong>' + esc(data.audit_of_record || "Prowler daily drift audit") + '</strong> · Graded material mutated: <strong>' + String(Boolean(s.graded_material_mutated)) + '</strong>.</p>' +
-        '<div class="sc-section"><h3>Duplicate Candidates (Merge-Ready IDs)</h3>' +
-        ((f.duplicate_candidates || []).slice(0, 12).map(d => (
-          '<div class="claim-box"><div class="claim-stmt">' + esc(d.a_name) + ' ↔ ' + esc(d.b_name) + ' (' + esc(d.reason) + ')</div>' +
-          '<div class="prov-line">' + esc(d.a_id) + ' · ' + esc(d.b_id) + '</div></div>'
-        )).join("") || '<p class="muted-text">None detected.</p>') + '</div>' +
-        '<div class="sc-section"><h3>Ungraded Edge Backlog</h3>' +
-        ((f.ungraded_edges || []).slice(0, 12).map(u => (
-          '<div class="claim-box"><div class="claim-stmt">' + esc(u.source_id) + ' → ' + esc(u.target_id) + '</div>' +
-          '<div class="prov-line">' + esc(u.kind) + ' · ' + esc(u.rationale || "") + '</div></div>'
-        )).join("") || '<p class="muted-text">Empty backlog.</p>') + '</div>';
-    } catch (err) {
-      body.innerHTML = '<p class="muted-text">Drift collector unavailable: ' + esc(err.message) + '</p>';
-    }
-  }
-
   function openApiModal() {
     const modal = $("#api-modal");
     $("#api-modal-status").textContent = STATE.live
-      ? "Currently connected to live Bee API: " + STATE.apiBase
-      : "Currently running in read-only Static Snapshot mode. Enter your Tailscale or Cloudflare Tunnel API URL (e.g. https://api.corpusweb.org/api/corpus-web) to enable live Dig further & Add to the graph.";
+      ? "Currently connected to live Corpus Web API: " + STATE.apiBase
+      : "Currently running in read-only Static Snapshot mode. Enter an optional live API URL (e.g. https://api.corpusweb.org/api/corpus-web) to enable live Dig further & Add to the graph.";
     $("#api-url-input").value = STATE.apiBase || "https://api.corpusweb.org/api/corpus-web";
     modal.hidden = false;
   }
@@ -2520,15 +2463,11 @@
         searchInput.focus();
       } else if (ev.key === "Escape") {
         searchResults.hidden = true;
-        $("#ops-modal").hidden = true;
         $("#api-modal").hidden = true;
       }
     });
 
-    // Ops & API modals
-    $("#btn-ops").addEventListener("click", openOpsModal);
-    $("#ops-close").addEventListener("click", () => { $("#ops-modal").hidden = true; });
-    $("#ops-modal").addEventListener("click", (ev) => { if (ev.target.id === "ops-modal") $("#ops-modal").hidden = true; });
+    // API modal
 
     $("#mode-pill").addEventListener("click", openApiModal);
     $("#api-modal-close").addEventListener("click", () => { $("#api-modal").hidden = true; });
@@ -2595,7 +2534,7 @@
       await enterLandmassDepth(true);
     }
 
-    // Live polling every 25s when connected to Bee API
+    // Live polling every 25s when connected to live API
     if (STATE.pollTimer) clearInterval(STATE.pollTimer);
     if (STATE.live) {
       STATE.pollTimer = setInterval(() => refreshStream(), 25000);
@@ -2610,7 +2549,6 @@
       triggerDig,
       submitAddToGraph,
       runSearch,
-      openOpsModal,
       renderDiscoveriesRail,
       renderSinceStrip,
       setRightRail: window.__CW_SET_RAIL__

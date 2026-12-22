@@ -62,9 +62,9 @@
     $("c-themes-sub").textContent = fmt(s.themes_public_listed) + " public-safe listed · " + fmt(s.parse_occurrences) + " Hebrew/Greek parses";
     $("c-corpora").textContent = fmt(c.landmasses);
     var eng = d.discovery_engine || {};
-    $("c-stamp").textContent = "Snapshot taken " + d.generated_at_et + " · " + d.read_mode +
-      (eng.present ? " · includes Bee discovery-engine leads (all CANDIDATE — UNGRADED)" : " · discovery-engine output not present at snapshot") +
-      " · static snapshot, not a live animation";
+    $("c-stamp").textContent = "Snapshot taken " + d.generated_at_et + " · Read-only snapshot of the corpus stores" +
+      (eng.present ? " · includes automated discovery leads (CANDIDATE — UNGRADED)" : "") +
+      " · static snapshot";
   }
 
   function renderTierCounts() {
@@ -307,7 +307,7 @@
       }
       var eng = d.discovery_engine || {};
       if (eng.present) {
-        html += "<h3>Silas discovery sweeps (Bee engine)</h3><dl class=\"kv\">" +
+        html += "<h3>Silas discovery sweeps</h3><dl class=\"kv\">" +
           "<dt>Open thematic-edge leads</dt><dd>" + esc(fmt(eng.silas_open_thematic_leads)) + "</dd>" +
           "<dt>Rare cross-book lemma leads</dt><dd>" + esc(fmt(eng.silas_rare_lemma_leads)) + "</dd>" +
           "<dt>Rare lemma co-occurrence leads</dt><dd>" + esc(fmt(eng.silas_cooccurrence_leads)) + "</dd></dl>" +
