@@ -440,7 +440,7 @@
 
     box.hidden = false;
     inp.setAttribute("aria-expanded", "true");
-    announce(matches.length + " search result" + (matches.length === 1 ? "" : "s") + " for " + qRaw);
+    announce(matches.length + " search result" + (matches.length === 1 ? "" : "s") + " for " + (inp ? inp.value.trim() : ""));
     box._shown = shown;
   }
 

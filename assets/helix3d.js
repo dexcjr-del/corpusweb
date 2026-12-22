@@ -2236,7 +2236,7 @@
       var p1 = project(mx, archY, mz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
       var p2 = { sx: b.sx, sy: b.sy };
 
-      var col = TIER_COLOR[lk.tier] || (lk.kind === "dna" ? "#f4b8cb" : "#9db4e6");
+      var col = TIER_COLORS[lk.tier] || (lk.kind === "dna" ? "#f4b8cb" : "#9db4e6");
       var alpha = (isHot ? 0.82 : (lk.kind === "bridge" ? 0.24 : 0.11)) * alphaMult;
       if (alpha <= 0.015) return;
 
