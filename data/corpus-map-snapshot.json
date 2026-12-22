@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T10:00:28Z",
-  "generated_at_et": "2026-12-22 5:00 AM ET",
+  "generated_at_utc": "2026-12-22T10:30:29Z",
+  "generated_at_et": "2026-12-22 5:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "554c2818bf1ed114893ad3e9e6780e80f1cbce9847f3c584e245c1c1b865a011",
+    "corpus_web.db": "b03421de7a0500d06e7b8abcc1f02a05e8df0e4aa7ff9dafc80856b13730e1c9",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 259
+      "candidates_targeted": 281
     },
     {
       "id": "history",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 1030
+      "candidates_targeted": 1164
     },
     {
       "id": "sigil",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 434
+      "candidates_targeted": 579
     },
     {
       "id": "confessionals",
@@ -304,7 +304,7 @@
         "unknown": 30
       },
       "bridge_count": 10,
-      "candidates_targeted": 334
+      "candidates_targeted": 482
     }
   ],
   "bridges": [
@@ -1357,37 +1357,37 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 6910,
-    "web_candidates_ungraded": 6363,
+    "web_candidates_total": 7637,
+    "web_candidates_ungraded": 7033,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
-      "openrouter_free_intake": 1869,
+      "openrouter_free_intake": 2596,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 961,
-      "music": 1030,
-      "sigil": 434,
-      "science": 259,
-      "confessionals": 334,
+      "music": 1164,
+      "sigil": 579,
+      "science": 281,
+      "confessionals": 482,
       "silas": 21,
       "half-life": 254,
-      "religion": 923,
-      "occult": 971,
+      "religion": 1027,
+      "occult": 1069,
       "technology": 4,
-      "consciousness": 238,
-      "ancient-history": 283,
-      "sacred-geometry": 280,
-      "apocrypha-myth": 441,
-      "deep-history": 239,
-      "uap-strangeness": 221,
+      "consciousness": 253,
+      "ancient-history": 295,
+      "sacred-geometry": 287,
+      "apocrypha-myth": 462,
+      "deep-history": 257,
+      "uap-strangeness": 224,
       "time": 9,
       "pop": 8
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T09:17:20Z",
-    "web_scout_facts_total": 345,
-    "web_scout_facts_graded": 344,
+    "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
+    "web_scout_facts_total": 384,
+    "web_scout_facts_graded": 383,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -4846,308 +4846,698 @@
       "graded_at": "2026-12-22T09:29:01Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-e8978fbf6c64afda",
+      "title": "The Lockheed A-12 Oxcart program (1962–1968) produced aerial imagery later cited in UAP-strangeness literature as source material for early Cold War-era UFO sightings over Nevada, including reports near Groom Lake/Area 5",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_A-12"
+    },
+    {
+      "id": "orfree-c305fc70aa954b5c",
+      "title": "The Sulba Sutras (c. 800–500 BCE) contain a geometric statement equivalent to the Pythagorean theorem for right triangles, predating Pythagoras and linking Sanskrit mathematical literature to the history of mathematics.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sulba_Sutras"
+    },
+    {
+      "id": "orfree-3b4ae7c6f3488cf4",
+      "title": "The Thule Society sponsored the German Workers' Party, which Adolf Hitler joined in 1919, linking deep-history occult origins to the rise of National Socialism.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thule_Society"
+    },
+    {
+      "id": "orfree-8f2c40c55aeaf87b",
+      "title": "The Antikythera mechanism, recovered from a shipwreck off the Greek island of Antikythera in 1901, is an ancient analog computer dated to the late second century BC or early first century BC that used bronze gears to mod",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    },
+    {
+      "id": "orfree-c946c1bf830bf4cd",
+      "title": "Johannes Kepler's Harmonices Mundi (1619) links sacred geometry to music by deriving planetary orbital ratios from musical consonances and introducing the third law of planetary motion.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Harmonice_Mundi"
+    },
+    {
+      "id": "orfree-a91d2cddf18a69b6",
+      "title": "The harmonic series underlies just intonation tuning, where frequency ratios such as 3:2 (perfect fifth) and 5:4 (major third) are derived from small-integer ratios of the overtone series; these same ratios were treated ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Harmonic_series_(music)"
+    },
+    {
+      "id": "orfree-dd633de245a9f9b0",
+      "title": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, explicitly adopts William S. Burroughs' cut-up technique as a method of magical divination and conjuration, linking occult practice to litera",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-e65a9b630db0728e",
+      "title": "John C. Lilly's sensory deprivation tank research at the National Institute of Mental Health in the 1950s explored altered states of consciousness, linking consciousness studies to experimental psychology.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sensory_deprivation"
+    },
+    {
+      "id": "orfree-23eeb2673dfc8e5d",
+      "title": "The Chymical Wedding of Christian Rosenkreutz, published in 1616 in Strasbourg, is an alchemical allegory that uses the number seven and the seven-day week as a sacred-geometry framework for spiritual transformation.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Christian_Rosenkreuz"
+    },
+    {
+      "id": "orfree-63dac73684733b96",
+      "title": "The Mithraic Mysteries, a Roman mystery religion, featured the tauroctony scene of Mithras slaying the bull, a central iconographic motif found in Mithraea across the Roman Empire from the 1st to 4th centuries CE.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q219903"
+    },
+    {
+      "id": "orfree-dddf4deb9bf7843a",
+      "title": "The Dogon people of Mali possess traditional astronomical knowledge concerning Sirius B, a white dwarf star invisible to the naked eye and first confirmed by Western astronomy in the 19th century, linking ancient oral hi",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dogon_people"
+    },
+    {
+      "id": "orfree-c4dfab7a87166a86",
+      "title": "The cryptid Mothman, first reported near Point Pleasant, West Virginia in November 1966, is associated with the collapse of the Silver Bridge on December 15, 1967, linking cryptozoological folklore to a specific dated hi",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_cryptids"
+    },
+    {
+      "id": "orfree-404748fdabf96210",
+      "title": "Hermeticism's Corpus Hermeticum was translated into Latin by Marsilio Ficino in Florence in 1460 under the patronage of Cosimo de' Medici, linking Renaissance Hermetic religion to the occult revival.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-40c7ca266df22381",
+      "title": "Tammy Wynette's 1968 recording of \"Stand by Your Man\" was produced by Billy Sherrill at Columbia Recording Studio in Nashville; Sherrill co-wrote the song with Wynette and it became a defining country-pop crossover hit.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tammy_Wynette"
+    },
+    {
+      "id": "orfree-df5f0d33c51b294a",
+      "title": "The Book of Giants, an antediluvian narrative found among the Dead Sea Scrolls (2nd century BCE), expands on the Nephilim tradition from the Book of Enoch, linking apocrypha-myth to religion.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Giants"
+    },
+    {
+      "id": "orfree-bfcc4ab381fda1d1",
+      "title": "The Venona project (1943–1980), a U.S. signals-intelligence counterintelligence effort, decrypted Soviet messages exposing atomic spies such as Julius Rosenberg and Klaus Fuchs, connecting deep Cold War history to the sc",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Counterintelligence"
+    },
+    {
+      "id": "orfree-4024fd299ab47593",
+      "title": "The Ugaritic texts (c. 14th–13th century BCE), discovered at Ras Shamra in 1928, preserve Canaanite mythological narratives featuring Baal, Anat, and El, linking Canaanite religion to ancient Near Eastern archaeology.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Canaanite_religion"
+    },
+    {
+      "id": "orfree-ab7bba1a4c58de74",
+      "title": "Anton LaVey's 1969 book The Satanic Bible includes the 'Enochian Keys' (Calls), invocations derived from the 16th-century Enochian magic system of John Dee and Edward Kelley, linking LaVeyan Satanism to Renaissance occul",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+    },
+    {
+      "id": "orfree-6ac58f17dbe722d2",
+      "title": "The Dover Demon was sighted by multiple witnesses in Dover, Massachusetts, over April 21-22, 1977, linking a UAP-strangeness cryptid event to a specific date and location in New England folklore.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dover_Demon"
+    },
+    {
+      "id": "orfree-13f7948d7369132f",
+      "title": "Project Azorian was a 1974 Cold War covert operation by the U.S. Central Intelligence Agency (CIA) to recover the sunken Soviet submarine K-129 from the Pacific Ocean floor using the Hughes Glomar Explorer.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Project_Azorian"
+    },
+    {
+      "id": "orfree-e589ede6c4b3c901",
+      "title": "Hermeticism draws on the Corpus Hermeticum, attributed to Hermes Trismegistus, whose figure was syncretized with the Egyptian god Thoth, linking Hellenistic religious texts to ancient Egyptian religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-2d9ebb487eabfc2e",
+      "title": "Lady Gaga's 2011 song 'Judas' explicitly retells the biblical betrayal of Jesus by Judas Iscariot, using the religious figure as a metaphor for a destructive romantic relationship.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+    },
+    {
+      "id": "orfree-3d29dddb9efd9eda",
+      "title": "The 1848 Fox sisters of Hydesville, New York, launched the Spiritualist movement by claiming to communicate with ghosts through rapping sounds, a phenomenon documented in contemporary newspapers and later investigated by",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ghost"
+    },
+    {
+      "id": "orfree-01972f9fcdd62ac4",
+      "title": "The Beast of Gévaudan attacks (1764–1767) in south-central France produced hundreds of contemporary eyewitness reports of an unidentified creature, linking uap-strangeness to historical cryptid documentation.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan"
+    },
+    {
+      "id": "orfree-585a173f1ec606b9",
+      "title": "The Nag Hammadi text 'On the Origin of the World' (2nd-4th century CE) describes a Gnostic cosmology that influenced later occult and sacred-geometry traditions.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_the_World"
+    },
+    {
+      "id": "orfree-5f5bd79736aa7c31",
+      "title": "Tina Turner's 1984 cover of Al Green's 'Let's Stay Together' connects the music corpus to the pop corpus through a cross-genre reinterpretation of a soul classic originally released in 1972.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+      "id": "orfree-89d0ecece24a5a94",
+      "title": "The Sulba Sutras, composed between 800 and 500 BCE, contain geometric rules for constructing fire altars and include an early statement of the Pythagorean theorem, linking Sanskrit literature to mathematics in the scienc",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sanskrit_literature"
+    },
+    {
+      "id": "orfree-9fcb1137e91acd18",
+      "title": "Roger Penrose co-developed the Orch-OR (orchestrated objective reduction) theory with anesthesiologist Stuart Hameroff in the mid-1990s, proposing that consciousness arises from quantum computations in microtubules withi",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "id": "orfree-103ef03bbe0b9b87",
+      "title": "Operation Condor was a campaign of political repression and state terror involving the intelligence services of Argentina, Bolivia, Brazil, Chile, Paraguay, and Uruguay, formally established in November 1975 at a meeting",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Operation_Condor"
+    },
+    {
+      "id": "orfree-8b077a50529ae829",
+      "title": "Aleister Crowley's Thelema, articulated in The Book of the Law (1904), draws on the Egyptian god Ra-Hoor-Khuit and the stele known as the Stele of Revealing (Bulaq Museum 666), an ancient Egyptian artifact dated to the 2",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-fea86b4fc695f1f0",
+      "title": "Dolly Parton's 1971 song 'Coat of Many Colors' references the biblical story of Joseph's coat from Genesis 37:3, connecting her music to apocryphal and biblical narrative traditions.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q180453"
+    },
+    {
+      "id": "orfree-daa556156819f4f2",
+      "title": "Hermeticism, rooted in the Corpus Hermeticum (2nd-3rd century CE), influenced Renaissance occult philosophy and religious thought.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-873bef0066d6c510",
+      "title": "The Thunderbird is a legendary creature in North American Indigenous cultures described as a massive bird whose wingbeats create thunder and whose eyes shoot lightning, linking the uap-strangeness corpus to apocrypha-myt",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thunderbird_(mythology)"
+    },
+    {
+      "id": "orfree-b9103d25dcecb49c",
+      "title": "The Vinča symbols, dated to c. 5300 BCE from the Tărtăria tablets in Romania, are proposed by some scholars as an early writing system predating Sumerian cuneiform.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols"
+    },
+    {
+      "id": "orfree-59c3eb856691fc3a",
+      "title": "Shadow people are described in modern paranormal and UAP-adjacent folklore as dark, humanoid figures seen at the edge of vision, often linked to sleep paralysis and hypnagogic hallucinations; the phenomenon entered pop c",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Shadow_person"
+    },
+    {
+      "id": "orfree-5160a04c8db1ced9",
+      "title": "The sign of the horns appears on the 1969 album cover 'Witchcraft Destroys Minds & Reaps Souls' by the psychedelic-occult rock band Coven, linking the gesture to occult pop culture.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sign_of_the_horns"
+    },
+    {
+      "id": "orfree-4f45d9c9dd26a1a4",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888, used sigils and talismans in its ritual magic, linking occult practice to sigil creation.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Occult"
+    },
+    {
+      "id": "orfree-9c626fe3ae550f68",
+      "title": "Bibliomancy often uses the Bible or the Quran; the Wikipedia article names the Sortes Sanctorum and the practice of opening sacred texts at random, linking apocrypha-myth to religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Bibliomancy"
+    },
+    {
+      "id": "orfree-d17e347b1e7d291b",
+      "title": "The Late Bronze Age collapse (c. 1200 BCE) destroyed major Eastern Mediterranean civilizations, an event echoed in apocalyptic myth and sacred narratives across cultures.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:09:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
     }
   ],
   "recent_candidates": [
     {
-      "id": "bcnd-0364e6f0a48e5c2c",
-      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Hermeticism'",
+      "id": "orfree-a68a6e4cc6b8a4f4",
+      "title": "The Anger Management Tour (2000–2005) was co-founded by Eminem and Limp Bizkit; its 2002 leg included Xzibit and X-Ecutioners, linking the music corpus to hip-hop/pop culture history.",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-b8ebc81a12be9054",
+      "title": "Psilocybin was isolated from Psilocybe mexicana by Albert Hofmann at Sandoz Laboratories in 1958, linking the science corpus to the history of chemistry and consciousness research.",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-77e1a58cb191cdde",
+      "title": "Medieval and Renaissance astrology was closely linked with alchemy, sharing symbolic systems and practitioners such as Paracelsus in the 16th century, linking the sigil corpus to occult and esoteric h",
+      "url": "https://en.wikipedia.org/wiki/Astrology",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-9cf1608402e45b67",
+      "title": "The music video for Katy Perry's \"Dark Horse\" (2013) uses ancient Egyptian iconography and was criticized for cultural appropriation, linking the confessionals corpus to ancient-history and pop cultur",
+      "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "confessionals",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-6cdf3e1c189cf4e9",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, linking the religion corpus to occult and consciousness phenom",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-86b087e6929d4a94",
+      "title": "Cochrane's Craft, founded by Roy Bowers in the 1960s, is a tradition of Neopagan witchcraft that emphasizes the Horned God and the Mother Goddess, linking the occult corpus to modern pagan religious h",
+      "url": "https://www.wikidata.org/wiki/Q11899858",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-433f754bb6773896",
+      "title": "A 2012 study by Carhart-Harris et al. found psilocybin decreases activity in the brain's default mode network, a neural system linked to self-referential thought and ego dissolution.",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-0b467a309068ec6f",
+      "title": "The Akapana pyramid at Tiwanaku, Bolivia, was constructed between 500 and 1000 CE and exhibits precise astronomical alignments with solstice sunrises.",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-5e8d7048dcab7fe0",
+      "title": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
+      "url": "https://en.wikipedia.org/wiki/Stranger_Things",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "uap-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-61e695472ef31937",
+      "title": "The Book of Enoch, an ancient Jewish apocryphal text dated to roughly the 3rd–1st century BCE, describes the Watchers, angelic beings who descended to Mount Hermon.",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Enoch",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-ee2214d0a457643c",
+      "title": "The Beatles' 1966 album Revolver includes the track 'Tomorrow Never Knows,' which features reversed tape loops, an early pop-music use of backmasking.",
+      "url": "https://en.wikipedia.org/wiki/Backmasking",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sacred-geometry",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-40d2f97de47218e3",
+      "title": "The Tavistock Institute of Human Relations was founded in London in 1947 and was involved in early British military psychiatry and group dynamics research during World War II.",
+      "url": "https://en.wikipedia.org/wiki/Tavistock_Institute_of_Human_Relations",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-aaa365e3b6b8998e",
+      "title": "Lady Gaga's 2011 song 'Judas' explicitly references the biblical figure Judas Iscariot and the betrayal of Jesus, using the New Testament narrative as a metaphor for a destructive romantic relationshi",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-1c91c2f74de9ce51",
+      "title": "Wilfred Bion's development of the 'theory of thinking' during the 1950s and 1960s intersects with consciousness studies through his focus on the phenomenology of the analytic hour and the emergence of",
+      "url": "https://en.wikipedia.org/wiki/Wilfred_Bion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-3046fd11f10f469d",
+      "title": "Early French occultists claimed tarot cards had esoteric links to Kabbalah, connecting the sigil system of tarot to Jewish mystical tradition.",
+      "url": "https://en.wikipedia.org/wiki/Tarot",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-59fd572fee365df7",
+      "title": "The U.S. Department of Defense established the All-domain Anomaly Resolution Office (AARO) to collect and analyze UAP data, linking the phenomenon of UFOs to government confessionals and official disc",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "confessionals",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-626d8ccb7d5bbf22",
+      "title": "Hermeticism, a religious tradition based on writings attributed to Hermes Trismegistus, influenced Renaissance occultism and shares conceptual ground with Druidic traditions through its emphasis on hi",
       "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "node_breadcrumber",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-3c79ce9a07a55457",
+      "title": "Neopagan witchcraft traditions often reference the Salem witch trials of 1692 as a foundational historical persecution narrative, linking modern pagan practice to early American colonial history.",
+      "url": "https://en.wikipedia.org/wiki/Neopagan_witchcraft",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-3a6090f4aba5f7e9",
+      "title": "Psilocybin is the active compound studied in the Marsh Chapel Experiment (Good Friday Experiment, 1962), conducted by Walter Pahnke under Timothy Leary at Harvard Divinity School to investigate whethe",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-8938f6f754f30ed8",
+      "title": "The Gateway of the Sun at Tiwanaku (c. 500–900 CE) features the 'Staff God' iconography, which appears in later Andean religious traditions and is compared by researchers to creator-deity imagery in a",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku",
+      "channel": "openrouter_free_intake",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
+      "ingested_at": "2026-12-22T10:14:43Z"
     },
     {
-      "id": "bcnd-41dd59b4d387a766",
-      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Thelema'",
+      "id": "orfree-b375a15596c207bd",
+      "title": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus and Nut, linking the a",
       "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-f8d97a45da918d1a",
+      "title": "The vesica piscis geometry of the overlapping circles grid underlies the ground plan and architectural proportions of Chartres Cathedral (begun 1194 CE), a sacred-geometry principle applied in medieva",
+      "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sacred-geometry",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-6349479e3b86166e",
+      "title": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888, a Western occult order whose Kabbalistic teachings influenced 20th-century consciousness studies and modern o",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-45ae784c80111a14",
+      "title": "Sam Altman co-founded OpenAI, which released the AI music-generation model Jukebox in 2020, trained on a dataset of 1.2 million songs including artists such as Katy Perry and the Beatles.",
+      "url": "https://en.wikipedia.org/wiki/Sam_Altman",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-d0c4029caf802d27",
+      "title": "Hopi emergence mythology describes a sipapu, a small hole in the floor of kivas, through which ancestors entered the Fourth World; archaeologists identify sipapus in Ancestral Puebloan kivas at Mesa V",
+      "url": "https://en.wikipedia.org/wiki/Hopi_mythology",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-12a7c80d64065c59",
+      "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gospel of Philip, which describes the bridal chamber as a sacred sigil-like seal of spiritual union.",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-0358e6fe103ab9a4",
+      "title": "The Eleusinian Mysteries at Eleusis, attested from the Mycenaean period (c. 1600–1100 BCE), involved initiates drinking kykeon, a barley-based beverage that modern researchers hypothesize may have con",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "confessionals",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-efa5e23cc00f6573",
+      "title": "Ancient Celtic religion is linked to the Coligny calendar, a bronze lunisolar calendar discovered in 1897 near Coligny, France, dated to the 2nd century CE, which uses Celtic month names such as Samon",
+      "url": "https://www.wikidata.org/wiki/Q263031",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-ea07dd435d7c0f92",
+      "title": "Aradia, or the Gospel of the Witches, published in 1899 by Charles Godfrey Leland, presents Aradia as a messiah sent to teach witchcraft to the oppressed, a figure later adopted by Wiccan and neopagan",
+      "url": "https://en.wikipedia.org/wiki/Aradia%2C_or_the_Gospel_of_the_Witches",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T10:14:43Z"
+    },
+    {
+      "id": "orfree-29d8c33d7f1ccab9",
+      "title": "Pumapunku's Gate of the Sun monolith features a central 'weeping god' flanked by 48 winged effigies arranged in a sacred-geometry grid, a motif compared by researchers to Andean cosmological diagrams;",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku",
+      "channel": "openrouter_free_intake",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-42bb2ad15413838d",
-      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Gnosticism'",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-51d5920bbd21518d",
-      "title": "Wikipedia article 'Indus script' links to 'Indus Valley Civilisation'; context: The Indus script, also known as the Harappan script and the Indus Valley script, is a corpus of symbols produced by the ",
-      "url": "https://en.wikipedia.org/wiki/Indus_script",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-7f50fcfe3dc8c501",
-      "title": "Hop-2 bridge 'Bronze Age' links to 'Mathematics' on Wikipedia: Societies in the region laid the foundations for astronomy, mathematics, and astrology.",
-      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-8be3c2709090f30d",
-      "title": "Hop-2 bridge 'Bronze Age' links to 'Emergence' on Wikipedia: The last implication is that there may have been an emergence of infectious diseases that evolved into a more virulent form in the metal pe",
-      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-a5efa93966aa3ff5",
-      "title": "'Emergence' is named in the Wikipedia article 'Indus Valley Civilisation': 2500 BCE) mountain site in the Balochistan province of Pakistan, which gave new insights on the emergence of the Indus Valley",
-      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-d348db6f52bbb8a7",
-      "title": "Wikidata Q42534 states 'Indus Valley Civilisation' part of 'Bronze Age' (P361)",
-      "url": "https://www.wikidata.org/wiki/Q42534",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-ef916465e97109c4",
-      "title": "'Indus Valley Civilisation' is linked in the Wikipedia article 'Thelema'",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-f1d4bd7cfc20b328",
-      "title": "'Indus script' is named in the Wikipedia article 'Indus Valley Civilisation': The Harappan language is not directly attested, and its affiliations are uncertain, as the Indus script has remained undec",
-      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "cand:person/bronze-age",
-      "title": "Bronze Age",
-      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-1744756adb66e0bb",
-      "title": "'Joseph Campbell' is named in the Wikipedia article 'Comparative mythology': Structure of hero narratives Folklorists such as Antti Aarne (Aarne-Thompson classification systems), Joseph Campbell (mono",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-176c6804948227e9",
-      "title": "Wikipedia article 'Comparative mythology' links to 'Ouroboros'; context: Ouroboros Originating in ancient Egyptian iconography, the Ouroboros or uroborus is an ancient symbol depicting a serpent or dr",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-1f10a6918d52926d",
-      "title": "'Kabbalah' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd Yog",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-21025290f7d0848c",
-      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Gnosticism': This transition is evident in the East in Buddhism, Vedanta, and philosophical Taoism; and in the Wes",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-2e7ae64e57afbeaa",
-      "title": "Hop-2 (via existing node 'Greek myth'): Wikipedia 'Greek mythology' links/names 'Joseph Campbell': Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures ",
-      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-2f40dc9861dec46c",
-      "title": "Wikipedia article 'Comparative mythology' links to 'Ouroboros'; context: Ouroboros Originating in ancient Egyptian iconography, the Ouroboros or uroborus is an ancient symbol depicting a serpent or dr",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-4319ffba1b65e07b",
-      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'Delta Tau Delta' (P463)",
-      "url": "https://www.wikidata.org/wiki/Q295516",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-6915c686fc4bd50c",
-      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Emergence': In The Power of Myth as well as the \"Occidental Mythology\" volume of The Masks of God, Campbell descri",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-715d77c3b80e0d04",
-      "title": "Hop-2 bridge 'Eranos' links to 'Comparative mythology' on Wikipedia: Participants over the years have included Heinrich Zimmer (Indian religious art), Karl Kerényi (Greek mythology), Mircea Eliade (hi",
-      "url": "https://en.wikipedia.org/wiki/Eranos_Foundation",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-7e244c155c84470d",
-      "title": "'Joseph Campbell' is named in the Wikipedia article 'Greek mythology': Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures influenced both Carl Jung an",
-      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-92950737666be4e2",
-      "title": "Wikipedia article 'Joseph Campbell' links to 'Comparative mythology'; context: He was a professor of literature at Sarah Lawrence College who worked in comparative mythology and comparative religion.",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-a0d4a1ade1874cf3",
-      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'Eranos' (P463)",
-      "url": "https://www.wikidata.org/wiki/Q295516",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-a9109d6c35434911",
-      "title": "'Theosophy' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd Yo",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-c5c73f032afab7d8",
-      "title": "'Comparative mythology' is named in the Wikipedia article 'Norse mythology': By way of comparative mythology and historical linguistics, scholars have identified elements of Germanic mythology reachin",
-      "url": "https://en.wikipedia.org/wiki/Norse_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-c80559052e366b30",
-      "title": "Hop-2 (via existing node 'Joseph Campbell'): Wikipedia 'Joseph Campbell' links/names 'Mathematics': In 1921, Campbell graduated from the Canterbury School in New Milford, Connecticut and enrolled at D",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-cd08dd2483651b11",
-      "title": "'Greek myth' is named in the Wikipedia article 'Comparative mythology': In the Greek myth of the Titanomachy, the Olympian gods defeat the Titans, an older and more primitive divine race, and establis",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-ced5ff742b85d989",
-      "title": "'Hermeticism' is named in the Wikipedia article 'Comparative mythology': Vedanta (Advaita Vedanta), Ayyavazhi, shamanism, Hermeticism, Neoplatonism, Gnosticism, Kashmir Shaivism, Sant Mat/Surat Shabd ",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-d297e62892a604cd",
-      "title": "Wikidata Q295516 states 'Joseph Campbell' member of 'American Academy of Arts and Letters' (P463)",
-      "url": "https://www.wikidata.org/wiki/Q295516",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
-    },
-    {
-      "id": "bcnd-d6113bd9cfff61b1",
-      "title": "'Norse myth' is named in the Wikipedia article 'Comparative mythology': The Chinese myth of Pangu, the Indian Vedic myth of Purusha, and the Norse myth of Ymir all tell of a cosmic giant who is killed",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T09:17:20Z"
+      "ingested_at": "2026-12-22T10:14:43Z"
     }
   ],
   "discovery_engine": {
@@ -40646,9 +41036,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 5:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 4:30 AM ET",
-    "next_scheduled_et": "2026-12-22 5:30 AM ET",
+    "last_pulse_et": "2026-12-22 5:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 5:00 AM ET",
+    "next_scheduled_et": "2026-12-22 6:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -40656,11 +41046,20 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 1
     },
-    "recent_mutations": [],
+    "recent_mutations": [
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 6910,
+        "to": 7637
+      }
+    ],
     "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
