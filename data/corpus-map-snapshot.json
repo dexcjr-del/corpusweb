@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T03:43:16Z",
-  "generated_at_et": "2026-12-21 10:43 PM ET",
+  "generated_at_utc": "2026-12-22T04:30:16Z",
+  "generated_at_et": "2026-12-21 11:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "d6c5ceb66a223f8d365bb5d3ce537ab59020f9dd34350d5f49e71c30d60ab9c9",
+    "corpus_web.db": "a0b6e0058f8a7e257b14922970b59e73d1a83852900d835471ff2c31ccafe34d",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1334,7 +1334,7 @@
   },
   "counters": {
     "web_candidates_total": 5850,
-    "web_candidates_ungraded": 5786,
+    "web_candidates_ungraded": 5719,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1362,8 +1362,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T03:18:10Z",
-    "web_scout_facts_total": 43,
-    "web_scout_facts_graded": 42,
+    "web_scout_facts_total": 78,
+    "web_scout_facts_graded": 77,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 18,
@@ -1802,6 +1802,356 @@
       "graded_at": "2026-12-22T03:42:43Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q222999"
+    },
+    {
+      "id": "orfree-aa50378a3caf7c53",
+      "title": "The Chymical Wedding of Christian Rosenkreutz, published in 1616 by Johann Valentin Andreae, is a foundational Rosicrucian text linking deep-history to the occult corpus through its alchemical symbolism and influence on ",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chymical_Wedding_of_Christian_Rosenkreutz"
+    },
+    {
+      "id": "orfree-806da6350f9bd222",
+      "title": "The CIA's Gateway Process report (1983) by Robert Monroe documents out-of-body experiences induced by Hemi-Sync audio frequencies, linking consciousness studies to declassified intelligence programs.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Out-of-body_experience"
+    },
+    {
+      "id": "orfree-4c62a62a5f925a77",
+      "title": "The Sayburç site, part of the Taş Tepeler region, features a Neolithic relief (c. 9th millennium BCE) depicting a human figure flanked by leopards, providing archaeological evidence for early symbolic narrative in ancien",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q112144214"
+    },
+    {
+      "id": "orfree-4c12f1c6d8db222d",
+      "title": "Ancient Greek religion centered on the worship of the Olympian gods at sites such as Delphi, where the Pythian Games were held from the 6th century BCE.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q855270"
+    },
+    {
+      "id": "orfree-87eea7cd01a288a6",
+      "title": "Aleister Crowley's 'The Book of the Law' (Liber AL vel Legis), received in Cairo in 1904, is the foundational text of Thelema and central to ceremonial magic, linking the occult corpus to the religion corpus.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-f3f1306433096bd3",
+      "title": "Ray Kurzweil's 2005 book The Singularity Is Near predicts machine intelligence will surpass human intelligence around 2045, linking the time corpus to the consciousness corpus through a dated forecast of artificial gener",
+      "target_corpus": "time",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ray_Kurzweil"
+    },
+    {
+      "id": "orfree-c1dfe37d0758ab0d",
+      "title": "Beyoncé's 2016 visual album Lemonade draws on Yoruba religion and Hoodoo symbolism, particularly the orisha Oshun, linking the music corpus to religion through its use of African diasporic spiritual imagery.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q36153"
+    },
+    {
+      "id": "orfree-c2e1385768b374f6",
+      "title": "The 1999 film The Matrix, directed by the Wachowskis, draws heavily on Gnostic themes, presenting the material world as a false prison created by a demiurge-like Architect and humanity as unknowing batteries awaiting gno",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-f3ea42b6be3dd860",
+      "title": "A∴A∴ (Argenteum Astrum) is the occult order founded by Aleister Crowley in 1907, whose sigil system draws on Enochian magic and the Tree of Life.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4"
+    },
+    {
+      "id": "orfree-9c3ff8b0417c1ce0",
+      "title": "The Sworn Book of Honorius (Liber Iuratus Honorii), a 13th-century Latin grimoire attributed to Honorius of Thebes, claims to compile the works of Solomon and includes rituals for invoking angels, linking occult apocryph",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Sworn_Book_of_Honorius"
+    },
+    {
+      "id": "orfree-26e1882a3f043a50",
+      "title": "The 1917 Miracle of the Sun at Fátima, witnessed by thousands, is often cited in UAP-strangeness discussions as a historical mass sighting of unexplained aerial phenomena, linking the uap-strangeness corpus to the religi",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Our_Lady_of_F%C3%A1tima"
+    },
+    {
+      "id": "orfree-79b11f7f8d5eceda",
+      "title": "The Gospel of Thomas, part of the Nag Hammadi Codex II (discovered 1945), contains sayings attributed to Jesus that parallel canonical synoptic gospels, linking apocryphal myth to early Christian textual history.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q131546"
+    },
+    {
+      "id": "orfree-4fec4fdd7c520ee7",
+      "title": "The 1962 Marsh Chapel Experiment (Good Friday Experiment) administered psilocybin to divinity students to study mystical consciousness, linking the consciousness corpus to religion through a documented psychedelic study.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psychedelic_experience"
+    },
+    {
+      "id": "orfree-6622ca8163584721",
+      "title": "Chartres Cathedral's labyrinth, laid in the early 13th century, measures approximately 12.9 meters in diameter and follows an eleven-circuit unicursal design whose path length and geometry have been analyzed by sacred-ge",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral"
+    },
+    {
+      "id": "orfree-5adeedfd85d30106",
+      "title": "The Premier Grand Lodge of England, founded in London in 1717, is the first Grand Lodge of Freemasonry and marks the institutional emergence of speculative Masonry from operative stonemason guilds of the medieval period.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Masonic_lodge"
+    },
+    {
+      "id": "orfree-ccaf5edd3a2e5831",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, practiced ceremonial magic using Enochian sigils and Kabbalistic corresponden",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+    },
+    {
+      "id": "orfree-53f54d2923fc5b44",
+      "title": "Bruce Springsteen's 1982 album Nebraska was recorded on a four-track Tascam Portastudio at his home in Colts Neck, New Jersey, before being re-recorded with the E Street Band; the original demos were released because Spr",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Bruce_Springsteen"
+    },
+    {
+      "id": "orfree-c6b48d094c9544d0",
+      "title": "Psychedelic drugs such as psilocybin have been studied in clinical trials for their effects on consciousness and ego dissolution, linking the consciousness corpus to the science corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psychedelic_drug"
+    },
+    {
+      "id": "orfree-972b1fd627bf4d18",
+      "title": "The Miracle of the Sun occurred at Cova da Iria, Fátima, Portugal, on 13 October 1917, witnessed by a crowd estimated at 30,000 to 100,000 people, including reporters.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Miracle_of_the_Sun"
+    },
+    {
+      "id": "orfree-c6643c78425a4d96",
+      "title": "The Knights Templar were officially endorsed by the Catholic Church at the Council of Troyes in 1129, linking deep-history to religion.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Knights_Templar"
+    },
+    {
+      "id": "orfree-c2c5c9c6848df0cd",
+      "title": "Tammy Wynette's 1968 recording of 'Stand by Your Man', written with Billy Sherrill, became one of the best-known country songs of the late 1960s and was later referenced in pop culture and political discourse surrounding",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tammy_Wynette"
+    },
+    {
+      "id": "orfree-5df1f719ce3f847d",
+      "title": "The Zohar, the foundational text of Kabbalah, was first published in Mantua in 1558–1560, spreading Lurianic and earlier mystical symbolism across Jewish communities.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-5ab24790f6c41227",
+      "title": "GraphCast, developed by Google DeepMind and published in 2023, produces 10-day global weather forecasts in under a minute, linking computational time-scales to meteorological prediction.",
+      "target_corpus": "time",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:13:32Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/GraphCast"
+    },
+    {
+      "id": "orfree-5de35e5f6c684c91",
+      "title": "The Default Mode Network (DMN) is a large-scale brain network active during rest and self-referential thought, linking the consciousness corpus to the science corpus through neuroscientific measurement of brain activity.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Default_mode_network"
+    },
+    {
+      "id": "orfree-44352e54078e24e2",
+      "title": "Christopher Nolan's 2014 film Interstellar depicts a wormhole near Saturn and a tesseract inside a black hole, with theoretical physicist Kip Thorne serving as executive producer and scientific consultant, linking pop cu",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Interstellar_%28film%29"
+    },
+    {
+      "id": "orfree-810505f1650ef201",
+      "title": "The Mesopotamian flood narrative in the Epic of Gilgamesh, featuring Utnapishtim and preserved on Assyrian tablets from the library of Ashurbanipal (7th century BCE), predates and parallels the biblical Noah story in Gen",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Flood_myth"
+    },
+    {
+      "id": "orfree-12ea8ec144a33e9a",
+      "title": "Ray Kurzweil's 2005 book 'The Singularity Is Near' predicts human-AI merger by 2045, linking computer science to consciousness studies about mind uploading and digital immortality.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ray_Kurzweil"
+    },
+    {
+      "id": "orfree-19ec33e1772cac33",
+      "title": "Adam Weishaupt founded the Order of the Illuminati on 1 May 1776 at the University of Ingolstadt, Bavaria.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Adam_Weishaupt"
+    },
+    {
+      "id": "orfree-522b838d9653a3bc",
+      "title": "Robert Johnson's 'Cross Road Blues' (1936) references the crossroads myth where a musician sells his soul to the Devil, linking Delta blues music to apocryphal-mythic folklore.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Robert_Johnson"
+    },
+    {
+      "id": "orfree-b32e22d2e9715fbb",
+      "title": "The Marsh Chapel Experiment (Good Friday Experiment) of April 20, 1962, administered psilocybin to divinity students to study mystical experiences, linking psilocybin research to the study of consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin"
+    },
+    {
+      "id": "orfree-52daf43fb3c31dc6",
+      "title": "The Second Treatise of the Great Seth (Nag Hammadi Codex VII, 2nd–3rd century CE) names Solomon among biblical figures mocked by the realm of seven, connecting Gnostic apocrypha to the biblical wisdom tradition.",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth"
+    },
+    {
+      "id": "orfree-09fc504cb4cc0342",
+      "title": "Zosimos of Panopolis, a 4th-century CE alchemist, is linked to the apocryphal Book of Enoch as a source of forbidden alchemical knowledge in Fraser, \"Zosimos of Panopolis and the Book of Enoch: Alchemy as Forbidden Knowl",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-ff1ec4500e763214",
+      "title": "Mandaeism is an ancient Middle Eastern religion sometimes described as a Gnostic sect or tradition, linking the religion corpus to the apocrypha-myth corpus through shared Gnostic themes.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-aef626c96c599a68",
+      "title": "Plato's dialogues Timaeus and Critias (c. 360 BCE) are the primary ancient sources for Atlantis, describing it as a naval power that sank into the ocean.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Atlantis"
+    },
+    {
+      "id": "orfree-d5e5098a8f405a88",
+      "title": "The Fox sisters of Hydesville, New York, sparked the Spiritualist movement in 1848 through claimed spirit rappings, a practice later linked to ceremonial magic and occult traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T04:19:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spiritualism_%28movement%29"
     }
   ],
   "recent_candidates": [
@@ -37590,9 +37940,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 10:43 PM ET",
-    "previous_snapshot_et": "2026-12-21 10:30 PM ET",
-    "next_scheduled_et": "2026-12-21 11:00 PM ET",
+    "last_pulse_et": "2026-12-21 11:30 PM ET",
+    "previous_snapshot_et": "2026-12-21 10:43 PM ET",
+    "next_scheduled_et": "2026-12-22 12:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
