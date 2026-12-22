@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T08:30:10Z",
-  "generated_at_et": "2026-12-22 3:30 AM ET",
+  "generated_at_utc": "2026-12-22T09:00:22Z",
+  "generated_at_et": "2026-12-22 4:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ce7a788479b1b61a77048747e70f41859db299f9fa73e3bba727d9b554f831b4",
+    "corpus_web.db": "99a8fa2408b9c1d963f21a25e1eb57b78777b6c3065642e816cbd18891b01d74",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 6576,
-    "web_candidates_ungraded": 6120,
+    "web_candidates_ungraded": 6074,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T06:13:26Z",
-    "web_scout_facts_total": 284,
-    "web_scout_facts_graded": 283,
+    "web_scout_facts_total": 313,
+    "web_scout_facts_graded": 312,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -4236,6 +4236,296 @@
       "graded_at": "2026-12-22T08:10:32Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Spiritualism_%28beliefs%29"
+    },
+    {
+      "id": "orfree-65c32679c609f727",
+      "title": "Rabbi Elijah Benamozegh's 19th-century work Israel and Humanity interpreted the Hindu Vedas, Zoroastrian Avesta, and pagan mysteries through Kabbalistic theosophy, creating a cross-religious comparative framework.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-1de2b5cbdf213981",
+      "title": "The Tărtăria tablets, dated by radiocarbon analysis to c. 5300 BC, are associated with the Vinča culture and bear incised signs that some scholars compare to proto-writing systems, linking the archaeological site in Roma",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/T%C4%83rt%C4%83ria_tablets"
+    },
+    {
+      "id": "orfree-419fda04d5b532e1",
+      "title": "The 16th-century Safed kabbalist Isaac Luria developed Lurianic Kabbalah, whose concepts of tzimtzum (divine contraction) and shevirat ha-kelim (shattering of the vessels) were later adopted by Christian occultists such ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-221d396ee03f6e0b",
+      "title": "Dock Boggs recorded 'Country Blues' in 1927 for Brunswick Records, a source Dolly Parton cited as an influence on her early vocal style.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q180453"
+    },
+    {
+      "id": "orfree-c605f0850e77da99",
+      "title": "Prince changed his name to an unpronounceable symbol (the 'Love Symbol') in 1993, creating a personal sigil used as his name during his dispute with Warner Bros., linking music to sigil practices.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prince_%28musician%29"
+    },
+    {
+      "id": "orfree-68fea38defcdf10b",
+      "title": "The Hermetic Order of the Golden Dawn (founded 1888) synthesized Kabbalistic sephiroth with sigil magic and Enochian calls, directly linking Kabbalah to Western occult sigil practice.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-03652755f098787b",
+      "title": "Charles Tart conducted altered states of consciousness research at the University of California, Davis, and co-founded the Institute of Noetic Sciences in 1973, linking consciousness studies to parapsychology and occult ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Charles_Tart"
+    },
+    {
+      "id": "orfree-60ba75b8423bcf62",
+      "title": "During the 1976 Tehran UFO incident, Iranian Air Force F-4 pilots reported visual and radar contact with a bright object that caused communications and weapons-control failures; the incident is cited in UAP literature as",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident"
+    },
+    {
+      "id": "orfree-5d37ff3a8bde264d",
+      "title": "James Churchward's 1926 book The Lost Continent of Mu claimed the lost continent was destroyed 12,000 years ago and that its survivors founded the ancient Egyptian and Mayan civilizations, a claim echoed in later UAP and",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mu_(mythical_lost_continent)"
+    },
+    {
+      "id": "orfree-8ad6fcec3cddc34f",
+      "title": "Divination is linked to palmistry, a practice documented in the ancient Indian text Bhrigu Samhita, connecting occult divination to ancient-history textual traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1043197"
+    },
+    {
+      "id": "orfree-e50122d0fda4e5ef",
+      "title": "John C. Lilly developed the sensory deprivation tank in 1954 at the National Institute of Mental Health, linking consciousness research to science.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Isolation_tank"
+    },
+    {
+      "id": "orfree-d22dc84f79d3745a",
+      "title": "The 1975 cattle mutilation near Dulce, New Mexico, was investigated by FBI agent Kenneth Rommel at the request of Senator Harrison Schmitt, and the case became a touchstone in UAP-strangeness lore linking mutilations to ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cattle_mutilation"
+    },
+    {
+      "id": "orfree-54eda8358de9d25c",
+      "title": "The Tetractys, a triangular figure of ten points arranged in four rows, was central to Pythagorean sacred geometry and is echoed in the structure of the Pythagorean oath, linking sacred geometry to ancient religion.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tetractys"
+    },
+    {
+      "id": "orfree-47ae081211563938",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Apocryphon of John, which describes the Demiurge Yaldabaoth, a figure linked to the archontic themes found in apocryphal my",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-c4a2a6e52394a4de",
+      "title": "Atticus Ross and Trent Reznor composed the score for the film The Social Network (2010), which won the Academy Award for Best Original Score, linking music to pop culture through a major cinematic work.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Atticus_Ross"
+    },
+    {
+      "id": "orfree-00f618213755eba8",
+      "title": "Isaac Newton, a key figure in the Scientific Revolution, wrote over a million words on alchemy, including his study of the 'Philosopher's Stone', blending empirical science with occult tradition.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-8efe14a9bb6637ae",
+      "title": "John C. Lilly's consciousness research at the National Institute of Mental Health in the 1950s included sensory deprivation tank experiments that influenced UAP and occult communities' ideas about altered states and non-",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/John_C._Lilly"
+    },
+    {
+      "id": "orfree-9398f80962d868f2",
+      "title": "In 1991 Doug Bower and Dave Chorley publicly confessed to creating crop circles in southern England since 1978 using planks and rope, a hoax documented in the book 'Crop Circles: Signs of the Unknown' and widely reported",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crop_circle"
+    },
+    {
+      "id": "orfree-f641f78559dcc928",
+      "title": "The Longyou Caves are a series of large artificial sandstone caverns located at Phoenix Hill, near the village of Shiyan Beicun in Zhejiang province, China, thought to date from the Qin dynasty (221–206 BCE).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Longyou_Caves"
+    },
+    {
+      "id": "orfree-68d2c88a783dacdd",
+      "title": "Bibliomancy, a form of divination using books, was practiced in the medieval Islamic world and medieval Europe, often employing the Quran or the Bible as the text.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1043197"
+    },
+    {
+      "id": "orfree-c033dbea8def3a02",
+      "title": "Lady Gaga's Born This Way (2011) incorporates religious iconography and themes, linking pop music to religion and sacred symbolism.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19848"
+    },
+    {
+      "id": "orfree-d4a6171e0a7dda89",
+      "title": "Pythagoreanism, founded by Pythagoras in the 6th century BC, held that mathematical ratios govern musical harmony and the structure of the cosmos, linking science to sacred geometry through the concept of the Music of th",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
+    },
+    {
+      "id": "orfree-bc304ccc47ccebac",
+      "title": "Beyoncé's 2016 visual album Lemonade includes confessional lyrics about infidelity and reconciliation with Jay-Z, drawing public scrutiny of their marriage.",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    },
+    {
+      "id": "orfree-41bca5a858c686f4",
+      "title": "Le Corbusier developed the Modulor system in 1948, a scale of architectural proportions based on the golden ratio and human measurements, linking sacred-geometry principles to modern architecture.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Le_Corbusier"
+    },
+    {
+      "id": "orfree-b173ea3f0eb0e7cc",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive 'The Book of the Law' from a non-physical entity named Aiwass, a revelation event linking the religion corpus to occultism.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-50cdebdce7ef9a76",
+      "title": "Dean Radin's 1997 book 'The Conscious Universe' presents meta-analysis of ganzfeld experiments, linking consciousness research to parapsychology and statistical measurement of psychic phenomena.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dean_Radin"
+    },
+    {
+      "id": "orfree-f21c257ce1bd5048",
+      "title": "Matchbox Twenty's 1997 album 'Yourself or Someone Like You' features confessional lyrics by Rob Thomas about personal struggles and relationships, linking pop music to the confessionals corpus through first-person emotio",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Matchbox_Twenty"
+    },
+    {
+      "id": "orfree-4c1eaaa59973d9d7",
+      "title": "The Atlantis myth, first described by Plato in Timaeus and Critias around 360 BCE, has been linked by some researchers to the Minoan eruption of Thera in the 2nd millennium BCE.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q25373"
+    },
+    {
+      "id": "orfree-279323579f400b38",
+      "title": "The Atharvaveda contains hymns for healing and magic, linking apocrypha-myth scripture to occult practices of mantra and spellcraft.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T08:48:50Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q39950"
     }
   ],
   "recent_candidates": [
@@ -40036,9 +40326,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 3:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 3:00 AM ET",
-    "next_scheduled_et": "2026-12-22 4:00 AM ET",
+    "last_pulse_et": "2026-12-22 4:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 3:30 AM ET",
+    "next_scheduled_et": "2026-12-22 4:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
