@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T20:30:10Z",
-  "generated_at_et": "2026-12-22 3:30 PM ET",
+  "generated_at_utc": "2026-12-22T21:00:06Z",
+  "generated_at_et": "2026-12-22 4:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "76cb3c14e62a4b1833cc6c7e33dd4458aa04028bfd6ee3e0d6e3277680247b18",
+    "corpus_web.db": "0ea9988fd74bdb6e5af895933b9f663e7f717a6c5aa25293b284b7b6de39003d",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 304
+      "candidates_targeted": 310
     },
     {
       "id": "history",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 124
+          "value": 127
         },
         {
           "label": "Drill-down nodes",
-          "value": 219
+          "value": 222
         }
       ],
       "candidates_targeted": 1166
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 131
+          "value": 133
         },
         {
           "label": "Drill-down nodes",
-          "value": 331
+          "value": 333
         }
       ],
       "candidates_targeted": 1253
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 79
+          "value": 80
         },
         {
           "label": "Drill-down nodes",
-          "value": 80
+          "value": 81
         }
       ],
       "candidates_targeted": 359
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 94
+          "value": 96
         },
         {
           "label": "Drill-down nodes",
-          "value": 95
+          "value": 97
         }
       ],
       "candidates_targeted": 348
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 88
+          "value": 91
         },
         {
           "label": "Drill-down nodes",
-          "value": 89
+          "value": 92
         }
       ],
       "candidates_targeted": 260
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 60
+          "value": 65
         },
         {
           "label": "Drill-down nodes",
-          "value": 61
+          "value": 66
         }
       ],
       "candidates_targeted": 512
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 39
+          "value": 40
         },
         {
           "label": "Drill-down nodes",
-          "value": 40
+          "value": 41
         }
       ],
       "candidates_targeted": 317
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 44
+          "value": 49
         },
         {
           "label": "Drill-down nodes",
-          "value": 45
+          "value": 50
         }
       ],
       "candidates_targeted": 289
@@ -1610,13 +1610,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 9237,
-    "web_candidates_ungraded": 7952,
+    "web_candidates_total": 9250,
+    "web_candidates_ungraded": 7925,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
       "openrouter_free_intake": 3591,
-      "oracle_discovery_mission": 26,
+      "oracle_discovery_mission": 39,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
@@ -1624,7 +1624,7 @@
       "unassigned": 1029,
       "music": 1688,
       "sigil": 894,
-      "science": 304,
+      "science": 310,
       "silas": 21,
       "half-life": 254,
       "religion": 1166,
@@ -1638,11 +1638,12 @@
       "uap-strangeness": 260,
       "time": 9,
       "pop": 8,
+      "history": 7,
       "retired-source-archive (routed into topical corpora)": 522
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T20:14:57Z",
-    "web_scout_facts_total": 843,
-    "web_scout_facts_graded": 842,
+    "web_candidates_latest_ingest_utc": "2026-12-22T20:45:10Z",
+    "web_scout_facts_total": 871,
+    "web_scout_facts_graded": 870,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -10086,9 +10087,379 @@
       "graded_at": "2026-12-22T20:06:01Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q786836"
+    },
+    {
+      "id": "orfree-7175e9f00170f9ab",
+      "title": "The Freedom of Information Act (United States), enacted in 1966, enabled the release of CIA documents on the Stargate Project (1978–1995), a U.S. Army unit that investigated remote viewing and psychic phenomena.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
+    },
+    {
+      "id": "orfree-fcd7c3a9e00643d8",
+      "title": "Gustav Holst's orchestral suite 'The Planets' (1914–1916) was composed under the influence of astrology and theosophy, key strands of Western esotericism, with movements named for astrological characters such as 'Mars, t",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Western_esotericism"
+    },
+    {
+      "id": "orfree-91dc8494800380a2",
+      "title": "Sirius B, a white dwarf star, was first observed by Alvan Clark in 1862, linking science to occult through its later central role in Dogon tribal mythology and Robert Temple's 1976 book 'The Sirius Mystery'.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sirius_B"
+    },
+    {
+      "id": "orfree-ee32e68fe2bf390b",
+      "title": "Aleister Crowley's Thelema, popularized in the early 20th century, influenced Led Zeppelin guitarist Jimmy Page, who owned Crowley's Boleskine House and incorporated occult symbolism into Led Zeppelin's music and imagery",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+    },
+    {
+      "id": "orfree-1c11715722106c2c",
+      "title": "Corpus callosotomy, a surgical procedure first performed by Walter Dandy in the 1930s, produces split-brain phenomena studied by Roger Sperry and Michael Gazzaniga in the 1960s, linking confessionals to consciousness thr",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Corpus_callosotomy"
+    },
+    {
+      "id": "orfree-ed12ef647d29e1aa",
+      "title": "Palo (religion) developed among Kongo peoples enslaved in Cuba during the colonial era, sharing the Nkisi spirit-object tradition with the Kongo Kingdom's pre-colonial religious practice documented by Italian Capuchin mi",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Palo_%28religion%29"
+    },
+    {
+      "id": "orfree-0796b23851159f79",
+      "title": "Mohenjo-daro, built around 2500 BCE in the Indus Valley Civilization, contains the Great Bath, a watertight pool measuring approximately 12 by 7 meters that may have served ritual purification functions similar to later ",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+    },
+    {
+      "id": "orfree-f6c3ac25374ec21d",
+      "title": "Wernher von Braun was secretly moved to the United States in 1945 as part of Operation Paperclip, a U.S. intelligence program that recruited German scientists, linking deep-history to the UAP-strangeness corpus via the p",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun"
+    },
+    {
+      "id": "orfree-a67cda6fbbaef3ad",
+      "title": "The 13th-century Prose Edda by Snorri Sturluson records Norse cosmology including Yggdrasil, linking apocrypha-myth to sacred-geometry through the world-tree axis mundi concept.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-d300152c1ddbf174",
+      "title": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later featured in UFO conspiracy theories as evidence of extraterrestrial visitation.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
+    },
+    {
+      "id": "orfree-90518e6db2978b3a",
+      "title": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-ab9e8b5cd3935dd5",
+      "title": "Thelema incorporates elements of ceremonial magic and occult symbolism, including the use of the hexagram and the invocation of spiritual entities, linking it directly to the occult corpus.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-c79e9422ed76b394",
+      "title": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study human consciousness and interrogation, ",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Project_MKUltra"
+    },
+    {
+      "id": "orfree-71e5fbd02e2a7257",
+      "title": "MKUltra (1953–1973) was a CIA mind-control program that funded consciousness studies, including LSD experiments at Stanford Research Institute and other institutions.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/MKUltra"
+    },
+    {
+      "id": "bcnd-0a0c5dd4392fe8ff",
+      "title": "Hop-2 bridge 'UFO conspiracy theories' links to 'disappearance' on Wikipedia: The film opens with a United Nations recovery of Flight 19, lost in the Bermuda Triangle some 32 years prior, in Mexico's Sonora desert; Since",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+    },
+    {
+      "id": "orfree-8609155cc586bcbd",
+      "title": "Operation Paperclip (1945–1959) recruited German scientists such as Wernher von Braun into U.S. rocketry and aerospace programs after World War II.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q444698"
+    },
+    {
+      "id": "orfree-4382a8ffc9d6d79f",
+      "title": "Shawn Carter (Jay-Z) co-founded Roc-A-Fella Records in 1995 with Damon Dash and Kareem Burke, an independent label that later became a subsidiary of Def Jam Recordings.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac"
+    },
+    {
+      "id": "orfree-410db044d100d92f",
+      "title": "The Archaeological Survey of India was founded in the British Raj in 1861, leading to the discovery of Harappa and Mohenjo-daro.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "orfree-f0b357d57ed4a423",
+      "title": "Alexander Thom's 1967 book Megalithic Sites in Britain argued that Neolithic stone circles were built using a standardized unit he called the megalithic yard (approximately 0.829 metres), based on his survey measurements",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Thom"
+    },
+    {
+      "id": "orfree-e7ab3a0bb109ca48",
+      "title": "Cunning folk in Britain used charms and written sigils such as the 'Sator Square' for protection and healing from the medieval period through the 17th century, linking the sigil corpus to religion via Christian folk-magi",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cunning_folk_in_Britain"
+    },
+    {
+      "id": "orfree-a65e46e34b579967",
+      "title": "The Corpus Hermeticum, a collection of Greek-Egyptian theological texts compiled in the 2nd-3rd centuries CE, underlies Hermeticism and influenced Renaissance Marsilio Ficino's 1471 Latin translation.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-d62e67f726a17ddf",
+      "title": "The Apocrypha includes the Book of Enoch, which describes astronomical observations and the movements of celestial bodies, linking ancient religious texts to early astronomy.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocrypha"
+    },
+    {
+      "id": "orfree-8d038e1aa6d29a5c",
+      "title": "Greek mythology's story of Prometheus, who stole fire from the gods and was punished by eternal torment, appears in Hesiod's Theogony (c. 700 BCE) and shares structural parallels with apocryphal narratives of fallen ange",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-63d5c3453fdf0c5c",
+      "title": "Q3238302 (Religion in the Inca Empire) is part of Inca culture, linking apocrypha-myth to ancient-history through the Inca state religion centered on the worship of Inti and Viracocha in the 15th-16th centuries CE.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3238302"
+    },
+    {
+      "id": "orfree-9b0f4f8bbd683061",
+      "title": "The oldest text certainly known to be Gnostic is the Apocryphon of John, an apocryphal text dated to the late first or early second century CE.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-cc41ef0b1df32586",
+      "title": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later cited in UFO conspiracy theories as evidence of extraterrestrial visitation.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
+    },
+    {
+      "id": "orfree-d483e3c7c720edf4",
+      "title": "Infrasound at approximately 19 Hz has been measured in the Chamber of the Great Pyramid of Giza, linking science to ancient-history through acoustic resonance studies of ancient Egyptian architecture.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Infrasound"
+    },
+    {
+      "id": "orfree-91f2977e8925b9cc",
+      "title": "The Diné Bahaneʼ creation narrative describes the emergence of the Navajo people through successive worlds, linking apocrypha-myth to consciousness through its cosmological model of awareness evolving across underworlds.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T20:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Din%C3%A9_Bahane%CA%BC"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-a96d7be74a1540af",
+      "title": "Factors Influencing the Adoption of Contact Tracing Applications: Protocol for a Systematic Review",
+      "url": "https://doi.org/10.37473/fic/10.2196/28961",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-84a2b165fc4a9e3a",
+      "title": "Factors Influencing the Adoption of Contact Tracing Applications: Protocol for a Systematic Review",
+      "url": "https://doi.org/10.37473/dac/10.2196/28961",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-3cfa70ede66298b1",
+      "title": "Marsilio Ficino. The Florentine Academy",
+      "url": "https://doi.org/10.1007/978-94-009-9704-2_20",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-ab0d4afb42c32206",
+      "title": "“We barely have time to breathe.” Poliziano, Pico, Ficino, and the Beginning of the End of the Florentine Renaissance",
+      "url": "https://doi.org/10.1017/9781139051613.016",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-317e7010e3590eda",
+      "title": "Foundational and Formative Sacred Texts and Concepts",
+      "url": "https://doi.org/10.4324/9781315303352-3",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-7037700cdc68272b",
+      "title": "Principles of interior renovation",
+      "url": "https://doi.org/10.4324/9780203290903_chapter_3",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-3c6ba50647ca11d0",
+      "title": "List of editiones principes in Latin",
+      "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Latin",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-e12df62e8d177c02",
+      "title": "3. Ficino as Hermes Trismegistus: The Corpus Hermeticum or Pimander",
+      "url": "https://doi.org/10.3138/9781442624078-008",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
+    {
+      "id": "odm-7dcbc0503c054930",
+      "title": "Marsilio Ficino, Hermes Trismegistus and the Corpus Hermeticum",
+      "url": "https://doi.org/10.4324/9781003556787-12",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T20:45:10Z"
+    },
     {
       "id": "odm-ad8fd539cacedb8a",
       "title": "Corpus Hermeticum XI",
@@ -10299,97 +10670,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-fdf69eefa075f375",
-      "title": "Roger Sperry's split-brain experiments at Caltech in the 1960s, conducted with Joseph Bogen and Michael Gazzaniga, demonstrated that the disconnected right hemisphere could process information and res",
-      "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-83c65bc19dd1fbe6",
-      "title": "Hermeticism traces its philosophical roots to the Hermetic Corpus, texts attributed to Hermes Trismegistus and dated to the 2nd and 3rd centuries CE in Roman Egypt, linking Hellenistic religious thoug",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-06f89cc8f8b8916b",
-      "title": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' outlines the monomyth, a structural pattern found in myths across cultures, linking comparative mythology to the study of apocryphal and sa",
-      "url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-8368777e1bb2a10a",
-      "title": "Linear B, deciphered by Michael Ventris in 1952, records the Mycenaean Greek language on clay tablets from Knossos and Pylos dated to c. 1450–1200 BCE, linking Bronze Age script to ancient administrat",
-      "url": "https://en.wikipedia.org/wiki/Linear_B",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-f29c863566be699d",
-      "title": "Operation Midnight Climax was a sub-project of Project MKUltra, a CIA program running from the early 1950s to 1973 that used unwitting subjects and LSD to study mind control and altered states of cons",
-      "url": "https://www.wikidata.org/wiki/Q3354769",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-c36e5546a1f43fa0",
-      "title": "Aleister Crowley's 1912 publication 'The Book of the Law' (Liber AL vel Legis) established Thelema, integrating Hermetic Qabalah into a new religious philosophy after the dissolution of the Hermetic O",
-      "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-47c5b6cab5f364f8",
-      "title": "The Babylonian tablet Plimpton 322, dated to c. 1800 BCE during the Bronze Age, contains a table of Pythagorean triples, demonstrating advanced mathematics in ancient Mesopotamia.",
-      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-ab321732073c0b2e",
-      "title": "The Sigillum Dei (Seal of God), a magical sigil associated with the Catholic mystic and alchemist John Dee in the late 16th century, was used in his Enochian angelic communications.",
-      "url": "https://en.wikipedia.org/wiki/Catholic_Church",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z"
-    },
-    {
-      "id": "orfree-4fe7f9672fde4f8f",
-      "title": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, popularized the term 'flying saucer' and initiated the modern UFO era, later reclassified by the U.S. military as Unidentified Anomalou",
-      "url": "https://en.wikipedia.org/wiki/Flying_saucer",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T18:01:06Z",
-      "routed_from_retired_corpus": true
     }
   ],
   "discovery_engine": {
@@ -10429,7 +10709,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2877,
+      "nodes": 2905,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -10442,23 +10722,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 115,
+        "science": 117,
         "history": 72,
-        "music": 130,
-        "sigil": 151,
+        "music": 133,
+        "sigil": 152,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 219,
-        "occult": 331,
-        "consciousness": 80,
-        "ancient-history": 95,
-        "uap-strangeness": 89,
-        "apocrypha-myth": 61,
-        "sacred-geometry": 40,
-        "deep-history": 45
+        "religion": 222,
+        "occult": 333,
+        "consciousness": 81,
+        "ancient-history": 97,
+        "uap-strangeness": 92,
+        "apocrypha-myth": 66,
+        "sacred-geometry": 41,
+        "deep-history": 50
       }
     },
     "nodes": [
@@ -10571,7 +10851,9 @@
           "scout:orfree-d97ad0b3c4174490",
           "scout:orfree-7f7203aa60ad4d61",
           "scout:orfree-017d428f73f364e5",
-          "scout:orfree-9cfd87f9e6500ac0"
+          "scout:orfree-9cfd87f9e6500ac0",
+          "scout:orfree-91dc8494800380a2",
+          "scout:orfree-d483e3c7c720edf4"
         ]
       },
       {
@@ -10671,7 +10953,10 @@
           "scout:orfree-b521ed322728d4c1",
           "scout:orfree-3622c25a55fd4ab0",
           "scout:orfree-ede210df14b1efea",
-          "scout:orfree-373d24839b4c8c66"
+          "scout:orfree-373d24839b4c8c66",
+          "scout:orfree-fcd7c3a9e00643d8",
+          "scout:orfree-ee32e68fe2bf390b",
+          "scout:orfree-4382a8ffc9d6d79f"
         ]
       },
       {
@@ -10721,7 +11006,8 @@
           "scout:orfree-52425ffed4b1ca23",
           "scout:orfree-d5aa1a863449b8d8",
           "scout:orfree-32fb2ea896cde903",
-          "scout:orfree-58b9bff431feb6e8"
+          "scout:orfree-58b9bff431feb6e8",
+          "scout:orfree-e7ab3a0bb109ca48"
         ]
       },
       {
@@ -39920,7 +40206,10 @@
           "scout:orfree-575d612df9941f65",
           "scout:orfree-b738eb3a9b6da179",
           "scout:orfree-ef66f94b224daa1f",
-          "scout:orfree-a74520c7915a7fe1"
+          "scout:orfree-a74520c7915a7fe1",
+          "scout:orfree-ed12ef647d29e1aa",
+          "scout:orfree-a65e46e34b579967",
+          "scout:orfree-63d5c3453fdf0c5c"
         ]
       },
       {
@@ -40068,7 +40357,9 @@
           "scout:orfree-a9c0b13c99337254",
           "scout:orfree-ff2d2f86ce632eba",
           "scout:orfree-e5c78de9ac9d592e",
-          "scout:orfree-3ffea0e650da2a0a"
+          "scout:orfree-3ffea0e650da2a0a",
+          "scout:orfree-90518e6db2978b3a",
+          "scout:orfree-ab9e8b5cd3935dd5"
         ]
       },
       {
@@ -40157,7 +40448,8 @@
           "scout:orfree-be241b5fa08ef972",
           "scout:orfree-0a28cb6504cd712b",
           "scout:orfree-d42ad95b67b66ddb",
-          "scout:orfree-3b0e35b65011260c"
+          "scout:orfree-3b0e35b65011260c",
+          "scout:orfree-1c11715722106c2c"
         ]
       },
       {
@@ -40261,7 +40553,9 @@
           "scout:orfree-7d81616f19068406",
           "scout:orfree-83c65bc19dd1fbe6",
           "scout:orfree-d697b083edaa3a6f",
-          "scout:orfree-65529829021c27ac"
+          "scout:orfree-65529829021c27ac",
+          "scout:orfree-0796b23851159f79",
+          "scout:orfree-410db044d100d92f"
         ]
       },
       {
@@ -40359,7 +40653,10 @@
           "scout:orfree-6c666f42f569a13c",
           "scout:orfree-0a0d12985ab3376e",
           "scout:orfree-8264425ebe3f6ba7",
-          "scout:orfree-7dc8a835357b491d"
+          "scout:orfree-7dc8a835357b491d",
+          "scout:orfree-d300152c1ddbf174",
+          "scout:bcnd-0a0c5dd4392fe8ff",
+          "scout:orfree-cc41ef0b1df32586"
         ]
       },
       {
@@ -40429,7 +40726,12 @@
           "scout:orfree-06f89cc8f8b8916b",
           "scout:orfree-d4b80e617dcb6bab",
           "scout:orfree-f6f05025dc99cca0",
-          "scout:orfree-bfa9b893cf094c67"
+          "scout:orfree-bfa9b893cf094c67",
+          "scout:orfree-a67cda6fbbaef3ad",
+          "scout:orfree-d62e67f726a17ddf",
+          "scout:orfree-8d038e1aa6d29a5c",
+          "scout:orfree-9b0f4f8bbd683061",
+          "scout:orfree-91f2977e8925b9cc"
         ]
       },
       {
@@ -40478,7 +40780,8 @@
           "scout:orfree-8e0ddd9c5c9b451a",
           "scout:orfree-f6293a616f018182",
           "scout:orfree-306023bfe70aaa4e",
-          "scout:orfree-29898d3eecbcf0f3"
+          "scout:orfree-29898d3eecbcf0f3",
+          "scout:orfree-f0b357d57ed4a423"
         ]
       },
       {
@@ -40532,7 +40835,12 @@
           "scout:orfree-f29c863566be699d",
           "scout:orfree-bd385bffc972dd48",
           "scout:orfree-f6efaa2829fe9f7e",
-          "scout:orfree-a1b3698d910c17d2"
+          "scout:orfree-a1b3698d910c17d2",
+          "scout:orfree-7175e9f00170f9ab",
+          "scout:orfree-f6c3ac25374ec21d",
+          "scout:orfree-c79e9422ed76b394",
+          "scout:orfree-71e5fbd02e2a7257",
+          "scout:orfree-8609155cc586bcbd"
         ]
       },
       {
@@ -42822,6 +43130,17 @@
         "url": "https://www.wikidata.org/wiki/Q232305"
       },
       {
+        "id": "scout:orfree-1c11715722106c2c",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Corpus callosotomy, a surgical procedure first performed by Walter Dandy in the 1930s, produces split-brain phenomena studied by Roger Sperry and Michael Gazzaniga in the 1960s, li",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1c11715722106c2c",
+        "url": "https://en.wikipedia.org/wiki/Corpus_callosotomy"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -43482,6 +43801,61 @@
         "url": "https://www.wikidata.org/wiki/Q786836"
       },
       {
+        "id": "scout:orfree-a67cda6fbbaef3ad",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The 13th-century Prose Edda by Snorri Sturluson records Norse cosmology including Yggdrasil, linking apocrypha-myth to sacred-geometry through the world-tree axis mundi concept.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a67cda6fbbaef3ad",
+        "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+      },
+      {
+        "id": "scout:orfree-d62e67f726a17ddf",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocrypha includes the Book of Enoch, which describes astronomical observations and the movements of celestial bodies, linking ancient religious texts to early astronomy.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d62e67f726a17ddf",
+        "url": "https://en.wikipedia.org/wiki/Apocrypha"
+      },
+      {
+        "id": "scout:orfree-8d038e1aa6d29a5c",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Greek mythology's story of Prometheus, who stole fire from the gods and was punished by eternal torment, appears in Hesiod's Theogony (c. 700 BCE) and shares structural parallels w",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8d038e1aa6d29a5c",
+        "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+      },
+      {
+        "id": "scout:orfree-9b0f4f8bbd683061",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The oldest text certainly known to be Gnostic is the Apocryphon of John, an apocryphal text dated to the late first or early second century CE.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9b0f4f8bbd683061",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-91f2977e8925b9cc",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Diné Bahaneʼ creation narrative describes the emergence of the Navajo people through successive worlds, linking apocrypha-myth to consciousness through its cosmological model o",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-91f2977e8925b9cc",
+        "url": "https://en.wikipedia.org/wiki/Din%C3%A9_Bahane%CA%BC"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -43964,6 +44338,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-a1b3698d910c17d2",
         "url": "https://en.wikipedia.org/wiki/COINTELPRO"
+      },
+      {
+        "id": "scout:orfree-7175e9f00170f9ab",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Freedom of Information Act (United States), enacted in 1966, enabled the release of CIA documents on the Stargate Project (1978–1995), a U.S. Army unit that investigated remote",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7175e9f00170f9ab",
+        "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
+      },
+      {
+        "id": "scout:orfree-f6c3ac25374ec21d",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Wernher von Braun was secretly moved to the United States in 1945 as part of Operation Paperclip, a U.S. intelligence program that recruited German scientists, linking deep-history",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f6c3ac25374ec21d",
+        "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun"
+      },
+      {
+        "id": "scout:orfree-c79e9422ed76b394",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c79e9422ed76b394",
+        "url": "https://en.wikipedia.org/wiki/Project_MKUltra"
+      },
+      {
+        "id": "scout:orfree-71e5fbd02e2a7257",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "MKUltra (1953–1973) was a CIA mind-control program that funded consciousness studies, including LSD experiments at Stanford Research Institute and other institutions.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-71e5fbd02e2a7257",
+        "url": "https://en.wikipedia.org/wiki/MKUltra"
+      },
+      {
+        "id": "scout:orfree-8609155cc586bcbd",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Operation Paperclip (1945–1959) recruited German scientists such as Wernher von Braun into U.S. rocketry and aerospace programs after World War II.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8609155cc586bcbd",
+        "url": "https://www.wikidata.org/wiki/Q444698"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -44932,6 +45361,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-7dc8a835357b491d",
         "url": "https://www.wikidata.org/wiki/Q421"
+      },
+      {
+        "id": "scout:orfree-d300152c1ddbf174",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later featured in UFO conspiracy theories as evidence of extraterrestrial vis",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d300152c1ddbf174",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
+      },
+      {
+        "id": "scout:bcnd-0a0c5dd4392fe8ff",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'UFO conspiracy theories' links to 'disappearance' on Wikipedia: The film opens with a United Nations recovery of Flight 19, lost in the Bermuda Triangle some 32 years",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0a0c5dd4392fe8ff",
+        "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+      },
+      {
+        "id": "scout:orfree-cc41ef0b1df32586",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later cited in UFO conspiracy theories as evidence of extraterrestrial visita",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-cc41ef0b1df32586",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Los_Angeles"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -46298,6 +46760,39 @@
         "url": "https://en.wikipedia.org/wiki/Catholic_Church"
       },
       {
+        "id": "scout:orfree-ed12ef647d29e1aa",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Palo (religion) developed among Kongo peoples enslaved in Cuba during the colonial era, sharing the Nkisi spirit-object tradition with the Kongo Kingdom's pre-colonial religious pr",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ed12ef647d29e1aa",
+        "url": "https://en.wikipedia.org/wiki/Palo_%28religion%29"
+      },
+      {
+        "id": "scout:orfree-a65e46e34b579967",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Corpus Hermeticum, a collection of Greek-Egyptian theological texts compiled in the 2nd-3rd centuries CE, underlies Hermeticism and influenced Renaissance Marsilio Ficino's 147",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a65e46e34b579967",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-63d5c3453fdf0c5c",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Q3238302 (Religion in the Inca Empire) is part of Inca culture, linking apocrypha-myth to ancient-history through the Inca state religion centered on the worship of Inti and Viraco",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-63d5c3453fdf0c5c",
+        "url": "https://www.wikidata.org/wiki/Q3238302"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -47066,6 +47561,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-373d24839b4c8c66",
         "url": "https://www.wikidata.org/wiki/Q37912621"
+      },
+      {
+        "id": "scout:orfree-fcd7c3a9e00643d8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Gustav Holst's orchestral suite 'The Planets' (1914–1916) was composed under the influence of astrology and theosophy, key strands of Western esotericism, with movements named for ",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fcd7c3a9e00643d8",
+        "url": "https://en.wikipedia.org/wiki/Western_esotericism"
+      },
+      {
+        "id": "scout:orfree-ee32e68fe2bf390b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema, popularized in the early 20th century, influenced Led Zeppelin guitarist Jimmy Page, who owned Crowley's Boleskine House and incorporated occult symboli",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ee32e68fe2bf390b",
+        "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+      },
+      {
+        "id": "scout:orfree-4382a8ffc9d6d79f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Shawn Carter (Jay-Z) co-founded Roc-A-Fella Records in 1995 with Damon Dash and Kareem Burke, an independent label that later became a subsidiary of Def Jam Recordings.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-4382a8ffc9d6d79f",
+        "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -47893,6 +48421,28 @@
         "url": "https://en.wikipedia.org/wiki/Sirius"
       },
       {
+        "id": "scout:orfree-91dc8494800380a2",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Sirius B, a white dwarf star, was first observed by Alvan Clark in 1862, linking science to occult through its later central role in Dogon tribal mythology and Robert Temple's 1976",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-91dc8494800380a2",
+        "url": "https://en.wikipedia.org/wiki/Sirius_B"
+      },
+      {
+        "id": "scout:orfree-d483e3c7c720edf4",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Infrasound at approximately 19 Hz has been measured in the Chamber of the Great Pyramid of Giza, linking science to ancient-history through acoustic resonance studies of ancient Eg",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d483e3c7c720edf4",
+        "url": "https://en.wikipedia.org/wiki/Infrasound"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -48265,6 +48815,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-58b9bff431feb6e8",
         "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
+      },
+      {
+        "id": "scout:orfree-e7ab3a0bb109ca48",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Cunning folk in Britain used charms and written sigils such as the 'Sator Square' for protection and healing from the medieval period through the 17th century, linking the sigil co",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e7ab3a0bb109ca48",
+        "url": "https://en.wikipedia.org/wiki/Cunning_folk_in_Britain"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -49708,6 +50269,28 @@
         "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
       },
       {
+        "id": "scout:orfree-90518e6db2978b3a",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-90518e6db2978b3a",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-ab9e8b5cd3935dd5",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Thelema incorporates elements of ceremonial magic and occult symbolism, including the use of the hexagram and the invocation of spiritual entities, linking it directly to the occul",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ab9e8b5cd3935dd5",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -50742,6 +51325,28 @@
         "url": "https://en.wikipedia.org/wiki/Inca_Empire"
       },
       {
+        "id": "scout:orfree-0796b23851159f79",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Mohenjo-daro, built around 2500 BCE in the Indus Valley Civilization, contains the Great Bath, a watertight pool measuring approximately 12 by 7 meters that may have served ritual ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0796b23851159f79",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      {
+        "id": "scout:orfree-410db044d100d92f",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Archaeological Survey of India was founded in the British Raj in 1861, leading to the discovery of Harappa and Mohenjo-daro.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-410db044d100d92f",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -51169,6 +51774,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-29898d3eecbcf0f3",
         "url": "https://en.wikipedia.org/wiki/Yantra"
+      },
+      {
+        "id": "scout:orfree-f0b357d57ed4a423",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Alexander Thom's 1967 book Megalithic Sites in Britain argued that Neolithic stone circles were built using a standardized unit he called the megalithic yard (approximately 0.829 m",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f0b357d57ed4a423",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Thom"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -53101,7 +53717,8 @@
         "20261221-discovery-engine-corpus-silas/verdict.json",
         "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
         "20261222-adversarial-discovery-engine/verdict.json",
-        "20261222-host-discovery-engine-fix/verdict.json"
+        "20261222-host-discovery-engine-fix/verdict.json",
+        "20261222-trainer-ai-discovery-machine/verdict.json"
       ],
       "promotions_applied": []
     },
@@ -53117,92 +53734,244 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 842,
+    "graded_scout_fact_nodes_added": 870,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 3:30 PM ET",
-    "previous_snapshot_et": "2026-12-22 3:00 PM ET",
-    "next_scheduled_et": "2026-12-22 4:00 PM ET",
+    "last_pulse_et": "2026-12-22 4:00 PM ET",
+    "previous_snapshot_et": "2026-12-22 3:30 PM ET",
+    "next_scheduled_et": "2026-12-22 4:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 9,
+      "new_sub_nodes": 28,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 10
+      "total_changes": 29
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d42ad95b67b66ddb",
-        "label": "Michael Gazzaniga's split-brain research with Roger Sperry at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "id": "node:scout:orfree-1c11715722106c2c",
+        "label": "Corpus callosotomy, a surgical procedure first performed by Walter Dandy in the 1930s, produces split-brain phenomena studied by Roger Sperry and Michael Gazzaniga in the 1960s, li",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3b0e35b65011260c",
-        "label": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s demonstrated lateralized consciousness, linking neuroscience to the study of consciousness.",
+        "id": "node:scout:orfree-a67cda6fbbaef3ad",
+        "label": "The 13th-century Prose Edda by Snorri Sturluson records Norse cosmology including Yggdrasil, linking apocrypha-myth to sacred-geometry through the world-tree axis mundi concept.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-bfa9b893cf094c67",
-        "label": "The Aztec 'Five Suns' creation myth describes successive world ages ending in catastrophe, a cyclical cosmology echoed in deep-history theories of cyclical civilizational collapse.",
+        "id": "node:scout:orfree-d62e67f726a17ddf",
+        "label": "The Apocrypha includes the Book of Enoch, which describes astronomical observations and the movements of celestial bodies, linking ancient religious texts to early astronomy.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a1b3698d910c17d2",
-        "label": "COINTELPRO, the FBI counterintelligence program active from 1956 to 1971, targeted domestic political groups including the Communist Party USA, the Socialist Workers Party, and the",
+        "id": "node:scout:orfree-8d038e1aa6d29a5c",
+        "label": "Greek mythology's story of Prometheus, who stole fire from the gods and was punished by eternal torment, appears in Hesiod's Theogony (c. 700 BCE) and shares structural parallels w",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ef66f94b224daa1f",
-        "label": "Gnosticism, a 2nd-century CE religious movement, shares cosmological dualism and salvific knowledge themes with Manichaeism, a distinct religion founded by Mani in the 3rd century ",
+        "id": "node:scout:orfree-9b0f4f8bbd683061",
+        "label": "The oldest text certainly known to be Gnostic is the Apocryphon of John, an apocryphal text dated to the late first or early second century CE.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a74520c7915a7fe1",
-        "label": "The Catholic Church's 1917 Code of Canon Law (canon 2335) explicitly prohibited Catholics from joining Masonic associations under pain of excommunication, linking institutional Cat",
+        "id": "node:scout:orfree-91f2977e8925b9cc",
+        "label": "The Diné Bahaneʼ creation narrative describes the emergence of the Navajo people through successive worlds, linking apocrypha-myth to consciousness through its cosmological model o",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9cfd87f9e6500ac0",
-        "label": "Sirius A, the brightest star in the night sky with an apparent magnitude of -1.46, was used by ancient Egyptians to predict the annual flooding of the Nile, as recorded in the Cair",
+        "id": "node:scout:orfree-7175e9f00170f9ab",
+        "label": "The Freedom of Information Act (United States), enacted in 1966, enabled the release of CIA documents on the Stargate Project (1978–1995), a U.S. Army unit that investigated remote",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3ffea0e650da2a0a",
-        "label": "Seiðr is a Norse magical practice described in the 13th-century sagas such as Ynglinga saga, where practitioners used cords and trance states, linking the occult corpus to ancient-",
+        "id": "node:scout:orfree-f6c3ac25374ec21d",
+        "label": "Wernher von Braun was secretly moved to the United States in 1945 as part of Operation Paperclip, a U.S. intelligence program that recruited German scientists, linking deep-history",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-65529829021c27ac",
-        "label": "The Inca Empire used quipus, knotted-string recording devices, for numerical accounting and census data, representing a non-written mathematical information system.",
+        "id": "node:scout:orfree-c79e9422ed76b394",
+        "label": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-71e5fbd02e2a7257",
+        "label": "MKUltra (1953–1973) was a CIA mind-control program that funded consciousness studies, including LSD experiments at Stanford Research Institute and other institutions.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8609155cc586bcbd",
+        "label": "Operation Paperclip (1945–1959) recruited German scientists such as Wernher von Braun into U.S. rocketry and aerospace programs after World War II.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d300152c1ddbf174",
+        "label": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later featured in UFO conspiracy theories as evidence of extraterrestrial vis",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-0a0c5dd4392fe8ff",
+        "label": "Hop-2 bridge 'UFO conspiracy theories' links to 'disappearance' on Wikipedia: The film opens with a United Nations recovery of Flight 19, lost in the Bermuda Triangle some 32 years",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-cc41ef0b1df32586",
+        "label": "The Battle of Los Angeles (February 24-25, 1942) involved anti-aircraft fire at an unidentified object later cited in UFO conspiracy theories as evidence of extraterrestrial visita",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ed12ef647d29e1aa",
+        "label": "Palo (religion) developed among Kongo peoples enslaved in Cuba during the colonial era, sharing the Nkisi spirit-object tradition with the Kongo Kingdom's pre-colonial religious pr",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a65e46e34b579967",
+        "label": "The Corpus Hermeticum, a collection of Greek-Egyptian theological texts compiled in the 2nd-3rd centuries CE, underlies Hermeticism and influenced Renaissance Marsilio Ficino's 147",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-63d5c3453fdf0c5c",
+        "label": "Q3238302 (Religion in the Inca Empire) is part of Inca culture, linking apocrypha-myth to ancient-history through the Inca state religion centered on the worship of Inti and Viraco",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fcd7c3a9e00643d8",
+        "label": "Gustav Holst's orchestral suite 'The Planets' (1914–1916) was composed under the influence of astrology and theosophy, key strands of Western esotericism, with movements named for ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ee32e68fe2bf390b",
+        "label": "Aleister Crowley's Thelema, popularized in the early 20th century, influenced Led Zeppelin guitarist Jimmy Page, who owned Crowley's Boleskine House and incorporated occult symboli",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-4382a8ffc9d6d79f",
+        "label": "Shawn Carter (Jay-Z) co-founded Roc-A-Fella Records in 1995 with Damon Dash and Kareem Burke, an independent label that later became a subsidiary of Def Jam Recordings.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-91dc8494800380a2",
+        "label": "Sirius B, a white dwarf star, was first observed by Alvan Clark in 1862, linking science to occult through its later central role in Dogon tribal mythology and Robert Temple's 1976",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d483e3c7c720edf4",
+        "label": "Infrasound at approximately 19 Hz has been measured in the Chamber of the Great Pyramid of Giza, linking science to ancient-history through acoustic resonance studies of ancient Eg",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e7ab3a0bb109ca48",
+        "label": "Cunning folk in Britain used charms and written sigils such as the 'Sator Square' for protection and healing from the medieval period through the 17th century, linking the sigil co",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-90518e6db2978b3a",
+        "label": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ab9e8b5cd3935dd5",
+        "label": "Thelema incorporates elements of ceremonial magic and occult symbolism, including the use of the hexagram and the invocation of spiritual entities, linking it directly to the occul",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0796b23851159f79",
+        "label": "Mohenjo-daro, built around 2500 BCE in the Indus Valley Civilization, contains the Great Bath, a watertight pool measuring approximately 12 by 7 meters that may have served ritual ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-410db044d100d92f",
+        "label": "The Archaeological Survey of India was founded in the British Raj in 1861, leading to the discovery of Harappa and Mohenjo-daro.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-f0b357d57ed4a423",
+        "label": "Alexander Thom's 1967 book Megalithic Sites in Britain argued that Neolithic stone circles were built using a standardized unit he called the megalithic yard (approximately 0.829 m",
         "tier": null,
         "value": null
       },
@@ -53211,28 +53980,48 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 9231,
-        "to": 9237
+        "from": 9237,
+        "to": 9250
       }
     ],
     "changed_ids": [
-      "node:scout:orfree-d42ad95b67b66ddb",
-      "node:scout:orfree-3b0e35b65011260c",
-      "node:scout:orfree-bfa9b893cf094c67",
-      "node:scout:orfree-a1b3698d910c17d2",
-      "node:scout:orfree-ef66f94b224daa1f",
-      "node:scout:orfree-a74520c7915a7fe1",
-      "node:scout:orfree-9cfd87f9e6500ac0",
-      "node:scout:orfree-3ffea0e650da2a0a",
-      "node:scout:orfree-65529829021c27ac"
+      "node:scout:orfree-1c11715722106c2c",
+      "node:scout:orfree-a67cda6fbbaef3ad",
+      "node:scout:orfree-d62e67f726a17ddf",
+      "node:scout:orfree-8d038e1aa6d29a5c",
+      "node:scout:orfree-9b0f4f8bbd683061",
+      "node:scout:orfree-91f2977e8925b9cc",
+      "node:scout:orfree-7175e9f00170f9ab",
+      "node:scout:orfree-f6c3ac25374ec21d",
+      "node:scout:orfree-c79e9422ed76b394",
+      "node:scout:orfree-71e5fbd02e2a7257",
+      "node:scout:orfree-8609155cc586bcbd",
+      "node:scout:orfree-d300152c1ddbf174",
+      "node:scout:bcnd-0a0c5dd4392fe8ff",
+      "node:scout:orfree-cc41ef0b1df32586",
+      "node:scout:orfree-ed12ef647d29e1aa",
+      "node:scout:orfree-a65e46e34b579967",
+      "node:scout:orfree-63d5c3453fdf0c5c",
+      "node:scout:orfree-fcd7c3a9e00643d8",
+      "node:scout:orfree-ee32e68fe2bf390b",
+      "node:scout:orfree-4382a8ffc9d6d79f",
+      "node:scout:orfree-91dc8494800380a2",
+      "node:scout:orfree-d483e3c7c720edf4",
+      "node:scout:orfree-e7ab3a0bb109ca48",
+      "node:scout:orfree-90518e6db2978b3a",
+      "node:scout:orfree-ab9e8b5cd3935dd5",
+      "node:scout:orfree-0796b23851159f79",
+      "node:scout:orfree-410db044d100d92f",
+      "node:scout:orfree-f0b357d57ed4a423"
     ],
-    "note": "10 real change(s) since the previous snapshot.",
+    "note": "29 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
       "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
       "20261222-adversarial-discovery-engine/verdict.json",
-      "20261222-host-discovery-engine-fix/verdict.json"
+      "20261222-host-discovery-engine-fix/verdict.json",
+      "20261222-trainer-ai-discovery-machine/verdict.json"
     ]
   },
   "dna": {
@@ -54339,16 +55128,6 @@
         "created_at": "2026-12-21T09:18:29Z"
       },
       {
-        "id": "cell-echo-bcnd-3adbda1eed00afd8",
-        "corpus": "consciousness",
-        "title": "'Placebo' is linked in the Wikipedia article 'Nine Inch Nails'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=consciousness | hop=1",
-        "created_at": "2026-12-22T09:17:20Z"
-      },
-      {
         "id": "cell-echo-bcnd-3f27d641b16b7b86",
         "corpus": "sigil",
         "title": "Hop-2 (via existing node 'Spiritualism'): Wikipedia 'Spiritualism (movement)' links/names 'Theosophy': Theosophy is in opposition to the spiritualist interpretation of evolution.",
@@ -54467,6 +55246,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Roger_Penrose",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=science | hop=1",
         "created_at": "2026-12-20T13:08:58Z"
+      },
+      {
+        "id": "cell-echo-bcnd-4734868b462c4d1b",
+        "corpus": "apocrypha-myth",
+        "title": "Wikipedia article 'Yggdrasil' links to 'Prose Edda'; context: Yggdrasil is attested in the Poetic Edda compiled in the 13th century from earlier traditional sources, and in the Prose Edda compiled in the 13th century by Snorri Sturluson.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Yggdrasil",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=apocrypha-myth | hop=1",
+        "created_at": "2026-12-22T03:18:10Z"
       },
       {
         "id": "cell-echo-bcnd-47a00a49bbcdfde8",
@@ -54907,6 +55696,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Gidget_Gein",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-22T15:18:04Z"
+      },
+      {
+        "id": "cell-echo-bcnd-7146941b0670ae26",
+        "corpus": "apocrypha-myth",
+        "title": "'Aztec mythology' is linked in the Wikipedia article 'Norse mythology'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=apocrypha-myth | hop=1",
+        "created_at": "2026-12-22T09:17:20Z"
       },
       {
         "id": "cell-echo-bcnd-7192e7483e334f20",
@@ -57903,7 +58702,7 @@
         "corpus": "ancient-history",
         "title": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=occult | lead=bcnd-41dd59b4d387a766 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy developed by Aleister Crowley in the early 1900s.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -58049,6 +58848,16 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
+        "id": "cell-echo-orfree-a67cda6fbbaef3ad",
+        "corpus": "apocrypha-myth",
+        "title": "The 13th-century Prose Edda by Snorri Sturluson records Norse cosmology including Yggdrasil, linking apocrypha-myth to sacred-geometry through the world-tree axis mundi concept.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=sacred-geometry | lead=bcnd-7146941b0670ae26 | snippet=Snorri Sturluson, Prose Edda",
+        "created_at": "2026-12-22T18:01:06Z"
+      },
+      {
         "id": "cell-echo-orfree-a809ecfcf316a330",
         "corpus": "sigil",
         "title": "Thelema, founded by Aleister Crowley in 1904 with The Book of the Law, incorporates sigil and ceremonial magic practices, linking occult religion to sigil corpus.",
@@ -58133,7 +58942,7 @@
         "corpus": "occult",
         "title": "Thelema incorporates elements of ceremonial magic and occult symbolism, including the use of the hexagram and the invocation of spiritual entities, linking it directly to the occult corpus.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-2cd7472c7b2bbe3e | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -58787,16 +59596,6 @@
         "source_url": "https://en.wikipedia.org/wiki/A%E2%88%B4A%E2%88%B4",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-7bf9cf7e20df7bd6 | snippet=A∴A∴ is a magical order founded by Aleister Crowley and George Cecil Jones in 1907.",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-f445bacb1e9ca415",
-        "corpus": "consciousness",
-        "title": "Nine Inch Nails' 1994 album 'The Downward Spiral' explores ego dissolution and altered states through industrial sound design, linking the music corpus to consciousness through artistic representations of psychedelic experience.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=consciousness | lead=bcnd-3adbda1eed00afd8 | snippet=Nine Inch Nails is an American industrial rock band formed in 1988 by Trent Reznor.",
-        "created_at": "2026-12-22T18:01:06Z"
       },
       {
         "id": "cell-echo-orfree-f57498b1bbd986d9",
@@ -59649,6 +60448,16 @@
         "score": 0.7222,
         "evidence_quote": "The Grand Grimoire, a 16th-century grimoire associated with summoning Lucifuge Rofocale, influenced the crossroads blues myth referenced in Robert Johnson's 1936 recording 'Cross Road Blues'.",
         "matched_term": "lucifuge rofocale"
+      },
+      {
+        "id": "bond-2502f18c834c",
+        "from_cell": "cell-echo-bcnd-4734868b462c4d1b",
+        "to_cell": "cell-anchor-sigil-claim-33",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.625,
+        "evidence_quote": "Wikipedia article 'Yggdrasil' links to 'Prose Edda'; context: Yggdrasil is attested in the Poetic Edda compiled in the 13th century from earlier",
+        "matched_term": "prose edda"
       },
       {
         "id": "bond-255bb900841b",
@@ -60511,16 +61320,6 @@
         "matched_term": "prose edda"
       },
       {
-        "id": "bond-58a0470e38f3",
-        "from_cell": "cell-echo-bcnd-0de2344b7e002db2",
-        "to_cell": "cell-echo-orfree-b2d3eaf4bf4cd923",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6111,
-        "evidence_quote": "'Poetic Edda' is named in the Wikipedia article 'Norse mythology': These texts include the Prose Edda, composed in the 13th century by the Icelandic scholar, lawspeaker, and historian Snorri Sturluson, and",
-        "matched_term": "prose edda"
-      },
-      {
         "id": "bond-58c26fd89bcb",
         "from_cell": "cell-echo-orfree-660778c74961df07",
         "to_cell": "cell-echo-bcnd-d75e9a157643c034",
@@ -60619,16 +61418,6 @@
         "score": 0.5667,
         "evidence_quote": "Ronnie James Dio (1942–2010), vocalist of the band Elf and later Black Sabbath, popularized the 'horns' hand gesture in rock and pop culture, a sign with contested roots in occult and apotropaic symbolism.",
         "matched_term": "ronnie james"
-      },
-      {
-        "id": "bond-5cdf20a86a75",
-        "from_cell": "cell-echo-orfree-f445bacb1e9ca415",
-        "to_cell": "cell-echo-bcnd-3adbda1eed00afd8",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5577,
-        "evidence_quote": "Nine Inch Nails' 1994 album 'The Downward Spiral' explores ego dissolution and altered states through industrial sound",
-        "matched_term": "inch nails"
       },
       {
         "id": "bond-5e073780b55b",
@@ -61271,16 +62060,6 @@
         "matched_term": "james dio"
       },
       {
-        "id": "bond-7fcf41bc9549",
-        "from_cell": "cell-echo-bcnd-3adbda1eed00afd8",
-        "to_cell": "cell-anchor-music-person-nin",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.6875,
-        "evidence_quote": "'Placebo' is linked in the Wikipedia article 'Nine Inch Nails'",
-        "matched_term": "nine inch"
-      },
-      {
         "id": "bond-81d78901c37b",
         "from_cell": "cell-echo-orfree-b63d75545ccf9497",
         "to_cell": "cell-echo-bcnd-a84602eb24d49554",
@@ -61591,16 +62370,6 @@
         "matched_term": "inch nails"
       },
       {
-        "id": "bond-95c5a33ca7b3",
-        "from_cell": "cell-echo-orfree-b2d3eaf4bf4cd923",
-        "to_cell": "cell-anchor-sigil-claim-33",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5333,
-        "evidence_quote": "Snorri Sturluson's Prose Edda (c. 1220) preserves the Norse myth of Odin sacrificing his eye at Mímir's well to gain wisdom, a one-eyed sky-father sigil echoed in later occult iconography.",
-        "matched_term": "prose edda"
-      },
-      {
         "id": "bond-97667588c321",
         "from_cell": "cell-echo-bcnd-856a439c10c20b59",
         "to_cell": "cell-anchor-halflife-measurement-1",
@@ -61729,6 +62498,16 @@
         "score": 0.56,
         "evidence_quote": "'Poetic Edda' is named in the Wikipedia article 'Norse mythology': These texts include the Prose Edda, composed in the 13th century by the Icelandic scholar, lawspeaker, and historian Snorri Sturluson, and",
         "matched_term": "prose edda"
+      },
+      {
+        "id": "bond-9d8f3f49cb94",
+        "from_cell": "cell-echo-bcnd-128245aeb7cd377f",
+        "to_cell": "cell-echo-bcnd-49568f1e9e1e46f7",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6154,
+        "evidence_quote": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
+        "matched_term": "nine inch"
       },
       {
         "id": "bond-9fc13795960b",
@@ -61939,6 +62718,16 @@
         "score": 0.5577,
         "evidence_quote": "Trent Reznor's Nine Inch Nails used the downward-pointing inverted triangle sigil on the 1994 album The Downward Spiral, connecting pop music to the sigil corpus.",
         "matched_term": "trent reznor"
+      },
+      {
+        "id": "bond-a6cc391338fa",
+        "from_cell": "cell-echo-orfree-a67cda6fbbaef3ad",
+        "to_cell": "cell-echo-bcnd-7146941b0670ae26",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5238,
+        "evidence_quote": "The 13th-century Prose Edda by Snorri Sturluson records Norse cosmology including Yggdrasil, linking apocrypha-myth to sacred-geometry through the world-tree axis mundi concept.",
+        "matched_term": "norse"
       },
       {
         "id": "bond-a7173d4f26e6",
@@ -62246,7 +63035,7 @@
         "to_cell": "cell-echo-bcnd-2cd7472c7b2bbe3e",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5208,
+        "score": 0.5192,
         "evidence_quote": "Thelema incorporates elements of ceremonial magic and occult symbolism, including the use of the hexagram and the invocation of spiritual entities, linking it directly to the occult corpus.",
         "matched_term": "thelema"
       },
@@ -62551,16 +63340,6 @@
         "matched_term": "katy perry"
       },
       {
-        "id": "bond-ce9e28b420a4",
-        "from_cell": "cell-echo-bcnd-128245aeb7cd377f",
-        "to_cell": "cell-echo-bcnd-3adbda1eed00afd8",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6667,
-        "evidence_quote": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
-        "matched_term": "nine inch"
-      },
-      {
         "id": "bond-cedc9ba3ae35",
         "from_cell": "cell-echo-orfree-72c2ed3806038c78",
         "to_cell": "cell-anchor-halflife-measurement-1",
@@ -62629,6 +63408,16 @@
         "score": 0.5349,
         "evidence_quote": "Austin Osman Spare developed sigilization as a technique for charging symbolic glyphs with desire, documented in his 1913 grimoire 'The Book of Pleasure', linking sigil practice to occultism.",
         "matched_term": "austin osman"
+      },
+      {
+        "id": "bond-d3659f7a8fd3",
+        "from_cell": "cell-echo-bcnd-5964e1decba1dbfc",
+        "to_cell": "cell-anchor-music-person-nin",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.65,
+        "evidence_quote": "Hop-2 bridge 'Ginger Fish' links to 'Nine Inch Nails' on Wikipedia",
+        "matched_term": "nine inch"
       },
       {
         "id": "bond-d3692668cc46",
@@ -63136,7 +63925,7 @@
         "to_cell": "cell-echo-bcnd-41dd59b4d387a766",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5217,
+        "score": 0.5208,
         "evidence_quote": "Aleister Crowley's Thelema draws on the ancient Egyptian Book of the Dead, specifically the Papyrus of Ani (c. 1250 BCE), for its cosmology and rituals.",
         "matched_term": "thelema"
       },
@@ -63199,6 +63988,16 @@
         "score": 0.525,
         "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel dimensions and psychic entities that parallel UAP-strangeness and",
         "matched_term": "mind flayer"
+      },
+      {
+        "id": "bond-edb141c43c2b",
+        "from_cell": "cell-echo-bcnd-0de2344b7e002db2",
+        "to_cell": "cell-echo-bcnd-4734868b462c4d1b",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6667,
+        "evidence_quote": "'Poetic Edda' is named in the Wikipedia article 'Norse mythology': These texts include the Prose Edda, composed in the 13th century by the Icelandic scholar, lawspeaker, and historian Snorri Sturluson, and",
+        "matched_term": "prose edda"
       },
       {
         "id": "bond-edc85b9cf9d1",
@@ -63389,6 +64188,16 @@
         "score": 0.5714,
         "evidence_quote": "Wikidata Q192133 states 'Robert Johnson' part of '27 Club' (P361)",
         "matched_term": "robert johnson"
+      },
+      {
+        "id": "bond-fb4c1cdedef0",
+        "from_cell": "cell-echo-bcnd-4734868b462c4d1b",
+        "to_cell": "cell-echo-orfree-c0f9ee08499e7e91",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6,
+        "evidence_quote": "Wikipedia article 'Yggdrasil' links to 'Prose Edda'; context: Yggdrasil is attested in the Poetic Edda compiled in the 13th century from earlier",
+        "matched_term": "prose edda"
       },
       {
         "id": "bond-fd52e1917238",
@@ -64280,21 +65089,21 @@
           "cell-echo-bcnd-128245aeb7cd377f",
           "cell-echo-bcnd-28d390931f76c833",
           "cell-echo-bcnd-3623bdeb56c644dd",
-          "cell-echo-bcnd-3adbda1eed00afd8",
           "cell-echo-bcnd-48f9ca339cdd75a5",
           "cell-echo-bcnd-49568f1e9e1e46f7",
           "cell-echo-bcnd-595f4bc1385aefac",
+          "cell-echo-bcnd-5964e1decba1dbfc",
           "cell-echo-bcnd-e83ee382a2fd2161"
         ],
         "rung_bond_ids": [
           "bond-35624cf54f76",
           "bond-3f0e4b8f613b",
-          "bond-7fcf41bc9549",
           "bond-5b9873ad6964",
           "bond-723352caf89b",
           "bond-01e154b6ca8c",
+          "bond-d3659f7a8fd3",
           "bond-d24ca5095911",
-          "bond-ce9e28b420a4"
+          "bond-9d8f3f49cb94"
         ]
       },
       {
@@ -64333,21 +65142,22 @@
         ],
         "echo_cells": [
           "cell-echo-bcnd-0de2344b7e002db2",
+          "cell-echo-bcnd-4734868b462c4d1b",
           "cell-echo-bcnd-59a008ee223e3dfd",
           "cell-echo-orfree-143ede3723c064a1",
           "cell-echo-orfree-2f32c1464009ecc1",
           "cell-echo-orfree-a119172f2d0f0e33",
-          "cell-echo-orfree-b2d3eaf4bf4cd923"
+          "cell-echo-orfree-c0f9ee08499e7e91"
         ],
         "rung_bond_ids": [
           "bond-9d6053bb7c0c",
+          "bond-2502f18c834c",
           "bond-589226349e13",
           "bond-ecb8e4545f24",
           "bond-1d27ed498045",
           "bond-0a9384e82915",
-          "bond-95c5a33ca7b3",
-          "bond-58a0470e38f3",
-          "bond-56e26e19545c"
+          "bond-edb141c43c2b",
+          "bond-fb4c1cdedef0"
         ]
       },
       {
