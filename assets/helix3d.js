@@ -165,7 +165,7 @@
       flying: false,
       velYaw: 0,
       velPitch: 0,
-      autoSpin: cfg.autoSpin !== false
+      autoSpin: cfg.autoSpin === true
     };
 
     var axisHtml = cfg.axisScrubber ? (
@@ -2326,7 +2326,13 @@
     topHint.textContent = "Drag to orbit · Shift+drag to pan · Scroll to zoom · Click cluster or particle";
     container.appendChild(topHint);
 
-    // Bottom-left frosted camera pill (Overview | Orbit | Pan | − +)
+    // Collision Spotlight banner (shown when jumping from Collisions lens)
+    var spotlightBar = document.createElement("div");
+    spotlightBar.className = "orb3d-spotlight-bar";
+    spotlightBar.hidden = true;
+    container.appendChild(spotlightBar);
+
+    // Bottom-left frosted camera pill (Overview | Orbit | Pan | Arcs | Spin | − +)
     var hud = document.createElement("div");
     hud.className = "orb3d-hud";
     hud.setAttribute("role", "toolbar");
@@ -2335,6 +2341,9 @@
       '<button type="button" class="h3d-btn active" data-orb-nav="overview" title="Reset to angled orbital overview">Overview</button>' +
       '<button type="button" class="h3d-btn" data-orb-nav="orbit" title="Drag to orbit in 3D">Orbit</button>' +
       '<button type="button" class="h3d-btn" data-orb-nav="pan" title="Drag to pan across the orbital disc">Pan</button>' +
+      '<span class="h3d-sep" aria-hidden="true"></span>' +
+      '<button type="button" class="h3d-btn active" data-orb-arcs="1" aria-pressed="true" title="Toggle cross-corpus collision arcs">⚡ Arcs</button>' +
+      '<button type="button" class="h3d-btn" data-orb-spin="1" aria-pressed="false" title="Toggle optional gentle rotation">▶ Spin</button>' +
       '<span class="h3d-sep" aria-hidden="true"></span>' +
       '<button type="button" class="h3d-btn orb3d-zoom-btn" data-orb-zoom="out" title="Zoom out" aria-label="Zoom out">&minus;</button>' +
       '<button type="button" class="h3d-btn orb3d-zoom-btn" data-orb-zoom="in" title="Zoom in" aria-label="Zoom in">+</button>';
@@ -2364,10 +2373,12 @@
       tZoom: 1.0,
       tPanX: 0,
       tPanY: 0,
-      autoSpin: true,
+      autoSpin: false,
       navMode: "overview"
     };
 
+    var showCollisionArcs = true;
+    var spotlight = null; // { id, fromCorpus, toCorpus, fromLabel, toLabel, tier, color }
     var hoveredClusterId = null;
     var selectedClusterId = opts.selectedClusterId || null;
     var hoveredParticle = null;
@@ -2385,7 +2396,56 @@
       });
     }
 
+    function syncOrbToggles() {
+      var aBtn = hud.querySelector("[data-orb-arcs]");
+      if (aBtn) {
+        aBtn.classList.toggle("active", showCollisionArcs);
+        aBtn.setAttribute("aria-pressed", showCollisionArcs ? "true" : "false");
+      }
+      var sBtn = hud.querySelector("[data-orb-spin]");
+      if (sBtn) {
+        sBtn.classList.toggle("active", cam.autoSpin);
+        sBtn.setAttribute("aria-pressed", cam.autoSpin ? "true" : "false");
+        sBtn.textContent = cam.autoSpin ? "⏸ Spin" : "▶ Spin";
+      }
+    }
+
+    function renderSpotlightBanner() {
+      if (!spotlight) {
+        spotlightBar.hidden = true;
+        spotlightBar.innerHTML = "";
+        return;
+      }
+      var cA = clusterMap[spotlight.fromCorpus];
+      var cB = clusterMap[spotlight.toCorpus];
+      var nA = cA ? cA.name : spotlight.fromCorpus;
+      var nB = cB ? cB.name : spotlight.toCorpus;
+      spotlightBar.hidden = false;
+      spotlightBar.innerHTML =
+        '<span>⚡ Spotlighting Collision: <strong>' + nA + '</strong> ↔ <strong>' + nB + '</strong></span>' +
+        '<button type="button" class="orb3d-spot-clear" data-spot-clear="1">Clear</button>';
+    }
+
+    spotlightBar.addEventListener("click", function (ev) {
+      if (ev.target.closest("[data-spot-clear]")) {
+        spotlight = null;
+        renderSpotlightBanner();
+      }
+    });
+
     hud.addEventListener("click", function (ev) {
+      var arcsBtn = ev.target.closest("[data-orb-arcs]");
+      if (arcsBtn) {
+        showCollisionArcs = !showCollisionArcs;
+        syncOrbToggles();
+        return;
+      }
+      var spinBtnOrb = ev.target.closest("[data-orb-spin]");
+      if (spinBtnOrb) {
+        cam.autoSpin = !cam.autoSpin;
+        syncOrbToggles();
+        return;
+      }
       var navBtn = ev.target.closest("[data-orb-nav]");
       if (navBtn) {
         var mode = navBtn.getAttribute("data-orb-nav");
@@ -2395,11 +2455,9 @@
           cam.tZoom = 1.0;
           cam.tPanX = 0;
           cam.tPanY = 0;
-          cam.autoSpin = true;
-        } else if (mode === "orbit") {
-          cam.autoSpin = true;
         } else if (mode === "pan") {
           cam.autoSpin = false;
+          syncOrbToggles();
         }
         updateNavButtons();
         return;
@@ -2593,33 +2651,60 @@
         pt.scale = pr.scale;
       }
 
-      // 4. Draw live cross-corpus arcs
+      // 4. Draw live cross-corpus arcs (respecting Collision Arcs toggle & Spotlight)
       var focusNode = hoveredParticle || selectedParticle;
-      if (focusNode) {
-        // Dim ambient bridges slightly, illuminate all arcs connected to focusNode
-        for (var ai0 = 0; ai0 < ambientArcs.length; ai0++) {
-          if (ambientArcs[ai0].kind === "bridge") {
-            drawArc3D(ambientArcs[ai0], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.45);
+      if (spotlight && clusterMap[spotlight.fromCorpus] && clusterMap[spotlight.toCorpus]) {
+        var cA = clusterMap[spotlight.fromCorpus];
+        var cB = clusterMap[spotlight.toCorpus];
+        var pSA = project(cA.cx, 12, cA.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        var pSB = project(cB.cx, 12, cB.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        var mxS = (cA.cx + cB.cx) * 0.5, mzS = (cA.cz + cB.cz) * 0.5;
+        var distS = Math.hypot(cA.cx - cB.cx, cA.cz - cB.cz);
+        var pMid = project(mxS, clamp(distS * 0.34, 48, 150), mzS, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        var sCol = spotlight.color || TIER_COLORS[spotlight.tier] || "#f2c14e";
+        ctx.save();
+        ctx.strokeStyle = rgba(sCol, 0.28);
+        ctx.lineWidth = 8.5;
+        ctx.beginPath();
+        ctx.moveTo(pSA.sx, pSA.sy);
+        ctx.quadraticCurveTo(pMid.sx, pMid.sy, pSB.sx, pSB.sy);
+        ctx.stroke();
+        ctx.strokeStyle = rgba(sCol, 0.96);
+        ctx.lineWidth = 2.6;
+        ctx.beginPath();
+        ctx.moveTo(pSA.sx, pSA.sy);
+        ctx.quadraticCurveTo(pMid.sx, pMid.sy, pSB.sx, pSB.sy);
+        ctx.stroke();
+        ctx.fillStyle = "#fff6df";
+        ctx.beginPath(); ctx.arc(pSA.sx, pSA.sy, 4.5, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(pSB.sx, pSB.sy, 4.5, 0, Math.PI * 2); ctx.fill();
+        ctx.restore();
+      } else if (showCollisionArcs) {
+        if (focusNode) {
+          for (var ai0 = 0; ai0 < ambientArcs.length; ai0++) {
+            if (ambientArcs[ai0].kind === "bridge") {
+              drawArc3D(ambientArcs[ai0], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.45);
+            }
           }
-        }
-        var nodeArcs = linksByNode[focusNode.id] || [];
-        for (var na = 0; na < nodeArcs.length; na++) {
-          drawArc3D(nodeArcs[na], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
-        }
-      } else if (activeCluster) {
-        for (var ai1 = 0; ai1 < ambientArcs.length; ai1++) {
-          drawArc3D(ambientArcs[ai1], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.30);
-        }
-        var clArcs = linksByCluster[activeCluster] || [];
-        var maxHot = Math.min(clArcs.length, 95);
-        for (var ca = 0; ca < maxHot; ca++) {
-          if (clArcs[ca].crossCluster || clArcs[ca].kind === "bridge") {
-            drawArc3D(clArcs[ca], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
+          var nodeArcs = linksByNode[focusNode.id] || [];
+          for (var na = 0; na < nodeArcs.length; na++) {
+            drawArc3D(nodeArcs[na], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
           }
-        }
-      } else {
-        for (var ai2 = 0; ai2 < ambientArcs.length; ai2++) {
-          drawArc3D(ambientArcs[ai2], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, filterActive ? 0.42 : 1.0);
+        } else if (activeCluster) {
+          for (var ai1 = 0; ai1 < ambientArcs.length; ai1++) {
+            drawArc3D(ambientArcs[ai1], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, 0.30);
+          }
+          var clArcs = linksByCluster[activeCluster] || [];
+          var maxHot = Math.min(clArcs.length, 95);
+          for (var ca = 0; ca < maxHot; ca++) {
+            if (clArcs[ca].crossCluster || clArcs[ca].kind === "bridge") {
+              drawArc3D(clArcs[ca], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, true, 1.0);
+            }
+          }
+        } else {
+          for (var ai2 = 0; ai2 < ambientArcs.length; ai2++) {
+            drawArc3D(ambientArcs[ai2], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, false, filterActive ? 0.42 : 1.0);
+          }
         }
       }
 
@@ -2636,6 +2721,12 @@
 
         if (isPicked) {
           hotList.push(item);
+        } else if (spotlight) {
+          if (item.clusterId === spotlight.fromCorpus || item.clusterId === spotlight.toCorpus) {
+            if (item.isHub) hotList.push(item); else normList.push(item);
+          } else {
+            dimList.push(item);
+          }
         } else if (filterActive) {
           if (item.matched) hotList.push(item); else dimList.push(item);
         } else if (activeCluster) {
@@ -3010,10 +3101,13 @@
       cam.tZoom = 1.0;
       cam.tPanX = 0;
       cam.tPanY = 0;
-      cam.autoSpin = true;
+      cam.autoSpin = false;
+      spotlight = null;
+      renderSpotlightBanner();
       selectedClusterId = null;
       selectedParticle = null;
       updateNavButtons();
+      syncOrbToggles();
     });
 
     // Two-finger touch pinch zoom
@@ -3068,6 +3162,41 @@
       setSelectedNode: function (nid) {
         selectedParticle = nid ? (particleById[nid] || null) : null;
         if (selectedParticle) selectedClusterId = selectedParticle.clusterId;
+      },
+      setShowCollisionArcs: function (val) {
+        showCollisionArcs = !!val;
+        syncOrbToggles();
+      },
+      spotlightBridge: function (b) {
+        if (!b || !b.fromCorpus || !b.toCorpus) return;
+        spotlight = {
+          id: b.id || "",
+          fromCorpus: b.fromCorpus,
+          toCorpus: b.toCorpus,
+          fromLabel: b.fromLabel || "",
+          toLabel: b.toLabel || "",
+          tier: b.tier || "CANDIDATE",
+          color: b.tierColor || TIER_COLORS[b.tier] || "#f2c14e"
+        };
+        showCollisionArcs = true;
+        selectedClusterId = null;
+        selectedParticle = null;
+        cam.autoSpin = false;
+        var cA = clusterMap[b.fromCorpus], cB = clusterMap[b.toCorpus];
+        if (cA && cB) {
+          var mx = (cA.cx + cB.cx) * 0.5, mz = (cA.cz + cB.cz) * 0.5;
+          cam.tYaw = -Math.atan2(mx, mz) * 0.35 - 0.25;
+          cam.tPitch = 0.68;
+          cam.tZoom = 1.14;
+          cam.tPanX = 0;
+          cam.tPanY = 0;
+        }
+        syncOrbToggles();
+        renderSpotlightBanner();
+      },
+      clearSpotlight: function () {
+        spotlight = null;
+        renderSpotlightBanner();
       },
       setActive: function (isOn) {
         active = !!isOn;

@@ -2,297 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpus Web — Unified Observatory</title>
+<link rel="canonical" href="https://corpusweb.org/map.html">
+<meta http-equiv="refresh" content="0;url=map.html">
+<meta name="description" content="Corpus Web Unified Observatory — explore 18 topical corpora in 3D Universe, nested Micro-Cells, and the live Collisions & Evidence Engine.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script>
-/* Collision Map is the default landing view (owner request Dec 21 2026: make the corpus make sense visually, Silas landmass).
-   The Observatory stays reachable at index.html?view=observatory, and every existing deep link (?subject=, ?corpus=, #subject=, ?api=) still opens it. */
 (function () {
   try {
-    var q = new URLSearchParams(location.search);
-    var h = new URLSearchParams((location.hash || "").replace(/^#/, ""));
-    var wantsObservatory = q.get("view") === "observatory" || q.has("subject") || q.has("corpus") || q.has("api") || h.has("subject") || h.has("corpus");
-    if (!wantsObservatory) location.replace("map.html");
-  } catch (e) {}
+    var q = new URLSearchParams(location.search || "");
+    var h = location.hash || "";
+    var out = new URLSearchParams();
+    if (q.has("lens")) out.set("lens", q.get("lens"));
+    if (q.has("bridge")) out.set("bridge", q.get("bridge"));
+    if (q.has("corpus")) out.set("corpus", q.get("corpus"));
+    if (q.has("subject")) out.set("q", q.get("subject"));
+    if (q.has("q")) out.set("q", q.get("q"));
+    var qs = out.toString();
+    location.replace("map.html" + (qs ? ("?" + qs) : "") + h);
+  } catch (e) {
+    location.replace("map.html");
+  }
 })();
 </script>
-
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="index,follow">
-<meta name="description" content="Corpus Web — The Living Claim-Sky Observatory. Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, graded provenance, and reader-steered local swarm research.">
-<title>Corpus Web — The Claim-Sky Observatory</title>
-<link rel="preload" href="assets/milky-way-sky.jpg" as="image">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="canonical" href="https://corpusweb.org/index.html">
-<meta property="og:site_name" content="Corpus Web">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Corpus Web — The Claim-Sky Observatory">
-<meta property="og:description" content="Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, and transparent graded provenance.">
-<meta property="og:url" content="https://corpusweb.org/index.html">
-<meta property="og:image" content="https://corpusweb.org/assets/og-preview.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Corpus Web — The Claim-Sky Observatory">
-<meta name="twitter:description" content="Eleven topical corpora plus Cross-Corpus Web, continuous zoom into dense collision clusters, and graded provenance.">
-<meta name="twitter:image" content="https://corpusweb.org/assets/og-preview.png">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #070b17; color: #e8ecf5; font-family: system-ui, -apple-system, sans-serif; }
+  a { color: #f2c14e; text-decoration: none; border-bottom: 1px solid rgba(242,193,78,.4); padding-bottom: 2px; }
+</style>
 </head>
 <body>
-<a class="skip-link" href="#observatory">Skip to Observatory</a>
-<div class="sky-backdrop" aria-hidden="true"></div>
-<noscript><p style="padding:10px;text-align:center"><a href="map.html" style="color:#f2c14e">Open the Collision Map (Silas landmass) →</a></p></noscript>
-
-
-<header class="topbar" role="banner">
-  <div class="topbar-left">
-    <a class="brand" href="#observatory" id="brand-home" aria-label="Corpus Web Observatory home">
-      <svg class="brand-emblem" viewBox="0 0 48 48" aria-hidden="true">
-        <circle cx="24" cy="24" r="21" fill="none" stroke="#c9a86a" stroke-opacity=".45" stroke-width=".9"/>
-        <circle cx="24" cy="24" r="17.5" fill="none" stroke="#c9a86a" stroke-opacity=".22" stroke-width=".6" stroke-dasharray="1 3"/>
-        <path d="M24 7 L26.2 21.8 L41 24 L26.2 26.2 L24 41 L21.8 26.2 L7 24 L21.8 21.8 Z" fill="#e8cd92" fill-opacity=".95"/>
-        <path d="M24 14 L25 23 L34 24 L25 25 L24 34 L23 25 L14 24 L23 23 Z" fill="#fff6df"/>
-      </svg>
-      <span class="brand-text">
-        <span class="brand-name">CORPUS WEB</span>
-        <span class="brand-sub">LIVING OBSERVATORY · DOCTRINE V2</span>
-      </span>
-    </a>
-    <button type="button" class="mode-pill" id="mode-pill" title="API connection mode">
-      <span class="mode-dot" id="mode-dot" aria-hidden="true"></span>
-      <span id="mode-label">SNAPSHOT</span>
-    </button>
-  </div>
-
-  <!-- Fix 8: Search at the visual crown of the page -->
-  <div class="search-crown">
-    <div class="search-wrap" role="search">
-      <svg class="search-icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12.6 12.6 L17 17" stroke="currentColor" stroke-width="1.6"/></svg>
-      <input type="search" id="doctrine-search" placeholder="Try: crossroads soul-deal — search subjects, claims &amp; sources…" autocomplete="off" aria-label="Search subjects, claims, and sources" aria-controls="search-results">
-      <kbd class="search-kbd">/</kbd>
-      <div class="search-results" id="search-results" role="listbox" hidden></div>
-    </div>
-    <div class="search-examples" id="search-examples" aria-label="Example searches">
-      <span class="se-label">Try:</span>
-      <button type="button" class="se-pill" data-q="crossroads soul-deal">crossroads soul-deal</button>
-      <button type="button" class="se-pill" data-q="Taylor Swift">Taylor Swift</button>
-      <button type="button" class="se-pill" data-q="abductions">abductions</button>
-    </div>
-  </div>
-
-  <div class="topbar-actions">
-    <a class="top-btn" id="btn-collision-map" href="map.html" title="Collision Map: sovereign corpus landmasses including Silas, filterable by proof tier">Collision Map</a>
-    <button type="button" class="top-btn top-btn-discoveries" id="btn-discoveries-toggle" aria-pressed="false" aria-controls="discoveries-panel" title="Permanent Discoveries rail (graded cross-corpus collisions)">
-      ✦ Discoveries <span class="count-chip" id="discoveries-badge">0</span>
-    </button>
-    <button type="button" class="top-btn active" id="btn-stream-toggle" aria-pressed="true" aria-controls="activity-stream">
-      Stream <span class="count-chip" id="stream-badge">0</span>
-    </button>
-  </div>
-</header>
-
-<!-- Fix 6: Since You Were Last Here strip (client-local memory, zero accounts) -->
-<section class="since-strip" id="since-strip" aria-label="What is new since your last visit" hidden>
-  <div class="since-main">
-    <span class="since-kicker" id="since-kicker">SINCE YOUR LAST VISIT</span>
-    <span class="since-summary" id="since-summary"></span>
-    <div class="since-chips" id="since-chips"></div>
-  </div>
-  <button type="button" class="since-dismiss" id="btn-since-dismiss" aria-label="Hide what is new strip">Hide</button>
-</section>
-
-<div class="banners-strip" id="discovery-banners" aria-live="polite" hidden></div>
-
-<main class="workspace" id="observatory">
-  <section class="stage" aria-label="Corpus Web interactive zoom graph">
-    <canvas id="doctrine-canvas" aria-label="Interactive Corpus Web: zoomed-out Observatory nebula landmasses and zoomed-in dense circular collision clusters"></canvas>
-
-    <!-- Hover Callout Tooltip (Fix 3 & Fix 4) -->
-    <div class="canvas-tooltip" id="canvas-tooltip" role="status" aria-live="polite" hidden></div>
-
-    <!-- Depth & View Controls -->
-    <div class="depth-bar" role="tablist" aria-label="Graph zoom depth">
-      <button type="button" class="depth-tab active" role="tab" id="tab-landmass" data-depth="landmass" aria-selected="true">Observatory (11 Corpora + Web)</button>
-      <button type="button" class="depth-tab" role="tab" id="tab-cluster" data-depth="cluster" aria-selected="false">Collision Cluster</button>
-    </div>
-
-    <!-- HUD top-right -->
-    <div class="sky-hud" id="sky-hud" aria-live="polite">LOADING DOCTRINE…</div>
-
-    <!-- Cluster Toolbar (shown when zoomed into a corpus cluster) -->
-    <div class="cluster-bar" id="cluster-bar" hidden>
-      <button type="button" class="mini-btn" id="btn-back-landmass" title="Zoom back out to the Observatory">← Observatory</button>
-      <button type="button" class="mini-btn" id="btn-back-groups" title="Back to the sub-cell groups" hidden>← All groups</button>
-      <label class="corpus-select-wrap">
-        <span class="sr-only">Active corpus</span>
-        <select id="corpus-select" aria-label="Select corpus cluster"></select>
-      </label>
-      <label class="toggle-chip" title="Ungraded edges stay faint/hidden by default (D7.2)">
-        <input type="checkbox" id="toggle-ungraded-edges">
-        <span>Ungraded leads</span>
-      </label>
-    </div>
-
-    <!-- Focus Mode Banner -->
-    <div class="focus-bar" id="focus-bar" hidden>
-      <span class="focus-dot" aria-hidden="true"></span>
-      <span>Focus mode: <strong id="focus-label"></strong></span>
-      <button type="button" class="mini-btn" id="btn-exit-focus">Exit focus</button>
-    </div>
-
-    <!-- Compact Hero Overlay (Observatory depth, dismissible) -->
-    <div class="hero-card" id="hero-card">
-      <p class="hero-eyebrow">DOCTRINE V2 · ONE GRAPH, CONTINUOUS ZOOM</p>
-      <h1 class="hero-title">Every star is a <em>subject</em> or <em>claim.</em></h1>
-      <p class="hero-sub">Click a corpus nebula or collision arc, or scroll to zoom into its dense circular cluster. Every subject has a shareable address and graded provenance.</p>
-      <div class="hero-grades">
-        <span class="gchip g-documented">Gold · Documented</span>
-        <span class="gchip g-attested">Blue · Attested</span>
-        <span class="gchip g-asserted">Violet · Asserted</span>
-        <span class="gchip g-candidate">Slate · Candidate</span>
-      </div>
-      <div class="hero-actions">
-        <button type="button" class="btn-gold" id="btn-enter-cluster">Zoom into Music Cluster →</button>
-        <button type="button" class="btn-ghost" id="btn-open-discoveries">Browse Discoveries</button>
-        <a class="btn-ghost" href="map.html">Collision Map &amp; Dossiers →</a>
-        <button type="button" class="btn-ghost" id="btn-dismiss-hero">Hide</button>
-      </div>
-    </div>
-
-    <!-- Zoom Controls (bottom-left) -->
-    <div class="zoom-controls" aria-label="Zoom controls">
-      <button type="button" class="zoom-btn" id="btn-zoom-in" title="Zoom in">+</button>
-      <input type="range" id="zoom-slider" min="60" max="260" value="100" aria-label="Continuous zoom level">
-      <button type="button" class="zoom-btn" id="btn-zoom-out" title="Zoom out">−</button>
-      <button type="button" class="zoom-btn zoom-fit" id="btn-zoom-fit" title="Reset view">Reset View</button>
-    </div>
-
-    <!-- Bottom Legend Pill -->
-    <div class="stage-legend" id="stage-legend">
-      <span><i class="lg-dot lg-doc"></i>Documented</span>
-      <span><i class="lg-dot lg-att"></i>Attested</span>
-      <span><i class="lg-dot lg-cand"></i>Candidate</span>
-      <span><i class="lg-dot lg-col"></i>Graded collision</span>
-    </div>
-
-    <!-- Subject Card Pop-Up (Desktop card / Mobile Bottom Sheet) -->
-    <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
-    <aside class="subject-card" id="subject-card" aria-label="Subject Card" hidden>
-      <div class="sheet-handle" id="sheet-handle" aria-hidden="true"><span></span></div>
-      <div class="sc-header">
-        <div class="sc-title-block">
-          <div class="sc-chips" id="sc-chips"></div>
-          <h2 class="sc-name" id="sc-name"></h2>
-          <div class="sc-id" id="sc-id"></div>
-        </div>
-        <button type="button" class="sc-close" id="sc-close" aria-label="Close subject card">✕</button>
-      </div>
-      <div class="sc-actions">
-        <button type="button" class="btn-gold sc-dig-btn" id="sc-dig-btn">Dig further</button>
-        <button type="button" class="btn-ghost sc-focus-btn" id="sc-focus-btn">Focus neighborhood</button>
-        <button type="button" class="btn-ghost sc-copy-btn" id="sc-copy-btn" title="Copy shareable link to this subject">Copy link</button>
-        <a class="btn-ghost sc-map-btn" id="sc-map-btn" href="map.html" title="Inspect corpus dossier on the Collision Map">Map dossier →</a>
-      </div>
-      <div class="sc-dig-status" id="sc-dig-status" hidden></div>
-      <div class="sc-body" id="sc-body"></div>
-    </aside>
-  </section>
-
-  <!-- Fix 7: Permanent Discoveries Rail (all graded cross-corpus collisions, newest first) -->
-  <aside class="stream-panel discoveries-panel" id="discoveries-panel" aria-label="Graded Cross-Corpus Discoveries" hidden>
-    <div class="stream-head">
-      <div>
-        <div class="stream-kicker">PERMANENT RECORD · GRADED COLLISIONS</div>
-        <h2 class="stream-title">Discoveries</h2>
-      </div>
-      <button type="button" class="sc-close stream-close" id="btn-discoveries-close" aria-label="Close discoveries">✕</button>
-    </div>
-    <div class="discoveries-intro">Every graded cross-corpus collision, newest first. Banners announce; this rail remembers.</div>
-    <div class="discoveries-list" id="discoveries-list" role="feed"></div>
-  </aside>
-
-  <!-- Living Activity Stream Rail / Drawer -->
-  <aside class="stream-panel" id="activity-stream" aria-label="Living Activity Stream">
-    <div class="stream-head">
-      <div>
-        <div class="stream-kicker">LIVING SURFACE · SWARM ACTIVITY</div>
-        <h2 class="stream-title">Activity Stream</h2>
-      </div>
-      <button type="button" class="sc-close stream-close" id="btn-stream-close" aria-label="Close stream">✕</button>
-    </div>
-    <div class="stream-filters" role="tablist" aria-label="Filter stream">
-      <button type="button" class="sf-chip active" data-cat="all">All</button>
-      <button type="button" class="sf-chip" data-cat="intake">Intake</button>
-      <button type="button" class="sf-chip" data-cat="enrichment">Enrichment</button>
-      <button type="button" class="sf-chip" data-cat="promotions">Promotions</button>
-      <button type="button" class="sf-chip" data-cat="discoveries">Discoveries</button>
-    </div>
-    <div class="stream-list" id="stream-list" role="feed" aria-busy="false"></div>
-  </aside>
-</main>
-
-<!-- Pass 3: Seamless Deep-Link Atlas into Collision Map Dossiers & Collisions -->
-<section class="atlas-section" id="corpus-atlas" aria-label="Corpus Landmasses and Cross-Corpus Collision Dossiers">
-  <div class="atlas-head">
-    <div>
-      <p class="atlas-kicker">COLLISION MAP · DIRECT DEEP LINKS</p>
-      <h2 class="atlas-title">Explore sovereign landmasses &amp; live cross-corpus collisions</h2>
-      <p class="atlas-sub">Every card below jumps straight into its full interactive dossier, provenance drawer, or cross-corpus route on the Collision Map.</p>
-    </div>
-    <div class="atlas-tools">
-      <a class="atlas-tool-btn" href="map.html#matrix">&#9638; Proof-Tier Matrix →</a>
-      <a class="atlas-tool-btn" href="map.html#path=music__silas">&#8644; Trace Music ↔ Silas →</a>
-      <a class="atlas-tool-btn atlas-tool-gold" href="map.html#landmass=silas&amp;tab=breakdown">Silas Breakdown →</a>
-    </div>
-  </div>
-  <div class="atlas-grid" id="atlas-landmasses" aria-live="polite">
-    <p class="atlas-loading">Loading live corpus landmasses…</p>
-  </div>
-  <div class="atlas-subhead">
-    <h3>Highlighted Cross-Corpus Collisions</h3>
-    <a class="atlas-more-link" href="map.html">View all bridges on Collision Map →</a>
-  </div>
-  <div class="atlas-bridges" id="atlas-bridges" aria-live="polite"></div>
-</section>
-
-<!-- Footer: Doctrine Honesty & Confessionals Retirement Accounting -->
-<footer class="site-footer" id="about-doctrine">
-  <div class="footer-grid">
-    <div class="footer-col">
-      <h3>Standing Data Doctrine (D1–D10)</h3>
-      <p>One fractal shape at every scale: claims, subjects, sub-corpora, and corpora. Evidence lives in separate read-only corpus stores — never moved, never merged. Public input creates <em>research</em>, never instant fact; everything ungraded carries its <code>New Lead</code> badge visibly.</p>
-    </div>
-    <div class="footer-col">
-      <h3>11 Topical Corpora + Cross-Corpus Web</h3>
-      <p id="footer-stats">Loading corpus accounting…</p>
-    </div>
-    <div class="footer-col">
-      <h3>API, Citations &amp; Audit of Record</h3>
-      <p id="footer-api-note">Static snapshot mode with optional live API support at <code>api.corpusweb.org</code>. All ungraded claims remain labeled <code>New Lead</code> until verified.</p>
-    </div>
-  </div>
-</footer>
-
-
-<!-- API Connection Popover -->
-<div class="modal-overlay" id="api-modal" hidden role="dialog" aria-modal="true" aria-labelledby="api-modal-title">
-  <div class="modal-card modal-sm">
-    <div class="modal-head">
-      <div>
-        <div class="stream-kicker">CONNECTION MODE</div>
-        <h2 id="api-modal-title">Live Swarm API vs Snapshot</h2>
-      </div>
-      <button type="button" class="sc-close" id="api-modal-close" aria-label="Close connection settings">✕</button>
-    </div>
-    <div class="modal-body">
-      <p class="muted-text" id="api-modal-status"></p>
-      <label class="field-label" for="api-url-input">API Base URL (optional override)</label>
-      <input type="url" id="api-url-input" class="text-input" placeholder="https://api.corpusweb.org/api/corpus-web">
-      <div class="modal-actions">
-        <button type="button" class="btn-gold" id="api-btn-connect">Connect</button>
-        <button type="button" class="btn-ghost" id="api-btn-snapshot">Use Static Snapshot</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<script src="assets/doctrine-app.js"></script>
+  <p>Opening the <a href="map.html">Corpus Web Unified Observatory →</a></p>
 </body>
 </html>

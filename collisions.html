@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corpus Web — Collisions & Evidence Engine</title>
+<link rel="canonical" href="https://corpusweb.org/map.html?lens=collisions">
+<meta http-equiv="refresh" content="0;url=map.html?lens=collisions">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  try {
+    var q = new URLSearchParams(location.search || "");
+    q.set("lens", "collisions");
+    location.replace("map.html?" + q.toString() + (location.hash || ""));
+  } catch (e) {
+    location.replace("map.html?lens=collisions");
+  }
+})();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #070b17; color: #e8ecf5; font-family: system-ui, -apple-system, sans-serif; }
+  a { color: #f2c14e; text-decoration: none; border-bottom: 1px solid rgba(242,193,78,.4); padding-bottom: 2px; }
+</style>
+</head>
+<body>
+  <p>Opening <a href="map.html?lens=collisions">Corpus Web Observatory · Collisions Lens →</a></p>
+</body>
+</html>

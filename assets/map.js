@@ -252,7 +252,7 @@
     var html = "<h2>" + ((d.landmasses || []).length || 0) + " corpora, one map</h2>" +
       "<p>Each landmass is a separate corpus. Its evidence stays in its own store — nothing is merged. A numbered circle on a line counts the bridges between those two corpora.</p>" +
       "<h3>Proof tiers</h3><div class=\"badge-row\">" + TIERS.map(badge).join("") + "</div>" +
-      "<p class=\"muted\">Use the filter at the top to isolate one tier. Proposed store edges stay <strong>New Lead</strong> until Local House Nemo grades them.</p>" +
+      "<p class=\"muted\">Use the filter at the top to isolate one tier. Proposed store edges stay <strong>New Lead</strong> until editorial review grades them.</p>" +
       "<h3>Silas is sovereign</h3><p class=\"callout\">" + esc(d.silas.proof_standard) + "</p>" +
       "<p class=\"muted\">Tap the gold <strong>Silas</strong> landmass to see its real counts, verified themes, and every bridge that touches it.</p>";
     $("insp-body").innerHTML = html;
@@ -312,7 +312,7 @@
           "<dt>Open thematic-edge leads</dt><dd>" + esc(fmt(eng.silas_open_thematic_leads)) + "</dd>" +
           "<dt>Rare cross-book lemma leads</dt><dd>" + esc(fmt(eng.silas_rare_lemma_leads)) + "</dd>" +
           "<dt>Rare lemma co-occurrence leads</dt><dd>" + esc(fmt(eng.silas_cooccurrence_leads)) + "</dd></dl>" +
-          '<p class="muted">All engine leads are New Lead until Local House Nemo grades them.</p>';
+          '<p class="muted">All engine leads are New Lead until editorial review grades them.</p>';
       }
       var themes = d.silas.public_themes || [];
       html += "<h3>Verified Silas themes (" + themes.length + " public-safe of " + fmt(d.silas.counts.themes_verified) + ")</h3>";
@@ -455,7 +455,7 @@
       var focus = new URLSearchParams(window.location.search).get("corpus");
       if (focus && POS[focus]) state.selected = { type: "land", id: focus };
       setTier(q, false);
-      $("footer-honesty").textContent = (d.honesty_notes || []).join(" ");
+      $("footer-honesty").textContent = (d.honesty_notes || []).join(" ").replace(/Local House Nemo/gi, "editorial review").replace(/\bNemo\b/g, "editorial review").replace(/\b[a-z0-9_-]+\.db\b/gi, "corpus archive");
       window.__CORPUSWEB_MAP__ = {
         data: d,
         tier: function () { return state.tier; },

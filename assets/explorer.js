@@ -136,7 +136,10 @@
         if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
         if (FR() && FR().state().path.length) FR().universe();
         syncAtlasDisplay(true);
-      } else if (main === "view=helix" || main.indexOf("helix=") === 0 || main === "view=cell" || main.indexOf("cell=") === 0) {
+      } else if (main === "collisions" || main === "view=collisions" || main === "view=helix" || main.indexOf("helix=") === 0) {
+        closeModal(true);
+        if (HX()) HX().setMode("collisions", { silent: true, bridgeId: extra.bridge || "", corpusId: extra.corpus || "" });
+      } else if (main === "view=cell" || main.indexOf("cell=") === 0) {
         closeModal(true);
         if (HX()) HX().applyHash(raw);
       } else if (main === "matrix") {
@@ -1682,11 +1685,41 @@
     window.addEventListener("popstate", function () { applyHashRoute(true); });
     window.addEventListener("hashchange", function () { applyHashRoute(true); });
 
+    // Pass 9: Mount Unified Collision & Evidence Engine + update live nav counts
+    if (window.__CORPUSWEB_COLLISIONS__ && typeof window.__CORPUSWEB_COLLISIONS__.mount === "function") {
+      window.__CORPUSWEB_COLLISIONS__.mount(data);
+    }
+    var navMeta = $("nav-live-meta");
+    if (navMeta && data && data.counters) {
+      navMeta.textContent = (data.counters.landmasses || 18) + " Corpora · " + (data.counters.cross_corpus_bridges || 0) + " Bridges";
+    }
+
     // Pass 7/7b: Mount 3D Orbital Brain as the Atlas view
     initAtlasOrbital(data);
 
-    // Apply initial hash route after fractal.js finishes booting
-    setTimeout(function () { applyHashRoute(true); }, 60);
+    // Apply initial query-param or hash route after fractal.js finishes booting
+    setTimeout(function () {
+      var qp = new URLSearchParams(window.location.search || "");
+      var lens = (qp.get("lens") || "").toLowerCase();
+      var bridgeParam = qp.get("bridge") || "";
+      var corpusParam = qp.get("corpus") || "";
+      var qParam = qp.get("q") || qp.get("subject") || "";
+      if (lens === "collisions" || lens === "collision" || lens === "connections") {
+        if (HX()) HX().setMode("collisions", { silent: true, bridgeId: bridgeParam, corpusId: corpusParam });
+      } else if (lens === "cell" || lens === "microcell") {
+        if (HX()) HX().setMode("cell", { silent: true, cellId: corpusParam || undefined, resetTrail: true });
+      } else if (corpusParam && !window.location.hash) {
+        if (M() && M().selectLand) M().selectLand(corpusParam, { silent: true });
+      } else if (qParam && !window.location.hash) {
+        var si = $("cw-search-input");
+        if (si) {
+          si.value = qParam;
+          si.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+      } else {
+        applyHashRoute(true);
+      }
+    }, 65);
   }
 
   /* ========================================================================
@@ -1896,8 +1929,28 @@
     syncAtlasDisplay();
   }
 
+  function jumpToUniverseCollision(item) {
+    if (!item) return;
+    if (FR() && FR().state && FR().state().path && FR().state().path.length) {
+      FR().universe();
+    }
+    if (HX() && HX().setMode) {
+      HX().setMode("atlas", { silent: true });
+    }
+    syncAtlasDisplay(true);
+    if (item.itemType === "bridge" && M() && typeof M().selectBridge === "function") {
+      M().selectBridge(item.id, { silent: true });
+    }
+    setTimeout(function () {
+      if (ORBITAL_HANDLE && typeof ORBITAL_HANDLE.spotlightBridge === "function") {
+        ORBITAL_HANDLE.spotlightBridge(item);
+      }
+    }, 40);
+  }
+
   window.__CORPUSWEB_EXPLORER__ = {
     syncAtlasDisplay: syncAtlasDisplay,
+    jumpToUniverseCollision: jumpToUniverseCollision,
     orbital: function () { return ORBITAL_HANDLE; },
     renderInspector: function (sel) {
       if (!D || !sel) return false;

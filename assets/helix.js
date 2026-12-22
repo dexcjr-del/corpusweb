@@ -1065,7 +1065,8 @@
   function setMode(mode, opts) {
     opts = opts || {};
     if (!MODEL) return;
-    if (mode !== "atlas" && mode !== "helix" && mode !== "cell") mode = "atlas";
+    if (mode === "helix") mode = "collisions";
+    if (mode !== "atlas" && mode !== "collisions" && mode !== "cell") mode = "atlas";
     STATE.mode = mode;
 
     document.body.setAttribute("data-cw-mode", mode);
@@ -1087,6 +1088,8 @@
     var zoomBar = document.querySelector(".zoom-controls");
     var helixStage = $("helix-stage");
     var cellStage = $("cell-stage");
+    var collisionsStage = $("collisions-stage");
+    var inspectorAside = $("inspector");
 
     var isAtlas = mode === "atlas";
     var orbStage = $("atlas-orbital-stage");
@@ -1103,13 +1106,26 @@
     if (drillNav) drillNav.hidden = !isAtlas;
     if (tierBar) tierBar.hidden = !isAtlas;
     if (zoomBar) zoomBar.hidden = !isAtlas;
-    if (helixStage) helixStage.hidden = mode !== "helix";
+    if (helixStage) helixStage.hidden = true;
+    if (collisionsStage) collisionsStage.hidden = mode !== "collisions";
     if (cellStage) cellStage.hidden = mode !== "cell";
+    if (inspectorAside) inspectorAside.hidden = mode === "collisions";
 
-    if (mode !== "helix") { destroyHelix3D(); STATE.genomeBrowserOpen = false; }
+    if (mode !== "collisions") { destroyHelix3D(); STATE.genomeBrowserOpen = false; }
     if (mode !== "cell") destroyCell3D();
 
-    if (mode === "helix") {
+    if (mode === "collisions") {
+      if (window.__CORPUSWEB_COLLISIONS__) {
+        if (opts.bridgeId) window.__CORPUSWEB_COLLISIONS__.selectCollision(opts.bridgeId);
+        else if (opts.corpusId) window.__CORPUSWEB_COLLISIONS__.filterByCorpus(opts.corpusId);
+        else window.__CORPUSWEB_COLLISIONS__.render();
+      }
+      if (!opts.silent) {
+        var ch = opts.bridgeId ? ("collisions&bridge=" + encodeURIComponent(opts.bridgeId)) : "collisions";
+        setHash(ch, !!opts.replace);
+      }
+      announce("Collisions & Evidence Engine");
+    } else if (false) {
       if (opts.strandId && MODEL.strandMap[opts.strandId]) {
         STATE.strandId = opts.strandId;
         STATE.tierFilter = "ALL";
