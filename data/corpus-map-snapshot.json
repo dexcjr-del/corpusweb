@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T06:30:23Z",
-  "generated_at_et": "2026-12-22 1:30 AM ET",
+  "generated_at_utc": "2026-12-22T07:00:32Z",
+  "generated_at_et": "2026-12-22 2:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "59661e17f42478323d9c2b87f8ba14082914456260085ae4eef541d72192867e",
+    "corpus_web.db": "f034ff4296adc8b03bff2dce5ac174db6ab267f8250a2e51d6cfbdb234266fbe",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 6576,
-    "web_candidates_ungraded": 6280,
+    "web_candidates_ungraded": 6225,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T06:13:26Z",
-    "web_scout_facts_total": 182,
-    "web_scout_facts_graded": 181,
+    "web_scout_facts_total": 217,
+    "web_scout_facts_graded": 216,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -3216,6 +3216,356 @@
       "graded_at": "2026-12-22T06:11:41Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q180453"
+    },
+    {
+      "id": "orfree-a970b92a14e86c2a",
+      "title": "Gnosticism is linked to Canaanite religion through the figure of Sophia, whose mythological descent and redemption parallels the Canaanite goddess Asherah's role as consort of El in the Ugaritic texts dated to the 14th-1",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-77989056785c7e34",
+      "title": "The Fama Fraternitatis, published in Kassel in 1614, references the mythical Christian Rosenkreuz and his travels to Damcar (Damascus) and Fez, linking occult to ancient-history through its claimed transmission of esoter",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fama_Faternitatis"
+    },
+    {
+      "id": "orfree-1f059534549a1ab0",
+      "title": "Ernst Chladni's 1787 Entdeckungen über die Theorie des Klangs documented Chladni figures, linking science to music through the acoustic visualization of sound vibration on metal plates.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni"
+    },
+    {
+      "id": "orfree-056d10e385964051",
+      "title": "Occultist Aleister Crowley suggested in his 1913 book Magick (Book 4) that adepts train themselves to think backwards by listening to phonograph records played in reverse, a practice linked to backmasking.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Backmasking"
+    },
+    {
+      "id": "orfree-5e21fd30bae22bee",
+      "title": "The Corpus Hermeticum, a collection of Greek texts attributed to Hermes Trismegistus, was translated into Latin by Marsilio Ficino in 1460 for Cosimo de' Medici, linking Renaissance occultism to classical antiquity.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-a31c3aa8c9635b94",
+      "title": "The Orch-OR theory of consciousness, formulated by Stuart Hameroff and Roger Penrose in the 1990s, proposes quantum computations in brain microtubules, linking the science corpus to the consciousness corpus through a spe",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Consciousness"
+    },
+    {
+      "id": "orfree-cecfc26a561c8393",
+      "title": "The Greek myth of Deucalion's flood, recounted in Ovid's Metamorphoses (completed c. 8 CE), describes a deluge sent by Zeus that parallels the Mesopotamian flood narrative in the Epic of Gilgamesh (Old Babylonian period,",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-3b6d4e38ec9c14de",
+      "title": "The Chymical Wedding of Christian Rosenkreutz, published in 1616 in Strasbourg, is a key Rosicrucian alchemical allegory whose narrative structure and symbolic imagery draw directly on Christian apocryphal themes of spir",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-45a56c156560d113",
+      "title": "Wikidata Q131165 records that Manichaeism (3rd century CE) was influenced by the Elcesaites, a Jewish-Christian sect, connecting an ancient religious movement to apocryphal and early Christian traditions.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q131165"
+    },
+    {
+      "id": "orfree-d2f31b38fcbc26c4",
+      "title": "The Enūma Eliš, the Babylonian creation epic dated to the first millennium BCE, describes Marduk dividing Tiamat's body to create the heavens and earth, connecting apocryphal myth to ancient Near Eastern cosmology and sa",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q206063"
+    },
+    {
+      "id": "orfree-00b983f2b639e3e8",
+      "title": "Doug Bower and Dave Chorley publicly confessed in 1991 to creating crop circles in Wiltshire, England, using planks and rope, a claim documented in their interviews and contemporary news coverage.",
+      "target_corpus": "confessionals",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crop_circle"
+    },
+    {
+      "id": "orfree-7aab35e69757a214",
+      "title": "The Atra-Hasis epic (18th century BCE) links to the Gilgamesh flood myth through shared flood narratives, connecting ancient Mesopotamian literature to apocryphal and mythological traditions across corpora.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Atra-Hasis"
+    },
+    {
+      "id": "orfree-1acd903e7587a2e9",
+      "title": "The Confessio Fraternitatis (1615), second Rosicrucian manifesto, names 'Christian Rosenkreuz' and claims he traveled to Damcar (Damascus) and Fez before founding the Fraternity of the Rose Cross in the early 15th centur",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Confessio_Fraternitatis"
+    },
+    {
+      "id": "orfree-6863d430e0e87617",
+      "title": "The Wikipedia article 'Divination' documents the I Ching (Yi Jing), a Chinese divination text whose hexagrams are linked to Leibniz's binary arithmetic in 1703, connecting occult divination to mathematics and early compu",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Divination"
+    },
+    {
+      "id": "orfree-9bc3695c1a5e90b7",
+      "title": "John Dee's 'Monas Hieroglyphica', published in 1564, presents a composite glyph intended to represent the unity of alchemical and cosmological principles.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-fb0568f3efdd25c9",
+      "title": "Roger Penrose, named in the Neural correlates of consciousness article, co-developed the Orch-OR theory with anesthesiologist Stuart Hameroff, proposing that quantum computations in microtubules within neurons give rise ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neural_correlates_of_consciousness"
+    },
+    {
+      "id": "orfree-5553ebc142ec5b39",
+      "title": "Roger Penrose's 1989 book 'The Emperor's New Mind' proposes that quantum effects in microtubules underlie consciousness, a hypothesis linking the consciousness corpus to quantum biology.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+    },
+    {
+      "id": "orfree-beb0c8721b0ad6b4",
+      "title": "The National Institute for Discovery Science (NIDSci), founded by Robert Bigelow in 1995, funded the investigation of Skinwalker Ranch under a contract with the Defense Intelligence Agency (DIA) known as the Advanced Aer",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Skinwalker_Ranch"
+    },
+    {
+      "id": "orfree-fe1cab257f679af3",
+      "title": "The Orchestrated Objective Reduction (Orch-OR) theory, developed by Roger Penrose and Stuart Hameroff in the 1990s, proposes that consciousness arises from quantum computations in microtubules within brain neurons.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+    },
+    {
+      "id": "orfree-feb048d6d324e57a",
+      "title": "The 1947 Roswell incident, initially reported by the Roswell Army Air Field as a recovered 'flying disc' on July 8, 1947 and later explained by the U.S. Air Force in its 1994 report as Project Mogul balloon debris, conne",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-a28e33bfc8d10638",
+      "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains Gnostic texts such as the Apocryphon of John that describe the cosmos as structured by emanations (aeons) and geometric emanatory patterns, a cosmology that ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-ed95b4dd614d7990",
+      "title": "The Flood myth is linked to ancient-history through the Atra-Hasis epic, an Akkadian text dated to the 18th century BCE that predates the biblical Genesis flood narrative and describes a divine decision to destroy humani",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q134052"
+    },
+    {
+      "id": "orfree-3f4800a5383129d2",
+      "title": "The Zohar, a foundational Kabbalistic text first circulated in Spain in the 1280s by Moses de León, is central to Jewish mysticism and occult traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-ae6311e79492ffcc",
+      "title": "The Temple of Jupiter at Baalbek contains the Trilithon, three megalithic blocks each estimated at over 800 tons, dating to the Roman Imperial period (1st century CE).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Baalbek"
+    },
+    {
+      "id": "orfree-7a72ffc53914d4da",
+      "title": "The crossroads figure in Kongo-Atlantic folklore is linked to Robert Johnson's 1936 recording 'Cross Road Blues', which popularized the myth that the blues guitarist sold his soul to the Devil at a crossroads in exchange",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29"
+    },
+    {
+      "id": "orfree-a096ff2a08001378",
+      "title": "The Brihadaranyaka Upanishad, composed c. 700–600 BCE and part of the Vedic corpus, contains the 'neti neti' doctrine of consciousness, linking religion to consciousness through its explicit inquiry into the nature of th",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q6113985"
+    },
+    {
+      "id": "orfree-aa27f51b67dd87b9",
+      "title": "Hermeticism draws on Pythagoreanism, linking sacred-geometry to occult through the mathematical-mystical tradition attributed to Pythagoras (6th century BCE).",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-1dbbe6831b256137",
+      "title": "The term 'occult sciences' was used in 16th-century Europe to refer to astrology, alchemy, and natural magic, linking occultism to early modern science history.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Occult"
+    },
+    {
+      "id": "orfree-69679f64f09a5ed2",
+      "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law, is a Western esoteric and occult philosophy that draws on ceremonial magic and religious symbolism.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-cfddeccfe4631063",
+      "title": "Project Hessdalen, a scientific study initiated in 1983, deployed magnetometers, radar, and spectrographs to record unexplained aerial lights in the Hessdalen valley, Norway.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hessdalen_lights"
+    },
+    {
+      "id": "orfree-04eae59112c937bb",
+      "title": "The Ars Goetia section of The Lesser Key of Solomon lists the sigil of King Paimon, linking apocryphal grimoire demonology to occult sigil traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon"
+    },
+    {
+      "id": "orfree-943c8ea7477d8c02",
+      "title": "Orchestrated objective reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the 1990s, links quantum mechanics to consciousness studies by suggesting that consciousness originates from quantum vibrations",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+    },
+    {
+      "id": "orfree-409d5d83b1a7bba6",
+      "title": "Hermeticism traces its philosophical basis to the Corpus Hermeticum, texts attributed to Hermes Trismegistus and dated by scholars such as Isaac Casaubon to the 2nd or 3rd century CE, linking it to late antique religious",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-ac6ca9b2754ceb39",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Upper Egypt in 1945, includes the 'Apocryphon of John' and the 'Gospel of Thomas', linking Gnosticism to apocryphal literature.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-30483611b66c455f",
+      "title": "Eminem's 2000 song \"Stan\" samples Dido's \"Thank You\", creating a direct musical corpus link between hip-hop and pop music.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T06:52:01Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
     }
   ],
   "recent_candidates": [
@@ -39016,40 +39366,21 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 1:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 1:00 AM ET",
-    "next_scheduled_et": "2026-12-22 2:00 AM ET",
+    "last_pulse_et": "2026-12-22 2:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 1:30 AM ET",
+    "next_scheduled_et": "2026-12-22 2:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 1,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 2
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:intake:orfree-2cfa87310f580961",
-        "label": "Nowcasting is used for very short-term weather forecasting up to 2 hours (World Meteorological Organization) or up to six hours (other authors), linking meteorology to the time cor",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 5850,
-        "to": 6576
-      }
-    ],
-    "changed_ids": [
-      "node:intake:orfree-2cfa87310f580961"
-    ],
-    "note": "2 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
