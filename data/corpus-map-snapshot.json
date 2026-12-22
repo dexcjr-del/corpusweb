@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-21T22:55:14Z",
-  "generated_at_et": "2026-12-21 5:55 PM ET",
+  "generated_at_utc": "2026-12-22T00:00:03Z",
+  "generated_at_et": "2026-12-21 7:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "f3783ca84b6862cd68f60bc6d2e649e8a3d8c9fa22e2cca3e8b16ac8c614f72f",
+    "corpus_web.db": "11fb8c499168851091263c0f7a3bec812da1760a13ab3e88dc379f54f064f17b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -100,7 +100,7 @@
         ]
       },
       "bridge_count": 13,
-      "candidates_targeted": 3
+      "candidates_targeted": 4
     },
     {
       "id": "science",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 826
+      "candidates_targeted": 827
     },
     {
       "id": "sigil",
@@ -1209,34 +1209,42 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "ingested_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "bcnd-0a6789883f6112bd",
+        "title": "Hop-2 bridge 'The Throne' links to 'Solomon' on Wikipedia: The Pharaoh of the Exodus is described as sitting on a throne (Exodus 11:5, 12:29), but primarily the term refers to the throne of the United Kingdom of Israel, often called the \"throne of David\" or \"throne of Solomon\".",
+        "url": "https://en.wikipedia.org/wiki/Throne",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "ingested_at": "2026-12-21T23:57:08Z"
       }
     ]
   },
   "counters": {
-    "web_candidates_total": 2688,
-    "web_candidates_ungraded": 2688,
+    "web_candidates_total": 2964,
+    "web_candidates_ungraded": 2964,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 2475,
+      "node_breadcrumber": 2751,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
-      "unassigned": 909,
-      "music": 826,
+      "unassigned": 923,
+      "music": 827,
       "sigil": 253,
       "science": 121,
       "confessionals": 161,
-      "silas": 3,
+      "silas": 4,
       "half-life": 130,
-      "religion": 153,
-      "occult": 132
+      "religion": 321,
+      "occult": 224
     },
-    "web_candidates_latest_ingest_utc": "2026-12-21T14:43:08Z",
+    "web_candidates_latest_ingest_utc": "2026-12-21T23:57:08Z",
     "web_scout_facts_total": 1,
     "web_scout_facts_graded": 0,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
-    "silas_candidate_leads": 3,
+    "silas_candidate_leads": 4,
     "landmasses": 6,
     "web_experiments_total": 3,
     "web_experiments_smoke_tests": 3,
@@ -1256,304 +1264,304 @@
   ],
   "recent_candidates": [
     {
-      "id": "bcnd-0a7ac1936f4767fc",
-      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Freemasonry'; context: The Hermetic Order of the Golden Dawn (Latin: Ordo Hermeticus Aurorae Aureae), more commonly the Golden Dawn (Aur",
-      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
+      "id": "bcnd-0a6789883f6112bd",
+      "title": "Hop-2 bridge 'The Throne' links to 'Solomon' on Wikipedia: The Pharaoh of the Exodus is described as sitting on a throne (Exodus 11:5, 12:29), but primarily the term refers to the throne of the United",
+      "url": "https://en.wikipedia.org/wiki/Throne",
+      "channel": "node_breadcrumber",
+      "target_corpus": "silas",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-2b9fc47cddba9be4",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Throne'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-787cc2035c3473de",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Commission'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-8530be79baf221e0",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'High Potent'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-db822e54169f906b",
+      "title": "MusicBrainz lists a 'is person' relationship between 'Jay-Z' and 'The Carter Administration'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-dfa048fdcedc0d7b",
+      "title": "Hop-2 bridge 'Roc Boys' links to 'Beyoncé' on Wikipedia: It features additional vocals by Beyoncé, Kanye West and Cassie.",
+      "url": "https://en.wikipedia.org/wiki/Roc_Boys_%28And_the_Winner_Is%29...",
+      "channel": "node_breadcrumber",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-e8df02c48f6e8ea2",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'Roc Boys'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-ed5dd18e16234c9c",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Security Of The First World'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-f22a9207a5c68c50",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'Roc-A-Fella Family'",
+      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/commission",
+      "title": "The Commission",
+      "url": "https://en.wikipedia.org/wiki/The_Commission",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/high-potent",
+      "title": "High Potent",
+      "url": "https://en.wikipedia.org/wiki/High_Potent",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/roc-a-fella-family",
+      "title": "Roc-A-Fella Family",
+      "url": "https://en.wikipedia.org/wiki/Roc-A-Fella_Family",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/roc-boys",
+      "title": "Roc Boys",
+      "url": "https://en.wikipedia.org/wiki/Roc_Boys",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/security-of-the-first-world",
+      "title": "The Security Of The First World",
+      "url": "https://en.wikipedia.org/wiki/The_Security_Of_The_First_World",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:band/throne",
+      "title": "The Throne",
+      "url": "https://en.wikipedia.org/wiki/The_Throne",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "cand:person/carter-administration",
+      "title": "The Carter Administration",
+      "url": "https://en.wikipedia.org/wiki/The_Carter_Administration",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:08Z"
+    },
+    {
+      "id": "bcnd-0dc39235bc3d860a",
+      "title": "Hop-2 (via existing node 'Tarot'): Wikipedia 'Tarot' links/names 'Emergence': The emergence of custom decks for use in divination via tarot card reading and cartomancy began after French occultists ma",
+      "url": "https://en.wikipedia.org/wiki/Tarot",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-11855a5a4aa6784b",
-      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Kabbalah'",
+      "id": "bcnd-1c9d09663b5c4d81",
+      "title": "'Astrology' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods a",
+      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:01Z"
+    },
+    {
+      "id": "bcnd-1cec85639af4805d",
+      "title": "Hop-2 (via existing node 'Tarot'): Wikipedia 'Tarot' links/names 'freemasons': The tarot's esoteric ties and obscured origins proposed in theories by freemasons and occultists during this period led t",
+      "url": "https://en.wikipedia.org/wiki/Tarot",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:01Z"
+    },
+    {
+      "id": "bcnd-20028dcb5e7f61fb",
+      "title": "Hop-2 (via existing node 'Kabbalah'): Wikipedia 'Kabbalah' links/names 'Astrology': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge su",
       "url": "https://en.wikipedia.org/wiki/Kabbalah",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-28f756e5b0eafa39",
-      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Thelema': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in 1899), on Rosicrucian cur",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "id": "bcnd-2346fc1546623a40",
+      "title": "Wikipedia article 'Tarot' links to 'Astrology'",
+      "url": "https://en.wikipedia.org/wiki/Tarot",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-2aa850a0a1289593",
-      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Thelema'; context: The guiding philosophy of O.T.O. from this point on became Crowley's self-created occult system, Thelema.",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-30cf1b344922969c",
-      "title": "Hop-2 bridge 'Choronzon' links to 'Thelema' on Wikipedia: In the 20th century he became an important element within the mystical system of Thelema, founded by Aleister Crowley, where he is the \"dwelle",
-      "url": "https://en.wikipedia.org/wiki/Choronzon",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-4b4bcf7febde24c6",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Thelema': Thelema () is a Western esoteric and occult social and spiritual philosophy, and a new religious movement.",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-5d5c4c1ed781005c",
-      "title": "'Hermetic Order of the Golden Dawn' is linked in the Wikipedia article 'Freemasonry'",
-      "url": "https://en.wikipedia.org/wiki/Freemasonry",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-5e9acc176e3d4dbc",
-      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Kabbalah'",
+      "id": "bcnd-2915564378991e9f",
+      "title": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as magic, divination, a",
       "url": "https://en.wikipedia.org/wiki/Kabbalah",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-5f0bebdc96115db4",
-      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Thelema': Ordo Templi Orientis Grand Lodge has opined that: Saint Rabelais never intended his satirical, fictional device to serve as a practi",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
+      "id": "bcnd-2c7f2771b0586010",
+      "title": "'Astrology' is named in the Wikipedia article 'Chaos magic': In chaos magic, complex symbol systems like Qabalah, the Enochian system, astrology or the I Ching are treated as maps or \"symbolic and lin",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-6c964323a6e63786",
-      "title": "Wikidata Q745955 states 'Thelema' has part 'Choronzon' (P527)",
-      "url": "https://www.wikidata.org/wiki/Q745955",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-6f1fd491ffbf9dd7",
-      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Thelema'; context: Many present-day concepts of ritual and magic that are at the centre of contemporary traditions, such as Wicca and Th",
-      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-750e942641e30a2e",
-      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Thelema'; context: The guiding philosophy of O.T.O. from this point on became Crowley's self-created occult system, Thelema.",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-80f3025fffca2ef7",
-      "title": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Hermetic Order of the Golden Dawn': Hermetic magic underwent a 19th-century revival in Western Europe, where it was practi",
+      "id": "bcnd-322fbb0755839176",
+      "title": "'Astrology' is named in the Wikipedia article 'Hermeticism': Astrology In Hermetic thought, the movements of the planets are believed to have meaning beyond the laws of physics and actually hold metap",
       "url": "https://en.wikipedia.org/wiki/Hermeticism",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-8bd50789f021bd9a",
-      "title": "'Thelema' is named in the Wikipedia article 'Marilyn Manson': He quotes Crowley throughout his autobiography, including Thelema's principal dictum: \"Do what thou wilt shall be the whole of the Law.\" C",
-      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-8dbab02ff7f7863d",
-      "title": "Hop-2 (via existing node 'Freemasonry'): Wikipedia 'Freemasonry' links/names 'Hermetic Order of the Golden Dawn'",
+      "id": "bcnd-3902f45cd1e9927d",
+      "title": "Hop-2 (via existing node 'Freemasonry'): Wikipedia 'Freemasonry' links/names 'Astrology'",
       "url": "https://en.wikipedia.org/wiki/Freemasonry",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-98599130ac30183d",
-      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Thelema': Ordo Templi Orientis Grand Lodge has opined that: Saint Rabelais never intended his satirical, fictional device to serve as a practi",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-aea1ce2178f3484c",
-      "title": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Alchemy'; context: The Second or Inner Order, the Rosae Rubeae et Aureae Crucis, taught magic, including scrying, astral travel, and alc",
-      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-b00e694e8ea8413c",
-      "title": "Hop-2 (via existing node 'Thelema'): Wikipedia 'Thelema' links/names 'Hermetic Order of the Golden Dawn': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in ",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-b057d0a5b82bdde1",
-      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part",
-      "url": "https://en.wikipedia.org/wiki/Theosophy",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-b7138be9a1399ede",
-      "title": "'Ordo Templi Orientis' is named in the Wikipedia article 'Gnosticism': Gnostic Thelemite organizations, such as Ecclesia Gnostica Catholica and Ordo Templi Orientis, trace themselves to Crowley's thou",
+      "id": "bcnd-47a7545eb70de9a4",
+      "title": "'Astrology' is named in the Wikipedia article 'Gnosticism': Their beliefs seem to have been eclectic, with elements of Judaism, Christianity, paganism, astrology, and Gnosticism.",
       "url": "https://en.wikipedia.org/wiki/Gnosticism",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-b9e787d77c5d897d",
-      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Freemasonry'",
+      "id": "bcnd-5df01f95663a5d36",
+      "title": "'Astrology' is linked in the Wikipedia article 'Freemasonry'",
       "url": "https://en.wikipedia.org/wiki/Freemasonry",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-bc4d6298a05759bf",
-      "title": "Wikipedia article 'Thelema' links to 'Thelema (EP)'",
+      "id": "bcnd-5f4e32c11333ed2b",
+      "title": "Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Tarot': The early French occultists claimed that tarot cards had esoteric links to ancient Egypt, Kabbalah, the Indic Tantra, or I Ching",
+      "url": "https://en.wikipedia.org/wiki/Tarot",
+      "channel": "node_breadcrumber",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-21T23:57:01Z"
+    },
+    {
+      "id": "bcnd-6e536f7078feaa2d",
+      "title": "'Astrology' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods a",
       "url": "https://en.wikipedia.org/wiki/Thelema",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     },
     {
-      "id": "bcnd-c75d1aaf0b542c56",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Hermetic Order of the Golden Dawn': The Hermetic Order of the Golden Dawn (Latin: Ordo Hermeticus Aurorae Aureae), more commonly the Golde",
-      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-caf880fb1ab72101",
-      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Freemasonry'; context: In its first incarnation, O.T.O. was intended to be modelled after and associated with European Freemasonry; as such, in its e",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-d00d79308d1f8585",
-      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Hermetic Order of the Golden Dawn'",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-d02e729232c6aba7",
-      "title": "'Hermetic Order of the Golden Dawn' is named in the Wikipedia article 'Thelema': Crowley’s system was built on his time in the Hermetic Order of the Golden Dawn (he joined in 1899), on Rosicrucian cur",
+      "id": "bcnd-809b72034a0dac04",
+      "title": "'Tarot' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods and p",
       "url": "https://en.wikipedia.org/wiki/Thelema",
       "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-d170c977089be92e",
-      "title": "'Ordo Templi Orientis' is linked in the Wikipedia article 'Alchemy'",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-d84e1a48c5e395e4",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Ordo Templi Orientis': 'Order of the Temple of the East' or 'Order of Oriental Templars') is an occult secret society and hermetic magical",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-db046d25067af562",
-      "title": "Wikipedia article 'Ordo Templi Orientis' links to 'Hermeticism'",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
-    },
-    {
-      "id": "bcnd-e14e00ab394112ee",
-      "title": "'Hermetic Order of the Golden Dawn' is linked in the Wikipedia article 'Alchemy'",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T14:43:08Z"
+      "ingested_at": "2026-12-21T23:57:01Z"
     }
   ],
   "discovery_engine": {
@@ -37028,9 +37036,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 5:55 PM ET",
-    "previous_snapshot_et": "2026-12-21 4:07 PM ET",
-    "next_scheduled_et": "2026-12-21 6:00 PM ET",
+    "last_pulse_et": "2026-12-21 7:00 PM ET",
+    "previous_snapshot_et": "2026-12-21 5:55 PM ET",
+    "next_scheduled_et": "2026-12-21 7:30 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -37038,11 +37046,20 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0
+      "total_changes": 1
     },
-    "recent_mutations": [],
+    "recent_mutations": [
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 2688,
+        "to": 2964
+      }
+    ],
     "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
