@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T00:00:03Z",
-  "generated_at_et": "2026-12-21 7:00 PM ET",
+  "generated_at_utc": "2026-12-22T00:30:25Z",
+  "generated_at_et": "2026-12-21 7:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "11fb8c499168851091263c0f7a3bec812da1760a13ab3e88dc379f54f064f17b",
+    "corpus_web.db": "f69a5764780acadd324979acb850f01f452ca0a796267dda878c5bc1bf08f067",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 121
+      "candidates_targeted": 123
     },
     {
       "id": "history",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 130
+      "candidates_targeted": 132
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 827
+      "candidates_targeted": 849
     },
     {
       "id": "sigil",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 253
+      "candidates_targeted": 257
     },
     {
       "id": "confessionals",
@@ -304,7 +304,7 @@
         "unknown": 30
       },
       "bridge_count": 10,
-      "candidates_targeted": 161
+      "candidates_targeted": 163
     }
   ],
   "bridges": [
@@ -1221,25 +1221,27 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 2964,
-    "web_candidates_ungraded": 2964,
+    "web_candidates_total": 3000,
+    "web_candidates_ungraded": 3000,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 2751,
+      "openrouter_free_intake": 36,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 923,
-      "music": 827,
-      "sigil": 253,
-      "science": 121,
-      "confessionals": 161,
+      "music": 849,
+      "sigil": 257,
+      "science": 123,
+      "confessionals": 163,
       "silas": 4,
-      "half-life": 130,
+      "half-life": 132,
       "religion": 321,
-      "occult": 224
+      "occult": 224,
+      "technology": 4
     },
-    "web_candidates_latest_ingest_utc": "2026-12-21T23:57:08Z",
+    "web_candidates_latest_ingest_utc": "2026-12-22T00:13:01Z",
     "web_scout_facts_total": 1,
     "web_scout_facts_graded": 0,
     "cross_corpus_bridges": 21,
@@ -1264,304 +1266,304 @@
   ],
   "recent_candidates": [
     {
-      "id": "bcnd-0a6789883f6112bd",
-      "title": "Hop-2 bridge 'The Throne' links to 'Solomon' on Wikipedia: The Pharaoh of the Exodus is described as sitting on a throne (Exodus 11:5, 12:29), but primarily the term refers to the throne of the United",
-      "url": "https://en.wikipedia.org/wiki/Throne",
-      "channel": "node_breadcrumber",
-      "target_corpus": "silas",
+      "id": "orfree-43b07ae4bbd236ed",
+      "title": "Machine learning is a field of study that gives computers the ability to learn without being explicitly programmed.",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "half-life",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-2b9fc47cddba9be4",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Throne'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-cb98f22670685d65",
+      "title": "Arthur Samuel coined the term \"machine learning\" in 1959.",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "half-life",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-787cc2035c3473de",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Commission'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-e234c015cea8bc33",
+      "title": "Kabbalah is a set of esoteric teachings meant to explain the relationship between the unchanging, eternal God—the mysterious Ein Sof—and the mortal, finite universe.",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "confessionals",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-8530be79baf221e0",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'High Potent'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-333339c1c9393bd4",
+      "title": "The Zohar is the foundational text in the literature of Kabbalah.",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "confessionals",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-db822e54169f906b",
-      "title": "MusicBrainz lists a 'is person' relationship between 'Jay-Z' and 'The Carter Administration'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
-    },
-    {
-      "id": "bcnd-dfa048fdcedc0d7b",
-      "title": "Hop-2 bridge 'Roc Boys' links to 'Beyoncé' on Wikipedia: It features additional vocals by Beyoncé, Kanye West and Cassie.",
-      "url": "https://en.wikipedia.org/wiki/Roc_Boys_%28And_the_Winner_Is%29...",
-      "channel": "node_breadcrumber",
+      "id": "orfree-166c9721686eab15",
+      "title": "Ronnie James Dio was an American heavy metal singer-songwriter and composer.",
+      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
+      "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-e8df02c48f6e8ea2",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'Roc Boys'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-8ceb6f15ec94e2c1",
+      "title": "Ronnie James Dio fronted the bands Elf, Rainbow, Black Sabbath, Dio, and Heaven & Hell.",
+      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-ed5dd18e16234c9c",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'The Security Of The First World'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-81e02d6ec0b2953c",
+      "title": "Destiny's Child was an American girl group whose final and best-known lineup comprised Beyoncé Knowles, Kelly Rowland, and Michelle Williams.",
+      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-f22a9207a5c68c50",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Jay-Z' and 'Roc-A-Fella Family'",
-      "url": "https://musicbrainz.org/artist/f82bcf78-5b69-4622-a5ef-73800768d9ac",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-b58f862b27caee40",
+      "title": "Destiny's Child was formed in Houston, Texas, in 1997.",
+      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/commission",
-      "title": "The Commission",
-      "url": "https://en.wikipedia.org/wiki/The_Commission",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-086d15c040ea9173",
+      "title": "Mark Isham is an American trumpeter, synthesist, and film composer.",
+      "url": "https://en.wikipedia.org/wiki/Mark_Isham",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/high-potent",
-      "title": "High Potent",
-      "url": "https://en.wikipedia.org/wiki/High_Potent",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-38d0f4c9d787422e",
+      "title": "Mark Isham has composed music for films such as A River Runs Through It and The Spiderwick Chronicles.",
+      "url": "https://en.wikipedia.org/wiki/Mark_Isham",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/roc-a-fella-family",
-      "title": "Roc-A-Fella Family",
-      "url": "https://en.wikipedia.org/wiki/Roc-A-Fella_Family",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-d8bec6677c733e64",
+      "title": "Madonna is an American singer, songwriter, and actress, known as the \"Queen of Pop\".",
+      "url": "https://en.wikipedia.org/wiki/Madonna",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/roc-boys",
-      "title": "Roc Boys",
-      "url": "https://en.wikipedia.org/wiki/Roc_Boys",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-5e2d1de219997e31",
+      "title": "Madonna's debut studio album, Madonna, was released in 1983 by Sire Records.",
+      "url": "https://en.wikipedia.org/wiki/Madonna",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/security-of-the-first-world",
-      "title": "The Security Of The First World",
-      "url": "https://en.wikipedia.org/wiki/The_Security_Of_The_First_World",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-c803107dcda66b95",
+      "title": "Wikidata Q19848 states 'Lady Gaga' instance of 'human' (P31)",
+      "url": "https://www.wikidata.org/wiki/Q19848",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:band/throne",
-      "title": "The Throne",
-      "url": "https://en.wikipedia.org/wiki/The_Throne",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-5fdfc17d28347081",
+      "title": "Wikidata Q19848 states 'Lady Gaga' country of citizenship 'United States of America' (P27)",
+      "url": "https://www.wikidata.org/wiki/Q19848",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "cand:person/carter-administration",
-      "title": "The Carter Administration",
-      "url": "https://en.wikipedia.org/wiki/The_Carter_Administration",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
+      "id": "orfree-295bf61e166d95a5",
+      "title": "Wikipedia article 'Beyoncé' states she is an American singer and songwriter",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:08Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-0dc39235bc3d860a",
-      "title": "Hop-2 (via existing node 'Tarot'): Wikipedia 'Tarot' links/names 'Emergence': The emergence of custom decks for use in divination via tarot card reading and cartomancy began after French occultists ma",
-      "url": "https://en.wikipedia.org/wiki/Tarot",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-d781fb9ab27d93c6",
+      "title": "Wikipedia article 'Beyoncé' states she rose to fame in the late 1990s as the lead singer of Destiny's Child",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-1c9d09663b5c4d81",
-      "title": "'Astrology' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods a",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-44730f859f0d865f",
+      "title": "Wikipedia article 'Dario Amodei' states he is an American artificial intelligence researcher and entrepreneur",
+      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "technology",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-1cec85639af4805d",
-      "title": "Hop-2 (via existing node 'Tarot'): Wikipedia 'Tarot' links/names 'freemasons': The tarot's esoteric ties and obscured origins proposed in theories by freemasons and occultists during this period led t",
-      "url": "https://en.wikipedia.org/wiki/Tarot",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-3e21e4a2ecb76714",
+      "title": "Wikipedia article 'Dario Amodei' states he co-founded Anthropic",
+      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "technology",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-20028dcb5e7f61fb",
-      "title": "Hop-2 (via existing node 'Kabbalah'): Wikipedia 'Kabbalah' links/names 'Astrology': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge su",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-753c7fac6d3de35b",
+      "title": "Wikipedia 'Anger Management Tour' states it was a concert tour headlined by Eminem",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-2346fc1546623a40",
-      "title": "Wikipedia article 'Tarot' links to 'Astrology'",
-      "url": "https://en.wikipedia.org/wiki/Tarot",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-288204a8cbe798bf",
+      "title": "Wikipedia 'Anger Management Tour' states it took place from 2000 to 2005",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-2915564378991e9f",
-      "title": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as magic, divination, a",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-7a772512a03d021b",
+      "title": "Wikidata Q3571662 states 'Yann LeCun' instance of 'human' (P31)",
+      "url": "https://www.wikidata.org/wiki/Q3571662",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "technology",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-2c7f2771b0586010",
-      "title": "'Astrology' is named in the Wikipedia article 'Chaos magic': In chaos magic, complex symbol systems like Qabalah, the Enochian system, astrology or the I Ching are treated as maps or \"symbolic and lin",
-      "url": "https://en.wikipedia.org/wiki/Chaos_magic",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-06ea6b490c43dc31",
+      "title": "Wikidata Q3571662 states 'Yann LeCun' country of citizenship 'France' (P27)",
+      "url": "https://www.wikidata.org/wiki/Q3571662",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "technology",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-322fbb0755839176",
-      "title": "'Astrology' is named in the Wikipedia article 'Hermeticism': Astrology In Hermetic thought, the movements of the planets are believed to have meaning beyond the laws of physics and actually hold metap",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-d3003067c8aa9e91",
+      "title": "Wikipedia article 'Eminem' states he is an American rapper, songwriter, and record producer",
+      "url": "https://en.wikipedia.org/wiki/Eminem",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-3902f45cd1e9927d",
-      "title": "Hop-2 (via existing node 'Freemasonry'): Wikipedia 'Freemasonry' links/names 'Astrology'",
-      "url": "https://en.wikipedia.org/wiki/Freemasonry",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-87a60acded6470d5",
+      "title": "Wikipedia article 'Eminem' states he popularized hip hop in Middle America",
+      "url": "https://en.wikipedia.org/wiki/Eminem",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-47a7545eb70de9a4",
-      "title": "'Astrology' is named in the Wikipedia article 'Gnosticism': Their beliefs seem to have been eclectic, with elements of Judaism, Christianity, paganism, astrology, and Gnosticism.",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-f8fbc8028a5484ed",
+      "title": "The Anger Management Tour featured Eminem as headliner with supporting acts including Papa Roach, Xzibit, and X-Ecutioners.",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-5df01f95663a5d36",
-      "title": "'Astrology' is linked in the Wikipedia article 'Freemasonry'",
-      "url": "https://en.wikipedia.org/wiki/Freemasonry",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-abebb0c1a83b9c7e",
+      "title": "The Anger Management Tour took place in 2000 and 2001 across North America and Europe.",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-5f4e32c11333ed2b",
-      "title": "Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Tarot': The early French occultists claimed that tarot cards had esoteric links to ancient Egypt, Kabbalah, the Indic Tantra, or I Ching",
-      "url": "https://en.wikipedia.org/wiki/Tarot",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-e7b4935e6f680931",
+      "title": "Eminem appeared as an extra in Korn's 1998 music video for \"Got the Life\" and gave the band a demo tape during filming.",
+      "url": "https://en.wikipedia.org/wiki/Eminem",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-6e536f7078feaa2d",
-      "title": "'Astrology' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods a",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-fea0c35e6b0f7aa7",
+      "title": "Eminem's semi-autobiographical film 8 Mile was released in 2002.",
+      "url": "https://en.wikipedia.org/wiki/Eminem",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
     },
     {
-      "id": "bcnd-809b72034a0dac04",
-      "title": "'Tarot' is named in the Wikipedia article 'Thelema': Many adherents of Thelema recognize correlations between Thelemic and other systems of spiritual thought; most borrow freely from the methods and p",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "node_breadcrumber",
-      "target_corpus": "occult",
+      "id": "orfree-079c994e6d7bbb6f",
+      "title": "Aleister Crowley's thought was influenced by Western esotericism, Hindu yoga, Buddhism, and scientific naturalism.",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-21T23:57:01Z"
+      "ingested_at": "2026-12-22T00:13:01Z"
+    },
+    {
+      "id": "orfree-3d7de0456fdc7379",
+      "title": "Aleister Crowley founded the religious philosophy of Thelema.",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "sigil",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T00:13:01Z"
     }
   ],
   "discovery_engine": {
@@ -37036,9 +37038,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 7:00 PM ET",
-    "previous_snapshot_et": "2026-12-21 5:55 PM ET",
-    "next_scheduled_et": "2026-12-21 7:30 PM ET",
+    "last_pulse_et": "2026-12-21 7:30 PM ET",
+    "previous_snapshot_et": "2026-12-21 7:00 PM ET",
+    "next_scheduled_et": "2026-12-21 8:00 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -37054,8 +37056,8 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 2688,
-        "to": 2964
+        "from": 2964,
+        "to": 3000
       }
     ],
     "changed_ids": [],
