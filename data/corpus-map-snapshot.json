@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T01:30:03Z",
-  "generated_at_et": "2026-12-21 8:30 PM ET",
+  "generated_at_utc": "2026-12-22T02:30:21Z",
+  "generated_at_et": "2026-12-21 9:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "913b073a9092eca7a567fc6856181aec32a41be367aefb7b3cdf0a1eeec270a5",
+    "corpus_web.db": "f27f7978b7d5e4dc098f4741e99f82a6400742774de2aea575a883f591056dff",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 144
+      "candidates_targeted": 207
     },
     {
       "id": "history",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 152
+      "candidates_targeted": 203
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 869
+      "candidates_targeted": 935
     },
     {
       "id": "sigil",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 279
+      "candidates_targeted": 340
     },
     {
       "id": "confessionals",
@@ -304,7 +304,7 @@
         "unknown": 30
       },
       "bridge_count": 10,
-      "candidates_targeted": 179
+      "candidates_targeted": 241
     }
   ],
   "bridges": [
@@ -1333,35 +1333,35 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 3978,
-    "web_candidates_ungraded": 3978,
+    "web_candidates_total": 5346,
+    "web_candidates_ungraded": 5346,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 3389,
-      "openrouter_free_intake": 376,
+      "node_breadcrumber": 3990,
+      "openrouter_free_intake": 1143,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
-      "unassigned": 923,
-      "music": 869,
-      "sigil": 279,
-      "science": 144,
-      "confessionals": 179,
+      "unassigned": 961,
+      "music": 935,
+      "sigil": 340,
+      "science": 207,
+      "confessionals": 241,
       "silas": 18,
-      "half-life": 152,
-      "religion": 479,
-      "occult": 341,
+      "half-life": 203,
+      "religion": 666,
+      "occult": 599,
       "technology": 4,
-      "consciousness": 76,
-      "ancient-history": 86,
-      "sacred-geometry": 130,
-      "apocrypha-myth": 169,
-      "deep-history": 51,
-      "uap-strangeness": 61,
+      "consciousness": 159,
+      "ancient-history": 189,
+      "sacred-geometry": 211,
+      "apocrypha-myth": 292,
+      "deep-history": 150,
+      "uap-strangeness": 154,
       "time": 9,
       "pop": 8
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T01:09:55Z",
+    "web_candidates_latest_ingest_utc": "2026-12-22T02:23:38Z",
     "web_scout_facts_total": 1,
     "web_scout_facts_graded": 0,
     "cross_corpus_bridges": 21,
@@ -1386,304 +1386,304 @@
   ],
   "recent_candidates": [
     {
-      "id": "orfree-b312c7c1d1f13955",
-      "title": "Lady Gaga's 2011 song 'Judas' explicitly references the biblical figure Judas Iscariot, connecting pop music to apocryphal-myth narratives of betrayal.",
-      "url": "https://www.wikidata.org/wiki/Q19848",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-b259b1ceace8ddd1",
-      "title": "Ordo Templi Orientis was led by Aleister Crowley, who authored 'The Book of the Law' (Liber AL vel Legis) in 1904, a foundational text for occult and religious study.",
-      "url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-fb06db5a8bcc8aed",
-      "title": "William James's 1902 book 'The Varieties of Religious Experience' documents mystical states across traditions, linking the study of consciousness to religion.",
-      "url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-67c5dbf438a114f1",
-      "title": "The 2nd-century CE astrologer Claudius Ptolemy authored the Tetrabiblos, a foundational Western esoteric text that systematized horoscopic astrology and remained influential in Islamic and Renaissance",
-      "url": "https://en.wikipedia.org/wiki/Astrology",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-712043f44337b18f",
-      "title": "Karahan Tepe, dated to the Pre-Pottery Neolithic (c. 9500–8000 BCE), features T-shaped pillars and phallic monoliths comparable to those at Göbekli Tepe, suggesting a shared ritual complex in Upper Me",
-      "url": "https://en.wikipedia.org/wiki/Karahan_Tepe",
-      "channel": "openrouter_free_intake",
+      "id": "bcnd-45007bac3d19b5ad",
+      "title": "Wikipedia article 'Baalbek' links to 'Solomon'; context: Nineteenth-century Biblical archaeologists proposed the association of Baalbek with the town of Baalgad in the Book of Joshua; the town of Baal",
+      "url": "https://en.wikipedia.org/wiki/Baalbek",
+      "channel": "node_breadcrumber",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-f48521746ef31564",
-      "title": "During the Belgian UFO wave of November 1989–April 1990, Belgian Air Force F-16s attempted radar intercepts of unidentified objects, and the events were officially documented by the Belgian military a",
-      "url": "https://en.wikipedia.org/wiki/Belgian_UFO_wave",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-72d5dfb0a94cab29",
-      "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains apocryphal Gnostic texts such as the Gospel of Thomas and the Apocryphon of John, which present alternative creation myths distinct from ",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-2981efe2d00cb3db",
-      "title": "Gothic architecture (Q176483) employs sacred-geometry principles such as the golden ratio and geometric proportion in the design of cathedrals like Notre-Dame de Paris, begun in 1163.",
-      "url": "https://www.wikidata.org/wiki/Q176483",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-3db69e39b9347696",
-      "title": "Wernher von Braun was a technical director for Walt Disney's 1955 'Man in Space' television episode, linking deep-history aerospace development to pop culture media.",
-      "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-64ca75ddf826a59d",
-      "title": "Connectionism, a cognitive science approach, models mental phenomena using interconnected networks of simple units, linking science to consciousness studies.",
-      "url": "https://en.wikipedia.org/wiki/Connectionism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-666d9ff871e2d899",
-      "title": "Gnosticism shares core ideas with medieval Kabbalah, as noted by Gershom Scholem, linking apocryphal religious thought to occult symbolism.",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-627d78c25176d120",
-      "title": "Dario Amodei co-founded Anthropic, developer of Claude, linking AI research to half-life of technological safety concerns.",
-      "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-1169ff36d22cde65",
-      "title": "Island of Lost Souls (1932 film) is based on H.G. Wells' The Island of Doctor Moreau, linking pop culture to science fiction literature.",
-      "url": "https://www.wikidata.org/wiki/Q1862094",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-9badd32f7efe94b9",
-      "title": "Kabbalah integrated Neoplatonism via Solomon ibn Gabirol (11th century CE), whose 'Fons Vitae' influenced later Kabbalistic thought on divine emanation.",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-b3e193fb65a78c89",
-      "title": "Aleister Crowley's Thelema (1904, 'The Book of the Law') incorporates tarot divination, linking occult ritual to the symbolic structure of the Tarot.",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-579dfa0f5576e8c7",
-      "title": "Taş Tepeler sites like Göbekli Tepe (c. 9500 BCE) feature T-shaped pillars with carved animal reliefs, predating pottery and writing in ancient history.",
-      "url": "https://en.wikipedia.org/wiki/Ta%C5%9F_Tepeler",
-      "channel": "openrouter_free_intake",
+      "id": "bcnd-f917b67859ed3c67",
+      "title": "'Mathematics' is named in the Wikipedia article 'Antikythera mechanism': Its construction relied on theories of astronomy and mathematics developed by Greek astronomers during the second century BC, a",
+      "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+      "channel": "node_breadcrumber",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-2439d38dd615c7ef",
-      "title": "Hessdalen lights (Norway, since 1980s) were measured by Project Hessdalen using spectrographs and magnetometers, recording unexplained aerial phenomena.",
-      "url": "https://en.wikipedia.org/wiki/Hessdalen_lights",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
-    },
-    {
-      "id": "orfree-f49ad1191cdb6ce6",
-      "title": "The Dead Sea Scrolls (Q145780) include the Great Psalms Scroll (11Q5), an apocryphal text discovered in Qumran Cave 11 in 1956.",
-      "url": "https://www.wikidata.org/wiki/Q145780",
-      "channel": "openrouter_free_intake",
+      "id": "bcnd-166d78eba8729f6c",
+      "title": "Hop-2 bridge 'Vedas' links to 'Theosophy' on Wikipedia: Many books of the Atharvaveda Samhita are dedicated to rituals without magic, such as to philosophical speculations and to theosophy.",
+      "url": "https://en.wikipedia.org/wiki/Vedas",
+      "channel": "node_breadcrumber",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-fb7db3f3ce0f839c",
-      "title": "Wikidata Q176483 identifies Gothic architecture as having part Brabantine Gothic; Brabantine Gothic is exemplified by St. Rumbold's Cathedral in Mechelen, whose nave and choir were built in the 14th–1",
-      "url": "https://www.wikidata.org/wiki/Q176483",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
+      "id": "bcnd-4d02b2e17cb93be5",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Gnosticism' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-282c676eda070971",
-      "title": "Taylor Swift's 2010 song 'Mine' samples the melody of the 1960s Motown hit 'Please Mr. Postman' as performed by The Marvelettes, connecting the music corpus to pop culture through a direct musical quo",
-      "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
+      "id": "bcnd-4e3f14b0aeed69a1",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Hermeticism' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-06c6d66666e36e03",
-      "title": "Symbolic AI's development of automated theorem provers in the 1950s–1960s, such as the Logic Theorist (1956) by Newell, Shaw, and Simon, connects the science corpus to consciousness studies by modelin",
-      "url": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "science",
+      "id": "bcnd-5d3b21edf91912a4",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Thelema' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-77c9ab557d346aa6",
-      "title": "Hermetic Qabalah, a syncretic tradition emerging from Christian Kabbalah in the Renaissance (15th–16th centuries), uses the Tetragrammaton and angelic sigils in ceremonial magic, directly linking the ",
-      "url": "https://en.wikipedia.org/wiki/Kabbalah",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "id": "bcnd-6bf41caab3a46786",
+      "title": "'Enūma Eliš' is linked in the Wikipedia article 'Greek mythology'",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-7417ec3aadf47bfe",
-      "title": "Geoffrey Hinton, awarded a PhD in artificial intelligence from the University of Edinburgh in 1978 under Christopher Longuet-Higgins, co-founded the field of deep learning, whose neural network models",
-      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "half-life",
+      "id": "bcnd-9134e5b605bbb408",
+      "title": "Wikidata Q6113985 states 'Upanishads' has part 'Mukhya Upanishads' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q6113985",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-8b1aeea34e58d930",
-      "title": "Lady Gaga's 2013 single \"Applause\" features the lyric \"I stand here waiting for you to bang the gong\" and its music video includes imagery of a golden disc and ritualistic poses, directly referencing ",
-      "url": "https://en.wikipedia.org/wiki/Lady_Gaga",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "confessionals",
+      "id": "bcnd-9ac4c163d065e38e",
+      "title": "Wikidata Q6113985 states 'Upanishads' part of 'Vedas' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q6113985",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-9e38990fe216f25d",
-      "title": "The 15th-century alchemical text 'The Ripley Scroll' (c. 1470s) uses complex sacred geometry and symbolic imagery to depict the creation of the Philosopher's Stone, linking alchemical practice to reli",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "religion",
+      "id": "bcnd-aa9e668b26336e49",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Spiritualism (movement)' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-925942e61a8c227f",
-      "title": "Austin Osman Spare, a key figure in chaos magic, developed sigilization techniques in the early 20th century that share structural similarities with the use of mantras and yantras in Hindu and Buddhis",
-      "url": "https://en.wikipedia.org/wiki/Chaos_magic",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "occult",
+      "id": "bcnd-c5c45aa8d2363da5",
+      "title": "Wikidata Q206063 states 'Enūma Eliš' part of 'Babylonian mythology' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q206063",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-d123b8314959b276",
-      "title": "The 1962 Marsh Chapel Experiment, conducted by Walter Pahnke at Harvard Divinity School, administered psilocybin to theology students to study whether psychedelics could induce genuine mystical experi",
-      "url": "https://en.wikipedia.org/wiki/Altered_state_of_consciousness",
-      "channel": "openrouter_free_intake",
+      "id": "bcnd-c79f20f77ffa95e4",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Religious experience' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-e3215713cac88ef9",
+      "title": "'Mathematics' is named in the Wikipedia article 'Enūma Eliš': Berossus also gave an account of the sage Oannes, a sort of fish-man hybrid, who appeared from the sea and taught people all manner of kno",
+      "url": "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-e58ea56d1fc12561",
+      "title": "Hop-2 bridge 'Babylonian mythology' links to 'Thelema' on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-e7566eb8356da970",
+      "title": "'Emergence' is named in the Wikipedia article 'Upanishads': The Upanishads (; Sanskrit: उपनिषद्, IAST: Upaniṣad, pronounced [ˈupɐniʂɐd]) are Sanskrit texts of the late Vedic and post-Vedic periods tha",
+      "url": "https://en.wikipedia.org/wiki/Upanishads",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "cand:person/principal-upanishads",
+      "title": "Principal Upanishads",
+      "url": "https://en.wikipedia.org/wiki/Principal_Upanishads",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "cand:person/vedas",
+      "title": "Vedas",
+      "url": "https://en.wikipedia.org/wiki/Vedas",
+      "channel": "node_breadcrumber",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-b680456883c99ff1",
+      "title": "Wikipedia article 'Lucid dream' links to 'Sleep paralysis'; context: A very small percentage of people may experience sleep paralysis, which can sometimes be confused with lucid dreaming.",
+      "url": "https://en.wikipedia.org/wiki/Lucid_dream",
+      "channel": "node_breadcrumber",
       "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-b969e3159bf71911",
-      "title": "Karahan Tepe, dated to the Pre-Pottery Neolithic (c. 9000 BCE), features T-shaped pillars and phallic carvings similar to those at Göbekli Tepe, suggesting a shared symbolic system across early Anatol",
-      "url": "https://en.wikipedia.org/wiki/Karahan_Tepe",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
+      "id": "bcnd-b9f3a6f17e802c5c",
+      "title": "'Salem witch trials' is referenced in the Wikipedia article 'Sleep paralysis': In the regions of Marche and Abruzzo, it is referred to as a Pandafeche or pantafica attack; the Pandafeche usually refer",
+      "url": "https://en.wikipedia.org/wiki/Sleep_paralysis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-5c0f0ebe2bd71106",
-      "title": "The Advanced Aerospace Threat Identification Program (AATIP), a U.S. Department of Defense program active from 2007 to 2012, reportedly investigated UFO phenomena at locations including Skinwalker Ran",
-      "url": "https://en.wikipedia.org/wiki/Skinwalker_Ranch",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
+      "id": "bcnd-bce6b0e82c117618",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Sleep paralysis': It is believed to have played a role in the creation of stories about alien abduction and other various paranormal ev",
+      "url": "https://en.wikipedia.org/wiki/Sleep_paralysis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
     },
     {
-      "id": "orfree-daa4f18ce81338fe",
-      "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the apocryphal 'First Apocalypse of James', linking the apocrypha-myth corpus to ancient-history through its archaeologica",
-      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
+      "id": "bcnd-c26ef47ca5a126a2",
+      "title": "Wikipedia article 'Sleep paralysis' links to 'Shadow people'; context: These are commonly known as sleep paralysis demons or shadow people.",
+      "url": "https://en.wikipedia.org/wiki/Sleep_paralysis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T01:09:55Z"
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-ddd7d1f62fb87ffc",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Sleep paralysis': It is believed to have played a role in the creation of stories about alien abduction and other various paranormal ev",
+      "url": "https://en.wikipedia.org/wiki/Sleep_paralysis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-05584a65dd3ee12f",
+      "title": "Wikipedia article 'Fama Fraternitatis' links to 'Kabbalah'; context: The Legend The Fama tells the story of the \"Father C.R.\" (later referred to in the text as \"C.R.C.\") and his ill-fated pilgrimage t",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-1e421dbb7794d440",
+      "title": "'Confessio Fraternitatis' is named in the Wikipedia article 'Hermeticism': The sources dating the existence of the Rosicrucians to the 17th century are three German pamphlets: the Fama, the Confessio ",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-519a4d1ae9843853",
+      "title": "Wikipedia article 'Fama Fraternitatis' links to 'Mathematics'; context: The Legend The Fama tells the story of the \"Father C.R.\" (later referred to in the text as \"C.R.C.\") and his ill-fated pilgrimag",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-559bbe99a73548ee",
+      "title": "'Fama Fraternitatis' is named in the Wikipedia article 'Hermeticism': The Fama Fraternitatis states that the Brothers of the Fraternity are to profess no other thing than \"to cure the sick, and that g",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-63e5a3b803bb16e8",
+      "title": "Hop-2 (via existing node 'Confessio Fraternitatis'): Wikipedia 'Confessio Fraternitatis' links/names 'Alchemy': See also External links Text of the Confessio Fraternitatis at the Alchemy web site Text",
+      "url": "https://en.wikipedia.org/wiki/Confessio_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-67c3e561ee1e8e93",
+      "title": "'Confessio Fraternitatis' is named in the Wikipedia article 'Fama Fraternitatis': Rosicrucians clearly adopted through the Manifestos the Pythagorean tradition of envisioning objects and ideas in term",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-90848927bb17ca8e",
+      "title": "Wikipedia article 'Fama Fraternitatis' links to 'Freemasonry'",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
+    },
+    {
+      "id": "bcnd-a05337310a4b5a2a",
+      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Fama Fraternitatis': It is thought in occultism that Rosenkreuz's pilgrimage seems to refer to transmutation steps of the Great Work.",
+      "url": "https://en.wikipedia.org/wiki/Fama_Fraternitatis",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-22T02:23:38Z"
     }
   ],
   "discovery_engine": {
@@ -1722,7 +1722,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2365,
+      "nodes": 2366,
       "cells": 278,
       "links": 122,
       "cross_links": 28,
@@ -1735,7 +1735,7 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 39,
+        "science": 40,
         "history": 70,
         "music": 60,
         "sigil": 117,
@@ -1776,7 +1776,8 @@
           "science:group:symbols",
           "science:group:motifs",
           "science:group:claims",
-          "intake:bcnd-ab3d7893dec469ba"
+          "intake:bcnd-ab3d7893dec469ba",
+          "intake:orfree-cdc70680435ba3d7"
         ]
       },
       {
@@ -35262,6 +35263,17 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "url": "https://en.wikipedia.org/wiki/Weather_forecasting"
+      },
+      {
+        "id": "intake:orfree-cdc70680435ba3d7",
+        "corpus": "science",
+        "kind": "intake-candidate",
+        "name": "Weather forecasting relies on mathematical models and numerical methods to predict atmospheric conditions, as detailed in 'Invisible in the Storm: The Role of Mathematics in Unders",
+        "parent": "science",
+        "cite": "corpus_web.db · web_candidates · orfree-cdc70680435ba3d7",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "url": "https://en.wikipedia.org/wiki/Weather_forecasting"
       }
     ],
     "links": [
@@ -37158,30 +37170,40 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-21 8:30 PM ET",
-    "previous_snapshot_et": "2026-12-21 8:00 PM ET",
-    "next_scheduled_et": "2026-12-21 9:00 PM ET",
+    "last_pulse_et": "2026-12-21 9:30 PM ET",
+    "previous_snapshot_et": "2026-12-21 8:30 PM ET",
+    "next_scheduled_et": "2026-12-21 10:00 PM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 2
     },
     "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:intake:orfree-cdc70680435ba3d7",
+        "label": "Weather forecasting relies on mathematical models and numerical methods to predict atmospheric conditions, as detailed in 'Invisible in the Storm: The Role of Mathematics in Unders",
+        "tier": "CANDIDATE",
+        "value": null
+      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 3655,
-        "to": 3978
+        "from": 3978,
+        "to": 5346
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:intake:orfree-cdc70680435ba3d7"
+    ],
+    "note": "2 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
