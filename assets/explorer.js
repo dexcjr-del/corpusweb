@@ -544,6 +544,7 @@
 
       if (e.key === "Escape") {
         if (CURRENT_MODAL) { e.preventDefault(); closeModal(false); return; }
+        if (HX() && HX().closeOverlays && HX().closeOverlays()) { e.preventDefault(); return; }
         var sr = $("cw-search-results");
         if (sr && !sr.hidden) { e.preventDefault(); closeSearch(); if (document.activeElement === inp) inp.blur(); return; }
         var fr = FR();
@@ -581,8 +582,10 @@
       } else if (e.key === "-" || e.key === "_") {
         if (FR() && FR().zoomOut) { e.preventDefault(); FR().zoomOut(); }
       } else if (e.key === "[") {
+        if (HX() && HX().getMode && HX().getMode() === "helix" && HX().stepRung && HX().stepRung(-1)) { e.preventDefault(); return; }
         if (stepInspector(-1)) e.preventDefault();
       } else if (e.key === "]") {
+        if (HX() && HX().getMode && HX().getMode() === "helix" && HX().stepRung && HX().stepRung(1)) { e.preventDefault(); return; }
         if (stepInspector(1)) e.preventDefault();
       }
     });
