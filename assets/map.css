@@ -36,6 +36,7 @@ html, body { margin: 0; padding: 0; }
 .skip-link { position: absolute; left: -999px; top: 8px; background: #fff; color: #000; padding: 8px 12px; z-index: 50; }
 .skip-link:focus { left: 8px; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+[hidden] { display: none !important; }
 
 /* ---- Header ---- */
 .map-top { padding: 10px clamp(12px, 2.5vw, 32px) 4px; }
@@ -381,6 +382,6 @@ html, body { margin: 0; padding: 0; }
 
   .map-main { margin: 8px 12px 0; gap: 10px; }
   .land .ln-name { font-size: 28px; }
-  #map-camera-controls { left: 8px; top: 8px; gap: 4px; }
-  #map-camera-controls button { padding: 0 11px; font-size: 14px; }
+  #map-camera-controls { position: static; padding: 8px 8px 0; justify-content: flex-end; gap: 6px; }
+  #map-camera-controls button { padding: 0 12px; font-size: 14px; }
 }
