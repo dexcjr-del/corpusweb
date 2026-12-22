@@ -1724,3 +1724,19 @@ summary:focus-visible, .land:focus-visible, .arc-hit:focus-visible, .fnode:focus
     margin-left: 0;
   }
 }
+
+/* Strict mode-driven visibility so Atlas elements never bleed into Helix or Cell */
+body[data-cw-mode="helix"] #map-svg,
+body[data-cw-mode="helix"] #landmass-list,
+body[data-cw-mode="helix"] #map-empty,
+body[data-cw-mode="helix"] #drill-nav,
+body[data-cw-mode="helix"] .tier-bar,
+body[data-cw-mode="helix"] .zoom-controls,
+body[data-cw-mode="cell"] #map-svg,
+body[data-cw-mode="cell"] #landmass-list,
+body[data-cw-mode="cell"] #map-empty,
+body[data-cw-mode="cell"] #drill-nav,
+body[data-cw-mode="cell"] .tier-bar,
+body[data-cw-mode="cell"] .zoom-controls {
+  display: none !important;
+}
