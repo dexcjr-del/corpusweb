@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T07:30:23Z",
-  "generated_at_et": "2026-12-22 2:30 AM ET",
+  "generated_at_utc": "2026-12-22T08:00:06Z",
+  "generated_at_et": "2026-12-22 3:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "747313d1b3d1297dc12047ee02884b58f370f42b7f8a16db13b81c894b644514",
+    "corpus_web.db": "b6c4a1a98eda57d44e38540f64ae7a8bce355da907dbf0ae4fb8f7ac6a84ddf2",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 6576,
-    "web_candidates_ungraded": 6212,
+    "web_candidates_ungraded": 6173,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T06:13:26Z",
-    "web_scout_facts_total": 217,
-    "web_scout_facts_graded": 216,
+    "web_scout_facts_total": 252,
+    "web_scout_facts_graded": 251,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -3566,6 +3566,356 @@
       "graded_at": "2026-12-22T06:52:01Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "orfree-0571e903df58b648",
+      "title": "Ancient Mesopotamian religion connects to ancient-history through the Epic of Gilgamesh, c. 2100 BCE, one of the oldest surviving works of literature, preserved on clay tablets from the library of Ashurbanipal at Nineveh",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q21028568"
+    },
+    {
+      "id": "orfree-71924d44becfd2bf",
+      "title": "Roger Penrose co-developed Orchestrated Objective Reduction (Orch-OR) with anesthesiologist Stuart Hameroff in the mid-1990s, proposing that consciousness arises from quantum gravity effects in brain microtubules, linkin",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "id": "orfree-7be6c15e5de78266",
+      "title": "The Gilgamesh flood myth appears on the Standard Babylonian Epic of Gilgamesh, Tablet XI, preserved in the library of Assyrian king Ashurbanipal at Nineveh (7th century BCE), predating the biblical Genesis flood narrativ",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
+    },
+    {
+      "id": "orfree-1188c2f8ed653b7c",
+      "title": "Johannes Kepler's Harmonices Mundi (1619) assigned specific musical intervals to planetary motions—such as the ratio of Saturn's aphelion to perihelion motion—linking sacred-geometry to music through mathematically deriv",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Musica_universalis"
+    },
+    {
+      "id": "orfree-c0f31bf43e15c810",
+      "title": "Roger Penrose co-developed the Orchestrated Objective Reduction (Orch-OR) theory with anesthesiologist Stuart Hameroff, proposing that consciousness arises from quantum computations in microtubules within brain neurons; ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "id": "orfree-d280e3e4ad00c861",
+      "title": "Göbekli Tepe's Pillar 43 (c. 9500 BCE) features a vulture and a headless man interpreted by researchers as a depiction of the constellation Scorpius, linking archaeoastronomy to ancient history.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+    },
+    {
+      "id": "orfree-9cf693d9b5168375",
+      "title": "Ernst Chladni's 1787 publication 'Entdeckungen uber die Theorie des Klanges' documented Chladni figures—visible nodal patterns formed by vibrating plates—which established an experimental link between acoustic vibration ",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Chladni"
+    },
+    {
+      "id": "orfree-3948b49e47274245",
+      "title": "Roger Penrose and anesthesiologist Stuart Hameroff co-developed the Orch-OR theory of consciousness, proposing that quantum computations in microtubules within brain neurons give rise to conscious experience, detailed in",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "id": "orfree-d82f7bd39e02028b",
+      "title": "The Norse mythological cycle Ragnarök describes a great winter (Fimbulwinter) preceding the final battle, which scholars such as Neil Price link to the extreme weather events of 535–536 CE and the subsequent volcanic win",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-3f51270ac8c7cd9b",
+      "title": "Chaos magic, developed in the 1970s by Peter J. Carroll and Ray Sherwin, links to the consciousness corpus through William S. Burroughs' cut-up technique used for 'breaking down the barriers that surround consciousness'.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-74093ec202d47a28",
+      "title": "The Fox sisters of Hydesville, New York, sparked the Spiritualist movement in March 1848 through alleged spirit rappings, a phenomenon later investigated by the Society for Psychical Research founded in London in 1882.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spiritualism_%28beliefs%29"
+    },
+    {
+      "id": "orfree-226cd5e3de94909d",
+      "title": "Rabbi Elijah Benamozegh's 19th-century writings interpreted the Hindu Vedas and Zoroastrian Avesta through Kabbalistic theosophy, creating a documented cross-corpus collision between apocrypha-myth and religion via compa",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-44d8b8363a1a7b59",
+      "title": "The 1975 U.S. Senate Select Committee (Church Committee) investigated Operation MKULTRA, a CIA mind-control program running from the early 1950s to 1973 that drugged unwitting U.S. citizens, linking deep-history to consc",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Church_Committee"
+    },
+    {
+      "id": "orfree-611f57858311a8d2",
+      "title": "Aleister Crowley's Liber AL vel Legis (The Book of the Law), dictated in Cairo in April 1904, contains the central Thelemic injunction 'Do what thou wilt shall be the whole of the Law' (Liber AL, I:40), linking the occul",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-379afec24d80212e",
+      "title": "Archaeoacoustic studies at the 3,000-year-old Chavín de Huántar site in Peru measured how its stone galleries amplify and distort the sound of pututu shell trumpets, linking acoustic physics to ancient Andean ritual arch",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Archaeoacoustics"
+    },
+    {
+      "id": "orfree-4a39809066c58aeb",
+      "title": "Leonardo da Vinci's Vitruvian Man, drawn circa 1490, illustrates the architectural proportions described by the Roman engineer Vitruvius in his treatise De architectura, written circa 15 BCE.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vitruvian_Man"
+    },
+    {
+      "id": "orfree-a016576e4be41e66",
+      "title": "The Fama Fraternitatis (1614), named in the Hermeticism article, states the Brothers of the Rosy Cross are to cure the sick gratis, linking deep-history to religion via the Rosicrucian manifesto.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-7aa3046570ba414d",
+      "title": "Kabbalah's Tree of Life diagram, with its ten sefirot and twenty-two paths, is structurally linked to sacred geometry through its use of the hexagram and interlocking circles, a pattern also found in medieval Islamic geo",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-2f309fdb9f9f819d",
+      "title": "Ernst Chladni published 'Entdeckungen uber die Theorie des Klanges' in 1787, documenting nodal patterns on vibrating plates now called Chladni figures.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cymatics"
+    },
+    {
+      "id": "orfree-6978570630ad1794",
+      "title": "Quantum biology discusses the Penrose-Hameroff 'Orchestrated objective reduction' (Orch-OR) hypothesis, first proposed by physicist Roger Penrose in 'The Emperor's New Mind' (1989) and developed with anesthesiologist Stu",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+    },
+    {
+      "id": "orfree-e2d4a061fe705160",
+      "title": "The lyric video for Taylor Swift's \"Look What You Made Me Do\" (released August 2017) features an ouroboros motif during the chorus, connecting the ancient symbol of the snake eating its own tail to contemporary pop music",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do"
+    },
+    {
+      "id": "orfree-850ce4bcd65ba536",
+      "title": "Cattle mutilation cases reported in the 1970s United States were frequently attributed by conspiracy theorists to UFOs and aliens, linking the phenomenon to UAP strangeness narratives.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cattle_mutilation"
+    },
+    {
+      "id": "orfree-084b21029e4f56be",
+      "title": "The Wikipedia article 'Samaveda' states that all but 75 of its verses have been taken from the Rigveda, connecting apocrypha-myth to religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Samaveda"
+    },
+    {
+      "id": "orfree-6f6ed7ad259a34bd",
+      "title": "Hermeticism, a Hellenistic mysticism associated with Hermes Trismegistus (the Hellenized Egyptian deity Thoth), influenced the symbolic framework of speculative Freemasonry, whose lodges from the 17th–18th centuries inco",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-7b74e522f7cabd92",
+      "title": "The Beatles' 1966 song 'Tomorrow Never Knows' features backmasked tape loops, a technique later scrutinized in 1980s U.S. congressional hearings on alleged hidden messages in rock music, linking the confessionals corpus ",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Backmasking"
+    },
+    {
+      "id": "orfree-4789d13d7a81ca96",
+      "title": "The Atlantis narrative originates in Plato's dialogues Timaeus and Critias, written circa 360 BCE, where the Athenian statesman Solon is said to have learned the story from Egyptian priests at Sais.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-070c3e41279cc7f4",
+      "title": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, coined the term 'flying saucer' and triggered the 1947 UAP wave later investigated by the U.S. Air Force's Project Blue Book.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+    },
+    {
+      "id": "orfree-b2bc7bcb749d5c62",
+      "title": "The Theosophical Society was founded in New York City in 1875 by Helena Blavatsky, Henry Steel Olcott, and William Quan Judge, linking the occult corpus to religion through its stated aim of forming a nucleus of the univ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Theosophy"
+    },
+    {
+      "id": "orfree-f2f883221309818b",
+      "title": "The Samaveda consists of 1,549 verses, primarily drawn from the Rigveda, and contains the earliest known origins of Indian classical music and melody (sama), linking apocryphal texts to the music corpus through its funct",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Samaveda"
+    },
+    {
+      "id": "orfree-8fe26a520535ad70",
+      "title": "The Corpus Hermeticum, a collection of Greek and Latin texts attributed to Hermes Trismegistus, was dated by Isaac Casaubon in 1614 to the 2nd and 3rd centuries CE rather than to the time of Moses, undermining claims of ",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-22d85e66a35d7b5d",
+      "title": "René Descartes identified the pineal gland as the principal seat of the soul and the point of interaction between mind and body in his 1649 work 'The Passions of the Soul', linking neuroanatomy to theories of consciousne",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pineal_gland"
+    },
+    {
+      "id": "orfree-1d7d258479d7df6f",
+      "title": "The 1961 Barney and Betty Hill incident produced the first widely publicized alien abduction narrative, linking uap-strangeness to pop culture through subsequent books and films.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident"
+    },
+    {
+      "id": "orfree-3c72fd4875b7a836",
+      "title": "The Church Committee (United States Senate Select Committee to Study Governmental Operations with Respect to Intelligence Activities), active in 1975–1976, investigated MKUltra and other intelligence programs, linking Se",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1089721"
+    },
+    {
+      "id": "orfree-d63cf1bc1b112ed1",
+      "title": "Close encounter is linked to uap-strangeness through the 1961 Hill abduction case, in which Betty and Barney Hill reported a UFO encounter in New Hampshire, one of the first widely publicized alien abduction claims in UA",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q612596"
+    },
+    {
+      "id": "orfree-0f91b39fd76eb50f",
+      "title": "Pythagoreanism's musica universalis, the mathematical harmony of celestial spheres, influenced Johannes Kepler's Harmonices Mundi (1619), which linked planetary orbits to musical intervals.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T07:32:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
     }
   ],
   "recent_candidates": [
@@ -39366,9 +39716,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 2:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 2:00 AM ET",
-    "next_scheduled_et": "2026-12-22 3:00 AM ET",
+    "last_pulse_et": "2026-12-22 3:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 2:30 AM ET",
+    "next_scheduled_et": "2026-12-22 3:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
