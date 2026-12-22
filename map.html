@@ -64,6 +64,11 @@
 
 <div class="map-toolbar" id="map-toolbar" role="region" aria-label="Map navigation, search, and filters">
   <div class="toolbar-row toolbar-primary">
+    <div class="mode-switcher" id="cw-mode-switcher" role="tablist" aria-label="View mode">
+      <button type="button" class="mode-btn active" role="tab" id="mode-atlas" data-mode="atlas" aria-selected="true" title="Macro Collision Map (1)">✦ Atlas</button>
+      <button type="button" class="mode-btn" role="tab" id="mode-helix" data-mode="helix" aria-selected="false" title="Double-Helix DNA Strand View (2)">🧬 Helix</button>
+      <button type="button" class="mode-btn" role="tab" id="mode-cell" data-mode="cell" aria-selected="false" title="Microscopic Living Cell View (3)">◎ Cell</button>
+    </div>
     <section class="drill-nav" id="drill-nav" aria-label="Drilldown navigation">
       <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
       <div class="drill-controls">
@@ -141,6 +146,8 @@
     </svg>
     <div class="map-empty" id="map-empty" hidden></div>
     <ul class="landmass-list" id="landmass-list" aria-label="Landmasses (keyboard accessible list)"></ul>
+    <div id="helix-stage" class="helix-stage" hidden aria-label="Double-Helix DNA Strand View"></div>
+    <div id="cell-stage" class="cell-stage" hidden aria-label="Microscopic Living Cell View"></div>
   </section>
 
   <aside class="inspector" id="inspector" aria-label="Inspector" aria-live="polite">
@@ -198,6 +205,7 @@
 
 <script src="assets/map.js"></script>
 <script src="assets/fractal.js"></script>
+<script src="assets/helix.js"></script>
 <script src="assets/explorer.js"></script>
 </body>
 </html>

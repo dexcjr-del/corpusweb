@@ -27,6 +27,7 @@
   function $(id) { return document.getElementById(id); }
   function M() { return window.__CORPUSWEB_MAP__; }
   function FR() { return window.__CORPUSWEB_FRACTAL__; }
+  function HX() { return window.__CORPUSWEB_HELIX__; }
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -108,6 +109,7 @@
     var raw = (window.location.hash || "").replace(/^#/, "");
     if (!raw) {
       closeModal(true);
+      if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
       return;
     }
     CURRENT_HASH_SUPPRESS = true;
@@ -120,13 +122,17 @@
         if (idx > 0) extra[decodeURIComponent(kv.slice(0, idx))] = decodeURIComponent(kv.slice(idx + 1));
       });
 
-      if (main === "matrix") {
+      if (main === "view=helix" || main.indexOf("helix=") === 0 || main === "view=cell" || main.indexOf("cell=") === 0) {
+        closeModal(true);
+        if (HX()) HX().applyHash(raw);
+      } else if (main === "matrix") {
         openMatrixModal(true);
       } else if (main.indexOf("path=") === 0) {
         var pair = decodeURIComponent(main.slice(5)).split("__");
         openPathTracerModal(pair[0] || "", pair[1] || "", true);
       } else if (main.indexOf("landmass=") === 0) {
         closeModal(true);
+        if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
         if (FR() && FR().state().path.length) FR().universe();
         var lid = decodeURIComponent(main.slice(9));
         if ((D.landmasses || []).some(function (l) { return l.id === lid; })) {
@@ -134,6 +140,7 @@
         }
       } else if (main.indexOf("bridge=") === 0) {
         closeModal(true);
+        if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
         if (FR() && FR().state().path.length) FR().universe();
         var bid = decodeURIComponent(main.slice(7));
         if ((D.bridges || []).some(function (b) { return b.id === bid; })) {
@@ -141,6 +148,7 @@
         }
       } else if (main.indexOf("pair=") === 0) {
         closeModal(true);
+        if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
         if (FR() && FR().state().path.length) FR().universe();
         var pp = decodeURIComponent(main.slice(5)).split("__");
         if (pp.length === 2) {
@@ -148,6 +156,7 @@
         }
       } else if (main.indexOf("node=") === 0) {
         closeModal(true);
+        if (HX() && HX().getMode() !== "atlas") HX().setMode("atlas", { silent: true });
         var nid = decodeURIComponent(main.slice(5));
         if (FR() && FR().nodes() && FR().nodes()[nid]) {
           FR().teleport(nid);
@@ -545,7 +554,13 @@
 
       if (inField || e.ctrlKey || e.metaKey || e.altKey) return;
 
-      if (e.key === "/") {
+      if (e.key === "1") {
+        if (HX()) { e.preventDefault(); HX().setMode("atlas"); }
+      } else if (e.key === "2") {
+        if (HX()) { e.preventDefault(); HX().setMode("helix"); }
+      } else if (e.key === "3") {
+        if (HX()) { e.preventDefault(); HX().setMode("cell"); }
+      } else if (e.key === "/") {
         e.preventDefault();
         inp.focus();
         inp.select();
@@ -895,6 +910,8 @@
       html += '<button type="button" class="btn-dive-big" data-dive="' + esc(b.from_corpus) + '">⊕ Dive into ' + esc(corpusName(b.from_corpus)) + ' →</button>';
     }
     html += '<button type="button" class="btn-outline" data-trace-pair="' + esc(b.from_corpus) + '|' + esc(b.to_corpus) + '">⇄ Trace route</button>';
+    html += '<button type="button" class="btn-outline btn-dna-action" data-open-helix-bridge="' + esc(b.id) + '">🧬 Open in Helix</button>';
+    html += '<button type="button" class="btn-outline btn-dna-action" data-open-cell-bridge="' + esc(b.id) + '">◎ Inspect Cell</button>';
     html += '</div>';
 
     // Plain-English why & tier_reason
@@ -960,6 +977,16 @@
       btn.addEventListener("click", function () {
         var parts = btn.getAttribute("data-trace-pair").split("|");
         openPathTracerModal(parts[0], parts[1]);
+      });
+    });
+    body.querySelectorAll("[data-open-helix-bridge]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (HX()) HX().openBridgeInHelix(btn.getAttribute("data-open-helix-bridge"));
+      });
+    });
+    body.querySelectorAll("[data-open-cell-bridge]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (HX()) HX().openCell(HX().findBestCellForBridge(btn.getAttribute("data-open-cell-bridge")));
       });
     });
     return true;
@@ -1071,12 +1098,35 @@
   function injectNodeStepper() {
     var fr = FR();
     if (!fr || !fr.state || !fr.state().focus) return;
+    var focusId = fr.state().focus;
     var body = $("insp-body");
-    if (!body || body.querySelector(".stepper-bar")) return;
-    var list = getSteppableNodes();
-    var idx = list.indexOf(fr.state().focus);
-    if (idx < 0 || list.length <= 1) return;
-    body.insertAdjacentHTML("afterbegin", renderStepperBar("Node", idx, list.length));
+    if (!body) return;
+    if (!body.querySelector(".stepper-bar")) {
+      var list = getSteppableNodes();
+      var idx = list.indexOf(focusId);
+      if (idx >= 0 && list.length > 1) {
+        body.insertAdjacentHTML("afterbegin", renderStepperBar("Node", idx, list.length));
+      }
+    }
+    if (!body.querySelector(".node-dna-actions")) {
+      var dnaBar = '<div class="dossier-actions node-dna-actions">' +
+        '<button type="button" class="btn-outline btn-dna-action" data-node-inspect-cell="' + esc(focusId) + '">◎ Inspect Cell</button>' +
+        '<button type="button" class="btn-outline btn-dna-action" data-node-open-helix="' + esc(focusId) + '">🧬 Open in Helix</button>' +
+      '</div>';
+      var anchor = body.querySelector(".stepper-bar");
+      if (anchor) anchor.insertAdjacentHTML("afterend", dnaBar);
+      else body.insertAdjacentHTML("afterbegin", dnaBar);
+      body.querySelectorAll("[data-node-inspect-cell]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (HX()) HX().openCell(btn.getAttribute("data-node-inspect-cell"));
+        });
+      });
+      body.querySelectorAll("[data-node-open-helix]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (HX()) HX().openNodeInHelix(btn.getAttribute("data-node-open-helix"));
+        });
+      });
+    }
   }
 
   function openModal(kicker, title, bodyHtml, hashStr, silent) {
@@ -1112,6 +1162,7 @@
 
   function openShortcutsModal() {
     var rows = [
+      ["1  /  2  /  3", "Switch view mode: 1 = Atlas, 2 = Helix DNA Strand, 3 = Living Cell"],
       ["/", "Focus global search across 2,366 nodes, bridges, themes & leads"],
       ["Esc", "Close open modal, search results, fractal level, or inspector"],
       ["[  ]", "Step to previous / next bridge, landmass, or sibling fractal node"],
