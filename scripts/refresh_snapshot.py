@@ -1401,6 +1401,441 @@ def build(data: dict, where: str, discovery: dict | None, discovery_where: str) 
     return snap
 
 
+# ---------------------------------------------------------------- retire Confessionals as a landmass (Dec 22, 2026)
+# Dexter, Dec 21 2026 10:23 AM ET: remove Confessionals as a corpus on the Corpus Web; keep conf.db
+# read-only as a saved source archive; route its episodes into the fractal topical corpora.
+# The routing of record is Bee's 12-corpus Doctrine backend (corpus_web_doctrine.db, read-only):
+# 950 unique episodes routed to topical corpora/subjects, 254 duplicate ("Reloaded") episodes superseded.
+# This pass rewrites the built snapshot in place:
+#   * drops the Confessionals landmass and its fractal corpus root;
+#   * adds the topical corpora (doctrine routed corpora + evening intake corpora with graded scout facts);
+#   * moves every routed archive episode under its doctrine subject; drops superseded duplicates;
+#   * re-homes phenomenon / place / weather cells under the topical corpus holding most of their episodes;
+#   * re-points bridges and links that touched Confessionals at the topical corpus of their archive rows;
+#   * adds graded scout facts (status 'graded' only) as drill-down nodes of their topical corpus.
+DOCTRINE_DB = os.environ.get("CORPUSWEB_DOCTRINE_DB", "/home/dex/carter-os/data/corpus_web_doctrine.db")
+RETIRED_CORPUS = "confessionals"
+
+TOPICAL_LANDMASSES = [
+    {"id": "cryptids", "name": "Cryptids", "subtitle": "Bigfoot, Dogman, Skinwalkers, Mothman", "color": "#3fb950",
+     "blurb": "Bigfoot/Sasquatch, Dogman, Skinwalkers, Pukwudgies, Mothman, and anomalous creature accounts."},
+    {"id": "extraterrestrial-life", "name": "Extraterrestrial Life", "subtitle": "Aliens · UFOs & UAP · Abductions", "color": "#58a6ff",
+     "blurb": "UFO/UAP sightings, alien encounters, and abduction testimonies routed into fractal topical subjects."},
+    {"id": "paranormal", "name": "Paranormal", "subtitle": "Hauntings, shadow people, NDEs", "color": "#a371f7",
+     "blurb": "Hauntings, poltergeists, shadow people, near-death experiences, and psychic phenomena."},
+    {"id": "high-strangeness", "name": "High Strangeness", "subtitle": "Portals, time slips, reality glitches", "color": "#79c0ff",
+     "blurb": "Interdimensional portals, time slips, missing time, and anomalous reality glitches."},
+    {"id": "conspiracy", "name": "Conspiracy & Hidden History", "subtitle": "Secret projects & cover-ups", "color": "#d2a8ff",
+     "blurb": "Alleged secret military projects, cover-ups, whistleblowers, and hidden history accounts."},
+    {"id": "religion", "name": "Religion", "subtitle": "World religions & religious experience", "color": "#f0883e",
+     "blurb": "Ancient, extinct, and living world religious traditions, religious experiences, and Nephilim/giants lore."},
+    {"id": "occult", "name": "Occult", "subtitle": "Witchcraft, demonology & esoteric practice", "color": "#ff7b72",
+     "blurb": "Occult traditions, witchcraft, demonology, and esoteric/ritual practices."},
+    {"id": "consciousness", "name": "Consciousness", "subtitle": "Mind, awareness & altered states", "color": "#f778ba",
+     "blurb": "Graded research on consciousness, the mind, and altered states."},
+    {"id": "ancient-history", "name": "Ancient History", "subtitle": "Ancient civilizations & records", "color": "#e3b341",
+     "blurb": "Graded research on ancient civilizations, sites, and records."},
+    {"id": "uap-strangeness", "name": "UAP & Strangeness", "subtitle": "UAP reports & anomalous phenomena", "color": "#56d4dd",
+     "blurb": "Graded research on UAP reports and related anomalous phenomena."},
+    {"id": "apocrypha-myth", "name": "Apocrypha & Myth", "subtitle": "Apocryphal texts & mythology", "color": "#d29922",
+     "blurb": "Graded research on apocryphal writings, myth, and legend."},
+    {"id": "sacred-geometry", "name": "Sacred Geometry", "subtitle": "Geometry, proportion & symbolism", "color": "#7ee787",
+     "blurb": "Graded research on sacred geometry, proportion, and symbolic structure."},
+    {"id": "deep-history", "name": "Deep History", "subtitle": "Deep time & hidden chronologies", "color": "#ffa657",
+     "blurb": "Graded research on deep time, lost epochs, and hidden chronologies."},
+]
+_SCOUT_CORPUS_ALIAS = {"pop": "sigil", "time": "history", "half-life": "history"}
+# Graded scout facts still tagged with the retired corpus are routed by subject keyword.
+_RETIRED_TAG_RULES = [
+    ("music", r"album|song|lyric|music|beyonc|matchbox|video"),
+    ("high-strangeness", r"crop circle"),
+    ("uap-strangeness", r"\buap\b|ufo"),
+    ("ancient-history", r"ancient|egypt"),
+]
+
+
+def load_doctrine_routing(path: str | None = None) -> dict:
+    """Read the Confessionals routing of record from the Doctrine DB (read-only)."""
+    path = path or DOCTRINE_DB
+    c = sqlite3.connect("file:" + path + "?mode=ro", uri=True)
+    c.row_factory = sqlite3.Row
+    route, superseded = {}, {}
+    for r in c.execute("select id, corpus_id, parent_id, meta_json, superseded_by from nodes"):
+        rid = r["id"] or ""
+        if rid.startswith("conf_extract:row/"):
+            try:
+                meta = json.loads(r["meta_json"] or "{}")
+            except Exception:  # noqa: BLE001
+                meta = {}
+            orig = str(meta.get("original_node_id") or "")
+            eid = orig.split("/", 1)[1] if "/" in orig else rid.split("/", 1)[1]
+            route[eid] = {"corpus": r["corpus_id"], "subject": r["parent_id"]}
+        if r["superseded_by"]:
+            superseded[rid.split("/", 1)[-1]] = str(r["superseded_by"]).split("/", 1)[-1]
+    subjects = {r["id"]: {"name": r["name"], "parent": r["parent_id"], "corpus": r["corpus_id"], "kind": r["kind"]}
+                for r in c.execute("select id, name, parent_id, corpus_id, kind from nodes where kind in ('subject','sub_corpus','corpus')")}
+    c.close()
+    if not route:
+        raise SystemExit("doctrine routing empty; refusing to publish a snapshot without Confessionals routing")
+    return {"route": route, "superseded": superseded, "subjects": subjects}
+
+
+def _episode_of(nid: str) -> str | None:
+    if nid.startswith("conf:ep:") or nid.startswith("conf:wx:"):
+        return nid.split(":")[2]
+    if nid.startswith("conf:place-ep:"):
+        parts = nid.split(":")
+        return parts[3] if len(parts) > 3 else None
+    return None
+
+
+def _majority(corpora: list[str]) -> str | None:
+    cnt: dict[str, int] = {}
+    for c in corpora:
+        cnt[c] = cnt.get(c, 0) + 1
+    if not cnt:
+        return None
+    return sorted(cnt.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
+def retire_confessionals(snap: dict, routing: dict) -> dict:
+    route, superseded, subjects = routing["route"], routing["superseded"], routing["subjects"]
+
+    def routed_corpus(eid: str | None) -> str | None:
+        if eid is None:
+            return None
+        eid = str(eid)
+        seen = set()
+        while eid in superseded and eid not in seen:
+            seen.add(eid)
+            eid = str(superseded[eid])
+        r = route.get(eid)
+        return r["corpus"] if r else None
+
+    def canonical_episode(eid: str) -> str:
+        seen = set()
+        while eid in superseded and eid not in seen:
+            seen.add(eid)
+            eid = str(superseded[eid])
+        return eid
+
+    report = {"routed_episodes": len(route), "superseded_duplicates": len(superseded),
+              "duplicate_nodes_removed": 0, "episode_nodes_rerouted": 0}
+
+    # ---- landmasses ----
+    old_conf = next((l for l in snap["landmasses"] if l["id"] == RETIRED_CORPUS), None)
+    snap["landmasses"] = [l for l in snap["landmasses"] if l["id"] != RETIRED_CORPUS]
+    present = {l["id"] for l in snap["landmasses"]}
+    for spec in TOPICAL_LANDMASSES:
+        if spec["id"] not in present:
+            snap["landmasses"].append(dict(spec))
+    lm_ids = [l["id"] for l in snap["landmasses"]]
+
+    # ---- graded scout facts by topical corpus (graded rows only) ----
+    scout_by_corpus: dict[str, list[dict]] = {}
+    for f in snap.get("scout_facts", []) or []:
+        tc = (f.get("target_corpus") or "").strip()
+        if tc == RETIRED_CORPUS:
+            text = (f.get("title") or "").lower()
+            tc = next((c for c, p in _RETIRED_TAG_RULES if re.search(p, text)), "high-strangeness")
+            f["target_corpus"] = tc
+            f["routed_from_retired_corpus"] = True
+        tc = _SCOUT_CORPUS_ALIAS.get(tc, tc)
+        if (f.get("status") or "").lower() == "graded":
+            scout_by_corpus.setdefault(tc, []).append(f)
+    for rc in snap.get("recent_candidates", []) or []:
+        if (rc.get("target_corpus") or "") == RETIRED_CORPUS:
+            text = (rc.get("title") or "").lower()
+            rc["target_corpus"] = next((c for c, p in _RETIRED_TAG_RULES if re.search(p, text)), "high-strangeness")
+            rc["routed_from_retired_corpus"] = True
+    cnt = (snap.get("counters") or {}).get("web_candidates_by_target_corpus")
+    if isinstance(cnt, dict) and RETIRED_CORPUS in cnt:
+        cnt["retired-source-archive (routed into topical corpora)"] = cnt.pop(RETIRED_CORPUS)
+
+    # ---- bridges ----
+    bridge_moves = []
+    for b in snap.get("bridges", []) or []:
+        for side in ("from", "to"):
+            if b.get(side + "_corpus") != RETIRED_CORPUS:
+                continue
+            target = None
+            ref = b.get(side + "_ref") or ""
+            phen = None
+            m = re.search(r"phenomenon/([a-z0-9\-]+)", ref)
+            if m:
+                phen = m.group(1)
+            ev_ids = []
+            for e in b.get("evidence") or []:
+                if e.get("corpus") == RETIRED_CORPUS:
+                    mm = re.search(r"(\d+)\s*$", e.get("source") or "")
+                    if mm:
+                        ev_ids.append(mm.group(1))
+            if ev_ids:
+                target = _majority([c for c in (routed_corpus(i) for i in ev_ids) if c])
+            b["_phen"] = phen
+            b[side + "_corpus"] = target or RETIRED_CORPUS  # phenomenon resolved after fractal pass
+            bridge_moves.append(b)
+        for e in b.get("evidence") or []:
+            if e.get("corpus") == RETIRED_CORPUS:
+                mm = re.search(r"(\d+)\s*$", e.get("source") or "")
+                e["corpus"] = (routed_corpus(mm.group(1)) if mm else None) or "archive"
+
+    # ---- fractal ----
+    fx = snap["fractal"]
+    nodes = {n["id"]: n for n in fx["nodes"]}
+    links = fx["links"]
+
+    # corpus roots for topical landmasses
+    for spec in snap["landmasses"]:
+        if spec["id"] not in nodes:
+            nodes[spec["id"]] = {"id": spec["id"], "corpus": spec["id"], "kind": "corpus", "name": spec["name"],
+                                 "subtitle": spec.get("subtitle"), "color": spec.get("color")}
+            nodes[spec["id"]] = {k: v for k, v in nodes[spec["id"]].items() if v is not None}
+
+    # remove superseded duplicate episode nodes; map them to their canonical episode node
+    redirect: dict[str, str] = {}
+    for nid in list(nodes):
+        eid = _episode_of(nid)
+        if eid is None or nodes[nid].get("corpus") != RETIRED_CORPUS:
+            continue
+        if eid in superseded:
+            canon = canonical_episode(eid)
+            tgt = "conf:ep:" + canon
+            redirect[nid] = tgt
+            del nodes[nid]
+            report["duplicate_nodes_removed"] += 1
+
+    # reroute remaining archive episode nodes under their doctrine subject
+    subject_used: dict[str, dict] = {}
+    for nid, n in nodes.items():
+        if n.get("corpus") != RETIRED_CORPUS:
+            continue
+        eid = _episode_of(nid)
+        if eid is None:
+            continue
+        r = route.get(eid)
+        if not r:
+            continue
+        n["corpus"] = r["corpus"]
+        n["routed_from_archive"] = True
+        report["episode_nodes_rerouted"] += 1
+        if nid.startswith("conf:ep:"):
+            subj = r["subject"]
+            if subj in subjects:
+                subject_used[subj] = subjects[subj]
+                n["parent"] = subj
+
+    # doctrine subject / sub-corpus cells
+    def ensure_subject(sid: str) -> None:
+        if sid in nodes or sid not in subjects:
+            return
+        s = subjects[sid]
+        parent = s["parent"] if s["parent"] in subjects and not str(s["parent"]).startswith("corpus:") else s["corpus"]
+        if str(s["parent"] or "").startswith("sub_corpus:"):
+            parent = s["parent"]
+            ensure_subject(parent)
+        kind = "sub-corpus" if s["kind"] == "sub_corpus" else "topic"
+        nodes[sid] = {"id": sid, "corpus": s["corpus"], "kind": kind, "name": s["name"], "parent": parent,
+                      "cite": "Doctrine routing of record (read-only source archive)"}
+    for sid in list(subject_used):
+        ensure_subject(sid)
+
+    # phenomenon / weather / places cells
+    def child_corpora(n: dict) -> list[str]:
+        out = []
+        for cid in n.get("children", []) or []:
+            if cid in redirect:
+                cid = redirect[cid]
+            cn = nodes.get(cid)
+            if cn and cn.get("corpus") != RETIRED_CORPUS:
+                out.append(cn["corpus"])
+            elif cn and cn.get("kind") == "place":
+                out.extend(child_corpora(cn))
+        return out
+
+    phen_corpus: dict[str, str] = {}
+    for nid, n in list(nodes.items()):
+        if n.get("corpus") != RETIRED_CORPUS or n.get("kind") == "corpus":
+            continue
+        if n.get("kind") == "place":
+            tgt = _majority(child_corpora(n)) or "high-strangeness"
+            n["corpus"] = tgt
+    for nid, n in list(nodes.items()):
+        if n.get("corpus") != RETIRED_CORPUS or n.get("kind") == "corpus":
+            continue
+        tgt = _majority(child_corpora(n)) or "high-strangeness"
+        n["corpus"] = tgt
+        if n.get("parent") == RETIRED_CORPUS:
+            n["parent"] = tgt
+        if nid.startswith("conf:phen:"):
+            phen_corpus[nid.split(":", 2)[2]] = tgt
+    # places group: split per topical corpus
+    if "conf:places" in nodes:
+        groups: dict[str, list[str]] = {}
+        for pid in nodes["conf:places"].get("children", []) or []:
+            if pid in nodes:
+                groups.setdefault(nodes[pid]["corpus"], []).append(pid)
+        del nodes["conf:places"]
+        for corp, pids in groups.items():
+            gid = f"{corp}:archive-places"
+            nodes[gid] = {"id": gid, "corpus": corp, "kind": "topic", "name": "Places mentioned", "parent": corp,
+                          "count": len(pids), "cite": "read-only source archive · episode places"}
+            for pid in pids:
+                nodes[pid]["parent"] = gid
+    for nid, n in nodes.items():
+        if isinstance(n.get("cite"), str) and n["cite"].startswith("conf.db"):
+            n["cite"] = n["cite"].replace("conf.db", "read-only source archive")
+    nodes.pop(RETIRED_CORPUS, None)
+
+    # graded scout fact nodes
+    added_scout = 0
+    for corp, facts in scout_by_corpus.items():
+        if corp not in nodes or corp not in lm_ids:
+            continue
+        for f in facts:
+            sid = "scout:" + str(f["id"])
+            if sid in nodes:
+                continue
+            blob = json.dumps(f, ensure_ascii=False)
+            if FENCED_TEXT_RE.search(blob):
+                continue
+            nodes[sid] = {"id": sid, "corpus": corp, "kind": "scout-fact", "name": (f.get("title") or "")[:180],
+                          "parent": corp, "graded_outcome": f.get("graded_outcome"), "status": "graded",
+                          "cite": "corpus_web.db · web_scout_facts · " + str(f["id"])}
+            if f.get("url"):
+                nodes[sid]["url"] = f["url"]
+            added_scout += 1
+    report["graded_scout_fact_nodes_added"] = added_scout
+
+    # rebuild children from parents (archive episode nodes list under subjects; cells keep surviving children)
+    for n in nodes.values():
+        if "children" in n:
+            kept = []
+            for cid in n["children"]:
+                cid2 = redirect.get(cid, cid)
+                if cid2 in nodes and cid2 not in kept:
+                    # keep multi-membership lists (phenomenon / place cells) but follow parent for archive episodes
+                    if cid2.startswith("conf:ep:") and nodes[cid2].get("parent") != n["id"] and n["kind"] in ("topic",) \
+                            and not (n["id"].startswith("conf:phen:") or n["id"].startswith("conf:weather")):
+                        continue
+                    kept.append(cid2)
+            n["children"] = kept
+    for n in list(nodes.values()):
+        p = n.get("parent")
+        if p and p in nodes and n["id"] not in nodes[p].setdefault("children", []):
+            nodes[p]["children"].append(n["id"])
+    for n in nodes.values():
+        if n.get("parent") and n["parent"] not in nodes:
+            n["parent"] = n["corpus"] if n["corpus"] in nodes else None
+            if n["parent"] is None:
+                n.pop("parent", None)
+
+    for nid, n in nodes.items():
+        if nid.startswith("conf:phen:") or nid in ("conf:weather",) or nid.endswith(":archive-places"):
+            n["count"] = len(n.get("children", []) or [])
+        if nid.startswith("conf:place:") and n.get("kind") == "place":
+            n["count"] = len(n.get("children", []) or [])
+
+    # links
+    new_links = []
+    for l in links:
+        for end in ("a", "b"):
+            if l[end] == RETIRED_CORPUS:
+                l[end] = None
+            elif l[end] in redirect:
+                l[end] = redirect[l[end]]
+        if l.get("bridge_ref"):
+            br = next((b for b in snap.get("bridges", []) if b["id"] == l["bridge_ref"]), None)
+        if l["a"] is None or l["b"] is None or l["a"] not in nodes or l["b"] not in nodes or l["a"] == l["b"]:
+            continue
+        if isinstance(l.get("bridge_ref"), str) and l["bridge_ref"].startswith("confessionals:"):
+            l["bridge_ref"] = "archive:" + l["bridge_ref"].split(":", 1)[1]
+        if isinstance(l.get("why"), str) and "confessionals" in l["why"].lower():
+            l["why"] = re.sub(r"\bThe Confessionals corpus\b", "The source archive", l["why"])
+            l["why"] = re.sub(r"\bConfessionals\b", "source archive", l["why"])
+            l["why"] = re.sub(r"\bconfessionals\b", "source archive", l["why"])
+        new_links.append(l)
+    fx["links"] = new_links
+
+    # resolve phenomenon bridges now that phenomenon cells have topical corpora
+    for b in bridge_moves:
+        for side in ("from", "to"):
+            if b.get(side + "_corpus") == RETIRED_CORPUS:
+                phen = b.get("_phen")
+                b[side + "_corpus"] = (phen_corpus.get(phen) if phen else None) or "high-strangeness"
+    for b in snap.get("bridges", []) or []:
+        b.pop("_phen", None)
+        for k in ("id", "from_ref", "to_ref"):
+            if isinstance(b.get(k), str) and b[k].startswith("confessionals:"):
+                b[k] = "archive:" + b[k].split(":", 1)[1]
+        if isinstance(b.get("why"), str):
+            b["why"] = b["why"].replace("Confessionals", "source archive")
+    for b in snap.get("bridges", []) or []:
+        b["touches_silas"] = "silas" in (b.get("from_corpus"), b.get("to_corpus"))
+        b["bridge_count"] = b.get("bridge_count")
+        if b.get("bridge_count") is None:
+            b.pop("bridge_count", None)
+
+    # landmass stats
+    routed_by_corpus: dict[str, int] = {}
+    for r in route.values():
+        routed_by_corpus[r["corpus"]] = routed_by_corpus.get(r["corpus"], 0) + 1
+    for lm in snap["landmasses"]:
+        cid = lm["id"]
+        lm["bridge_count"] = sum(1 for b in snap["bridges"] if cid in (b["from_corpus"], b["to_corpus"]))
+        if any(s["id"] == cid for s in TOPICAL_LANDMASSES):
+            stats = []
+            if routed_by_corpus.get(cid):
+                stats.append({"label": "Archive episodes routed here", "value": routed_by_corpus[cid]})
+            stats.append({"label": "Graded scout facts", "value": len(scout_by_corpus.get(cid, []))})
+            stats.append({"label": "Drill-down nodes", "value": sum(1 for n in nodes.values() if n["corpus"] == cid)})
+            lm["stats"] = stats
+            tc = (snap.get("counters") or {}).get("web_candidates_by_target_corpus") or {}
+            lm["candidates_targeted"] = tc.get(cid, 0)
+    snap["counters"]["landmasses"] = len(snap["landmasses"])
+    snap["counters"]["cross_corpus_bridges"] = len(snap["bridges"])
+    snap["counters"]["bridges_touching_silas"] = sum(1 for b in snap["bridges"] if b["touches_silas"])
+    snap["bridge_tier_counts"] = {t: sum(1 for b in snap["bridges"] if b["tier"] == t) for t in TIER_LABEL}
+
+    # fractal counts / depth
+    fx["nodes"] = list(nodes.values())
+    depth: dict[str, int] = {}
+
+    def dep(nid, d=0):
+        depth[nid] = d
+        for ch in nodes[nid].get("children", []) or []:
+            if ch in nodes and ch not in depth:
+                dep(ch, d + 1)
+    for lid in lm_ids:
+        if lid in nodes:
+            dep(lid, 0)
+    cross = [l for l in fx["links"] if l["scope"] == "cross"]
+    fx["counts"] = {
+        "nodes": len(nodes),
+        "cells": sum(1 for n in nodes.values() if n["kind"] in ("topic", "family", "domain", "testament", "lead-group", "place", "sub-corpus")),
+        "links": len(fx["links"]),
+        "cross_links": len(cross), "internal_links": len(fx["links"]) - len(cross),
+        "cross_by_tier": {t: sum(1 for l in cross if l["tier"] == t) for t in TIER_LABEL},
+        "by_corpus": {lid: sum(1 for n in nodes.values() if n["corpus"] == lid) for lid in lm_ids},
+    }
+    fx["max_depth"] = max(depth.values()) if depth else 0
+    wr = fx.get("weather_report")
+    if isinstance(wr, dict) and "confessionals_term_hits" in wr:
+        wr["archive_weather_term_hits"] = wr.pop("confessionals_term_hits")
+    report["retired_landmass_present_before"] = old_conf is not None
+    snap["corpus_retirement"] = {
+        "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
+        "routing_of_record": "Corpus Web Doctrine backend (12 topical corpora, source archive routed)",
+        **report,
+    }
+    notes = snap.setdefault("honesty_notes", [])
+    note = ("Confessionals is retired as a corpus: its read-only source archive episodes are routed into topical corpora, "
+            "and duplicate rebroadcast episodes are superseded.")
+    if note not in notes:
+        notes.append(note)
+    return snap
+
+
 def audit(snap: dict) -> list[str]:
     problems = []
     txt = json.dumps(snap, ensure_ascii=False)
@@ -1414,6 +1849,14 @@ def audit(snap: dict) -> list[str]:
     for b in snap["bridges"]:
         if b["tier"] not in TIER_LABEL:
             problems.append("bad tier " + b["id"])
+        if RETIRED_CORPUS in (b.get("from_corpus"), b.get("to_corpus")):
+            problems.append("retired corpus on bridge " + b["id"])
+    if any(l["id"] == RETIRED_CORPUS for l in snap["landmasses"]):
+        problems.append("retired corpus still a landmass")
+    for n in (snap.get("fractal") or {}).get("nodes", []):
+        if n.get("corpus") == RETIRED_CORPUS or n.get("id") == RETIRED_CORPUS:
+            problems.append("retired corpus still a fractal corpus: " + n["id"])
+            break
     return problems
 
 
@@ -1431,6 +1874,7 @@ def main() -> None:
     nemo = load_nemo_verdicts()
     snap = build(data, where, disc, dwhere)
     snap["fractal"] = build_fractal(data, snap, disc, nemo)
+    snap = retire_confessionals(snap, load_doctrine_routing())
     snap["schema"] = "corpusweb.collision-map-snapshot/2"
     prev = None
     prev_path = Path(args.prev) if args.prev else Path(args.out)
