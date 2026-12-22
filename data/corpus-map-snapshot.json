@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T10:30:29Z",
-  "generated_at_et": "2026-12-22 5:30 AM ET",
+  "generated_at_utc": "2026-12-22T11:00:25Z",
+  "generated_at_et": "2026-12-22 6:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b03421de7a0500d06e7b8abcc1f02a05e8df0e4aa7ff9dafc80856b13730e1c9",
+    "corpus_web.db": "26c3e70bfc4bb80989a62827d44e38e770a0a137766ef86cb9cbf156d42a7aea",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 7637,
-    "web_candidates_ungraded": 7033,
+    "web_candidates_ungraded": 6984,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
-    "web_scout_facts_total": 384,
-    "web_scout_facts_graded": 383,
+    "web_scout_facts_total": 416,
+    "web_scout_facts_graded": 415,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -5236,6 +5236,326 @@
       "graded_at": "2026-12-22T10:09:48Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+    },
+    {
+      "id": "orfree-aaa365e3b6b8998e",
+      "title": "Lady Gaga's 2011 song 'Judas' explicitly references the biblical figure Judas Iscariot and the betrayal of Jesus, using the New Testament narrative as a metaphor for a destructive romantic relationship.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+    },
+    {
+      "id": "orfree-591eeb074fba886e",
+      "title": "Aleister Crowley's Thelema, articulated in The Book of the Law (1904), employs the unicursal hexagram as a central sigil, later adopted by the Ordo Templi Orientis (O.T.O.) which Crowley led from 1925 as its outer head.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-29d8c33d7f1ccab9",
+      "title": "Pumapunku's Gate of the Sun monolith features a central 'weeping god' flanked by 48 winged effigies arranged in a sacred-geometry grid, a motif compared by researchers to Andean cosmological diagrams; the site dates to c",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku"
+    },
+    {
+      "id": "orfree-87fdf2ec70ca4106",
+      "title": "The Gate of the Sun at Tiwanaku, dated to c. 200 BCE–200 CE, features the 'Weeping God' or Staff God iconography, linking the ancient-history corpus to the apocrypha-myth corpus through shared Andean religious symbolism.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "id": "orfree-33b94aebabde1181",
+      "title": "Ancient Celtic religion (Q263031) is linked to the Coligny calendar, a 2nd-century CE bronze tablet discovered in 1897 near Coligny, Ain, France, which records a lunisolar year with month names such as Samonios and equin",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q263031"
+    },
+    {
+      "id": "orfree-74b51daa0771b800",
+      "title": "Plato's Timaeus (c. 360 BCE) associates the classical elements with Platonic solids: earth with the cube, air with the octahedron, water with the icosahedron, and fire with the tetrahedron, forming a geometric basis for ",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Timaeus_%28dialogue%29"
+    },
+    {
+      "id": "orfree-b8ebc81a12be9054",
+      "title": "Psilocybin was isolated from Psilocybe mexicana by Albert Hofmann at Sandoz Laboratories in 1958, linking the science corpus to the history of chemistry and consciousness research.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin"
+    },
+    {
+      "id": "orfree-59fd572fee365df7",
+      "title": "The U.S. Department of Defense established the All-domain Anomaly Resolution Office (AARO) to collect and analyze UAP data, linking the phenomenon of UFOs to government confessionals and official disclosure programs.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-efa5e23cc00f6573",
+      "title": "Ancient Celtic religion is linked to the Coligny calendar, a bronze lunisolar calendar discovered in 1897 near Coligny, France, dated to the 2nd century CE, which uses Celtic month names such as Samonios.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q263031"
+    },
+    {
+      "id": "orfree-578e33096767fb91",
+      "title": "The Old Norse poem Völuspá in the Poetic Edda, compiled in the 13th century Codex Regius, describes Ragnarök as the final battle between the gods and their enemies, linking the apocrypha-myth corpus to the ancient-histor",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-d22a35a9df0625ea",
+      "title": "Gnosticism emerged in the 1st and 2nd centuries CE within early Christian and Jewish contexts, featuring texts such as the Gospel of Thomas discovered among the Nag Hammadi library in 1945.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-0358e6fe103ab9a4",
+      "title": "The Eleusinian Mysteries at Eleusis, attested from the Mycenaean period (c. 1600–1100 BCE), involved initiates drinking kykeon, a barley-based beverage that modern researchers hypothesize may have contained ergot, a psyc",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion"
+    },
+    {
+      "id": "orfree-42ed8062e48178c0",
+      "title": "A 2014 Imperial College London psilocybin study led by Robin Carhart-Harris found that psilocybin decreases activity and connectivity in the brain's Default Mode Network, correlating with ego dissolution, linking the con",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Default_mode_network"
+    },
+    {
+      "id": "orfree-87b8c53a9a480856",
+      "title": "A 2011 fMRI study by Carhart-Harris et al. at Imperial College London measured decreased activity in the brain's default mode network (medial prefrontal cortex and posterior cingulate cortex) under psilocybin, correlatin",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience"
+    },
+    {
+      "id": "orfree-0b44079ee1270cc4",
+      "title": "Aleister Crowley's Thelema, founded in 1904 with the reception of 'The Book of the Law' in Cairo, incorporates Egyptian deities such as Nuit and Hadit, creating a syncretic link between modern occult religion and ancient",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-0329da36a1ecf754",
+      "title": "Wilfred Bion developed the theory of 'container-contained' in psychoanalysis, which cognitive scientists later applied to models of emotional regulation and parent-infant attachment, linking psychoanalytic science to emp",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Wilfred_Bion"
+    },
+    {
+      "id": "orfree-74ced1a87153d92d",
+      "title": "Hermeticism, rooted in Hellenistic Egypt (c. 2nd-3rd century CE) and revived by the 15th-century Florentine Platonic Academy under Marsilio Ficino, connects ancient religious texts (Corpus Hermeticum) to deep-history int",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-237899c363b2098c",
+      "title": "The Poetic Edda poem 'Völuspá' describes the cosmic tree Yggdrasil as an evergreen ash standing over the well of Urðr, a sacred-geometry axis mundi motif mirrored in the Kabbalistic Tree of Life's central pillar linking ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-491936a629dbf35e",
+      "title": "Greco-Roman authors such as Julius Caesar in his Commentarii de Bello Gallico (mid-1st century BCE) described Druids as priests, judges, and teachers of ancient Celtic religion, including doctrines of soul transmigration",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Druid"
+    },
+    {
+      "id": "orfree-657614fee16fd082",
+      "title": "The Mothman entity was reportedly sighted near Point Pleasant, West Virginia, between November 12, 1966 and December 15, 1967, coinciding with the collapse of the Silver Bridge on December 15, 1967, an event later tied i",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mothman"
+    },
+    {
+      "id": "orfree-6349479e3b86166e",
+      "title": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888, a Western occult order whose Kabbalistic teachings influenced 20th-century consciousness studies and modern occultism.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-45ae784c80111a14",
+      "title": "Sam Altman co-founded OpenAI, which released the AI music-generation model Jukebox in 2020, trained on a dataset of 1.2 million songs including artists such as Katy Perry and the Beatles.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+    },
+    {
+      "id": "orfree-63b8aa5ddacce478",
+      "title": "Demis Hassabis co-founded DeepMind in 2010; its AlphaGo program defeated Lee Sedol at Go in 2016, and Hassabis has published research linking reinforcement learning to dopamine signaling in the human brain.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Demis_Hassabis"
+    },
+    {
+      "id": "orfree-d89000adbbcd5c88",
+      "title": "Loretta Lynn's 1970 song 'Coal Miner's Daughter' was adapted into a 1980 biographical film starring Sissy Spacek, who won the Academy Award for Best Actress for the role.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Loretta_Lynn"
+    },
+    {
+      "id": "orfree-043a3033d957a1bd",
+      "title": "The Wikipedia article 'Fairy' documents the 1917 Cottingley Fairies photographs, where two girls claimed to photograph fairies, linking folkloric entities to early 20th-century paranormal strangeness.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fairy"
+    },
+    {
+      "id": "orfree-f8ff773cf50fb801",
+      "title": "Freemasonry traces its organized origins to the formation of the first Grand Lodge in London in 1717, and its symbolic use of the square and compasses intersects with sacred-geometry traditions in architectural design.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "orfree-c14b44fbe799b1d9",
+      "title": "The golden ratio, approximately 1.618, was described by Euclid in his Elements (c. 300 BCE) as the 'extreme and mean ratio,' and this proportion underlies sacred-geometry designs in religious architecture such as the Par",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Golden_ratio"
+    },
+    {
+      "id": "orfree-6be1b1a0861f556d",
+      "title": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888 and translated The Key of Solomon and The Book of the Sacred Magic of Abramelin the Mage, ceremonial magic texts that influenced l",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Liddell_MacGregor_Mathers"
+    },
+    {
+      "id": "orfree-0bf0cb6773b7786b",
+      "title": "Ronnie James Dio (1942–2010), vocalist of the band Elf and later Black Sabbath, popularized the 'horns' hand gesture in rock and pop culture, a sign with contested roots in occult and apotropaic symbolism.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q185151"
+    },
+    {
+      "id": "orfree-86b087e6929d4a94",
+      "title": "Cochrane's Craft, founded by Roy Bowers in the 1960s, is a tradition of Neopagan witchcraft that emphasizes the Horned God and the Mother Goddess, linking the occult corpus to modern pagan religious history.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11899858"
+    },
+    {
+      "id": "orfree-87ecc004ba99051d",
+      "title": "Rudolf Steiner's lecture cycle 'The Gospel of John' (1908–1909) interprets the Logos prologue through the lens of consciousness evolution, linking consciousness to religion via anthroposophical exegesis of a New Testamen",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anthroposophy"
+    },
+    {
+      "id": "orfree-f8d97a45da918d1a",
+      "title": "The vesica piscis geometry of the overlapping circles grid underlies the ground plan and architectural proportions of Chartres Cathedral (begun 1194 CE), a sacred-geometry principle applied in medieval Christian religiou",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T10:48:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid"
     }
   ],
   "recent_candidates": [
@@ -41036,9 +41356,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 5:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 5:00 AM ET",
-    "next_scheduled_et": "2026-12-22 6:00 AM ET",
+    "last_pulse_et": "2026-12-22 6:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 5:30 AM ET",
+    "next_scheduled_et": "2026-12-22 6:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -41046,20 +41366,11 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 6910,
-        "to": 7637
-      }
-    ],
+    "recent_mutations": [],
     "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
