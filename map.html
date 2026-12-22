@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Corpus Web Collision Map — sovereign corpus landmasses including Silas, cross-corpus bridges labeled by proof tier, and honest candidate vs graded counts.">
+<meta name="description" content="Corpus Web Collision Map — sovereign corpus landmasses including Silas, cross-corpus bridges labeled by proof tier, interactive drill-downs, proof-tier matrix, and cross-corpus path tracer.">
 <title>Corpus Web — Collision Map</title>
 <link rel="canonical" href="https://corpusweb.org/map.html">
 <meta property="og:site_name" content="Corpus Web">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Corpus Web — Collision Map">
-<meta property="og:description" content="Where separate corpora collide: sovereign landmasses including Silas, cross-corpus bridges labeled by proof tier, and honest candidate vs graded counts.">
+<meta property="og:description" content="Where separate corpora collide: sovereign landmasses including Silas, cross-corpus bridges labeled by proof tier, interactive drill-downs, and transparent candidate vs graded counts.">
 <meta property="og:url" content="https://corpusweb.org/map.html">
 <meta property="og:image" content="https://corpusweb.org/assets/og-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Corpus Web — Collision Map">
-<meta name="twitter:description" content="Sovereign corpus landmasses including Silas, cross-corpus bridges labeled by proof tier, and transparent candidate vs graded counts.">
+<meta name="twitter:description" content="Sovereign corpus landmasses including Silas, cross-corpus bridges labeled by proof tier, interactive drill-downs, and transparent candidate vs graded counts.">
 <meta name="twitter:image" content="https://corpusweb.org/assets/og-preview.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -45,10 +45,10 @@
       <h1>Where separate corpora <em>collide</em></h1>
       <details class="how-to-read">
         <summary>How to read</summary>
-        <p>Each glowing landmass is one corpus. A line between two landmasses is a <strong>bridge</strong>: the same person, place, motif, or question appears in both. Tap a landmass or bridge to inspect its provenance and proof tier. Double-tap a landmass, or press <strong>Dive in</strong>, to zoom inside its micro-universe. <strong>Silas</strong> is sovereign and keeps its own manuscript proof standard.</p>
+        <p>Each glowing landmass is one corpus. A line between two landmasses is a <strong>bridge</strong>: the same person, place, motif, or question appears in both. Tap a landmass or bridge to inspect its dossier, provenance, and proof tier. Press <strong>/</strong> to search all 2,366 nodes, bridges, themes, and leads, or open <strong>Matrix</strong> and <strong>Path Tracer</strong> to explore cross-corpus routes. <strong>Silas</strong> is sovereign and keeps its own manuscript proof standard.</p>
       </details>
     </div>
-    <p class="map-tagline">Sovereign corpus landmasses joined by proof-tiered bridges — tap to inspect, double-tap to dive inside.</p>
+    <p class="map-tagline">Sovereign corpus landmasses joined by proof-tiered bridges — click anything to drill down, trace paths, or copy a deep link.</p>
   </div>
 </header>
 
@@ -62,7 +62,7 @@
   <div class="counter-stamp" id="c-stamp">Loading snapshot…</div>
 </section>
 
-<div class="map-toolbar" id="map-toolbar" role="region" aria-label="Map navigation and filters">
+<div class="map-toolbar" id="map-toolbar" role="region" aria-label="Map navigation, search, and filters">
   <div class="toolbar-row toolbar-primary">
     <section class="drill-nav" id="drill-nav" aria-label="Drilldown navigation">
       <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
@@ -74,17 +74,46 @@
       </div>
     </section>
 
-    <section class="growth" id="growth" aria-label="House Growth Pulse">
-      <button type="button" class="growth-toggle" id="growth-toggle" aria-expanded="false" aria-controls="growth-body">
-        <span class="growth-dot" aria-hidden="true"></span>
-        <strong>Pulse</strong>
-        <span class="growth-summary" id="growth-summary">Loading&hellip;</span>
-        <span class="growth-caret" aria-hidden="true">&#9662;</span>
-      </button>
-    </section>
+    <div class="toolbar-tools">
+      <button type="button" class="tool-btn" id="btn-matrix" title="Open the Proof-Tier Matrix across all corpus pairs">&#9638; Matrix</button>
+      <button type="button" class="tool-btn" id="btn-path-tracer" title="Trace cross-corpus paths between any two corpora or nodes">&#8644; Path Tracer</button>
+      <section class="growth" id="growth" aria-label="House Growth Pulse">
+        <button type="button" class="growth-toggle" id="growth-toggle" aria-expanded="false" aria-controls="growth-body">
+          <span class="growth-dot" aria-hidden="true"></span>
+          <strong>Pulse</strong>
+          <span class="growth-summary" id="growth-summary">Loading&hellip;</span>
+          <span class="growth-caret" aria-hidden="true">&#9662;</span>
+        </button>
+      </section>
+    </div>
   </div>
 
   <div class="growth-body" id="growth-body" hidden></div>
+
+  <section class="search-bar" id="cw-search-bar" aria-label="Global search and filters">
+    <div class="search-input-wrap">
+      <span class="search-icon" aria-hidden="true">&#8981;</span>
+      <input type="search" id="cw-search-input" class="cw-search-input" placeholder="Search 2,366 nodes, bridges, themes, scout facts, leads… (press /)" autocomplete="off" aria-label="Search nodes, bridges, themes, scout facts, and candidates" aria-controls="cw-search-results" aria-expanded="false">
+      <button type="button" id="cw-search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div class="search-filters">
+      <select id="cw-filter-corpus" class="cw-select" aria-label="Filter search by corpus">
+        <option value="ALL">All corpora</option>
+      </select>
+      <select id="cw-filter-kind" class="cw-select" aria-label="Filter search by kind">
+        <option value="ALL">All kinds</option>
+      </select>
+      <select id="cw-filter-tier" class="cw-select" aria-label="Filter search by proof tier">
+        <option value="ALL">All tiers</option>
+        <option value="DOCUMENTED">Documented</option>
+        <option value="ATTESTED">Attested</option>
+        <option value="ASSERTED">Asserted</option>
+        <option value="CANDIDATE">Candidate (ungraded)</option>
+      </select>
+    </div>
+    <div class="search-results" id="cw-search-results" role="listbox" aria-label="Search results" hidden></div>
+  </section>
 
   <section class="tier-bar" aria-label="Filter by proof tier">
     <span class="tier-bar-label">Tier:</span>
@@ -116,18 +145,29 @@
   <aside class="inspector" id="inspector" aria-label="Inspector" aria-live="polite">
     <div class="inspector-head">
       <span class="inspector-kicker" id="insp-kicker">HOW TO READ THIS MAP</span>
-      <button type="button" class="insp-close" id="insp-close" aria-label="Clear selection" hidden>✕</button>
+      <div class="insp-head-actions">
+        <button type="button" class="insp-copy-btn" id="insp-copy-link" title="Copy shareable link to this view" hidden>Copy Link</button>
+        <button type="button" class="insp-close" id="insp-close" aria-label="Clear selection" hidden>✕</button>
+      </div>
     </div>
     <div class="inspector-body" id="insp-body"></div>
   </aside>
 </main>
 
-<section class="ticker" aria-label="Bridges and findings ticker">
+<section class="ticker" id="explorer-bottom" aria-label="Bridges, scout facts, and recent candidates">
   <div class="ticker-head">
-    <h2>Bridges &amp; leads</h2>
+    <div class="ticker-tabs" role="tablist" aria-label="Explore bridges, scout facts, and candidates">
+      <button type="button" class="ticker-tab active" role="tab" id="tab-bridges" aria-selected="true" aria-controls="panel-bridges">Bridges <span class="tab-count" id="tab-count-bridges"></span></button>
+      <button type="button" class="ticker-tab" role="tab" id="tab-scout" aria-selected="false" aria-controls="panel-scout">Scout Facts <span class="tab-count" id="tab-count-scout"></span></button>
+      <button type="button" class="ticker-tab" role="tab" id="tab-candidates" aria-selected="false" aria-controls="panel-candidates">Recent Candidates <span class="tab-count" id="tab-count-candidates"></span></button>
+    </div>
     <span class="ticker-note" id="ticker-note"></span>
   </div>
-  <ol class="ticker-list" id="ticker-list"></ol>
+  <div id="panel-bridges" role="tabpanel" aria-labelledby="tab-bridges">
+    <ol class="ticker-list" id="ticker-list"></ol>
+  </div>
+  <div id="panel-scout" role="tabpanel" aria-labelledby="tab-scout" hidden></div>
+  <div id="panel-candidates" role="tabpanel" aria-labelledby="tab-candidates" hidden></div>
 </section>
 
 <footer class="map-footer">
@@ -135,7 +175,24 @@
   <p>Read-only snapshot of the corpus stores. Nothing on this page is personal, financial, Care, or Disclosure content. <a href="index.html?view=observatory">Open the Observatory view →</a></p>
 </footer>
 
+<div class="cw-modal-backdrop" id="cw-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cw-modal-title">
+  <div class="cw-modal">
+    <div class="cw-modal-head">
+      <div>
+        <span class="cw-modal-kicker" id="cw-modal-kicker">EXPLORER</span>
+        <h2 id="cw-modal-title"></h2>
+      </div>
+      <div class="cw-modal-actions">
+        <button type="button" class="insp-copy-btn" id="cw-modal-copy">Copy Link</button>
+        <button type="button" class="insp-close" id="cw-modal-close" aria-label="Close dialog">✕</button>
+      </div>
+    </div>
+    <div class="cw-modal-body" id="cw-modal-body"></div>
+  </div>
+</div>
+
 <script src="assets/map.js"></script>
 <script src="assets/fractal.js"></script>
+<script src="assets/explorer.js"></script>
 </body>
 </html>

@@ -678,7 +678,7 @@
   function renderUniverseInspector() {
     // add Dive in buttons to the L0 inspector when a landmass is selected
     var sel = window.__CORPUSWEB_MAP__ && window.__CORPUSWEB_MAP__.selected();
-    if (sel && sel.type === "land" && N[sel.id]) {
+    if (sel && sel.type === "land" && N[sel.id] && !body.querySelector("[data-dive]")) {
       var body = $("insp-body");
       if (body && !body.querySelector("[data-dive]")) {
         var div = document.createElement("div");
@@ -728,6 +728,8 @@
     if (!n) return;
     $("insp-kicker").textContent = "L3 · DEEP NODE";
     $("insp-close").hidden = false;
+    var cpBtn = $("insp-copy-link"); if (cpBtn) cpBtn.hidden = false;
+    if (!highlightOnly) document.dispatchEvent(new CustomEvent("corpusweb:node", { detail: { id: id } }));
     var html = "<h2>" + esc(n.name) + "</h2>";
     html += '<div class="badge-row">' + badge(n.tier) + (n.nemo_promoted ? '<span class="badge PROMOTED">PROMOTED</span>' : "") + '<span class="muted">' + esc(cname(n.corpus)) + " · " + esc(n.kind) + "</span></div>";
     if (n.note) html += "<p>" + esc(n.note) + "</p>";
@@ -736,17 +738,27 @@
     html += '<dl class="kv">';
     if (n.cite) html += "<dt>Citation</dt><dd>" + esc(n.cite) + "</dd>";
     if (n.store_grade) html += "<dt>Store grade</dt><dd>" + esc(n.store_grade) + "</dd>";
+    if (n.role) html += "<dt>Role</dt><dd>" + esc(n.role) + "</dd>";
+    if (n.system) html += "<dt>System</dt><dd>" + esc(n.system) + "</dd>";
+    if (n.medium) html += "<dt>Medium</dt><dd>" + esc(n.medium) + "</dd>";
+    if (n.years) html += "<dt>Years</dt><dd>" + esc(n.years) + "</dd>";
+    if (n.era) html += "<dt>Era</dt><dd>" + esc(n.era) + "</dd>";
+    if (n.said_on) html += "<dt>Said on</dt><dd>" + esc(n.said_on) + "</dd>";
+    if (n.target) html += "<dt>Target</dt><dd>" + esc(n.target) + "</dd>";
     if (n.published) html += "<dt>Published</dt><dd>" + esc(n.published) + "</dd>";
     if (n.account) html += "<dt>Account</dt><dd>" + esc(n.account) + "</dd>";
     if (n.phenomena) html += "<dt>Phenomena</dt><dd>" + esc(n.phenomena.map(function (p) { return p.replace(/-/g, " "); }).join(", ")) + "</dd>";
     if (n.weather_terms) html += "<dt>Weather terms</dt><dd>" + esc(n.weather_terms.join(", ")) + "</dd>";
     if (n.count != null) html += "<dt>Count</dt><dd>" + fmt(n.count) + "</dd>";
-    if (n.source_note) html += "<dt>Source note</dt><dd>" + esc(n.source_note) + "</dd>";
     if (n.verse_links) html += "<dt>Verse links</dt><dd>" + fmt(n.verse_links) + "</dd>";
+    if (n.source_note) html += "<dt>Source note</dt><dd>" + esc(n.source_note) + "</dd>";
     html += "<dt>Path</dt><dd>" + chain(id).map(function (c) { return esc(N[c].name); }).join(" › ") + "</dd>";
     html += "</dl>";
     var u = safeUrl(n.url);
-    if (u) html += '<p><a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">Public source ↗</a></p>';
+    html += '<div class="node-action-row">' +
+      (u ? '<a class="btn-outline" href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">Public source ↗</a>' : "") +
+      '<button type="button" class="btn-outline" data-trace-from="' + esc(id) + '">⇄ Trace path from here</button>' +
+      '</div>';
     if (n.episode_ref && N[n.episode_ref]) html += '<p><button type="button" class="drill-btn" data-goto="' + esc(n.episode_ref) + '">Open this episode in its phenomenon cell</button></p>';
     var internal = LINKS.filter(function (l) { return l.scope === "internal" && (l.a === id || l.b === id); });
     html += "<h3>Internal neighbours (" + internal.length + ")</h3>";
@@ -872,7 +884,12 @@
       gt.setAttribute("aria-expanded", open ? "true" : "false");
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && F.path.length) goUp();
+      if (e.key === "Escape" && F.path.length) {
+        var modal = $("cw-modal");
+        var sr = $("cw-search-results");
+        if ((modal && !modal.hidden) || (sr && !sr.hidden)) return;
+        goUp();
+      }
     });
   }
   wireControls();
@@ -880,7 +897,12 @@
 
   window.__CORPUSWEB_FRACTAL__ = {
     state: function () { return { path: F.path.slice(), focus: F.focus, tier: F.tier }; },
-    dive: diveInto, teleport: teleport, up: goUp,
+    dive: diveInto,
+    teleport: teleport,
+    up: goUp,
+    universe: goUniverse,
+    nodes: function () { return N; },
+    links: function () { return LINKS; },
     counts: function () { return D && D.fractal ? D.fractal.counts : null; }
   };
 })();

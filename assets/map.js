@@ -17,7 +17,7 @@
     sigil:         { x: 500, y: 585, rx: 140, ry: 84 }
   };
 
-  var state = { data: null, tier: "ALL", selected: null };
+  var state = { data: null, tier: "ALL", selected: null, pathPairs: [] };
 
   function $(id) { return document.getElementById(id); }
   function el(name, attrs, text) {
@@ -150,6 +150,7 @@
       hit.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectPair(k); } });
       grp.appendChild(hit);
       if (state.selected && state.selected.type === "pair" && state.selected.key === k) main.classList.add("selected");
+      if (state.pathPairs && state.pathPairs.indexOf(k) !== -1) { main.classList.add("path-active"); grp.classList.add("path-active"); }
       if (state.selected && state.selected.type === "bridge") {
         var sb = state.data.bridges.find(function (x) { return x.id === state.selected.id; });
         if (sb && pairKey(sb.from_corpus, sb.to_corpus) === k) main.classList.add("selected");
@@ -372,6 +373,11 @@
 
   function renderInspector() {
     var s = state.selected;
+    var copyBtn = $("insp-copy-link");
+    if (copyBtn) copyBtn.hidden = !s;
+    if (window.__CORPUSWEB_EXPLORER__ && typeof window.__CORPUSWEB_EXPLORER__.renderInspector === "function") {
+      if (window.__CORPUSWEB_EXPLORER__.renderInspector(s)) return;
+    }
     if (!s) return renderDefaultInspector();
     if (s.type === "land") return renderLandInspector(s.id);
     if (s.type === "bridge") return renderBridgeInspector(s.id);
@@ -398,9 +404,13 @@
 
   // ------------------------------------------------------------- selection + filter
   function rerender() { renderArcs(); renderLands(); renderInspector(); renderTicker(); }
-  function selectLand(id) { state.selected = { type: "land", id: id }; rerender(); scrollInspector(); }
-  function selectBridge(id) { state.selected = { type: "bridge", id: id }; rerender(); scrollInspector(); }
-  function selectPair(k) { state.selected = { type: "pair", key: k }; rerender(); scrollInspector(); }
+  function emitSelect(opts) {
+    document.dispatchEvent(new CustomEvent("corpusweb:select", { detail: { selected: state.selected, silent: !!(opts && opts.silent) } }));
+  }
+  function selectLand(id, opts) { state.selected = { type: "land", id: id, tab: (opts && opts.tab) || "overview" }; rerender(); if (!(opts && opts.noScroll)) scrollInspector(); emitSelect(opts); }
+  function selectBridge(id, opts) { state.selected = { type: "bridge", id: id }; rerender(); if (!(opts && opts.noScroll)) scrollInspector(); emitSelect(opts); }
+  function selectPair(k, opts) { state.selected = { type: "pair", key: k }; rerender(); if (!(opts && opts.noScroll)) scrollInspector(); emitSelect(opts); }
+  function clearSelection(opts) { state.selected = null; rerender(); emitSelect(opts); }
   function scrollInspector() {
     if (window.matchMedia("(max-width: 1100px)").matches) $("inspector").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -434,14 +444,41 @@
       document.querySelectorAll(".tier-btn[data-tier]").forEach(function (b) {
         b.addEventListener("click", function () { setTier(b.getAttribute("data-tier"), true); });
       });
-      $("insp-close").addEventListener("click", function () { state.selected = null; rerender(); });
+      $("insp-close").addEventListener("click", function () {
+        if (window.__CORPUSWEB_FRACTAL__ && window.__CORPUSWEB_FRACTAL__.state().path.length) {
+          window.__CORPUSWEB_FRACTAL__.universe();
+        }
+        clearSelection();
+      });
       var q = (new URLSearchParams(window.location.search).get("tier") || "ALL").toUpperCase();
       if (TIERS.indexOf(q) === -1) q = "ALL";
       var focus = new URLSearchParams(window.location.search).get("corpus");
       if (focus && POS[focus]) state.selected = { type: "land", id: focus };
       setTier(q, false);
       $("footer-honesty").textContent = (d.honesty_notes || []).join(" ");
-      window.__CORPUSWEB_MAP__ = { data: d, tier: function () { return state.tier; }, selected: function () { return state.selected; } };
+      window.__CORPUSWEB_MAP__ = {
+        data: d,
+        tier: function () { return state.tier; },
+        selected: function () { return state.selected; },
+        setTier: setTier,
+        selectLand: selectLand,
+        selectBridge: selectBridge,
+        selectPair: selectPair,
+        clearSelection: clearSelection,
+        rerender: rerender,
+        setPathHighlight: function (pairs) {
+          state.pathPairs = (pairs || []).map(function (p) { return pairKey(p[0], p[1]); });
+          renderArcs();
+        },
+        corpusName: corpusName,
+        badge: badge,
+        fmt: fmt,
+        esc: esc,
+        safeUrl: safeUrl,
+        pairKey: pairKey,
+        POS: POS,
+        TIER_LABEL: TIER_LABEL
+      };
       document.dispatchEvent(new CustomEvent("corpusweb:snapshot", { detail: d }));
     }).catch(function (e) {
       $("c-stamp").textContent = "Snapshot unavailable: " + e.message;
