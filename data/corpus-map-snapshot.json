@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T11:00:25Z",
-  "generated_at_et": "2026-12-22 6:00 AM ET",
+  "generated_at_utc": "2026-12-22T11:30:31Z",
+  "generated_at_et": "2026-12-22 6:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "26c3e70bfc4bb80989a62827d44e38e770a0a137766ef86cb9cbf156d42a7aea",
+    "corpus_web.db": "d0b18f388bb35bb30368c26cb737ca19d0d0b0a609c197fb6a43781ab1732eaa",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 7637,
-    "web_candidates_ungraded": 6984,
+    "web_candidates_ungraded": 6935,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
-    "web_scout_facts_total": 416,
-    "web_scout_facts_graded": 415,
+    "web_scout_facts_total": 445,
+    "web_scout_facts_graded": 444,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -5556,6 +5556,296 @@
       "graded_at": "2026-12-22T10:48:53Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Overlapping_circles_grid"
+    },
+    {
+      "id": "orfree-08a1af65e12e4d58",
+      "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains Coptic Gnostic texts such as the Gospel of Thomas, linking the religion corpus to the apocrypha-myth corpus.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-e0139f70fcc3a7a7",
+      "title": "Norbert Wiener's 1948 book Cybernetics: Or Control and Communication in the Animal and the Machine established feedback control theory, linking the science of systems to the study of consciousness through models of self-",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "id": "orfree-984efe954ca8daf5",
+      "title": "The San Bartolo murals in Guatemala, dated to approximately 100 BCE, depict the Maya maize god's emergence from a cracked turtle shell, a mythic scene physically measured and documented by archaeologist William Saturno's",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Maya_mythology"
+    },
+    {
+      "id": "orfree-31c8d3ab0c1aea54",
+      "title": "The vesica piscis geometry is found in the design of Gothic cathedral windows, such as those at Chartres Cathedral (12th-13th century), linking sacred geometry to religious architecture.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vesica_piscis"
+    },
+    {
+      "id": "orfree-e6d38e5d9062caed",
+      "title": "Tiwanaku's Pumapunku features precisely cut H-shaped blocks and stonework dated to c. 536–600 CE, which researchers in sacred geometry analyze for use of the golden ratio and geometric proportion in Andean monumental arc",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "id": "orfree-1487ca737aae038b",
+      "title": "Aleister Crowley's Thelema, founded with the 1904 publication of The Book of the Law (Liber AL vel Legis), draws on Egyptian deities such as Nuit, Hadit, and Ra-Hoor-Khuit, linking modern occult religion to ancient Egypt",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-1b848f9a043f81e3",
+      "title": "Boethius's De institutione musica (early 6th century) linked mathematical ratios and sacred geometry to musical consonance, influencing medieval quadrivium studies.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Boethius"
+    },
+    {
+      "id": "orfree-f787ce7cf8780e0f",
+      "title": "Rick Strassman administered DMT to human volunteers at the University of New Mexico from 1990 to 1995, publishing results in the Archives of General Psychiatry (1994) and later in DMT: The Spirit Molecule (2000), linking",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    },
+    {
+      "id": "orfree-8c8b624a3a473a2a",
+      "title": "The Poetic Edda contains the poem 'Grottasöngr,' which describes two giant maidens grinding gold and peace at King Frodi's mill until the mill grinds out an army that burns his hall; this mythic mill motif parallels the ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q205874"
+    },
+    {
+      "id": "orfree-b9a230652842485a",
+      "title": "Aleister Crowley's Thelema, founded with the 1904 reception of Liber AL vel Legis in Cairo, employs sigils such as the unicursal hexagram as central occult symbols.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-a68a6e4cc6b8a4f4",
+      "title": "The Anger Management Tour (2000–2005) was co-founded by Eminem and Limp Bizkit; its 2002 leg included Xzibit and X-Ecutioners, linking the music corpus to hip-hop/pop culture history.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+    },
+    {
+      "id": "orfree-f5b9ad66921f67e3",
+      "title": "Ray Kurzweil's 2005 book 'The Singularity Is Near' predicts human-level AI by 2029 and mind uploading, directly engaging consciousness-transfer questions studied in the consciousness corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ray_Kurzweil"
+    },
+    {
+      "id": "orfree-d31cefdab51cb6e4",
+      "title": "Point Pleasant is associated with the Mothman sightings of November 1966 to December 1967, preceding the Silver Bridge collapse on December 15, 1967.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Point_Pleasant,_West_Virginia"
+    },
+    {
+      "id": "orfree-69e24d1209168b97",
+      "title": "The Zohar, a foundational Kabbalistic text first circulated in 13th-century Spain by Moses de León, describes the Sephirot as emanations linking Jewish mysticism to sacred geometry diagrams.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-320358a13fc8e9a3",
+      "title": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, a declassified UFO investigation program later studied in consciousness research for its role in shaping public ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/J._Allen_Hynek"
+    },
+    {
+      "id": "orfree-6faadffa63e11214",
+      "title": "The Kalasasaya platform at Tiwanaku is aligned to the equinoctial sunrise, a solar alignment documented in studies of the site's architecture.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kalasasaya"
+    },
+    {
+      "id": "orfree-3b8fb996d42646a0",
+      "title": "The Robertson Panel, convened by the CIA in January 1953, concluded that UFOs did not pose a direct threat to national security.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Robertson_Panel"
+    },
+    {
+      "id": "orfree-ec56e385f91d075b",
+      "title": "Katy Perry's 2013 single 'Dark Horse' incorporates musical and visual elements referencing ancient Egyptian iconography, including the Eye of Horus and pyramid imagery, linking pop music to ancient-history symbolism. lin",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Katy_Perry"
+    },
+    {
+      "id": "orfree-42e9e36467250abc",
+      "title": "Neopagan witchcraft, which has part Wicca, draws on the Key of Solomon, a 14th–15th century CE grimoire, linking occult practice to sigil-based ceremonial magic.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11899858"
+    },
+    {
+      "id": "orfree-3c79ce9a07a55457",
+      "title": "Neopagan witchcraft traditions often reference the Salem witch trials of 1692 as a foundational historical persecution narrative, linking modern pagan practice to early American colonial history.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neopagan_witchcraft"
+    },
+    {
+      "id": "orfree-3046fd11f10f469d",
+      "title": "Early French occultists claimed tarot cards had esoteric links to Kabbalah, connecting the sigil system of tarot to Jewish mystical tradition.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tarot"
+    },
+    {
+      "id": "orfree-32bce78b38a584a1",
+      "title": "The Fibonacci sequence is strongly related to the golden ratio; Binet's formula expresses the nth Fibonacci number in terms of n and the golden ratio.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fibonacci_sequence"
+    },
+    {
+      "id": "orfree-ea07dd435d7c0f92",
+      "title": "Aradia, or the Gospel of the Witches, published in 1899 by Charles Godfrey Leland, presents Aradia as a messiah sent to teach witchcraft to the oppressed, a figure later adopted by Wiccan and neopagan occult practice.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Aradia%2C_or_the_Gospel_of_the_Witches"
+    },
+    {
+      "id": "orfree-0b467a309068ec6f",
+      "title": "The Akapana pyramid at Tiwanaku, Bolivia, was constructed between 500 and 1000 CE and exhibits precise astronomical alignments with solstice sunrises.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "id": "orfree-ee2214d0a457643c",
+      "title": "The Beatles' 1966 album Revolver includes the track 'Tomorrow Never Knows,' which features reversed tape loops, an early pop-music use of backmasking.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Backmasking"
+    },
+    {
+      "id": "orfree-2023791be5ba6196",
+      "title": "Pumapunku is part of the Tiwanaku archaeological site in western Bolivia, dated to c. 536–600 CE.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pumapunku"
+    },
+    {
+      "id": "orfree-404eb1c2fab3073a",
+      "title": "The Greek myth of the Minotaur, associated with the Minoan palace at Knossos on Crete, likely originated from a similar 'daemon' figure in Mycenaean religion during the Late Bronze Age (c. 1600–1100 BCE).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mycenaean_religion"
+    },
+    {
+      "id": "orfree-a7b48c52b3a5026d",
+      "title": "Tiwanaku, a pre-Columbian archaeological site in western Bolivia flourishing c. 300–1000 CE, features the Akapana pyramid and the Gate of the Sun, whose iconography is studied in sacred-geometry and Andean cosmology rese",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q61750"
+    },
+    {
+      "id": "orfree-be9262d3a2f11d3c",
+      "title": "The Quadrivium, comprising arithmetic, geometry, music, and astronomy, was codified in the 5th century CE by Martianus Capella in his work 'De nuptiis Philologiae et Mercurii' as the upper division of the seven liberal a",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T11:29:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quadrivium"
     }
   ],
   "recent_candidates": [
@@ -41356,9 +41646,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 6:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 5:30 AM ET",
-    "next_scheduled_et": "2026-12-22 6:30 AM ET",
+    "last_pulse_et": "2026-12-22 6:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 6:00 AM ET",
+    "next_scheduled_et": "2026-12-22 7:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
