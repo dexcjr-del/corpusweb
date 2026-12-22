@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T05:30:29Z",
-  "generated_at_et": "2026-12-22 12:30 AM ET",
+  "generated_at_utc": "2026-12-22T06:00:20Z",
+  "generated_at_et": "2026-12-22 1:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "28c069bf9ca9d9373c41cd4f216e9ce998e86b44e93e46c5e26a48a836a75244",
+    "corpus_web.db": "598fff43173d9ce9c78fb670426faa1d328ccf918474b1bb344abda522457a5d",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1334,7 +1334,7 @@
   },
   "counters": {
     "web_candidates_total": 5850,
-    "web_candidates_ungraded": 5651,
+    "web_candidates_ungraded": 5615,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4494,
@@ -1362,8 +1362,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T03:18:10Z",
-    "web_scout_facts_total": 115,
-    "web_scout_facts_graded": 114,
+    "web_scout_facts_total": 144,
+    "web_scout_facts_graded": 143,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 18,
@@ -2522,6 +2522,296 @@
       "graded_at": "2026-12-22T04:52:59Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Watcher_%28angel%29"
+    },
+    {
+      "id": "orfree-72c2ed3806038c78",
+      "title": "Demis Hassabis co-founded DeepMind in 2010; DeepMind's AlphaFold predicted protein structures, a breakthrough published in Nature in 2021 that advanced structural biology and drug discovery.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Demis_Hassabis"
+    },
+    {
+      "id": "orfree-f4f6b8c7d0204559",
+      "title": "The CIA's MKUltra program, formally authorized in 1953, funded experiments in mind control and altered states at institutions including Stanford Research Institute, connecting deep-history intelligence operations to late",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency"
+    },
+    {
+      "id": "orfree-4f038e0c71a7aa31",
+      "title": "Black Sabbath's 1970 self-titled debut album uses the tritone interval (the 'devil in music') in its title track, a dissonance historically banned in medieval sacred music and later adopted in occult and heavy-metal symb",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Black_Sabbath"
+    },
+    {
+      "id": "orfree-c25ba485559939ee",
+      "title": "Thelema's central text, 'The Book of the Law' (1904), was allegedly dictated to Aleister Crowley by a non-corporeal entity named Aiwass, linking religious doctrine to consciousness studies of mediumship.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-669f6bf37b92c0e5",
+      "title": "David Bowie's 1976 album Station to Station references the Kabbalistic Tree of Life and the ten sephirot, connecting the music corpus to sacred-geometry and occult symbolism.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/David_Bowie"
+    },
+    {
+      "id": "orfree-1ec218a5eed38d92",
+      "title": "Allen Dulles, as Director of Central Intelligence from 1953 to 1961, oversaw the early MKUltra program, which funded consciousness studies involving LSD and sensory deprivation at institutions such as McGill University u",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Allen_Dulles"
+    },
+    {
+      "id": "orfree-4b74ce0525ebffa6",
+      "title": "The Dartmouth Summer Research Project on Artificial Intelligence (1956) established AI as a field, marking a measurable shift in the timeline of computational time and cognition studies.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+    },
+    {
+      "id": "orfree-0f4a302240caf6a8",
+      "title": "The 1962 Marsh Chapel Experiment (Good Friday Experiment) administered psilocybin to divinity students to induce mystical experiences, linking consciousness studies to the science corpus via a documented psychedelic rese",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience"
+    },
+    {
+      "id": "orfree-85c31c8ecb964a6e",
+      "title": "The Lesser Key of Solomon (Lemegeton Clavicula Salomonis), a 17th-century grimoire compiled from earlier sources, invokes King Solomon and the 72 Goetic demons, linking apocryphal Solomon traditions to Western occult rit",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Lesser_Key_of_Solomon"
+    },
+    {
+      "id": "orfree-a9465918e0456978",
+      "title": "Proponents such as Graham Hancock argue the Yonaguni Monument contains right-angled terraces and straight walls suggesting deliberate geometric construction, dating the possible structure to the last Ice Age (roughly 10,",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+    },
+    {
+      "id": "orfree-01c9aff62b2935a3",
+      "title": "Derinkuyu extends to approximately 60 metres depth and could shelter up to 20,000 people with livestock, linking Cappadocian refuge architecture to ancient urban engineering.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+    },
+    {
+      "id": "orfree-a496edc817b29fec",
+      "title": "Hans Jenny (16 August 1904 – 23 June 1972), a Swiss physician and natural scientist, coined \"cymatics\" to describe acoustic effects of sound wave phenomena, linking measured sound patterns to sacred geometry.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hans_Jenny_%28cymatics%29"
+    },
+    {
+      "id": "orfree-fd8a31bee8dfc303",
+      "title": "The Apocalypse of Adam, a 1st–3rd century CE Sethian Gnostic text from the Nag Hammadi library (codex V,5), describes Adam’s revelation of the thirteen kingdoms and the coming of the illuminator Savior, linking apocrypha",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Adam"
+    },
+    {
+      "id": "orfree-8db3ece1166359ff",
+      "title": "Enochian magic, recorded in the private diaries of John Dee and Edward Kelley from 1582 to 1587, claims to reveal the language spoken by angels and uses a system of sigils called the Enochian calls.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Enochian_magic"
+    },
+    {
+      "id": "orfree-cb4f531ceeca9d24",
+      "title": "On June 24, 1947, pilot Kenneth Arnold reported seeing nine crescent-shaped objects near Mount Rainier, Washington, coining the popular term 'flying saucers' and triggering the modern UAP era.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+    },
+    {
+      "id": "orfree-e20ad29f318b90ce",
+      "title": "The nocebo effect, where negative expectations produce real physiological symptoms, was documented in a 1961 study by Walter P. Kennedy, linking consciousness research to measurable neurobiological outcomes.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nocebo"
+    },
+    {
+      "id": "orfree-903479d66099b3aa",
+      "title": "Roger Sperry's split-brain research on corpus callosotomy patients in the 1960s provided empirical data for consciousness studies regarding hemispheric specialization.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Corpus_callosotomy"
+    },
+    {
+      "id": "orfree-19e1a49f6f990e3c",
+      "title": "The Zohar, a foundational Kabbalistic text attributed to the 2nd-century sage Shimon bar Yochai, describes the ten sefirot as divine emanations, linking Jewish mysticism to apocryphal cosmology.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-921fecad75026ce8",
+      "title": "Savant syndrome is associated with extraordinary musical abilities; the Wikipedia article cites Leslie Lemke, a musical savant born blind and with cerebral palsy who could play back complex pieces after hearing them once",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Savant_syndrome"
+    },
+    {
+      "id": "orfree-ef421ee2e6fbb81c",
+      "title": "Hermeticism emerged in Roman Egypt during the 2nd and 3rd centuries CE, with the Corpus Hermeticum attributed to Hermes Trismegistus, linking Hellenistic religious syncretism to the study of ancient Roman religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-c426e85933d81ccb",
+      "title": "Kim Peek (1951–2009), the savant whose memory inspired Raymond Babbitt in the 1988 film Rain Man, lacked a corpus callosum, a neuroanatomical condition studied in consciousness research.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kim_Peek"
+    },
+    {
+      "id": "orfree-cb002d95df2428aa",
+      "title": "The article states that during the late Second Temple period the Nephilim were considered the monstrous offspring of fallen angels and human women, a belief rooted in Second Temple Judaism and reflected in apocryphal tex",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fallen_angel"
+    },
+    {
+      "id": "orfree-77568ea821f90fd9",
+      "title": "The Drake Equation, formulated by Frank Drake in 1961, uses mathematical factors to estimate the number of communicative extraterrestrial civilizations in the Milky Way.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Extraterrestrial_life"
+    },
+    {
+      "id": "orfree-feecc44138075641",
+      "title": "Aleister Crowley's 1904 'The Book of the Law' (Liber AL vel Legis) was received in Cairo, Egypt, and establishes the central Thelemic law 'Do what thou wilt shall be the whole of the Law'.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q172684"
+    },
+    {
+      "id": "orfree-7fce417bcccfed62",
+      "title": "The Pantheon in Rome, completed by Emperor Hadrian around 126 CE, features a concrete dome with an oculus 9 meters in diameter, an example of sacred geometry in ancient Roman religious architecture.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q337547"
+    },
+    {
+      "id": "orfree-639c673c7e08212e",
+      "title": "The Tiwanaku site (c. 300-1000 CE, Bolivia) features the Akapana pyramid and Pumapunku complex, whose precise stone-cutting and sacred-geometry alignments are studied in archaeoastronomy.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "id": "orfree-635eb434d6bdd5d9",
+      "title": "Ceremonial magic (Wikidata Q2155334) is recorded as influenced by Hermetic Qabalah, a system of Jewish mystical interpretation adopted into Western occult practice.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q2155334"
+    },
+    {
+      "id": "orfree-a58708929d6754f8",
+      "title": "Aleister Crowley (Wikidata Q172684) was a member of the Hermetic Order of the Golden Dawn, joining in 1898 under the influence of Samuel Liddell MacGregor Mathers.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q172684"
+    },
+    {
+      "id": "orfree-9257f9675f665756",
+      "title": "Binaural beats, an auditory illusion discovered by Heinrich Wilhelm Dove in 1839, occur when two slightly different frequencies are presented separately to each ear and are studied in consciousness research for their all",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T05:33:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beat_(acoustics)"
     }
   ],
   "recent_candidates": [
@@ -38310,9 +38600,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 12:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 12:00 AM ET",
-    "next_scheduled_et": "2026-12-22 1:00 AM ET",
+    "last_pulse_et": "2026-12-22 1:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 12:30 AM ET",
+    "next_scheduled_et": "2026-12-22 1:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
