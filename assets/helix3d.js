@@ -534,14 +534,14 @@
     // Limit visual helix height nicely while preserving all rungs
     var N = rungs.length;
     var R = 132;
-    var dy = N <= 10 ? 50 : (N <= 24 ? 36 : 27);
+    var dy = N <= 10 ? 48 : (N <= 24 ? 30 : 24);
     var dTheta = 0.50; // ~29 deg per base pair (authentic B-DNA proportions)
     var totalH = (N - 1) * dy;
     var y0 = -totalH * 0.5;
 
-    // Fit camera distance cleanly to strand height (clamped for very long strands)
-    var fitH = Math.min(totalH + 170, 820);
-    var initDist = clamp(fitH * 1.12, 540, 1080);
+    // Fit camera distance cleanly so the full helix frames top-to-bottom in the 620px viewport
+    var fitH = Math.min(totalH + 140, 840);
+    var initDist = clamp(fitH * 1.05, 520, 980);
 
     // Precompute 3D rung coordinates
     var rungPts = rungs.map(function (r, idx) {
@@ -866,13 +866,13 @@
       }
     });
 
-    // Center camera gently on active rung if strand is long
+    // Center camera gently on active rung only for very long strands (>26 rungs)
     function focusRung(rid) {
       activeRungId = rid;
-      if (totalH > 540) {
+      if (N > 26 && totalH > 680) {
         for (var i = 0; i < rungPts.length; i++) {
           if (rungPts[i].rung.id === rid) {
-            stage.setGoalTargetY(clamp(rungPts[i].y, -totalH * 0.35, totalH * 0.35));
+            stage.setGoalTargetY(clamp(rungPts[i].y, -totalH * 0.28, totalH * 0.28));
             break;
           }
         }
