@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T13:30:08Z",
-  "generated_at_et": "2026-12-22 8:30 AM ET",
+  "generated_at_utc": "2026-12-22T14:00:30Z",
+  "generated_at_et": "2026-12-22 9:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "720e5ed96020f08ca3133c6d4e2c64501bf7914f2d5fa74c04b4da2581cec51a",
+    "corpus_web.db": "61879829cc5aeae94cf86b5e46dd6e231e42465fe772f9bbf0f7e2c28ce4bdca",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 7641,
-    "web_candidates_ungraded": 6822,
+    "web_candidates_ungraded": 6749,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
@@ -1387,8 +1387,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T13:21:53Z",
-    "web_scout_facts_total": 513,
-    "web_scout_facts_graded": 512,
+    "web_scout_facts_total": 564,
+    "web_scout_facts_graded": 563,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -6527,6 +6527,516 @@
       "graded_at": "2026-12-22T12:52:42Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "orfree-ac36feb14ed23f61",
+      "title": "Aleister Crowley's Thelema is centered on The Book of the Law (Liber AL vel Legis), which he stated was dictated to him in Cairo in April 1904 by a non-corporeal entity named Aiwass.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-431030cb3be861fc",
+      "title": "Norbert Wiener's 1948 book Cybernetics: Or Control and Communication in the Animal and the Machine established control theory's feedback framework, which directly informed early consciousness studies of homeostatic regul",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Control_theory"
+    },
+    {
+      "id": "orfree-56e4fa670ba166ac",
+      "title": "Tina Turner's 1984 cover of Al Green's 'Let's Stay Together' was recorded at Capitol Studios in Los Angeles and produced by Martyn Ware and Ian Craig Marsh of the British synth-pop group Heaven 17.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+      "id": "orfree-26bc6507052e0cbe",
+      "title": "Whitney Houston's 1992 recording of \"I Will Always Love You\" for The Bodyguard soundtrack was written and originally recorded by Dolly Parton in 1973, linking a pop music corpus performance to a country music author and ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Whitney_Houston"
+    },
+    {
+      "id": "orfree-143ede3723c064a1",
+      "title": "The sacred tree Yggdrasil in Norse mythology is described in the 13th-century Poetic Edda and Prose Edda by Snorri Sturluson, connecting apocryphal myth to medieval religious texts and sacred-geometry concepts of the axi",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-a498380ac0c2ba4c",
+      "title": "Excavations at Jericho by Kathleen Kenyon between 1952 and 1958 revealed a Neolithic tower dated to circa 8000 BCE, providing archaeological evidence for one of the world's oldest fortified settlements.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jericho"
+    },
+    {
+      "id": "orfree-1bd191a391423759",
+      "title": "John Dee and Edward Kelley recorded the Enochian language and its sigils between 1582 and 1587, later published in the 1659 Latin edition 'A True & Faithful Relation...' by Méric Casaubon; Aleister Crowley adopted Enochi",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Enochian_magic"
+    },
+    {
+      "id": "orfree-d9cd12dd892bb3bf",
+      "title": "David Icke's reptilian conspiracy theory draws directly on Zecharia Sitchin's 1976 book The 12th Planet, which claims the Anunnaki came to Earth from the planet Nibiru and genetically engineered humanity; Icke re-frames ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Reptilian_conspiracy_theory"
+    },
+    {
+      "id": "orfree-d277046649f77aac",
+      "title": "Geoffrey Hinton, a foundational figure in deep learning and consciousness modeling, co-authored the 1986 paper 'Learning representations by back-propagating errors' in Nature, which helped launch connectionist models of ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "orfree-9d51edb7c98f8944",
+      "title": "Ħaġar Qim's megalithic temple complex in Malta (c. 3600–3200 BCE) features solstice alignments, linking ancient history to sacred geometry through measured astronomical orientation.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+    },
+    {
+      "id": "orfree-86cd76801a27676c",
+      "title": "Hoodoo spirituality incorporates the use of grimoires such as The Sixth and Seventh Books of Moses, a 19th-century German magical text widely circulated among African American conjure practitioners.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1546302"
+    },
+    {
+      "id": "orfree-5e9d92ff4a1478dd",
+      "title": "Çatalhöyük, occupied approximately 7100 BCE to 5700 BCE, contains wall paintings and figurines interpreted as religious symbols, linking the ancient-history corpus to religion through early Neolithic ritual material cult",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+    },
+    {
+      "id": "orfree-1fb3a1f26c8c4ea1",
+      "title": "The 2004 USS Nimitz 'Tic Tac' UAP encounter, documented in the Pentagon UFO videos, was reported by Commander David Fravor and Lieutenant Commander Alex Dietrich, linking military witness testimony to UAP-strangeness res",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "orfree-6b636a908cd850fa",
+      "title": "The Etruscan liver of Piacenza, a bronze model of a sheep's liver dated to the late 2nd or early 1st century BCE, is inscribed with the names of Etruscan gods arranged in sixteen divisions used for haruspicy.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Etruscan_religion"
+    },
+    {
+      "id": "orfree-1226cdeee2642005",
+      "title": "The Brown Mountain lights are ghost lights reported near Brown Mountain in North Carolina, with sightings documented as early as 1913 and investigated by the U.S. Geological Survey.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Brown_Mountain_lights"
+    },
+    {
+      "id": "orfree-0e8af099a3c58d6a",
+      "title": "Hungarian mythology features the Turul, a divine messenger bird and symbol of the origin of the Magyars, connecting ancient history to apocryphal myth.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_mythology"
+    },
+    {
+      "id": "orfree-ab52943995c80afb",
+      "title": "The 1947 Roswell incident, involving the recovery of debris from a ranch near Roswell, New Mexico, was initially announced by the Roswell Army Air Field as a 'flying disc' before being reclassified as a weather balloon, ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-4b4693e8f6aef1e6",
+      "title": "The Wikipedia article 'LSD' compares intravenous DMT and psilocybin onset times, linking the pharmacology of LSD to the consciousness corpus through measured subjective-effect timelines.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LSD"
+    },
+    {
+      "id": "orfree-6510bb148eddc837",
+      "title": "The Poetic Edda's Völuspá describes the world-tree Yggdrasil and the cyclical destruction and rebirth of the cosmos at Ragnarök, a mythic structure that parallels sacred-geometry models of cyclic creation and the axis mu",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q205874"
+    },
+    {
+      "id": "orfree-85c10b590705fefd",
+      "title": "DMT is the active psychedelic in ayahuasca, used in Amazonian shamanic ceremonies studied by Dennis McKenna in the 1980s, linking a consciousness-altering compound to religious ritual.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    },
+    {
+      "id": "orfree-c15bdf193a288915",
+      "title": "DMT is the primary psychoactive component of ayahuasca, an Amazonian brew used in religious ceremonies since at least the 16th century, producing documented alterations in consciousness and ego dissolution.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    },
+    {
+      "id": "orfree-30617680a1902766",
+      "title": "The Ginza Rabba, the central Mandaean scripture compiled in late antiquity (3rd–7th centuries CE), records visionary religious experiences of heavenly journeys, linking Mandaean confessionals to the study of consciousnes",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mandaeism"
+    },
+    {
+      "id": "orfree-48795892ca163e89",
+      "title": "The 1961 Betty and Barney Hill abduction case in New Hampshire popularized the Grey alien archetype in UAP lore.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Grey_alien"
+    },
+    {
+      "id": "orfree-4c60bda862e55ef2",
+      "title": "The Prose Edda's Prologue, written by Snorri Sturluson around 1220, euhemerizes Norse gods as Trojan refugees, linking apocryphal myth to classical history.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prose_Edda"
+    },
+    {
+      "id": "orfree-690ee98aaa828e49",
+      "title": "The Nag Hammadi library, a collection of early Christian and Gnostic texts, was discovered in Upper Egypt in 1945 and includes the 'Gospel of Thomas' and 'Apocryphon of John'.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-4c18b01870fdf23c",
+      "title": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' co-authored the 2012 paper 'ImageNet Classification with Deep Convolutional Neural Networks' (AlexNet) with Alex Krizhevsky and Ilya Sutskever, which revolution",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "orfree-d89e5ec7a69ffebc",
+      "title": "Ghost rockets were rocket- or missile-shaped unidentified flying objects sighted in Sweden and Finland from May to December 1946, with approximately 2,000 reports logged by the Swedish military, linking uap-strangeness t",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:35:00Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ghost_rockets"
+    },
+    {
+      "id": "orfree-9845c451e57456c2",
+      "title": "The Aztec calendar stone, or Sun Stone, was unearthed in the Zócalo of Mexico City in 1790 and is now housed in the National Museum of Anthropology, linking Aztec religion to a concrete archaeological artifact.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q781560"
+    },
+    {
+      "id": "orfree-574d8aa74ecc3512",
+      "title": "Aleister Crowley published The Book of the Law in 1904, claiming it was dictated to him by a non-corporeal entity named Aiwass in Cairo, Egypt, establishing the central text of Thelema.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "ownres-3df2f8f57166ea82",
+      "title": "VideoCardz (Dec 21 2026): GPU repair specialist Greg Sky enabled roughly 50 additional SMs and one more NVDEC decoder on an NVIDIA A30X using a $5 Raspberry Pi Pico, per his Dec 19 2026 X post; the card's power limit pre",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://videocardz.com/newz/modder-uses-5-raspberry-pi-pico-to-nearly-double-nvidia-a30x-gpu-core-count"
+    },
+    {
+      "id": "ownres-62d8955a5ded6df3",
+      "title": "Wccftech (Facebook, Dec 21 2026): hardware modder used an inexpensive Raspberry Pi microcontroller to roughly double the CUDA core count of an NVIDIA A30X datacenter Ampere accelerator.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://www.facebook.com/share/1J4K7Ju3FH/?mibextid=wwXIfr"
+    },
+    {
+      "id": "orfree-f8bbbc853d0e51ca",
+      "title": "Hoodoo spirituality incorporates the Kongo cosmogram, a sacred-geometry symbol also known as the Bakongo cosmogram or dikenga cross, used in Central African religious practice.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hoodoo_(spirituality)"
+    },
+    {
+      "id": "orfree-708e2fc7ada76f96",
+      "title": "The Temple of Seti I at Abydos contains the Abydos King List, a 19th Dynasty (c. 1290–1279 BCE) inscription listing 76 pharaohs from Menes to Seti I, used by modern Egyptologists to reconstruct the chronology of ancient ",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Abydos,_Egypt"
+    },
+    {
+      "id": "orfree-50d183cfcfdbcf6e",
+      "title": "Will-o'-the-wisp phenomena, documented in British and Irish folklore as misleading lights, are scientifically explained as the combustion of phosphine (PH3) and methane from decaying organic matter in marshes, a chemilum",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Will-o'-the-wisp"
+    },
+    {
+      "id": "orfree-0e28416c0e475557",
+      "title": "The Johns Hopkins Center for Psychedelic and Consciousness Research, established in 2019, studies psilocybin's effects on consciousness, linking neuropsychopharmacology to consciousness studies.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Neuropsychopharmacology"
+    },
+    {
+      "id": "orfree-576df0d81d4d1ea9",
+      "title": "The Prose Edda's Gylfaginning describes Yggdrasil, the world tree, which shares structural symbolism with sacred geometry's Tree of Life diagrams.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q205882"
+    },
+    {
+      "id": "orfree-fd09dd2fa2a200c3",
+      "title": "The 2004 USS Nimitz UFO incident involved Navy pilot Commander David Fravor tracking a tic-tac-shaped UAP, later connected to the U.S. government's Advanced Aerospace Threat Identification Program (AATIP), a classified U",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "orfree-58b0d88245f9fe41",
+      "title": "Pythagorean tuning is based on the 3:2 frequency ratio of the perfect fifth, a mathematical interval attributed to Pythagoras in the 6th century BCE, linking sacred geometry to music theory.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pythagorean_tuning"
+    },
+    {
+      "id": "orfree-1356e0c38ba142ec",
+      "title": "The Order of the Holy Sepulchre traces its origins to the First Crusade and the capture of Jerusalem in 1099, connecting deep-history to the religion corpus through its role as a papal order guarding the Church of the Ho",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Order_of_the_Holy_Sepulchre"
+    },
+    {
+      "id": "orfree-fc558ad73f215951",
+      "title": "Taylor Swift's 2008 album 'Fearless' won the Grammy Award for Album of the Year in 2010, making her at the time the youngest winner of that award.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Swift"
+    },
+    {
+      "id": "orfree-d7a6b22120a4a0a0",
+      "title": "Galileo Galilei's separation of primary qualities (mathematical, measurable) from secondary qualities (subjective sensations like color and sound) in 'The Assayer' (1623) helped create the modern 'hard problem of conscio",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Panpsychism"
+    },
+    {
+      "id": "orfree-e0916e37d3f0baa2",
+      "title": "Stregheria, an Italian witchcraft tradition popularized by Raven Grimassi in the 1980s, incorporates sacred geometry through the use of the pentagram as a protective sigil in ritual practice.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Stregheria"
+    },
+    {
+      "id": "orfree-253c28f845db3799",
+      "title": "Ceremonial magic, as systematized in the Hermetic Order of the Golden Dawn's rituals (late 19th century), employs sigils derived from sacred geometry, including the hexagram and pentagram, which are also central symbols ",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q2155334"
+    },
+    {
+      "id": "orfree-82ecb83e1ec531f8",
+      "title": "Earthquake lights were documented during the 1975 Haicheng earthquake in China, where luminous phenomena preceded the main shock and were cited as a factor in the evacuation decision, linking anomalous aerial lights to a",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Earthquake_light"
+    },
+    {
+      "id": "orfree-570a3d0b19d48a8f",
+      "title": "Tina Turner's 1984 cover of Al Green's 'Let's Stay Together' was produced by Martyn Ware and Ian Craig Marsh of the British synth-pop group Heaven 17, linking her music career to the British electronic music scene.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+      "id": "orfree-11c3bf3a9b17bd0e",
+      "title": "The DARPA Grand Challenge, first held in 2004, was a prize competition for autonomous vehicles funded by the U.S. Department of Defense, linking self-driving car technology to military research programs.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Self-driving_car"
+    },
+    {
+      "id": "orfree-bd289de74b54eb98",
+      "title": "Michael Jackson's 1982 album 'Thriller' was produced by Quincy Jones and remains the best-selling album of all time, linking his music career to the history of the pop music industry.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+      "id": "orfree-a735ce4ac1d04fca",
+      "title": "Norse mythology is preserved primarily in the Prose Edda, composed in the 13th century by the Icelandic scholar Snorri Sturluson, and the Poetic Edda, a collection of older traditional poems anonymously compiled in the 1",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-60fae85f5d269d9e",
+      "title": "Thelema, founded by Aleister Crowley in 1904 with the reception of The Book of the Law, links the religion corpus to the occult corpus through its foundation in Western esoteric practice.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-d0c4029caf802d27",
+      "title": "Hopi emergence mythology describes a sipapu, a small hole in the floor of kivas, through which ancestors entered the Fourth World; archaeologists identify sipapus in Ancestral Puebloan kivas at Mesa Verde, occupied circa",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hopi_mythology"
+    },
+    {
+      "id": "orfree-13519d64c55f1e14",
+      "title": "The Pentagon officially released three UAP videos in 2020, including footage from the 2004 USS Nimitz encounter reported by Commander David Fravor.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T13:58:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
     }
   ],
   "recent_candidates": [
@@ -42327,9 +42837,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 8:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 8:00 AM ET",
-    "next_scheduled_et": "2026-12-22 9:00 AM ET",
+    "last_pulse_et": "2026-12-22 9:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 8:30 AM ET",
+    "next_scheduled_et": "2026-12-22 9:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -42337,20 +42847,11 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 7637,
-        "to": 7641
-      }
-    ],
+    "recent_mutations": [],
     "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
