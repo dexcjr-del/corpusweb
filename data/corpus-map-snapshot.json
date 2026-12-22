@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T12:00:11Z",
-  "generated_at_et": "2026-12-22 7:00 AM ET",
+  "generated_at_utc": "2026-12-22T12:30:14Z",
+  "generated_at_et": "2026-12-22 7:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "2591f516d977f91ed72d7f9a7cd8925888e6b2e026a1155ddd0d495b202f28e7",
+    "corpus_web.db": "eb17f1a5e101c54e200846dc231e6288cfa9c384c1fce48aae91113bba4f0ebf",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 7637,
-    "web_candidates_ungraded": 6937,
+    "web_candidates_ungraded": 6883,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
-    "web_scout_facts_total": 445,
-    "web_scout_facts_graded": 444,
+    "web_scout_facts_total": 476,
+    "web_scout_facts_graded": 475,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -5846,6 +5846,316 @@
       "graded_at": "2026-12-22T11:29:57Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Quadrivium"
+    },
+    {
+      "id": "orfree-98fbeff5392b101d",
+      "title": "Hungarian mythology's Táltos shamanic tradition parallels Siberian shamanism documented by Mircea Eliade in 'Shamanism: Archaic Techniques of Ecstasy' (1951), linking Finno-Ugric myth to comparative religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_mythology"
+    },
+    {
+      "id": "orfree-0ebe165d5bd4f789",
+      "title": "Hermeticism's Corpus Hermeticum, particularly the Poimandres treatise, describes the creation of the world through divine speech and light, paralleling the sacred-geometry concept of the Monad as the generative source of",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-cf284f893e7401e3",
+      "title": "Charles Godfrey Leland's 1890 book Aradia, or the Gospel of the Witches is cited as a source for Stregheria, linking the occult corpus to the apocrypha-myth corpus.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Stregheria"
+    },
+    {
+      "id": "orfree-129c1d619df6500f",
+      "title": "Lady Gaga's 2011 song 'Judas' explicitly references the biblical figure Judas Iscariot, linking the pop corpus to the religion corpus through lyrical content.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+    },
+    {
+      "id": "orfree-26803077db60d1de",
+      "title": "Spring-heeled Jack was first reported in London in 1837, with later sightings described in the 1870s–1880s, making the figure an early Victorian urban legend that prefigures modern UAP-strangeness and anomalous aerial en",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spring-heeled_Jack"
+    },
+    {
+      "id": "orfree-5a9c848133109146",
+      "title": "Aleister Crowley founded Thelema in 1904 after writing The Book of the Law (Liber AL vel Legis), and the religion's central axiom 'Do what thou wilt shall be the whole of the Law' was later sampled and referenced in musi",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-06cabebc51520a6e",
+      "title": "The Trials of the Knights Templar (1307–1314), initiated by King Philip IV of France and Pope Clement V, produced inquisition records that later fed occult and apocryphal myths of Templar heresy, including the alleged wo",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar"
+    },
+    {
+      "id": "orfree-f4831749cf93e237",
+      "title": "The Knights Templar were suppressed beginning in 1307 when King Philip IV of France ordered their mass arrest on Friday, 13 October, a date later entangled in occult and apocryphal lore about cursed bloodlines and hidden",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Knights_Templar"
+    },
+    {
+      "id": "orfree-d23aafc732d8b465",
+      "title": "The U.S. government's Stargate Project (1970s–1995) funded remote viewing research at Stanford Research Institute, later evaluated by the American Institutes for Research in a 1995 report that concluded the program had n",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+    },
+    {
+      "id": "orfree-5b3de4205f629374",
+      "title": "The Library of Alexandria was part of the Mouseion research institution founded by Ptolemy I Soter around 283 BCE in Alexandria, Egypt, linking ancient-history to religion through its role as a center for early textual s",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria"
+    },
+    {
+      "id": "orfree-9cb5599894866cb6",
+      "title": "The Akapana pyramid at Tiwanaku, Bolivia, was constructed by the Tiwanaku culture between approximately AD 500 and 1000, and its stepped platform design shares structural and ceremonial parallels with the sacred-geometry",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Akapana"
+    },
+    {
+      "id": "orfree-c1fef727998ec310",
+      "title": "Thelema was developed by the English occultist Aleister Crowley in 1904, based on the text 'The Book of the Law' (Liber AL vel Legis) which he claimed was dictated to him in Cairo, Egypt.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-12a7c80d64065c59",
+      "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gospel of Philip, which describes the bridal chamber as a sacred sigil-like seal of spiritual union.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
+    },
+    {
+      "id": "orfree-7ef84111a97a2455",
+      "title": "Vastu shastra, codified in texts such as the Mayamata and Manasara (1st millennium CE), prescribes the vastu-purusha-mandala, a geometric grid used to align Hindu temple architecture with cosmic order.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vastu_shastra"
+    },
+    {
+      "id": "orfree-84c2f856c383d1f4",
+      "title": "The Ouroboros symbol appears in the Greek Magical Papyri (PGM), a collection of Greco-Egyptian magical texts dating from the 2nd century BCE to the 5th century CE, linking ancient religious practice to occult sigil tradi",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion"
+    },
+    {
+      "id": "orfree-e043270e74a5bcb4",
+      "title": "Derinkuyu is an ancient multi-level underground city in Cappadocia, Turkey, extending to approximately 60 metres depth and capable of sheltering up to 20,000 people with their livestock and food stores; it is dated to th",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Derinkuyu"
+    },
+    {
+      "id": "bcnd-69b9c218a093ca5c",
+      "title": "Wikipedia article 'Kabbalah' links to 'Solomon'; context: This included integration with the Neoplatonism of Solomon ibn Gabirol and the use of Aristotelian concepts such as Form and Matter.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-1f12eb32b0750d89",
+      "title": "Kaymakli underground city in Cappadocia, Turkey, was connected to Derinkuyu underground city through 8–9 km of tunnels; both are multi-level subterranean complexes dated to the Byzantine era (7th–11th centuries CE) and u",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+    },
+    {
+      "id": "orfree-2f949436c6791c09",
+      "title": "The Copper Scroll (3Q15), discovered among the Dead Sea Scrolls in 1952 at Qumran, lists over 60 locations of hidden gold and silver treasure, functioning as an apocryphal inventory text linked to Second Temple Judaism.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    },
+    {
+      "id": "orfree-73e07922867a794a",
+      "title": "Feng shui employs the luopan compass and the bagua, an octagonal sacred-geometry diagram, to align buildings with qi flow, a practice codified in texts such as the Burial Book (Zangshu) attributed to Guo Pu (276–324 CE).",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Feng_shui"
+    },
+    {
+      "id": "orfree-0c24423b6ca16f22",
+      "title": "The Lesser Key of Solomon (17th-century grimoire) contains the Goetia, which lists 72 demons each assigned a unique sigil used in occult ceremonial magic for evocation.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sigil"
+    },
+    {
+      "id": "orfree-6e04f24b29e02166",
+      "title": "The Disclosure Movement, led by Steven M. Greer, held a National Press Club event in 2001 where military and government witnesses testified about UFO encounters and alleged cover-ups.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Disclosure_movement"
+    },
+    {
+      "id": "orfree-e7692bb87668d9e1",
+      "title": "The Knights Templar (Q41300), a medieval Catholic military order founded circa 1119, were suppressed by Pope Clement V in 1312, linking deep-history institutional records to religion and occult conspiracy narratives.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q41300"
+    },
+    {
+      "id": "orfree-eb617d65fb67f774",
+      "title": "Whitney Houston's recording of Dolly Parton's 'I Will Always Love You' spent 14 weeks at No. 1 on the Billboard Hot 100 in 1992–1993, tying the then-record for the longest-running No. 1 single in pop history.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Whitney_Houston"
+    },
+    {
+      "id": "orfree-2d3d3b1452e0d2d7",
+      "title": "Psilocybin was first isolated from the mushroom Psilocybe mexicana by Swiss chemist Albert Hofmann at Sandoz Laboratories in 1958.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin"
+    },
+    {
+      "id": "orfree-81584163fd749983",
+      "title": "Chaos magic's use of sigils derives from Austin Osman Spare's 'The Book of Pleasure' (1913), connecting occult practice to sigil creation and symbolic magic.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-22ce17fddbd8340c",
+      "title": "The Picatrix, a medieval grimoire translated into Spanish for Alfonso X of Castile in 1256 CE, synthesizes Hellenistic astrology with occult magic, linking astrological practice to the occult corpus.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Astrology"
+    },
+    {
+      "id": "orfree-27475cc118d50b2f",
+      "title": "The Poetic Edda poem Völuspá describes the world tree Yggdrasil as an ash tree standing at the center of the Norse cosmos, a sacred-geometry motif of the axis mundi linking multiple realms.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Poetic_Edda"
+    },
+    {
+      "id": "orfree-02826f62123c4aa2",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Apocryphon of John, which shares the figure of Sophia with apocryphal and mythic traditions.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-d7e0a86550fd09e3",
+      "title": "The Nommo are ancestral spirits in Dogon religion from Mali; French anthropologist Marcel Griaule recorded Dogon cosmology in the 1930s–1940s, later published in 'Conversations with Ogotemmêli' (1948).",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nommo"
+    },
+    {
+      "id": "orfree-df7bf7c02e244323",
+      "title": "Ernst Chladni (1756–1827), the physicist known for Chladni figures, was a member of the Bavarian Academy of Sciences and Humanities; his acoustic sand-pattern experiments were later adopted by occult and sacred-geometry ",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:11:20Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q213579"
     }
   ],
   "recent_candidates": [
@@ -41646,9 +41956,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 7:00 AM ET",
-    "previous_snapshot_et": "2026-12-22 6:30 AM ET",
-    "next_scheduled_et": "2026-12-22 7:30 AM ET",
+    "last_pulse_et": "2026-12-22 7:30 AM ET",
+    "previous_snapshot_et": "2026-12-22 7:00 AM ET",
+    "next_scheduled_et": "2026-12-22 8:00 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
