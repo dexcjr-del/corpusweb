@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T12:30:14Z",
-  "generated_at_et": "2026-12-22 7:30 AM ET",
+  "generated_at_utc": "2026-12-22T13:00:21Z",
+  "generated_at_et": "2026-12-22 8:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "eb17f1a5e101c54e200846dc231e6288cfa9c384c1fce48aae91113bba4f0ebf",
+    "corpus_web.db": "38aa647fb86c7fee278b1cf8fe4b7816b8e5ada8feaaca4d692cde72195c18ea",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1358,7 +1358,7 @@
   },
   "counters": {
     "web_candidates_total": 7637,
-    "web_candidates_ungraded": 6883,
+    "web_candidates_ungraded": 6829,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 4828,
@@ -1386,8 +1386,8 @@
       "pop": 8
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T10:14:43Z",
-    "web_scout_facts_total": 476,
-    "web_scout_facts_graded": 475,
+    "web_scout_facts_total": 513,
+    "web_scout_facts_graded": 512,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -6156,6 +6156,376 @@
       "graded_at": "2026-12-22T12:11:20Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q213579"
+    },
+    {
+      "id": "orfree-433f754bb6773896",
+      "title": "A 2012 study by Carhart-Harris et al. found psilocybin decreases activity in the brain's default mode network, a neural system linked to self-referential thought and ego dissolution.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:38:26Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin"
+    },
+    {
+      "id": "orfree-5e8d7048dcab7fe0",
+      "title": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:39:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Stranger_Things"
+    },
+    {
+      "id": "orfree-626d8ccb7d5bbf22",
+      "title": "Hermeticism, a religious tradition based on writings attributed to Hermes Trismegistus, influenced Renaissance occultism and shares conceptual ground with Druidic traditions through its emphasis on hidden knowledge and n",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:40:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-dbc1399d20037303",
+      "title": "Eminem's 2002 film '8 Mile' features the song 'Lose Yourself,' which uses a distinctive minor-key piano riff and rhythmic structure analyzed in music theory as an example of how hip-hop production creates tension and rel",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:41:40Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "orfree-04e3996cb71ad5a1",
+      "title": "Aleister Crowley's Thelema, founded with the 1904 reception of 'The Book of the Law' (Liber AL vel Legis), incorporates the sigil of the Rose Cross and the number 93 as central symbols, linking religious doctrine to occu",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-e666e42fd985bdef",
+      "title": "The Venona project (1943–1980) decrypted Soviet intelligence messages that exposed espionage at the Manhattan Project, connecting deep-history signals intelligence to the science corpus through the atomic bomb program.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Venona_project"
+    },
+    {
+      "id": "orfree-b4fa97ba59245d30",
+      "title": "Katy Perry's 'Dark Horse' music video features Egyptian iconography including the Eye of Horus, linking pop music to ancient Egyptian religious symbolism.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dark_Horse_(Katy_Perry_song)"
+    },
+    {
+      "id": "orfree-8e6a809a50b39b16",
+      "title": "Johann Adam Weishaupt founded the Bavarian Illuminati on 1 May 1776 at the University of Ingolstadt; the order was suppressed by an edict of the Bavarian ruler Charles Theodore in 1785.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Adam_Weishaupt"
+    },
+    {
+      "id": "orfree-ae7ebce2e98c91a4",
+      "title": "The Indus script, dated to the mature Harappan phase c. 2600–1900 BCE, remains undeciphered despite over 4,000 inscribed objects found at sites such as Mohenjo-daro and Harappa, linking ancient-history epigraphy to compu",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_script"
+    },
+    {
+      "id": "orfree-43495e812a808989",
+      "title": "Stregheria, an Italian form of Neopagan witchcraft, centers on the goddess Aradia, whose gospel was published by Charles Leland in 1899 and shares the apocryphal motif of a divine daughter sent to teach magic to the oppr",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11899858"
+    },
+    {
+      "id": "orfree-c9a916ef3b0ae2ab",
+      "title": "Rick Strassman's 2000 book DMT: The Spirit Molecule documents clinical DMT administration studies at the University of New Mexico from 1990 to 1995, linking the consciousness corpus to the science corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    },
+    {
+      "id": "orfree-db5c8a200b693e4c",
+      "title": "Aztec religion is linked to the Templo Mayor archaeological site in Mexico City, where offerings to Huitzilopochtli and Tlaloc were excavated starting in 1978.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q781560"
+    },
+    {
+      "id": "orfree-84fdf7112c342190",
+      "title": "Mohenjo-daro, part of the Indus Valley Civilization flourishing around 2500 BCE, features the Great Bath with precise brick dimensions and waterproofing that reflect sacred geometry principles in ancient urban planning.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+    },
+    {
+      "id": "orfree-df24dd1a4ffe3ab4",
+      "title": "The 12th-century Abbey of Saint-Denis, rebuilt under Abbot Suger beginning c. 1137, is cited as the first Gothic building; its design employed geometric proportions and light as theological symbol, linking sacred geometr",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gothic_architecture"
+    },
+    {
+      "id": "orfree-aa3f9afd47869886",
+      "title": "Stregheria, an Italian witchcraft tradition, was influenced by 'Aradia, or the Gospel of the Witches', published by Charles Godfrey Leland in 1899.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1523459"
+    },
+    {
+      "id": "orfree-f14c3511b84e2537",
+      "title": "Megalithic sites such as Stonehenge (c. 3000–2000 BCE) exhibit deliberate sacred-geometry alignments to solstice sunrises and lunar standstills, connecting ancient-history construction to measured astronomical geometry.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Megalith"
+    },
+    {
+      "id": "orfree-fb4058c2a6d109ae",
+      "title": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, employs sigils as operational symbols, linking the practice to the study of symbolic design.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-0d1b388aa1ed238b",
+      "title": "Norbert Wiener's Cybernetics: Or Control and Communication in the Animal and the Machine (1948) established feedback as a core principle of control theory and information science, linking engineering, biology, and cognit",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
+      "id": "orfree-e9a96618d57a5aa6",
+      "title": "Mnajdra's South Temple is aligned so that sunlight enters the main chamber at the equinoxes and solstices, a measurable archaeoastronomical property documented by the Heritage Malta management plan (2006).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mnajdra"
+    },
+    {
+      "id": "orfree-6d95b04da78556df",
+      "title": "Pythagoreanism, associated with Pythagoras in the 6th century BCE, held that musical consonances correspond to whole-number ratios, linking sacred-geometry mathematical mysticism to music theory and acoustics.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pythagoreanism"
+    },
+    {
+      "id": "orfree-dbd2e03046a81f0e",
+      "title": "In African-American hoodoo tradition, a crossroads pact with the devil is said to grant musical skill; blues musician Robert Johnson was alleged to have made such a deal at a Mississippi crossroads, a story circulating b",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29"
+    },
+    {
+      "id": "orfree-cc4e5dcdf8164f1d",
+      "title": "Psilocybin (4-phosphoryloxy-N,N-dimethyltryptamine) is the prodrug converted to psilocin in the body, the primary psychoactive compound studied in modern consciousness research such as the 2006 psilocybin mysticism exper",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q208118"
+    },
+    {
+      "id": "orfree-6c2883d8c7d89b04",
+      "title": "Hermeticism draws on the Corpus Hermeticum, attributed to Hermes Trismegistus, whose legendary figure overlaps with the Egyptian god Thoth, a central deity in ancient Egyptian mythology and religious texts.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-9878ca2df362841c",
+      "title": "The construction of Medieval European cathedrals, such as Chartres Cathedral (built primarily between 1194 and 1220), was based on sacred geometries intended to reflect divine mathematical order.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sacred_geometry"
+    },
+    {
+      "id": "orfree-837c7973004f30ff",
+      "title": "The Stargate Project (1970s-1995), a U.S. Army unit established at Fort Meade, investigated remote viewing for intelligence purposes, and its declassified reports are frequently cited in confessionals by former participa",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+    },
+    {
+      "id": "orfree-72f6e63db97b99b4",
+      "title": "Hermeticism traces to the 'Corpus Hermeticum', Greek texts attributed to Hermes Trismegistus and compiled in Alexandria around the 2nd–3rd century CE; Marsilio Ficino translated them into Latin in 1471 for Cosimo de' Med",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-161c0b3cba21fd6d",
+      "title": "Audio feedback, the resonant squeal produced when sound loops between an input and output, was studied in early telecommunications and acoustics research, including Bell Labs work in the 1920s–1930s on telephone system s",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
+      "id": "orfree-ea303424c98e9d97",
+      "title": "The Old Norse poem Völuspá, preserved in the 13th-century Poetic Edda, describes Yggdrasil as an ash tree standing over the well of Urðr where the gods hold court, a sacred axis mundi comparable to sacred-geometry concep",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Norse_mythology"
+    },
+    {
+      "id": "orfree-42b99150d7ca7834",
+      "title": "Norbert Wiener's 1948 book Cybernetics: Or Control and Communication in the Animal and the Machine established feedback as a core principle of control systems and influenced early consciousness studies of self-regulation",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
+      "id": "orfree-a885249c76f8ea65",
+      "title": "In Haitian Vodou, the crossroads is associated with Papa Legba, the loa who serves as the gatekeeper between the spiritual and physical worlds, linking folklore to religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29"
+    },
+    {
+      "id": "orfree-a1533679c9c15deb",
+      "title": "The Greek god Hermes, whose caduceus sigil features two serpents entwined around a staff, is the namesake of Hermeticism, a tradition whose sigil-based magic influenced Renaissance occultism and modern sigil corpora.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-b67b0743631d8ef8",
+      "title": "The 1967 Shag Harbour incident in Nova Scotia involved a reported object crashing into the water and was investigated by the Royal Canadian Mounted Police and Canadian military, remaining an unexplained unidentified subm",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_submerged_object"
+    },
+    {
+      "id": "orfree-62bf6f3a10765b52",
+      "title": "The Bavarian Illuminati was founded on 1 May 1776 by Jesuit-trained canon law professor Adam Weishaupt at the University of Ingolstadt, and was suppressed by an edict of the Bavarian ruler Charles Theodore in 1785.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Illuminati"
+    },
+    {
+      "id": "orfree-52aa5bb32f0e57f7",
+      "title": "Demis Hassabis co-founded DeepMind in 2010, an artificial intelligence company acquired by Google in 2014, known for developing AlphaGo and AlphaFold.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Demis_Hassabis"
+    },
+    {
+      "id": "orfree-5d2190dadfbbf014",
+      "title": "The Marfa lights are unexplained glowing orbs observed near U.S. Route 67 outside Marfa, Texas, with reported sightings dating back to the 19th century.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Marfa_lights"
+    },
+    {
+      "id": "orfree-b0179772f8636004",
+      "title": "The Terrorist Surveillance Program, initiated by President George W. Bush after the September 11, 2001 attacks, authorized the National Security Agency to conduct warrantless wiretapping of international communications i",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Terrorist_Surveillance_Program"
+    },
+    {
+      "id": "orfree-9629da3c3392222b",
+      "title": "Eminem's 2002 film 8 Mile features the song 'Lose Yourself,' which won the Academy Award for Best Original Song in 2003, linking a music artist to pop culture achievement.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T12:52:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
     }
   ],
   "recent_candidates": [
@@ -41956,9 +42326,9 @@
     }
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 7:30 AM ET",
-    "previous_snapshot_et": "2026-12-22 7:00 AM ET",
-    "next_scheduled_et": "2026-12-22 8:00 AM ET",
+    "last_pulse_et": "2026-12-22 8:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 7:30 AM ET",
+    "next_scheduled_et": "2026-12-22 8:30 AM ET",
     "driven_by": "Bee discovery-engine + Local House Nemo, published by Bee corpusweb-autopublish",
     "baseline": false,
     "delta": {
@@ -41980,16 +42350,6 @@
   "dna": {
     "version": 1,
     "cells": [
-      {
-        "id": "cell-anchor-halflife-counter-case-1",
-        "corpus": "half-life",
-        "title": "Phase 3 oncology trial from first patient to overall survival readout — resists acceleration because — Biologic event times for tumor progression and survival cannot be accelerated",
-        "rail": "ANCHOR",
-        "proof_tier": "DOCUMENTED",
-        "source_url": null,
-        "summary": "FDA guidance and published oncology trial designs; typical OS follow-up 3–7 years.",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
       {
         "id": "cell-anchor-halflife-measurement-1",
         "corpus": "half-life",
@@ -42188,6 +42548,16 @@
         "proof_tier": "DOCUMENTED",
         "source_url": null,
         "summary": "The ouroboros appears in episode title cards and promotional imagery; the 33-year cycle reads as ouroboric.",
+        "created_at": "2026-12-19T20:38:43-05:00"
+      },
+      {
+        "id": "cell-anchor-sigil-claim-10",
+        "corpus": "sigil",
+        "title": "dark — draws on — gnosticism",
+        "rail": "ANCHOR",
+        "proof_tier": "DOCUMENTED",
+        "source_url": null,
+        "summary": "Characters named Adam and Eva and the fall from the Origin carry Gnostic valences; secondary commentary reads this as Gnostic.",
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
@@ -42579,6 +42949,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Heaven_and_Hell_2007_Tour",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-21T09:18:29Z"
+      },
+      {
+        "id": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Hermeticism' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
       },
       {
         "id": "cell-echo-bcnd-12b46a608edd5a77",
@@ -43981,6 +44361,16 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
+        "id": "cell-echo-bcnd-8c55c931f946e3e7",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-8cdcd94653ef2e14",
         "corpus": "religion",
         "title": "'Manichaeism' is linked in the Wikipedia article 'Thelema'",
@@ -44028,6 +44418,16 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "cell-echo-bcnd-91aa02e411966505",
+        "corpus": "music",
+        "title": "Hop-2 (via existing node 'Alchemy'): Wikipedia 'Alchemy' links/names 'Ouroboros'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Alchemy",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
@@ -44371,6 +44771,16 @@
         "created_at": "2026-12-22T00:53:22Z"
       },
       {
+        "id": "cell-echo-bcnd-bc2c4275ceb8f1be",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-bc513a55e9a57cd6",
         "corpus": "consciousness",
         "title": "Hop-2 (via existing node 'Orchestrated objective reduction'): Wikipedia 'Orchestrated objective reduction' links/names 'Roger Penrose': The hypothesis was put forward in the 1990s by physicist Roger Penrose and anesthesiologist Stuart Hameroff; it combines molecular biology, neuroscience, pharmacology, philosophy, quantum information theory, and quantum",
@@ -44511,14 +44921,24 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
-        "id": "cell-echo-bcnd-d0ed05ba87acdc8b",
-        "corpus": "half-life",
-        "title": "Wikipedia article 'Automated theorem proving' links to 'Integrated circuit design'; context: Applications Commercial use of automated theorem proving is mostly concentrated in integrated circuit design and verification.",
+        "id": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
         "rail": "ECHO",
         "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Automated_theorem_proving",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=half-life | hop=1",
-        "created_at": "2026-12-20T13:28:54Z"
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
+        "id": "cell-echo-bcnd-d10d82d9ebff7b6a",
+        "corpus": "occult",
+        "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Ceremonial magic': Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
       },
       {
         "id": "cell-echo-bcnd-d2a65147c577a6ae",
@@ -44935,7 +45355,7 @@
         "corpus": "religion",
         "title": "Aleister Crowley's Thelema, founded with the 1904 reception of 'The Book of the Law' (Liber AL vel Legis), incorporates the sigil of the Rose Cross and the number 93 as central symbols, linking religious doctrine to occult symbolism.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-f8e4f0cc464da3fd | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy developed by Aleister Crowley in the early 1900s.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -44995,7 +45415,7 @@
         "corpus": "occult",
         "title": "The Lesser Key of Solomon (17th-century grimoire) contains the Goetia, which lists 72 demons each assigned a unique sigil used in occult ceremonial magic for evocation.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Sigil",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=apocrypha-myth | lead=bcnd-54549592bc593881 | snippet=In the context of occultism and ceremonial magic, a sigil is a symbolic representation of a demon or other entity.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45005,7 +45425,7 @@
         "corpus": "science",
         "title": "Norbert Wiener's Cybernetics: Or Control and Communication in the Animal and the Machine (1948) established feedback as a core principle of control theory and information science, linking engineering, biology, and cognition.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Feedback",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-7ac76d3f8f056f16 | snippet=Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause-and-effect that forms a circuit or loop.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45039,6 +45459,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-12b46a608edd5a77 | snippet=Hermeticism, also called Hermetism, is a religious and philosophical tradition based primarily upon writings attributed to Hermes Trismegistus.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-12427c9c8c094dbf",
+        "corpus": "sigil",
+        "title": "The Hermetic Order of the Golden Dawn, discussed in the ceremonial magic article, used the Sigil of Baphomet and other sigils in its rituals; this connects the sigil corpus to the occult corpus via the Golden Dawn's 1888 founding and its published grimoires.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-bc2c4275ceb8f1be | snippet=Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-12fca4536570bf97",
@@ -45115,7 +45545,7 @@
         "corpus": "science",
         "title": "Audio feedback, the resonant squeal produced when sound loops between an input and output, was studied in early telecommunications and acoustics research, including Bell Labs work in the 1920s–1930s on telephone system stability.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Feedback",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=music | lead=bcnd-197968ff3c413db4 | snippet=Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause-and-effect that forms a circuit or loop.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45245,7 +45675,7 @@
         "corpus": "apocrypha-myth",
         "title": "The Poetic Edda poem Völuspá describes the world tree Yggdrasil as an ash tree standing at the center of the Norse cosmos, a sacred-geometry motif of the axis mundi linking multiple realms.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Poetic_Edda",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=sacred-geometry | lead=bcnd-cb149b9bf95f5f3e | snippet=Völuspá ... Yggdrasil ... an immense ash tree that is central to Norse cosmology",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45391,6 +45821,16 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
+        "id": "cell-echo-orfree-398cb01afba962a3",
+        "corpus": "sigil",
+        "title": "Hermetic Qabalah incorporates the symbolism of the tarot, a system of divinatory cards with roots in 15th-century Europe.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-12a5aa3b93121eb5 | snippet=It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism, and the symbolism of the tarot.",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-3b074a596e4c78c3",
         "corpus": "religion",
         "title": "Aleister Crowley founded Thelema in 1904 after receiving The Book of the Law from the entity Aiwass, establishing a religious system centered on the Law of Thelema.",
@@ -45475,7 +45915,7 @@
         "corpus": "science",
         "title": "Norbert Wiener's 1948 book Cybernetics: Or Control and Communication in the Animal and the Machine established feedback as a core principle of control systems and influenced early consciousness studies of self-regulation and homeostasis.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Feedback",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-87acb4888b848db9 | snippet=Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause-and-effect that forms a circuit or loop.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45765,7 +46205,7 @@
         "corpus": "music",
         "title": "Aleister Crowley founded Thelema in 1904 after writing The Book of the Law (Liber AL vel Legis), and the religion's central axiom 'Do what thou wilt shall be the whole of the Law' was later sampled and referenced in music by artists including Jimmy Page of Led Zeppelin and the band Thelema.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=religion | lead=bcnd-db900a6867d8c228 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -45795,7 +46235,7 @@
         "corpus": "uap-strangeness",
         "title": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Stranger_Things",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=pop | lead=bcnd-2e05a971bc024316 | snippet=the Duffer Brothers showcased images, footage and music from classic 1970s and 1980s films such as E.T. the Extra-Terrestrial, Close Encounters of the Third Kind, Poltergeist...",
         "created_at": "2026-12-22T10:14:43Z"
@@ -46135,7 +46575,7 @@
         "corpus": "occult",
         "title": "Chaos magic's use of sigils derives from Austin Osman Spare's 'The Book of Pleasure' (1913), connecting occult practice to sigil creation and symbolic magic.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-b543706cd207be09 | snippet=Chaos magic emphasizes the use of belief as a tool and the creation of personal sigils.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -46195,7 +46635,7 @@
         "corpus": "sigil",
         "title": "The Ouroboros symbol appears in the Greek Magical Papyri (PGM), a collection of Greco-Egyptian magical texts dating from the 2nd century BCE to the 5th century CE, linking ancient religious practice to occult sigil traditions.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-df1db0ce0b381090 | snippet=The Ouroboros is an ancient symbol depicting a serpent or dragon eating its own tail.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -46249,16 +46689,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-1603715a6a77e195 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy... developed in the early 1900s by Aleister Crowley... The Book of the Law.",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-88bdcf65e42e5771",
-        "corpus": "deep-history",
-        "title": "The music video for Katy Perry's 'Dark Horse' (2013) features imagery associated with the alleged Illuminati, connecting pop culture to occult conspiracy narratives.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=deep-history | linked_corpus=occult | lead=bcnd-ad9a802f8a35ff40 | snippet=The video was noted by conspiracy theorists for bearing resemblance to imagery used by the alleged Illuminati.",
-        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-8a1b532671581a90",
@@ -46551,16 +46981,6 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
-        "id": "cell-echo-orfree-b3d0f1d7c45715fa",
-        "corpus": "sacred-geometry",
-        "title": "The A440 concert pitch standard was promoted by the American Standards Association in 1936 and adopted as ISO 16 in 1955, linking sacred-geometry tuning claims to a measurable standardization event in music history.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Concert_pitch",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sacred-geometry | linked_corpus=music | lead=topicseed-sacred-geometry-ooimecfhkjjm | snippet=A440 ... has served as the audio frequency tuning for the musical note of A above middle C ... In 1936, the American Standards Association recommended that the A above middle C be tuned to 440 Hz.",
-        "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
         "id": "cell-echo-orfree-b63d75545ccf9497",
         "corpus": "occult",
         "title": "The Lesser Key of Solomon, a 17th-century grimoire, contains sigils for the 72 demons of the Ars Goetia, used in occult ceremonial magic.",
@@ -46685,7 +47105,7 @@
         "corpus": "occult",
         "title": "Thelema was developed by the English occultist Aleister Crowley in 1904, based on the text 'The Book of the Law' (Liber AL vel Legis) which he claimed was dictated to him in Cairo, Egypt.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=consciousness | lead=bcnd-2a4a91e8de97a037 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley, an English writer, mystic, and ceremonial magician.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -46758,16 +47178,6 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=religion | lead=bcnd-8457ab5fc26c09ef | snippet=The Downward Spiral ... 1994",
-        "created_at": "2026-12-22T06:13:26Z"
-      },
-      {
-        "id": "cell-echo-orfree-c830087155205ef6",
-        "corpus": "half-life",
-        "title": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, a foundational event in the history of computing and half-life era technology, formally proposed automated theorem proving as a core goal of machine intelligence.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Automated_theorem_proving",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=science | lead=bcnd-d0ed05ba87acdc8b | snippet=The Dartmouth workshop... is considered the founding event of artificial intelligence as a field.",
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
@@ -46915,20 +47325,10 @@
         "corpus": "occult",
         "title": "In African-American hoodoo tradition, a crossroads pact with the devil is said to grant musical skill; blues musician Robert Johnson was alleged to have made such a deal at a Mississippi crossroads, a story circulating by the 1930s–1960s.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=music | lead=bcnd-0ba725a78fb58dd4 | snippet=In folklore and mythology, a crossroads may represent a location 'between the worlds' and, as such, a site where supernatural spirits can be contacted and paranormal events can take place.",
         "created_at": "2026-12-22T10:14:43Z"
-      },
-      {
-        "id": "cell-echo-orfree-dbe7486961c492d1",
-        "corpus": "ancient-history",
-        "title": "The Younger Dryas impact hypothesis proposes an airburst or impact event around 10,800 BCE that contributed to megafaunal extinction and cultural change, linking the ancient-history corpus to the science corpus through geological evidence such as the black mat layer and nanodiamonds at sites like Abu Hureyra.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=science | lead=bcnd-a5e3f8c1ffa81f44 | snippet=The Younger Dryas impact hypothesis (YDIH) is a fringe hypothesis that posits that the cause of the disruption of the Atlantic meridional overturning circulation resulting in the onset of the Younger Dryas cooling c.",
-        "created_at": "2026-12-22T01:03:37Z"
       },
       {
         "id": "cell-echo-orfree-dc6b3062923190c8",
@@ -47005,7 +47405,7 @@
         "corpus": "apocrypha-myth",
         "title": "The Old Norse poem Völuspá, preserved in the 13th-century Poetic Edda, describes Yggdrasil as an ash tree standing over the well of Urðr where the gods hold court, a sacred axis mundi comparable to sacred-geometry concepts of the world center.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=sacred-geometry | lead=bcnd-321f9b722e3fa69c | snippet=Yggdrasil is an immense mythical tree that plays a central role in Norse cosmology, where it connects the Nine Worlds.",
         "created_at": "2026-12-22T10:14:43Z"
@@ -47473,6 +47873,16 @@
         "matched_term": "necromancy"
       },
       {
+        "id": "bond-1216cca543d0",
+        "from_cell": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5156,
+        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions,",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-12ab442eb3c1",
         "from_cell": "cell-echo-orfree-22388348c50cd799",
         "to_cell": "cell-anchor-music-tradition-laveyan-satanism",
@@ -47648,7 +48058,7 @@
         "to_cell": "cell-echo-bcnd-54549592bc593881",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5217,
+        "score": 0.5208,
         "evidence_quote": "The Lesser Key of Solomon (17th-century grimoire) contains the Goetia, which lists 72 demons each assigned a unique sigil used in occult ceremonial magic for evocation.",
         "matched_term": "sigil"
       },
@@ -48003,6 +48413,16 @@
         "matched_term": "dark horse"
       },
       {
+        "id": "bond-3024e10a1592",
+        "from_cell": "cell-echo-bcnd-115ae8a5fe7389ef",
+        "to_cell": "cell-echo-bcnd-91aa02e411966505",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.75,
+        "evidence_quote": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Alchemy': It was adopted as a symbol in Gnosticism, Hermeticism, and alchemy.",
+        "matched_term": "ouroboros"
+      },
+      {
         "id": "bond-306e14e808ea",
         "from_cell": "cell-echo-orfree-87cd0791754ff738",
         "to_cell": "cell-echo-bcnd-df17b8fe07d81dd0",
@@ -48031,16 +48451,6 @@
         "score": 0.5517,
         "evidence_quote": "The Ouroboros appears in the 14th-century alchemical text 'The Chrysopoeia of Cleopatra', linking the sigil corpus to the",
         "matched_term": "appears"
-      },
-      {
-        "id": "bond-30ed956936fe",
-        "from_cell": "cell-echo-orfree-dbe7486961c492d1",
-        "to_cell": "cell-anchor-halflife-counter-case-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5088,
-        "evidence_quote": "The Younger Dryas impact hypothesis proposes an airburst or impact event around 10,800 BCE that contributed to megafaunal extinction and cultural change, linking the",
-        "matched_term": "event"
       },
       {
         "id": "bond-3149db962b1e",
@@ -48111,16 +48521,6 @@
         "score": 0.6667,
         "evidence_quote": "The Heaven & Hell 2007 Tour featured former Black Sabbath vocalist Ronnie James Dio performing songs from the 1980 album Heaven and Hell, which includes the track \"Die Young\" referencing occult and apocalyptic imagery.",
         "matched_term": "black sabbath"
-      },
-      {
-        "id": "bond-3549e284e89b",
-        "from_cell": "cell-echo-bcnd-115ae8a5fe7389ef",
-        "to_cell": "cell-echo-bcnd-da1e8cec44b00e93",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.75,
-        "evidence_quote": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Alchemy': It was adopted as a symbol in Gnosticism, Hermeticism, and alchemy.",
-        "matched_term": "ouroboros"
       },
       {
         "id": "bond-35e3daca8078",
@@ -48331,6 +48731,16 @@
         "score": 0.6136,
         "evidence_quote": "his own work was later compared, including Groovie Mann from My Life with the Thrill Kill Kult and Trent Reznor of Nine Inch Nails.",
         "matched_term": "trent reznor"
+      },
+      {
+        "id": "bond-439e3609ca8f",
+        "from_cell": "cell-echo-orfree-12427c9c8c094dbf",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5132,
+        "evidence_quote": "Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "matched_term": "draws"
       },
       {
         "id": "bond-4517b10a1415",
@@ -48613,16 +49023,6 @@
         "matched_term": "anger management"
       },
       {
-        "id": "bond-55686a23e2b0",
-        "from_cell": "cell-echo-orfree-370b25a11cd866cb",
-        "to_cell": "cell-echo-orfree-c830087155205ef6",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.631,
-        "evidence_quote": "and Claude Shannon coined the term 'artificial intelligence'; this historical program is a foundational event in the science of mind and machine consciousness.",
-        "matched_term": "event"
-      },
-      {
         "id": "bond-55f3c497f0dd",
         "from_cell": "cell-echo-orfree-1b1757bd3c4ef481",
         "to_cell": "cell-anchor-sigil-claim-1",
@@ -48833,6 +49233,16 @@
         "matched_term": "lady gaga"
       },
       {
+        "id": "bond-5f635a1ac33a",
+        "from_cell": "cell-echo-bcnd-d10d82d9ebff7b6a",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5161,
+        "evidence_quote": "in the Wikipedia article 'Ceremonial magic': Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-60e5c894fbb8",
         "from_cell": "cell-echo-orfree-1b1757bd3c4ef481",
         "to_cell": "cell-echo-bcnd-b0ab85467af7f48a",
@@ -48881,16 +49291,6 @@
         "score": 0.5385,
         "evidence_quote": "Isaac Newton's alchemical manuscripts, including his commentary on the Emerald Tablet, connect occult alchemy to early modern science.",
         "matched_term": "emerald tablet"
-      },
-      {
-        "id": "bond-628af9377981",
-        "from_cell": "cell-echo-orfree-017d428f73f364e5",
-        "to_cell": "cell-anchor-halflife-counter-case-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5089,
-        "evidence_quote": "organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational event that coined the term 'artificial intelligence' and launched the field as a discrete research program.",
-        "matched_term": "event"
       },
       {
         "id": "bond-63271a858b18",
@@ -49317,8 +49717,8 @@
         "from_cell": "cell-echo-orfree-0c24423b6ca16f22",
         "to_cell": "cell-anchor-sigil-claim-37",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5526,
+        "tier": "ASSERTED",
+        "score": 0.5513,
         "evidence_quote": "The Lesser Key of Solomon (17th-century grimoire) contains the Goetia, which lists 72 demons each assigned a unique sigil used in occult ceremonial magic for evocation.",
         "matched_term": "lesser key"
       },
@@ -49423,16 +49823,6 @@
         "matched_term": "thelema"
       },
       {
-        "id": "bond-85dcc45da3db",
-        "from_cell": "cell-echo-orfree-017d428f73f364e5",
-        "to_cell": "cell-echo-orfree-c830087155205ef6",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6042,
-        "evidence_quote": "organized by John McCarthy, Marvin Minsky, Nathaniel Rochester, and Claude Shannon, was the foundational event that coined the term 'artificial intelligence' and launched the field as a discrete research program.",
-        "matched_term": "event"
-      },
-      {
         "id": "bond-85f85d7b588c",
         "from_cell": "cell-echo-bcnd-171f24bc10d61f0b",
         "to_cell": "cell-anchor-music-person-linkin-park",
@@ -49513,16 +49903,6 @@
         "matched_term": "dark horse"
       },
       {
-        "id": "bond-8922504e9e6e",
-        "from_cell": "cell-echo-orfree-b3d0f1d7c45715fa",
-        "to_cell": "cell-anchor-halflife-counter-case-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5104,
-        "evidence_quote": "The A440 concert pitch standard was promoted by the American Standards Association in 1936 and adopted as ISO 16 in 1955, linking sacred-geometry tuning claims to a measurable standardization event in music history.",
-        "matched_term": "event"
-      },
-      {
         "id": "bond-89d4524da58b",
         "from_cell": "cell-echo-bcnd-c2ab09409609ba83",
         "to_cell": "cell-anchor-sigil-claim-37",
@@ -49567,8 +49947,8 @@
         "from_cell": "cell-echo-orfree-dbd2e03046a81f0e",
         "to_cell": "cell-anchor-music-motif-crossroads-deal",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5375,
+        "tier": "ASSERTED",
+        "score": 0.5349,
         "evidence_quote": "hoodoo tradition, a crossroads pact with the devil is said to grant musical skill; blues musician Robert Johnson was alleged to have made such a deal at a Mississippi crossroads, a story circulating by the",
         "matched_term": "robert johnson"
       },
@@ -50103,16 +50483,6 @@
         "matched_term": "emerald tablet"
       },
       {
-        "id": "bond-aa2a0fd0f8ab",
-        "from_cell": "cell-echo-orfree-88bdcf65e42e5771",
-        "to_cell": "cell-echo-bcnd-ad9a802f8a35ff40",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.7069,
-        "evidence_quote": "The music video for Katy Perry's 'Dark Horse' (2013) features imagery associated with the alleged Illuminati, connecting pop culture to occult conspiracy narratives.",
-        "matched_term": "dark horse"
-      },
-      {
         "id": "bond-aa5250f4f365",
         "from_cell": "cell-echo-bcnd-1889965940c169fd",
         "to_cell": "cell-anchor-music-person-gaga",
@@ -50168,7 +50538,7 @@
         "to_cell": "cell-echo-bcnd-2a4a91e8de97a037",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5179,
+        "score": 0.5172,
         "evidence_quote": "Thelema was developed by the English occultist Aleister Crowley in 1904, based on the text 'The Book of the Law' (Liber AL vel Legis) which he claimed was dictated to him in Cairo, Egypt.",
         "matched_term": "thelema"
       },
@@ -50217,7 +50587,7 @@
         "from_cell": "cell-echo-orfree-5e8d7048dcab7fe0",
         "to_cell": "cell-anchor-sigil-claim-11",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
+        "tier": "ASSERTED",
         "score": 0.5278,
         "evidence_quote": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
         "matched_term": "duffer brothers"
@@ -50273,11 +50643,31 @@
         "matched_term": "james dio"
       },
       {
+        "id": "bond-b396778f008e",
+        "from_cell": "cell-echo-bcnd-09910efb898dc945",
+        "to_cell": "cell-echo-bcnd-91aa02e411966505",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7143,
+        "evidence_quote": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Ouroboros (Fear the Walking Dead)'",
+        "matched_term": "ouroboros"
+      },
+      {
+        "id": "bond-b3a0aaf7ffd4",
+        "from_cell": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5156,
+        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Hermeticism' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions,",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-b4094a80afdd",
         "from_cell": "cell-echo-orfree-5e8d7048dcab7fe0",
         "to_cell": "cell-anchor-sigil-work-stranger-things",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
+        "tier": "ASSERTED",
         "score": 0.5268,
         "evidence_quote": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
         "matched_term": "stranger things"
@@ -50388,7 +50778,7 @@
         "to_cell": "cell-echo-bcnd-0ba725a78fb58dd4",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5405,
+        "score": 0.5375,
         "evidence_quote": "In African-American hoodoo tradition, a crossroads pact with the devil is said to grant musical skill; blues musician Robert Johnson was alleged to have",
         "matched_term": "crossroads"
       },
@@ -50483,16 +50873,6 @@
         "matched_term": "mythology"
       },
       {
-        "id": "bond-c176f62b497c",
-        "from_cell": "cell-echo-orfree-c830087155205ef6",
-        "to_cell": "cell-anchor-halflife-counter-case-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5114,
-        "evidence_quote": "The 1956 Dartmouth Summer Research Project on Artificial Intelligence, a foundational event in the history of computing and half-life era technology, formally proposed automated theorem proving as",
-        "matched_term": "event"
-      },
-      {
         "id": "bond-c2602ede05c9",
         "from_cell": "cell-echo-orfree-c5f4f5c59cf72fef",
         "to_cell": "cell-echo-bcnd-e3338fb4ad7c2ccd",
@@ -50563,16 +50943,6 @@
         "matched_term": "beastie boys"
       },
       {
-        "id": "bond-c6983c83cf37",
-        "from_cell": "cell-echo-orfree-370b25a11cd866cb",
-        "to_cell": "cell-anchor-halflife-counter-case-1",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5098,
-        "evidence_quote": "and Claude Shannon coined the term 'artificial intelligence'; this historical program is a foundational event in the science of mind and machine consciousness.",
-        "matched_term": "event"
-      },
-      {
         "id": "bond-c6a7881a377b",
         "from_cell": "cell-echo-bcnd-142cd544c4f98303",
         "to_cell": "cell-echo-bcnd-7f488613d49a9604",
@@ -50611,16 +50981,6 @@
         "score": 0.5294,
         "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel dimensions and psychic entities that parallel",
         "matched_term": "upside down"
-      },
-      {
-        "id": "bond-ca9dbacd07aa",
-        "from_cell": "cell-echo-orfree-c830087155205ef6",
-        "to_cell": "cell-echo-bcnd-d0ed05ba87acdc8b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5469,
-        "evidence_quote": "a foundational event in the history of computing and half-life era technology, formally proposed automated theorem proving as a core goal of machine intelligence.",
-        "matched_term": "automated"
       },
       {
         "id": "bond-caf153bc14ff",
@@ -50711,16 +51071,6 @@
         "score": 0.527,
         "evidence_quote": "Wikipedia article 'Taylor Swift' links to 'Lady Gaga'; context: She performed \"Soon You'll Get Better\" on the One World: Together At",
         "matched_term": "taylor swift"
-      },
-      {
-        "id": "bond-d28cfffc99f4",
-        "from_cell": "cell-echo-bcnd-09910efb898dc945",
-        "to_cell": "cell-echo-bcnd-da1e8cec44b00e93",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.7143,
-        "evidence_quote": "Hop-2 (via existing node 'Ouroboros'): Wikipedia 'Ouroboros' links/names 'Ouroboros (Fear the Walking Dead)'",
-        "matched_term": "ouroboros"
       },
       {
         "id": "bond-d2e6888e8b29",
@@ -50818,7 +51168,7 @@
         "to_cell": "cell-echo-bcnd-f8e4f0cc464da3fd",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5172,
+        "score": 0.5167,
         "evidence_quote": "Aleister Crowley's Thelema, founded with the 1904 reception of 'The Book of the Law' (Liber AL vel Legis), incorporates the sigil",
         "matched_term": "thelema"
       },
@@ -50891,6 +51241,16 @@
         "score": 0.5278,
         "evidence_quote": "Wikipedia article 'The Duffer Brothers' links to 'Stranger Things'; context: They are best known as the creators, showrunners, directors and executive producers of",
         "matched_term": "stranger things"
+      },
+      {
+        "id": "bond-dce849d8a77a",
+        "from_cell": "cell-echo-bcnd-8c55c931f946e3e7",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5167,
+        "evidence_quote": "'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the",
+        "matched_term": "draws"
       },
       {
         "id": "bond-dd481772cb02",
@@ -51001,6 +51361,16 @@
         "score": 0.5652,
         "evidence_quote": "Thelema's system of Western esotericism incorporates sigils and ceremonial magic derived from the Hermetic Order of the Golden Dawn, linking",
         "matched_term": "esotericism"
+      },
+      {
+        "id": "bond-e22b585ecdda",
+        "from_cell": "cell-echo-orfree-398cb01afba962a3",
+        "to_cell": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8519,
+        "evidence_quote": "It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism, and the symbolism of the tarot.",
+        "matched_term": "draws"
       },
       {
         "id": "bond-e397f4911704",
@@ -51423,6 +51793,16 @@
         "matched_term": "lady gaga"
       },
       {
+        "id": "bond-f95eccfe73e0",
+        "from_cell": "cell-echo-bcnd-bc2c4275ceb8f1be",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5167,
+        "evidence_quote": "'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-f9be6928ee73",
         "from_cell": "cell-echo-orfree-c7e940c67696c24b",
         "to_cell": "cell-echo-bcnd-0ac0e9a37a403201",
@@ -51511,6 +51891,16 @@
         "score": 0.5172,
         "evidence_quote": "Spiritualism is a new religious movement based on the belief that the spirits of the dead exist and have both the ability and the inclination to communicate with the living.",
         "matched_term": "spiritualism"
+      },
+      {
+        "id": "bond-ff510930cbcb",
+        "from_cell": "cell-echo-orfree-12427c9c8c094dbf",
+        "to_cell": "cell-echo-bcnd-bc2c4275ceb8f1be",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8148,
+        "evidence_quote": "Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "matched_term": "draws"
       },
       {
         "id": "bond-ffbcea3d3f5a",
@@ -51708,7 +52098,7 @@
           "cell-echo-bcnd-b69fc01789eef1b6",
           "cell-echo-bcnd-dfc0b9f7f09dc27e",
           "cell-echo-orfree-4db1974062664184",
-          "cell-echo-orfree-88bdcf65e42e5771",
+          "cell-echo-orfree-95d0b211a1e8b2a2",
           "cell-echo-orfree-c0bd8210d7a18f45"
         ],
         "rung_bond_ids": [
@@ -51718,8 +52108,8 @@
           "bond-a5d3d61c0398",
           "bond-8884191062e0",
           "bond-7a188b4e2414",
-          "bond-aa2a0fd0f8ab",
-          "bond-810f8f40b94e"
+          "bond-810f8f40b94e",
+          "bond-2f58d14998cf"
         ]
       },
       {
@@ -51739,6 +52129,33 @@
           "bond-afe062b34634",
           "bond-4129b2ea2c2d",
           "bond-a5593bb331a0"
+        ]
+      },
+      {
+        "id": "strand-draws",
+        "title": "Motif: draws",
+        "motif": "draws",
+        "anchor_cells": [
+          "cell-anchor-sigil-claim-10"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-12a5aa3b93121eb5",
+          "cell-echo-bcnd-8c55c931f946e3e7",
+          "cell-echo-bcnd-bc2c4275ceb8f1be",
+          "cell-echo-bcnd-cf60406ba5c2f96c",
+          "cell-echo-bcnd-d10d82d9ebff7b6a",
+          "cell-echo-orfree-12427c9c8c094dbf",
+          "cell-echo-orfree-398cb01afba962a3"
+        ],
+        "rung_bond_ids": [
+          "bond-b3a0aaf7ffd4",
+          "bond-dce849d8a77a",
+          "bond-f95eccfe73e0",
+          "bond-1216cca543d0",
+          "bond-5f635a1ac33a",
+          "bond-439e3609ca8f",
+          "bond-e22b585ecdda",
+          "bond-ff510930cbcb"
         ]
       },
       {
@@ -51781,30 +52198,6 @@
           "bond-14f1bbdb948d",
           "bond-a9f0a336f9d5",
           "bond-6213a736bd22"
-        ]
-      },
-      {
-        "id": "strand-event",
-        "title": "Motif: event",
-        "motif": "event",
-        "anchor_cells": [
-          "cell-anchor-halflife-counter-case-1"
-        ],
-        "echo_cells": [
-          "cell-echo-orfree-017d428f73f364e5",
-          "cell-echo-orfree-370b25a11cd866cb",
-          "cell-echo-orfree-b3d0f1d7c45715fa",
-          "cell-echo-orfree-c830087155205ef6",
-          "cell-echo-orfree-dbe7486961c492d1"
-        ],
-        "rung_bond_ids": [
-          "bond-628af9377981",
-          "bond-c6983c83cf37",
-          "bond-8922504e9e6e",
-          "bond-c176f62b497c",
-          "bond-30ed956936fe",
-          "bond-85dcc45da3db",
-          "bond-55686a23e2b0"
         ]
       },
       {
@@ -52411,7 +52804,7 @@
           "cell-echo-bcnd-2c88902b53001d83",
           "cell-echo-bcnd-2e9f294695482b6e",
           "cell-echo-bcnd-6f7828ff9168eeac",
-          "cell-echo-bcnd-da1e8cec44b00e93"
+          "cell-echo-bcnd-91aa02e411966505"
         ],
         "rung_bond_ids": [
           "bond-95ff6a5490d3",
@@ -52420,8 +52813,8 @@
           "bond-92ff2c8c3a22",
           "bond-f548e548a12a",
           "bond-5818ee01abfc",
-          "bond-d28cfffc99f4",
-          "bond-3549e284e89b"
+          "bond-b396778f008e",
+          "bond-3024e10a1592"
         ]
       },
       {
