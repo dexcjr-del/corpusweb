@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T22:00:17Z",
-  "generated_at_et": "2026-12-22 5:00 PM ET",
+  "generated_at_utc": "2026-12-22T22:30:17Z",
+  "generated_at_et": "2026-12-22 5:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e28366e68565e6d8f13a386cfd4d34d6706db2fc7c3291e19ddefe726bfcd2fa",
+    "corpus_web.db": "7f2c67beacd956ff6a58d167fc55183905abd960493b2566da4213a16d12ed2b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 128
+          "value": 129
         },
         {
           "label": "Drill-down nodes",
-          "value": 223
+          "value": 224
         }
       ],
       "candidates_targeted": 1258
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 135
+          "value": 136
         },
         {
           "label": "Drill-down nodes",
-          "value": 335
+          "value": 336
         }
       ],
       "candidates_targeted": 1313
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 82
+          "value": 84
         },
         {
           "label": "Drill-down nodes",
-          "value": 83
+          "value": 85
         }
       ],
       "candidates_targeted": 410
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 101
+          "value": 105
         },
         {
           "label": "Drill-down nodes",
-          "value": 102
+          "value": 106
         }
       ],
       "candidates_targeted": 380
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 92
+          "value": 93
         },
         {
           "label": "Drill-down nodes",
-          "value": 93
+          "value": 94
         }
       ],
       "candidates_targeted": 294
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 44
+          "value": 45
         },
         {
           "label": "Drill-down nodes",
-          "value": 45
+          "value": 46
         }
       ],
       "candidates_targeted": 345
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 51
+          "value": 52
         },
         {
           "label": "Drill-down nodes",
-          "value": 52
+          "value": 53
         }
       ],
       "candidates_targeted": 307
@@ -1611,7 +1611,7 @@
   },
   "counters": {
     "web_candidates_total": 9790,
-    "web_candidates_ungraded": 8420,
+    "web_candidates_ungraded": 8390,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5718,
@@ -1643,8 +1643,8 @@
       "retired-source-archive (routed into topical corpora)": 522
     },
     "web_candidates_latest_ingest_utc": "2026-12-22T21:58:44Z",
-    "web_scout_facts_total": 894,
-    "web_scout_facts_graded": 893,
+    "web_scout_facts_total": 912,
+    "web_scout_facts_graded": 911,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -10598,6 +10598,186 @@
       "graded_at": "2026-12-22T21:34:19Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-81dcb44bba857a32",
+      "title": "Marilyn Manson's 1994 cover of 'Sweet Dreams (Are Made of This)' samples the Eurythmics' 1983 synth-pop original, linking the industrial rock artist to the pop corpus.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "orfree-97c06317fe10d94d",
+      "title": "Marilyn Manson's 1998 album Mechanical Animals features glam-rock imagery directly inspired by David Bowie's Ziggy Stardust persona, which Bowie introduced in 1972.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "orfree-942e4313045cfda7",
+      "title": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor, connecting",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gidget_Gein"
+    },
+    {
+      "id": "orfree-0cfcfd11ee2c3ef5",
+      "title": "Maeshowe, a Neolithic chambered cairn in Orkney, Scotland built c. 2800 BCE, is aligned so that the setting sun around the winter solstice illuminates the inner chamber, linking the sacred-geometry corpus to the time cor",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Maeshowe"
+    },
+    {
+      "id": "orfree-03eaa4f64c08e27b",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, drew directly on Hermeticism and produced sigils and ritual magic systems tha",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-0067d2907bc713ab",
+      "title": "The Canaanite religion article describes the Ugaritic texts discovered at Ras Shamra in the 1920s–1930s, which preserve the Baal Cycle and the pantheon of El and Asherah, linking the music corpus to ancient-history.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Canaanite_religion"
+    },
+    {
+      "id": "orfree-02c8b9751139ef53",
+      "title": "Geoffrey Hinton's work on backpropagation in the 1980s underpins deep learning models used in consciousness studies to model neural correlates of awareness, linking science to consciousness research.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q92894"
+    },
+    {
+      "id": "orfree-09ec360fc0e47d93",
+      "title": "Haitian Vodou developed among enslaved West and Central African peoples in the French colony of Saint-Domingue during the 18th century, fusing Vodun, Kongo, and Yoruba religious traditions with Roman Catholicism, linking",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Haitian_Vodou"
+    },
+    {
+      "id": "bcnd-0aa834ac7b61574d",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Skold' (2002–2006)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "orfree-7000af1896000b4d",
+      "title": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s was later cited by consciousness studies to argue for modular awareness, linking neuroscience to consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q232305"
+    },
+    {
+      "id": "orfree-63c31a9cb323ea10",
+      "title": "Wikidata Q3409 identifies Sirius as a star system with component Sirius A, linking the astronomy subject to the ancient-history corpus through its role in the Sothic cycle used to date ancient Egyptian chronology.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3409"
+    },
+    {
+      "id": "orfree-820a1fbbe81030b3",
+      "title": "Wernher von Braun led the V-2 rocket program at Peenemünde (1936–1945), a direct technical lineage to the U.S. Apollo program and Saturn V rocket.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q57384"
+    },
+    {
+      "id": "orfree-02834d0f90632d61",
+      "title": "Roman historian Tacitus wrote 'Germania' around 98 CE, describing Germanic pagan religious practices and deities.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Germanic_paganism"
+    },
+    {
+      "id": "orfree-12eb54e3e56a63ec",
+      "title": "METR (Model Evaluation and Threat Research) was founded by former employees of OpenAI and AI safety researchers to evaluate frontier AI models for dangerous capabilities.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/METR"
+    },
+    {
+      "id": "orfree-18a7f2b8e92aa4f5",
+      "title": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered the summer 1947 UFO wave, including the Roswell incident weeks later.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+    },
+    {
+      "id": "odm-3c6ba50647ca11d0",
+      "title": "List of editiones principes in Latin",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Latin"
+    },
+    {
+      "id": "bcnd-2e4b4c11c0fd56bf",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Mark Chaussee' (2004–2005)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "orfree-8a348b524b70ca79",
+      "title": "Wikidata Q232305 states Roger Wolcott Sperry was a member of the Pontifical Academy of Sciences (P463), linking the consciousness corpus to religion through institutional affiliation.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-22T22:12:37Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q232305"
     }
   ],
   "recent_candidates": [
@@ -10859,7 +11039,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2928,
+      "nodes": 2946,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -10872,23 +11052,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 119,
+        "science": 121,
         "history": 72,
-        "music": 134,
+        "music": 139,
         "sigil": 153,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 223,
-        "occult": 335,
-        "consciousness": 83,
-        "ancient-history": 102,
-        "uap-strangeness": 93,
+        "religion": 224,
+        "occult": 336,
+        "consciousness": 85,
+        "ancient-history": 106,
+        "uap-strangeness": 94,
         "apocrypha-myth": 68,
-        "sacred-geometry": 45,
-        "deep-history": 52
+        "sacred-geometry": 46,
+        "deep-history": 53
       }
     },
     "nodes": [
@@ -11005,7 +11185,9 @@
           "scout:orfree-91dc8494800380a2",
           "scout:orfree-d483e3c7c720edf4",
           "scout:orfree-8722b41c6860d322",
-          "scout:orfree-119357c91af2ef1f"
+          "scout:orfree-119357c91af2ef1f",
+          "scout:orfree-02c8b9751139ef53",
+          "scout:orfree-12eb54e3e56a63ec"
         ]
       },
       {
@@ -11109,7 +11291,12 @@
           "scout:orfree-fcd7c3a9e00643d8",
           "scout:orfree-ee32e68fe2bf390b",
           "scout:orfree-4382a8ffc9d6d79f",
-          "scout:orfree-d41689e38f12204e"
+          "scout:orfree-d41689e38f12204e",
+          "scout:orfree-81dcb44bba857a32",
+          "scout:orfree-97c06317fe10d94d",
+          "scout:orfree-942e4313045cfda7",
+          "scout:bcnd-0aa834ac7b61574d",
+          "scout:bcnd-2e4b4c11c0fd56bf"
         ]
       },
       {
@@ -40364,7 +40551,8 @@
           "scout:orfree-ed12ef647d29e1aa",
           "scout:orfree-a65e46e34b579967",
           "scout:orfree-63d5c3453fdf0c5c",
-          "scout:orfree-62b37b46052182fa"
+          "scout:orfree-62b37b46052182fa",
+          "scout:orfree-09ec360fc0e47d93"
         ]
       },
       {
@@ -40516,7 +40704,8 @@
           "scout:orfree-90518e6db2978b3a",
           "scout:orfree-ab9e8b5cd3935dd5",
           "scout:orfree-5a05e9b2b41551f9",
-          "scout:orfree-4bf8756b234442a3"
+          "scout:orfree-4bf8756b234442a3",
+          "scout:orfree-03eaa4f64c08e27b"
         ]
       },
       {
@@ -40608,7 +40797,9 @@
           "scout:orfree-3b0e35b65011260c",
           "scout:orfree-1c11715722106c2c",
           "scout:orfree-eb4573ccdfe6ea91",
-          "scout:orfree-c18dce2ace272e76"
+          "scout:orfree-c18dce2ace272e76",
+          "scout:orfree-7000af1896000b4d",
+          "scout:orfree-8a348b524b70ca79"
         ]
       },
       {
@@ -40719,7 +40910,11 @@
           "scout:orfree-949659be147b6bae",
           "scout:orfree-1efbcef17dbfa5a0",
           "scout:orfree-0260c6181c122cb3",
-          "scout:orfree-22f3d0aaa7ad866c"
+          "scout:orfree-22f3d0aaa7ad866c",
+          "scout:orfree-0067d2907bc713ab",
+          "scout:orfree-63c31a9cb323ea10",
+          "scout:orfree-02834d0f90632d61",
+          "scout:odm-3c6ba50647ca11d0"
         ]
       },
       {
@@ -40821,7 +41016,8 @@
           "scout:orfree-d300152c1ddbf174",
           "scout:bcnd-0a0c5dd4392fe8ff",
           "scout:orfree-cc41ef0b1df32586",
-          "scout:orfree-7f402ad80a48c630"
+          "scout:orfree-7f402ad80a48c630",
+          "scout:orfree-18a7f2b8e92aa4f5"
         ]
       },
       {
@@ -40952,7 +41148,8 @@
           "scout:orfree-d0ea6a4f03733611",
           "scout:orfree-fe21e0c523c3fe2d",
           "scout:orfree-3e5e06d97be47b4b",
-          "scout:orfree-302de6ba28c616f9"
+          "scout:orfree-302de6ba28c616f9",
+          "scout:orfree-0cfcfd11ee2c3ef5"
         ]
       },
       {
@@ -41013,7 +41210,8 @@
           "scout:orfree-71e5fbd02e2a7257",
           "scout:orfree-8609155cc586bcbd",
           "scout:orfree-de2a70efe7eda79b",
-          "scout:orfree-765a14aa618f6cfb"
+          "scout:orfree-765a14aa618f6cfb",
+          "scout:orfree-820a1fbbe81030b3"
         ]
       },
       {
@@ -43336,6 +43534,28 @@
         "url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga"
       },
       {
+        "id": "scout:orfree-7000af1896000b4d",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s was later cited by consciousness studies to argue for modular awareness, linking neuroscience to consciousness.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7000af1896000b4d",
+        "url": "https://www.wikidata.org/wiki/Q232305"
+      },
+      {
+        "id": "scout:orfree-8a348b524b70ca79",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Wikidata Q232305 states Roger Wolcott Sperry was a member of the Pontifical Academy of Sciences (P463), linking the consciousness corpus to religion through institutional affiliati",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8a348b524b70ca79",
+        "url": "https://www.wikidata.org/wiki/Q232305"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -44634,6 +44854,17 @@
         "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
       },
       {
+        "id": "scout:orfree-820a1fbbe81030b3",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Wernher von Braun led the V-2 rocket program at Peenemünde (1936–1945), a direct technical lineage to the U.S. Apollo program and Saturn V rocket.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-820a1fbbe81030b3",
+        "url": "https://www.wikidata.org/wiki/Q57384"
+      },
+      {
         "id": "scout:orfree-de6a1e96e312ef8b",
         "corpus": "uap-strangeness",
         "kind": "scout-fact",
@@ -45644,6 +45875,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-7f402ad80a48c630",
         "url": "https://en.wikipedia.org/wiki/Freedom_of_Information_Act_(United_States)"
+      },
+      {
+        "id": "scout:orfree-18a7f2b8e92aa4f5",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered the summer 1947 UFO wave, including the Roswell incident weeks later.",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-18a7f2b8e92aa4f5",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -47054,6 +47296,17 @@
         "url": "https://en.wikipedia.org/wiki/Hermeticism"
       },
       {
+        "id": "scout:orfree-09ec360fc0e47d93",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Haitian Vodou developed among enslaved West and Central African peoples in the French colony of Saint-Domingue during the 18th century, fusing Vodun, Kongo, and Yoruba religious tr",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-09ec360fc0e47d93",
+        "url": "https://en.wikipedia.org/wiki/Haitian_Vodou"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -47866,6 +48119,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-d41689e38f12204e",
         "url": "https://en.wikipedia.org/wiki/Eminem"
+      },
+      {
+        "id": "scout:orfree-81dcb44bba857a32",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Marilyn Manson's 1994 cover of 'Sweet Dreams (Are Made of This)' samples the Eurythmics' 1983 synth-pop original, linking the industrial rock artist to the pop corpus.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-81dcb44bba857a32",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+      },
+      {
+        "id": "scout:orfree-97c06317fe10d94d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Marilyn Manson's 1998 album Mechanical Animals features glam-rock imagery directly inspired by David Bowie's Ziggy Stardust persona, which Bowie introduced in 1972.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-97c06317fe10d94d",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+      },
+      {
+        "id": "scout:orfree-942e4313045cfda7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-942e4313045cfda7",
+        "url": "https://en.wikipedia.org/wiki/Gidget_Gein"
+      },
+      {
+        "id": "scout:bcnd-0aa834ac7b61574d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Skold' (2002–2006)",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0aa834ac7b61574d",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+      },
+      {
+        "id": "scout:bcnd-2e4b4c11c0fd56bf",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Mark Chaussee' (2004–2005)",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-2e4b4c11c0fd56bf",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -48735,6 +49043,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-119357c91af2ef1f",
         "url": "https://en.wikipedia.org/wiki/Roswell_incident"
+      },
+      {
+        "id": "scout:orfree-02c8b9751139ef53",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Geoffrey Hinton's work on backpropagation in the 1980s underpins deep learning models used in consciousness studies to model neural correlates of awareness, linking science to cons",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-02c8b9751139ef53",
+        "url": "https://www.wikidata.org/wiki/Q92894"
+      },
+      {
+        "id": "scout:orfree-12eb54e3e56a63ec",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "METR (Model Evaluation and Threat Research) was founded by former employees of OpenAI and AI safety researchers to evaluate frontier AI models for dangerous capabilities.",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-12eb54e3e56a63ec",
+        "url": "https://en.wikipedia.org/wiki/METR"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -50618,6 +50948,17 @@
         "url": "https://en.wikipedia.org/wiki/Thelema"
       },
       {
+        "id": "scout:orfree-03eaa4f64c08e27b",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, drew directly on Hermeticism and prod",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-03eaa4f64c08e27b",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -51729,6 +52070,50 @@
         "url": "https://www.wikidata.org/wiki/Q3409"
       },
       {
+        "id": "scout:orfree-0067d2907bc713ab",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Canaanite religion article describes the Ugaritic texts discovered at Ras Shamra in the 1920s–1930s, which preserve the Baal Cycle and the pantheon of El and Asherah, linking t",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0067d2907bc713ab",
+        "url": "https://en.wikipedia.org/wiki/Canaanite_religion"
+      },
+      {
+        "id": "scout:orfree-63c31a9cb323ea10",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q3409 identifies Sirius as a star system with component Sirius A, linking the astronomy subject to the ancient-history corpus through its role in the Sothic cycle used to ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-63c31a9cb323ea10",
+        "url": "https://www.wikidata.org/wiki/Q3409"
+      },
+      {
+        "id": "scout:orfree-02834d0f90632d61",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Roman historian Tacitus wrote 'Germania' around 98 CE, describing Germanic pagan religious practices and deities.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-02834d0f90632d61",
+        "url": "https://en.wikipedia.org/wiki/Germanic_paganism"
+      },
+      {
+        "id": "scout:odm-3c6ba50647ca11d0",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "List of editiones principes in Latin",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-3c6ba50647ca11d0",
+        "url": "https://en.wikipedia.org/wiki/List_of_editiones_principes_in_Latin"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -52211,6 +52596,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-302de6ba28c616f9",
         "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      {
+        "id": "scout:orfree-0cfcfd11ee2c3ef5",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Maeshowe, a Neolithic chambered cairn in Orkney, Scotland built c. 2800 BCE, is aligned so that the setting sun around the winter solstice illuminates the inner chamber, linking th",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0cfcfd11ee2c3ef5",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -54160,242 +54556,189 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 893,
+    "graded_scout_fact_nodes_added": 911,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 5:00 PM ET",
-    "previous_snapshot_et": "2026-12-22 4:30 PM ET",
-    "next_scheduled_et": "2026-12-22 5:30 PM ET",
+    "last_pulse_et": "2026-12-22 5:30 PM ET",
+    "previous_snapshot_et": "2026-12-22 5:00 PM ET",
+    "next_scheduled_et": "2026-12-22 6:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 23,
+      "new_sub_nodes": 18,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 24
+      "total_changes": 18
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-eb4573ccdfe6ea91",
-        "label": "Ray Kurzweil's 2005 book 'The Singularity Is Near' predicts mind uploading and substrate-independent consciousness, directly engaging the consciousness studies debate on whether su",
+        "id": "node:scout:orfree-7000af1896000b4d",
+        "label": "Roger Wolcott Sperry's split-brain research at Caltech in the 1960s was later cited by consciousness studies to argue for modular awareness, linking neuroscience to consciousness.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c18dce2ace272e76",
-        "label": "Michael Gazzaniga collaborated with Roger Wolcott Sperry on split-brain research at Caltech in the 1960s, demonstrating that the corpus callosum integrates consciousness across hem",
+        "id": "node:scout:orfree-8a348b524b70ca79",
+        "label": "Wikidata Q232305 states Roger Wolcott Sperry was a member of the Pontifical Academy of Sciences (P463), linking the consciousness corpus to religion through institutional affiliati",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a13c30993f095850",
-        "label": "Joseph Campbell's 1949 book The Hero with a Thousand Faces analyzes the monomyth across world mythologies, including the Sumerian Epic of Gilgamesh (c. 2100 BCE), one of the oldest",
+        "id": "node:scout:orfree-820a1fbbe81030b3",
+        "label": "Wernher von Braun led the V-2 rocket program at Peenemünde (1936–1945), a direct technical lineage to the U.S. Apollo program and Saturn V rocket.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-00a9bfd13e6b504e",
-        "label": "The Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Upper Egypt in 1945, includes the Gospel of Thomas and the Apocryphon of John, which descri",
+        "id": "node:scout:orfree-18a7f2b8e92aa4f5",
+        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered the summer 1947 UFO wave, including the Roswell incident weeks later.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-de2a70efe7eda79b",
-        "label": "MKUltra (1953–1973) was a CIA mind-control program that included subproject 68 at McGill University, where psychiatrist Donald Ewen Cameron conducted psychic driving experiments on",
+        "id": "node:scout:orfree-09ec360fc0e47d93",
+        "label": "Haitian Vodou developed among enslaved West and Central African peoples in the French colony of Saint-Domingue during the 18th century, fusing Vodun, Kongo, and Yoruba religious tr",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-765a14aa618f6cfb",
-        "label": "The Freedom of Information Act (United States), enacted in 1966, was used by researchers to obtain declassified documents on the Stargate Project (1978–1995), a U.S. Army unit that",
+        "id": "node:scout:orfree-81dcb44bba857a32",
+        "label": "Marilyn Manson's 1994 cover of 'Sweet Dreams (Are Made of This)' samples the Eurythmics' 1983 synth-pop original, linking the industrial rock artist to the pop corpus.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7f402ad80a48c630",
-        "label": "The Freedom of Information Act (United States), signed into law by President Lyndon B. Johnson on July 4, 1966, enabled the declassification and release of U.S. government document",
+        "id": "node:scout:orfree-97c06317fe10d94d",
+        "label": "Marilyn Manson's 1998 album Mechanical Animals features glam-rock imagery directly inspired by David Bowie's Ziggy Stardust persona, which Bowie introduced in 1972.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-62b37b46052182fa",
-        "label": "Hermeticism is based on writings attributed to Hermes Trismegistus, a syncretic figure combining the Greek god Hermes and the Egyptian god Thoth, linking religious philosophy to an",
+        "id": "node:scout:orfree-942e4313045cfda7",
+        "label": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d41689e38f12204e",
-        "label": "Eminem's 2002 film '8 Mile' is set in Detroit and features the song 'Lose Yourself', which won the Academy Award for Best Original Song in 2003, linking music to pop culture cinema",
+        "id": "node:scout:bcnd-0aa834ac7b61574d",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Skold' (2002–2006)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8722b41c6860d322",
-        "label": "Beat frequency in acoustics is calculated as the absolute difference between two frequencies (f_beat = |f_1 - f_2|), producing an audible amplitude modulation when two tones sound ",
+        "id": "node:scout:bcnd-2e4b4c11c0fd56bf",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Mark Chaussee' (2004–2005)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-119357c91af2ef1f",
-        "label": "Project Mogul, a classified 1947 U.S. Army Air Forces atmospheric acoustics project using high-altitude balloon arrays to detect Soviet nuclear tests, was identified by the 1994 U.",
+        "id": "node:scout:orfree-02c8b9751139ef53",
+        "label": "Geoffrey Hinton's work on backpropagation in the 1980s underpins deep learning models used in consciousness studies to model neural correlates of awareness, linking science to cons",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9d9427d8e4e9d5f1",
-        "label": "Cunning folk in early modern England and Wales used charms and written amulets, including sigils, to protect against witchcraft and heal clients, as documented in Keith Thomas's 'R",
+        "id": "node:scout:orfree-12eb54e3e56a63ec",
+        "label": "METR (Model Evaluation and Threat Research) was founded by former employees of OpenAI and AI safety researchers to evaluate frontier AI models for dangerous capabilities.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-5a05e9b2b41551f9",
-        "label": "Seiðr, a Norse magical practice associated with Odin and Freyja, is described in the 13th-century Ynglinga saga of Snorri Sturluson's Heimskringla, linking mythology to occult ritu",
+        "id": "node:scout:orfree-03eaa4f64c08e27b",
+        "label": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, drew directly on Hermeticism and prod",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4bf8756b234442a3",
-        "label": "Thelema, founded by Aleister Crowley in 1904 with the reception of The Book of the Law, incorporates occult sigils and ceremonial magic practices derived from Hermeticism and Enoch",
+        "id": "node:scout:orfree-0067d2907bc713ab",
+        "label": "The Canaanite religion article describes the Ugaritic texts discovered at Ras Shamra in the 1920s–1930s, which preserve the Baal Cycle and the pantheon of El and Asherah, linking t",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-84f3e571997d001a",
-        "label": "Harappa, a major site of the Indus Valley Civilization, features standardized brick weights and measures that reflect early urban planning and metrology.",
+        "id": "node:scout:orfree-63c31a9cb323ea10",
+        "label": "Wikidata Q3409 identifies Sirius as a star system with component Sirius A, linking the astronomy subject to the ancient-history corpus through its role in the Sothic cycle used to ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-949659be147b6bae",
-        "label": "The Indus Valley site of Mohenjo-daro, excavated in the 1920s, features a Great Bath with precise brick dimensions and waterproofing, connecting ancient-history to sacred-geometry ",
+        "id": "node:scout:orfree-02834d0f90632d61",
+        "label": "Roman historian Tacitus wrote 'Germania' around 98 CE, describing Germanic pagan religious practices and deities.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1efbcef17dbfa5a0",
-        "label": "Harappa's Indus Valley seals (c. 2600–1900 BCE) feature a repeated unicorn-like bovine motif that parallels sacred-geometry debates about the vesica piscis and single-horned symbol",
+        "id": "node:scout:odm-3c6ba50647ca11d0",
+        "label": "List of editiones principes in Latin",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-0260c6181c122cb3",
-        "label": "Avebury's stone circles in Wiltshire, England, were constructed between approximately 2850 and 2200 BCE and enclose an area of about 28.5 acres, making them one of the largest Neol",
+        "id": "node:scout:orfree-0cfcfd11ee2c3ef5",
+        "label": "Maeshowe, a Neolithic chambered cairn in Orkney, Scotland built c. 2800 BCE, is aligned so that the setting sun around the winter solstice illuminates the inner chamber, linking th",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-22f3d0aaa7ad866c",
-        "label": "Sirius (Wikidata Q3409) is part of the Winter Hexagon asterism, a pattern used in ancient Egyptian astronomy to mark the heliacal rising associated with the goddess Isis and the Ni",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d0ea6a4f03733611",
-        "label": "The Sri Yantra is composed of nine interlocking triangles that radiate from a central bindu, forming 43 smaller triangles in a geometric pattern used in Hindu Tantra for worship an",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fe21e0c523c3fe2d",
-        "label": "The Sri Yantra is composed of nine interlocking triangles that radiate outward from a central point (bindu), a geometric configuration documented in Hindu tantric texts and used as",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3e5e06d97be47b4b",
-        "label": "The Sri Yantra consists of nine interlocking triangles radiating from a central bindu, forming 43 smaller triangles in a sacred-geometry diagram used in the Shri Vidya school of Hi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-302de6ba28c616f9",
-        "label": "The Callanish Stones on the Isle of Lewis were erected c. 2900–2600 BCE and are aligned with the lunar standstill, where the full moon appears to skim along the southern horizon, a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 9749,
-        "to": 9790
       }
     ],
     "changed_ids": [
-      "node:scout:orfree-eb4573ccdfe6ea91",
-      "node:scout:orfree-c18dce2ace272e76",
-      "node:scout:orfree-a13c30993f095850",
-      "node:scout:orfree-00a9bfd13e6b504e",
-      "node:scout:orfree-de2a70efe7eda79b",
-      "node:scout:orfree-765a14aa618f6cfb",
-      "node:scout:orfree-7f402ad80a48c630",
-      "node:scout:orfree-62b37b46052182fa",
-      "node:scout:orfree-d41689e38f12204e",
-      "node:scout:orfree-8722b41c6860d322",
-      "node:scout:orfree-119357c91af2ef1f",
-      "node:scout:orfree-9d9427d8e4e9d5f1",
-      "node:scout:orfree-5a05e9b2b41551f9",
-      "node:scout:orfree-4bf8756b234442a3",
-      "node:scout:orfree-84f3e571997d001a",
-      "node:scout:orfree-949659be147b6bae",
-      "node:scout:orfree-1efbcef17dbfa5a0",
-      "node:scout:orfree-0260c6181c122cb3",
-      "node:scout:orfree-22f3d0aaa7ad866c",
-      "node:scout:orfree-d0ea6a4f03733611",
-      "node:scout:orfree-fe21e0c523c3fe2d",
-      "node:scout:orfree-3e5e06d97be47b4b",
-      "node:scout:orfree-302de6ba28c616f9"
+      "node:scout:orfree-7000af1896000b4d",
+      "node:scout:orfree-8a348b524b70ca79",
+      "node:scout:orfree-820a1fbbe81030b3",
+      "node:scout:orfree-18a7f2b8e92aa4f5",
+      "node:scout:orfree-09ec360fc0e47d93",
+      "node:scout:orfree-81dcb44bba857a32",
+      "node:scout:orfree-97c06317fe10d94d",
+      "node:scout:orfree-942e4313045cfda7",
+      "node:scout:bcnd-0aa834ac7b61574d",
+      "node:scout:bcnd-2e4b4c11c0fd56bf",
+      "node:scout:orfree-02c8b9751139ef53",
+      "node:scout:orfree-12eb54e3e56a63ec",
+      "node:scout:orfree-03eaa4f64c08e27b",
+      "node:scout:orfree-0067d2907bc713ab",
+      "node:scout:orfree-63c31a9cb323ea10",
+      "node:scout:orfree-02834d0f90632d61",
+      "node:scout:odm-3c6ba50647ca11d0",
+      "node:scout:orfree-0cfcfd11ee2c3ef5"
     ],
-    "note": "24 real change(s) since the previous snapshot.",
+    "note": "18 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -57613,7 +57956,7 @@
         "corpus": "occult",
         "title": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, drew directly on Hermeticism and produced sigils and ritual magic systems that influenced later occult organizations.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-b8322d0022c2a64c | snippet=Hermeticism, also called Hermetism or Hermetica, is a religious and philosophical tradition based primarily upon writings attributed to Hermes Trismegistus.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -59103,7 +59446,7 @@
         "corpus": "music",
         "title": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor, connecting the bassist to the industrial rock corpus via label and producer ties.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Gidget_Gein",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-6d3f22e86cb7fabd | snippet=Bradley Stewart (August 12, 1969 – October 8, 2008), known by his stage name Gidget Gein, was an American musician and visual artist best known as the original bassist of the rock band Marilyn Manson.",
         "created_at": "2026-12-22T18:01:06Z"
@@ -63216,7 +63559,7 @@
         "to_cell": "cell-echo-bcnd-6d3f22e86cb7fabd",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5541,
+        "score": 0.5526,
         "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor,",
         "matched_term": "antichrist superstar"
       },
@@ -64026,7 +64369,7 @@
         "to_cell": "cell-echo-bcnd-b8322d0022c2a64c",
         "bond_type": "DERIVES_FROM",
         "tier": "CANDIDATE",
-        "score": 0.5128,
+        "score": 0.5116,
         "evidence_quote": "William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, drew directly on Hermeticism and produced sigils and ritual magic systems that influenced later occult organizations.",
         "matched_term": "hermeticism"
       },
