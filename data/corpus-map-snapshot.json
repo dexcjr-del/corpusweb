@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-22T17:30:24Z",
-  "generated_at_et": "2026-12-22 12:30 PM ET",
+  "generated_at_utc": "2026-12-22T18:00:31Z",
+  "generated_at_et": "2026-12-22 1:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "47dfd668ce4b97440ebf6bd0cf53bfcc95b5212f91e709bceb16d9f93a50fe18",
+    "corpus_web.db": "2abd0cb4e5122b4edb870a7d5d4661093c732ee6cf028f0cc7e6da7c560eabcc",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1611,7 +1611,7 @@
   },
   "counters": {
     "web_candidates_total": 8782,
-    "web_candidates_ungraded": 7668,
+    "web_candidates_ungraded": 7662,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5403,
@@ -50588,7 +50588,8 @@
       "verdict_files": [
         "20261221-discovery-batch-001/verdict.json",
         "20261221-discovery-engine-corpus-silas/verdict.json",
-        "20261221-trainer-discovery-bench-and-host-prep/verdict.json"
+        "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
+        "20261222-host-discovery-engine-fix/verdict.json"
       ],
       "promotions_applied": []
     },
@@ -50608,324 +50609,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 12:30 PM ET",
-    "previous_snapshot_et": "2026-12-22 12:00 PM ET",
-    "next_scheduled_et": "2026-12-22 1:00 PM ET",
+    "last_pulse_et": "2026-12-22 1:00 PM ET",
+    "previous_snapshot_et": "2026-12-22 12:30 PM ET",
+    "next_scheduled_et": "2026-12-22 1:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 33,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 33
+      "total_changes": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a83c7033973568ed",
-        "label": "SRI International hosted the Stanford Research Institute remote viewing program (1972–1995), funded by the CIA and U.S. intelligence, where researchers Russell Targ and Harold Puth",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3756fefd6204e155",
-        "label": "The U.S. government's Stargate Project (1970s-1995) investigated psychokinesis and remote viewing at Stanford Research Institute, linking the consciousness corpus to the science co",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6e2d9692119bb298",
-        "label": "Past life regression was popularized by Brian Weiss's 1988 book Many Lives, Many Masters, connecting therapeutic consciousness exploration to New Age pop culture.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-489b507279c4f449",
-        "label": "The Anunnaki, deities of ancient Mesopotamian myth, are described in Zecharia Sitchin's 1976 book The 12th Planet as having come to Earth from the planet Nibiru, a claim that direc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cca610e4c848f4e4",
-        "label": "The 'Book of the Dead' is an ancient Egyptian funerary text, with specific spells such as Spell 125 (the 'Negative Confession') dating to the New Kingdom period (c. 1550–1070 BCE);",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-abac61f1b0b3b064",
-        "label": "The Younger Dryas impact hypothesis was formally introduced in 2007 by nuclear physicist Richard Firestone and collaborators in the Proceedings of the National Academy of Sciences ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c37343fe0426ae4e",
-        "label": "Propaganda Due (P2), the Italian Masonic lodge led by Licio Gelli, was exposed after the 1981 discovery of its membership list, which included journalists, politicians, and intelli",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fb8726dc962d5fe4",
-        "label": "The 2017 New York Times article 'Glowing Auras and 'Black Money': The Pentagon's Mysterious U.F.O. Program' revealed the Advanced Aerospace Threat Identification Program (AATIP, 20",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f114a300492b123e",
-        "label": "The Phoenix Lights mass sighting occurred on March 13, 1997, over Phoenix, Arizona, and was later investigated by the Mutual UFO Network (MUFON), linking the event to UAP-strangene",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-97f5622a39ffe785",
-        "label": "The Piacenza Liver (c. 100 BCE), an Etruscan bronze model of a sheep's liver inscribed with the names of gods such as Tinia and Uni, was used for haruspicy, a divinatory practice c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-524fab9111ba23d8",
-        "label": "The Ludi Saeculares (Secular Games) were held in Rome in 17 BCE under Augustus, with the Carmen Saeculare commissioned from Horace, linking state religion to a dated poetic perform",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8bfc870d490c4019",
-        "label": "The Hittite 'Song of Kumarbi' (14th–13th century BCE) preserves a succession myth in which Kumarbi bites off the genitals of the sky god Anu and later gives birth to the stone gian",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-db8c4bdd84995eec",
-        "label": "Gnosticism, a 2nd-century CE religious movement, shares cosmological dualism with Scythian religion as noted in comparative studies of ancient Iranian and Hellenistic thought, link",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2e5a16df6ef7e96d",
-        "label": "Minoan religion featured bull-leaping rituals at Knossos, Crete, during the Bronze Age (c. 2000–1450 BCE), connecting religious practice to the archaeological record of the Minoan ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-677987d2bf52e2f8",
-        "label": "Discordianism was founded in the late 1950s by Greg Hill and Kerry Thornley, who published the 'Principia Discordia' in 1963, establishing a parody religion centered on the goddess",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3622c25a55fd4ab0",
-        "label": "Shawn Crahan, founder of Slipknot, designed the band's nonagram sigil (nine-pointed star) used on album artwork and merchandise from 1999 onward, connecting music to sigil symbolis",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0cbd6dda96c68d54",
-        "label": "The Younger Dryas Impact Hypothesis (YDIH), proposed by researchers including Richard Firestone in a 2007 PNAS paper, claims an extraterrestrial airburst or impact circa 12,800 yea",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-62afc82d4bd2e269",
-        "label": "The radical pair mechanism in quantum biology is proposed to explain avian magnetoreception in European robins, with experimental work by Thorsten Ritz and colleagues published in ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-190c539654ccc80e",
-        "label": "Orchestrated objective reduction (Orch-OR), proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum computations in microtubul",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d2a4ce6524a2b124",
-        "label": "Mandaean priest Yahya Bihr (20th century) used the 'drabsha' ritual banner as a sigil in baptism ceremonies, a symbol described in the Mandaean text Ginza Rabba (compiled c. 2nd–3r",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-75587160159a9c27",
-        "label": "Chaos magic was developed in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin, founders of the Illuminates of Thanateros (IOT) in 1978, linking occult",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8be5537ac1708dd5",
-        "label": "Gerald Gardner founded Gardnerian Wicca in the 1950s, and Alexandrian Wicca was derived from it by Alex Sanders in the 1960s, linking the occult corpus to the religion corpus throu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9d6fdc2f299eaa4e",
-        "label": "Alexandrian Wicca was founded by Alex Sanders and Maxine Sanders in the 1960s in England, linking Wicca to the occult corpus through ceremonial magic and sigil use.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-dd45dc7a839c055b",
-        "label": "Alexandrian Wicca, founded by Alex and Maxine Sanders in the 1960s, incorporates ceremonial magic sigils and Enochian invocations drawn from John Dee's 16th-century occult manuscri",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-e332540c75a7580d",
-        "label": "The sigil of Baphomet, adopted as the official insignia of the Church of Satan after its founding by Anton LaVey in 1966, is a geometric symbol used in occult ritual.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9f0a97de572a8184",
-        "label": "La Venta, a major Olmec center flourishing c. 900-400 BCE, features Complex C with a conical pyramid and aligned offerings, linking the ancient-history corpus to the sacred-geometr",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0e74396d2458cb97",
-        "label": "The Community Rule (1QS), one of the Dead Sea Scrolls discovered at Qumran between 1946 and 1956, outlines the rules and beliefs of the Essene sect and shares apocalyptic themes wi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-97e665ec8bbe6446",
-        "label": "The Essenes, a Jewish sect active from the 2nd century BCE to the 1st century CE, are widely linked by scholars to the Dead Sea Scrolls discovered at Qumran between 1946 and 1956, ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9a20d9d5a1853e6c",
-        "label": "The Dead Sea Scrolls, discovered between 1946 and 1956 in the Qumran Caves, include the Great Isaiah Scroll dated to the late 2nd century BCE, providing a material witness to the t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-79bb4e03794823aa",
-        "label": "The Richat Structure in Mauritania, a prominent circular geological feature approximately 40 km in diameter, has been proposed by some researchers as the location of the legendary ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8e0ddd9c5c9b451a",
-        "label": "The Flower of Life pattern is engraved on the Temple of Osiris at Abydos, Egypt, with some examples dated by archaeologists to the Ptolemaic or Roman period (c. 300 BCE–300 CE), li",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f6293a616f018182",
-        "label": "The Sri Yantra is composed of nine interlocking triangles radiating from a central bindu, forming 43 smaller triangles in a geometric pattern used in Hindu tantra.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-306023bfe70aaa4e",
-        "label": "Chavín de Huántar (occupied c. 900–200 BCE) features the Lanzón monolith and subterranean galleries whose architecture and acoustics were designed around ritual sound, with the sit",
-        "tier": null,
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:scout:orfree-a83c7033973568ed",
-      "node:scout:orfree-3756fefd6204e155",
-      "node:scout:orfree-6e2d9692119bb298",
-      "node:scout:orfree-489b507279c4f449",
-      "node:scout:orfree-cca610e4c848f4e4",
-      "node:scout:orfree-abac61f1b0b3b064",
-      "node:scout:orfree-c37343fe0426ae4e",
-      "node:scout:orfree-fb8726dc962d5fe4",
-      "node:scout:orfree-f114a300492b123e",
-      "node:scout:orfree-97f5622a39ffe785",
-      "node:scout:orfree-524fab9111ba23d8",
-      "node:scout:orfree-8bfc870d490c4019",
-      "node:scout:orfree-db8c4bdd84995eec",
-      "node:scout:orfree-2e5a16df6ef7e96d",
-      "node:scout:orfree-677987d2bf52e2f8",
-      "node:scout:orfree-3622c25a55fd4ab0",
-      "node:scout:orfree-0cbd6dda96c68d54",
-      "node:scout:orfree-62afc82d4bd2e269",
-      "node:scout:orfree-190c539654ccc80e",
-      "node:scout:orfree-d2a4ce6524a2b124",
-      "node:scout:orfree-75587160159a9c27",
-      "node:scout:orfree-8be5537ac1708dd5",
-      "node:scout:orfree-9d6fdc2f299eaa4e",
-      "node:scout:orfree-dd45dc7a839c055b",
-      "node:scout:orfree-e332540c75a7580d",
-      "node:scout:orfree-9f0a97de572a8184",
-      "node:scout:orfree-0e74396d2458cb97",
-      "node:scout:orfree-97e665ec8bbe6446",
-      "node:scout:orfree-9a20d9d5a1853e6c",
-      "node:scout:orfree-79bb4e03794823aa",
-      "node:scout:orfree-8e0ddd9c5c9b451a",
-      "node:scout:orfree-f6293a616f018182",
-      "node:scout:orfree-306023bfe70aaa4e"
-    ],
-    "note": "33 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
-      "20261221-trainer-discovery-bench-and-host-prep/verdict.json"
+      "20261221-trainer-discovery-bench-and-host-prep/verdict.json",
+      "20261222-host-discovery-engine-fix/verdict.json"
     ]
   },
   "dna": {
