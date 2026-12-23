@@ -876,7 +876,7 @@ def build_fractal(data: dict, snap: dict, discovery: dict | None, nemo: dict) ->
                 dep(c, d + 1)
     for lm in snap["landmasses"]:
         dep(lm["id"], 0)
-    cells = sum(1 for n in nodes.values() if n["kind"] in ("topic", "family", "domain", "testament", "lead-group", "place") )
+    cells = sum(1 for n in nodes.values() if n["kind"] in ("topic", "family", "domain", "testament", "lead-group", "place", "sub_corpus", "micro_corpus") )
     cross = [l for l in links if l["scope"] == "cross"]
     return {
         "levels": ["L0 universe (corpora)", "L1 topic cells", "L2 sub-nodes", "L3 node inspector + wormholes"],
@@ -1073,6 +1073,16 @@ def compute_growth(prev: dict | None, cur: dict, now_et: datetime) -> dict:
             "nemo_promotions": promoted,
             "removed": removed,
             "total_changes": len(mutations),
+            "new_subjects": max(0, ((cur.get("living_doctrine") or {}).get("subjects", 0) + (cur.get("living_doctrine") or {}).get("micro_corpora", 0))
+                                - (((prev or {}).get("living_doctrine") or {}).get("subjects", 0) + ((prev or {}).get("living_doctrine") or {}).get("micro_corpora", 0))),
+            "micro_corpora_promoted": max(0, (cur.get("living_doctrine") or {}).get("micro_corpora_promoted", 0)
+                                          - ((prev or {}).get("living_doctrine") or {}).get("micro_corpora_promoted", 0)),
+            "sub_corpora_spawned": max(0, (cur.get("living_doctrine") or {}).get("sub_corpora_spawned", 0)
+                                       - ((prev or {}).get("living_doctrine") or {}).get("sub_corpora_spawned", 0)),
+            "topic_splits": max(0, (cur.get("living_doctrine") or {}).get("topic_splits", 0)
+                                - ((prev or {}).get("living_doctrine") or {}).get("topic_splits", 0)),
+            "cross_corpus_edges": max(0, (cur.get("living_doctrine") or {}).get("cross_corpus_edges", 0)
+                                      - ((prev or {}).get("living_doctrine") or {}).get("cross_corpus_edges", 0)),
         },
         "recent_mutations": mutations[:60],
         "changed_ids": [] if fractal_baseline else [m["id"] for m in mutations if m["change"] in ("NEW", "PROMOTED")][:400],
@@ -1472,12 +1482,59 @@ def load_doctrine_routing(path: str | None = None) -> dict:
             route[eid] = {"corpus": r["corpus_id"], "subject": r["parent_id"]}
         if r["superseded_by"]:
             superseded[rid.split("/", 1)[-1]] = str(r["superseded_by"]).split("/", 1)[-1]
-    subjects = {r["id"]: {"name": r["name"], "parent": r["parent_id"], "corpus": r["corpus_id"], "kind": r["kind"]}
-                for r in c.execute("select id, name, parent_id, corpus_id, kind from nodes where kind in ('subject','sub_corpus','corpus')")}
+    subjects = {
+        r["id"]: {
+            "name": r["name"],
+            "parent": r["parent_id"],
+            "corpus": r["corpus_id"],
+            "kind": r["kind"],
+            "grade": r["grade"],
+        }
+        for r in c.execute(
+            "select id, name, parent_id, corpus_id, kind, grade from nodes "
+            "where kind in ('subject','micro_corpus','sub_corpus','corpus') and superseded_by is null"
+        )
+    }
+    scout_parents = {}
+    for r in c.execute("select id, parent_id, corpus_id from nodes where id like 'scout_fact:%' and superseded_by is null"):
+        cid = r["id"].split("scout_fact:", 1)[1]
+        if r["parent_id"]:
+            scout_parents[cid] = {"parent": r["parent_id"], "corpus": r["corpus_id"]}
+    collision_edges = []
+    for r in c.execute(
+        "select id, source_id, target_id, kind, grade, is_graded, rationale, evidence_json, corpus_id "
+        "from edges where is_collision=1"
+    ):
+        collision_edges.append(dict(r))
+    living_stats = {
+        "subjects": sum(1 for v in subjects.values() if v["kind"] == "subject"),
+        "micro_corpora": sum(1 for v in subjects.values() if v["kind"] == "micro_corpus"),
+        "sub_corpora": sum(1 for v in subjects.values() if v["kind"] == "sub_corpus"),
+        "micro_corpora_promoted": c.execute(
+            "select count(*) from promotions where to_kind='micro_corpus' and is_seeded=0"
+        ).fetchone()[0],
+        "sub_corpora_spawned": c.execute(
+            "select count(*) from promotions where to_kind='sub_corpus' and is_seeded=0"
+        ).fetchone()[0],
+        "topic_splits": c.execute(
+            "select count(*) from promotions where from_kind='topic_split' and is_seeded=0"
+        ).fetchone()[0],
+        "cross_corpus_edges": len(collision_edges),
+        "cross_corpus_edges_candidate": sum(1 for e in collision_edges if not e["is_graded"]),
+        "cross_corpus_edges_graded": sum(1 for e in collision_edges if e["is_graded"]),
+        "last_growth_at": (c.execute("select value from meta_kv where key='last_growth_at'").fetchone() or [None])[0],
+    }
     c.close()
     if not route:
         raise SystemExit("doctrine routing empty; refusing to publish a snapshot without Confessionals routing")
-    return {"route": route, "superseded": superseded, "subjects": subjects}
+    return {
+        "route": route,
+        "superseded": superseded,
+        "subjects": subjects,
+        "scout_parents": scout_parents,
+        "collision_edges": collision_edges,
+        "living_stats": living_stats,
+    }
 
 
 def _episode_of(nid: str) -> str | None:
@@ -1687,25 +1744,120 @@ def retire_confessionals(snap: dict, routing: dict) -> dict:
             n["cite"] = n["cite"].replace("conf.db", "read-only source archive")
     nodes.pop(RETIRED_CORPUS, None)
 
-    # graded scout fact nodes
+    # inject living doctrine hierarchy (sub_corpus -> micro_corpus/subject) for nested fractal drill-down
+    doc_subjects = routing.get("subjects") or {}
+    scout_parents = routing.get("scout_parents") or {}
+
+    def _norm_doc_parent(pid: str | None, corp_id: str) -> str:
+        if not pid:
+            return corp_id
+        if pid.startswith("corpus:"):
+            c_slug = _SCOUT_CORPUS_ALIAS.get(pid.split(":", 1)[1], pid.split(":", 1)[1])
+            return c_slug if c_slug in nodes else corp_id
+        return pid
+
+    living_nodes_added = 0
+    for kind_pass in ("sub_corpus", "micro_corpus", "subject"):
+        for dnid, dinfo in doc_subjects.items():
+            if dinfo.get("kind") != kind_pass:
+                continue
+            corp_id = _SCOUT_CORPUS_ALIAS.get(dinfo.get("corpus") or "", dinfo.get("corpus") or "")
+            if corp_id not in nodes or corp_id not in lm_ids:
+                continue
+            if dnid in nodes:
+                # Keep upgraded kind & parent hierarchy from living doctrine DB
+                nodes[dnid]["kind"] = kind_pass if kind_pass in ("sub_corpus", "micro_corpus") else nodes[dnid].get("kind", "topic")
+                np = _norm_doc_parent(dinfo.get("parent"), corp_id)
+                if np in nodes and np != dnid:
+                    nodes[dnid]["parent"] = np
+                continue
+            np = _norm_doc_parent(dinfo.get("parent"), corp_id)
+            if np not in nodes:
+                np = corp_id
+            nodes[dnid] = {
+                "id": dnid,
+                "corpus": corp_id,
+                "kind": kind_pass if kind_pass in ("sub_corpus", "micro_corpus") else "topic",
+                "name": (dinfo.get("name") or dnid)[:160],
+                "parent": np,
+                "grade": dinfo.get("grade") or "ATTESTED",
+                "cite": "corpus_web_doctrine.db · nodes · " + dnid,
+            }
+            living_nodes_added += 1
+    report["living_doctrine_nodes_added"] = living_nodes_added
+
+    # graded scout fact nodes (nested under their living doctrine topic/micro-corpus/sub-corpus!)
     added_scout = 0
+    nested_scout = 0
     for corp, facts in scout_by_corpus.items():
         if corp not in nodes or corp not in lm_ids:
             continue
         for f in facts:
-            sid = "scout:" + str(f["id"])
+            fid = str(f["id"])
+            sid = "scout:" + fid
             if sid in nodes:
                 continue
             blob = json.dumps(f, ensure_ascii=False)
             if FENCED_TEXT_RE.search(blob):
                 continue
+            sp_info = scout_parents.get(fid)
+            parent_id = corp
+            if sp_info:
+                cand_parent = _norm_doc_parent(sp_info.get("parent"), corp)
+                if cand_parent in nodes and nodes[cand_parent].get("corpus") == corp:
+                    parent_id = cand_parent
+                    nested_scout += 1
             nodes[sid] = {"id": sid, "corpus": corp, "kind": "scout-fact", "name": (f.get("title") or "")[:180],
-                          "parent": corp, "graded_outcome": f.get("graded_outcome"), "status": "graded",
-                          "cite": "corpus_web.db · web_scout_facts · " + str(f["id"])}
+                          "parent": parent_id, "graded_outcome": f.get("graded_outcome"), "status": "graded",
+                          "cite": "corpus_web.db · web_scout_facts · " + fid}
             if f.get("url"):
                 nodes[sid]["url"] = f["url"]
             added_scout += 1
     report["graded_scout_fact_nodes_added"] = added_scout
+    report["graded_scout_fact_nodes_nested"] = nested_scout
+
+    # export doctrine cross-corpus collision edges into fractal.links (strictly preserving CANDIDATE vs ATTESTED)
+    existing_link_pairs = {(l.get("a"), l.get("b")) for l in links}
+    doc_links_added = 0
+    for ce in routing.get("collision_edges") or []:
+        a = _norm_doc_parent(ce.get("source_id"), "")
+        b = _norm_doc_parent(ce.get("target_id"), "")
+        if a not in nodes or b not in nodes or a == b:
+            continue
+        if nodes[a].get("corpus") == nodes[b].get("corpus"):
+            continue
+        if (a, b) in existing_link_pairs or (b, a) in existing_link_pairs:
+            continue
+        raw_grade = (ce.get("grade") or "CANDIDATE").upper()
+        tier = raw_grade if raw_grade in TIER_LABEL else "CANDIDATE"
+        if not ce.get("is_graded"):
+            tier = "CANDIDATE"
+        ev = {}
+        try:
+            ev = json.loads(ce.get("evidence_json") or "{}")
+        except Exception:
+            ev = {}
+        fact_ids = ev.get("web_scout_fact_ids") or []
+        sources = ["corpus_web_doctrine.db · edges · " + str(ce["id"])]
+        for fid in fact_ids[:5]:
+            sources.append("corpus_web.db · web_scout_facts · " + str(fid))
+        links.append({
+            "id": f"L{len(links) + 1}",
+            "a": a,
+            "b": b,
+            "scope": "cross",
+            "tier": tier,
+            "tier_label": TIER_LABEL[tier],
+            "label": "cross-corpus collision",
+            "why": (ce.get("rationale") or "Cross-corpus collision edge from living doctrine DB.")[:260],
+            "sources": sources,
+            "fact_count": ev.get("fact_count", len(fact_ids)),
+        })
+        existing_link_pairs.add((a, b))
+        doc_links_added += 1
+    report["living_collision_links_added"] = doc_links_added
+    if routing.get("living_stats"):
+        snap["living_doctrine"] = routing["living_stats"]
 
     # rebuild children from parents (archive episode nodes list under subjects; cells keep surviving children)
     for n in nodes.values():
