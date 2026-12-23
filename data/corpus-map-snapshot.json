@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-23T01:30:24Z",
-  "generated_at_et": "2026-12-22 8:30 PM ET",
+  "generated_at_utc": "2026-12-23T02:00:21Z",
+  "generated_at_et": "2026-12-22 9:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "505804dc1160110be4ce4b8d0a67af99b4aa6a23ce77a87e58c7435ae6234299",
+    "corpus_web.db": "6668fc0ef4a92d1d0cb1fed2b27def96a643a3fbd7983b4d908cba38d0639868",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -100,7 +100,7 @@
         ]
       },
       "bridge_count": 13,
-      "candidates_targeted": 21
+      "candidates_targeted": 22
     },
     {
       "id": "science",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 325
+      "candidates_targeted": 373
     },
     {
       "id": "history",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 1763
+      "candidates_targeted": 1793
     },
     {
       "id": "sigil",
@@ -282,7 +282,7 @@
         "The Mirror"
       ],
       "bridge_count": 10,
-      "candidates_targeted": 935
+      "candidates_targeted": 1032
     },
     {
       "id": "cryptids",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 142
+          "value": 147
         },
         {
           "label": "Drill-down nodes",
-          "value": 237
+          "value": 242
         }
       ],
-      "candidates_targeted": 1278
+      "candidates_targeted": 1310
     },
     {
       "id": "occult",
@@ -443,7 +443,7 @@
           "value": 345
         }
       ],
-      "candidates_targeted": 1319
+      "candidates_targeted": 1364
     },
     {
       "id": "consciousness",
@@ -455,14 +455,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 89
+          "value": 90
         },
         {
           "label": "Drill-down nodes",
-          "value": 90
+          "value": 91
         }
       ],
-      "candidates_targeted": 433
+      "candidates_targeted": 456
     },
     {
       "id": "ancient-history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 114
+          "value": 116
         },
         {
           "label": "Drill-down nodes",
-          "value": 115
+          "value": 117
         }
       ],
-      "candidates_targeted": 384
+      "candidates_targeted": 394
     },
     {
       "id": "uap-strangeness",
@@ -493,14 +493,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 95
+          "value": 98
         },
         {
           "label": "Drill-down nodes",
-          "value": 96
+          "value": 99
         }
       ],
-      "candidates_targeted": 302
+      "candidates_targeted": 305
     },
     {
       "id": "apocrypha-myth",
@@ -519,7 +519,7 @@
           "value": 74
         }
       ],
-      "candidates_targeted": 576
+      "candidates_targeted": 592
     },
     {
       "id": "sacred-geometry",
@@ -531,14 +531,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 55
+          "value": 56
         },
         {
           "label": "Drill-down nodes",
-          "value": 56
+          "value": 57
         }
       ],
-      "candidates_targeted": 347
+      "candidates_targeted": 357
     },
     {
       "id": "deep-history",
@@ -550,14 +550,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 56
+          "value": 58
         },
         {
           "label": "Drill-down nodes",
-          "value": 57
+          "value": 59
         }
       ],
-      "candidates_targeted": 318
+      "candidates_targeted": 329
     }
   ],
   "bridges": [
@@ -1606,48 +1606,56 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "ingested_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "orfree-75af96c6ec5f6a09",
+        "title": "The Wikipedia article on Jericho names Solomon in connection with Jericho's historical and biblical tradition, linking the ancient city to the apocryphal and mythic corpus through the Testament of Solomon (1st–3rd century CE) and its demonological lore.",
+        "url": "https://en.wikipedia.org/wiki/Jericho",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "ingested_at": "2026-12-23T01:57:25Z"
       }
     ]
   },
   "counters": {
-    "web_candidates_total": 9897,
-    "web_candidates_ungraded": 8314,
+    "web_candidates_total": 10280,
+    "web_candidates_ungraded": 8665,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5718,
-      "openrouter_free_intake": 3637,
-      "oracle_discovery_mission": 325,
+      "openrouter_free_intake": 3993,
+      "oracle_discovery_mission": 352,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1029,
-      "music": 1763,
-      "sigil": 935,
-      "science": 325,
-      "silas": 21,
+      "music": 1793,
+      "sigil": 1032,
+      "science": 373,
+      "silas": 22,
       "half-life": 254,
-      "religion": 1278,
-      "occult": 1319,
+      "religion": 1310,
+      "occult": 1364,
       "technology": 4,
-      "consciousness": 433,
-      "ancient-history": 384,
-      "sacred-geometry": 347,
-      "apocrypha-myth": 576,
-      "deep-history": 318,
-      "uap-strangeness": 302,
+      "consciousness": 456,
+      "ancient-history": 394,
+      "sacred-geometry": 357,
+      "apocrypha-myth": 592,
+      "deep-history": 329,
+      "uap-strangeness": 305,
       "time": 14,
       "pop": 10,
       "history": 11,
-      "dna-graph": 52,
-      "retired-source-archive (routed into topical corpora)": 522
+      "dna-graph": 64,
+      "retired-source-archive (routed into topical corpora)": 567
     },
-    "web_candidates_latest_ingest_utc": "2026-12-23T01:09:28Z",
-    "web_scout_facts_total": 992,
-    "web_scout_facts_graded": 991,
+    "web_candidates_latest_ingest_utc": "2026-12-23T01:57:25Z",
+    "web_scout_facts_total": 1009,
+    "web_scout_facts_graded": 1008,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
-    "silas_candidate_leads": 21,
+    "silas_candidate_leads": 22,
     "landmasses": 18,
     "web_experiments_total": 3,
     "web_experiments_smoke_tests": 3,
@@ -11578,308 +11586,478 @@
       "graded_at": "2026-12-23T00:50:55Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q302729"
-    }
-  ],
-  "recent_candidates": [
-    {
-      "id": "odm-e332cfe6e75082f3",
-      "title": "CHRONOLOGY IN THE TIMELINE OF HISTORICAL KNOWLEDGE",
-      "url": "https://doi.org/10.36059/978-966-397-138-4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "odm-6589d0740fec8570",
-      "title": "Teaching with primary sources",
-      "url": "https://doi.org/10.1080/23257962.2017.1351338",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "odm-51ffcf868eeaadad",
-      "title": "Dimethyltryptamine",
-      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "odm-2fd9b2fdaf1a652f",
-      "title": "Relationship between science and religion",
-      "url": "https://en.wikipedia.org/wiki/Relationship_between_science_and_religion",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "odm-f451e35e4d0312b1",
-      "title": "Establishing Cross-Modal Mappings: Empirical and Computational Investigations",
-      "url": "https://doi.org/10.7551/mitpress/9746.003.0009",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "odm-a151985463918089",
-      "title": "Appendix Β. Cross-Section Correlation and Regression Estimates",
-      "url": "https://doi.org/10.4159/harvard.9780674421189.c20",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:09:28Z"
-    },
-    {
-      "id": "orfree-f2a7d68d8fded4fb",
-      "title": "The Tetragrammaton YHWH appears in the Dead Sea Scrolls, including the 1st century BCE Great Isaiah Scroll (1QIsa^a), where paleo-Hebrew script is used for the divine name instead of square script, li",
-      "url": "https://en.wikipedia.org/wiki/Tetragrammaton",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-7b6c351f60aa37a7",
-      "title": "The Great Pyramid of Giza (c. 2560 BCE) embodies the golden ratio and pi approximations in its proportions, linking sacred-geometry to ancient-history through measurable Egyptian architecture.",
-      "url": "https://en.wikipedia.org/wiki/History_of_science_and_technology_in_Africa",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-58ae759281a19274",
-      "title": "The 1755 Lisbon earthquake destroyed the city, after which the Marquis of Pombal rebuilt the Baixa district using the golden ratio in architectural composition, linking sacred-geometry to ancient-hist",
-      "url": "https://en.wikipedia.org/wiki/History_of_Lisbon",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-5f890ec295348144",
-      "title": "The SSRN paper \"Geometric and Physical Discoveries in the Flower of Life\" analyzes the Flower of Life pattern, a sacred-geometry symbol found in the Osirion temple at Abydos (c. 19th century BCE Egypt",
-      "url": "https://doi.org/10.2139/ssrn.5348474",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-d0eca2074c88aa62",
-      "title": "DMT is the active psychoactive compound in ayahuasca, used by Amazonian shamanic traditions for centuries to induce altered states of consciousness, linking consciousness to religion through documente",
-      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-bba1f6498bfbe846",
-      "title": "Project Blue Book (1952–1969), a U.S. Air Force program, investigated 12,618 UFO sightings and concluded most were misidentifications, linking uap-strangeness to consciousness through the psychologica",
-      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-e35fcc605e9b56cf",
-      "title": "The 2020 UAP Task Force report, released by the U.S. Department of Defense, analyzed the 2004 USS Nimitz Tic Tac encounter and 2014–2015 East Coast incidents, linking uap-strangeness to consciousness ",
-      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-a6c6e8fee2cf980a",
-      "title": "The chapter discusses brain uploading and memory transfer as routes to preserving consciousness, linking the consciousness corpus to the science corpus via neuroengineering and AI research.",
-      "url": "https://doi.org/10.62311/nesx/32244",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-f33a1c2474b3d83e",
-      "title": "Transhumanist thinkers such as Nick Bostrom advocate mind uploading and cryonics to preserve consciousness, connecting the consciousness corpus to the science corpus through neuroscience and cryobiolo",
-      "url": "https://en.wikipedia.org/wiki/Transhumanism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-3df1f78c3055b0db",
-      "title": "The 2021 paper \"Artificial Suffering: An Argument for a Global Moratorium on Synthetic Phenomenology\" in the Journal of Artificial Intelligence and Consciousness links large language models to the con",
-      "url": "https://en.wikipedia.org/wiki/Large_language_model",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-f3f5187068ec6cbe",
-      "title": "The Old Babylonian Gilgamesh tablet in the Suleimaniyah Museum contains a dream of Enkidu, linking the ancient-history corpus to the apocrypha-myth corpus through Mesopotamian mythic narrative.",
-      "url": "https://doi.org/10.3917/assy.113.0131",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
     },
     {
       "id": "orfree-33228dff14d0b172",
       "title": "The Atra-Hasis epic preserves a Mesopotamian flood myth, linking the ancient-history corpus to the apocrypha-myth corpus through its parallels with the biblical Noah story and the Eridu Genesis.",
-      "url": "https://en.wikipedia.org/wiki/Atra-Hasis",
-      "channel": "openrouter_free_intake",
       "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Atra-Hasis"
     },
     {
-      "id": "orfree-694dcd3197215952",
-      "title": "The Black Mirror episode \"Hang the DJ\" (aired 2017) features a fictional dating app called \"The System\" that uses a sigil-like pairing algorithm; its title is taken from the Smiths' 1986 song \"Panic\" ",
-      "url": "https://en.wikipedia.org/wiki/Hang_the_DJ",
+      "id": "orfree-870005dd76032f60",
+      "title": "Marcel Griaule's 1946 fieldwork with Dogon elder Ogotemmêli recorded the Dogon cosmological claim that the star Sirius has an invisible companion star, Sirius B, a white dwarf confirmed by Western astronomy in the 19th c",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dogon_people"
+    },
+    {
+      "id": "orfree-db9a6e5c3ad5cec2",
+      "title": "The paper analyzes Project STARGATE, the U.S. government remote-viewing program, connecting scientific parapsychology to declassified intelligence history.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2139/ssrn.3286134"
+    },
+    {
+      "id": "orfree-e003a8c9d5a016ba",
+      "title": "Remote viewing received renewed attention in the 1990s upon declassification of documents related to the Stargate Project, a $20 million U.S. government research program, linking deep-history intelligence operations to c",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+    },
+    {
+      "id": "orfree-7e7daacaa7e9de3f",
+      "title": "The OSF preprint reports two online precognitive remote-viewing tests measuring state, trait, and target parameters for accuracy, linking parapsychological experimentation to consciousness research.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.31234/osf.io/9zjus"
+    },
+    {
+      "id": "orfree-74cc42ee803f8c2c",
+      "title": "The Dogon people's traditional knowledge of the Sirius star system, particularly Sirius B, was popularized by Robert Temple's 1976 book \"The Sirius Mystery\" as evidence of ancient extraterrestrial contact, linking Dogon ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dogon_people"
+    },
+    {
+      "id": "orfree-12c3aedee76b9756",
+      "title": "The eLife 2018 study on PIKAHIV source ISGs examines integrated stress response genes in human cells, linking molecular biology data to consciousness research on cellular stress and awareness.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.7554/elife.39823.006"
+    },
+    {
+      "id": "orfree-e3b4f08e592ede2e",
+      "title": "Islamic geometric patterns in the Alhambra (14th century, Granada) employ 17-fold symmetry groups later formally classified in crystallography, connecting sacred geometry to mathematical science.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns"
+    },
+    {
+      "id": "orfree-c7c780474186733d",
+      "title": "Marcel Griaule's study of the Dogon people's knowledge of the Sirius star system connects West African religion to astronomy.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3406/jafr.1950.2611"
+    },
+    {
+      "id": "orfree-87ac431681599a97",
+      "title": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19th centuries, connecting West African tra",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn"
+    },
+    {
+      "id": "orfree-c5a4dc54545d19c7",
+      "title": "Lady Gaga performed with Marilyn Manson at the 2010 MTV Video Music Awards, linking the industrial rock act to mainstream pop performance.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29"
+    },
+    {
+      "id": "orfree-f3f5187068ec6cbe",
+      "title": "The Old Babylonian Gilgamesh tablet in the Suleimaniyah Museum contains a dream of Enkidu, linking the ancient-history corpus to the apocrypha-myth corpus through Mesopotamian mythic narrative.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3917/assy.113.0131"
+    },
+    {
+      "id": "orfree-a6c6e8fee2cf980a",
+      "title": "The chapter discusses brain uploading and memory transfer as routes to preserving consciousness, linking the consciousness corpus to the science corpus via neuroengineering and AI research.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.62311/nesx/32244"
+    },
+    {
+      "id": "orfree-06a455a6e61b6375",
+      "title": "Giovanni Pico della Mirandola (1463–1494) sought to reconstruct an 'ancient theology' from Hermetic and Kabbalistic writings, connecting the music corpus target to the occult corpus.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "bcnd-3e50c82e3a8e6f4d",
+      "title": "Hop-2 bridge 'UFO conspiracy theories' links to 'government conspiracy' on Wikipedia: In December 2017, The New York Times published a story about the Advanced Aerospace Threat Identification Program, a Defense Intellige",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+    },
+    {
+      "id": "orfree-bba1f6498bfbe846",
+      "title": "Project Blue Book (1952–1969), a U.S. Air Force program, investigated 12,618 UFO sightings and concluded most were misidentifications, linking uap-strangeness to consciousness through the psychological study of observer ",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-4ac5d1f08dc7cdc8",
+      "title": "The Apocryphon of James is a Nag Hammadi apocryphal text linked to early Christian religion and Gnostic myth traditions.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T01:47:20Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/9789004438910_003"
+    }
+  ],
+  "recent_candidates": [
+    {
+      "id": "orfree-25c0cfbabb8b61bc",
+      "title": "The Corpus Hermeticum, attributed to Hermes Trismegistus, was translated into Latin by Marsilio Ficino in 1460 for Cosimo de' Medici, linking apocryphal Hermetic texts to Renaissance occult philosophy",
+      "url": "https://en.wikipedia.org/wiki/Hermetica",
       "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-5d424e8a4f34372f",
-      "title": "The Black Mirror episode \"Playtest\" (2016) references the 1982 horror film Poltergeist and uses a sigil-like augmented-reality symbol that appears on the tester's arm, connecting the pop corpus's medi",
-      "url": "https://en.wikipedia.org/wiki/List_of_Black_Mirror_episodes",
+      "id": "orfree-773a8cf0970f9f3d",
+      "title": "Corpus Hermeticum XI contains the 'Greatest Illusion' sermon where Hermes Trismegistus teaches that matter is a divine illusion, a core occult doctrine studied in Cambridge's 2007 volume 'Hermeticism ",
+      "url": "https://doi.org/10.1017/cbo9781107050075.014",
       "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-ff444620a68564cc",
-      "title": "The Hermes inquiry (2022) into Amazon warehouse working conditions references the company's use of sigil-like scanning symbols and algorithmic management glyphs, linking the sigil corpus to workplace ",
-      "url": "https://doi.org/10.64628/ab.e6cqk7esr",
+      "id": "orfree-937699e9c69a1a37",
+      "title": "The 1964 Journal of the History of Ideas article 'Hermeticism and the Renaissance' by Frances Yates connects the occult revival of the 15th century to the rediscovery of Hermetic texts attributed to H",
+      "url": "https://doi.org/10.2307/2862087",
       "channel": "openrouter_free_intake",
-      "target_corpus": "sigil",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-c06ecb597bdb983c",
-      "title": "The 1993 Super Mario Bros. film was directed by Rocky Morton and Annabel Jankel, who created the 1980s British pop music television show The Tube, linking the film's production to pop music media hist",
+      "id": "orfree-0087d07c15d993fb",
+      "title": "The MIT Press chapter 'Establishing Cross-Modal Mappings' (2014) reports empirical studies where subjects consistently match high-pitch sounds to bright visual stimuli, measuring cross-modal conscious",
+      "url": "https://doi.org/10.7551/mitpress/9746.003.0009",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-0b86344948129e79",
+      "title": "The 1633 trial of Galileo Galilei by the Roman Inquisition for heliocentrism is a documented historical collision between science and religion, cited in discussions of the conflict thesis.",
+      "url": "https://en.wikipedia.org/wiki/Relationship_between_science_and_religion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-928bfc73f0511e68",
+      "title": "Psychiatrist Rick Strassman conducted a five-year DMT study at the University of New Mexico from 1990 to 1995, administering dimethyltryptamine to human volunteers to measure induced states of conscio",
+      "url": "https://en.wikipedia.org/wiki/Dimethyltryptamine",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-948146b1f3c1042c",
+      "title": "Jacques Vallée's 'control system hypothesis' proposes that UAP phenomena manipulate human consciousness through high-strangeness absurdity, published in the Journal of Scientific Exploration in 2022.",
+      "url": "https://doi.org/10.59661/001c.164489",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-2f63aff5c670d128",
+      "title": "In 2021, researchers at the Allen Institute published the first complete connectome of a larval zebrafish brain, mapping 5,000 neurons as an empirical measure of neural information processing in consc",
+      "url": "https://en.wikipedia.org/wiki/2021_in_science",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-2631208675297262",
+      "title": "The Dionysian Mysteries of ancient Greece used the bull-roarer (rhombos) and ecstatic drumming in rites dated to at least the 6th century BCE, linking the god Dionysus to measurable acoustic ritual pr",
+      "url": "https://en.wikipedia.org/wiki/Dionysus",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-d31d996a01f5e816",
+      "title": "Olmec bloodletting rituals documented by Joyce et al. used stingray spines and obsidian blades for perforation, an iconographic practice dated to the Formative period (1200-400 BCE) at sites like San ",
+      "url": "https://en.wikipedia.org/wiki/Olmecs",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-7c665dc1f7856191",
+      "title": "Katy Perry's Super Bowl XLIX halftime show on February 1, 2015 featured the song \"Dark Horse\", which contains lyrical and visual references to ancient Egyptian mythology and iconography.",
+      "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLIX",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-e9dc798932ad8602",
+      "title": "Linda Perry co-wrote and produced the song \"Beautiful\" for Christina Aguilera, released in 2002, which became an anthem within LGBTQ+ communities and is frequently discussed in the context of queer id",
+      "url": "https://en.wikipedia.org/wiki/Linda_Perry",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-dd55ae61d56b4e59",
+      "title": "The article \"Myth and History in the Gospel of Thomas\" analyzes the Gospel of Thomas, an apocryphal text, linking its mythological narratives to historical contexts of early Christianity.",
+      "url": "https://doi.org/10.1484/j.apocra.2.300951",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-ab3ed225cafea26a",
+      "title": "The Protocols of the Elders of Zion, a fabricated antisemitic text first published in Russia in 1903, was exposed as a hoax by The Times of London in 1921, linking a political myth to a historical jou",
+      "url": "https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-a4fc532ce81e6dbc",
+      "title": "The historicity of Jesus is debated using sources such as the writings of Flavius Josephus (c. 93–94 CE) and Tacitus (c. 116 CE), connecting religious claims about Jesus to ancient historical records.",
+      "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-0da0cdf2f94ce953",
+      "title": "The list includes \"Maria Maria\" by Santana featuring The Product G&B, which reached number one in 2000 and incorporates Latin music influences linked to Afro-Caribbean religious traditions such as San",
+      "url": "https://en.wikipedia.org/wiki/List_of_Billboard_Hot_100_number_ones_of_2000",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-89cb69637fb7c9a1",
+      "title": "Matchbox is a toy brand introduced by Lesney Products in 1953, and the name \"matchbox\" evokes the small container historically associated with sigils and ritual objects in occult practices.",
+      "url": "https://en.wikipedia.org/wiki/Matchbox_%28brand%29",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-ba14e1f6064bbb7f",
+      "title": "The study of the universe's first stars connects to sacred geometry through the geometric patterns of cosmic microwave background radiation and the large-scale structure of the universe.",
+      "url": "https://doi.org/10.1016/s0262-4079(26)00570-1",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-b97a4a4bc8297349",
+      "title": "Banksia spinulosa, an Australian plant, is linked to music through its use in traditional Aboriginal instruments and ceremonies, where its wood and flowers are incorporated into cultural practices.",
+      "url": "https://en.wikipedia.org/wiki/Banksia_spinulosa",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-7c60d06de87da870",
+      "title": "Research on the neuroscience of sex differences, including studies from the University of Iowa on parietal lobe grey matter, connects to consciousness studies by examining how brain structure relates ",
+      "url": "https://en.wikipedia.org/wiki/Neuroscience_of_sex_differences",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-d20884b010ed0d11",
+      "title": "The Rosicrucian manifestos Fama Fraternitatis (1614) and Confessio Fraternitatis (1615) circulated in early modern Europe and influenced the symbolic language of later occult orders such as the Hermet",
+      "url": "https://en.wikipedia.org/wiki/Rosicrucianism",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-9d5edcf3e43866bd",
+      "title": "Frances Yates's 1964 study Giordano Bruno and the Hermetic Tradition links Giordano Bruno's Hermeticism to Renaissance magic, a current that also shaped occult sigil design.",
+      "url": "https://en.wikipedia.org/wiki/History_of_magic",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-efdcd752e54a5e5d",
+      "title": "The 1993 Super Mario Bros. film was directed by Rocky Morton and Annabel Jankel, who previously created the 1980s pop music-video and television style associated with the British pop group Max Headroo",
       "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._%28film%29",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-61e4cdd08633180f",
-      "title": "James Fenimore Cooper's 1826 novel The Last of the Mohicans is set during the French and Indian War (1754–1763), connecting his fiction to a specific colonial conflict in ancient-history and deep-hist",
-      "url": "https://en.wikipedia.org/wiki/James_Fenimore_Cooper",
+      "id": "orfree-04df09671badbab2",
+      "title": "Bill Ryder-Jones co-produced The Wytches' debut album Annabel Dream Reader (2014), whose title and themes draw on folk horror and occult symbolism, linking his production work in music to occult image",
+      "url": "https://en.wikipedia.org/wiki/Bill_Ryder-Jones",
       "channel": "openrouter_free_intake",
       "target_corpus": "sigil",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-d062d7a330ffdb99",
-      "title": "Nothing Records, founded in 1992 by Trent Reznor, signed Marilyn Manson as one of its two original signings, creating a direct label-level link between Nine Inch Nails and Marilyn Manson in industrial",
-      "url": "https://en.wikipedia.org/wiki/Nothing_Records",
+      "id": "orfree-45d240f038c6f2bf",
+      "title": "The historicity of Jesus is supported by the 1st-century Jewish historian Flavius Josephus, whose Antiquities of the Jews (c. 93–94 CE) contains the Testimonium Flavianum referencing Jesus, linking th",
+      "url": "https://en.wikipedia.org/wiki/Historicity_of_Jesus",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-391e8ef1de3ee544",
+      "title": "The Satanic panic of the 1980s–1990s was fueled by the 1980 book Michelle Remembers by Lawrence Pazder and Michelle Smith, which described alleged Satanic ritual abuse and linked occult fears to moder",
+      "url": "https://en.wikipedia.org/wiki/Satanic_panic",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-b6baa5855dcc8ce1",
+      "title": "Psychic detectives were consulted by police in the 1970s–1980s in connection with the Son of Sam case in New York City, linking claims of psychic consciousness to a major historical criminal investiga",
+      "url": "https://en.wikipedia.org/wiki/Psychic_detective",
+      "channel": "openrouter_free_intake",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T01:57:25Z"
+    },
+    {
+      "id": "orfree-4c9107b1dc1d390d",
+      "title": "The DOI 10.18785/ps.2901.02 resolves to an article in the journal Popular Music and Society, linking the music corpus to scholarly study of popular music.",
+      "url": "https://doi.org/10.18785/ps.2901.02",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-1360d049c2bcac83",
-      "title": "Marilyn Manson's stage name combines Marilyn Monroe and Charles Manson, linking his pop persona to both a Hollywood icon and a criminal figure associated with the occult and Helter Skelter mythology.",
-      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson",
+      "id": "orfree-b5f4200cc65eea8c",
+      "title": "California's 8th State Assembly district includes Vallejo, California, where the band E-40 and the hyphy music movement emerged in the 1990s–2000s, linking the district to West Coast hip-hop music his",
+      "url": "https://en.wikipedia.org/wiki/California%27s_8th_State_Assembly_district",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     },
     {
-      "id": "orfree-a2040cf3e8e80060",
-      "title": "Empirical evidence underpins radiocarbon dating of archaeological sites, such as the 1949 Libby study that dated artifacts from ancient Egypt, connecting scientific measurement to ancient-history chro",
-      "url": "https://en.wikipedia.org/wiki/Empirical_evidence",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-12c3aedee76b9756",
-      "title": "The eLife 2018 study on PIKAHIV source ISGs examines integrated stress response genes in human cells, linking molecular biology data to consciousness research on cellular stress and awareness.",
-      "url": "https://doi.org/10.7554/elife.39823.006",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-03a9b7ca3261e7f2",
-      "title": "Dharma in Buddhism is tied to the Four Noble Truths taught by Siddhartha Gautama in the 5th century BCE, connecting religious doctrine to the historical life of the Buddha in ancient-history.",
-      "url": "https://en.wikipedia.org/wiki/Dharma",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-209f2830efd768f4",
-      "title": "Gladiator II (2024) features Emperor Caracalla, who ruled Rome from 198–217 CE and issued the Constitutio Antoniniana in 212 CE granting Roman citizenship to free inhabitants, linking the film to conc",
-      "url": "https://en.wikipedia.org/wiki/Gladiator_II",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
-    },
-    {
-      "id": "orfree-edde5fc30e5fdda2",
-      "title": "Katy Perry's 2013 song Dark Horse contains a musical ostinato similar to Flame's 2008 song Joyful Noise, leading to the 2019 copyright lawsuit Gray v. Perry, linking pop music to intellectual property",
-      "url": "https://doi.org/10.30870/jels.v4i2.6200.s454",
+      "id": "orfree-418a1dbe9466609f",
+      "title": "Limp Bizkit's 1999 album Significant Other featured the song \"Nookie,\" which became a staple of MTV's Total Request Live, linking the nu-metal band to 1990s pop music television culture.",
+      "url": "https://en.wikipedia.org/wiki/Limp_Bizkit",
       "channel": "openrouter_free_intake",
       "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T01:04:44Z"
+      "ingested_at": "2026-12-23T01:57:25Z"
     }
   ],
   "discovery_engine": {
@@ -11919,7 +12097,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 3026,
+      "nodes": 3043,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -11932,23 +12110,23 @@
       },
       "by_corpus": {
         "silas": 189,
-        "science": 126,
+        "science": 128,
         "history": 72,
-        "music": 153,
+        "music": 154,
         "sigil": 156,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 237,
+        "religion": 242,
         "occult": 345,
-        "consciousness": 90,
-        "ancient-history": 115,
-        "uap-strangeness": 96,
+        "consciousness": 91,
+        "ancient-history": 117,
+        "uap-strangeness": 99,
         "apocrypha-myth": 74,
-        "sacred-geometry": 56,
-        "deep-history": 57
+        "sacred-geometry": 57,
+        "deep-history": 59
       }
     },
     "nodes": [
@@ -12072,7 +12250,9 @@
           "scout:odm-4b705753754d4f25",
           "scout:orfree-b09cb2b15d9f6791",
           "scout:orfree-81eb39644b719446",
-          "scout:orfree-923148aefcffbc43"
+          "scout:orfree-923148aefcffbc43",
+          "scout:orfree-7e7daacaa7e9de3f",
+          "scout:orfree-12c3aedee76b9756"
         ]
       },
       {
@@ -12195,7 +12375,8 @@
           "scout:orfree-2f42b3045f58ac8c",
           "scout:orfree-fef844c1aa1ccac7",
           "scout:orfree-a49603a8127faf62",
-          "scout:bcnd-8e491f1e547f5f75"
+          "scout:bcnd-8e491f1e547f5f75",
+          "scout:orfree-c5a4dc54545d19c7"
         ]
       },
       {
@@ -41467,7 +41648,12 @@
           "scout:orfree-03321c796348d5b3",
           "scout:orfree-290f40f53bf83492",
           "scout:orfree-162711f674a70968",
-          "scout:orfree-5aed41f81f8e0c02"
+          "scout:orfree-5aed41f81f8e0c02",
+          "scout:orfree-870005dd76032f60",
+          "scout:orfree-c7c780474186733d",
+          "scout:orfree-87ac431681599a97",
+          "scout:orfree-06a455a6e61b6375",
+          "scout:orfree-4ac5d1f08dc7cdc8"
         ]
       },
       {
@@ -41728,7 +41914,8 @@
           "scout:orfree-525b34b8fe944d39",
           "scout:orfree-70f5604c99c09144",
           "scout:orfree-177490ebc7cc3abd",
-          "scout:orfree-d123b8314959b276"
+          "scout:orfree-d123b8314959b276",
+          "scout:orfree-a6c6e8fee2cf980a"
         ]
       },
       {
@@ -41852,7 +42039,9 @@
           "scout:orfree-00521a4d52a7f527",
           "scout:orfree-71bed41a1f4343bc",
           "scout:orfree-3a55f91d0d509246",
-          "scout:orfree-32234b9683824c69"
+          "scout:orfree-32234b9683824c69",
+          "scout:orfree-33228dff14d0b172",
+          "scout:orfree-f3f5187068ec6cbe"
         ]
       },
       {
@@ -41957,7 +42146,10 @@
           "scout:orfree-7f402ad80a48c630",
           "scout:orfree-18a7f2b8e92aa4f5",
           "scout:bcnd-8fc38a2adc05a37b",
-          "scout:orfree-5fe370db4e92eb06"
+          "scout:orfree-5fe370db4e92eb06",
+          "scout:orfree-74cc42ee803f8c2c",
+          "scout:bcnd-3e50c82e3a8e6f4d",
+          "scout:orfree-bba1f6498bfbe846"
         ]
       },
       {
@@ -42105,7 +42297,8 @@
           "scout:orfree-ddef7c9d75d17113",
           "scout:orfree-2981efe2d00cb3db",
           "scout:orfree-d7aca236531102af",
-          "scout:orfree-fb7db3f3ce0f839c"
+          "scout:orfree-fb7db3f3ce0f839c",
+          "scout:orfree-e3b4f08e592ede2e"
         ]
       },
       {
@@ -42171,7 +42364,9 @@
           "scout:orfree-605c3264d6fe81d5",
           "scout:orfree-a08e25109b18eb46",
           "scout:orfree-aaff5eaca4019677",
-          "scout:orfree-f3537d4690d198d7"
+          "scout:orfree-f3537d4690d198d7",
+          "scout:orfree-db9a6e5c3ad5cec2",
+          "scout:orfree-e003a8c9d5a016ba"
         ]
       },
       {
@@ -44571,6 +44766,17 @@
         "url": "https://en.wikipedia.org/wiki/Altered_state_of_consciousness"
       },
       {
+        "id": "scout:orfree-a6c6e8fee2cf980a",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The chapter discusses brain uploading and memory transfer as routes to preserving consciousness, linking the consciousness corpus to the science corpus via neuroengineering and AI ",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a6c6e8fee2cf980a",
+        "url": "https://doi.org/10.62311/nesx/32244"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -45990,6 +46196,28 @@
         "url": "https://en.wikipedia.org/wiki/MKUltra"
       },
       {
+        "id": "scout:orfree-db9a6e5c3ad5cec2",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The paper analyzes Project STARGATE, the U.S. government remote-viewing program, connecting scientific parapsychology to declassified intelligence history.",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-db9a6e5c3ad5cec2",
+        "url": "https://doi.org/10.2139/ssrn.3286134"
+      },
+      {
+        "id": "scout:orfree-e003a8c9d5a016ba",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Remote viewing received renewed attention in the 1990s upon declassification of documents related to the Stargate Project, a $20 million U.S. government research program, linking d",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e003a8c9d5a016ba",
+        "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+      },
+      {
         "id": "scout:orfree-de6a1e96e312ef8b",
         "corpus": "uap-strangeness",
         "kind": "scout-fact",
@@ -47033,6 +47261,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-5fe370db4e92eb06",
         "url": "https://en.wikipedia.org/wiki/Sirius"
+      },
+      {
+        "id": "scout:orfree-74cc42ee803f8c2c",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Dogon people's traditional knowledge of the Sirius star system, particularly Sirius B, was popularized by Robert Temple's 1976 book \"The Sirius Mystery\" as evidence of ancient ",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-74cc42ee803f8c2c",
+        "url": "https://en.wikipedia.org/wiki/Dogon_people"
+      },
+      {
+        "id": "scout:bcnd-3e50c82e3a8e6f4d",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'UFO conspiracy theories' links to 'government conspiracy' on Wikipedia: In December 2017, The New York Times published a story about the Advanced Aerospace Threat Ide",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-3e50c82e3a8e6f4d",
+        "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+      },
+      {
+        "id": "scout:orfree-bba1f6498bfbe846",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Project Blue Book (1952–1969), a U.S. Air Force program, investigated 12,618 UFO sightings and concluded most were misidentifications, linking uap-strangeness to consciousness thro",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bba1f6498bfbe846",
+        "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -48597,6 +48858,61 @@
         "url": "https://www.wikidata.org/wiki/Q302729"
       },
       {
+        "id": "scout:orfree-870005dd76032f60",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Marcel Griaule's 1946 fieldwork with Dogon elder Ogotemmêli recorded the Dogon cosmological claim that the star Sirius has an invisible companion star, Sirius B, a white dwarf conf",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-870005dd76032f60",
+        "url": "https://en.wikipedia.org/wiki/Dogon_people"
+      },
+      {
+        "id": "scout:orfree-c7c780474186733d",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Marcel Griaule's study of the Dogon people's knowledge of the Sirius star system connects West African religion to astronomy.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c7c780474186733d",
+        "url": "https://doi.org/10.3406/jafr.1950.2611"
+      },
+      {
+        "id": "scout:orfree-87ac431681599a97",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19t",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-87ac431681599a97",
+        "url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn"
+      },
+      {
+        "id": "scout:orfree-06a455a6e61b6375",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Giovanni Pico della Mirandola (1463–1494) sought to reconstruct an 'ancient theology' from Hermetic and Kabbalistic writings, connecting the music corpus target to the occult corpu",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-06a455a6e61b6375",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-4ac5d1f08dc7cdc8",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Apocryphon of James is a Nag Hammadi apocryphal text linked to early Christian religion and Gnostic myth traditions.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-4ac5d1f08dc7cdc8",
+        "url": "https://doi.org/10.1163/9789004438910_003"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -49620,6 +49936,17 @@
         "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
       },
       {
+        "id": "scout:orfree-c5a4dc54545d19c7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Lady Gaga performed with Marilyn Manson at the 2010 MTV Video Music Awards, linking the industrial rock act to mainstream pop performance.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c5a4dc54545d19c7",
+        "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -50564,6 +50891,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-923148aefcffbc43",
         "url": "https://www.wikidata.org/wiki/Q11660"
+      },
+      {
+        "id": "scout:orfree-7e7daacaa7e9de3f",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The OSF preprint reports two online precognitive remote-viewing tests measuring state, trait, and target parameters for accuracy, linking parapsychological experimentation to consc",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7e7daacaa7e9de3f",
+        "url": "https://doi.org/10.31234/osf.io/9zjus"
+      },
+      {
+        "id": "scout:orfree-12c3aedee76b9756",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The eLife 2018 study on PIKAHIV source ISGs examines integrated stress response genes in human cells, linking molecular biology data to consciousness research on cellular stress an",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-12c3aedee76b9756",
+        "url": "https://doi.org/10.7554/elife.39823.006"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -53844,6 +54193,28 @@
         "url": "https://en.wikipedia.org/wiki/Uruk"
       },
       {
+        "id": "scout:orfree-33228dff14d0b172",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Atra-Hasis epic preserves a Mesopotamian flood myth, linking the ancient-history corpus to the apocrypha-myth corpus through its parallels with the biblical Noah story and the ",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-33228dff14d0b172",
+        "url": "https://en.wikipedia.org/wiki/Atra-Hasis"
+      },
+      {
+        "id": "scout:orfree-f3f5187068ec6cbe",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Old Babylonian Gilgamesh tablet in the Suleimaniyah Museum contains a dream of Enkidu, linking the ancient-history corpus to the apocrypha-myth corpus through Mesopotamian myth",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f3f5187068ec6cbe",
+        "url": "https://doi.org/10.3917/assy.113.0131"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -54447,6 +54818,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-fb7db3f3ce0f839c",
         "url": "https://www.wikidata.org/wiki/Q176483"
+      },
+      {
+        "id": "scout:orfree-e3b4f08e592ede2e",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Islamic geometric patterns in the Alhambra (14th century, Granada) employ 17-fold symmetry groups later formally classified in crystallography, connecting sacred geometry to mathem",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e3b4f08e592ede2e",
+        "url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -56396,34 +56778,188 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 991,
+    "graded_scout_fact_nodes_added": 1008,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 8:30 PM ET",
-    "previous_snapshot_et": "2026-12-22 8:00 PM ET",
-    "next_scheduled_et": "2026-12-22 9:00 PM ET",
+    "last_pulse_et": "2026-12-22 9:00 PM ET",
+    "previous_snapshot_et": "2026-12-22 8:30 PM ET",
+    "next_scheduled_et": "2026-12-22 9:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 17,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 18
     },
     "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a6c6e8fee2cf980a",
+        "label": "The chapter discusses brain uploading and memory transfer as routes to preserving consciousness, linking the consciousness corpus to the science corpus via neuroengineering and AI ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-db9a6e5c3ad5cec2",
+        "label": "The paper analyzes Project STARGATE, the U.S. government remote-viewing program, connecting scientific parapsychology to declassified intelligence history.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e003a8c9d5a016ba",
+        "label": "Remote viewing received renewed attention in the 1990s upon declassification of documents related to the Stargate Project, a $20 million U.S. government research program, linking d",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-74cc42ee803f8c2c",
+        "label": "The Dogon people's traditional knowledge of the Sirius star system, particularly Sirius B, was popularized by Robert Temple's 1976 book \"The Sirius Mystery\" as evidence of ancient ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-3e50c82e3a8e6f4d",
+        "label": "Hop-2 bridge 'UFO conspiracy theories' links to 'government conspiracy' on Wikipedia: In December 2017, The New York Times published a story about the Advanced Aerospace Threat Ide",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bba1f6498bfbe846",
+        "label": "Project Blue Book (1952–1969), a U.S. Air Force program, investigated 12,618 UFO sightings and concluded most were misidentifications, linking uap-strangeness to consciousness thro",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-870005dd76032f60",
+        "label": "Marcel Griaule's 1946 fieldwork with Dogon elder Ogotemmêli recorded the Dogon cosmological claim that the star Sirius has an invisible companion star, Sirius B, a white dwarf conf",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-c7c780474186733d",
+        "label": "Marcel Griaule's study of the Dogon people's knowledge of the Sirius star system connects West African religion to astronomy.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-87ac431681599a97",
+        "label": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19t",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-06a455a6e61b6375",
+        "label": "Giovanni Pico della Mirandola (1463–1494) sought to reconstruct an 'ancient theology' from Hermetic and Kabbalistic writings, connecting the music corpus target to the occult corpu",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-4ac5d1f08dc7cdc8",
+        "label": "The Apocryphon of James is a Nag Hammadi apocryphal text linked to early Christian religion and Gnostic myth traditions.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-c5a4dc54545d19c7",
+        "label": "Lady Gaga performed with Marilyn Manson at the 2010 MTV Video Music Awards, linking the industrial rock act to mainstream pop performance.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7e7daacaa7e9de3f",
+        "label": "The OSF preprint reports two online precognitive remote-viewing tests measuring state, trait, and target parameters for accuracy, linking parapsychological experimentation to consc",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-12c3aedee76b9756",
+        "label": "The eLife 2018 study on PIKAHIV source ISGs examines integrated stress response genes in human cells, linking molecular biology data to consciousness research on cellular stress an",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-33228dff14d0b172",
+        "label": "The Atra-Hasis epic preserves a Mesopotamian flood myth, linking the ancient-history corpus to the apocrypha-myth corpus through its parallels with the biblical Noah story and the ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-f3f5187068ec6cbe",
+        "label": "The Old Babylonian Gilgamesh tablet in the Suleimaniyah Museum contains a dream of Enkidu, linking the ancient-history corpus to the apocrypha-myth corpus through Mesopotamian myth",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e3b4f08e592ede2e",
+        "label": "Islamic geometric patterns in the Alhambra (14th century, Granada) employ 17-fold symmetry groups later formally classified in crystallography, connecting sacred geometry to mathem",
+        "tier": null,
+        "value": null
+      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 9860,
-        "to": 9897
+        "from": 9897,
+        "to": 10280
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:scout:orfree-a6c6e8fee2cf980a",
+      "node:scout:orfree-db9a6e5c3ad5cec2",
+      "node:scout:orfree-e003a8c9d5a016ba",
+      "node:scout:orfree-74cc42ee803f8c2c",
+      "node:scout:bcnd-3e50c82e3a8e6f4d",
+      "node:scout:orfree-bba1f6498bfbe846",
+      "node:scout:orfree-870005dd76032f60",
+      "node:scout:orfree-c7c780474186733d",
+      "node:scout:orfree-87ac431681599a97",
+      "node:scout:orfree-06a455a6e61b6375",
+      "node:scout:orfree-4ac5d1f08dc7cdc8",
+      "node:scout:orfree-c5a4dc54545d19c7",
+      "node:scout:orfree-7e7daacaa7e9de3f",
+      "node:scout:orfree-12c3aedee76b9756",
+      "node:scout:orfree-33228dff14d0b172",
+      "node:scout:orfree-f3f5187068ec6cbe",
+      "node:scout:orfree-e3b4f08e592ede2e"
+    ],
+    "note": "18 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -56597,16 +57133,6 @@
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
-        "id": "cell-anchor-music-work-hybrid-theory",
-        "corpus": "music",
-        "title": "Hybrid Theory",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": null,
-        "summary": "",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
-      {
         "id": "cell-anchor-music-work-sb2013-halftime",
         "corpus": "music",
         "title": "Super Bowl XLVII halftime show",
@@ -56637,6 +57163,26 @@
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
+        "id": "cell-anchor-sigil-claim-1",
+        "corpus": "sigil",
+        "title": "dark — uses symbol — ouroboros",
+        "rail": "ANCHOR",
+        "proof_tier": "DOCUMENTED",
+        "source_url": null,
+        "summary": "The ouroboros appears in episode title cards and promotional imagery; the 33-year cycle reads as ouroboric.",
+        "created_at": "2026-12-19T20:38:43-05:00"
+      },
+      {
+        "id": "cell-anchor-sigil-claim-10",
+        "corpus": "sigil",
+        "title": "dark — draws on — gnosticism",
+        "rail": "ANCHOR",
+        "proof_tier": "DOCUMENTED",
+        "source_url": null,
+        "summary": "Characters named Adam and Eva and the fall from the Origin carry Gnostic valences; secondary commentary reads this as Gnostic.",
+        "created_at": "2026-12-19T20:38:43-05:00"
+      },
+      {
         "id": "cell-anchor-sigil-claim-11",
         "corpus": "sigil",
         "title": "stranger_things — draws on — Dungeons & Dragons",
@@ -56654,26 +57200,6 @@
         "proof_tier": "DOCUMENTED",
         "source_url": null,
         "summary": "The Upside Down is a central diegetic realm.",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
-      {
-        "id": "cell-anchor-sigil-claim-20",
-        "corpus": "sigil",
-        "title": "stranger_things — echoes symbol — bees",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": null,
-        "summary": "The Mind Flayer's hive mind resembles bee colony intelligence; not explicitly bee imagery in the primary text.",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
-      {
-        "id": "cell-anchor-sigil-claim-21",
-        "corpus": "sigil",
-        "title": "black_mirror — draws on — The Twilight Zone",
-        "rail": "ANCHOR",
-        "proof_tier": "DOCUMENTED",
-        "source_url": null,
-        "summary": "Brooker has stated Rod Serling's series is a direct influence on the anthology parable form.",
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
@@ -56967,6 +57493,16 @@
         "created_at": "2026-12-21T09:18:29Z"
       },
       {
+        "id": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Hermeticism' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-12b46a608edd5a77",
         "corpus": "religion",
         "title": "'Baltic mythology' is linked in the Wikipedia article 'Hermeticism'",
@@ -57037,26 +57573,6 @@
         "created_at": "2026-12-22T00:53:22Z"
       },
       {
-        "id": "cell-echo-bcnd-1889965940c169fd",
-        "corpus": "music",
-        "title": "Hop-2 bridge 'Prince (musician)' links to 'Marilyn Manson' on Wikipedia: Many artists have cited Prince as an influence and inspiration, including Beyoncé, Justin Timberlake, Bruno Mars, Rihanna, Alicia Keys, Usher, Janelle Monáe, the Weeknd, Lady Gaga, Lorde, Marilyn Manson, Lenny Kravitz, André 3000, Mark Spee",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Prince_%28musician%29",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-18e29b171f79a3c0",
-        "corpus": "music",
-        "title": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Taylor Swift': Brad Wete of Entertainment Weekly wrote that, although Beyoncé showed an emotional side of herself during the DVD, \"Still, the shows go on in their high-heeled, wonderfully choreographed glory.\" Jon Pareles of The New York Times compared th",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/I_Am..._World_Tour_%28album%29",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-1b839a911bbf0537",
         "corpus": "music",
         "title": "Wikipedia article 'Linkin Park' links to 'Nine Inch Nails'; context: Linkin Park's influences include Soundgarden, Alice in Chains, Pearl Jam, Stone Temple Pilots, Jane's Addiction, Nirvana, Red Hot Chili Peppers, Nine Inch Nails, Ministry, Skinny Puppy, Machines of Loving Grace, Metallica, Refused, Minor Threat, Fugazi, Descen",
@@ -57105,26 +57621,6 @@
         "source_url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=sigil | hop=1",
         "created_at": "2026-12-20T17:55:57Z"
-      },
-      {
-        "id": "cell-echo-bcnd-1e4efc6710cdbaff",
-        "corpus": "music",
-        "title": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Eminem': In the same article, Lawrence explained how with an average ticket price of $342.67 on the secondary market, the On the Run Tour was \"head and shoulders above the rest\", having a higher average ticket price than both Beyoncé and Jay-Z's pre",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/On_the_Run_Tour_%28Beyonc%C3%A9_and_Jay-Z%29",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-1f8b22894feffad3",
-        "corpus": "music",
-        "title": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The One More Light World Tour was the ninth headlining (eleventh overall) concert tour by the American rock band Linkin Park.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/One_More_Light_World_Tour",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-20d1e28e870a9df0",
@@ -57187,14 +57683,14 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
-        "id": "cell-echo-bcnd-25c41bdc03cd111d",
-        "corpus": "music",
-        "title": "Hop-2 (via existing node 'Katy Perry'): Wikipedia 'Katy Perry' links/names 'Lady Gaga': That December, Perry followed this with \"When I'm Gone\", a collaboration with Swedish DJ Alesso that made her the third person to reach number one on Croatia's ARC 100 list across three different decades following Lady G",
+        "id": "cell-echo-bcnd-266dfba823085b7d",
+        "corpus": "consciousness",
+        "title": "Wikipedia article 'René Descartes' links to 'Spiritualism (beliefs)'",
         "rail": "ECHO",
         "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
+        "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=consciousness | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
       },
       {
         "id": "cell-echo-bcnd-27bcbeb5e45dcd6c",
@@ -57277,6 +57773,16 @@
         "created_at": "2026-12-20T13:08:58Z"
       },
       {
+        "id": "cell-echo-bcnd-2c02ff1df2337f99",
+        "corpus": "science",
+        "title": "'Mathematics' is named in the Wikipedia article 'Nima Arkani-Hamed': Academic career Arkani-Hamed graduated from the University of Toronto with a joint honours degree in mathematics and physics in 1993.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=science | hop=1",
+        "created_at": "2026-12-20T13:08:58Z"
+      },
+      {
         "id": "cell-echo-bcnd-2c7f2771b0586010",
         "corpus": "occult",
         "title": "'Astrology' is named in the Wikipedia article 'Chaos magic': In chaos magic, complex symbol systems like Qabalah, the Enochian system, astrology or the I Ching are treated as maps or \"symbolic and linguistic constructs\" that can be manipulated to achieve certain ends but that have no absolute or objective truth value in themselves.",
@@ -57317,16 +57823,6 @@
         "created_at": "2026-12-20T13:28:54Z"
       },
       {
-        "id": "cell-echo-bcnd-2d48f4ea3aa1c808",
-        "corpus": "music",
-        "title": "Wikipedia 'Living Things World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Living Things World Tour was the eighth concert tour by the American rock band Linkin Park.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Living_Things_World_Tour",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-2d899b42ee26d4f8",
         "corpus": "occult",
         "title": "Hop-2 (via existing node 'Thelema'): Wikipedia 'Thelema' links/names 'Candomblé'",
@@ -57355,16 +57851,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Occult",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
         "created_at": "2026-12-22T02:23:38Z"
-      },
-      {
-        "id": "cell-echo-bcnd-30af424aabc06c3f",
-        "corpus": "sigil",
-        "title": "Wikipedia article 'Annabel Jones' links to 'Black Mirror'; context: Annabel Jones (born January 1972) is a Welsh television producer, best known for producing Black Mirror with Charlie Brooker.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Annabel_Jones",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=sigil | hop=1",
-        "created_at": "2026-12-20T13:08:58Z"
       },
       {
         "id": "cell-echo-bcnd-30e1e74a1b829d46",
@@ -57887,6 +58373,16 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
+        "id": "cell-echo-bcnd-5af186c8915a8a60",
+        "corpus": "religion",
+        "title": "'Akan religion' is linked in the Wikipedia article 'Thelema'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
+      },
+      {
         "id": "cell-echo-bcnd-5b07b9052bfbefc9",
         "corpus": "music",
         "title": "Hop-2 bridge 'Cirkut' links to 'Lady Gaga' on Wikipedia: His credits include songs and albums for prominent artists including Katy Perry, Becky G, Ava Max, Nicki Minaj, Lady Gaga, Charli XCX, R.",
@@ -58017,6 +58513,16 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
+        "id": "cell-echo-bcnd-692f9241bee60063",
+        "corpus": "consciousness",
+        "title": "Wikipedia article 'René Descartes' links to 'Roger Penrose'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=consciousness | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
+      },
+      {
         "id": "cell-echo-bcnd-6a6cc06d2744aa56",
         "corpus": "sigil",
         "title": "Wikipedia article 'The Duffer Brothers' links to 'Stranger Things'; context: They are best known as the creators, showrunners, directors and executive producers of the Netflix supernatural science fiction horror series Stranger Things (2016–2025), and have also written and directed the horror film Hidden (2015) and written and produced",
@@ -58107,6 +58613,16 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
+        "id": "cell-echo-bcnd-72acd8b9d70fae27",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Hermetic Qabalah' links to 'Alchemy'; context: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-21T23:57:01Z"
+      },
+      {
         "id": "cell-echo-bcnd-736c09340c8efb2f",
         "corpus": "music",
         "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
@@ -58155,6 +58671,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Ginger_Fish",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-22T15:18:04Z"
+      },
+      {
+        "id": "cell-echo-bcnd-75baefe2eeae2eb9",
+        "corpus": "science",
+        "title": "Wikipedia article 'Radical-pair mechanism' links to 'Quantum biology'; context: In quantum biology, the radical-pair mechanism is a proposed spin-chemistry explanation for magnetoreception, the ability for an organism to sense weak magnetic fields.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Radical-pair_mechanism",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=science | hop=1",
+        "created_at": "2026-12-20T13:08:58Z"
       },
       {
         "id": "cell-echo-bcnd-7640981b60f80b36",
@@ -58367,6 +58893,16 @@
         "created_at": "2026-12-22T03:18:10Z"
       },
       {
+        "id": "cell-echo-bcnd-8c55c931f946e3e7",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-8cdcd94653ef2e14",
         "corpus": "religion",
         "title": "'Manichaeism' is linked in the Wikipedia article 'Thelema'",
@@ -58427,6 +58963,16 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
+        "id": "cell-echo-bcnd-90e82da4a3d6e486",
+        "corpus": "music",
+        "title": "Wikipedia 'Ozzfest' (linked from 'Rob Zombie') lists/links 'Linkin Park': 2000–2006: commercial success In the early 2000s, artists and bands including Slipknot, Kittie, Pantera, Marilyn Manson, Mudvayne, Godsmack, Rob Zombie, Incubus, Linkin Park, System of a Down, Chevelle, P.O.D., Papa Roach and Disturbed play",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ozzfest",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T17:55:57Z"
+      },
+      {
         "id": "cell-echo-bcnd-920cb905fb557717",
         "corpus": "unassigned",
         "title": "Wikidata Q1062585 states 'Chaos magic' influenced by 'Austin Osman Spare' (P737)",
@@ -58435,6 +58981,16 @@
         "source_url": "https://www.wikidata.org/wiki/Q1062585",
         "summary": "CANDIDATE — UNGRADED | influenced_by | strength=strong | target_corpus=None | hop=1",
         "created_at": "2026-12-20T13:08:58Z"
+      },
+      {
+        "id": "cell-echo-bcnd-92c6aadbedb7f1ae",
+        "corpus": "religion",
+        "title": "'Hawaiian religion' is linked in the Wikipedia article 'Thelema'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
       },
       {
         "id": "cell-echo-bcnd-932abca3d44cfd92",
@@ -58657,6 +59213,16 @@
         "created_at": "2026-12-22T03:18:10Z"
       },
       {
+        "id": "cell-echo-bcnd-aa1b04d963f8b6ab",
+        "corpus": "occult",
+        "title": "Wikipedia article 'European witchcraft' links to 'Chaos magic'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/European_witchcraft",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
+      },
+      {
         "id": "cell-echo-bcnd-aa4ae8a2d8a8f302",
         "corpus": "music",
         "title": "Hop-2 bridge 'Austin Osman Spare' links to 'Thelema' on Wikipedia: One of those attracted to Spare's work was Aleister Crowley (1875–1947), an occultist who had founded the religion of Thelema in 1904, taking as its basis Crowley's The Book of the Law.",
@@ -58877,14 +59443,14 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
-        "id": "cell-echo-bcnd-bc513a55e9a57cd6",
-        "corpus": "consciousness",
-        "title": "Hop-2 (via existing node 'Orchestrated objective reduction'): Wikipedia 'Orchestrated objective reduction' links/names 'Roger Penrose': The hypothesis was put forward in the 1990s by physicist Roger Penrose and anesthesiologist Stuart Hameroff; it combines molecular biology, neuroscience, pharmacology, philosophy, quantum information theory, and quantum",
+        "id": "cell-echo-bcnd-bc2c4275ceb8f1be",
+        "corpus": "occult",
+        "title": "Wikipedia article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the magic of various grimoires.",
         "rail": "ECHO",
         "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=consciousness | hop=1",
-        "created_at": "2026-12-22T02:23:38Z"
+        "source_url": "https://en.wikipedia.org/wiki/Ceremonial_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
       },
       {
         "id": "cell-echo-bcnd-beb6ab454bfdffe1",
@@ -59067,6 +59633,16 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
+        "id": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-cfb0f047385af143",
         "corpus": "religion",
         "title": "Wikipedia article 'Manichaeism' links to 'Thelema'",
@@ -59135,6 +59711,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Solomon",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
         "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
+        "id": "cell-echo-bcnd-d5bc820c4b5d50e1",
+        "corpus": "religion",
+        "title": "'Akan religion' is linked in the Wikipedia article 'Thelema'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
       },
       {
         "id": "cell-echo-bcnd-d71617db397c772b",
@@ -59497,6 +60083,16 @@
         "created_at": "2026-12-20T13:08:58Z"
       },
       {
+        "id": "cell-echo-bcnd-fe1f09fbd28f6ff6",
+        "corpus": "occult",
+        "title": "'Witch hunt' is linked in the Wikipedia article 'Chaos magic'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-22T15:20:11Z"
+      },
+      {
         "id": "cell-echo-bcnd-fe90bd49d2c88bd6",
         "corpus": "music",
         "title": "'Marilyn Manson' is named in the Wikipedia article 'LaVeyan Satanism': This was followed by the posthumous Satan Speaks in 1998, which included a foreword from the rock singer Marilyn Manson, who was an honorary priest in the church.",
@@ -59565,6 +60161,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-b8322d0022c2a64c | snippet=Hermeticism, also called Hermetism or Hermetica, is a religious and philosophical tradition based primarily upon writings attributed to Hermes Trismegistus.",
         "created_at": "2026-12-22T18:01:06Z"
+      },
+      {
+        "id": "cell-echo-orfree-048cca4013d49ae6",
+        "corpus": "religion",
+        "title": "Aleister Crowley's Thelema, founded with the 1904 publication of The Book of the Law (Liber AL vel Legis), draws on Hermetic Qabalah and Egyptian symbolism, positioning itself as a religious philosophy distinct from organized religion.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-5af186c8915a8a60 | snippet=Thelema ... is a Western esoteric and occult social or spiritual philosophy ... developed in the early 1900s by Aleister Crowley.",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-04e3996cb71ad5a1",
@@ -59785,6 +60391,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-8a9fcdae88c57f9a | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-18d4a8d4389a2a41",
+        "corpus": "sigil",
+        "title": "Chaos magic, formalized by Peter J. Carroll in 'Liber Null' (1978), uses sigils as central operational symbols, drawing on Austin Osman Spare's 1913 automatic drawing techniques.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/European_witchcraft",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-aa1b04d963f8b6ab | snippet=Chaos magic ... sigils",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-18f1dbd16d33125e",
@@ -60097,6 +60713,16 @@
         "created_at": "2026-12-22T01:03:37Z"
       },
       {
+        "id": "cell-echo-orfree-379cf2d1f77e5094",
+        "corpus": "religion",
+        "title": "Aleister Crowley's Thelema, founded with the 1904 publication of The Book of the Law (Liber AL vel Legis), draws on Hermetic Qabalah and Egyptian deities, linking the religion corpus to occult and sacred-geometry symbolism.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-d5bc820c4b5d50e1 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy...",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-381d63ef97402027",
         "corpus": "religion",
         "title": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), draws on ancient Egyptian religion and Hermetic Qabalah, linking modern occult religion to ancient-history sources such as the Stele of Revealing (Cairo Museum CG 666).",
@@ -60107,6 +60733,16 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
+        "id": "cell-echo-orfree-398cb01afba962a3",
+        "corpus": "sigil",
+        "title": "Hermetic Qabalah incorporates the symbolism of the tarot, a system of divinatory cards with roots in 15th-century Europe.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-12a5aa3b93121eb5 | snippet=It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism, and the symbolism of the tarot.",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-3b074a596e4c78c3",
         "corpus": "religion",
         "title": "Aleister Crowley founded Thelema in 1904 after receiving The Book of the Law from the entity Aiwass, establishing a religious system centered on the Law of Thelema.",
@@ -60115,6 +60751,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-f9264e115db44c6e | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-3c5bab0425a148f5",
+        "corpus": "sigil",
+        "title": "The Ouroboros appears in the 14th–15th century alchemical text 'The Chrysopoeia of Cleopatra' alongside the phrase 'hen to pan' (one is all), linking the serpent sigil to a specific Hermetic axiom in Western occult tradition.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ouroboros",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-2e9f294695482b6e | snippet=It was adopted as a symbol in Gnosticism, Hermeticism, and alchemy.",
+        "created_at": "2026-12-22T02:10:10Z"
       },
       {
         "id": "cell-echo-orfree-3d3b43d21791550f",
@@ -60135,6 +60781,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=occult | lead=bcnd-cc5b5e0875119c16 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-40163bb112887593",
+        "corpus": "science",
+        "title": "Nima Arkani-Hamed co-developed the amplituhedron, a geometric structure that simplifies particle scattering calculations, challenging the fundamental nature of spacetime and time in quantum field theory, published in 2013 with Jaroslav Trnka.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=time | lead=bcnd-2c02ff1df2337f99 | snippet=Academic career Arkani-Hamed graduated from the University of Toronto with a joint honours degree in mathematics and physics in 1993.",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-4176dccda2138152",
@@ -60185,6 +60841,16 @@
         "source_url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-77cfda7df7ce6a4f | snippet=LaVeyan Satanism has been classified as a new religious movement and a form of Western esotericism by scholars of religion.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-483727d39c623be1",
+        "corpus": "sigil",
+        "title": "The article at DOI 10.1111/rsr.12819 discusses Stranger Things (2016), linking the sigil corpus to pop culture through its Netflix television series.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://doi.org/10.1111/rsr.12819",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=pop | lead=odm:odm-74b630ae31305c67 | snippet=Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-48ba4a4580ff21ee",
@@ -60287,6 +60953,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-514cfd61f7752a76",
+        "corpus": "sigil",
+        "title": "The article analyzes the sigil-like Christmas light display in Stranger Things Season 1 as a secular spiritual symbol used to communicate across dimensions, linking the TV series' visual iconography to the study of sigils.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://doi.org/10.21659/rupkatha.v9n3.03",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=pop | lead=odm:odm-cbceed27e44b5406 | snippet=On Secular Spirituality in the Duffer Brothers’ Stranger Things, Series 1",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-515bb452f5de56f2",
         "corpus": "music",
         "title": "Cirkut co-produced Katy Perry's 2013 single 'Dark Horse,' whose music video uses Egyptian-themed occult imagery including the Eye of Horus sigil, linking his music production to sigil iconography.",
@@ -60295,6 +60971,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Cirkut",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=sigil | lead=bcnd-5b07b9052bfbefc9 | snippet=His credits include songs and albums for prominent artists including Katy Perry.",
         "created_at": "2026-12-22T14:09:51Z"
+      },
+      {
+        "id": "cell-echo-orfree-515fab9207d95f9b",
+        "corpus": "sigil",
+        "title": "René Descartes' mind-body dualism, formulated in 'Meditations on First Philosophy' (1641), is a direct historical antecedent of 19th-century Spiritualism, which posited communication between the material mind and disembodied spirits.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-266dfba823085b7d | snippet=René Descartes was a French philosopher, scientist, and mathematician, widely considered a seminal figure in the emergence of modern philosophy and science.",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-522b838d9653a3bc",
@@ -60405,16 +61091,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=occult | lead=bcnd-0d423329dc32d9cd | snippet=\"Dark Horse\" ... is heavily influenced by witch house: an underground electronic music genre that features occult themes, trap drums, and the heavy bass lines featured.",
         "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-5d424e8a4f34372f",
-        "corpus": "sigil",
-        "title": "The Black Mirror episode \"Playtest\" (2016) references the 1982 horror film Poltergeist and uses a sigil-like augmented-reality symbol that appears on the tester's arm, connecting the pop corpus's media references to the sigil corpus's symbolic imagery.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/List_of_Black_Mirror_episodes",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=pop | lead=odm:odm-a4f4170b44e725df | snippet=Black Mirror is a British science fiction anthology series created by Charlie Brooker. The programme was inspired by The Twilight Zone and explores technology",
-        "created_at": "2026-12-23T01:04:44Z"
       },
       {
         "id": "cell-echo-orfree-5de3b127ef3ffc37",
@@ -60637,6 +61313,16 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
+        "id": "cell-echo-orfree-6a3d6c1510eeaabf",
+        "corpus": "sigil",
+        "title": "The article at DOI 10.1111/rsr.12819 discusses Stranger Things (2016), a Netflix series whose sigil-like imagery and occult themes link the sigil corpus to the occult corpus.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://doi.org/10.1111/rsr.12819",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=odm:odm-569ffe34859afcbe | snippet=Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-6be1b1a0861f556d",
         "corpus": "deep-history",
         "title": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888 and translated The Key of Solomon and The Book of the Sacred Magic of Abramelin the Mage, ceremonial magic texts that influenced later occult and Thelemic practice.",
@@ -60765,6 +61451,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Greek_mythology",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-bb29bce924b9043f | snippet=Ouroboros",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-7cd316b265d3ae6e",
+        "corpus": "sigil",
+        "title": "Hermetic Qabalah draws on Alchemy, including the Philosopher's Stone, a central sigil in Western esoteric traditions.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-72acd8b9d70fae27 | snippet=It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism, and the symbolism of the tarot.",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-7d8c599675e0d93f",
@@ -60927,6 +61623,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-8922bddd33aa88bd",
+        "corpus": "science",
+        "title": "René Descartes' 'Meditations on First Philosophy' (1641) is a foundational text in modern philosophy of mind and consciousness, later engaged by physicist Roger Penrose in 'The Emperor's New Mind' (1989) regarding non-computable consciousness.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-692f9241bee60063 | snippet=René Descartes was a French philosopher, scientist, and mathematician, widely considered a seminal figure in the emergence of modern philosophy and science.",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-8a1b532671581a90",
         "corpus": "music",
         "title": "King Solomon is central to the Key of Solomon, a 14th-15th century grimoire of ceremonial magic, which details sigils and rituals for summoning spirits, directly connecting the biblical figure to the occult corpus.",
@@ -61055,6 +61761,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=science | lead=bcnd-0b16e754703f1862 | snippet=blending such different things as \"practical magic, quantum physics, chaos theory, and anarchism.\"",
         "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
+        "id": "cell-echo-orfree-9a5fb23f30fd6deb",
+        "corpus": "occult",
+        "title": "Austin Osman Spare, an English artist and occultist active in the early 20th century, developed sigilization techniques involving the creation and charging of symbolic glyphs to bypass conscious desire.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-fe1f09fbd28f6ff6 | snippet=Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-9ac3d045bd2ff133",
@@ -61407,6 +62123,16 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
+        "id": "cell-echo-orfree-bb1fe070d130544d",
+        "corpus": "religion",
+        "title": "Aleister Crowley's Thelema, founded in 1904 with the reception of Liber AL vel Legis in Cairo, declares 'Do what thou wilt shall be the whole of the Law,' linking religion to occult symbolism.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Thelema",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=occult | lead=bcnd-92c6aadbedb7f1ae | snippet=Thelema (English: /ˈθɛliːmə/) is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley, an English writer, mystic, and ceremonial magician.",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-bc1989d9af7bf8bd",
         "corpus": "religion",
         "title": "Aleister Crowley founded Thelema in 1904 after receiving The Book of the Law from a praeternatural entity named Aiwass, linking religion to occult.",
@@ -61487,11 +62213,21 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-c522d22c72f05ad8",
+        "corpus": "sigil",
+        "title": "Stranger Things (2016), created by the Duffer Brothers for Netflix, features sigil-like imagery and occult themes, linking the sigil corpus to pop culture.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Stranger_Things",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=pop | lead=odm:odm-7c557d739fdc1c18 | snippet=Stranger Things is an American television series created by the Duffer Brothers for Netflix. Produced by Monkey Massacre Productions and 21 Laps Entertainment",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-c5a4dc54545d19c7",
         "corpus": "music",
         "title": "Lady Gaga performed with Marilyn Manson at the 2010 MTV Video Music Awards, linking the industrial rock act to mainstream pop performance.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-c6a4899fe73f5728 | snippet=Outside of heavy metal, both the band and its lead singer have inspired a diverse group of acts, including ... Lady Gaga ...",
         "created_at": "2026-12-22T18:01:06Z"
@@ -61505,6 +62241,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Alchemy",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=science | lead=bcnd-e3338fb4ad7c2ccd | snippet=Newton wrote extensively on alchemy, including a translation of the Emerald Tablet.",
         "created_at": "2026-12-22T01:09:55Z"
+      },
+      {
+        "id": "cell-echo-orfree-c6a0de335b086857",
+        "corpus": "sigil",
+        "title": "Stranger Things Season 4 features the Vecna sigil, a recurring symbolic mark tied to the Upside Down and the antagonist Vecna, connecting pop-culture television imagery to the corpus of sigils.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Stranger_Things_season_4",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=pop | lead=odm:odm-d00d8809965f005f | snippet=released on July 1. The season was produced by the show's creators, the Duffer Brothers, along with Shawn Levy, Dan Cohen, Iain Paterson, and Curtis Gwinn",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-c70b3978153be2d0",
@@ -61707,6 +62453,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-e2512f2df2df63aa",
+        "corpus": "apocrypha-myth",
+        "title": "The axis mundi concept appears in Norse mythology as Yggdrasil, the world tree connecting the nine realms, and is mirrored in the sacred center of the Norse cosmological model recorded in the 13th-century Prose Edda by Snorri Sturluson.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Axis_mundi",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=ancient-history | lead=topicseed-apocrypha-myth-jjljkclgnfkm | snippet=In Norse mythology, Yggdrasil is the world tree that connects the nine realms.",
+        "created_at": "2026-12-22T02:10:10Z"
+      },
+      {
         "id": "cell-echo-orfree-e286c26f73ab70e5",
         "corpus": "occult",
         "title": "Chaos magic was developed in England during the 1970s by artists and occultists including Peter J. Carroll and Ray Sherwin, who founded the Illuminates of Thanateros (IOT) in 1978; Carroll's 1987 book Liber Null & Psychoter explicitly treats belief as a tool and the sigil as a core technique, linking occult practice to sigil design.",
@@ -61735,6 +62491,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Antichrist_Superstar",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-009370f2ac7de686 | snippet=Antichrist Superstar is the second studio album by American rock band Marilyn Manson, released on October 8, 1996...",
         "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
+        "id": "cell-echo-orfree-e5982688fe02e969",
+        "corpus": "sigil",
+        "title": "Stranger Things season 4 (2022) features the Vecna sigil and Upside Down mythology, linking the sigil corpus to occult themes in pop culture.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Stranger_Things_season_4",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=odm:odm-df0a0929d8f16573 | snippet=ran shortly after the third season's release, series creators Matt and Ross Duffer revealed the series' creative team had already met on several occasions",
+        "created_at": "2026-12-23T01:57:25Z"
       },
       {
         "id": "cell-echo-orfree-e699632976b7366d",
@@ -61887,6 +62653,16 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
+        "id": "cell-echo-orfree-f4dc1be35c9e5ae3",
+        "corpus": "science",
+        "title": "The radical-pair mechanism in cryptochrome is proposed as the basis for avian magnetoreception, with experimental work by Thorsten Ritz and colleagues published in Nature in 2004 linking quantum spin chemistry to bird navigation.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Radical-pair_mechanism",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=consciousness | lead=bcnd-75baefe2eeae2eb9 | snippet=In quantum biology, the radical-pair mechanism is a proposed spin-chemistry explanation for magnetoreception, the ability for an organism to sense weak magnetic fields.",
+        "created_at": "2026-12-23T01:57:25Z"
+      },
+      {
         "id": "cell-echo-orfree-f57498b1bbd986d9",
         "corpus": "sigil",
         "title": "The Wikipedia article on Sigil discusses the use of sigils in Chaos Magic, a practice influenced by the writings of Austin Osman Spare, linking the sigil corpus to the occult corpus.",
@@ -61915,16 +62691,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Antichrist_Superstar",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=occult | lead=bcnd-4bd6e3b792944578 | snippet=Antichrist Superstar is the second studio album by American rock band Marilyn Manson...",
         "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-fa3e7041526149d6",
-        "corpus": "science",
-        "title": "Nima Arkani-Hamed co-developed the amplituhedron in 2013, a geometric object that simplifies particle scattering amplitudes, linking theoretical physics to sacred geometry.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=sacred-geometry | lead=bcnd-4eda4b878bcca903 | snippet=amplituhedron",
-        "created_at": "2026-12-22T01:03:37Z"
       },
       {
         "id": "cell-echo-orfree-fa955ea0b37a921a",
@@ -61978,6 +62744,16 @@
       }
     ],
     "bonds": [
+      {
+        "id": "bond-003bc0bac69c",
+        "from_cell": "cell-echo-orfree-143ede3723c064a1",
+        "to_cell": "cell-echo-orfree-e2512f2df2df63aa",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7027,
+        "evidence_quote": "Yggdrasil appears in the Poetic Edda and Snorri Sturluson's Prose Edda as the central tree of the Norse cosmos.",
+        "matched_term": "appears"
+      },
       {
         "id": "bond-014756423ffd",
         "from_cell": "cell-echo-bcnd-9525fb2cf1c37f5d",
@@ -62209,16 +62985,6 @@
         "matched_term": "nature"
       },
       {
-        "id": "bond-0b23f549f956",
-        "from_cell": "cell-echo-bcnd-2d48f4ea3aa1c808",
-        "to_cell": "cell-anchor-music-person-linkin-park",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5526,
-        "evidence_quote": "Wikipedia 'Living Things World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Living Things World Tour was the eighth concert tour by the American rock band Linkin Park.",
-        "matched_term": "linkin park"
-      },
-      {
         "id": "bond-0b26dbcdc668",
         "from_cell": "cell-echo-orfree-0ed0e1e6c42d3a44",
         "to_cell": "cell-anchor-sigil-claim-37",
@@ -62237,6 +63003,16 @@
         "score": 0.5294,
         "evidence_quote": "Marilyn Manson's 2017 Heaven Upside Down Tour used imagery derived from Aleister Crowley's Thelemic system, including the sigil of Baphomet and",
         "matched_term": "upside down"
+      },
+      {
+        "id": "bond-0b9be1bc4fd2",
+        "from_cell": "cell-echo-orfree-40163bb112887593",
+        "to_cell": "cell-echo-bcnd-2c02ff1df2337f99",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.6935,
+        "evidence_quote": "Nima Arkani-Hamed co-developed the amplituhedron, a geometric structure that simplifies particle scattering",
+        "matched_term": "nima arkani"
       },
       {
         "id": "bond-0c3faee6ce61",
@@ -62317,6 +63093,16 @@
         "score": 0.5435,
         "evidence_quote": "Sigils are used in necromancy to summon spirits.",
         "matched_term": "necromancy"
+      },
+      {
+        "id": "bond-1216cca543d0",
+        "from_cell": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5156,
+        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions,",
+        "matched_term": "draws"
       },
       {
         "id": "bond-128bc176d768",
@@ -62559,6 +63345,16 @@
         "matched_term": "inch nails"
       },
       {
+        "id": "bond-1d23ef81757a",
+        "from_cell": "cell-echo-bcnd-97d851729fd1d4e7",
+        "to_cell": "cell-anchor-music-person-gaga",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5357,
+        "evidence_quote": "Wikipedia article 'Katy Perry' links to 'Lady Gaga'; context: That December, Perry followed this with \"When I'm Gone\", a collaboration with Swedish DJ",
+        "matched_term": "lady gaga"
+      },
+      {
         "id": "bond-1d255d67af7d",
         "from_cell": "cell-echo-bcnd-07ba8eb6b9d5bfbf",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
@@ -62597,6 +63393,26 @@
         "score": 0.5349,
         "evidence_quote": "Marilyn Manson's 1998 album Mechanical Animals features cover art depicting Manson as an androgynous alien with",
         "matched_term": "marilyn manson"
+      },
+      {
+        "id": "bond-1e1fa59170bc",
+        "from_cell": "cell-echo-orfree-18d4a8d4389a2a41",
+        "to_cell": "cell-echo-bcnd-aa1b04d963f8b6ab",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5526,
+        "evidence_quote": "Chaos magic, formalized by Peter J. Carroll in 'Liber Null' (1978), uses sigils as central operational symbols, drawing on Austin Osman Spare's 1913 automatic drawing techniques.",
+        "matched_term": "chaos"
+      },
+      {
+        "id": "bond-1ec78fc560db",
+        "from_cell": "cell-echo-orfree-62afc82d4bd2e269",
+        "to_cell": "cell-echo-orfree-f4dc1be35c9e5ae3",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6744,
+        "evidence_quote": "magnetoreception in European robins, with experimental work by Thorsten Ritz and colleagues published in Nature in 2004, linking science to consciousness through the hypothesis that quantum effects may underlie",
+        "matched_term": "nature"
       },
       {
         "id": "bond-1ef12d4faf8d",
@@ -62667,16 +63483,6 @@
         "score": 0.6042,
         "evidence_quote": "Chaos magic, a contemporary occult practice emerging in England in the 1970s, was influenced by the punk subculture and the writings of Austin Osman Spare.",
         "matched_term": "influenced"
-      },
-      {
-        "id": "bond-216799cb479a",
-        "from_cell": "cell-echo-bcnd-1889965940c169fd",
-        "to_cell": "cell-anchor-music-person-marilyn-manson",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5278,
-        "evidence_quote": "Hop-2 bridge 'Prince (musician)' links to 'Marilyn Manson' on Wikipedia: Many artists have cited Prince as an influence and inspiration, including Beyoncé,",
-        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-22f73f8c0982",
@@ -62789,6 +63595,16 @@
         "matched_term": "ronnie james"
       },
       {
+        "id": "bond-28649feada6f",
+        "from_cell": "cell-echo-orfree-3c5bab0425a148f5",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5484,
+        "evidence_quote": "The Ouroboros appears in the 14th–15th century alchemical text 'The Chrysopoeia of Cleopatra' alongside the phrase 'hen to",
+        "matched_term": "appears"
+      },
+      {
         "id": "bond-2866d82e2346",
         "from_cell": "cell-echo-orfree-f848245ad04b0212",
         "to_cell": "cell-echo-bcnd-4bd6e3b792944578",
@@ -62807,6 +63623,16 @@
         "score": 0.5556,
         "evidence_quote": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, employs sigils as operational tools, a practice historically codified in the 1486 Malleus Maleficarum's descriptions of demonic seals.",
         "matched_term": "malleus maleficarum"
+      },
+      {
+        "id": "bond-2adc526d4c7a",
+        "from_cell": "cell-echo-orfree-483727d39c623be1",
+        "to_cell": "cell-anchor-sigil-person-duffer-brothers",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5652,
+        "evidence_quote": "Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "matched_term": "ross duffer"
       },
       {
         "id": "bond-2b6e1fe8f165",
@@ -62919,6 +63745,16 @@
         "matched_term": "lady gaga"
       },
       {
+        "id": "bond-3104c47938c9",
+        "from_cell": "cell-echo-bcnd-311a868e0580bd5e",
+        "to_cell": "cell-echo-bcnd-692f9241bee60063",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6429,
+        "evidence_quote": "Hop-2 bridge 'Philosophy of mind' links to 'Roger Penrose' on Wikipedia",
+        "matched_term": "roger penrose"
+      },
+      {
         "id": "bond-3149db962b1e",
         "from_cell": "cell-echo-orfree-522b838d9653a3bc",
         "to_cell": "cell-echo-bcnd-2a907027fd300fe3",
@@ -62967,16 +63803,6 @@
         "score": 0.5385,
         "evidence_quote": "Demis Hassabis co-founded DeepMind in 2010; DeepMind's AlphaFold predicted protein structures, a breakthrough published in Nature in 2021 that advanced structural biology and drug discovery.",
         "matched_term": "demis hassabis"
-      },
-      {
-        "id": "bond-3330cb0a17f2",
-        "from_cell": "cell-echo-orfree-5d424e8a4f34372f",
-        "to_cell": "cell-anchor-sigil-claim-21",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5641,
-        "evidence_quote": "Black Mirror is a British science fiction anthology series created by Charlie Brooker. The programme was inspired by The Twilight Zone and explores technology",
-        "matched_term": "twilight zone"
       },
       {
         "id": "bond-3470a421d025",
@@ -63029,6 +63855,16 @@
         "matched_term": "trent reznor"
       },
       {
+        "id": "bond-378abd16b3bb",
+        "from_cell": "cell-echo-bcnd-89a276ae608ef415",
+        "to_cell": "cell-anchor-music-person-katy-perry",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5513,
+        "evidence_quote": "'Salem witch trials' is referenced in the Wikipedia article 'Dark Horse (Katy Perry song)': \"Dark Horse\" combines the genres of trap, hip hop, pop-rap and electropop, replicating what has",
+        "matched_term": "katy perry"
+      },
+      {
         "id": "bond-37f4eb4836d3",
         "from_cell": "cell-echo-bcnd-20d1e28e870a9df0",
         "to_cell": "cell-anchor-sigil-work-stranger-things",
@@ -63059,6 +63895,16 @@
         "matched_term": "ginger fish"
       },
       {
+        "id": "bond-38cdc5722abc",
+        "from_cell": "cell-echo-orfree-6a3d6c1510eeaabf",
+        "to_cell": "cell-echo-orfree-e5982688fe02e969",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.625,
+        "evidence_quote": "Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "matched_term": "ross duffer"
+      },
+      {
         "id": "bond-39aac839c6b7",
         "from_cell": "cell-echo-orfree-0a3bd8cf21f9e58c",
         "to_cell": "cell-echo-bcnd-0498ed6e31711f36",
@@ -63077,6 +63923,16 @@
         "score": 0.5435,
         "evidence_quote": "The sign of the horns gesture, used to ward off the evil eye in Mediterranean folklore, was adopted by heavy metal culture and popularized by Ronnie James Dio when he joined Black Sabbath in 1979.",
         "matched_term": "horns"
+      },
+      {
+        "id": "bond-3a9a5a2f6a62",
+        "from_cell": "cell-echo-orfree-514cfd61f7752a76",
+        "to_cell": "cell-anchor-sigil-claim-11",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5303,
+        "evidence_quote": "On Secular Spirituality in the Duffer Brothers’ Stranger Things, Series 1",
+        "matched_term": "duffer brothers"
       },
       {
         "id": "bond-3b48ba248074",
@@ -63109,6 +63965,26 @@
         "matched_term": "quantum"
       },
       {
+        "id": "bond-3d6ed94a4ae4",
+        "from_cell": "cell-echo-bcnd-692f9241bee60063",
+        "to_cell": "cell-anchor-science-person-penrose",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.625,
+        "evidence_quote": "Wikipedia article 'René Descartes' links to 'Roger Penrose'",
+        "matched_term": "roger penrose"
+      },
+      {
+        "id": "bond-3e54730e8017",
+        "from_cell": "cell-echo-orfree-40163bb112887593",
+        "to_cell": "cell-anchor-halflife-measurement-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5326,
+        "evidence_quote": "a geometric structure that simplifies particle scattering calculations, challenging the fundamental nature of spacetime and time in quantum field theory, published in 2013 with Jaroslav Trnka.",
+        "matched_term": "nature"
+      },
+      {
         "id": "bond-3f0e4b8f613b",
         "from_cell": "cell-echo-bcnd-3623bdeb56c644dd",
         "to_cell": "cell-anchor-music-person-nin",
@@ -63127,26 +64003,6 @@
         "score": 0.5345,
         "evidence_quote": "Ronnie James Dio popularized the 'horns' hand gesture in heavy metal after joining Black Sabbath in 1979, linking the",
         "matched_term": "james dio"
-      },
-      {
-        "id": "bond-402d773c70f6",
-        "from_cell": "cell-echo-bcnd-2d48f4ea3aa1c808",
-        "to_cell": "cell-anchor-music-work-hybrid-theory",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5833,
-        "evidence_quote": "Wikipedia 'Living Things World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Living Things World Tour was the eighth concert tour by the American rock band Linkin Park.",
-        "matched_term": "hybrid theory"
-      },
-      {
-        "id": "bond-40e2a98ada31",
-        "from_cell": "cell-echo-bcnd-30af424aabc06c3f",
-        "to_cell": "cell-echo-bcnd-56540caa9c5c1dbd",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.625,
-        "evidence_quote": "Wikipedia article 'Annabel Jones' links to 'Black Mirror'; context: Annabel Jones (born January 1972) is a Welsh television producer, best known for producing Black Mirror with Charlie Brooker.",
-        "matched_term": "charlie brooker"
       },
       {
         "id": "bond-4129b2ea2c2d",
@@ -63309,6 +64165,16 @@
         "matched_term": "second apocalypse"
       },
       {
+        "id": "bond-49f9b1f5955f",
+        "from_cell": "cell-echo-orfree-514cfd61f7752a76",
+        "to_cell": "cell-anchor-sigil-work-stranger-things",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5275,
+        "evidence_quote": "The article analyzes the sigil-like Christmas light display in Stranger Things Season 1 as a secular spiritual symbol used to communicate across dimensions, linking the TV series'",
+        "matched_term": "stranger things"
+      },
+      {
         "id": "bond-4c6f2ea9533b",
         "from_cell": "cell-echo-bcnd-5b07b9052bfbefc9",
         "to_cell": "cell-anchor-music-person-gaga",
@@ -63319,14 +64185,14 @@
         "matched_term": "lady gaga"
       },
       {
-        "id": "bond-4c7c71244012",
-        "from_cell": "cell-echo-bcnd-1f8b22894feffad3",
-        "to_cell": "cell-echo-bcnd-2d48f4ea3aa1c808",
+        "id": "bond-4db7abafad61",
+        "from_cell": "cell-echo-orfree-3c5bab0425a148f5",
+        "to_cell": "cell-echo-orfree-692de5bd0b744cfc",
         "bond_type": "CORROBORATES",
         "tier": "CANDIDATE",
-        "score": 0.7647,
-        "evidence_quote": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The One More Light World Tour was the ninth headlining (eleventh overall) concert tour by the American rock band Linkin Park.",
-        "matched_term": "linkin park"
+        "score": 0.6207,
+        "evidence_quote": "The Ouroboros appears in the 14th–15th century alchemical text 'The Chrysopoeia of Cleopatra' alongside the phrase 'hen to",
+        "matched_term": "appears"
       },
       {
         "id": "bond-4dce5a2cff5d",
@@ -63369,6 +64235,16 @@
         "matched_term": "trent reznor"
       },
       {
+        "id": "bond-4fea0f3f5e47",
+        "from_cell": "cell-echo-orfree-4c3f7cbc43bbc16d",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5179,
+        "evidence_quote": "The sign of the horns gesture appears in the 1968 Beatles song 'Yellow Submarine' album artwork, where John Lennon flashes the hand sign in a group photo.",
+        "matched_term": "appears"
+      },
+      {
         "id": "bond-509c5def3512",
         "from_cell": "cell-echo-bcnd-9477305e7d06bfde",
         "to_cell": "cell-anchor-music-work-dark-horse-video",
@@ -63389,6 +64265,16 @@
         "matched_term": "hermeticism"
       },
       {
+        "id": "bond-5204ac0a66b6",
+        "from_cell": "cell-echo-orfree-048cca4013d49ae6",
+        "to_cell": "cell-echo-bcnd-5af186c8915a8a60",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5357,
+        "evidence_quote": "Qabalah and Egyptian symbolism, positioning itself as a religious philosophy distinct from organized religion.",
+        "matched_term": "religion"
+      },
+      {
         "id": "bond-521eb96f88e1",
         "from_cell": "cell-echo-orfree-f682de0dbb778b13",
         "to_cell": "cell-echo-bcnd-920cb905fb557717",
@@ -63397,6 +64283,16 @@
         "score": 0.7059,
         "evidence_quote": "Chaos magic, influenced by Austin Osman Spare, employs sigilization techniques that parallel symbol creation in sacred geometry practices.",
         "matched_term": "austin osman"
+      },
+      {
+        "id": "bond-5294eb8bc51e",
+        "from_cell": "cell-echo-bcnd-d455c8f2a38a05bb",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.537,
+        "evidence_quote": "(via existing node 'solomon'): Wikipedia 'Solomon' links/names 'The Lesser Key of Solomon': The former appears in the title of The Lesser Key of Solomon, a Christian grimoire whose framing story is Solomon capturing",
+        "matched_term": "appears"
       },
       {
         "id": "bond-53df7283b2e2",
@@ -63467,16 +64363,6 @@
         "score": 0.569,
         "evidence_quote": "Snorri Sturluson's Prose Edda (c. 1220) preserves the Norse myth of Odin sacrificing his eye at Mímir's well to gain wisdom, a one-eyed sky-father sigil echoed in later occult iconography.",
         "matched_term": "prose edda"
-      },
-      {
-        "id": "bond-56e33a175ee7",
-        "from_cell": "cell-echo-orfree-9ac3d045bd2ff133",
-        "to_cell": "cell-anchor-sigil-work-stranger-things",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5607,
-        "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel",
-        "matched_term": "stranger things"
       },
       {
         "id": "bond-570c5d898030",
@@ -63579,16 +64465,6 @@
         "matched_term": "magnetoreception"
       },
       {
-        "id": "bond-5aefcdd1bfd0",
-        "from_cell": "cell-echo-bcnd-18e29b171f79a3c0",
-        "to_cell": "cell-anchor-music-person-taylor-swift",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.527,
-        "evidence_quote": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Taylor Swift': Brad Wete of Entertainment Weekly wrote that, although Beyoncé showed an emotional side of herself",
-        "matched_term": "taylor swift"
-      },
-      {
         "id": "bond-5b867082f4a9",
         "from_cell": "cell-echo-orfree-7cc6f4055c9d0142",
         "to_cell": "cell-echo-bcnd-bb29bce924b9043f",
@@ -63657,6 +64533,16 @@
         "score": 0.6389,
         "evidence_quote": "Wikipedia article 'Nine Inch Nails' links to 'Lady Gaga'",
         "matched_term": "lady gaga"
+      },
+      {
+        "id": "bond-5fec85a4a402",
+        "from_cell": "cell-echo-orfree-bb1fe070d130544d",
+        "to_cell": "cell-echo-bcnd-92c6aadbedb7f1ae",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5312,
+        "evidence_quote": "Aleister Crowley's Thelema, founded in 1904 with the reception of Liber AL vel Legis in Cairo, declares 'Do what thou wilt shall be the whole of the Law,' linking religion to occult symbolism.",
+        "matched_term": "religion"
       },
       {
         "id": "bond-601b4129d2d7",
@@ -63769,6 +64655,16 @@
         "matched_term": "pseudoscientific"
       },
       {
+        "id": "bond-63f1c6691cfc",
+        "from_cell": "cell-echo-orfree-379cf2d1f77e5094",
+        "to_cell": "cell-echo-bcnd-d5bc820c4b5d50e1",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5417,
+        "evidence_quote": "of The Book of the Law (Liber AL vel Legis), draws on Hermetic Qabalah and Egyptian deities, linking the religion corpus to occult and sacred-geometry symbolism.",
+        "matched_term": "religion"
+      },
+      {
         "id": "bond-6418e3d5a2cb",
         "from_cell": "cell-echo-orfree-6510bb148eddc837",
         "to_cell": "cell-echo-bcnd-d400b44c46cceade",
@@ -63839,16 +64735,6 @@
         "matched_term": "ars notoria"
       },
       {
-        "id": "bond-67687e5c36c2",
-        "from_cell": "cell-echo-bcnd-1f8b22894feffad3",
-        "to_cell": "cell-anchor-music-work-hybrid-theory",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5714,
-        "evidence_quote": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The One More Light World Tour was the ninth headlining (eleventh overall) concert tour by the American rock band Linkin Park.",
-        "matched_term": "hybrid theory"
-      },
-      {
         "id": "bond-67c6549a0906",
         "from_cell": "cell-echo-orfree-f1c1138600fe6df4",
         "to_cell": "cell-echo-bcnd-15141cb301d4ea51",
@@ -63909,6 +64795,16 @@
         "matched_term": "hermetic qabalah"
       },
       {
+        "id": "bond-6ae5ed7e7d2d",
+        "from_cell": "cell-echo-orfree-9ac3d045bd2ff133",
+        "to_cell": "cell-anchor-sigil-work-stranger-things",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5607,
+        "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel dimensions and psychic entities that parallel UAP-strangeness and",
+        "matched_term": "mind flayer"
+      },
+      {
         "id": "bond-6b9a3e3d9970",
         "from_cell": "cell-echo-bcnd-5cc0b872de17a55c",
         "to_cell": "cell-echo-bcnd-920cb905fb557717",
@@ -63939,13 +64835,13 @@
         "matched_term": "laveyan satanism"
       },
       {
-        "id": "bond-6dcdec912b26",
-        "from_cell": "cell-echo-bcnd-b9151071a9330ec1",
-        "to_cell": "cell-echo-orfree-fa3e7041526149d6",
-        "bond_type": "CORROBORATES",
+        "id": "bond-6db4602d0a24",
+        "from_cell": "cell-echo-orfree-40163bb112887593",
+        "to_cell": "cell-anchor-science-person-arkani-hamed",
+        "bond_type": "ECHOES",
         "tier": "CANDIDATE",
-        "score": 0.625,
-        "evidence_quote": "(especially twistor string theory), an amplituhedron is a geometric structure introduced in 2013 by Nima Arkani-Hamed and Jaroslav Trnka.",
+        "score": 0.5625,
+        "evidence_quote": "Nima Arkani-Hamed co-developed the amplituhedron, a geometric structure that simplifies particle scattering",
         "matched_term": "nima arkani"
       },
       {
@@ -63979,6 +64875,16 @@
         "matched_term": "linkin park"
       },
       {
+        "id": "bond-7166b04adcf9",
+        "from_cell": "cell-echo-orfree-515fab9207d95f9b",
+        "to_cell": "cell-echo-bcnd-266dfba823085b7d",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.55,
+        "evidence_quote": "René Descartes' mind-body dualism, formulated in 'Meditations on First Philosophy' (1641), is a direct historical",
+        "matched_term": "rené descartes"
+      },
+      {
         "id": "bond-7169b29cd96b",
         "from_cell": "cell-echo-orfree-a0c8dd48ea1bacef",
         "to_cell": "cell-echo-bcnd-cfb0f047385af143",
@@ -63989,14 +64895,14 @@
         "matched_term": "manichaeism"
       },
       {
-        "id": "bond-7194853cff49",
-        "from_cell": "cell-echo-orfree-5d424e8a4f34372f",
-        "to_cell": "cell-anchor-sigil-work-black-mirror",
+        "id": "bond-72147deef120",
+        "from_cell": "cell-echo-bcnd-5205d45b0d95ddc9",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
         "bond_type": "ECHOES",
         "tier": "CANDIDATE",
-        "score": 0.5593,
-        "evidence_quote": "Black Mirror is a British science fiction anthology series created by Charlie Brooker. The programme was inspired by The Twilight Zone and explores technology",
-        "matched_term": "charlie brooker"
+        "score": 0.537,
+        "evidence_quote": "Wikipedia article 'Marilyn Manson' links to 'Nine Inch Nails'; context: He also interviewed musicians and soon met several of the",
+        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-723352caf89b",
@@ -64037,6 +64943,16 @@
         "score": 0.5909,
         "evidence_quote": "Austin Osman Spare's sigilization technique, developed in the early 1900s, condenses a statement of desire into an abstract glyph charged through gnosis, linking sigil to occult.",
         "matched_term": "osman spare"
+      },
+      {
+        "id": "bond-738e4b3b251b",
+        "from_cell": "cell-echo-orfree-e5982688fe02e969",
+        "to_cell": "cell-anchor-sigil-person-duffer-brothers",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5417,
+        "evidence_quote": "ran shortly after the third season's release, series creators Matt and Ross Duffer revealed the series' creative team had already met on several occasions",
+        "matched_term": "ross duffer"
       },
       {
         "id": "bond-73add2321579",
@@ -64089,6 +65005,16 @@
         "matched_term": "anonymously"
       },
       {
+        "id": "bond-75a786fa8132",
+        "from_cell": "cell-echo-orfree-483727d39c623be1",
+        "to_cell": "cell-anchor-sigil-work-stranger-things",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5194,
+        "evidence_quote": "The article at DOI 10.1111/rsr.12819 discusses Stranger Things (2016), linking the sigil corpus to pop culture through its Netflix television series.",
+        "matched_term": "stranger things"
+      },
+      {
         "id": "bond-76f048c3c9b0",
         "from_cell": "cell-echo-bcnd-71cb9656e0095371",
         "to_cell": "cell-anchor-music-person-gaga",
@@ -64137,6 +65063,16 @@
         "score": 0.5114,
         "evidence_quote": "The 15th-century grimoire 'The Key of Solomon' contains sigils and seals used to summon spirits, linking the sigil corpus to the occult corpus through documented ritual magic texts.",
         "matched_term": "grimoire"
+      },
+      {
+        "id": "bond-790de6abb907",
+        "from_cell": "cell-echo-orfree-483727d39c623be1",
+        "to_cell": "cell-echo-orfree-c522d22c72f05ad8",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7037,
+        "evidence_quote": "The article at DOI 10.1111/rsr.12819 discusses Stranger Things (2016), linking the sigil corpus to pop culture through its Netflix television series.",
+        "matched_term": "stranger things"
       },
       {
         "id": "bond-7919f9e3f595",
@@ -64249,6 +65185,16 @@
         "matched_term": "bowl xlvii"
       },
       {
+        "id": "bond-7ccb6c5691e0",
+        "from_cell": "cell-echo-bcnd-2c02ff1df2337f99",
+        "to_cell": "cell-anchor-science-person-arkani-hamed",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5667,
+        "evidence_quote": "'Mathematics' is named in the Wikipedia article 'Nima Arkani-Hamed': Academic career Arkani-Hamed graduated from the University of Toronto with a joint honours degree in mathematics and physics in 1993.",
+        "matched_term": "nima arkani"
+      },
+      {
         "id": "bond-7d131bcfa5e4",
         "from_cell": "cell-echo-bcnd-b171df77cc293925",
         "to_cell": "cell-anchor-sigil-tradition-chaos-magic",
@@ -64269,6 +65215,26 @@
         "matched_term": "linkin park"
       },
       {
+        "id": "bond-7d809f82adb6",
+        "from_cell": "cell-echo-orfree-29fb37238140d0ea",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5571,
+        "evidence_quote": "as central to Thelema and Aleister Crowley's Liber AL vel Legis (1904), and the same Ouroboros sigil appears on the cover of the 1997 album 'Antichrist Superstar' by Marilyn Manson, whose work draws heavily on",
+        "matched_term": "appears"
+      },
+      {
+        "id": "bond-7d87ca63e749",
+        "from_cell": "cell-echo-orfree-9a5fb23f30fd6deb",
+        "to_cell": "cell-echo-bcnd-fe1f09fbd28f6ff6",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5323,
+        "evidence_quote": "Chaos magic is a contemporary magical practice that emphasizes the use of belief as a tool and the creation of personal, idiosyncratic magical systems.",
+        "matched_term": "chaos"
+      },
+      {
         "id": "bond-7dad44a78a7a",
         "from_cell": "cell-echo-orfree-0c24423b6ca16f22",
         "to_cell": "cell-anchor-sigil-claim-37",
@@ -64287,6 +65253,16 @@
         "score": 0.6034,
         "evidence_quote": "Ronnie James Dio popularized the 'horns' hand gesture in heavy metal from 1979 with Black Sabbath, a sign rooted in the",
         "matched_term": "james dio"
+      },
+      {
+        "id": "bond-8107d3f4799d",
+        "from_cell": "cell-echo-orfree-048cca4013d49ae6",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5128,
+        "evidence_quote": "Aleister Crowley's Thelema, founded with the 1904 publication of The Book of the Law (Liber AL vel Legis), draws on Hermetic Qabalah and Egyptian symbolism, positioning itself as a religious philosophy distinct from",
+        "matched_term": "draws"
       },
       {
         "id": "bond-81d78901c37b",
@@ -64339,6 +65315,16 @@
         "matched_term": "ceremonial"
       },
       {
+        "id": "bond-863cf597136c",
+        "from_cell": "cell-echo-orfree-483727d39c623be1",
+        "to_cell": "cell-echo-orfree-e5982688fe02e969",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6324,
+        "evidence_quote": "Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "matched_term": "ross duffer"
+      },
+      {
         "id": "bond-866f9f88ec99",
         "from_cell": "cell-echo-bcnd-31029ee2ca97f935",
         "to_cell": "cell-anchor-sigil-person-duffer-brothers",
@@ -64377,16 +65363,6 @@
         "score": 0.5217,
         "evidence_quote": "The Ouroboros appears in the 10th–11th century CE alchemical treatise The Chrysopoeia of Cleopatra alongside the",
         "matched_term": "ouroboros"
-      },
-      {
-        "id": "bond-8759f977b771",
-        "from_cell": "cell-echo-bcnd-56540caa9c5c1dbd",
-        "to_cell": "cell-echo-orfree-5d424e8a4f34372f",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6143,
-        "evidence_quote": "Hop-2 (via existing node 'Black Mirror'): Wikipedia 'Black Mirror' links/names 'Charlie Brooker': Black Mirror is a British anthology television series created by Charlie Brooker.",
-        "matched_term": "black mirror"
       },
       {
         "id": "bond-87a3f913fdc2",
@@ -64469,6 +65445,16 @@
         "matched_term": "rob thomas"
       },
       {
+        "id": "bond-8ce899b49f75",
+        "from_cell": "cell-echo-orfree-143ede3723c064a1",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5122,
+        "evidence_quote": "Yggdrasil appears in the Poetic Edda and Snorri Sturluson's Prose Edda as the central tree of the Norse cosmos.",
+        "matched_term": "appears"
+      },
+      {
         "id": "bond-8d31b6757e9d",
         "from_cell": "cell-echo-orfree-b367968daa65ba71",
         "to_cell": "cell-echo-bcnd-875de68e183103f4",
@@ -64477,6 +65463,16 @@
         "score": 0.6481,
         "evidence_quote": "Norse myth attests the belief that even the gods were subject to fate",
         "matched_term": "attests"
+      },
+      {
+        "id": "bond-8df21b1ddb82",
+        "from_cell": "cell-echo-orfree-8922bddd33aa88bd",
+        "to_cell": "cell-echo-bcnd-692f9241bee60063",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5769,
+        "evidence_quote": "René Descartes' 'Meditations on First Philosophy' (1641) is a foundational text in modern philosophy of mind and",
+        "matched_term": "rené descartes"
       },
       {
         "id": "bond-8ec390eb9289",
@@ -64529,16 +65525,6 @@
         "matched_term": "ronnie james"
       },
       {
-        "id": "bond-9158fa13c8a5",
-        "from_cell": "cell-echo-bcnd-30af424aabc06c3f",
-        "to_cell": "cell-anchor-sigil-person-annabel-jones",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.55,
-        "evidence_quote": "Wikipedia article 'Annabel Jones' links to 'Black Mirror'; context: Annabel Jones (born January 1972) is a Welsh television producer, best known for producing Black Mirror with Charlie Brooker.",
-        "matched_term": "annabel jones"
-      },
-      {
         "id": "bond-91f2cf91e1c6",
         "from_cell": "cell-echo-orfree-bc1989d9af7bf8bd",
         "to_cell": "cell-echo-bcnd-4d7771ca46c1c009",
@@ -64547,6 +65533,16 @@
         "score": 0.52,
         "evidence_quote": "Aleister Crowley founded Thelema in 1904 after receiving The Book of the Law from a praeternatural entity named Aiwass, linking religion to occult.",
         "matched_term": "thelema"
+      },
+      {
+        "id": "bond-92f46879d1f8",
+        "from_cell": "cell-echo-orfree-e3e8a7f89e7cedff",
+        "to_cell": "cell-anchor-music-person-taylor-swift",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5758,
+        "evidence_quote": "Taylor Swift's 2017 music video for \"Look What You Made Me Do\" features an ouroboros symbol in the lyric video,",
+        "matched_term": "taylor swift"
       },
       {
         "id": "bond-933783dd32fc",
@@ -64609,6 +65605,16 @@
         "matched_term": "inch nails"
       },
       {
+        "id": "bond-968a59e7c97d",
+        "from_cell": "cell-echo-orfree-6a3d6c1510eeaabf",
+        "to_cell": "cell-anchor-sigil-person-duffer-brothers",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.56,
+        "evidence_quote": "Stranger Things. Television. Directed by Matt Duffer and Ross Duffer. 21 Laps Entertainment, 2016.",
+        "matched_term": "ross duffer"
+      },
+      {
         "id": "bond-97667588c321",
         "from_cell": "cell-echo-bcnd-856a439c10c20b59",
         "to_cell": "cell-anchor-halflife-measurement-1",
@@ -64627,16 +65633,6 @@
         "score": 0.5667,
         "evidence_quote": "folk magic, shares the crossroads motif central to Robert Johnson's 1936 blues song \"Cross Road Blues,\" a foundational text in rock and pop music.",
         "matched_term": "road blues"
-      },
-      {
-        "id": "bond-98069d42cd42",
-        "from_cell": "cell-echo-bcnd-4eda4b878bcca903",
-        "to_cell": "cell-echo-bcnd-c1f5532459276d74",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6042,
-        "evidence_quote": "Wikipedia article 'Nima Arkani-Hamed' links to 'Mathematics'; context: Academic career Arkani-Hamed graduated from the University of Toronto with a joint honours degree in mathematics and physics in 1993.",
-        "matched_term": "nima arkani"
       },
       {
         "id": "bond-9858c48c82e0",
@@ -64719,16 +65715,6 @@
         "matched_term": "religion"
       },
       {
-        "id": "bond-9cbf1f4e7536",
-        "from_cell": "cell-echo-bcnd-25c41bdc03cd111d",
-        "to_cell": "cell-anchor-music-person-gaga",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5357,
-        "evidence_quote": "Hop-2 (via existing node 'Katy Perry'): Wikipedia 'Katy Perry' links/names 'Lady Gaga': That December, Perry followed this with \"When I'm Gone\", a collaboration with Swedish DJ Alesso that",
-        "matched_term": "lady gaga"
-      },
-      {
         "id": "bond-9d6053bb7c0c",
         "from_cell": "cell-echo-bcnd-0de2344b7e002db2",
         "to_cell": "cell-anchor-sigil-claim-33",
@@ -64757,6 +65743,16 @@
         "score": 0.6143,
         "evidence_quote": "A popular form is the Sri Chakra, or Sri Yantra, which represents the goddess in her form as Tripura Sundari.",
         "matched_term": "tripura sundari"
+      },
+      {
+        "id": "bond-9fdaba3341ee",
+        "from_cell": "cell-echo-orfree-f4dc1be35c9e5ae3",
+        "to_cell": "cell-echo-bcnd-75baefe2eeae2eb9",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.7143,
+        "evidence_quote": "The radical-pair mechanism in cryptochrome is proposed as the basis for avian magnetoreception, with experimental work by Thorsten Ritz and colleagues published in Nature in 2004 linking quantum",
+        "matched_term": "magnetoreception"
       },
       {
         "id": "bond-9fe9c1496d68",
@@ -65029,16 +66025,6 @@
         "matched_term": "emerald tablet"
       },
       {
-        "id": "bond-aa5250f4f365",
-        "from_cell": "cell-echo-bcnd-1889965940c169fd",
-        "to_cell": "cell-anchor-music-person-gaga",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5278,
-        "evidence_quote": "Beyoncé, Justin Timberlake, Bruno Mars, Rihanna, Alicia Keys, Usher, Janelle Monáe, the Weeknd, Lady Gaga, Lorde, Marilyn Manson, Lenny Kravitz, André 3000, Mark Spee",
-        "matched_term": "lady gaga"
-      },
-      {
         "id": "bond-aa7345ecca82",
         "from_cell": "cell-echo-bcnd-009370f2ac7de686",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
@@ -65179,14 +66165,14 @@
         "matched_term": "katy perry"
       },
       {
-        "id": "bond-b4094a80afdd",
-        "from_cell": "cell-echo-orfree-5e8d7048dcab7fe0",
-        "to_cell": "cell-anchor-sigil-work-stranger-things",
+        "id": "bond-b3a0aaf7ffd4",
+        "from_cell": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "to_cell": "cell-anchor-sigil-claim-10",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5268,
-        "evidence_quote": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
-        "matched_term": "stranger things"
+        "tier": "CANDIDATE",
+        "score": 0.5156,
+        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Hermeticism' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions,",
+        "matched_term": "draws"
       },
       {
         "id": "bond-b54d5068709c",
@@ -65219,6 +66205,16 @@
         "matched_term": "marilyn manson"
       },
       {
+        "id": "bond-b753fff6db29",
+        "from_cell": "cell-echo-bcnd-90e82da4a3d6e486",
+        "to_cell": "cell-anchor-music-person-linkin-park",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5333,
+        "evidence_quote": "Wikipedia 'Ozzfest' (linked from 'Rob Zombie') lists/links 'Linkin Park': 2000–2006: commercial success In the early 2000s, artists and bands including Slipknot, Kittie,",
+        "matched_term": "linkin park"
+      },
+      {
         "id": "bond-b7937321dc80",
         "from_cell": "cell-echo-bcnd-0c15b8e49d531a3f",
         "to_cell": "cell-anchor-music-person-katy-perry",
@@ -65237,16 +66233,6 @@
         "score": 0.6087,
         "evidence_quote": "DJ Shadow, Company Flow, Roni Size and Questlove, but dropped the project in favor of working with Trent Reznor of Nine Inch Nails.",
         "matched_term": "trent reznor"
-      },
-      {
-        "id": "bond-b80a0c28d9cd",
-        "from_cell": "cell-echo-bcnd-bc513a55e9a57cd6",
-        "to_cell": "cell-anchor-science-person-penrose",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5385,
-        "evidence_quote": "node 'Orchestrated objective reduction'): Wikipedia 'Orchestrated objective reduction' links/names 'Roger Penrose': The hypothesis was put forward in the 1990s by physicist Roger Penrose and anesthesiologist Stuart",
-        "matched_term": "roger penrose"
       },
       {
         "id": "bond-b8585ff10924",
@@ -65279,6 +66265,16 @@
         "matched_term": "thelema"
       },
       {
+        "id": "bond-ba47f1b8f111",
+        "from_cell": "cell-echo-orfree-7cd316b265d3ae6e",
+        "to_cell": "cell-echo-bcnd-72acd8b9d70fae27",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8654,
+        "evidence_quote": "Hermetic Qabalah draws on Alchemy, including the Philosopher's Stone, a central sigil in Western esoteric traditions.",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-ba94932f6796",
         "from_cell": "cell-echo-orfree-0d1b388aa1ed238b",
         "to_cell": "cell-echo-bcnd-7ac76d3f8f056f16",
@@ -65307,6 +66303,16 @@
         "score": 0.5556,
         "evidence_quote": "Robert Johnson's 'Cross Road Blues' (1936) references the crossroads myth where a musician sells his soul to the Devil, linking Delta blues music to apocryphal-mythic folklore.",
         "matched_term": "robert johnson"
+      },
+      {
+        "id": "bond-bd12ba478e6e",
+        "from_cell": "cell-echo-bcnd-3f99c76baf738859",
+        "to_cell": "cell-echo-orfree-40163bb112887593",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6316,
+        "evidence_quote": "(especially twistor string theory), an amplituhedron is a geometric structure introduced in 2013 by Nima Arkani-Hamed and Jaroslav Trnka.",
+        "matched_term": "nima arkani"
       },
       {
         "id": "bond-bdefe12e1418",
@@ -65429,16 +66435,6 @@
         "matched_term": "austin osman"
       },
       {
-        "id": "bond-c63f33bbcd87",
-        "from_cell": "cell-echo-bcnd-30af424aabc06c3f",
-        "to_cell": "cell-anchor-sigil-work-black-mirror",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5278,
-        "evidence_quote": "Wikipedia article 'Annabel Jones' links to 'Black Mirror'; context: Annabel Jones (born January 1972) is a Welsh television producer, best known for producing Black Mirror with Charlie Brooker.",
-        "matched_term": "charlie brooker"
-      },
-      {
         "id": "bond-c82870544df5",
         "from_cell": "cell-echo-orfree-0e9e2d8b62f66c86",
         "to_cell": "cell-echo-bcnd-0c15b8e49d531a3f",
@@ -65467,6 +66463,16 @@
         "score": 0.5294,
         "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel dimensions and psychic entities that parallel",
         "matched_term": "upside down"
+      },
+      {
+        "id": "bond-ca3d3a6c7b58",
+        "from_cell": "cell-echo-bcnd-7cf1189d2791fe83",
+        "to_cell": "cell-echo-bcnd-932abca3d44cfd92",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.6111,
+        "evidence_quote": "Wikipedia article 'Nine Inch Nails' links to 'Linkin Park'",
+        "matched_term": "linkin park"
       },
       {
         "id": "bond-caa8e8b1c4e5",
@@ -65559,16 +66565,6 @@
         "matched_term": "katy perry"
       },
       {
-        "id": "bond-cedc9ba3ae35",
-        "from_cell": "cell-echo-orfree-72c2ed3806038c78",
-        "to_cell": "cell-anchor-halflife-measurement-1",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5256,
-        "evidence_quote": "Demis Hassabis co-founded DeepMind in 2010; DeepMind's AlphaFold predicted protein structures, a breakthrough published in Nature in 2021 that advanced structural biology and drug discovery.",
-        "matched_term": "nature"
-      },
-      {
         "id": "bond-d120082c0659",
         "from_cell": "cell-echo-orfree-1a9fd9a630182dd6",
         "to_cell": "cell-anchor-music-person-taylor-swift",
@@ -65607,6 +66603,16 @@
         "score": 0.5588,
         "evidence_quote": "Austin Osman Spence's 1913 publication 'The Book of Pleasure' introduced the sigilization technique later adopted by chaos magic practitioners such as Peter J. Carroll in the 1970s.",
         "matched_term": "chaos"
+      },
+      {
+        "id": "bond-d317d1fe89e6",
+        "from_cell": "cell-echo-orfree-3d3b43d21791550f",
+        "to_cell": "cell-anchor-sigil-claim-1",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5577,
+        "evidence_quote": "The Ouroboros appears in the 14th-century alchemical text 'The Chrysopoeia of Cleopatra', linking the religion corpus to the occult corpus.",
+        "matched_term": "appears"
       },
       {
         "id": "bond-d347d33f4807",
@@ -65729,6 +66735,16 @@
         "matched_term": "hermetic qabalah"
       },
       {
+        "id": "bond-d8f3838e1077",
+        "from_cell": "cell-echo-bcnd-72acd8b9d70fae27",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5156,
+        "evidence_quote": "Wikipedia article 'Hermetic Qabalah' links to 'Alchemy'; context: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions,",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-da42fb2a5051",
         "from_cell": "cell-echo-orfree-91e98779597600a6",
         "to_cell": "cell-echo-bcnd-8cdcd94653ef2e14",
@@ -65789,6 +66805,16 @@
         "matched_term": "thelema"
       },
       {
+        "id": "bond-dce849d8a77a",
+        "from_cell": "cell-echo-bcnd-8c55c931f946e3e7",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5167,
+        "evidence_quote": "'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-dd481772cb02",
         "from_cell": "cell-echo-bcnd-27bcbeb5e45dcd6c",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
@@ -65799,14 +66825,14 @@
         "matched_term": "marilyn manson"
       },
       {
-        "id": "bond-dded4a086691",
-        "from_cell": "cell-echo-bcnd-1e4efc6710cdbaff",
-        "to_cell": "cell-anchor-music-work-sb2013-halftime",
+        "id": "bond-dd64b602053b",
+        "from_cell": "cell-echo-orfree-c6a0de335b086857",
+        "to_cell": "cell-anchor-sigil-claim-14",
         "bond_type": "ECHOES",
         "tier": "CANDIDATE",
-        "score": 0.5926,
-        "evidence_quote": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Eminem': In the same article, Lawrence explained how with an average",
-        "matched_term": "bowl xlvii"
+        "score": 0.5256,
+        "evidence_quote": "Stranger Things Season 4 features the Vecna sigil, a recurring symbolic mark tied to the Upside Down and the antagonist Vecna, connecting pop-culture television imagery to the corpus of sigils.",
+        "matched_term": "upside down"
       },
       {
         "id": "bond-ddee56c3166f",
@@ -65929,6 +66955,16 @@
         "matched_term": "esotericism"
       },
       {
+        "id": "bond-e22b585ecdda",
+        "from_cell": "cell-echo-orfree-398cb01afba962a3",
+        "to_cell": "cell-echo-bcnd-12a5aa3b93121eb5",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8519,
+        "evidence_quote": "It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism, and the symbolism of the tarot.",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-e2c9e7b6ee1c",
         "from_cell": "cell-echo-bcnd-2207983737995cf4",
         "to_cell": "cell-anchor-music-person-nin",
@@ -65937,6 +66973,16 @@
         "score": 0.575,
         "evidence_quote": "Hop-2 bridge 'Jeordie White' links to 'Nine Inch Nails' on Wikipedia: Previously, he was the bassist for A Perfect Circle and a touring member of Nine Inch Nails, and is currently the vocalist for Goon Moon.",
         "matched_term": "inch nails"
+      },
+      {
+        "id": "bond-e2d3ce99fb8c",
+        "from_cell": "cell-echo-orfree-6a3d6c1510eeaabf",
+        "to_cell": "cell-echo-orfree-c522d22c72f05ad8",
+        "bond_type": "CORROBORATES",
+        "tier": "CANDIDATE",
+        "score": 0.7407,
+        "evidence_quote": "The article at DOI 10.1111/rsr.12819 discusses Stranger Things (2016), a Netflix series whose sigil-like imagery and occult themes link the sigil corpus to the occult corpus.",
+        "matched_term": "stranger things"
       },
       {
         "id": "bond-e397f4911704",
@@ -65969,26 +67015,6 @@
         "matched_term": "antichrist superstar"
       },
       {
-        "id": "bond-e51cf12b154d",
-        "from_cell": "cell-echo-bcnd-311a868e0580bd5e",
-        "to_cell": "cell-echo-bcnd-a8b690771482350e",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6,
-        "evidence_quote": "Hop-2 bridge 'Philosophy of mind' links to 'Roger Penrose' on Wikipedia",
-        "matched_term": "roger penrose"
-      },
-      {
-        "id": "bond-e577eca7f895",
-        "from_cell": "cell-echo-bcnd-25c41bdc03cd111d",
-        "to_cell": "cell-anchor-music-person-katy-perry",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5357,
-        "evidence_quote": "Hop-2 (via existing node 'Katy Perry'): Wikipedia 'Katy Perry' links/names 'Lady Gaga': That December, Perry followed this with \"When I'm",
-        "matched_term": "katy perry"
-      },
-      {
         "id": "bond-e60eb1a3f5be",
         "from_cell": "cell-echo-bcnd-6d3f22e86cb7fabd",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
@@ -66009,14 +67035,14 @@
         "matched_term": "thelema"
       },
       {
-        "id": "bond-e7500a490447",
-        "from_cell": "cell-echo-bcnd-3f99c76baf738859",
-        "to_cell": "cell-echo-orfree-fa3e7041526149d6",
-        "bond_type": "CORROBORATES",
-        "tier": "CANDIDATE",
-        "score": 0.6154,
-        "evidence_quote": "(especially twistor string theory), an amplituhedron is a geometric structure introduced in 2013 by Nima Arkani-Hamed and Jaroslav Trnka.",
-        "matched_term": "nima arkani"
+        "id": "bond-e72634f2ea7e",
+        "from_cell": "cell-echo-orfree-5e8d7048dcab7fe0",
+        "to_cell": "cell-anchor-sigil-work-stranger-things",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5268,
+        "evidence_quote": "The Duffer Brothers cited Steven Spielberg's 1977 film Close Encounters of the Third Kind, about UFO contact, as a direct visual and tonal reference when pitching Stranger Things.",
+        "matched_term": "steven spielberg"
       },
       {
         "id": "bond-e8187ee4919a",
@@ -66147,26 +67173,6 @@
         "score": 0.5758,
         "evidence_quote": "The sacred tree Yggdrasil in Norse mythology is described in the 13th-century Poetic Edda and Prose Edda by Snorri Sturluson, connecting apocryphal myth to medieval religious texts and sacred-geometry",
         "matched_term": "prose edda"
-      },
-      {
-        "id": "bond-ece9564452b4",
-        "from_cell": "cell-echo-bcnd-1f8b22894feffad3",
-        "to_cell": "cell-anchor-music-person-linkin-park",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5476,
-        "evidence_quote": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The One More Light World Tour was the ninth headlining (eleventh overall) concert tour by the American rock band Linkin Park.",
-        "matched_term": "linkin park"
-      },
-      {
-        "id": "bond-eda3dd807b7a",
-        "from_cell": "cell-echo-orfree-9ac3d045bd2ff133",
-        "to_cell": "cell-anchor-sigil-claim-20",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.525,
-        "evidence_quote": "Stranger Things (2016-present) features the Upside Down and the Mind Flayer, pop-culture depictions of parallel dimensions and psychic entities that parallel UAP-strangeness and",
-        "matched_term": "mind flayer"
       },
       {
         "id": "bond-edc85b9cf9d1",
@@ -66339,6 +67345,16 @@
         "matched_term": "lady gaga"
       },
       {
+        "id": "bond-f95eccfe73e0",
+        "from_cell": "cell-echo-bcnd-bc2c4275ceb8f1be",
+        "to_cell": "cell-anchor-sigil-claim-10",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5167,
+        "evidence_quote": "'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic, Thelema, and the",
+        "matched_term": "draws"
+      },
+      {
         "id": "bond-fb3dc73c310b",
         "from_cell": "cell-echo-bcnd-bf5e5135ea6c3893",
         "to_cell": "cell-anchor-music-motif-crossroads-deal",
@@ -66349,14 +67365,24 @@
         "matched_term": "robert johnson"
       },
       {
-        "id": "bond-fd52e1917238",
-        "from_cell": "cell-echo-orfree-fa3e7041526149d6",
-        "to_cell": "cell-anchor-science-person-arkani-hamed",
+        "id": "bond-fc167fe4926d",
+        "from_cell": "cell-echo-bcnd-8910b6d52007a7a4",
+        "to_cell": "cell-anchor-music-person-linkin-park",
         "bond_type": "ECHOES",
         "tier": "CANDIDATE",
-        "score": 0.5882,
-        "evidence_quote": "Nima Arkani-Hamed co-developed the amplituhedron in 2013, a geometric object that simplifies particle scattering amplitudes, linking theoretical physics to sacred geometry.",
-        "matched_term": "nima arkani"
+        "score": 0.5312,
+        "evidence_quote": "Aphex Twin as an influence include Steve Reich, Wes Borland of Limp Bizkit, Skrillex, Mike Shinoda of Linkin Park, Red Hot Chili Peppers guitarist John Frusciante, Matty Healy of the 1975,",
+        "matched_term": "linkin park"
+      },
+      {
+        "id": "bond-fc3f09243598",
+        "from_cell": "cell-echo-bcnd-a000823905d5e835",
+        "to_cell": "cell-anchor-music-person-gaga",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.54,
+        "evidence_quote": "Wikipedia article 'Lady Gaga' links to 'Nine Inch Nails'; context: Gaga has also cited heavy metal bands as an influence, specifically Iron Maiden, Black Sabbath, Nine Inch Nails and Marilyn Manson.",
+        "matched_term": "lady gaga"
       },
       {
         "id": "bond-fda054bbe6a5",
@@ -66462,11 +67488,9 @@
           "cell-anchor-sigil-person-annabel-jones"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-30af424aabc06c3f",
           "cell-echo-bcnd-6c7d8fee92a5ea1d"
         ],
         "rung_bond_ids": [
-          "bond-9158fa13c8a5",
           "bond-7951af9f34df"
         ]
       },
@@ -66494,6 +67518,34 @@
           "bond-ff4c11878ec5",
           "bond-e50978077520",
           "bond-f13b4349fc8c"
+        ]
+      },
+      {
+        "id": "strand-appears",
+        "title": "Motif: appears",
+        "motif": "appears",
+        "anchor_cells": [
+          "cell-anchor-sigil-claim-1"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-d455c8f2a38a05bb",
+          "cell-echo-orfree-143ede3723c064a1",
+          "cell-echo-orfree-29fb37238140d0ea",
+          "cell-echo-orfree-3c5bab0425a148f5",
+          "cell-echo-orfree-3d3b43d21791550f",
+          "cell-echo-orfree-4c3f7cbc43bbc16d",
+          "cell-echo-orfree-692de5bd0b744cfc",
+          "cell-echo-orfree-e2512f2df2df63aa"
+        ],
+        "rung_bond_ids": [
+          "bond-5294eb8bc51e",
+          "bond-8ce899b49f75",
+          "bond-7d809f82adb6",
+          "bond-28649feada6f",
+          "bond-d317d1fe89e6",
+          "bond-4fea0f3f5e47",
+          "bond-003bc0bac69c",
+          "bond-4db7abafad61"
         ]
       },
       {
@@ -66550,19 +67602,6 @@
         ]
       },
       {
-        "id": "strand-black-mirror",
-        "title": "Motif: black mirror",
-        "motif": "black mirror",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-56540caa9c5c1dbd",
-          "cell-echo-orfree-5d424e8a4f34372f"
-        ],
-        "rung_bond_ids": [
-          "bond-8759f977b771"
-        ]
-      },
-      {
         "id": "strand-bowl-xlvii",
         "title": "Motif: bowl xlvii",
         "motif": "bowl xlvii",
@@ -66570,12 +67609,10 @@
           "cell-anchor-music-work-sb2013-halftime"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-1e4efc6710cdbaff",
           "cell-echo-bcnd-453d27f41c88d506",
           "cell-echo-orfree-06b691b95e61182b"
         ],
         "rung_bond_ids": [
-          "bond-dded4a086691",
           "bond-d2696133865a",
           "bond-43d46d252e22",
           "bond-7b93ed678e51"
@@ -66589,19 +67626,14 @@
           "cell-anchor-sigil-work-black-mirror"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-30af424aabc06c3f",
           "cell-echo-bcnd-56540caa9c5c1dbd",
           "cell-echo-bcnd-6c7d8fee92a5ea1d",
-          "cell-echo-orfree-5d424e8a4f34372f",
           "cell-echo-orfree-694dcd3197215952"
         ],
         "rung_bond_ids": [
-          "bond-c63f33bbcd87",
           "bond-5692012b9139",
           "bond-bdfd52382a38",
-          "bond-7194853cff49",
           "bond-73ff5ddc5c42",
-          "bond-40e2a98ada31",
           "bond-1900bf866e4b"
         ]
       },
@@ -66650,6 +67682,34 @@
         ]
       },
       {
+        "id": "strand-draws",
+        "title": "Motif: draws",
+        "motif": "draws",
+        "anchor_cells": [
+          "cell-anchor-sigil-claim-10"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-12a5aa3b93121eb5",
+          "cell-echo-bcnd-72acd8b9d70fae27",
+          "cell-echo-bcnd-8c55c931f946e3e7",
+          "cell-echo-bcnd-bc2c4275ceb8f1be",
+          "cell-echo-bcnd-cf60406ba5c2f96c",
+          "cell-echo-orfree-048cca4013d49ae6",
+          "cell-echo-orfree-398cb01afba962a3",
+          "cell-echo-orfree-7cd316b265d3ae6e"
+        ],
+        "rung_bond_ids": [
+          "bond-b3a0aaf7ffd4",
+          "bond-d8f3838e1077",
+          "bond-dce849d8a77a",
+          "bond-f95eccfe73e0",
+          "bond-1216cca543d0",
+          "bond-8107d3f4799d",
+          "bond-e22b585ecdda",
+          "bond-ba47f1b8f111"
+        ]
+      },
+      {
         "id": "strand-duffer-brothers",
         "title": "Motif: duffer brothers",
         "motif": "duffer brothers",
@@ -66660,6 +67720,7 @@
           "cell-echo-bcnd-2e05a971bc024316",
           "cell-echo-bcnd-31029ee2ca97f935",
           "cell-echo-bcnd-6a6cc06d2744aa56",
+          "cell-echo-orfree-514cfd61f7752a76",
           "cell-echo-orfree-5e8d7048dcab7fe0",
           "cell-echo-orfree-9ac3d045bd2ff133"
         ],
@@ -66667,6 +67728,7 @@
           "bond-062ed3843d58",
           "bond-5a4d141ac97a",
           "bond-1998292a2c5e",
+          "bond-3a9a5a2f6a62",
           "bond-afee42815b1c",
           "bond-4517b10a1415",
           "bond-e8d0900d3c7c",
@@ -66703,22 +67765,6 @@
         ],
         "rung_bond_ids": [
           "bond-192ec8cc3686"
-        ]
-      },
-      {
-        "id": "strand-hybrid-theory",
-        "title": "Motif: hybrid theory",
-        "motif": "hybrid theory",
-        "anchor_cells": [
-          "cell-anchor-music-work-hybrid-theory"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-1f8b22894feffad3",
-          "cell-echo-bcnd-2d48f4ea3aa1c808"
-        ],
-        "rung_bond_ids": [
-          "bond-67687e5c36c2",
-          "bond-402d773c70f6"
         ]
       },
       {
@@ -66789,8 +67835,8 @@
           "cell-echo-bcnd-0d423329dc32d9cd",
           "cell-echo-bcnd-0d6313b63a54cdd8",
           "cell-echo-bcnd-142cd544c4f98303",
-          "cell-echo-bcnd-25c41bdc03cd111d",
           "cell-echo-bcnd-5b07b9052bfbefc9",
+          "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-8ce842013685c629"
         ],
         "rung_bond_ids": [
@@ -66798,8 +67844,8 @@
           "bond-27d51d0e83a5",
           "bond-cdefacc533df",
           "bond-9858c48c82e0",
-          "bond-e577eca7f895",
           "bond-60808cf2ac8f",
+          "bond-378abd16b3bb",
           "bond-b30a39950f59",
           "bond-bef1df761eb8"
         ]
@@ -66812,23 +67858,22 @@
           "cell-anchor-music-person-gaga"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-1889965940c169fd",
-          "cell-echo-bcnd-25c41bdc03cd111d",
           "cell-echo-bcnd-5b07b9052bfbefc9",
           "cell-echo-bcnd-71cb9656e0095371",
           "cell-echo-bcnd-8457ab5fc26c09ef",
           "cell-echo-bcnd-9525fb2cf1c37f5d",
+          "cell-echo-bcnd-97d851729fd1d4e7",
           "cell-echo-bcnd-a000823905d5e835",
           "cell-echo-bcnd-c6a4899fe73f5728",
           "cell-echo-orfree-c5a4dc54545d19c7"
         ],
         "rung_bond_ids": [
-          "bond-aa5250f4f365",
-          "bond-9cbf1f4e7536",
           "bond-4c6f2ea9533b",
           "bond-76f048c3c9b0",
           "bond-3088baff8548",
           "bond-f902253556f6",
+          "bond-1d23ef81757a",
+          "bond-fc3f09243598",
           "bond-5f434ada8e99",
           "bond-fda679bd7363"
         ]
@@ -67081,21 +68126,22 @@
         "echo_cells": [
           "cell-echo-bcnd-15141cb301d4ea51",
           "cell-echo-bcnd-1b839a911bbf0537",
-          "cell-echo-bcnd-1f8b22894feffad3",
-          "cell-echo-bcnd-2d48f4ea3aa1c808",
           "cell-echo-bcnd-7a70638f1a90081a",
           "cell-echo-bcnd-7cf1189d2791fe83",
+          "cell-echo-bcnd-8910b6d52007a7a4",
+          "cell-echo-bcnd-90e82da4a3d6e486",
+          "cell-echo-bcnd-932abca3d44cfd92",
           "cell-echo-orfree-f1c1138600fe6df4"
         ],
         "rung_bond_ids": [
           "bond-93af2323453e",
           "bond-1434443d2251",
-          "bond-ece9564452b4",
-          "bond-0b23f549f956",
           "bond-6315d95fbcfd",
           "bond-703405182bfe",
+          "bond-fc167fe4926d",
+          "bond-b753fff6db29",
           "bond-67c6549a0906",
-          "bond-4c7c71244012"
+          "bond-ca3d3a6c7b58"
         ]
       },
       {
@@ -67108,18 +68154,18 @@
         "echo_cells": [
           "cell-echo-bcnd-07ba8eb6b9d5bfbf",
           "cell-echo-bcnd-0bf69047ce0dd4a2",
-          "cell-echo-bcnd-1889965940c169fd",
           "cell-echo-bcnd-252d35f322465af2",
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
-          "cell-echo-bcnd-49568f1e9e1e46f7"
+          "cell-echo-bcnd-49568f1e9e1e46f7",
+          "cell-echo-bcnd-5205d45b0d95ddc9"
         ],
         "rung_bond_ids": [
           "bond-1d255d67af7d",
           "bond-a4cea03433ee",
-          "bond-216799cb479a",
           "bond-789a9e443712",
           "bond-dd481772cb02",
           "bond-b613abefa97d",
+          "bond-72147deef120",
           "bond-3b48ba248074",
           "bond-d3cbd86ccf9a"
         ]
@@ -67129,13 +68175,13 @@
         "title": "Motif: mind flayer",
         "motif": "mind flayer",
         "anchor_cells": [
-          "cell-anchor-sigil-claim-20"
+          "cell-anchor-sigil-work-stranger-things"
         ],
         "echo_cells": [
           "cell-echo-orfree-9ac3d045bd2ff133"
         ],
         "rung_bond_ids": [
-          "bond-eda3dd807b7a"
+          "bond-6ae5ed7e7d2d"
         ]
       },
       {
@@ -67149,17 +68195,19 @@
           "cell-echo-bcnd-63423917eaba1448",
           "cell-echo-bcnd-856a439c10c20b59",
           "cell-echo-orfree-29fb37238140d0ea",
+          "cell-echo-orfree-40163bb112887593",
           "cell-echo-orfree-4e5d45fbfd57eb8c",
           "cell-echo-orfree-62afc82d4bd2e269",
-          "cell-echo-orfree-72c2ed3806038c78"
+          "cell-echo-orfree-f4dc1be35c9e5ae3"
         ],
         "rung_bond_ids": [
           "bond-f029fc77c247",
           "bond-97667588c321",
           "bond-a557f87c3e88",
+          "bond-3e54730e8017",
           "bond-46f2827ca588",
           "bond-0b07f0fb7888",
-          "bond-cedc9ba3ae35"
+          "bond-1ec78fc560db"
         ]
       },
       {
@@ -67170,21 +68218,22 @@
           "cell-anchor-science-person-arkani-hamed"
         ],
         "echo_cells": [
+          "cell-echo-bcnd-2c02ff1df2337f99",
           "cell-echo-bcnd-3f99c76baf738859",
           "cell-echo-bcnd-4eda4b878bcca903",
           "cell-echo-bcnd-b9151071a9330ec1",
           "cell-echo-bcnd-c1f5532459276d74",
-          "cell-echo-orfree-fa3e7041526149d6"
+          "cell-echo-orfree-40163bb112887593"
         ],
         "rung_bond_ids": [
+          "bond-7ccb6c5691e0",
           "bond-1ef12d4faf8d",
           "bond-5a1b9337b44b",
           "bond-ffbcea3d3f5a",
           "bond-6ea6a9461bc6",
-          "bond-fd52e1917238",
-          "bond-e7500a490447",
-          "bond-98069d42cd42",
-          "bond-6dcdec912b26"
+          "bond-6db4602d0a24",
+          "bond-0b9be1bc4fd2",
+          "bond-bd12ba478e6e"
         ]
       },
       {
@@ -67346,8 +68395,8 @@
           "cell-echo-bcnd-311a868e0580bd5e",
           "cell-echo-bcnd-45ce3d932b4ca032",
           "cell-echo-bcnd-48a222486cb1cde1",
+          "cell-echo-bcnd-692f9241bee60063",
           "cell-echo-bcnd-a8b690771482350e",
-          "cell-echo-bcnd-bc513a55e9a57cd6",
           "cell-echo-orfree-7f0b12e733cf6276"
         ],
         "rung_bond_ids": [
@@ -67355,9 +68404,9 @@
           "bond-998794c2b089",
           "bond-48d6340b25dc",
           "bond-08eda85daa58",
+          "bond-3d6ed94a4ae4",
           "bond-5b8c6851f239",
-          "bond-b80a0c28d9cd",
-          "bond-e51cf12b154d",
+          "bond-3104c47938c9",
           "bond-d76d688ba100"
         ]
       },
@@ -67396,10 +68445,32 @@
           "cell-anchor-sigil-person-duffer-brothers"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-31029ee2ca97f935"
+          "cell-echo-bcnd-31029ee2ca97f935",
+          "cell-echo-orfree-483727d39c623be1",
+          "cell-echo-orfree-6a3d6c1510eeaabf",
+          "cell-echo-orfree-e5982688fe02e969"
         ],
         "rung_bond_ids": [
-          "bond-866f9f88ec99"
+          "bond-866f9f88ec99",
+          "bond-2adc526d4c7a",
+          "bond-968a59e7c97d",
+          "bond-738e4b3b251b",
+          "bond-863cf597136c",
+          "bond-38cdc5722abc"
+        ]
+      },
+      {
+        "id": "strand-steven-spielberg",
+        "title": "Motif: steven spielberg",
+        "motif": "steven spielberg",
+        "anchor_cells": [
+          "cell-anchor-sigil-work-stranger-things"
+        ],
+        "echo_cells": [
+          "cell-echo-orfree-5e8d7048dcab7fe0"
+        ],
+        "rung_bond_ids": [
+          "bond-e72634f2ea7e"
         ]
       },
       {
@@ -67414,16 +68485,20 @@
           "cell-echo-bcnd-2e05a971bc024316",
           "cell-echo-bcnd-31029ee2ca97f935",
           "cell-echo-bcnd-6a6cc06d2744aa56",
-          "cell-echo-orfree-5e8d7048dcab7fe0",
-          "cell-echo-orfree-9ac3d045bd2ff133"
+          "cell-echo-orfree-483727d39c623be1",
+          "cell-echo-orfree-514cfd61f7752a76",
+          "cell-echo-orfree-6a3d6c1510eeaabf",
+          "cell-echo-orfree-c522d22c72f05ad8"
         ],
         "rung_bond_ids": [
           "bond-37f4eb4836d3",
           "bond-487b109426fe",
           "bond-25e5ab01e5ea",
           "bond-dbc6370ea0f5",
-          "bond-b4094a80afdd",
-          "bond-56e33a175ee7"
+          "bond-75a786fa8132",
+          "bond-49f9b1f5955f",
+          "bond-790de6abb907",
+          "bond-e2d3ce99fb8c"
         ]
       },
       {
@@ -67434,20 +68509,20 @@
           "cell-anchor-music-person-taylor-swift"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-18e29b171f79a3c0",
           "cell-echo-bcnd-71cb9656e0095371",
           "cell-echo-bcnd-9525fb2cf1c37f5d",
           "cell-echo-orfree-08456f66446678f1",
           "cell-echo-orfree-1a9fd9a630182dd6",
-          "cell-echo-orfree-8ce6fe20754f5546"
+          "cell-echo-orfree-8ce6fe20754f5546",
+          "cell-echo-orfree-e3e8a7f89e7cedff"
         ],
         "rung_bond_ids": [
-          "bond-5aefcdd1bfd0",
           "bond-37f65df60d84",
           "bond-014756423ffd",
           "bond-b0532a97d802",
           "bond-d120082c0659",
           "bond-14a214c5b068",
+          "bond-92f46879d1f8",
           "bond-c0d450cabacf"
         ]
       },
@@ -67480,20 +68555,6 @@
         ]
       },
       {
-        "id": "strand-twilight-zone",
-        "title": "Motif: twilight zone",
-        "motif": "twilight zone",
-        "anchor_cells": [
-          "cell-anchor-sigil-claim-21"
-        ],
-        "echo_cells": [
-          "cell-echo-orfree-5d424e8a4f34372f"
-        ],
-        "rung_bond_ids": [
-          "bond-3330cb0a17f2"
-        ]
-      },
-      {
         "id": "strand-upside-down",
         "title": "Motif: upside down",
         "motif": "upside down",
@@ -67505,7 +68566,8 @@
           "cell-echo-bcnd-736c09340c8efb2f",
           "cell-echo-orfree-0a2cf6161dedea31",
           "cell-echo-orfree-8e4ffc8ef72889ff",
-          "cell-echo-orfree-9ac3d045bd2ff133"
+          "cell-echo-orfree-9ac3d045bd2ff133",
+          "cell-echo-orfree-c6a0de335b086857"
         ],
         "rung_bond_ids": [
           "bond-2e64f820bf64",
@@ -67513,6 +68575,7 @@
           "bond-0b367ff1fabc",
           "bond-af60de8af9c1",
           "bond-c9aff311cc5d",
+          "bond-dd64b602053b",
           "bond-01fe6850ad17",
           "bond-128bc176d768"
         ]
