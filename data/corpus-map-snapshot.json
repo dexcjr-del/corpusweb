@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-23T06:30:11Z",
-  "generated_at_et": "2026-12-23 1:30 AM ET",
+  "generated_at_utc": "2026-12-23T07:00:24Z",
+  "generated_at_et": "2026-12-23 2:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "bc52f57b40ea750a4ff405eeccd0dd0badc4c9d45871b05bd0bacdc193b2faaa",
+    "corpus_web.db": "63add33709c91d65930732ba66ebefc7ca99680ab8b64c3103d81c0bd166b120",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 433
+      "candidates_targeted": 498
     },
     {
       "id": "history",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 1854
+      "candidates_targeted": 1866
     },
     {
       "id": "sigil",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 273
+          "value": 277
         },
         {
           "label": "Drill-down nodes",
-          "value": 457
+          "value": 461
         }
       ],
-      "candidates_targeted": 2206
+      "candidates_targeted": 2233
     },
     {
       "id": "occult",
@@ -436,14 +436,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 323
+          "value": 327
         },
         {
           "label": "Drill-down nodes",
-          "value": 612
+          "value": 618
         }
       ],
-      "candidates_targeted": 1619
+      "candidates_targeted": 1633
     },
     {
       "id": "consciousness",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 173
+          "value": 174
         },
         {
           "label": "Drill-down nodes",
-          "value": 228
+          "value": 229
         }
       ],
-      "candidates_targeted": 636
+      "candidates_targeted": 666
     },
     {
       "id": "uap-strangeness",
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 145
+          "value": 146
         },
         {
           "label": "Drill-down nodes",
-          "value": 193
+          "value": 194
         }
       ],
       "candidates_targeted": 417
@@ -512,14 +512,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 175
+          "value": 177
         },
         {
           "label": "Drill-down nodes",
-          "value": 218
+          "value": 220
         }
       ],
-      "candidates_targeted": 837
+      "candidates_targeted": 858
     },
     {
       "id": "sacred-geometry",
@@ -1618,42 +1618,43 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 12866,
-    "web_candidates_ungraded": 10087,
+    "web_candidates_total": 13043,
+    "web_candidates_ungraded": 10249,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 7385,
+      "openalex_biblical_science": 123,
       "openrouter_free_intake": 4531,
-      "oracle_discovery_mission": 733,
+      "oracle_discovery_mission": 787,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1029,
-      "music": 1854,
+      "music": 1866,
       "sigil": 1149,
-      "science": 433,
+      "science": 498,
       "silas": 22,
       "half-life": 291,
-      "religion": 2206,
-      "occult": 1619,
+      "religion": 2233,
+      "occult": 1633,
       "technology": 4,
       "consciousness": 633,
-      "ancient-history": 636,
+      "ancient-history": 666,
       "sacred-geometry": 473,
-      "apocrypha-myth": 837,
+      "apocrypha-myth": 858,
       "deep-history": 492,
       "uap-strangeness": 417,
       "time": 14,
       "pop": 10,
       "history": 11,
-      "dna-graph": 108,
+      "dna-graph": 116,
       "neolithic": 2,
       "retired-source-archive (routed into topical corpora)": 626
     },
-    "web_candidates_latest_ingest_utc": "2026-12-23T06:19:31Z",
-    "web_scout_facts_total": 2433,
-    "web_scout_facts_graded": 2432,
+    "web_candidates_latest_ingest_utc": "2026-12-23T06:55:10Z",
+    "web_scout_facts_total": 2469,
+    "web_scout_facts_graded": 2468,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 22,
@@ -26028,308 +26029,668 @@
       "graded_at": "2026-12-23T06:18:25Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-d76822429fbc84e2",
+      "title": "Wikidata Q19848 states 'Lady Gaga' influenced by 'David Bowie' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19848"
+    },
+    {
+      "id": "bcnd-d858b4f49e87da5d",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' has part 'Craig Jones' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-d8f8cc8ce4bef3c9",
+      "title": "Wikidata Q459842 states 'Book of Mormon' has part 'Third Book of Nephi' (P527)",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q459842"
+    },
+    {
+      "id": "bcnd-d9a81743ea5fb457",
+      "title": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' composer 'Juicy J' (P86)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q14927695"
+    },
+    {
+      "id": "bcnd-d9cdd3da036c0438",
+      "title": "Hop-2 bridge 'Book of Enos' links to 'Joseph Smith' on Wikipedia: Envisioning Scripture: Joseph Smith's Revelations in Their Early American Contexts.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Book_of_Enos"
+    },
+    {
+      "id": "bcnd-d9f198e98b6cd6bc",
+      "title": "Wikidata Q261 states 'Linkin Park' influenced by 'Fishbone' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-da28146f3714ac61",
+      "title": "Wikidata Q261 states 'Linkin Park' influenced by 'System of a Down' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-da953a0669e4e530",
+      "title": "Hop-2 bridge 'USS Nimitz UFO incident' links to 'uap' on Wikipedia: The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UAP) in 2020, and confirmed the provenance",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "bcnd-da9e167bf6f74bea",
+      "title": "Hop-2 bridge 'Primus (band)' links to 'Limp Bizkit' on Wikipedia: Antipop was released in 1999, and featured production and guest appearances from James Hetfield of Metallica, Tom Morello of Rage Against the Machine, Mat",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+    },
+    {
+      "id": "bcnd-dad1424df7a76405",
+      "title": "Hop-2 bridge 'Prism (Katy Perry album)' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prism_%28Katy_Perry_album%29"
+    },
+    {
+      "id": "bcnd-db98086e94b0bc15",
+      "title": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Interscope Records' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11647"
+    },
+    {
+      "id": "bcnd-dbdc922acae532b2",
+      "title": "'dio' is named in the Wikipedia article 'Druid': The orator Dio Chrysostom likened their power to that of the Persian magi, the priests of Egypt and the Indian Brahmins, saying that kings could decide nothing without the",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Druid"
+    },
+    {
+      "id": "bcnd-dbdee4afa82d76a3",
+      "title": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'Beyoncé'; context: Beyoncé headlined with special guests Kelly Rowland and Michelle Williams from Destiny's Child.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show"
+    },
+    {
+      "id": "bcnd-dbed36c6e2afccc5",
+      "title": "Wikipedia article 'Lady Gaga' links to 'Eminem'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+    },
+    {
+      "id": "bcnd-dbf113b835c1cee6",
+      "title": "Wikidata Q42504 states 'The Church of Jesus Christ of Latter-day Saints' part of 'Mormonism' (P361)",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q42504"
+    },
+    {
+      "id": "bcnd-dc018bb0325f61c4",
+      "title": "Wikipedia article 'Katy Perry' links to 'Dolly Parton'; context: At the 61st Annual Grammy Awards, Perry performed \"Here You Come Again\", alongside Dolly Parton and Kacey Musgraves, as part of a tribute to Parton.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Katy_Perry"
+    },
+    {
+      "id": "bcnd-dc0e67513d9a2362",
+      "title": "Wikidata Q240767 states 'Limp Bizkit' has part 'Wes Borland' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-e8ca9ebe9b542b57",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' has part 'Corey Taylor' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-e8ff8ef900eaf5ce",
+      "title": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Smash Mouth' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-e90dfa1600f8f9a7",
+      "title": "Hop-2 bridge 'The Clash' links to 'The double' on Wikipedia: Changing style and US breakthrough: 1979–1982 In August and September 1979, the Clash recorded the double album London Calling, which Guy Stevens, a former A&R",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Clash"
+    },
+    {
+      "id": "bcnd-e9cab77a5ae097f5",
+      "title": "Wikidata Q1062585 states 'Chaos magic' influenced by 'Discordianism' (P737)",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1062585"
+    },
+    {
+      "id": "bcnd-ea13d525034fe884",
+      "title": "Wikidata Q180453 states 'Dolly Parton' member of 'Porter Wagoner and Dolly Parton' (P463)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q180453"
+    },
+    {
+      "id": "bcnd-ea17ee7eed3484fd",
+      "title": "Wikidata Q145780 states 'Dead Sea Scrolls' part of 'Judaism' (P361)",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q145780"
+    },
+    {
+      "id": "bcnd-ea1bb73f2a0f4dd9",
+      "title": "Wikidata Q3238302 states 'Religion in the Inca Empire' part of 'Inca culture' (P361)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3238302"
+    },
+    {
+      "id": "bcnd-eaf32f1cf2793fe8",
+      "title": "Hop-2 bridge 'Western philosophy' links to 'Emergence' on Wikipedia: Hellenistic and Roman philosophy The Hellenistic and Roman Imperial periods saw the continuation of Aristotelianism and Cynicism, and the emergence of ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Western_philosophy"
+    },
+    {
+      "id": "bcnd-eaf6a979d22a8948",
+      "title": "Wikidata Q376608 states 'Australian Aboriginal religion and mythology' part of 'mythology of Australia' (P361)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q376608"
+    },
+    {
+      "id": "bcnd-eb225749f5011046",
+      "title": "Wikidata Q185562 states 'Harappa' part of 'Indus Valley Civilization' (P361)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q185562"
+    },
+    {
+      "id": "bcnd-eb7b0644f1fb45c4",
+      "title": "Wikipedia article 'Beyoncé' links to 'Super Bowl XLVII halftime show'; context: 2013–2014: Beyoncé and Super Bowl XLVII halftime show In January 2013, Beyoncé performed the national anthem during Obama's second president",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    },
+    {
+      "id": "bcnd-eb7d4bca85c82d64",
+      "title": "'Babylonian religion' is named in the Wikipedia article 'Sumerian religion': Genealogy of Sumerian deities See also Ancient Semitic religion Babylonian religion – Religious practices of Babylonia Mes – Sumerian name give",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+    },
+    {
+      "id": "bcnd-ebc59e93c570c674",
+      "title": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas and techniques as a part of a magical m",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+    },
+    {
+      "id": "bcnd-ebef7c68fa959822",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'Davey Oberlin'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/ac865b2e-bba8-4f5a-8756-dd40d5e39f46"
+    },
+    {
+      "id": "bcnd-ebfb1b6c603e228e",
+      "title": "'Five Suns' is named in the Wikipedia article 'Aztec mythology': One of these, the Five Suns, describes four great ages preceding the present world, each of which ended in a catastrophe, and \"were named in function of th",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Aztec_mythology"
+    },
+    {
+      "id": "bcnd-ec0970b6f2ac9319",
+      "title": "Wikidata Q240767 states 'Limp Bizkit' has part 'Sammy Siegler' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-ec1bf08351ca6a8c",
+      "title": "Hop-2 bridge 'Primus (band)' links to 'Korn' on Wikipedia: Legacy Primus have been credited as an influence to the nu metal genre, being cited as an influence by such bands as Limp Bizkit, Deftones, Incubus, and Korn.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+    },
+    {
+      "id": "bcnd-eca0bfff92362e6e",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Jane's Addiction' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-ecab069b21c14ad4",
+      "title": "Wikipedia article 'Tool (band)' links to 'Slipknot (band)'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T06:42:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
     }
   ],
   "recent_candidates": [
     {
-      "id": "bcnd-0cd1df3aeb7bee82",
-      "title": "Wikipedia article 'Mu (mythical lost continent)' links to 'Lost lands'",
-      "url": "https://en.wikipedia.org/wiki/Mu_%28mythical_lost_continent%29",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
+      "id": "odm-d9eff366ef9f1b39",
+      "title": "Danny Lohner",
+      "url": "https://en.wikipedia.org/wiki/Danny_Lohner",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-27c9d92df8403f0a",
-      "title": "Wikipedia article 'Lost lands' links to 'Spiritualism (movement)'",
-      "url": "https://en.wikipedia.org/wiki/Lost_lands",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
+      "id": "odm-657848e3cf7b9497",
+      "title": "The Hand That Feeds",
+      "url": "https://en.wikipedia.org/wiki/The_Hand_That_Feeds",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-508ec0abbfc7e8a8",
-      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Lost lands': In the 20th and 21st centuries, Atlantis has emerged as a central subject in pseudoarcheology, where it is often associate",
-      "url": "https://en.wikipedia.org/wiki/Lost_lands",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
+      "id": "odm-fd4131ea9c44558d",
+      "title": "Nine Inch Nails",
+      "url": "https://doi.org/10.1093/gmo/9781561592630.article.a2257715",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-5a1bd88fe055c987",
-      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Lost lands': In the 20th and 21st centuries, Atlantis has emerged as a central subject in pseudoarcheology, where it is often associate",
-      "url": "https://en.wikipedia.org/wiki/Lost_lands",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
+      "id": "odm-331dda2dec29ff1a",
+      "title": "[Eat Your Heart Out]",
+      "url": "https://doi.org/10.5040/9798216408536.ch-028",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-8d4247dd19605ca6",
-      "title": "Wikipedia article 'Lost lands' links to 'Theosophy'; context: With the rise of spiritualism in the 19th century, Lemuria was reinterpreted as not a geological land bridge but a place of theosophy and ",
-      "url": "https://en.wikipedia.org/wiki/Lost_lands",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-ba22c90bd5620925",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Mu (mythical lost continent)': Louis Jacolliot Louis Jacolliot was a French attorney, judge, and occultist who specialized in the translat",
-      "url": "https://en.wikipedia.org/wiki/Mu_%28mythical_lost_continent%29",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-e36c33ba11e35518",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Lost lands': Occult and New Age writers have made use of lost lands, as have subaltern peoples.",
-      "url": "https://en.wikipedia.org/wiki/Lost_lands",
-      "channel": "node_breadcrumber",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-1a2c831051f5e537",
-      "title": "'Corpus Hermeticum' is named in the Wikipedia article 'Hermeticism': The most famous of these are the Corpus Hermeticum (a collection of seventeen Greek Hermetic treatises) and the Asclepius (a closel",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "node_breadcrumber",
+      "id": "odm-a97cc6765540da34",
+      "title": "The Hero with a Thousand Faces",
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-1a2dc6d21ebb76b9",
-      "title": "Wikipedia article 'Emerald Tablet' links to 'Corpus Hermeticum'; context: These attacks were supported by a rising spectre of doubt surrounding all things Hermetic, following a linguistic analysis by ",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
+      "id": "odm-9ed0e31715740812",
+      "title": "2016 United States Senate election in Louisiana",
+      "url": "https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_Louisiana",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-1a348417c055909b",
-      "title": "'Resonance' is named in the Wikipedia article 'Emerald Tablet': In it, he explored the theme of alchemy through tracks like \"Os Alquimistas estão chegando Os Alquimistas,\" \"Errare Humanum Est,\" and \"H",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
+      "id": "odm-3045c6bfb691b8b2",
+      "title": "From a Primary Source: Interview with Dr. Joseph Renzulli",
+      "url": "https://doi.org/10.48163/rseus.2022.10196-109",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-2ef52b52e39c954c",
-      "title": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Corpus Hermeticum': The most famous of these are the Corpus Hermeticum (a collection of seventeen Greek Hermetic treatises",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "node_breadcrumber",
+      "id": "odm-e09ad152ba9c6a3b",
+      "title": "Joseph Morder, the “Filmateur”: An Interview with Joseph Morder",
+      "url": "https://doi.org/10.5040/9781628929935.ch-016",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-443bfb3b076cfe48",
-      "title": "'Corpus Hermeticum' is named in the Wikipedia article 'Alchemy': In the late 15th century, Marsilio Ficino translated the Corpus Hermeticum and the works of Plato into Latin.",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "node_breadcrumber",
+      "id": "odm-19b9239c62cee209",
+      "title": "Haitian mythology",
+      "url": "https://en.wikipedia.org/wiki/Haitian_mythology",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-b5b01f6e04b4e6e4",
+      "title": "Manbo (Vodou)",
+      "url": "https://en.wikipedia.org/wiki/Manbo_%28Vodou%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-9a8623b77ab72de9",
+      "title": "The Haiti-New Orleans Vodou Connection: Zora Neale Hurston as Initiate-Observer",
+      "url": "https://doi.org/10.1057/9780312376208_8",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-cb7b3c2dca29fe7a",
+      "title": "5 Haitian Vodou",
+      "url": "https://doi.org/10.5771/9781498508353-65",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-5057c1efc4ab93b2",
+      "title": "Marilyn Manson discography",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_discography",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-6ef4c892d578cb47",
+      "title": "Marilyn Manson (band)",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-fa970993e5fc327e",
+      "title": "Constructing the Antichrist as Superstar: Marilyn Manson and the Mechanics of Eschatological Narrative",
+      "url": "https://doi.org/10.21153/ps2017vol3no1art651",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-35a732628141c48b",
+      "title": "Antichrist: An Analysis",
+      "url": "https://doi.org/10.3828/liverpool/9781906733414.003.0002",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T06:55:10Z"
+    },
+    {
+      "id": "odm-164694f43bd9ace2",
+      "title": "Muharraq",
+      "url": "https://en.wikipedia.org/wiki/Muharraq",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-5162deaa2efa2a46",
-      "title": "Wikipedia article 'Emerald Tablet' links to 'Alchemy'; context: Pseudepigraphal attributions to Apollonius were common in medieval Arabic texts on magic, astrology, and alchemy.",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
+      "id": "odm-2e23ea0cc6332cac",
+      "title": "List of airports in Saint Pierre and Miquelon",
+      "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Saint_Pierre_and_Miquelon",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-51be8719f7a31e95",
-      "title": "Hop-2 (via existing node 'Alchemy'): Wikipedia 'Alchemy' links/names 'Corpus Hermeticum': In the late 15th century, Marsilio Ficino translated the Corpus Hermeticum and the works of Plato into Latin.",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "node_breadcrumber",
+      "id": "odm-21595600443b379b",
+      "title": "Interview with Molly Greene",
+      "url": "https://doi.org/10.1080/19448950902724299",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-5a4109bf7d6ec801",
-      "title": "'Emerald Tablet' is linked in the Wikipedia article 'Ouroboros'",
-      "url": "https://en.wikipedia.org/wiki/Ouroboros",
-      "channel": "node_breadcrumber",
+      "id": "odm-248970df2a17bf5a",
+      "title": "Sharing Archaeological Data: The Distributed Archive Method",
+      "url": "https://doi.org/10.1086/nea20361334",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-5c1031fd9da97013",
-      "title": "'Emerald Tablet' is named in the Wikipedia article 'Alchemy': Hermetica and Emerald Tablet The Hermetica are a compendium of texts attributed to Hermes Trismegistus.",
-      "url": "https://en.wikipedia.org/wiki/Alchemy",
-      "channel": "node_breadcrumber",
+      "id": "odm-423dbd9214a2657f",
+      "title": "Joseph Campbell",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-604721e43021b8b3",
-      "title": "Wikipedia article 'Corpus Hermeticum' links to 'Hermeticism'; context: It was especially considered to be important during the Renaissance and the Protestant Reformation, in which Hermeticism would of",
-      "url": "https://en.wikipedia.org/wiki/Corpus_Hermeticum",
-      "channel": "node_breadcrumber",
+      "id": "odm-c2b8ea647fdd291b",
+      "title": "The Hero with a Thousand Faces",
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-6ac67eb5afe78809",
-      "title": "Wikidata Q205612 states 'Corpus Hermeticum' part of 'Hermetica' (P361)",
-      "url": "https://www.wikidata.org/wiki/Q205612",
-      "channel": "node_breadcrumber",
+      "id": "odm-1d78d5bc63e07100",
+      "title": "Connection Cues: Activating the Norms and Habits of Social Connectedness",
+      "url": "https://doi.org/10.1111/comt.12090",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-71293264d193a734",
-      "title": "'Emerald Tablet' is named in the Wikipedia article 'Hermeticism': A famous use of the term in this broader sense is in the concept of Renaissance Hermeticism, which refers to the wide array of early m",
-      "url": "https://en.wikipedia.org/wiki/Hermeticism",
-      "channel": "node_breadcrumber",
+      "id": "odm-7bbea01267108b66",
+      "title": "Crossover Connection, Protein",
+      "url": "https://doi.org/10.1002/0471684228.egp02895",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-737927a637d74247",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Ouroboros' on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-ffd5de17b4271d23",
+      "title": "Chico Hamilton",
+      "url": "https://en.wikipedia.org/wiki/Chico_Hamilton",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-741200ee801ab23e",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Hermeticism' on Wikipedia: \"Listening to the Whispers of Matter Through Arabic Hermeticism: New Studies on the Book of the Treasure of Alexander\".",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-e793f4052fedd2ee",
+      "title": "Canadian country music",
+      "url": "https://en.wikipedia.org/wiki/Canadian_country_music",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-82a4a86318ee4362",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Ouroboros' on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-1625a52ae37b43f1",
+      "title": "[189] List of African ships, Bristol",
+      "url": "https://doi.org/10.1093/oseo/instance.00164545",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-87a43b9d5b9773ae",
-      "title": "'Emergence' is named in the Wikipedia article 'Emerald Tablet': These Greek pseudepigraphal texts found receptions, translations, and imitations in Latin, Syriac, Coptic, Armenian, and Middle Persian ",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-4eefa3a14c0d876f",
+      "title": "Africa and the West: The French Connection",
+      "url": "https://doi.org/10.4324/9780429046339-4",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-925a570504c182b3",
-      "title": "Wikipedia article 'Emerald Tablet' links to 'Ouroboros'",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-c608d0ec5f450b1a",
+      "title": "Dwarf (folklore)",
+      "url": "https://en.wikipedia.org/wiki/Dwarf_%28folklore%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     },
     {
-      "id": "bcnd-b270fabef72e0565",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Theosophy' on Wikipedia: Thrice Greatest Hermes: Studies in Hellenistic Theosophy and Gnosis.",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
+      "id": "odm-8e0462d02f109f71",
+      "title": "Old Norse",
+      "url": "https://en.wikipedia.org/wiki/Old_Norse",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "dna-graph",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-c396f520f3b11ca6",
-      "title": "'Corpus Hermeticum' is named in the Wikipedia article 'Gnosticism': The writings in these codices comprised fifty-two mostly Gnostic treatises, but they also include three works belonging to the Corpu",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-c512f1a9e3f59aa7",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Gnosticism' on Wikipedia: (eds.), Studies in Gnosticism and Hellenistic Religions Presented to Gilles Quispel on the Occasion of his 65th Birthday, Brill, pp.",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-d4b30152098d898e",
-      "title": "Wikipedia article 'Emerald Tablet' links to 'Gnosticism'",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-def7878a9957e7e5",
-      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Emerald Tablet': The Tablet remains influential in esotericism and occultism, where the phrase as above, so below (a paraphrase of its sec",
-      "url": "https://en.wikipedia.org/wiki/Emerald_Tablet",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
-    },
-    {
-      "id": "bcnd-e20160282e63a14d",
-      "title": "Hop-2 bridge 'Hermetica' links to 'Alchemy' on Wikipedia: The category of \"technical\" Hermetica encompasses a broad variety of treatises dealing with astrology, medicine and pharmacology, alchemy, and",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "node_breadcrumber",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:19:31Z"
+      "ingested_at": "2026-12-23T06:55:10Z"
     }
   ],
   "discovery_engine": {
@@ -26369,34 +26730,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 5403,
+      "nodes": 5445,
       "cells": 404,
-      "links": 1284,
-      "cross_links": 1190,
+      "links": 1288,
+      "cross_links": 1194,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 1186
+        "CANDIDATE": 1190
       },
       "by_corpus": {
-        "silas": 197,
-        "science": 300,
+        "silas": 198,
+        "science": 301,
         "history": 171,
-        "music": 715,
-        "sigil": 346,
+        "music": 740,
+        "sigil": 347,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 270,
         "conspiracy": 85,
-        "religion": 457,
-        "occult": 612,
+        "religion": 461,
+        "occult": 618,
         "consciousness": 222,
-        "ancient-history": 228,
-        "uap-strangeness": 193,
-        "apocrypha-myth": 218,
+        "ancient-history": 229,
+        "uap-strangeness": 194,
+        "apocrypha-myth": 220,
         "sacred-geometry": 158,
         "deep-history": 144
       }
@@ -26532,6 +26893,7 @@
           "music:group:traditions",
           "music:group:claims",
           "music:event/1",
+          "music:event/2",
           "music:person/dolly-parton",
           "music:person/eminem",
           "music:person/gaga",
@@ -59456,6 +59818,20 @@
         ]
       },
       {
+        "id": "music:event/2",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "2017 — 'the old Taylor is dead'",
+        "parent": "music",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · music:event/2",
+        "children": [
+          "subject:music:2017-the-old-taylor-is-d-includes",
+          "subject:music:2017-the-old-taylor-is-d-band",
+          "scout:bcnd-d5b53360f23ebb23"
+        ]
+      },
+      {
         "id": "music:person/dolly-parton",
         "corpus": "music",
         "kind": "sub_corpus",
@@ -59586,7 +59962,6 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · music:work/lwymmd-video",
         "children": [
-          "music:event/2",
           "subject:music:look-what-you-made-me-do-song",
           "subject:music:look-what-you-made-me-do-wikipedia",
           "scout:orfree-373d24839b4c8c66"
@@ -59687,7 +60062,8 @@
           "subject:music:classical-composers-musi-composed",
           "subject:music:classical-composers-musi-rhythmic",
           "scout:bcnd-12bc8e7abd01a7de",
-          "scout:bcnd-dfc063acc0a4488d"
+          "scout:bcnd-dfc063acc0a4488d",
+          "scout:bcnd-d9a81743ea5fb457"
         ]
       },
       {
@@ -59921,7 +60297,10 @@
           "scout:bcnd-d428c5fde1322d01",
           "scout:bcnd-d6087e5b56c8265c",
           "scout:bcnd-d69cc9626b333519",
-          "scout:bcnd-de2bf7e39dae21d3"
+          "scout:bcnd-de2bf7e39dae21d3",
+          "scout:bcnd-dbdee4afa82d76a3",
+          "scout:bcnd-dc018bb0325f61c4",
+          "scout:bcnd-eb7b0644f1fb45c4"
         ]
       },
       {
@@ -60251,7 +60630,12 @@
           "scout:bcnd-d81681bb34af06ef",
           "scout:bcnd-de84994389018a02",
           "scout:bcnd-e0055908bd6cc84a",
-          "scout:bcnd-e4130aa3c57b2573"
+          "scout:bcnd-e4130aa3c57b2573",
+          "scout:bcnd-d76822429fbc84e2",
+          "scout:bcnd-da9e167bf6f74bea",
+          "scout:bcnd-dad1424df7a76405",
+          "scout:bcnd-ec1bf08351ca6a8c",
+          "scout:bcnd-ecab069b21c14ad4"
         ]
       },
       {
@@ -60538,7 +60922,8 @@
           "scout:bcnd-b5ae9f46a9a7387c",
           "scout:bcnd-c10065b61fd3729e",
           "scout:bcnd-c2c805c2deb9e7bc",
-          "scout:bcnd-c752afc50b720296"
+          "scout:bcnd-c752afc50b720296",
+          "scout:bcnd-ea17ee7eed3484fd"
         ]
       },
       {
@@ -60735,7 +61120,8 @@
           "scout:bcnd-2adf91bab3ad2089",
           "scout:bcnd-61b60872ea63dfd9",
           "scout:bcnd-6213ccb194fd7487",
-          "scout:bcnd-8ce82875a85c9b71"
+          "scout:bcnd-8ce82875a85c9b71",
+          "scout:bcnd-da953a0669e4e530"
         ]
       },
       {
@@ -60790,7 +61176,8 @@
           "scout:bcnd-71fde162dbc0ed59",
           "scout:bcnd-97e84b9044bd74c1",
           "scout:bcnd-a21aa78311f87dbb",
-          "scout:bcnd-d4a3851c0d5bb294"
+          "scout:bcnd-d4a3851c0d5bb294",
+          "scout:bcnd-eaf6a979d22a8948"
         ]
       },
       {
@@ -60821,7 +61208,8 @@
           "scout:orfree-9ee3a771109d448f",
           "scout:orfree-43b013315aebe3c8",
           "scout:bcnd-2444af23140afed5",
-          "scout:bcnd-7487f2969d3b42fa"
+          "scout:bcnd-7487f2969d3b42fa",
+          "scout:bcnd-dbdc922acae532b2"
         ]
       },
       {
@@ -60945,7 +61333,8 @@
           "scout:bcnd-53a483e86d2dd2e3",
           "scout:bcnd-7bd28100f806f4bb",
           "scout:bcnd-7beb5b36c8761e20",
-          "scout:bcnd-9e2a8a5a9b46f1b3"
+          "scout:bcnd-9e2a8a5a9b46f1b3",
+          "scout:bcnd-eb7d4bca85c82d64"
         ]
       },
       {
@@ -61012,7 +61401,8 @@
           "scout:bcnd-704a4496e7010c7a",
           "scout:bcnd-8be9628eefc28387",
           "scout:bcnd-c81dbb88a7eea17b",
-          "scout:bcnd-d348db6f52bbb8a7"
+          "scout:bcnd-d348db6f52bbb8a7",
+          "scout:bcnd-eb225749f5011046"
         ]
       },
       {
@@ -61784,7 +62174,8 @@
         "children": [
           "subject:occult:wikidata-p527",
           "subject:occult:wikidata-p737",
-          "scout:bcnd-29d7a99c17b9659b"
+          "scout:bcnd-29d7a99c17b9659b",
+          "scout:bcnd-dbf113b835c1cee6"
         ]
       },
       {
@@ -61886,6 +62277,27 @@
         ]
       },
       {
+        "id": "subject:music:limp-bizkit-p737",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Limp Bizkit: P737",
+        "parent": "music:person/limp-bizkit",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p737",
+        "children": [
+          "scout:bcnd-40daa2696bd690d4",
+          "scout:bcnd-470a93ad0d75c54b",
+          "scout:bcnd-5dce53dc5be1afb8",
+          "scout:bcnd-76ee14007e430f94",
+          "scout:bcnd-7f64bb239f20a535",
+          "scout:bcnd-85abdd45c183d905",
+          "scout:bcnd-b1dcce3a9e0e260c",
+          "scout:bcnd-d065f29e96971824",
+          "scout:bcnd-d43a984e0d746ccc",
+          "scout:bcnd-e8ff8ef900eaf5ce"
+        ]
+      },
+      {
         "id": "subject:music:linkin-park-p737",
         "corpus": "music",
         "kind": "sub_corpus",
@@ -61904,7 +62316,9 @@
           "scout:bcnd-ac4f937db0cb8896",
           "scout:bcnd-bfd5164ec6941035",
           "scout:bcnd-d808c6e98a781979",
-          "scout:bcnd-e1d6053223336f97"
+          "scout:bcnd-e1d6053223336f97",
+          "scout:bcnd-d9f198e98b6cd6bc",
+          "scout:bcnd-da28146f3714ac61"
         ]
       },
       {
@@ -62096,6 +62510,20 @@
         ]
       },
       {
+        "id": "subject:music:limp-bizkit-p527-member",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Limp Bizkit: P527: Member",
+        "parent": "subject:music:limp-bizkit-p527",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p527-member",
+        "children": [
+          "subject:music:limp-bizkit-p527-member-includes",
+          "subject:music:limp-bizkit-p527-member-band",
+          "scout:bcnd-d6361cebf4d433a5"
+        ]
+      },
+      {
         "id": "subject:history:wikipedia-context-artificial",
         "corpus": "history",
         "kind": "sub_corpus",
@@ -62131,21 +62559,17 @@
         ]
       },
       {
-        "id": "music:event/2",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "2017 — 'the old Taylor is dead'",
-        "parent": "music:work/lwymmd-video",
-        "grade": "CANDIDATE",
-        "cite": "corpus_web_doctrine.db · nodes · music:event/2",
+        "id": "subject:occult:wikidata-p527-includes",
+        "corpus": "occult",
+        "kind": "sub_corpus",
+        "name": "Wikidata: P527: Includes",
+        "parent": "subject:occult:wikidata-p527",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:occult:wikidata-p527-includes",
         "children": [
-          "scout:bcnd-03c03a21073e466e",
-          "scout:bcnd-24e6ba27d4b2da4d",
-          "scout:bcnd-2f43b2ca1fc1744d",
-          "scout:bcnd-2fcffe46475a4fda",
-          "scout:bcnd-349f162672878bd8",
-          "scout:bcnd-a0e28e466c400ca4",
-          "scout:bcnd-d5b53360f23ebb23"
+          "subject:occult:wikidata-p527-includes-indicates",
+          "subject:occult:wikidata-p527-includes-nephi",
+          "scout:bcnd-1cb93c0d9a59ac63"
         ]
       },
       {
@@ -62191,7 +62615,8 @@
         "children": [
           "scout:orfree-706676f87398dbcf",
           "scout:bcnd-1ced4367f56b86ff",
-          "scout:bcnd-c9e539dc07f87767"
+          "scout:bcnd-c9e539dc07f87767",
+          "scout:bcnd-ebef7c68fa959822"
         ]
       },
       {
@@ -62381,7 +62806,8 @@
           "scout:bcnd-4fb8429179894994",
           "scout:bcnd-6f18af43a3aecbeb",
           "scout:bcnd-a5f0d1549b1f0cc3",
-          "scout:bcnd-e23d75de1ca4d995"
+          "scout:bcnd-e23d75de1ca4d995",
+          "scout:bcnd-e90dfa1600f8f9a7"
         ]
       },
       {
@@ -66878,7 +67304,8 @@
           "scout:orfree-237899c363b2098c",
           "scout:orfree-8c8b624a3a473a2a",
           "scout:orfree-27475cc118d50b2f",
-          "scout:orfree-ea303424c98e9d97"
+          "scout:orfree-ea303424c98e9d97",
+          "scout:bcnd-ebfb1b6c603e228e"
         ]
       },
       {
@@ -67221,7 +67648,8 @@
           "scout:bcnd-21a4684975fc9e39",
           "scout:bcnd-88a580c03e80473f",
           "scout:bcnd-af27f4e9198ceb89",
-          "scout:bcnd-b5f396ad93c146e4"
+          "scout:bcnd-b5f396ad93c146e4",
+          "scout:bcnd-e9cab77a5ae097f5"
         ]
       },
       {
@@ -67510,7 +67938,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:dolly-parton-member",
         "children": [
           "scout:bcnd-29c33ea6c038e855",
-          "scout:bcnd-3759297435c396fa"
+          "scout:bcnd-3759297435c396fa",
+          "scout:bcnd-ea13d525034fe884"
         ]
       },
       {
@@ -67596,26 +68025,6 @@
         "children": [
           "scout:bcnd-30905d6c8f4320d1",
           "scout:bcnd-ba4134362a482db9"
-        ]
-      },
-      {
-        "id": "subject:music:limp-bizkit-p737",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Limp Bizkit: P737",
-        "parent": "music:person/limp-bizkit",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p737",
-        "children": [
-          "scout:bcnd-40daa2696bd690d4",
-          "scout:bcnd-470a93ad0d75c54b",
-          "scout:bcnd-5dce53dc5be1afb8",
-          "scout:bcnd-76ee14007e430f94",
-          "scout:bcnd-7f64bb239f20a535",
-          "scout:bcnd-85abdd45c183d905",
-          "scout:bcnd-b1dcce3a9e0e260c",
-          "scout:bcnd-d065f29e96971824",
-          "scout:bcnd-d43a984e0d746ccc"
         ]
       },
       {
@@ -67706,7 +68115,8 @@
         "children": [
           "scout:bcnd-7e9066957f4323eb",
           "scout:bcnd-d381dfa631e0da53",
-          "scout:bcnd-e088771dce6f936e"
+          "scout:bcnd-e088771dce6f936e",
+          "scout:bcnd-d858b4f49e87da5d"
         ]
       },
       {
@@ -67736,7 +68146,8 @@
           "scout:bcnd-88e84b15596d23f3",
           "scout:bcnd-9e464bb9ae349cef",
           "scout:bcnd-d7f917445c46b518",
-          "scout:bcnd-dc7439314ad1d527"
+          "scout:bcnd-dc7439314ad1d527",
+          "scout:bcnd-eca0bfff92362e6e"
         ]
       },
       {
@@ -68619,24 +69030,6 @@
         ]
       },
       {
-        "id": "subject:music:limp-bizkit-p527-member",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Limp Bizkit: P527: Member",
-        "parent": "subject:music:limp-bizkit-p527",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p527-member",
-        "children": [
-          "scout:bcnd-3ce5060fb4fdf75a",
-          "scout:bcnd-9a1d79b42b48b37f",
-          "scout:bcnd-9e8c4a8a2c076b05",
-          "scout:bcnd-cde0c6351b9c0a2e",
-          "scout:bcnd-d430ffbb77c3860d",
-          "scout:bcnd-d6361cebf4d433a5",
-          "scout:bcnd-e449267e2b61f76f"
-        ]
-      },
-      {
         "id": "subject:music:limp-bizkit-p527-musical",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -68663,7 +69056,8 @@
           "scout:bcnd-60b55de663c08033",
           "scout:bcnd-696a67935bba9978",
           "scout:bcnd-7e13f27f755ab20b",
-          "scout:bcnd-9eaf9c3f3a30cdfd"
+          "scout:bcnd-9eaf9c3f3a30cdfd",
+          "scout:bcnd-db98086e94b0bc15"
         ]
       },
       {
@@ -68711,7 +69105,8 @@
           "scout:bcnd-49b50f5642f5f2b6",
           "scout:bcnd-54306ac44832cc9f",
           "scout:bcnd-636fcb31243a16e4",
-          "scout:bcnd-b1f3814a6988b706"
+          "scout:bcnd-b1f3814a6988b706",
+          "scout:bcnd-ebc59e93c570c674"
         ]
       },
       {
@@ -68950,7 +69345,9 @@
           "scout:bcnd-750ac44289b6e659",
           "scout:bcnd-7d453f04a48d63e9",
           "scout:bcnd-7dc3a192cfdc9bdd",
-          "scout:bcnd-af247074fedb4da2"
+          "scout:bcnd-af247074fedb4da2",
+          "scout:bcnd-d9cdd3da036c0438",
+          "scout:bcnd-eaf32f1cf2793fe8"
         ]
       },
       {
@@ -68964,24 +69361,6 @@
         "children": [
           "scout:bcnd-0b48c97011bb8a9a",
           "scout:bcnd-0e6459aabdb33b0e"
-        ]
-      },
-      {
-        "id": "subject:occult:wikidata-p527-includes",
-        "corpus": "occult",
-        "kind": "micro_corpus",
-        "name": "Wikidata: P527: Includes",
-        "parent": "subject:occult:wikidata-p527",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:occult:wikidata-p527-includes",
-        "children": [
-          "scout:bcnd-0275a38401c05d1a",
-          "scout:bcnd-1cb93c0d9a59ac63",
-          "scout:bcnd-551706e794907263",
-          "scout:bcnd-5f8ddaec8d9350dc",
-          "scout:bcnd-77cf8d1fd3db5430",
-          "scout:bcnd-85a6a21f1d1cfd82",
-          "scout:bcnd-8bff7b5a241295c8"
         ]
       },
       {
@@ -69010,7 +69389,8 @@
           "scout:bcnd-91b8e71820745866",
           "scout:bcnd-ce8a022e4661f8dd",
           "scout:bcnd-dcd54761a3980107",
-          "scout:bcnd-e1b2a59764644794"
+          "scout:bcnd-e1b2a59764644794",
+          "scout:bcnd-ea1bb73f2a0f4dd9"
         ]
       },
       {
@@ -69080,7 +69460,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikipedia-link",
         "children": [
           "scout:bcnd-39579a7b13dfede6",
-          "scout:bcnd-d469a2cd4113ff2a"
+          "scout:bcnd-d469a2cd4113ff2a",
+          "scout:bcnd-dbed36c6e2afccc5"
         ]
       },
       {
@@ -69136,6 +69517,94 @@
         "children": [
           "scout:bcnd-4605346bd9b4e5aa",
           "scout:bcnd-9447eb8a89a9dd33"
+        ]
+      },
+      {
+        "id": "subject:music:2017-the-old-taylor-is-d-includes",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "2017 — 'the old Taylor is dead': Includes",
+        "parent": "music:event/2",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-includes",
+        "children": [
+          "scout:bcnd-03c03a21073e466e",
+          "scout:bcnd-2f43b2ca1fc1744d",
+          "scout:bcnd-349f162672878bd8",
+          "scout:bcnd-a0e28e466c400ca4"
+        ]
+      },
+      {
+        "id": "subject:music:2017-the-old-taylor-is-d-band",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "2017 — 'the old Taylor is dead': Band",
+        "parent": "music:event/2",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-band",
+        "children": [
+          "scout:bcnd-24e6ba27d4b2da4d",
+          "scout:bcnd-2fcffe46475a4fda",
+          "scout:bcnd-e8ca9ebe9b542b57"
+        ]
+      },
+      {
+        "id": "subject:music:limp-bizkit-p527-member-includes",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Limp Bizkit: P527: Member: Includes",
+        "parent": "subject:music:limp-bizkit-p527-member",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p527-member-includes",
+        "children": [
+          "scout:bcnd-3ce5060fb4fdf75a",
+          "scout:bcnd-9e8c4a8a2c076b05",
+          "scout:bcnd-cde0c6351b9c0a2e",
+          "scout:bcnd-e449267e2b61f76f"
+        ]
+      },
+      {
+        "id": "subject:music:limp-bizkit-p527-member-band",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Limp Bizkit: P527: Member: Band",
+        "parent": "subject:music:limp-bizkit-p527-member",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:limp-bizkit-p527-member-band",
+        "children": [
+          "scout:bcnd-9a1d79b42b48b37f",
+          "scout:bcnd-d430ffbb77c3860d",
+          "scout:bcnd-dc0e67513d9a2362",
+          "scout:bcnd-ec0970b6f2ac9319"
+        ]
+      },
+      {
+        "id": "subject:occult:wikidata-p527-includes-indicates",
+        "corpus": "occult",
+        "kind": "micro_corpus",
+        "name": "Wikidata: P527: Includes: Indicates",
+        "parent": "subject:occult:wikidata-p527-includes",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:occult:wikidata-p527-includes-indicates",
+        "children": [
+          "scout:bcnd-0275a38401c05d1a",
+          "scout:bcnd-551706e794907263",
+          "scout:bcnd-5f8ddaec8d9350dc",
+          "scout:bcnd-85a6a21f1d1cfd82",
+          "scout:bcnd-8bff7b5a241295c8"
+        ]
+      },
+      {
+        "id": "subject:occult:wikidata-p527-includes-nephi",
+        "corpus": "occult",
+        "kind": "micro_corpus",
+        "name": "Wikidata: P527: Includes: Nephi",
+        "parent": "subject:occult:wikidata-p527-includes",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:occult:wikidata-p527-includes-nephi",
+        "children": [
+          "scout:bcnd-77cf8d1fd3db5430",
+          "scout:bcnd-d8f8cc8ce4bef3c9"
         ]
       },
       {
@@ -74155,6 +74624,28 @@
         "url": "https://en.wikipedia.org/wiki/Norse_cosmology"
       },
       {
+        "id": "scout:bcnd-ea17ee7eed3484fd",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Wikidata Q145780 states 'Dead Sea Scrolls' part of 'Judaism' (P361)",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ea17ee7eed3484fd",
+        "url": "https://www.wikidata.org/wiki/Q145780"
+      },
+      {
+        "id": "scout:bcnd-ebfb1b6c603e228e",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "'Five Suns' is named in the Wikipedia article 'Aztec mythology': One of these, the Five Suns, describes four great ages preceding the present world, each of which ended in a catast",
+        "parent": "subject:apocrypha-myth:classical-norse-celtic-m-describes",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ebfb1b6c603e228e",
+        "url": "https://en.wikipedia.org/wiki/Aztec_mythology"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -76837,6 +77328,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a85cfd01163364e8",
         "url": "https://en.wikipedia.org/wiki/Infrasound"
+      },
+      {
+        "id": "scout:bcnd-da953a0669e4e530",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'USS Nimitz UFO incident' links to 'uap' on Wikipedia: The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UA",
+        "parent": "subject:uap-strangeness:pentagon-military-uap",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-da953a0669e4e530",
+        "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -79842,6 +80344,50 @@
         "url": "https://www.wikidata.org/wiki/Q3492313"
       },
       {
+        "id": "scout:bcnd-dbdc922acae532b2",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "'dio' is named in the Wikipedia article 'Druid': The orator Dio Chrysostom likened their power to that of the Persian magi, the priests of Egypt and the Indian Brahmins, saying tha",
+        "parent": "subject:religion:egyptian-religion-afterlife",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dbdc922acae532b2",
+        "url": "https://en.wikipedia.org/wiki/Druid"
+      },
+      {
+        "id": "scout:bcnd-ea1bb73f2a0f4dd9",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Wikidata Q3238302 states 'Religion in the Inca Empire' part of 'Inca culture' (P361)",
+        "parent": "subject:religion:wikidata-p361",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ea1bb73f2a0f4dd9",
+        "url": "https://www.wikidata.org/wiki/Q3238302"
+      },
+      {
+        "id": "scout:bcnd-eaf6a979d22a8948",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Wikidata Q376608 states 'Australian Aboriginal religion and mythology' part of 'mythology of Australia' (P361)",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eaf6a979d22a8948",
+        "url": "https://www.wikidata.org/wiki/Q376608"
+      },
+      {
+        "id": "scout:bcnd-eb7d4bca85c82d64",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "'Babylonian religion' is named in the Wikipedia article 'Sumerian religion': Genealogy of Sumerian deities See also Ancient Semitic religion Babylonian religion – Religious practic",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eb7d4bca85c82d64",
+        "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -81155,7 +81701,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Dario Amodei' links to 'Taylor Swift'",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-03c03a21073e466e",
@@ -81463,7 +82009,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "MusicBrainz lists a 'member of band' relationship between 'Slipknot' and 'Corey Taylor' (1997–present)",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-band",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-24e6ba27d4b2da4d",
@@ -81826,7 +82372,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Taylor Swift' links to 'Reputation Stadium Tour'",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2f43b2ca1fc1744d",
@@ -81837,7 +82383,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Taylor Swift' links to 'Korn'",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-band",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2fcffe46475a4fda",
@@ -82090,7 +82636,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Taylor Swift' links to 'Taylor Swift: The Eras Tour'",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-349f162672878bd8",
@@ -82365,7 +82911,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Mike Smith' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-3ce5060fb4fdf75a",
@@ -84235,7 +84781,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Fred Durst' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-band",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9a1d79b42b48b37f",
@@ -84301,7 +84847,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Sam Rivers' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9e8c4a8a2c076b05",
@@ -84356,7 +84902,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Taylor Swift' links to 'Katy Perry'",
-        "parent": "music:event/2",
+        "parent": "subject:music:2017-the-old-taylor-is-d-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a0e28e466c400ca4",
@@ -85214,7 +85760,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Brian Welch' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-cde0c6351b9c0a2e",
@@ -85346,7 +85892,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Rob Waters' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-band",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d430ffbb77c3860d",
@@ -85676,11 +86222,242 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Brandon Pertzborn' (P527)",
-        "parent": "subject:music:limp-bizkit-p527-member",
+        "parent": "subject:music:limp-bizkit-p527-member-includes",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e449267e2b61f76f",
         "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-d76822429fbc84e2",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q19848 states 'Lady Gaga' influenced by 'David Bowie' (P737)",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d76822429fbc84e2",
+        "url": "https://www.wikidata.org/wiki/Q19848"
+      },
+      {
+        "id": "scout:bcnd-d858b4f49e87da5d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' has part 'Craig Jones' (P527)",
+        "parent": "subject:music:slipknot-p527",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d858b4f49e87da5d",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-d9a81743ea5fb457",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' composer 'Juicy J' (P86)",
+        "parent": "subject:music:classical-composers-math",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d9a81743ea5fb457",
+        "url": "https://www.wikidata.org/wiki/Q14927695"
+      },
+      {
+        "id": "scout:bcnd-d9f198e98b6cd6bc",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q261 states 'Linkin Park' influenced by 'Fishbone' (P737)",
+        "parent": "subject:music:linkin-park-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d9f198e98b6cd6bc",
+        "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-da28146f3714ac61",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q261 states 'Linkin Park' influenced by 'System of a Down' (P737)",
+        "parent": "subject:music:linkin-park-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-da28146f3714ac61",
+        "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-da9e167bf6f74bea",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Primus (band)' links to 'Limp Bizkit' on Wikipedia: Antipop was released in 1999, and featured production and guest appearances from James Hetfield of Metallica, Tom ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-da9e167bf6f74bea",
+        "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-dad1424df7a76405",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Prism (Katy Perry album)' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dad1424df7a76405",
+        "url": "https://en.wikipedia.org/wiki/Prism_%28Katy_Perry_album%29"
+      },
+      {
+        "id": "scout:bcnd-db98086e94b0bc15",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Interscope Records' (P264)",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-db98086e94b0bc15",
+        "url": "https://www.wikidata.org/wiki/Q11647"
+      },
+      {
+        "id": "scout:bcnd-dbdee4afa82d76a3",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'Beyoncé'; context: Beyoncé headlined with special guests Kelly Rowland and Michelle Williams from Destiny's Child.",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dbdee4afa82d76a3",
+        "url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show"
+      },
+      {
+        "id": "scout:bcnd-dbed36c6e2afccc5",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Lady Gaga' links to 'Eminem'",
+        "parent": "subject:music:lady-gaga-wikipedia-link",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dbed36c6e2afccc5",
+        "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+      },
+      {
+        "id": "scout:bcnd-dc018bb0325f61c4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Katy Perry' links to 'Dolly Parton'; context: At the 61st Annual Grammy Awards, Perry performed \"Here You Come Again\", alongside Dolly Parton and Kacey Musgraves",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dc018bb0325f61c4",
+        "url": "https://en.wikipedia.org/wiki/Katy_Perry"
+      },
+      {
+        "id": "scout:bcnd-dc0e67513d9a2362",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Wes Borland' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-band",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dc0e67513d9a2362",
+        "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-e8ca9ebe9b542b57",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' has part 'Corey Taylor' (P527)",
+        "parent": "subject:music:2017-the-old-taylor-is-d-band",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e8ca9ebe9b542b57",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-e8ff8ef900eaf5ce",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Smash Mouth' (P737)",
+        "parent": "subject:music:limp-bizkit-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e8ff8ef900eaf5ce",
+        "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-ea13d525034fe884",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q180453 states 'Dolly Parton' member of 'Porter Wagoner and Dolly Parton' (P463)",
+        "parent": "subject:music:dolly-parton-member",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ea13d525034fe884",
+        "url": "https://www.wikidata.org/wiki/Q180453"
+      },
+      {
+        "id": "scout:bcnd-eb7b0644f1fb45c4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Beyoncé' links to 'Super Bowl XLVII halftime show'; context: 2013–2014: Beyoncé and Super Bowl XLVII halftime show In January 2013, Beyoncé performed the nationa",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eb7b0644f1fb45c4",
+        "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+      },
+      {
+        "id": "scout:bcnd-ebef7c68fa959822",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'Davey Oberlin'",
+        "parent": "music:person/korn",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ebef7c68fa959822",
+        "url": "https://musicbrainz.org/artist/ac865b2e-bba8-4f5a-8756-dd40d5e39f46"
+      },
+      {
+        "id": "scout:bcnd-ec0970b6f2ac9319",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q240767 states 'Limp Bizkit' has part 'Sammy Siegler' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-band",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ec0970b6f2ac9319",
+        "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-ec1bf08351ca6a8c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Primus (band)' links to 'Korn' on Wikipedia: Legacy Primus have been credited as an influence to the nu metal genre, being cited as an influence by such bands as Limp",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ec1bf08351ca6a8c",
+        "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-eca0bfff92362e6e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Jane's Addiction' (P737)",
+        "parent": "subject:music:slipknot-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eca0bfff92362e6e",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-ecab069b21c14ad4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Tool (band)' links to 'Slipknot (band)'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ecab069b21c14ad4",
+        "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -87707,6 +88484,17 @@
         "url": "https://en.wikipedia.org/wiki/Royal_Society"
       },
       {
+        "id": "scout:bcnd-ebc59e93c570c674",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas",
+        "parent": "subject:science:wikipedia-bridge-emergence",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ebc59e93c570c674",
+        "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -89223,6 +90011,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e23d75de1ca4d995",
         "url": "https://en.wikipedia.org/wiki/Dolly_Parton"
+      },
+      {
+        "id": "scout:bcnd-e90dfa1600f8f9a7",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'The Clash' links to 'The double' on Wikipedia: Changing style and US breakthrough: 1979–1982 In August and September 1979, the Clash recorded the double album London ",
+        "parent": "sigil:motif/double",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e90dfa1600f8f9a7",
+        "url": "https://en.wikipedia.org/wiki/The_Clash"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -91110,7 +91909,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Book of Omni' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-indicates",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-0275a38401c05d1a",
@@ -92276,7 +93075,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Book of Helaman' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-indicates",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-551706e794907263",
@@ -92309,7 +93108,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Book of Enos' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-indicates",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-5f8ddaec8d9350dc",
@@ -92419,7 +93218,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Fourth Nephi' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-nephi",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-77cf8d1fd3db5430",
@@ -92496,7 +93295,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'First Book of Nephi' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-indicates",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-85a6a21f1d1cfd82",
@@ -92529,7 +93328,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Second Book of Nephi' (P527)",
-        "parent": "subject:occult:wikidata-p527-includes",
+        "parent": "subject:occult:wikidata-p527-includes-indicates",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-8bff7b5a241295c8",
@@ -92776,6 +93575,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e3dac98961bf9d56",
         "url": "https://www.wikidata.org/wiki/Q184719"
+      },
+      {
+        "id": "scout:bcnd-d8f8cc8ce4bef3c9",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Wikidata Q459842 states 'Book of Mormon' has part 'Third Book of Nephi' (P527)",
+        "parent": "subject:occult:wikidata-p527-includes-nephi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d8f8cc8ce4bef3c9",
+        "url": "https://www.wikidata.org/wiki/Q459842"
+      },
+      {
+        "id": "scout:bcnd-d9cdd3da036c0438",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Book of Enos' links to 'Joseph Smith' on Wikipedia: Envisioning Scripture: Joseph Smith's Revelations in Their Early American Contexts.",
+        "parent": "subject:occult:wikipedia-bridge-joseph",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d9cdd3da036c0438",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Enos"
+      },
+      {
+        "id": "scout:bcnd-dbf113b835c1cee6",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Wikidata Q42504 states 'The Church of Jesus Christ of Latter-day Saints' part of 'Mormonism' (P361)",
+        "parent": "subject:occult:wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dbf113b835c1cee6",
+        "url": "https://www.wikidata.org/wiki/Q42504"
+      },
+      {
+        "id": "scout:bcnd-eaf32f1cf2793fe8",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Western philosophy' links to 'Emergence' on Wikipedia: Hellenistic and Roman philosophy The Hellenistic and Roman Imperial periods saw the continuation of Aristotelia",
+        "parent": "subject:occult:wikipedia-bridge-joseph",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eaf32f1cf2793fe8",
+        "url": "https://en.wikipedia.org/wiki/Western_philosophy"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -94679,6 +95522,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d348db6f52bbb8a7",
         "url": "https://www.wikidata.org/wiki/Q42534"
+      },
+      {
+        "id": "scout:bcnd-eb225749f5011046",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q185562 states 'Harappa' part of 'Indus Valley Civilization' (P361)",
+        "parent": "subject:ancient-history:indus-asia-silk-road",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eb225749f5011046",
+        "url": "https://www.wikidata.org/wiki/Q185562"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -97110,6 +97964,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-b5f396ad93c146e4",
         "url": "https://www.wikidata.org/wiki/Q172684"
+      },
+      {
+        "id": "scout:bcnd-e9cab77a5ae097f5",
+        "corpus": "silas",
+        "kind": "scout-fact",
+        "name": "Wikidata Q1062585 states 'Chaos magic' influenced by 'Discordianism' (P737)",
+        "parent": "subject:silas:wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e9cab77a5ae097f5",
+        "url": "https://www.wikidata.org/wiki/Q1062585"
       }
     ],
     "links": [
@@ -110498,12 +111363,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:fbc688524a46f53c",
-          "corpus_web.db · web_scout_facts · orfree-0f91b39fd76eb50f"
+          "corpus_web.db · web_scout_facts · orfree-0f91b39fd76eb50f",
+          "corpus_web.db · web_scout_facts · orfree-1188c2f8ed653b7c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L882",
@@ -116646,6 +117512,66 @@
           "corpus_web.db · web_scout_facts · orfree-d23a9a46bad5e210"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L1285",
+        "a": "subject:consciousness:savant",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5342e065a43788bb",
+          "corpus_web.db · web_scout_facts · orfree-921fecad75026ce8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L1286",
+        "a": "subject:deep-history:gobekli-tepe-megaliths",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:61c2bf0481934d8e",
+          "corpus_web.db · web_scout_facts · orfree-5fe130f6b19ec515"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L1287",
+        "a": "subject:religion:thelema-crowley-liber",
+        "b": "music:tradition/thelema",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:07ec4e45bd73b569",
+          "corpus_web.db · web_scout_facts · orfree-5a9c848133109146"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L1288",
+        "a": "subject:sacred-geometry:pythagoreanism",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:29408cd6f6322366",
+          "corpus_web.db · web_scout_facts · orfree-6d95b04da78556df"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -116753,15 +117679,15 @@
   },
   "living_doctrine": {
     "subjects": 127,
-    "micro_corpora": 635,
-    "sub_corpora": 200,
-    "micro_corpora_promoted": 834,
-    "sub_corpora_spawned": 199,
-    "topic_splits": 511,
-    "cross_corpus_edges": 1191,
-    "cross_corpus_edges_candidate": 1183,
+    "micro_corpora": 637,
+    "sub_corpora": 204,
+    "micro_corpora_promoted": 840,
+    "sub_corpora_spawned": 203,
+    "topic_splits": 517,
+    "cross_corpus_edges": 1195,
+    "cross_corpus_edges_candidate": 1187,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-23T06:20:35Z"
+    "last_growth_at": "2026-12-23T06:50:36Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -116770,915 +117696,457 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 757,
-    "graded_scout_fact_nodes_added": 2432,
-    "graded_scout_fact_nodes_nested": 2431,
-    "living_collision_links_added": 1162,
+    "living_doctrine_nodes_added": 763,
+    "graded_scout_fact_nodes_added": 2468,
+    "graded_scout_fact_nodes_nested": 2467,
+    "living_collision_links_added": 1166,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-23 1:30 AM ET",
-    "previous_snapshot_et": "2026-12-23 1:00 AM ET",
-    "next_scheduled_et": "2026-12-23 2:00 AM ET",
+    "last_pulse_et": "2026-12-23 2:00 AM ET",
+    "previous_snapshot_et": "2026-12-23 1:30 AM ET",
+    "next_scheduled_et": "2026-12-23 2:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 69,
-      "new_sub_nodes": 1454,
+      "new_bridges": 4,
+      "new_sub_nodes": 42,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1524,
-      "new_subjects": 127,
-      "micro_corpora_promoted": 186,
-      "sub_corpora_spawned": 53,
-      "topic_splits": 136,
-      "cross_corpus_edges": 69
+      "total_changes": 47,
+      "new_subjects": 2,
+      "micro_corpora_promoted": 6,
+      "sub_corpora_spawned": 4,
+      "topic_splits": 6,
+      "cross_corpus_edges": 4
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:subject:music:2017-the-old-taylor-is-d-includes",
+        "label": "2017 — 'the old Taylor is dead': Includes",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:subject:music:2017-the-old-taylor-is-d-band",
+        "label": "2017 — 'the old Taylor is dead': Band",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:religion:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:subject:music:limp-bizkit-p527-member-includes",
+        "label": "Limp Bizkit: P527: Member: Includes",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sacred-geometry:wikidata",
-        "label": "Wikidata",
+        "id": "node:subject:music:limp-bizkit-p527-member-band",
+        "label": "Limp Bizkit: P527: Member: Band",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:subject:occult:wikidata-p527-includes-indicates",
+        "label": "Wikidata: P527: Includes: Indicates",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:subject:occult:wikidata-p527-includes-nephi",
+        "label": "Wikidata: P527: Includes: Nephi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wikidata",
-        "label": "Wikidata",
+        "id": "node:scout:bcnd-ea17ee7eed3484fd",
+        "label": "Wikidata Q145780 states 'Dead Sea Scrolls' part of 'Judaism' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikidata",
-        "label": "Wikidata",
+        "id": "node:scout:bcnd-ebfb1b6c603e228e",
+        "label": "'Five Suns' is named in the Wikipedia article 'Aztec mythology': One of these, the Five Suns, describes four great ages preceding the present world, each of which ended in a catast",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:dolly-parton-p737",
-        "label": "Dolly Parton: P737",
+        "id": "node:scout:bcnd-da953a0669e4e530",
+        "label": "Hop-2 bridge 'USS Nimitz UFO incident' links to 'uap' on Wikipedia: The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UA",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:dolly-parton-label",
-        "label": "Dolly Parton: Label",
+        "id": "node:scout:bcnd-dbdc922acae532b2",
+        "label": "'dio' is named in the Wikipedia article 'Druid': The orator Dio Chrysostom likened their power to that of the Persian magi, the priests of Egypt and the Indian Brahmins, saying tha",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:eminem-q5608",
-        "label": "Eminem: Q5608",
+        "id": "node:scout:bcnd-ea1bb73f2a0f4dd9",
+        "label": "Wikidata Q3238302 states 'Religion in the Inca Empire' part of 'Inca culture' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:lady-gaga-wikidata",
-        "label": "Lady Gaga: Wikidata",
+        "id": "node:scout:bcnd-eaf6a979d22a8948",
+        "label": "Wikidata Q376608 states 'Australian Aboriginal religion and mythology' part of 'mythology of Australia' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:lady-gaga-wikipedia",
-        "label": "Lady Gaga: Wikipedia",
+        "id": "node:scout:bcnd-eb7d4bca85c82d64",
+        "label": "'Babylonian religion' is named in the Wikipedia article 'Sumerian religion': Genealogy of Sumerian deities See also Ancient Semitic religion Babylonian religion – Religious practic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p527",
-        "label": "Limp Bizkit: P527",
+        "id": "node:scout:bcnd-d76822429fbc84e2",
+        "label": "Wikidata Q19848 states 'Lady Gaga' influenced by 'David Bowie' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:linkin-park-p737",
-        "label": "Linkin Park: P737",
+        "id": "node:scout:bcnd-d858b4f49e87da5d",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Craig Jones' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata",
-        "label": "Nine Inch Nails: Wikidata",
+        "id": "node:scout:bcnd-d9a81743ea5fb457",
+        "label": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' composer 'Juicy J' (P86)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:slipknot-member",
-        "label": "Slipknot: Member",
+        "id": "node:scout:bcnd-d9f198e98b6cd6bc",
+        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'Fishbone' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:wikipedia-bridge",
-        "label": "Wikipedia: Bridge",
+        "id": "node:scout:bcnd-da28146f3714ac61",
+        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'System of a Down' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:tarot-divination-astrolo-wikipedia",
-        "label": "Tarot, Divination & Astrology: Wikipedia",
+        "id": "node:scout:bcnd-da9e167bf6f74bea",
+        "label": "Hop-2 bridge 'Primus (band)' links to 'Limp Bizkit' on Wikipedia: Antipop was released in 1999, and featured production and guest appearances from James Hetfield of Metallica, Tom ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:wikidata-korn",
-        "label": "Wikidata: Korn",
+        "id": "node:scout:bcnd-dad1424df7a76405",
+        "label": "Hop-2 bridge 'Prism (Katy Perry album)' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:neuroscience-brain-perce-sperry",
-        "label": "Neuroscience, Brain & Perception: Consciousness: Roger: Wolcott: Sperry",
+        "id": "node:scout:bcnd-db98086e94b0bc15",
+        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Interscope Records' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia-context",
-        "label": "Wikipedia: Context",
+        "id": "node:scout:bcnd-dbdee4afa82d76a3",
+        "label": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'Beyoncé'; context: Beyoncé headlined with special guests Kelly Rowland and Michelle Williams from Destiny's Child.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia-hop-2",
-        "label": "Wikipedia: Hop-2",
+        "id": "node:scout:bcnd-dbed36c6e2afccc5",
+        "label": "Wikipedia article 'Lady Gaga' links to 'Eminem'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia-link",
-        "label": "Wikipedia: Link",
+        "id": "node:scout:bcnd-dc018bb0325f61c4",
+        "label": "Wikipedia article 'Katy Perry' links to 'Dolly Parton'; context: At the 61st Annual Grammy Awards, Perry performed \"Here You Come Again\", alongside Dolly Parton and Kacey Musgraves",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sacred-geometry:wikidata-architecture",
-        "label": "Wikidata: Architecture",
+        "id": "node:scout:bcnd-dc0e67513d9a2362",
+        "label": "Wikidata Q240767 states 'Limp Bizkit' has part 'Wes Borland' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikipedia-bridge",
-        "label": "Wikipedia: Bridge",
+        "id": "node:scout:bcnd-e8ca9ebe9b542b57",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Corey Taylor' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikidata-p527",
-        "label": "Wikidata: P527",
+        "id": "node:scout:bcnd-e8ff8ef900eaf5ce",
+        "label": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Smash Mouth' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia-context-artificial",
-        "label": "Wikipedia: Context: Artificial",
+        "id": "node:scout:bcnd-ea13d525034fe884",
+        "label": "Wikidata Q180453 states 'Dolly Parton' member of 'Porter Wagoner and Dolly Parton' (P463)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikipedia-link-topic",
-        "label": "Wikipedia: Link: Topic",
+        "id": "node:scout:bcnd-eb7b0644f1fb45c4",
+        "label": "Wikipedia article 'Beyoncé' links to 'Super Bowl XLVII halftime show'; context: 2013–2014: Beyoncé and Super Bowl XLVII halftime show In January 2013, Beyoncé performed the nationa",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:machine",
-        "label": "Machine",
+        "id": "node:scout:bcnd-ebef7c68fa959822",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'Davey Oberlin'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:scout:bcnd-ec0970b6f2ac9319",
+        "label": "Wikidata Q240767 states 'Limp Bizkit' has part 'Sammy Siegler' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:wikidata",
-        "label": "Wikidata",
+        "id": "node:scout:bcnd-ec1bf08351ca6a8c",
+        "label": "Hop-2 bridge 'Primus (band)' links to 'Korn' on Wikipedia: Legacy Primus have been credited as an influence to the nu metal genre, being cited as an influence by such bands as Limp",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:silas:wikidata",
-        "label": "Wikidata",
+        "id": "node:scout:bcnd-eca0bfff92362e6e",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Jane's Addiction' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:freemasonry",
-        "label": "Freemasonry",
+        "id": "node:scout:bcnd-ecab069b21c14ad4",
+        "label": "Wikipedia article 'Tool (band)' links to 'Slipknot (band)'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:symbolic",
-        "label": "Symbolic",
+        "id": "node:scout:bcnd-ebc59e93c570c674",
+        "label": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:alchemy",
-        "label": "Alchemy",
+        "id": "node:scout:bcnd-e90dfa1600f8f9a7",
+        "label": "Hop-2 bridge 'The Clash' links to 'The double' on Wikipedia: Changing style and US breakthrough: 1979–1982 In August and September 1979, the Clash recorded the double album London ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:religion:buddhism-dharma",
-        "label": "Buddhism & Contemplative Dharma",
+        "id": "node:scout:bcnd-d8f8cc8ce4bef3c9",
+        "label": "Wikidata Q459842 states 'Book of Mormon' has part 'Third Book of Nephi' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sacred-geometry:flamboyant",
-        "label": "Flamboyant",
+        "id": "node:scout:bcnd-d9cdd3da036c0438",
+        "label": "Hop-2 bridge 'Book of Enos' links to 'Joseph Smith' on Wikipedia: Envisioning Scripture: Joseph Smith's Revelations in Their Early American Contexts.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:historical-anomalies-cycles",
-        "label": "Historical Cycles & Anomalies",
+        "id": "node:scout:bcnd-dbf113b835c1cee6",
+        "label": "Wikidata Q42504 states 'The Church of Jesus Christ of Latter-day Saints' part of 'Mormonism' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:wikidata",
-        "label": "Wikidata",
+        "id": "node:scout:bcnd-eaf32f1cf2793fe8",
+        "label": "Hop-2 bridge 'Western philosophy' links to 'Emergence' on Wikipedia: Hellenistic and Roman philosophy The Hellenistic and Roman Imperial periods saw the continuation of Aristotelia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:consciousness",
-        "label": "Consciousness",
+        "id": "node:scout:bcnd-eb225749f5011046",
+        "label": "Wikidata Q185562 states 'Harappa' part of 'Indus Valley Civilization' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:uap-strangeness:wikipedia",
-        "label": "Wikipedia",
+        "id": "node:scout:bcnd-e9cab77a5ae097f5",
+        "label": "Wikidata Q1062585 states 'Chaos magic' influenced by 'Discordianism' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:wikidata",
-        "label": "Wikidata",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:savant|subject:music:the-samaveda|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:wikipedia",
-        "label": "Wikipedia",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:gobekli-tepe-megaliths|subject:music:the-samaveda|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:placebo",
-        "label": "Placebo",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:religion:thelema-crowley-liber|music:tradition/thelema|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:wikidata",
-        "label": "Wikidata",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:sacred-geometry:pythagoreanism|subject:music:the-samaveda|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:mathematics",
-        "label": "Mathematics",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:wikidata",
-        "label": "Wikidata",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:jericho",
-        "label": "Jericho",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:optical",
-        "label": "Optical",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:2014-dark-horse-pendant-wikidata",
-        "label": "2014 — Dark Horse pendant removed: Wikidata",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:2014-dark-horse-pendant-wikipedia",
-        "label": "2014 — Dark Horse pendant removed: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:dolly-parton-member",
-        "label": "Dolly Parton: Member",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:dolly-parton-wikipedia",
-        "label": "Dolly Parton: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:eminem-wikipedia",
-        "label": "Eminem: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:eminem-member",
-        "label": "Eminem: Member",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:lady-gaga-gaga-s",
-        "label": "Lady Gaga: Gaga'S",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:katy-perry-wikipedia",
-        "label": "Katy Perry: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:katy-perry-perry-s",
-        "label": "Katy Perry: Perry'S",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p737",
-        "label": "Limp Bizkit: P737",
-        "tier": null,
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 12866,
+        "to": 13043
       }
     ],
     "changed_ids": [
-      "node:subject:history:wikipedia",
-      "node:subject:high-strangeness:wikipedia",
-      "node:subject:religion:wikipedia",
-      "node:subject:sacred-geometry:wikidata",
-      "node:subject:deep-history:wikipedia",
-      "node:subject:occult:wikipedia",
-      "node:subject:deep-history:wikidata",
-      "node:subject:occult:wikidata",
-      "node:subject:music:dolly-parton-p737",
-      "node:subject:music:dolly-parton-label",
-      "node:subject:music:eminem-q5608",
-      "node:subject:music:lady-gaga-wikidata",
-      "node:subject:music:lady-gaga-wikipedia",
-      "node:subject:music:limp-bizkit-p527",
-      "node:subject:music:linkin-park-p737",
-      "node:subject:music:nine-inch-nails-wikidata",
-      "node:subject:music:slipknot-member",
-      "node:subject:science:wikipedia-bridge",
-      "node:subject:occult:tarot-divination-astrolo-wikipedia",
-      "node:subject:music:wikidata-korn",
-      "node:subject:consciousness:neuroscience-brain-perce-sperry",
-      "node:subject:history:wikipedia-context",
-      "node:subject:history:wikipedia-hop-2",
-      "node:subject:history:wikipedia-link",
-      "node:subject:sacred-geometry:wikidata-architecture",
-      "node:subject:occult:wikipedia-bridge",
-      "node:subject:occult:wikidata-p527",
-      "node:subject:history:wikipedia-context-artificial",
-      "node:subject:history:wikipedia-link-topic",
-      "node:subject:history:machine",
-      "node:subject:music:wikipedia",
-      "node:subject:science:wikidata",
-      "node:subject:silas:wikidata",
-      "node:subject:high-strangeness:freemasonry",
-      "node:subject:history:symbolic",
-      "node:subject:high-strangeness:alchemy",
-      "node:subject:religion:buddhism-dharma",
-      "node:subject:sacred-geometry:flamboyant",
-      "node:subject:history:historical-anomalies-cycles",
-      "node:subject:history:wikidata",
-      "node:subject:consciousness:consciousness",
-      "node:subject:uap-strangeness:wikipedia",
-      "node:subject:apocrypha-myth:wikidata",
-      "node:subject:apocrypha-myth:wikipedia",
-      "node:subject:consciousness:placebo",
-      "node:subject:uap-strangeness:wikidata",
-      "node:subject:consciousness:mathematics",
-      "node:subject:sigil:wikidata",
-      "node:subject:ancient-history:jericho",
-      "node:subject:history:optical",
-      "node:subject:music:2014-dark-horse-pendant-wikidata",
-      "node:subject:music:2014-dark-horse-pendant-wikipedia",
-      "node:subject:music:dolly-parton-member",
-      "node:subject:music:dolly-parton-wikipedia",
-      "node:subject:music:eminem-wikipedia",
-      "node:subject:music:eminem-member",
-      "node:subject:music:lady-gaga-gaga-s",
-      "node:subject:music:katy-perry-wikipedia",
-      "node:subject:music:katy-perry-perry-s",
-      "node:subject:music:limp-bizkit-p737",
-      "node:subject:music:limp-bizkit-wikipedia",
-      "node:subject:music:limp-bizkit-records",
-      "node:subject:music:linkin-park-p527",
-      "node:subject:music:linkin-park-park-s",
-      "node:subject:music:nine-inch-nails-wikipedia",
-      "node:subject:music:slipknot-p527",
-      "node:subject:music:slipknot-relationship",
-      "node:subject:music:slipknot-p737",
-      "node:subject:music:look-what-you-made-me-do-song",
-      "node:subject:music:look-what-you-made-me-do-wikipedia",
-      "node:subject:science:mathematics-mathematical",
-      "node:subject:science:mathematics-p361",
-      "node:subject:music:classical-composers-musi-song",
-      "node:subject:music:classical-composers-musi-composed",
-      "node:subject:music:classical-composers-musi-rhythmic",
-      "node:subject:science:wikipedia-mathematics",
-      "node:subject:science:wikipedia-emergence",
-      "node:subject:science:wikipedia-artificial",
-      "node:subject:occult:tarot-divination-astrolo-esoteric",
-      "node:subject:occult:tarot-divination-astrolo-entry",
-      "node:subject:sigil:cinema-tv-mythic-storyte-film",
-      "node:subject:sigil:cinema-tv-mythic-storyte-context",
-      "node:subject:sigil:cinema-tv-mythic-storyte-mirror",
-      "node:subject:sigil:cinema-tv-mythic-storyte-things",
-      "node:subject:deep-history:operation-paperclip",
-      "node:subject:deep-history:operation-intelligence",
-      "node:subject:deep-history:operation-project",
-      "node:subject:music:wikidata-member",
-      "node:subject:music:wikidata-song",
-      "node:subject:music:wikidata-film",
-      "node:subject:apocrypha-myth:flood-creation-cosmogeni-popol",
-      "node:subject:apocrypha-myth:flood-creation-cosmogeni-cyclical",
-      "node:subject:apocrypha-myth:flood-creation-cosmogeni-narrative",
-      "node:subject:apocrypha-myth:flood-creation-cosmogeni-epic",
-      "node:subject:consciousness:descartes-p737",
-      "node:subject:consciousness:descartes-node",
-      "node:subject:uap-strangeness:the-wikipedia-figure",
-      "node:subject:uap-strangeness:the-wikipedia-context",
-      "node:subject:uap-strangeness:the-wikipedia-flying",
-      "node:subject:uap-strangeness:the-wikipedia-school",
-      "node:subject:sacred-geometry:platonic-solids-polyhedr-wikipedia",
-      "node:subject:sacred-geometry:platonic-solids-polyhedr-piscis",
-      "node:subject:sacred-geometry:platonic-solids-polyhedr-cube",
-      "node:subject:ancient-history:wikidata-p361",
-      "node:subject:ancient-history:wikidata-asserts",
-      "node:subject:high-strangeness:wikipedia-figure",
-      "node:subject:high-strangeness:wikipedia-node",
-      "node:subject:high-strangeness:wikipedia-members",
-      "node:subject:religion:wikipedia-contains",
-      "node:subject:religion:wikipedia-mathematics",
-      "node:subject:religion:wikipedia-mithraism",
-      "node:subject:sacred-geometry:wikidata-indicates",
-      "node:subject:sacred-geometry:wikidata-avebury",
-      "node:subject:sacred-geometry:wikidata-p361",
-      "node:subject:deep-history:wikipedia-bridge",
-      "node:subject:deep-history:wikipedia-intelligence",
-      "node:subject:deep-history:wikipedia-context",
-      "node:subject:deep-history:wikipedia-contains",
-      "node:subject:occult:wikipedia-mormon",
-      "node:subject:occult:wikipedia-context",
-      "node:subject:deep-history:wikidata-institute",
-      "node:subject:deep-history:wikidata-q123637",
-      "node:subject:occult:wikidata-p737",
-      "node:subject:music:dolly-parton-label-associated",
-      "node:subject:music:dolly-parton-label-signed",
-      "node:subject:music:dolly-parton-label-parton-s",
-      "node:subject:music:lady-gaga-wikidata-label",
-      "node:subject:music:lady-gaga-wikidata-gaga-s",
-      "node:subject:music:lady-gaga-wikidata-p737",
-      "node:subject:music:lady-gaga-wikidata-song",
-      "node:subject:music:limp-bizkit-p527-member",
-      "node:subject:music:limp-bizkit-p527-musical",
-      "node:subject:music:nine-inch-nails-wikidata-label",
-      "node:subject:music:nine-inch-nails-wikidata-p737",
-      "node:subject:science:wikipedia-bridge-mathematics",
-      "node:subject:science:wikipedia-bridge-emergence",
-      "node:subject:occult:tarot-divination-astrolo-names",
-      "node:subject:occult:tarot-divination-astrolo-magic",
-      "node:subject:music:wikidata-korn-p527",
-      "node:subject:music:wikidata-korn-label",
-      "node:subject:consciousness:neuroscience-brain-perce-sciences",
-      "node:subject:consciousness:neuroscience-brain-perce-society",
-      "node:subject:history:wikipedia-context-recognition",
-      "node:subject:history:wikipedia-hop-2-artificial",
-      "node:subject:history:wikipedia-hop-2-automated",
-      "node:subject:history:wikipedia-hop-2-will",
-      "node:subject:history:wikipedia-hop-2-clinical",
-      "node:subject:history:wikipedia-link-altman",
-      "node:subject:history:wikipedia-link-dario",
-      "node:subject:sacred-geometry:wikidata-architecture-asserts",
-      "node:subject:sacred-geometry:wikidata-architecture-indicates",
-      "node:subject:occult:wikipedia-bridge-joseph",
-      "node:subject:occult:wikipedia-bridge-page",
-      "node:subject:occult:wikidata-p527-includes",
-      "node:subject:occult:wikidata-p527-contains",
-      "node:subject:religion:wikidata-p361",
-      "node:subject:religion:wikidata-p737",
-      "node:subject:music:eminem-q5608-p264",
-      "node:subject:music:eminem-q5608-p463",
-      "node:subject:music:lady-gaga-wikipedia-perry",
-      "node:subject:music:lady-gaga-wikipedia-link",
-      "node:subject:music:lady-gaga-wikipedia-taylor",
-      "node:subject:history:wikipedia-link-topic-recognition",
-      "node:subject:history:wikipedia-link-topic-cars",
-      "node:subject:history:wikipedia-link-topic-automated",
-      "node:subject:high-strangeness:the-demonic-realm",
-      "node:subject:silas:the-throne",
-      "node:subject:occult:necromancy",
-      "node:subject:sigil:literature-comics-worldbuilding",
-      "node:subject:ancient-history:motif",
-      "node:subject:ancient-history:atlantis",
-      "node:subject:apocrypha-myth:vedas",
-      "node:subject:consciousness:motif",
-      "node:subject:sacred-geometry:musica",
-      "node:subject:sacred-geometry:alchemy",
-      "node:subject:sacred-geometry:pascal",
-      "node:subject:apocrypha-myth:hopi",
-      "node:subject:sacred-geometry:wikipedia",
-      "node:subject:apocrypha-myth:greek",
-      "node:subject:ancient-history:sirius",
-      "node:scout:bcnd-00d3076c21dcad3f",
-      "node:scout:bcnd-0951367b9e042fba",
-      "node:scout:bcnd-0ab0685fd7540f24",
-      "node:scout:bcnd-0bdfbf2962b40044",
-      "node:scout:bcnd-0c02796bde595475",
-      "node:scout:bcnd-0f4e67204d3c9656",
-      "node:scout:bcnd-15afd972bd06fdad",
-      "node:scout:bcnd-1a694cc443aca989",
-      "node:scout:bcnd-1be82e72cf0d7c21",
-      "node:scout:bcnd-1bed9031ee5d4ea6",
-      "node:scout:bcnd-1cb6c88d1099c2d1",
-      "node:scout:bcnd-1d5cf1cd15e7d3e4",
-      "node:scout:bcnd-1fe9f7b8faf45e2e",
-      "node:scout:bcnd-29ada6e68f8f32fd",
-      "node:scout:bcnd-29dd7f9c2e6fded3",
-      "node:scout:bcnd-2d826c53bf574e21",
-      "node:scout:bcnd-2f9809b1d944ff5a",
-      "node:scout:bcnd-306229163b56226e",
-      "node:scout:bcnd-30890d1e8c05912a",
-      "node:scout:bcnd-311a868e0580bd5e",
-      "node:scout:bcnd-3122a3c66963007d",
-      "node:scout:bcnd-31e47e0debff06cc",
-      "node:scout:bcnd-3293e804dc93f8aa",
-      "node:scout:bcnd-336d65bec35ada88",
-      "node:scout:bcnd-387eebe07aa751f3",
-      "node:scout:bcnd-38c4b19503aa3e02",
-      "node:scout:bcnd-39344d446e1db5b3",
-      "node:scout:bcnd-3adbda1eed00afd8",
-      "node:scout:bcnd-3d70346255c039f3",
-      "node:scout:bcnd-407eb3152139822d",
-      "node:scout:bcnd-466a672d5aee9f24",
-      "node:scout:bcnd-481abf5b1e73f09a",
-      "node:scout:bcnd-487a905db843f272",
-      "node:scout:bcnd-4a2425c187e930b0",
-      "node:scout:bcnd-4b09cc5c6e07e229",
-      "node:scout:bcnd-4b4d394b88eccda6",
-      "node:scout:bcnd-548f93546d97d03a",
-      "node:scout:bcnd-62c7ff84c73c91ec",
-      "node:scout:bcnd-672d343e1df225df",
-      "node:scout:bcnd-69f0e78298f97330",
-      "node:scout:bcnd-6c8df687a8c73009",
-      "node:scout:bcnd-6efeebc0efddf83c",
-      "node:scout:bcnd-6f55130f94474d75",
-      "node:scout:bcnd-736c5112d81e9ec1",
-      "node:scout:bcnd-73f8aedf6b4aa2b8",
-      "node:scout:bcnd-7511c76e4ca8ca43",
-      "node:scout:bcnd-7f27f8b4b463b7b3",
-      "node:scout:bcnd-84e2a9d0c84596b4",
-      "node:scout:bcnd-8eb543eb2876dfc2",
-      "node:scout:bcnd-920d7f5a69758cd6",
-      "node:scout:bcnd-993600a02b19fa33",
-      "node:scout:bcnd-9af86b9f77c7148a",
-      "node:scout:bcnd-a06fded6c9c5ffae",
-      "node:scout:bcnd-a3162e0463b67ca7",
-      "node:scout:bcnd-b08f93da9bbdcc1f",
-      "node:scout:bcnd-b680456883c99ff1",
-      "node:scout:bcnd-c023c97780640be2",
-      "node:scout:bcnd-c18e2c07e0c8255b",
-      "node:scout:bcnd-c5333ba4eba1affe",
-      "node:scout:bcnd-c56d01aa58b85cbf",
-      "node:scout:bcnd-c8adeb7ec8f9a64c",
-      "node:scout:bcnd-c9a7fe8e90ccdf4c",
-      "node:scout:bcnd-cd906f391521791f",
-      "node:scout:bcnd-cdb9d3aa76ec806b",
-      "node:scout:bcnd-d7f53d74a70e97a1",
-      "node:scout:bcnd-dc7806cb5baa8467",
-      "node:scout:bcnd-dddc36000105c09f",
-      "node:scout:bcnd-df678c5a3fbbdf9e",
-      "node:scout:bcnd-e2748e054fe96729",
-      "node:scout:bcnd-0726317cd1341646",
-      "node:scout:bcnd-07e24df46589c783",
-      "node:scout:bcnd-0969bbb74ba3dc0b",
-      "node:scout:bcnd-0ac0e9a37a403201",
-      "node:scout:bcnd-0b71a652e14177c8",
-      "node:scout:bcnd-0d147b76995d6611",
-      "node:scout:bcnd-0de2344b7e002db2",
-      "node:scout:bcnd-0e0493527c9468ae",
-      "node:scout:bcnd-11d26263cb2bc9ef",
-      "node:scout:bcnd-1296189cf5b03581",
-      "node:scout:bcnd-13e1cc4be4616cfd",
-      "node:scout:bcnd-1406c9e640384296",
-      "node:scout:bcnd-142f191595232fd2",
-      "node:scout:bcnd-14622ab5e4631995",
-      "node:scout:bcnd-166d78eba8729f6c",
-      "node:scout:bcnd-1b083430e790d9c5",
-      "node:scout:bcnd-1cd1a36991f34bec",
-      "node:scout:bcnd-1d3a8f51996ef5a0",
-      "node:scout:bcnd-1d94e8aea1570753",
-      "node:scout:bcnd-1f10a6918d52926d",
-      "node:scout:bcnd-1f9bcade59ed9caf",
-      "node:scout:bcnd-1fc267dfaee81113",
-      "node:scout:bcnd-20618e3334f491b3",
-      "node:scout:bcnd-21025290f7d0848c",
-      "node:scout:bcnd-254edca386fc00ca",
-      "node:scout:bcnd-258f2a6593cbd73d",
-      "node:scout:bcnd-26a2f9edb890fa6c",
-      "node:scout:bcnd-2ab8ee0b1684461b",
-      "node:scout:bcnd-2cb0deb434a7b1da",
-      "node:scout:bcnd-2e7ae64e57afbeaa",
-      "node:scout:bcnd-2ec380b568269001",
-      "node:scout:bcnd-2f40dc9861dec46c",
-      "node:scout:bcnd-30e1e74a1b829d46",
-      "node:scout:bcnd-321f9b722e3fa69c",
-      "node:scout:bcnd-336e04ef870d90a2",
-      "node:scout:bcnd-359eaf0a7727446c",
-      "node:scout:bcnd-38a8d62cea14b655",
-      "node:scout:bcnd-3a65857d0cbef387",
-      "node:scout:bcnd-3c3c7876fb31a2b4",
-      "node:scout:bcnd-3d0951d1f6198c7e",
-      "node:scout:bcnd-3dabade035dd557d",
-      "node:scout:bcnd-3fb5eb2c6d87bad1",
-      "node:scout:bcnd-4141603a86c7bb1c",
-      "node:scout:bcnd-444336a5d5d581df",
-      "node:scout:bcnd-45b20690edf9e95a",
-      "node:scout:bcnd-4734868b462c4d1b",
-      "node:scout:bcnd-4928835de1740de7",
-      "node:scout:bcnd-4a9697f580dfde51",
-      "node:scout:bcnd-4b4ec86eb7d5c8a2",
-      "node:scout:bcnd-4e225149d9d5c9d5",
-      "node:scout:bcnd-55d6767c46a5fb3b",
-      "node:scout:bcnd-5c3655318fd189f8",
-      "node:scout:bcnd-5cd6517070a66151",
-      "node:scout:bcnd-5ecb0833dc2d83e4",
-      "node:scout:bcnd-5fb2c8c5545cfb27",
-      "node:scout:bcnd-63f067fc6ed61df4",
-      "node:scout:bcnd-645688a4d8b605dd",
-      "node:scout:bcnd-67177b88f4072dc6",
-      "node:scout:bcnd-6766fd36bc762b58",
-      "node:scout:bcnd-6ed6bbf9c0a40085",
-      "node:scout:bcnd-6f1c524f70ba6951",
-      "node:scout:bcnd-715d77c3b80e0d04",
-      "node:scout:bcnd-7b004f187d6b8fcc",
-      "node:scout:bcnd-7f610d9af84c0398",
-      "node:scout:bcnd-81bc4b65fb992495",
-      "node:scout:bcnd-84cc1b34058e2a95",
-      "node:scout:bcnd-9134e5b605bbb408",
-      "node:scout:bcnd-92950737666be4e2",
-      "node:scout:bcnd-94b60ce511623fa7",
-      "node:scout:bcnd-956bfa5cedf7253e",
-      "node:scout:bcnd-95c55b56e808715d",
-      "node:scout:bcnd-9ac4c163d065e38e",
-      "node:scout:bcnd-a0d4a1ade1874cf3",
-      "node:scout:bcnd-af1e5d66118f1296",
-      "node:scout:bcnd-b40b45eb9c2c8850",
-      "node:scout:bcnd-b5ae9f46a9a7387c",
-      "node:scout:bcnd-c10065b61fd3729e",
-      "node:scout:bcnd-c2c63ae11832f84e",
-      "node:scout:bcnd-c2c805c2deb9e7bc",
-      "node:scout:bcnd-c5d03f009be11f9d",
-      "node:scout:bcnd-c752afc50b720296",
-      "node:scout:bcnd-cb149b9bf95f5f3e",
-      "node:scout:bcnd-cc77489491950aa5",
-      "node:scout:bcnd-d297e62892a604cd",
-      "node:scout:bcnd-d400b44c46cceade",
-      "node:scout:bcnd-df3ca655836efc76",
-      "node:scout:bcnd-e1e8493030290c49",
-      "node:scout:bcnd-025fbc4108fc3680",
-      "node:scout:bcnd-026df07ffbbed303",
-      "node:scout:bcnd-03883d3cfa6d43e4",
-      "node:scout:bcnd-056e59b796ca3750",
-      "node:scout:bcnd-068c21e807080831",
-      "node:scout:bcnd-07f19d8a027cb4f7",
-      "node:scout:bcnd-0a4095ba5450451f",
-      "node:scout:bcnd-0cac347471343776",
-      "node:scout:bcnd-17820c4290310358",
-      "node:scout:bcnd-1a59eb171a87c2c7",
-      "node:scout:bcnd-1e421dbb7794d440",
-      "node:scout:bcnd-22716f356cfab385",
-      "node:scout:bcnd-27e9314907c2a736",
-      "node:scout:bcnd-2b8a0f3cad6aaa45",
-      "node:scout:bcnd-2c0f54682476ba90",
-      "node:scout:bcnd-2e5d90ae5d258e35",
-      "node:scout:bcnd-30f0c80ed4c96a0e",
-      "node:scout:bcnd-43ed510ce995a11a",
-      "node:scout:bcnd-52d0cde356b4077c",
-      "node:scout:bcnd-530357124dba0063",
-      "node:scout:bcnd-530c76ffee00c3d3",
-      "node:scout:bcnd-546e176fd1e1e519",
-      "node:scout:bcnd-61b2ca197586d1d6",
-      "node:scout:bcnd-6792544c933fa7f8",
-      "node:scout:bcnd-69bd2d22955e77bc",
-      "node:scout:bcnd-6dc319d314b946fb",
-      "node:scout:bcnd-70ca98385f846c16",
-      "node:scout:bcnd-79a5379b177d3fbb",
-      "node:scout:bcnd-8042f2109e1f9654",
-      "node:scout:bcnd-8a8292ecc309856c",
-      "node:scout:bcnd-8b65d28b6866d33b",
-      "node:scout:bcnd-a43b417619d65eda",
-      "node:scout:bcnd-b63468df92e21c3b",
-      "node:scout:bcnd-b7cf7d10b116c022",
-      "node:scout:bcnd-d1b22a9baae064d1",
-      "node:scout:bcnd-d4973b113eff2d36",
-      "node:scout:bcnd-d71617db397c772b",
-      "node:scout:bcnd-d78be4ae84bbd0b8",
-      "node:scout:bcnd-03f60bc3848bd1e4",
-      "node:scout:bcnd-05166828a92f4b05",
-      "node:scout:bcnd-0586532fe86e3b18",
-      "node:scout:bcnd-093a8489560fcb6f",
-      "node:scout:bcnd-0c60adfb61f20edb",
-      "node:scout:bcnd-0dea9c8328b67b2c",
-      "node:scout:bcnd-106b8e6c70d288b4",
-      "node:scout:bcnd-11726ff705f3bb57",
-      "node:scout:bcnd-147ab6faa0843be1",
-      "node:scout:bcnd-19df789c1ce1c8ac",
-      "node:scout:bcnd-22008e78a11e4b03",
-      "node:scout:bcnd-269b225a364cdda1",
-      "node:scout:bcnd-287f04016eea4f20",
-      "node:scout:bcnd-29cc0309ad30f082",
-      "node:scout:bcnd-2adf91bab3ad2089",
-      "node:scout:bcnd-2b9db9ea51faebe5",
-      "node:scout:bcnd-2c78aadaf02476d3",
-      "node:scout:bcnd-2e05a971bc024316",
-      "node:scout:bcnd-333f7bcbcd29b4e1",
-      "node:scout:bcnd-33e580eff66b592d",
-      "node:scout:bcnd-366de3fb5a141032",
-      "node:scout:bcnd-36d8156953660a13",
-      "node:scout:bcnd-37879b1363c18f25",
-      "node:scout:bcnd-380f2d8fb6483f30",
-      "node:scout:bcnd-3823eb034fd19325",
-      "node:scout:bcnd-38b09265f57fb541"
+      "node:subject:music:2017-the-old-taylor-is-d-includes",
+      "node:subject:music:2017-the-old-taylor-is-d-band",
+      "node:subject:music:limp-bizkit-p527-member-includes",
+      "node:subject:music:limp-bizkit-p527-member-band",
+      "node:subject:occult:wikidata-p527-includes-indicates",
+      "node:subject:occult:wikidata-p527-includes-nephi",
+      "node:scout:bcnd-ea17ee7eed3484fd",
+      "node:scout:bcnd-ebfb1b6c603e228e",
+      "node:scout:bcnd-da953a0669e4e530",
+      "node:scout:bcnd-dbdc922acae532b2",
+      "node:scout:bcnd-ea1bb73f2a0f4dd9",
+      "node:scout:bcnd-eaf6a979d22a8948",
+      "node:scout:bcnd-eb7d4bca85c82d64",
+      "node:scout:bcnd-d76822429fbc84e2",
+      "node:scout:bcnd-d858b4f49e87da5d",
+      "node:scout:bcnd-d9a81743ea5fb457",
+      "node:scout:bcnd-d9f198e98b6cd6bc",
+      "node:scout:bcnd-da28146f3714ac61",
+      "node:scout:bcnd-da9e167bf6f74bea",
+      "node:scout:bcnd-dad1424df7a76405",
+      "node:scout:bcnd-db98086e94b0bc15",
+      "node:scout:bcnd-dbdee4afa82d76a3",
+      "node:scout:bcnd-dbed36c6e2afccc5",
+      "node:scout:bcnd-dc018bb0325f61c4",
+      "node:scout:bcnd-dc0e67513d9a2362",
+      "node:scout:bcnd-e8ca9ebe9b542b57",
+      "node:scout:bcnd-e8ff8ef900eaf5ce",
+      "node:scout:bcnd-ea13d525034fe884",
+      "node:scout:bcnd-eb7b0644f1fb45c4",
+      "node:scout:bcnd-ebef7c68fa959822",
+      "node:scout:bcnd-ec0970b6f2ac9319",
+      "node:scout:bcnd-ec1bf08351ca6a8c",
+      "node:scout:bcnd-eca0bfff92362e6e",
+      "node:scout:bcnd-ecab069b21c14ad4",
+      "node:scout:bcnd-ebc59e93c570c674",
+      "node:scout:bcnd-e90dfa1600f8f9a7",
+      "node:scout:bcnd-d8f8cc8ce4bef3c9",
+      "node:scout:bcnd-d9cdd3da036c0438",
+      "node:scout:bcnd-dbf113b835c1cee6",
+      "node:scout:bcnd-eaf32f1cf2793fe8",
+      "node:scout:bcnd-eb225749f5011046",
+      "node:scout:bcnd-e9cab77a5ae097f5",
+      "link:subject:consciousness:savant|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:deep-history:gobekli-tepe-megaliths|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:religion:thelema-crowley-liber|music:tradition/thelema|cross-corpus collision",
+      "link:subject:sacred-geometry:pythagoreanism|subject:music:the-samaveda|cross-corpus collision"
     ],
-    "note": "1524 real change(s) since the previous snapshot.",
+    "note": "47 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -118022,6 +118490,16 @@
         "created_at": "2026-12-23T06:00:30Z"
       },
       {
+        "id": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "corpus": "science",
+        "title": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas and techniques as a part of a magical m",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare",
+        "summary": "Carroll and Ray Sherwin are key figures in the emergence of Austin Osman Spare's ideas as part of a magical movement known as chaos magic.",
+        "created_at": "2026-12-23T06:45:35Z"
+      },
+      {
         "id": "cell-anchor-scout-fact-orfree-0117df0697fa1762",
         "corpus": "occult",
         "title": "Gardnerian Wicca, founded by Gerald Gardner in the 1950s, uses the pentagram and other ritual sigils in its Book of Shadows, linking Wicca to the occult corpus.",
@@ -118060,16 +118538,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Ordo_Templi_Orientis",
         "summary": "Crowley's 1904 Book of the Law inspired Jimmy Page, who bought Boleskine House in 1970 and used Thelemic themes in Led Zeppelin.",
         "created_at": "2026-12-23T04:11:26Z"
-      },
-      {
-        "id": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "corpus": "occult",
-        "title": "Chaos magic, developed in the 1970s by Peter J. Carroll and Ray Sherwin, links to the consciousness corpus through William S. Burroughs' cut-up technique used for 'breaking down the barriers that surround consciousness'.",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
-        "summary": "William S. Burroughs used cut-up techniques to break down barriers surrounding consciousness, linking chaos magic to consciousness studies.",
-        "created_at": "2026-12-22T07:32:00Z"
       },
       {
         "id": "cell-anchor-sigil-claim-33",
@@ -120186,7 +120654,7 @@
         "corpus": "science",
         "title": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas and techniques as a part of a magical movement loosely referred to as chaos magic.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=science | hop=2",
         "created_at": "2026-12-20T13:08:58Z"
@@ -120872,16 +121340,6 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
-        "id": "cell-echo-orfree-2bea4f3272c8c6bb",
-        "corpus": "apocrypha-myth",
-        "title": "Comparative mythology identifies shared structural motifs—such as the dying-and-rising god and flood narratives—across apocryphal texts like the Gospel of Philip and ancient Near Eastern myths such as the Epic of Gilgamesh (c. 2100 BCE), linking apocrypha-myth to ancient-history through philological and archaeological source texts.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Comparative_mythology",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=ancient-history | lead=topicseed-apocrypha-myth-aempcklbihgb | snippet=Comparative mythology is the comparison of myths from different cultures in an attempt to identify shared themes and characteristics.",
-        "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
         "id": "cell-echo-orfree-2d297da2a199a2d7",
         "corpus": "music",
         "title": "Beyoncé's Super Bowl XLVII halftime show on February 3, 2013 featured a Destiny's Child reunion with Kelly Rowland and Michelle Williams, linking the pop music event to the group's 1997 formation and their Columbia Records discography.",
@@ -120900,16 +121358,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=occult | lead=bcnd-295cacdc94d3a2ba | snippet=Enochian magic is a system of ceremonial magic based on the evocation and commanding of various spirits. It is based on the 16th-century writings of Dr. John Dee and Edward Kelley.",
         "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-320358a13fc8e9a3",
-        "corpus": "uap-strangeness",
-        "title": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, a declassified UFO investigation program later studied in consciousness research for its role in shaping public perception of anomalous aerial phenomena.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/J._Allen_Hynek",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=consciousness | lead=topicseed-uap-strangeness-ecgcominjeob | snippet=Hynek served as scientific adviser to UFO studies undertaken by the U.S. Air Force under three consecutive names: Project Sign (1947–1949), Project Grudge (1949–1952), and Project Blue Book (1952 to 1969).",
-        "created_at": "2026-12-22T02:10:10Z"
       },
       {
         "id": "cell-echo-orfree-33ca3da21f5ff242",
@@ -121432,6 +121880,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-7487481312fb3768",
+        "corpus": "uap-strangeness",
+        "title": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness to the consciousness corpus through documented psychological effects on witnesses.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=consciousness | lead=hop2-uap-strangeness-orfree-8264425ebe3f6ba7 | snippet=The Rendlesham Forest incident was a series of reported sightings of unexplained lights near RAF Woodbridge in Suffolk, England, over several days in late December 1980",
+        "created_at": "2026-12-22T01:07:18Z"
+      },
+      {
         "id": "cell-echo-orfree-74ced1a87153d92d",
         "corpus": "deep-history",
         "title": "Hermeticism, rooted in Hellenistic Egypt (c. 2nd-3rd century CE) and revived by the 15th-century Florentine Platonic Academy under Marsilio Ficino, connects ancient religious texts (Corpus Hermeticum) to deep-history intellectual transmission.",
@@ -121590,6 +122048,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-a06fded6c9c5ffae | snippet=Recent research points to the relevance of the default mode network, while the anterior insula seems to play a role in the ineffability subjective certainty induced by mystical experiences.",
         "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
+        "id": "cell-echo-orfree-8a42fad7f9d4a9c8",
+        "corpus": "sigil",
+        "title": "The Sigillum Dei Aemeth, a magical seal described by John Dee and Edward Kelley in their Enochian workings (1582–1587), combines alchemical symbolism with sigil magic, featuring the names of God and angels arranged in concentric circles and heptagons.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Alchemy",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-fd366cd4b8e40cf1 | snippet=Alexandria acted as a melting pot for philosophies of Pythagoreanism, Platonism, Stoicism, and Gnosticism that formed the origin of alchemy's character.",
+        "created_at": "2026-12-22T02:10:10Z"
       },
       {
         "id": "cell-echo-orfree-8b97e725a4ad192a",
@@ -122189,6 +122657,16 @@
         "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=consciousness | lead=bcnd-714a361f5d934b81 | snippet=Burroughs used his cut-ups for \"political warfare, scientific research, personal therapy, magical divination, and conjuration\".",
+        "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-def58a47b8f5a580",
+        "corpus": "sigil",
+        "title": "The Sigillum Dei Aemeth, a magical seal described by John Dee and Edward Kelley in the late 16th century, is a key sigil in Enochian magic, which draws heavily on Hermetic and occult traditions.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-d0c05e31165b0b8f | snippet=In Late Antiquity, Hermetism emerged in parallel with early Christianity, Gnosticism, Neoplatonism, the Chaldaean Oracles, and late Orphic and Pythagorean literature.",
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
@@ -123052,16 +123530,6 @@
         "score": 0.5526,
         "evidence_quote": "Wikipedia article 'Nag Hammadi library' links to 'Thelema'",
         "matched_term": "nag hammadi"
-      },
-      {
-        "id": "bond-201821c8a934",
-        "from_cell": "cell-echo-orfree-3f51270ac8c7cd9b",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.7941,
-        "evidence_quote": "Chaos magic, developed in the 1970s by Peter J. Carroll and Ray Sherwin, links to the consciousness corpus through William S. Burroughs' cut-up technique used for 'breaking down the barriers that surround consciousness'.",
-        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-203d6f24ca79",
@@ -124094,6 +124562,16 @@
         "matched_term": "religion"
       },
       {
+        "id": "bond-6030f40ec625",
+        "from_cell": "cell-echo-orfree-dd633de245a9f9b0",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5595,
+        "evidence_quote": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, explicitly adopts William S. Burroughs' cut-up technique as a method of magical divination and",
+        "matched_term": "ray sherwin"
+      },
+      {
         "id": "bond-60bbb593c2bf",
         "from_cell": "cell-echo-orfree-3948b49e47274245",
         "to_cell": "cell-echo-bcnd-568f09b99d9cd7a9",
@@ -124112,6 +124590,16 @@
         "score": 0.5366,
         "evidence_quote": "Wikipedia article 'Slipknot (band)' links to 'Nine Inch Nails'; context: They were also influenced by punk and new wave bands such as Black Flag, Dead Kennedys,",
         "matched_term": "inch nails"
+      },
+      {
+        "id": "bond-61b5e86a05bc",
+        "from_cell": "cell-echo-orfree-3e2c18c85516b1d7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5541,
+        "evidence_quote": "to chaos magic, a modern occult system formalized in the late 20th century by Peter J. Carroll and Ray Sherwin through the Illuminates of Thanateros (founded 1978/1980s).",
+        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-629a600d3da6",
@@ -124182,16 +124670,6 @@
         "score": 0.5833,
         "evidence_quote": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' co-authored the 2012 paper 'ImageNet Classification with",
         "matched_term": "geoffrey hinton"
-      },
-      {
-        "id": "bond-66ec0cd29698",
-        "from_cell": "cell-echo-orfree-3e2c18c85516b1d7",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5641,
-        "evidence_quote": "to chaos magic, a modern occult system formalized in the late 20th century by Peter J. Carroll and Ray Sherwin through the Illuminates of Thanateros (founded 1978/1980s).",
-        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-675c12f954c8",
@@ -124372,16 +124850,6 @@
         "score": 0.5513,
         "evidence_quote": "Anton LaVey's The Satanic Bible (published 1969) codified LaVeyan Satanism and includes Enochian keys and sigils drawn from John Dee and Edward Kelley's 16th-century occult",
         "matched_term": "laveyan satanism"
-      },
-      {
-        "id": "bond-6d4af66f4bc9",
-        "from_cell": "cell-echo-orfree-320358a13fc8e9a3",
-        "to_cell": "cell-anchor-scout-fact-orfree-070c3e41279cc7f4",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5455,
-        "evidence_quote": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, a declassified UFO investigation program later studied in",
-        "matched_term": "air force"
       },
       {
         "id": "bond-6dc8543c55ab",
@@ -124574,16 +125042,6 @@
         "matched_term": "near eastern"
       },
       {
-        "id": "bond-76b3a8520c04",
-        "from_cell": "cell-echo-orfree-dd633de245a9f9b0",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.625,
-        "evidence_quote": "Chaos magic, formalized in the late 1970s by Peter J. Carroll and Ray Sherwin, explicitly adopts William S. Burroughs' cut-up technique as a method of magical divination and",
-        "matched_term": "ray sherwin"
-      },
-      {
         "id": "bond-7749e51a13f4",
         "from_cell": "cell-echo-orfree-7f4bfe832acdd53c",
         "to_cell": "cell-anchor-scout-fact-bcnd-21025290f7d0848c",
@@ -124724,14 +125182,14 @@
         "matched_term": "michael gazzaniga"
       },
       {
-        "id": "bond-7ccce7143a23",
-        "from_cell": "cell-echo-orfree-2bea4f3272c8c6bb",
-        "to_cell": "cell-anchor-scout-fact-bcnd-499975b40a51d226",
-        "bond_type": "ECHOES",
+        "id": "bond-7c6801a9c8ca",
+        "from_cell": "cell-echo-orfree-8a42fad7f9d4a9c8",
+        "to_cell": "cell-echo-orfree-def58a47b8f5a580",
+        "bond_type": "CORROBORATES",
         "tier": "CANDIDATE",
-        "score": 0.5312,
-        "evidence_quote": "god and flood narratives—across apocryphal texts like the Gospel of Philip and ancient Near Eastern myths such as the Epic of Gilgamesh (c. 2100 BCE), linking apocrypha-myth to ancient-history through",
-        "matched_term": "near eastern"
+        "score": 0.62,
+        "evidence_quote": "The Sigillum Dei Aemeth, a magical seal described by John Dee and Edward Kelley in their Enochian workings (1582–1587), combines alchemical symbolism with sigil magic, featuring the",
+        "matched_term": "edward kelley"
       },
       {
         "id": "bond-7d741ae2aa32",
@@ -124842,6 +125300,16 @@
         "score": 0.587,
         "evidence_quote": "The Hermetic Order of the Golden Dawn was founded in London in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman.",
         "matched_term": "liddell macgregor"
+      },
+      {
+        "id": "bond-86bcb68b6c25",
+        "from_cell": "cell-echo-orfree-7487481312fb3768",
+        "to_cell": "cell-anchor-scout-fact-orfree-070c3e41279cc7f4",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5109,
+        "evidence_quote": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights, linking uap-strangeness",
+        "matched_term": "air force"
       },
       {
         "id": "bond-871659e7a43a",
@@ -124972,16 +125440,6 @@
         "score": 0.629,
         "evidence_quote": "Samuel Liddell MacGregor Mathers co-founded the Hermetic Order of the Golden Dawn in 1888 and translated The Key of Solomon",
         "matched_term": "liddell macgregor"
-      },
-      {
-        "id": "bond-9208819bc9a1",
-        "from_cell": "cell-echo-bcnd-ebc59e93c570c674",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5735,
-        "evidence_quote": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas and techniques as a part of a",
-        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-9266794cfa03",
@@ -125184,16 +125642,6 @@
         "matched_term": "religion"
       },
       {
-        "id": "bond-a1b92243c22a",
-        "from_cell": "cell-echo-orfree-ce0e34de674a7599",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.593,
-        "evidence_quote": "automatic drawing techniques in early 20th-century London, later adopted by chaos magicians such as Ray Sherwin and Peter J. Carroll in the 1970s, linking an artist's occult method to a named magical movement.",
-        "matched_term": "ray sherwin"
-      },
-      {
         "id": "bond-a1bb218e96a0",
         "from_cell": "cell-echo-bcnd-7e244c155c84470d",
         "to_cell": "cell-anchor-scout-fact-bcnd-21025290f7d0848c",
@@ -125374,6 +125822,16 @@
         "matched_term": "jimmy page"
       },
       {
+        "id": "bond-aca87d9cf540",
+        "from_cell": "cell-echo-orfree-82b684d5b391756c",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5581,
+        "evidence_quote": "Chaos magic was formalized in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' (1978) and the founding of the Illuminates of Thanateros (IOT)",
+        "matched_term": "ray sherwin"
+      },
+      {
         "id": "bond-acf369afd152",
         "from_cell": "cell-echo-orfree-c1fef727998ec310",
         "to_cell": "cell-echo-bcnd-2a4a91e8de97a037",
@@ -125522,6 +125980,16 @@
         "score": 0.5465,
         "evidence_quote": "Aleister Crowley's Thelema draws on the Enochian magical system recorded by John Dee and Edward Kelley in the late 16th century, linking occult practice to Renaissance angelic magic documented in Dee's diaries.",
         "matched_term": "edward kelley"
+      },
+      {
+        "id": "bond-b4a2392e1d89",
+        "from_cell": "cell-echo-bcnd-ebc59e93c570c674",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.9474,
+        "evidence_quote": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas and techniques as a part of a",
+        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-b4d6c45db706",
@@ -125912,6 +126380,16 @@
         "score": 0.6071,
         "evidence_quote": "'Emergence' is named in the Wikipedia article 'Indus Valley Civilisation': 2500 BCE) mountain site in the Balochistan province of Pakistan, which gave new insights on the emergence of the Indus Valley Civilisation.",
         "matched_term": "valley civilisation"
+      },
+      {
+        "id": "bond-c6d699b8d56b",
+        "from_cell": "cell-echo-orfree-3f51270ac8c7cd9b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5667,
+        "evidence_quote": "Chaos magic, developed in the 1970s by Peter J. Carroll and Ray Sherwin, links to the consciousness corpus through William S. Burroughs' cut-up technique used for 'breaking down the barriers that surround consciousness'.",
+        "matched_term": "ray sherwin"
       },
       {
         "id": "bond-c78d77318e6a",
@@ -126454,6 +126932,16 @@
         "matched_term": "joseph campbell"
       },
       {
+        "id": "bond-e0368799c623",
+        "from_cell": "cell-echo-orfree-ce0e34de674a7599",
+        "to_cell": "cell-anchor-scout-fact-bcnd-ebc59e93c570c674",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.75,
+        "evidence_quote": "automatic drawing techniques in early 20th-century London, later adopted by chaos magicians such as Ray Sherwin and Peter J. Carroll in the 1970s, linking an artist's occult method to a named magical movement.",
+        "matched_term": "ray sherwin"
+      },
+      {
         "id": "bond-e03a8a0ec7de",
         "from_cell": "cell-echo-bcnd-d71617db397c772b",
         "to_cell": "cell-echo-orfree-0fd130bce835d54f",
@@ -126824,16 +127312,6 @@
         "matched_term": "poetic edda"
       },
       {
-        "id": "bond-f40d84660b2d",
-        "from_cell": "cell-echo-orfree-82b684d5b391756c",
-        "to_cell": "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5667,
-        "evidence_quote": "Chaos magic was formalized in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' (1978) and the founding of the Illuminates of Thanateros (IOT)",
-        "matched_term": "ray sherwin"
-      },
-      {
         "id": "bond-f427650b3197",
         "from_cell": "cell-echo-bcnd-137d031c4e3ef450",
         "to_cell": "cell-echo-bcnd-6f1fd491ffbf9dd7",
@@ -127046,17 +127524,17 @@
           "cell-echo-orfree-070c3e41279cc7f4",
           "cell-echo-orfree-119357c91af2ef1f",
           "cell-echo-orfree-2b0d5db70d13203f",
-          "cell-echo-orfree-320358a13fc8e9a3",
           "cell-echo-orfree-33ca3da21f5ff242",
-          "cell-echo-orfree-3cac1103a13d63c4"
+          "cell-echo-orfree-3cac1103a13d63c4",
+          "cell-echo-orfree-7487481312fb3768"
         ],
         "rung_bond_ids": [
           "bond-dd640e9f4314",
           "bond-4e7ba82666f6",
           "bond-4c1f75775728",
-          "bond-6d4af66f4bc9",
           "bond-32056b720ade",
-          "bond-a59a632fa2f7"
+          "bond-a59a632fa2f7",
+          "bond-86bcb68b6c25"
         ]
       },
       {
@@ -127208,7 +127686,9 @@
           "cell-echo-orfree-22388348c50cd799",
           "cell-echo-orfree-2fe376337bbfb05c",
           "cell-echo-orfree-46ec0a97011ac4d9",
-          "cell-echo-orfree-dc6b3062923190c8"
+          "cell-echo-orfree-8a42fad7f9d4a9c8",
+          "cell-echo-orfree-dc6b3062923190c8",
+          "cell-echo-orfree-def58a47b8f5a580"
         ],
         "rung_bond_ids": [
           "bond-82d573739f31",
@@ -127217,7 +127697,8 @@
           "bond-d17d91b5aa0a",
           "bond-50a509c057e8",
           "bond-b33ca66adf9e",
-          "bond-b254a51096d3"
+          "bond-b254a51096d3",
+          "bond-7c6801a9c8ca"
         ]
       },
       {
@@ -127945,7 +128426,6 @@
         "echo_cells": [
           "cell-echo-bcnd-499975b40a51d226",
           "cell-echo-bcnd-704b2a935f0427fe",
-          "cell-echo-orfree-2bea4f3272c8c6bb",
           "cell-echo-orfree-8c8b624a3a473a2a",
           "cell-echo-orfree-9f1ffaa723543b53",
           "cell-echo-orfree-d2f31b38fcbc26c4"
@@ -127953,7 +128433,6 @@
         "rung_bond_ids": [
           "bond-fba226525bf7",
           "bond-759af98cfeaa",
-          "bond-7ccce7143a23",
           "bond-f1aab776ac08",
           "bond-6771c12e7c1a",
           "bond-4ca39ca5f48d",
@@ -128068,7 +128547,7 @@
         "title": "Motif: ray sherwin",
         "motif": "ray sherwin",
         "anchor_cells": [
-          "cell-anchor-scout-fact-orfree-3f51270ac8c7cd9b"
+          "cell-anchor-scout-fact-bcnd-ebc59e93c570c674"
         ],
         "echo_cells": [
           "cell-echo-bcnd-ebc59e93c570c674",
@@ -128079,12 +128558,12 @@
           "cell-echo-orfree-dd633de245a9f9b0"
         ],
         "rung_bond_ids": [
-          "bond-9208819bc9a1",
-          "bond-66ec0cd29698",
-          "bond-201821c8a934",
-          "bond-f40d84660b2d",
-          "bond-a1b92243c22a",
-          "bond-76b3a8520c04",
+          "bond-b4a2392e1d89",
+          "bond-61b5e86a05bc",
+          "bond-c6d699b8d56b",
+          "bond-aca87d9cf540",
+          "bond-e0368799c623",
+          "bond-6030f40ec625",
           "bond-635f009e008b",
           "bond-a46d75f416d6"
         ]
