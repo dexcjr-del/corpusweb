@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-23T07:00:24Z",
-  "generated_at_et": "2026-12-23 2:00 AM ET",
+  "generated_at_utc": "2026-12-23T07:30:30Z",
+  "generated_at_et": "2026-12-23 2:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "63add33709c91d65930732ba66ebefc7ca99680ab8b64c3103d81c0bd166b120",
+    "corpus_web.db": "dadcb230962dd8fffe37dd6aca1ed81994b1db39da074ecb71cc1b83c0a8b849",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 277
+          "value": 279
         },
         {
           "label": "Drill-down nodes",
-          "value": 461
+          "value": 463
         }
       ],
-      "candidates_targeted": 2233
+      "candidates_targeted": 2382
     },
     {
       "id": "occult",
@@ -436,14 +436,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 327
+          "value": 329
         },
         {
           "label": "Drill-down nodes",
-          "value": 618
+          "value": 620
         }
       ],
-      "candidates_targeted": 1633
+      "candidates_targeted": 1702
     },
     {
       "id": "consciousness",
@@ -462,7 +462,7 @@
           "value": 222
         }
       ],
-      "candidates_targeted": 633
+      "candidates_targeted": 656
     },
     {
       "id": "ancient-history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 174
+          "value": 179
         },
         {
           "label": "Drill-down nodes",
-          "value": 229
+          "value": 234
         }
       ],
-      "candidates_targeted": 666
+      "candidates_targeted": 710
     },
     {
       "id": "uap-strangeness",
@@ -500,7 +500,7 @@
           "value": 194
         }
       ],
-      "candidates_targeted": 417
+      "candidates_targeted": 426
     },
     {
       "id": "apocrypha-myth",
@@ -519,7 +519,7 @@
           "value": 220
         }
       ],
-      "candidates_targeted": 858
+      "candidates_targeted": 887
     },
     {
       "id": "sacred-geometry",
@@ -538,7 +538,7 @@
           "value": 158
         }
       ],
-      "candidates_targeted": 473
+      "candidates_targeted": 483
     },
     {
       "id": "deep-history",
@@ -550,14 +550,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 99
+          "value": 102
         },
         {
           "label": "Drill-down nodes",
-          "value": 144
+          "value": 147
         }
       ],
-      "candidates_targeted": 492
+      "candidates_targeted": 553
     }
   ],
   "bridges": [
@@ -1618,11 +1618,11 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 13043,
-    "web_candidates_ungraded": 10249,
+    "web_candidates_total": 13441,
+    "web_candidates_ungraded": 10606,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 7385,
+      "node_breadcrumber": 7783,
       "openalex_biblical_science": 123,
       "openrouter_free_intake": 4531,
       "oracle_discovery_mission": 787,
@@ -1630,21 +1630,21 @@
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
-      "unassigned": 1029,
+      "unassigned": 1033,
       "music": 1866,
       "sigil": 1149,
       "science": 498,
       "silas": 22,
       "half-life": 291,
-      "religion": 2233,
-      "occult": 1633,
+      "religion": 2382,
+      "occult": 1702,
       "technology": 4,
-      "consciousness": 633,
-      "ancient-history": 666,
-      "sacred-geometry": 473,
-      "apocrypha-myth": 858,
-      "deep-history": 492,
-      "uap-strangeness": 417,
+      "consciousness": 656,
+      "ancient-history": 710,
+      "sacred-geometry": 483,
+      "apocrypha-myth": 887,
+      "deep-history": 553,
+      "uap-strangeness": 426,
       "time": 14,
       "pop": 10,
       "history": 11,
@@ -1652,9 +1652,9 @@
       "neolithic": 2,
       "retired-source-archive (routed into topical corpora)": 626
     },
-    "web_candidates_latest_ingest_utc": "2026-12-23T06:55:10Z",
-    "web_scout_facts_total": 2469,
-    "web_scout_facts_graded": 2468,
+    "web_candidates_latest_ingest_utc": "2026-12-23T07:18:20Z",
+    "web_scout_facts_total": 2512,
+    "web_scout_facts_graded": 2511,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 22,
@@ -26389,308 +26389,738 @@
       "graded_at": "2026-12-23T06:42:28Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+    },
+    {
+      "id": "bcnd-ecc723cd5347cc18",
+      "title": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Nirvana' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-ed4a7ce660417aea",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Primus' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-ed65ec044dd5595e",
+      "title": "Wikidata Q17036527 states 'Something's Coming (song)' composer 'Leonard Bernstein' (P86)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q17036527"
+    },
+    {
+      "id": "bcnd-edbcb238953553a6",
+      "title": "Wikidata Q41300 states 'Knights Templar' has part 'Knight of the Order of the Temple' (P527)",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q41300"
+    },
+    {
+      "id": "bcnd-ee31ddf01ed3dd40",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' has part 'Jay Weinberg' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-ee7f2164f59f9c41",
+      "title": "Wikidata Q104934 states 'Fundamental interaction' has part 'electromagnetic interaction' (P527)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q104934"
+    },
+    {
+      "id": "bcnd-ee89e4d84b7fd901",
+      "title": "Hop-2 bridge 'Destiny's Child' links to 'Lady Gaga' on Wikipedia: Destiny's Child has been cited as a musical influence or source of inspiration by several musical acts, such as Rihanna, Lady Gaga, Meghan Trainor, Fifth ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child"
+    },
+    {
+      "id": "bcnd-eebfa0d643a9d19f",
+      "title": "Wikidata Q298255 states 'Rob Zombie' record label 'Geffen Records' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q298255"
+    },
+    {
+      "id": "bcnd-efc645bc07ffd269",
+      "title": "Wikipedia article 'Taylor Swift' links to 'Hybrid Theory'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Swift"
+    },
+    {
+      "id": "bcnd-efdcbbf585f94fa2",
+      "title": "Hop-2 bridge 'Prince (musician)' links to 'Beyoncé' on Wikipedia: On February 8, 2004, Prince appeared at the 46th Annual Grammy Awards with Beyoncé.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prince_%28musician%29"
+    },
+    {
+      "id": "bcnd-f005cad76bc22869",
+      "title": "Hop-2 bridge 'Tool (band)' links to 'Korn' on Wikipedia: Sean Richardson of The Boston Phoenix sees System of a Down, Deftones, and Korn as examples of Tool's \"towering influence\" on the genre.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+    },
+    {
+      "id": "bcnd-f052dffa46581070",
+      "title": "Wikidata Q1354917 states 'MIT Computer Science and Artificial Intelligence Laboratory' has part 'Laboratory for Computer Science' (P527)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1354917"
+    },
+    {
+      "id": "bcnd-f109893d709ad4ca",
+      "title": "Wikipedia article 'Geoffrey Hinton' links to 'Demis Hassabis'; context: In 2021, he received the Dickson Prize in Science from the Carnegie Mellon University and in 2022 the Princess of Asturias Award in the Scientific R",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "bcnd-f1160f11a68cb1bf",
+      "title": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Limp Bizkit' on Wikipedia: Kiedis said the Red Hot Chili Peppers were early to combine \"hardcore funk and hip-hop-style vocals\", and suggested that they had influenced Limp ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers"
+    },
+    {
+      "id": "bcnd-f13ae21b22c6226e",
+      "title": "Wikidata Q164240 states 'Megalith' has part 'menhir' (P527)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q164240"
+    },
+    {
+      "id": "bcnd-f1415883eeae61b0",
+      "title": "Wikidata Q57384 states 'Wernher von Braun' influenced by 'Hermann Oberth' (P737)",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q57384"
+    },
+    {
+      "id": "bcnd-f1aa072543367612",
+      "title": "Wikipedia article 'Marilyn Manson' links to 'Lady Gaga'; context: He performed vocals on the Chew Fu GhettoHouse Fix remix of Lady Gaga's \"LoveGame\", which was featured as a b-side on the song's single in 2008.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson"
+    },
+    {
+      "id": "bcnd-f1d4bd7cfc20b328",
+      "title": "'Indus script' is named in the Wikipedia article 'Indus Valley Civilisation': The Harappan language is not directly attested, and its affiliations are uncertain, as the Indus script has remained undeciphered.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+    },
+    {
+      "id": "bcnd-f1dc19846aa926b2",
+      "title": "Wikidata Q11660 states 'Artificial intelligence' has part 'ethical artificial intelligence' (P527)",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11660"
+    },
+    {
+      "id": "bcnd-f20cc64adf8c4b75",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Korn' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-f21f3c752d28efe6",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Fred Sablan' (2010-07–2014)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "bcnd-f351e4919781d299",
+      "title": "Wikipedia article 'Anthroposophy' links to 'Solomon'; context: Steiner also believed that there were two different Jesus children involved in the Incarnation of the Christ: one child descended from Solomon, as described ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anthroposophy"
+    },
+    {
+      "id": "bcnd-f3524d50583028a2",
+      "title": "Wikidata Q285268 states 'Eye of Providence' has part 'triangle' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q285268"
+    },
+    {
+      "id": "bcnd-f3a632f8ae2f36a6",
+      "title": "Wikidata Q164240 states 'Megalith' has part 'cist' (P527)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q164240"
+    },
+    {
+      "id": "bcnd-f4e73b794ca9be81",
+      "title": "'Fundamental physics' is named in the Wikipedia article 'Nima Arkani-Hamed': In 2012 he was an inaugural awardee of the Breakthrough Prize in Fundamental Physics, the creation of physicist and internet entrepreneur, Yuri",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed"
+    },
+    {
+      "id": "bcnd-f4f6f4221f327c8a",
+      "title": "Hop-2 (via existing node 'religious-experience'): Wikipedia 'Mystical or religious experience' links/names 'Ancient Mesopotamian religion'",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience"
+    },
+    {
+      "id": "bcnd-f56c543eea506031",
+      "title": "Wikidata Q395 states 'Mathematics' has part 'geometry' (P527)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q395"
+    },
+    {
+      "id": "bcnd-f56e65848d968eae",
+      "title": "Wikipedia article 'Geoffrey Hinton' links to 'Optical character recognition'",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+    },
+    {
+      "id": "bcnd-f65069bff01d81bf",
+      "title": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Faith No More' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:00:30Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q240767"
+    },
+    {
+      "id": "bcnd-f6599c0ffb3d2000",
+      "title": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Number 33' on Wikipedia: The record failed to chart in the United Kingdom and Europe, but climbed to number 33 in Australia.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers"
+    },
+    {
+      "id": "bcnd-f69c9f2f1c5526cb",
+      "title": "Hop-2 (via existing node 'Reliably completing long software/reasoning tasks'): Wikipedia 'Artificial intelligence' links/names 'Demis Hassabis': AI may be able to advance science and find solutions for serious problems: ",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "id": "bcnd-f6a62b0354af5e97",
+      "title": "Hop-2 bridge 'Hermann Oberth' links to 'Mathematics' on Wikipedia: Oberth studied and worked in Germany and Romania, teaching physics and mathematics while developing his early theories of rocketry.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermann_Oberth"
+    },
+    {
+      "id": "bcnd-f6eff2e03c3adbd2",
+      "title": "Wikidata Q164240 states 'Megalith' has part 'dolmen' (P527)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q164240"
+    },
+    {
+      "id": "bcnd-f70fad9016b2b0fe",
+      "title": "Wikidata Q395 states 'Mathematics' has part 'arithmetic' (P527)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q395"
+    },
+    {
+      "id": "bcnd-f749ea7281761327",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'C‐Minus'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/ac865b2e-bba8-4f5a-8756-dd40d5e39f46"
+    },
+    {
+      "id": "bcnd-f74ebd4d759c5189",
+      "title": "Wikidata Q669000 states 'Estonian mythology' part of 'Estonian folklore' (P361)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q669000"
+    },
+    {
+      "id": "bcnd-f753b7b0c021f876",
+      "title": "Hop-2 bridge 'Ars Notoria' links to 'Alchemy' on Wikipedia: This derivative text borrows heavily from the glossed version (Version B), the Ars Brevis, the Ars Nova, and the Agrippa compilation, though it presents new mat",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ars_Notoria"
+    },
+    {
+      "id": "bcnd-f7732f01fced396a",
+      "title": "Wikidata Q188766 states 'Judas (Lady Gaga song)' composer 'RedOne' (P86)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q188766"
+    },
+    {
+      "id": "bcnd-f7b002ec9dfaab55",
+      "title": "Wikidata Q42493 states 'Katy Perry' record label 'The Island Def Jam Music Group' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q42493"
+    },
+    {
+      "id": "bcnd-f7c5fc9be6c6a2ef",
+      "title": "Hop-2 bridge 'Symbolic artificial intelligence' links to 'Machine translation' on Wikipedia: A revolution came in 2012, when a number of people, including a team of researchers working with Hinton, worked out a way to us",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence"
+    },
+    {
+      "id": "bcnd-f83ef7434b30c695",
+      "title": "Wikidata Q3409 states 'Sirius' has part 'Sirius A' (P527)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3409"
+    },
+    {
+      "id": "bcnd-f855c292a4fdd011",
+      "title": "Wikipedia article 'Rodney Brooks' links to 'Artificial intelligence'; context: He was a Panasonic Professor of Robotics at the Massachusetts Institute of Technology and former director of the MIT Computer Science and Art",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+    },
+    {
+      "id": "bcnd-f8a1e27749a53124",
+      "title": "Wikidata Q92894 states 'Geoffrey Hinton' member of 'Royal Society of Canada' (P463)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-23T07:15:31Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q92894"
     }
   ],
   "recent_candidates": [
     {
-      "id": "odm-d9eff366ef9f1b39",
-      "title": "Danny Lohner",
-      "url": "https://en.wikipedia.org/wiki/Danny_Lohner",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
+      "id": "bcnd-02738208a096f6e9",
+      "title": "Wikipedia article 'Sea Peoples' links to 'Late Bronze Age collapse'",
+      "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-657848e3cf7b9497",
-      "title": "The Hand That Feeds",
-      "url": "https://en.wikipedia.org/wiki/The_Hand_That_Feeds",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
+      "id": "bcnd-378ea1970fd73768",
+      "title": "Hop-2 bridge 'Late Bronze Age' links to 'Emergence' on Wikipedia: The last implication is that there may have been an emergence of infectious diseases that evolved into a more virulent form in the met",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-fd4131ea9c44558d",
-      "title": "Nine Inch Nails",
-      "url": "https://doi.org/10.1093/gmo/9781561592630.article.a2257715",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
+      "id": "bcnd-3b720f19a5478399",
+      "title": "Wikidata Q1059758 states 'Late Bronze Age collapse' part of 'Late Bronze Age' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q1059758",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-331dda2dec29ff1a",
-      "title": "[Eat Your Heart Out]",
-      "url": "https://doi.org/10.5040/9798216408536.ch-028",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
+      "id": "bcnd-3ebe802628c8da23",
+      "title": "Hop-2 bridge 'Late Bronze Age' links to 'Mathematics' on Wikipedia: Societies in the region laid the foundations for astronomy, mathematics, and astrology.",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-a97cc6765540da34",
-      "title": "The Hero with a Thousand Faces",
-      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-49771090beaf9f24",
+      "title": "Hop-2 bridge 'Late Bronze Age' links to 'Sea Peoples' on Wikipedia: After 1180 BC, amid general turmoil in the Levant, which is conjectured to have been associated with the sudden arrival of the Sea P",
+      "url": "https://en.wikipedia.org/wiki/Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-905720043f4882d8",
+      "title": "'Sea Peoples' is named in the Wikipedia article 'Late Bronze Age collapse': These include climate change, earthquakes and volcanic eruptions, droughts, epidemic disease, invasions by the Sea Peoples, ",
+      "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-e64437a82f0ff7b0",
+      "title": "Hop-2 (via existing node 'Sea Peoples'): Wikipedia 'Sea Peoples' links/names 'Emergence': The Sea Peoples and the Philistines: a course at Penn State Egyptians, Canaanites, and Philistines in the Peri",
+      "url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "cand:person/late-bronze-age",
+      "title": "Late Bronze Age",
+      "url": "https://en.wikipedia.org/wiki/Late_Bronze_Age",
+      "channel": "node_breadcrumber",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-16f00804ff30b7b7",
+      "title": "Wikidata Q606110 states 'Samudra Manthana' part of 'Hindu mythology' (P361)",
+      "url": "https://www.wikidata.org/wiki/Q606110",
+      "channel": "node_breadcrumber",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-9ed0e31715740812",
-      "title": "2016 United States Senate election in Louisiana",
-      "url": "https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_Louisiana",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-62381b4d1624cced",
+      "title": "Hop-2 bridge 'Hindu mythology' links to 'Resonance' on Wikipedia: These media portrayals have reinforced the \"profound emotional and psychological resonance\" that epics like Ramayana and Mahabharata h",
+      "url": "https://en.wikipedia.org/wiki/Hindu_mythology",
+      "channel": "node_breadcrumber",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-3045c6bfb691b8b2",
-      "title": "From a Primary Source: Interview with Dr. Joseph Renzulli",
-      "url": "https://doi.org/10.48163/rseus.2022.10196-109",
-      "channel": "oracle_discovery_mission",
+      "id": "cand:person/hindu-mythology",
+      "title": "Hindu mythology",
+      "url": "https://en.wikipedia.org/wiki/Hindu_mythology",
+      "channel": "node_breadcrumber",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-e09ad152ba9c6a3b",
-      "title": "Joseph Morder, the “Filmateur”: An Interview with Joseph Morder",
-      "url": "https://doi.org/10.5040/9781628929935.ch-016",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
+      "id": "bcnd-04d2147f2bae38c8",
+      "title": "Motif/figure 'occult' is referenced in the Wikipedia article 'Harold E. Puthoff': In the 1970s he pivoted to promoting pseudoscientific and occult ideas relating to  remote viewing that were widely cr",
+      "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-19b9239c62cee209",
-      "title": "Haitian mythology",
-      "url": "https://en.wikipedia.org/wiki/Haitian_mythology",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-0c659f5684cdad6a",
+      "title": "Wikipedia article 'Russell Targ' links to 'Harold E. Puthoff'",
+      "url": "https://en.wikipedia.org/wiki/Russell_Targ",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-1e579cbd6b4ed19c",
+      "title": "Hop-2 (via existing node 'Russell Targ'): Wikipedia 'Russell Targ' links/names 'Spiritualism (beliefs)'",
+      "url": "https://en.wikipedia.org/wiki/Russell_Targ",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-3420daea6e6fcee9",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Harold E. Puthoff': Since the 1990s, Puthoff has been involved in ufology, and has claimed that UFOs are of extraterrestrial origin.",
+      "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-5e5324a2f7969282",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Harold E. Puthoff': Since the 1990s, Puthoff has been involved in ufology, and has claimed that UFOs are of extraterrestrial origin.",
+      "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-e79cd748572c579c",
+      "title": "'Russell Targ' is named in the Wikipedia article 'Harold E. Puthoff': In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, c",
+      "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
+      "channel": "node_breadcrumber",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-347d1718542284da",
+      "title": "'Warren Commission' is named in the Wikipedia article 'President John F. Kennedy Assassination Records Collection Act of 1992': When the act was passed in 1992, 98 percent of all Warren Commission doc",
+      "url": "https://en.wikipedia.org/wiki/President_John_F._Kennedy_Assassination_Records_Collection_Act_of_1992",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-36d8a70274da7e3c",
+      "title": "Wikidata Q722319 states 'Warren Commission' has part 'Richard Russell Jr.' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q722319",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-848d6c62bf7efca2",
+      "title": "Wikidata Q722319 states 'Warren Commission' has part 'John Sherman Cooper' (P527)",
+      "url": "https://www.wikidata.org/wiki/Q722319",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-d46a6230234542d1",
+      "title": "Wikipedia article 'Warren Commission' links to 'President John F. Kennedy Assassination Records Collection Act of 1992'",
+      "url": "https://en.wikipedia.org/wiki/Warren_Commission",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "cand:person/john-sherman-cooper",
+      "title": "John Sherman Cooper",
+      "url": "https://en.wikipedia.org/wiki/John_Sherman_Cooper",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "cand:person/richard-russell-jr",
+      "title": "Richard Russell Jr.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Russell_Jr.",
+      "channel": "node_breadcrumber",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T07:18:20Z"
+    },
+    {
+      "id": "bcnd-11fe86456c895b77",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Moloch': This includes television appearances in Stargate SG1 as an alien villain, in Buffy the Vampire Slayer, Supernatural, and Sleep",
+      "url": "https://en.wikipedia.org/wiki/Moloch",
+      "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-b5b01f6e04b4e6e4",
-      "title": "Manbo (Vodou)",
-      "url": "https://en.wikipedia.org/wiki/Manbo_%28Vodou%29",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-50549eb8d8d43be4",
+      "title": "'Tophet' is named in the Wikipedia article 'Moloch': In 2 Kings, Moloch is associated with the tophet in the valley of Gehenna when it is destroyed by king Josiah: And he defiled Topheth, which is in ",
+      "url": "https://en.wikipedia.org/wiki/Moloch",
+      "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-9a8623b77ab72de9",
-      "title": "The Haiti-New Orleans Vodou Connection: Zora Neale Hurston as Initiate-Observer",
-      "url": "https://doi.org/10.1057/9780312376208_8",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-7ac4cbff391dd963",
+      "title": "Wikipedia article 'Moloch' links to 'Solomon'; context: In 1 Kings, Solomon is portrayed as introducing the cult of Moloch to Jerusalem: Then did Solomon build a high place for Chemosh the detestation",
+      "url": "https://en.wikipedia.org/wiki/Moloch",
+      "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-cb7b3c2dca29fe7a",
-      "title": "5 Haitian Vodou",
-      "url": "https://doi.org/10.5771/9781498508353-65",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-7b1089b70dbe2670",
+      "title": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Moloch': This includes television appearances in Stargate SG1 as an alien villain, in Buffy the Vampire Slayer, Supernatural, and Sleep",
+      "url": "https://en.wikipedia.org/wiki/Moloch",
+      "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-5057c1efc4ab93b2",
-      "title": "Marilyn Manson discography",
-      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_discography",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-6ef4c892d578cb47",
-      "title": "Marilyn Manson (band)",
-      "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-fa970993e5fc327e",
-      "title": "Constructing the Antichrist as Superstar: Marilyn Manson and the Mechanics of Eschatological Narrative",
-      "url": "https://doi.org/10.21153/ps2017vol3no1art651",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-35a732628141c48b",
-      "title": "Antichrist: An Analysis",
-      "url": "https://doi.org/10.3828/liverpool/9781906733414.003.0002",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-164694f43bd9ace2",
-      "title": "Muharraq",
-      "url": "https://en.wikipedia.org/wiki/Muharraq",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-2e23ea0cc6332cac",
-      "title": "List of airports in Saint Pierre and Miquelon",
-      "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Saint_Pierre_and_Miquelon",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-21595600443b379b",
-      "title": "Interview with Molly Greene",
-      "url": "https://doi.org/10.1080/19448950902724299",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-248970df2a17bf5a",
-      "title": "Sharing Archaeological Data: The Distributed Archive Method",
-      "url": "https://doi.org/10.1086/nea20361334",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-423dbd9214a2657f",
-      "title": "Joseph Campbell",
-      "url": "https://en.wikipedia.org/wiki/Joseph_Campbell",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-c2b8ea647fdd291b",
-      "title": "The Hero with a Thousand Faces",
-      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-1d78d5bc63e07100",
-      "title": "Connection Cues: Activating the Norms and Habits of Social Connectedness",
-      "url": "https://doi.org/10.1111/comt.12090",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-7bbea01267108b66",
-      "title": "Crossover Connection, Protein",
-      "url": "https://doi.org/10.1002/0471684228.egp02895",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-ffd5de17b4271d23",
-      "title": "Chico Hamilton",
-      "url": "https://en.wikipedia.org/wiki/Chico_Hamilton",
-      "channel": "oracle_discovery_mission",
+      "id": "bcnd-b243b552e1539ebe",
+      "title": "Wikipedia article 'Tophet' links to 'Moloch'; context: Traditionally, the sacrifices have been ascribed to a god named Moloch.",
+      "url": "https://en.wikipedia.org/wiki/Tophet",
+      "channel": "node_breadcrumber",
       "target_corpus": "occult",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-e793f4052fedd2ee",
-      "title": "Canadian country music",
-      "url": "https://en.wikipedia.org/wiki/Canadian_country_music",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
+      "id": "bcnd-006198c8eaa39bb4",
+      "title": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Chinese folk religion'",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     },
     {
-      "id": "odm-1625a52ae37b43f1",
-      "title": "[189] List of African ships, Bristol",
-      "url": "https://doi.org/10.1093/oseo/instance.00164545",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
+      "id": "bcnd-17b74f2a989db404",
+      "title": "'Salem witch trials' is referenced in the Wikipedia article 'Korean shamanism': Underwood defined mudang as \"witch\" in his English-Korean Dictionary.",
+      "url": "https://en.wikipedia.org/wiki/Korean_shamanism",
+      "channel": "node_breadcrumber",
+      "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-4eefa3a14c0d876f",
-      "title": "Africa and the West: The French Connection",
-      "url": "https://doi.org/10.4324/9780429046339-4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-c608d0ec5f450b1a",
-      "title": "Dwarf (folklore)",
-      "url": "https://en.wikipedia.org/wiki/Dwarf_%28folklore%29",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
-    },
-    {
-      "id": "odm-8e0462d02f109f71",
-      "title": "Old Norse",
-      "url": "https://en.wikipedia.org/wiki/Old_Norse",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "dna-graph",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-23T06:55:10Z"
+      "ingested_at": "2026-12-23T07:18:20Z"
     }
   ],
   "discovery_engine": {
@@ -26730,36 +27160,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 5445,
+      "nodes": 5494,
       "cells": 404,
-      "links": 1288,
-      "cross_links": 1194,
+      "links": 1291,
+      "cross_links": 1197,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 1190
+        "CANDIDATE": 1193
       },
       "by_corpus": {
         "silas": 198,
-        "science": 301,
-        "history": 171,
-        "music": 740,
-        "sigil": 347,
+        "science": 309,
+        "history": 179,
+        "music": 758,
+        "sigil": 350,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 270,
         "conspiracy": 85,
-        "religion": 461,
-        "occult": 618,
+        "religion": 463,
+        "occult": 620,
         "consciousness": 222,
-        "ancient-history": 229,
+        "ancient-history": 234,
         "uap-strangeness": 194,
         "apocrypha-myth": 220,
         "sacred-geometry": 158,
-        "deep-history": 144
+        "deep-history": 147
       }
     },
     "nodes": [
@@ -26806,6 +27236,7 @@
           "subject:science:quantum-physics-mechanics",
           "subject:science:astrophysics-exoplanets-cosmology",
           "subject:science:biology-genetics-neuroscience",
+          "subject:science:wikidata",
           "science:person/penrose",
           "science:symbol/double-helix",
           "science:symbol/spiral",
@@ -26831,7 +27262,6 @@
           "subject:science:isaac-newton",
           "subject:science:stonehenge",
           "subject:science:nature",
-          "subject:science:wikidata",
           "science:event/2",
           "science:motif/emergence",
           "science:motif/resonance",
@@ -26952,6 +27382,7 @@
           "sigil:group:motifs",
           "sigil:group:traditions",
           "sigil:group:claims",
+          "sigil:symbol/wormhole_bridge",
           "subject:sigil:cinema-tv-mythic-motifs",
           "subject:sigil:symbols-heraldry-semiotics",
           "sigil:motif/child_who_sees",
@@ -26969,7 +27400,6 @@
           "sigil:symbol/ouroboros",
           "sigil:symbol/sigil",
           "sigil:symbol/tree",
-          "sigil:symbol/wormhole_bridge",
           "sigil:tradition/chaos_magic",
           "sigil:tradition/gnosticism",
           "sigil:tradition/hermeticism",
@@ -59989,6 +60419,20 @@
         ]
       },
       {
+        "id": "sigil:symbol/wormhole_bridge",
+        "corpus": "sigil",
+        "kind": "sub_corpus",
+        "name": "The Wormhole / Bridge",
+        "parent": "sigil",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · sigil:symbol/wormhole_bridge",
+        "children": [
+          "subject:sigil:the-wormhole-bridge-number",
+          "subject:sigil:the-wormhole-bridge-gnosticism",
+          "scout:bcnd-45443dfc2f038637"
+        ]
+      },
+      {
         "id": "subject:consciousness:quantum-consciousness-orch-or",
         "corpus": "consciousness",
         "kind": "sub_corpus",
@@ -60063,7 +60507,9 @@
           "subject:music:classical-composers-musi-rhythmic",
           "scout:bcnd-12bc8e7abd01a7de",
           "scout:bcnd-dfc063acc0a4488d",
-          "scout:bcnd-d9a81743ea5fb457"
+          "scout:bcnd-d9a81743ea5fb457",
+          "scout:bcnd-ed65ec044dd5595e",
+          "scout:bcnd-f7732f01fced396a"
         ]
       },
       {
@@ -60121,7 +60567,8 @@
           "scout:bcnd-a2cc05c97be944a0",
           "scout:bcnd-b090597b5a8d484c",
           "scout:bcnd-bbcb6bc8ff6c17d8",
-          "scout:bcnd-c2ab09409609ba83"
+          "scout:bcnd-c2ab09409609ba83",
+          "scout:bcnd-f351e4919781d299"
         ]
       },
       {
@@ -60160,7 +60607,8 @@
           "scout:bcnd-6b027ad0d51b2f5f",
           "scout:bcnd-6bfde01f94b3c997",
           "scout:bcnd-91e07681188dde97",
-          "scout:bcnd-e05d01575eec807a"
+          "scout:bcnd-e05d01575eec807a",
+          "scout:bcnd-f052dffa46581070"
         ]
       },
       {
@@ -60211,7 +60659,8 @@
           "scout:bcnd-9ed4a9fbddba158a",
           "scout:bcnd-b9151071a9330ec1",
           "scout:bcnd-c1f5532459276d74",
-          "scout:bcnd-d2ea7f0184aabeee"
+          "scout:bcnd-d2ea7f0184aabeee",
+          "scout:bcnd-f4e73b794ca9be81"
         ]
       },
       {
@@ -60300,7 +60749,8 @@
           "scout:bcnd-de2bf7e39dae21d3",
           "scout:bcnd-dbdee4afa82d76a3",
           "scout:bcnd-dc018bb0325f61c4",
-          "scout:bcnd-eb7b0644f1fb45c4"
+          "scout:bcnd-eb7b0644f1fb45c4",
+          "scout:bcnd-efdcbbf585f94fa2"
         ]
       },
       {
@@ -60369,7 +60819,8 @@
           "scout:bcnd-8dbab02ff7f7863d",
           "scout:bcnd-9da8a1bd47140234",
           "scout:bcnd-b00e694e8ea8413c",
-          "scout:bcnd-b4fe3b4a25d9f876"
+          "scout:bcnd-b4fe3b4a25d9f876",
+          "scout:bcnd-f753b7b0c021f876"
         ]
       },
       {
@@ -60635,7 +61086,12 @@
           "scout:bcnd-da9e167bf6f74bea",
           "scout:bcnd-dad1424df7a76405",
           "scout:bcnd-ec1bf08351ca6a8c",
-          "scout:bcnd-ecab069b21c14ad4"
+          "scout:bcnd-ecab069b21c14ad4",
+          "scout:bcnd-efc645bc07ffd269",
+          "scout:bcnd-f005cad76bc22869",
+          "scout:bcnd-f1160f11a68cb1bf",
+          "scout:bcnd-f1aa072543367612",
+          "scout:bcnd-f21f3c752d28efe6"
         ]
       },
       {
@@ -61177,7 +61633,8 @@
           "scout:bcnd-97e84b9044bd74c1",
           "scout:bcnd-a21aa78311f87dbb",
           "scout:bcnd-d4a3851c0d5bb294",
-          "scout:bcnd-eaf6a979d22a8948"
+          "scout:bcnd-eaf6a979d22a8948",
+          "scout:bcnd-f74ebd4d759c5189"
         ]
       },
       {
@@ -61301,7 +61758,10 @@
           "scout:bcnd-7f50fcfe3dc8c501",
           "scout:bcnd-923f3e3f22125f7f",
           "scout:bcnd-a555305ec2ec45ec",
-          "scout:bcnd-c4cc253cb9dac90a"
+          "scout:bcnd-c4cc253cb9dac90a",
+          "scout:bcnd-f13ae21b22c6226e",
+          "scout:bcnd-f3a632f8ae2f36a6",
+          "scout:bcnd-f6eff2e03c3adbd2"
         ]
       },
       {
@@ -61402,7 +61862,8 @@
           "scout:bcnd-8be9628eefc28387",
           "scout:bcnd-c81dbb88a7eea17b",
           "scout:bcnd-d348db6f52bbb8a7",
-          "scout:bcnd-eb225749f5011046"
+          "scout:bcnd-eb225749f5011046",
+          "scout:bcnd-f1d4bd7cfc20b328"
         ]
       },
       {
@@ -61505,7 +61966,8 @@
         "children": [
           "subject:ancient-history:wikidata-p361",
           "subject:ancient-history:wikidata-asserts",
-          "scout:bcnd-ba642a2db7ab37ae"
+          "scout:bcnd-ba642a2db7ab37ae",
+          "scout:bcnd-f83ef7434b30c695"
         ]
       },
       {
@@ -62055,6 +62517,20 @@
         ]
       },
       {
+        "id": "subject:science:wikidata",
+        "corpus": "science",
+        "kind": "sub_corpus",
+        "name": "Wikidata",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:wikidata",
+        "children": [
+          "subject:science:wikidata-p527",
+          "subject:science:wikidata-p361",
+          "scout:bcnd-044bda9b6d048857"
+        ]
+      },
+      {
         "id": "subject:history:wikipedia",
         "corpus": "history",
         "kind": "sub_corpus",
@@ -62294,7 +62770,9 @@
           "scout:bcnd-b1dcce3a9e0e260c",
           "scout:bcnd-d065f29e96971824",
           "scout:bcnd-d43a984e0d746ccc",
-          "scout:bcnd-e8ff8ef900eaf5ce"
+          "scout:bcnd-e8ff8ef900eaf5ce",
+          "scout:bcnd-ecc723cd5347cc18",
+          "scout:bcnd-f65069bff01d81bf"
         ]
       },
       {
@@ -62541,7 +63019,22 @@
           "scout:bcnd-693b6aa309b7e66c",
           "scout:bcnd-81c9ff68c9bb00dd",
           "scout:bcnd-9c634f1cb4ff07f6",
-          "scout:bcnd-ab42197886c76fd8"
+          "scout:bcnd-ab42197886c76fd8",
+          "scout:bcnd-f855c292a4fdd011"
+        ]
+      },
+      {
+        "id": "subject:history:wikipedia-hop-2-artificial",
+        "corpus": "history",
+        "kind": "sub_corpus",
+        "name": "Wikipedia: Hop-2: Artificial",
+        "parent": "subject:history:wikipedia-hop-2",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:wikipedia-hop-2-artificial",
+        "children": [
+          "subject:history:wikipedia-hop-2-artifici-intelligence",
+          "subject:history:wikipedia-hop-2-artifici-self-driving",
+          "scout:bcnd-45888d08865033f3"
         ]
       },
       {
@@ -62939,24 +63432,6 @@
         "parent": "sigil",
         "grade": "DOCUMENTED",
         "cite": "corpus_web_doctrine.db · nodes · sigil:symbol/tree"
-      },
-      {
-        "id": "sigil:symbol/wormhole_bridge",
-        "corpus": "sigil",
-        "kind": "micro_corpus",
-        "name": "The Wormhole / Bridge",
-        "parent": "sigil",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · sigil:symbol/wormhole_bridge",
-        "children": [
-          "scout:bcnd-22b7286f277d147e",
-          "scout:bcnd-45443dfc2f038637",
-          "scout:bcnd-830ac6bc7326def3",
-          "scout:bcnd-915ff9c86ff2cacd",
-          "scout:bcnd-abaa09b4cab5ddbc",
-          "scout:bcnd-b419f7fed8919aec",
-          "scout:bcnd-e11e4c93bfdc9f8e"
-        ]
       },
       {
         "id": "sigil:tradition/chaos_magic",
@@ -64120,7 +64595,8 @@
           "scout:orfree-f4831749cf93e237",
           "scout:orfree-e7692bb87668d9e1",
           "scout:bcnd-17820c4290310358",
-          "scout:bcnd-2e5d90ae5d258e35"
+          "scout:bcnd-2e5d90ae5d258e35",
+          "scout:bcnd-edbcb238953553a6"
         ]
       },
       {
@@ -64644,7 +65120,8 @@
           "scout:orfree-3db69e39b9347696",
           "scout:orfree-f6efaa2829fe9f7e",
           "scout:orfree-820a1fbbe81030b3",
-          "scout:bcnd-d1b22a9baae064d1"
+          "scout:bcnd-d1b22a9baae064d1",
+          "scout:bcnd-f1415883eeae61b0"
         ]
       },
       {
@@ -64908,7 +65385,8 @@
           "scout:orfree-02c8b9751139ef53",
           "scout:bcnd-075101dc530832ac",
           "scout:bcnd-24e65444fb074ed7",
-          "scout:bcnd-b19fa8b8430e6835"
+          "scout:bcnd-b19fa8b8430e6835",
+          "scout:bcnd-f8a1e27749a53124"
         ]
       },
       {
@@ -66674,7 +67152,8 @@
           "scout:orfree-dde084c800d46793",
           "scout:orfree-f6170f1c2e26dbfe",
           "scout:orfree-024599179057ac43",
-          "scout:bcnd-6896819cb1202d71"
+          "scout:bcnd-6896819cb1202d71",
+          "scout:bcnd-f4f6f4221f327c8a"
         ]
       },
       {
@@ -67618,24 +68097,6 @@
         ]
       },
       {
-        "id": "subject:science:wikidata",
-        "corpus": "science",
-        "kind": "micro_corpus",
-        "name": "Wikidata",
-        "parent": "science",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:science:wikidata",
-        "children": [
-          "scout:bcnd-034c8d4141c93b51",
-          "scout:bcnd-044bda9b6d048857",
-          "scout:bcnd-3019d6cc213c83ab",
-          "scout:bcnd-5eefe2aeb66b8446",
-          "scout:bcnd-63c9ab2f8436c27f",
-          "scout:bcnd-88487ac3da81c51c",
-          "scout:bcnd-995541e6830702c6"
-        ]
-      },
-      {
         "id": "subject:silas:wikidata",
         "corpus": "silas",
         "kind": "micro_corpus",
@@ -67732,7 +68193,8 @@
           "scout:bcnd-3c27de269df2f781",
           "scout:bcnd-5dbeaed2bdd590fe",
           "scout:bcnd-8faeb38f15e151af",
-          "scout:bcnd-a9eaa88110b9a1a0"
+          "scout:bcnd-a9eaa88110b9a1a0",
+          "scout:bcnd-f7c5fc9be6c6a2ef"
         ]
       },
       {
@@ -67747,7 +68209,8 @@
           "scout:bcnd-30264ad760a4620d",
           "scout:bcnd-6f9d1e5c035f8e45",
           "scout:bcnd-aa76789920a6aa7f",
-          "scout:bcnd-ac0ef88c2a69e737"
+          "scout:bcnd-ac0ef88c2a69e737",
+          "scout:bcnd-f1dc19846aa926b2"
         ]
       },
       {
@@ -68011,7 +68474,8 @@
           "scout:bcnd-5c38c1ae4bda77b5",
           "scout:bcnd-6d328f3d6fabf4cf",
           "scout:bcnd-76a83259c16cd3b8",
-          "scout:bcnd-979225878306107c"
+          "scout:bcnd-979225878306107c",
+          "scout:bcnd-f7b002ec9dfaab55"
         ]
       },
       {
@@ -68147,7 +68611,9 @@
           "scout:bcnd-9e464bb9ae349cef",
           "scout:bcnd-d7f917445c46b518",
           "scout:bcnd-dc7439314ad1d527",
-          "scout:bcnd-eca0bfff92362e6e"
+          "scout:bcnd-eca0bfff92362e6e",
+          "scout:bcnd-ed4a7ce660417aea",
+          "scout:bcnd-f20cc64adf8c4b75"
         ]
       },
       {
@@ -68818,7 +69284,8 @@
           "scout:bcnd-61b2ca197586d1d6",
           "scout:bcnd-6dc319d314b946fb",
           "scout:bcnd-b7cf7d10b116c022",
-          "scout:bcnd-d4973b113eff2d36"
+          "scout:bcnd-d4973b113eff2d36",
+          "scout:bcnd-f6a62b0354af5e97"
         ]
       },
       {
@@ -68943,7 +69410,8 @@
           "scout:bcnd-59ed8fe3eaeef78c",
           "scout:bcnd-65ae2637a3a3e172",
           "scout:bcnd-8adc69f3559f0fb2",
-          "scout:bcnd-a72329bdb9fed911"
+          "scout:bcnd-a72329bdb9fed911",
+          "scout:bcnd-eebfa0d643a9d19f"
         ]
       },
       {
@@ -69153,7 +69621,8 @@
           "scout:bcnd-739a09201cad2918",
           "scout:bcnd-9cc16ce1ab52154d",
           "scout:bcnd-a13e8f27a12bde88",
-          "scout:bcnd-d785083f7d4bd661"
+          "scout:bcnd-d785083f7d4bd661",
+          "scout:bcnd-f3524d50583028a2"
         ]
       },
       {
@@ -69213,25 +69682,8 @@
           "scout:bcnd-163e0c98d75aebd9",
           "scout:bcnd-767797bcf985def0",
           "scout:bcnd-8c35967fcca84268",
-          "scout:bcnd-cf117f446c2ec89a"
-        ]
-      },
-      {
-        "id": "subject:history:wikipedia-hop-2-artificial",
-        "corpus": "history",
-        "kind": "micro_corpus",
-        "name": "Wikipedia: Hop-2: Artificial",
-        "parent": "subject:history:wikipedia-hop-2",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:history:wikipedia-hop-2-artificial",
-        "children": [
-          "scout:bcnd-388db7c1d69742da",
-          "scout:bcnd-45888d08865033f3",
-          "scout:bcnd-4aace17c655d3ee6",
-          "scout:bcnd-4c940dd79ccc5585",
-          "scout:bcnd-5ed14bb0362e9c0e",
-          "scout:bcnd-bbcfaaa2fac4cd56",
-          "scout:bcnd-ded416c21bc222c6"
+          "scout:bcnd-cf117f446c2ec89a",
+          "scout:bcnd-f109893d709ad4ca"
         ]
       },
       {
@@ -69447,7 +69899,8 @@
         "children": [
           "scout:bcnd-25c41bdc03cd111d",
           "scout:bcnd-7aa4e8f79b4f9f13",
-          "scout:bcnd-e1f69427c80a6afa"
+          "scout:bcnd-e1f69427c80a6afa",
+          "scout:bcnd-ee89e4d84b7fd901"
         ]
       },
       {
@@ -69489,7 +69942,8 @@
           "scout:bcnd-308b31b4cc90a2da",
           "scout:bcnd-47e1b0f193b51dd9",
           "scout:bcnd-656975afef9c4c3a",
-          "scout:bcnd-c0516f67cb30ed14"
+          "scout:bcnd-c0516f67cb30ed14",
+          "scout:bcnd-f56e65848d968eae"
         ]
       },
       {
@@ -69545,7 +69999,8 @@
         "children": [
           "scout:bcnd-24e6ba27d4b2da4d",
           "scout:bcnd-2fcffe46475a4fda",
-          "scout:bcnd-e8ca9ebe9b542b57"
+          "scout:bcnd-e8ca9ebe9b542b57",
+          "scout:bcnd-f749ea7281761327"
         ]
       },
       {
@@ -69575,7 +70030,8 @@
           "scout:bcnd-9a1d79b42b48b37f",
           "scout:bcnd-d430ffbb77c3860d",
           "scout:bcnd-dc0e67513d9a2362",
-          "scout:bcnd-ec0970b6f2ac9319"
+          "scout:bcnd-ec0970b6f2ac9319",
+          "scout:bcnd-ee31ddf01ed3dd40"
         ]
       },
       {
@@ -69605,6 +70061,95 @@
         "children": [
           "scout:bcnd-77cf8d1fd3db5430",
           "scout:bcnd-d8f8cc8ce4bef3c9"
+        ]
+      },
+      {
+        "id": "subject:science:wikidata-p527",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Wikidata: P527",
+        "parent": "subject:science:wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:wikidata-p527",
+        "children": [
+          "scout:bcnd-034c8d4141c93b51",
+          "scout:bcnd-3019d6cc213c83ab",
+          "scout:bcnd-995541e6830702c6",
+          "scout:bcnd-ee7f2164f59f9c41",
+          "scout:bcnd-f56c543eea506031",
+          "scout:bcnd-f70fad9016b2b0fe"
+        ]
+      },
+      {
+        "id": "subject:science:wikidata-p361",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Wikidata: P361",
+        "parent": "subject:science:wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:wikidata-p361",
+        "children": [
+          "scout:bcnd-5eefe2aeb66b8446",
+          "scout:bcnd-63c9ab2f8436c27f",
+          "scout:bcnd-88487ac3da81c51c"
+        ]
+      },
+      {
+        "id": "subject:sigil:the-wormhole-bridge-number",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "The Wormhole / Bridge: Number",
+        "parent": "sigil:symbol/wormhole_bridge",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:the-wormhole-bridge-number",
+        "children": [
+          "scout:bcnd-830ac6bc7326def3",
+          "scout:bcnd-b419f7fed8919aec",
+          "scout:bcnd-e11e4c93bfdc9f8e",
+          "scout:bcnd-f6599c0ffb3d2000"
+        ]
+      },
+      {
+        "id": "subject:sigil:the-wormhole-bridge-gnosticism",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "The Wormhole / Bridge: Gnosticism",
+        "parent": "sigil:symbol/wormhole_bridge",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:the-wormhole-bridge-gnosticism",
+        "children": [
+          "scout:bcnd-22b7286f277d147e",
+          "scout:bcnd-915ff9c86ff2cacd",
+          "scout:bcnd-abaa09b4cab5ddbc"
+        ]
+      },
+      {
+        "id": "subject:history:wikipedia-hop-2-artifici-intelligence",
+        "corpus": "history",
+        "kind": "micro_corpus",
+        "name": "Wikipedia: Hop-2: Artificial: Intelligence",
+        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:wikipedia-hop-2-artifici-intelligence",
+        "children": [
+          "scout:bcnd-388db7c1d69742da",
+          "scout:bcnd-4aace17c655d3ee6",
+          "scout:bcnd-4c940dd79ccc5585",
+          "scout:bcnd-5ed14bb0362e9c0e",
+          "scout:bcnd-f69c9f2f1c5526cb"
+        ]
+      },
+      {
+        "id": "subject:history:wikipedia-hop-2-artifici-self-driving",
+        "corpus": "history",
+        "kind": "micro_corpus",
+        "name": "Wikipedia: Hop-2: Artificial: Self-Driving",
+        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:wikipedia-hop-2-artifici-self-driving",
+        "children": [
+          "scout:bcnd-bbcfaaa2fac4cd56",
+          "scout:bcnd-ded416c21bc222c6"
         ]
       },
       {
@@ -75735,6 +76280,39 @@
         "url": "https://www.wikidata.org/wiki/Q123637"
       },
       {
+        "id": "scout:bcnd-edbcb238953553a6",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q41300 states 'Knights Templar' has part 'Knight of the Order of the Temple' (P527)",
+        "parent": "subject:deep-history:the-knights-templar",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-edbcb238953553a6",
+        "url": "https://www.wikidata.org/wiki/Q41300"
+      },
+      {
+        "id": "scout:bcnd-f1415883eeae61b0",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q57384 states 'Wernher von Braun' influenced by 'Hermann Oberth' (P737)",
+        "parent": "subject:deep-history:wernher",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1415883eeae61b0",
+        "url": "https://www.wikidata.org/wiki/Q57384"
+      },
+      {
+        "id": "scout:bcnd-f6a62b0354af5e97",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Hermann Oberth' links to 'Mathematics' on Wikipedia: Oberth studied and worked in Germany and Romania, teaching physics and mathematics while developing his early the",
+        "parent": "subject:deep-history:wikipedia-bridge",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f6a62b0354af5e97",
+        "url": "https://en.wikipedia.org/wiki/Hermann_Oberth"
+      },
+      {
         "id": "scout:orfree-de6a1e96e312ef8b",
         "corpus": "uap-strangeness",
         "kind": "scout-fact",
@@ -80386,6 +80964,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-eb7d4bca85c82d64",
         "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+      },
+      {
+        "id": "scout:bcnd-f4f6f4221f327c8a",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Hop-2 (via existing node 'religious-experience'): Wikipedia 'Mystical or religious experience' links/names 'Ancient Mesopotamian religion'",
+        "parent": "subject:religion:near-eastern-mesopotamia-babylonian",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f4f6f4221f327c8a",
+        "url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience"
+      },
+      {
+        "id": "scout:bcnd-f74ebd4d759c5189",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Wikidata Q669000 states 'Estonian mythology' part of 'Estonian folklore' (P361)",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f74ebd4d759c5189",
+        "url": "https://www.wikidata.org/wiki/Q669000"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -86460,6 +87060,204 @@
         "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
       },
       {
+        "id": "scout:bcnd-ecc723cd5347cc18",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Nirvana' (P737)",
+        "parent": "subject:music:limp-bizkit-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ecc723cd5347cc18",
+        "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-ed4a7ce660417aea",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Primus' (P737)",
+        "parent": "subject:music:slipknot-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ed4a7ce660417aea",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-ed65ec044dd5595e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q17036527 states 'Something's Coming (song)' composer 'Leonard Bernstein' (P86)",
+        "parent": "subject:music:classical-composers-math",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ed65ec044dd5595e",
+        "url": "https://www.wikidata.org/wiki/Q17036527"
+      },
+      {
+        "id": "scout:bcnd-ee31ddf01ed3dd40",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' has part 'Jay Weinberg' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-band",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ee31ddf01ed3dd40",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-ee89e4d84b7fd901",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Destiny's Child' links to 'Lady Gaga' on Wikipedia: Destiny's Child has been cited as a musical influence or source of inspiration by several musical acts, such as Ri",
+        "parent": "subject:music:lady-gaga-wikipedia-perry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ee89e4d84b7fd901",
+        "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child"
+      },
+      {
+        "id": "scout:bcnd-eebfa0d643a9d19f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q298255 states 'Rob Zombie' record label 'Geffen Records' (P264)",
+        "parent": "subject:music:dolly-parton-label-associated",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eebfa0d643a9d19f",
+        "url": "https://www.wikidata.org/wiki/Q298255"
+      },
+      {
+        "id": "scout:bcnd-efc645bc07ffd269",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Taylor Swift' links to 'Hybrid Theory'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-efc645bc07ffd269",
+        "url": "https://en.wikipedia.org/wiki/Taylor_Swift"
+      },
+      {
+        "id": "scout:bcnd-efdcbbf585f94fa2",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Prince (musician)' links to 'Beyoncé' on Wikipedia: On February 8, 2004, Prince appeared at the 46th Annual Grammy Awards with Beyoncé.",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-efdcbbf585f94fa2",
+        "url": "https://en.wikipedia.org/wiki/Prince_%28musician%29"
+      },
+      {
+        "id": "scout:bcnd-f005cad76bc22869",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Tool (band)' links to 'Korn' on Wikipedia: Sean Richardson of The Boston Phoenix sees System of a Down, Deftones, and Korn as examples of Tool's \"towering influence\" ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f005cad76bc22869",
+        "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-f1160f11a68cb1bf",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Limp Bizkit' on Wikipedia: Kiedis said the Red Hot Chili Peppers were early to combine \"hardcore funk and hip-hop-style vocals\", and ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1160f11a68cb1bf",
+        "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers"
+      },
+      {
+        "id": "scout:bcnd-f1aa072543367612",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Marilyn Manson' links to 'Lady Gaga'; context: He performed vocals on the Chew Fu GhettoHouse Fix remix of Lady Gaga's \"LoveGame\", which was featured as a b-side",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1aa072543367612",
+        "url": "https://en.wikipedia.org/wiki/Marilyn_Manson"
+      },
+      {
+        "id": "scout:bcnd-f20cc64adf8c4b75",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Korn' (P737)",
+        "parent": "subject:music:slipknot-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f20cc64adf8c4b75",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-f21f3c752d28efe6",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Fred Sablan' (2010-07–2014)",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f21f3c752d28efe6",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+      },
+      {
+        "id": "scout:bcnd-f3524d50583028a2",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q285268 states 'Eye of Providence' has part 'triangle' (P527)",
+        "parent": "subject:music:wikidata-korn-p527",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f3524d50583028a2",
+        "url": "https://www.wikidata.org/wiki/Q285268"
+      },
+      {
+        "id": "scout:bcnd-f65069bff01d81bf",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Faith No More' (P737)",
+        "parent": "subject:music:limp-bizkit-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f65069bff01d81bf",
+        "url": "https://www.wikidata.org/wiki/Q240767"
+      },
+      {
+        "id": "scout:bcnd-f749ea7281761327",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'C‐Minus'",
+        "parent": "subject:music:2017-the-old-taylor-is-d-band",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f749ea7281761327",
+        "url": "https://musicbrainz.org/artist/ac865b2e-bba8-4f5a-8756-dd40d5e39f46"
+      },
+      {
+        "id": "scout:bcnd-f7732f01fced396a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q188766 states 'Judas (Lady Gaga song)' composer 'RedOne' (P86)",
+        "parent": "subject:music:classical-composers-math",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f7732f01fced396a",
+        "url": "https://www.wikidata.org/wiki/Q188766"
+      },
+      {
+        "id": "scout:bcnd-f7b002ec9dfaab55",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q42493 states 'Katy Perry' record label 'The Island Def Jam Music Group' (P264)",
+        "parent": "subject:music:katy-perry-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f7b002ec9dfaab55",
+        "url": "https://www.wikidata.org/wiki/Q42493"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -87564,7 +88362,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q104934 states 'Fundamental interaction' has part 'gravity' (P527)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p527",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-034c8d4141c93b51",
@@ -87850,7 +88648,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q104934 states 'Fundamental interaction' has part 'strong interaction' (P527)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p527",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-3019d6cc213c83ab",
@@ -88048,7 +88846,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q403004 states 'Docking (molecular)' part of 'bioinformatics' (P361)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p361",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-5eefe2aeb66b8446",
@@ -88070,7 +88868,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q30612 states 'Clinical trial' part of 'drug development' (P361)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p361",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-63c9ab2f8436c27f",
@@ -88191,7 +88989,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q30612 states 'Clinical trial' part of 'clinical research' (P361)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p361",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-88487ac3da81c51c",
@@ -88290,7 +89088,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Wikidata Q104934 states 'Fundamental interaction' has part 'weak interaction' (P527)",
-        "parent": "subject:science:wikidata",
+        "parent": "subject:science:wikidata-p527",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-995541e6830702c6",
@@ -88493,6 +89291,72 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-ebc59e93c570c674",
         "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+      },
+      {
+        "id": "scout:bcnd-ee7f2164f59f9c41",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Wikidata Q104934 states 'Fundamental interaction' has part 'electromagnetic interaction' (P527)",
+        "parent": "subject:science:wikidata-p527",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ee7f2164f59f9c41",
+        "url": "https://www.wikidata.org/wiki/Q104934"
+      },
+      {
+        "id": "scout:bcnd-f052dffa46581070",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Wikidata Q1354917 states 'MIT Computer Science and Artificial Intelligence Laboratory' has part 'Laboratory for Computer Science' (P527)",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f052dffa46581070",
+        "url": "https://www.wikidata.org/wiki/Q1354917"
+      },
+      {
+        "id": "scout:bcnd-f4e73b794ca9be81",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "'Fundamental physics' is named in the Wikipedia article 'Nima Arkani-Hamed': In 2012 he was an inaugural awardee of the Breakthrough Prize in Fundamental Physics, the creation of p",
+        "parent": "subject:science:quantum-physics-mechanics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f4e73b794ca9be81",
+        "url": "https://en.wikipedia.org/wiki/Nima_Arkani-Hamed"
+      },
+      {
+        "id": "scout:bcnd-f56c543eea506031",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Wikidata Q395 states 'Mathematics' has part 'geometry' (P527)",
+        "parent": "subject:science:wikidata-p527",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f56c543eea506031",
+        "url": "https://www.wikidata.org/wiki/Q395"
+      },
+      {
+        "id": "scout:bcnd-f70fad9016b2b0fe",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Wikidata Q395 states 'Mathematics' has part 'arithmetic' (P527)",
+        "parent": "subject:science:wikidata-p527",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f70fad9016b2b0fe",
+        "url": "https://www.wikidata.org/wiki/Q395"
+      },
+      {
+        "id": "scout:bcnd-f8a1e27749a53124",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Wikidata Q92894 states 'Geoffrey Hinton' member of 'Royal Society of Canada' (P463)",
+        "parent": "subject:science:geoffrey-hinton",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f8a1e27749a53124",
+        "url": "https://www.wikidata.org/wiki/Q92894"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -89258,7 +90122,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Discordianism' links to 'Gnosticism' on Wikipedia",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-gnosticism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-22b7286f277d147e",
@@ -89731,7 +90595,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Artists Against AIDS Worldwide' links to 'Number 33' on Wikipedia: In March 2012, New Musical Express named it the number 33 Greatest 1970s song on their list.",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-number",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-830ac6bc7326def3",
@@ -89764,7 +90628,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Western esotericism' links to 'Gnosticism' on Wikipedia: The earliest traditions of Western esotericism emerged in the Eastern Mediterranean during Late Antiquity, wh",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-gnosticism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-915ff9c86ff2cacd",
@@ -89863,7 +90727,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Western esotericism' links to 'Hermeticism' on Wikipedia: The earliest traditions of Western esotericism emerged in the Eastern Mediterranean during Late Antiquity, w",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-gnosticism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-abaa09b4cab5ddbc",
@@ -89885,7 +90749,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Artists Stand Up to Cancer' links to 'Number 11' on Wikipedia: The song reached number 7 in Italy, number 10 in Canada, and number 11 in the US and Ireland.",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-number",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-b419f7fed8919aec",
@@ -89995,7 +90859,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Smash Mouth' links to 'Number 11' on Wikipedia: \"Then the Morning Comes\" was also a hit for the band and peaked a number 11 on the Billboard hot 100.",
-        "parent": "sigil:symbol/wormhole_bridge",
+        "parent": "subject:sigil:the-wormhole-bridge-number",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e11e4c93bfdc9f8e",
@@ -90022,6 +90886,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e90dfa1600f8f9a7",
         "url": "https://en.wikipedia.org/wiki/The_Clash"
+      },
+      {
+        "id": "scout:bcnd-f6599c0ffb3d2000",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Number 33' on Wikipedia: The record failed to chart in the United Kingdom and Europe, but climbed to number 33 in Australia.",
+        "parent": "subject:sigil:the-wormhole-bridge-number",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f6599c0ffb3d2000",
+        "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -93621,6 +94496,28 @@
         "url": "https://en.wikipedia.org/wiki/Western_philosophy"
       },
       {
+        "id": "scout:bcnd-f351e4919781d299",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Anthroposophy' links to 'Solomon'; context: Steiner also believed that there were two different Jesus children involved in the Incarnation of the Christ: one chi",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f351e4919781d299",
+        "url": "https://en.wikipedia.org/wiki/Anthroposophy"
+      },
+      {
+        "id": "scout:bcnd-f753b7b0c021f876",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Ars Notoria' links to 'Alchemy' on Wikipedia: This derivative text borrows heavily from the glossed version (Version B), the Ars Brevis, the Ars Nova, and the Agrippa",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f753b7b0c021f876",
+        "url": "https://en.wikipedia.org/wiki/Ars_Notoria"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -95535,6 +96432,61 @@
         "url": "https://www.wikidata.org/wiki/Q185562"
       },
       {
+        "id": "scout:bcnd-f13ae21b22c6226e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q164240 states 'Megalith' has part 'menhir' (P527)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f13ae21b22c6226e",
+        "url": "https://www.wikidata.org/wiki/Q164240"
+      },
+      {
+        "id": "scout:bcnd-f1d4bd7cfc20b328",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "'Indus script' is named in the Wikipedia article 'Indus Valley Civilisation': The Harappan language is not directly attested, and its affiliations are uncertain, as the Indus scrip",
+        "parent": "subject:ancient-history:indus-asia-silk-road",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1d4bd7cfc20b328",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "id": "scout:bcnd-f3a632f8ae2f36a6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q164240 states 'Megalith' has part 'cist' (P527)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f3a632f8ae2f36a6",
+        "url": "https://www.wikidata.org/wiki/Q164240"
+      },
+      {
+        "id": "scout:bcnd-f6eff2e03c3adbd2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q164240 states 'Megalith' has part 'dolmen' (P527)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f6eff2e03c3adbd2",
+        "url": "https://www.wikidata.org/wiki/Q164240"
+      },
+      {
+        "id": "scout:bcnd-f83ef7434b30c695",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q3409 states 'Sirius' has part 'Sirius A' (P527)",
+        "parent": "subject:ancient-history:wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f83ef7434b30c695",
+        "url": "https://www.wikidata.org/wiki/Q3409"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -97013,7 +97965,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Association for the Advancement of Artificial Intelligence' links to 'Artificial intelligence' on Wikipedia: The Association for the Advancement of Artificial Intelli",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-388db7c1d69742da",
@@ -97134,7 +98086,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 (via existing node 'Reliably completing long software/reasoning tasks'): Wikipedia 'Artificial intelligence' links/names 'Dario Amodei'",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-4aace17c655d3ee6",
@@ -97145,7 +98097,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Association for Computing Machinery' links to 'Artificial intelligence' on Wikipedia: This update replaces the 1992 version to integrate ethical challenges arising fr",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-4c940dd79ccc5585",
@@ -97222,7 +98174,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 (via existing node 'Reliably completing long software/reasoning tasks'): Wikipedia 'Artificial intelligence' links/names 'Geoffrey Hinton': AI pioneer and Nobel Prize-winning",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-5ed14bb0362e9c0e",
@@ -97552,7 +98504,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 (via existing node 'Expanding driverless ride-hail to a new city'): Wikipedia 'Self-driving car' links/names 'Artificial intelligence': These are combined with systems such a",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-self-driving",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-bbcfaaa2fac4cd56",
@@ -97629,11 +98581,77 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Hop-2 (via existing node 'Expanding driverless ride-hail to a new city'): Wikipedia 'Self-driving car' links/names 'Automated theorem proving'",
-        "parent": "subject:history:wikipedia-hop-2-artificial",
+        "parent": "subject:history:wikipedia-hop-2-artifici-self-driving",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-ded416c21bc222c6",
         "url": "https://en.wikipedia.org/wiki/Self-driving_car"
+      },
+      {
+        "id": "scout:bcnd-f109893d709ad4ca",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Geoffrey Hinton' links to 'Demis Hassabis'; context: In 2021, he received the Dickson Prize in Science from the Carnegie Mellon University and in 2022 the Prince",
+        "parent": "subject:history:wikipedia-context-recognition",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f109893d709ad4ca",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+      },
+      {
+        "id": "scout:bcnd-f1dc19846aa926b2",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Wikidata Q11660 states 'Artificial intelligence' has part 'ethical artificial intelligence' (P527)",
+        "parent": "subject:history:wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1dc19846aa926b2",
+        "url": "https://www.wikidata.org/wiki/Q11660"
+      },
+      {
+        "id": "scout:bcnd-f56e65848d968eae",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Geoffrey Hinton' links to 'Optical character recognition'",
+        "parent": "subject:history:wikipedia-link-topic-recognition",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f56e65848d968eae",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton"
+      },
+      {
+        "id": "scout:bcnd-f69c9f2f1c5526cb",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Hop-2 (via existing node 'Reliably completing long software/reasoning tasks'): Wikipedia 'Artificial intelligence' links/names 'Demis Hassabis': AI may be able to advance science a",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f69c9f2f1c5526cb",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
+        "id": "scout:bcnd-f7c5fc9be6c6a2ef",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Symbolic artificial intelligence' links to 'Machine translation' on Wikipedia: A revolution came in 2012, when a number of people, including a team of researchers wor",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f7c5fc9be6c6a2ef",
+        "url": "https://en.wikipedia.org/wiki/Symbolic_artificial_intelligence"
+      },
+      {
+        "id": "scout:bcnd-f855c292a4fdd011",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Rodney Brooks' links to 'Artificial intelligence'; context: He was a Panasonic Professor of Robotics at the Massachusetts Institute of Technology and former dire",
+        "parent": "subject:history:wikipedia-context-artificial",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f855c292a4fdd011",
+        "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -117572,6 +118590,51 @@
           "corpus_web.db · web_scout_facts · orfree-6d95b04da78556df"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L1289",
+        "a": "subject:science:computing-ai-information-artificial",
+        "b": "subject:history:wikipedia-hop-2-artifici-intelligence",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:706ce624b03e474a",
+          "corpus_web.db · web_scout_facts · orfree-4b74ce0525ebffa6"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L1290",
+        "a": "subject:apocrypha-myth:mothman",
+        "b": "subject:sigil:the-wormhole-bridge-number",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9b2536d1afdbb4c8",
+          "corpus_web.db · web_scout_facts · orfree-c4dfab7a87166a86"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L1291",
+        "a": "subject:uap-strangeness:historical-aerial-sighti-west",
+        "b": "subject:sigil:the-wormhole-bridge-number",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:21c8343c9ebf19a9",
+          "corpus_web.db · web_scout_facts · orfree-d31cefdab51cb6e4"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -117679,15 +118742,15 @@
   },
   "living_doctrine": {
     "subjects": 127,
-    "micro_corpora": 637,
-    "sub_corpora": 204,
-    "micro_corpora_promoted": 840,
-    "sub_corpora_spawned": 203,
-    "topic_splits": 517,
-    "cross_corpus_edges": 1195,
-    "cross_corpus_edges_candidate": 1187,
+    "micro_corpora": 640,
+    "sub_corpora": 207,
+    "micro_corpora_promoted": 846,
+    "sub_corpora_spawned": 206,
+    "topic_splits": 523,
+    "cross_corpus_edges": 1198,
+    "cross_corpus_edges_candidate": 1190,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-23T06:50:36Z"
+    "last_growth_at": "2026-12-23T07:20:36Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -117696,371 +118759,427 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 763,
-    "graded_scout_fact_nodes_added": 2468,
-    "graded_scout_fact_nodes_nested": 2467,
-    "living_collision_links_added": 1166,
+    "living_doctrine_nodes_added": 769,
+    "graded_scout_fact_nodes_added": 2511,
+    "graded_scout_fact_nodes_nested": 2510,
+    "living_collision_links_added": 1169,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-23 2:00 AM ET",
-    "previous_snapshot_et": "2026-12-23 1:30 AM ET",
-    "next_scheduled_et": "2026-12-23 2:30 AM ET",
+    "last_pulse_et": "2026-12-23 2:30 AM ET",
+    "previous_snapshot_et": "2026-12-23 2:00 AM ET",
+    "next_scheduled_et": "2026-12-23 3:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 4,
-      "new_sub_nodes": 42,
+      "new_bridges": 3,
+      "new_sub_nodes": 49,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 47,
-      "new_subjects": 2,
+      "total_changes": 53,
+      "new_subjects": 3,
       "micro_corpora_promoted": 6,
-      "sub_corpora_spawned": 4,
+      "sub_corpora_spawned": 3,
       "topic_splits": 6,
-      "cross_corpus_edges": 4
+      "cross_corpus_edges": 3
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:2017-the-old-taylor-is-d-includes",
-        "label": "2017 — 'the old Taylor is dead': Includes",
+        "id": "node:subject:science:wikidata-p527",
+        "label": "Wikidata: P527",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:2017-the-old-taylor-is-d-band",
-        "label": "2017 — 'the old Taylor is dead': Band",
+        "id": "node:subject:science:wikidata-p361",
+        "label": "Wikidata: P361",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p527-member-includes",
-        "label": "Limp Bizkit: P527: Member: Includes",
+        "id": "node:subject:sigil:the-wormhole-bridge-number",
+        "label": "The Wormhole / Bridge: Number",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p527-member-band",
-        "label": "Limp Bizkit: P527: Member: Band",
+        "id": "node:subject:sigil:the-wormhole-bridge-gnosticism",
+        "label": "The Wormhole / Bridge: Gnosticism",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikidata-p527-includes-indicates",
-        "label": "Wikidata: P527: Includes: Indicates",
+        "id": "node:subject:history:wikipedia-hop-2-artifici-intelligence",
+        "label": "Wikipedia: Hop-2: Artificial: Intelligence",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:wikidata-p527-includes-nephi",
-        "label": "Wikidata: P527: Includes: Nephi",
+        "id": "node:subject:history:wikipedia-hop-2-artifici-self-driving",
+        "label": "Wikipedia: Hop-2: Artificial: Self-Driving",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ea17ee7eed3484fd",
-        "label": "Wikidata Q145780 states 'Dead Sea Scrolls' part of 'Judaism' (P361)",
+        "id": "node:scout:bcnd-edbcb238953553a6",
+        "label": "Wikidata Q41300 states 'Knights Templar' has part 'Knight of the Order of the Temple' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ebfb1b6c603e228e",
-        "label": "'Five Suns' is named in the Wikipedia article 'Aztec mythology': One of these, the Five Suns, describes four great ages preceding the present world, each of which ended in a catast",
+        "id": "node:scout:bcnd-f1415883eeae61b0",
+        "label": "Wikidata Q57384 states 'Wernher von Braun' influenced by 'Hermann Oberth' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-da953a0669e4e530",
-        "label": "Hop-2 bridge 'USS Nimitz UFO incident' links to 'uap' on Wikipedia: The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UA",
+        "id": "node:scout:bcnd-f6a62b0354af5e97",
+        "label": "Hop-2 bridge 'Hermann Oberth' links to 'Mathematics' on Wikipedia: Oberth studied and worked in Germany and Romania, teaching physics and mathematics while developing his early the",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dbdc922acae532b2",
-        "label": "'dio' is named in the Wikipedia article 'Druid': The orator Dio Chrysostom likened their power to that of the Persian magi, the priests of Egypt and the Indian Brahmins, saying tha",
+        "id": "node:scout:bcnd-f4f6f4221f327c8a",
+        "label": "Hop-2 (via existing node 'religious-experience'): Wikipedia 'Mystical or religious experience' links/names 'Ancient Mesopotamian religion'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ea1bb73f2a0f4dd9",
-        "label": "Wikidata Q3238302 states 'Religion in the Inca Empire' part of 'Inca culture' (P361)",
+        "id": "node:scout:bcnd-f74ebd4d759c5189",
+        "label": "Wikidata Q669000 states 'Estonian mythology' part of 'Estonian folklore' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eaf6a979d22a8948",
-        "label": "Wikidata Q376608 states 'Australian Aboriginal religion and mythology' part of 'mythology of Australia' (P361)",
+        "id": "node:scout:bcnd-ecc723cd5347cc18",
+        "label": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Nirvana' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eb7d4bca85c82d64",
-        "label": "'Babylonian religion' is named in the Wikipedia article 'Sumerian religion': Genealogy of Sumerian deities See also Ancient Semitic religion Babylonian religion – Religious practic",
+        "id": "node:scout:bcnd-ed4a7ce660417aea",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Primus' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d76822429fbc84e2",
-        "label": "Wikidata Q19848 states 'Lady Gaga' influenced by 'David Bowie' (P737)",
+        "id": "node:scout:bcnd-ed65ec044dd5595e",
+        "label": "Wikidata Q17036527 states 'Something's Coming (song)' composer 'Leonard Bernstein' (P86)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d858b4f49e87da5d",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Craig Jones' (P527)",
+        "id": "node:scout:bcnd-ee31ddf01ed3dd40",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Jay Weinberg' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d9a81743ea5fb457",
-        "label": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' composer 'Juicy J' (P86)",
+        "id": "node:scout:bcnd-ee89e4d84b7fd901",
+        "label": "Hop-2 bridge 'Destiny's Child' links to 'Lady Gaga' on Wikipedia: Destiny's Child has been cited as a musical influence or source of inspiration by several musical acts, such as Ri",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d9f198e98b6cd6bc",
-        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'Fishbone' (P737)",
+        "id": "node:scout:bcnd-eebfa0d643a9d19f",
+        "label": "Wikidata Q298255 states 'Rob Zombie' record label 'Geffen Records' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-da28146f3714ac61",
-        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'System of a Down' (P737)",
+        "id": "node:scout:bcnd-efc645bc07ffd269",
+        "label": "Wikipedia article 'Taylor Swift' links to 'Hybrid Theory'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-da9e167bf6f74bea",
-        "label": "Hop-2 bridge 'Primus (band)' links to 'Limp Bizkit' on Wikipedia: Antipop was released in 1999, and featured production and guest appearances from James Hetfield of Metallica, Tom ",
+        "id": "node:scout:bcnd-efdcbbf585f94fa2",
+        "label": "Hop-2 bridge 'Prince (musician)' links to 'Beyoncé' on Wikipedia: On February 8, 2004, Prince appeared at the 46th Annual Grammy Awards with Beyoncé.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dad1424df7a76405",
-        "label": "Hop-2 bridge 'Prism (Katy Perry album)' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "id": "node:scout:bcnd-f005cad76bc22869",
+        "label": "Hop-2 bridge 'Tool (band)' links to 'Korn' on Wikipedia: Sean Richardson of The Boston Phoenix sees System of a Down, Deftones, and Korn as examples of Tool's \"towering influence\" ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-db98086e94b0bc15",
-        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Interscope Records' (P264)",
+        "id": "node:scout:bcnd-f1160f11a68cb1bf",
+        "label": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Limp Bizkit' on Wikipedia: Kiedis said the Red Hot Chili Peppers were early to combine \"hardcore funk and hip-hop-style vocals\", and ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dbdee4afa82d76a3",
-        "label": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'Beyoncé'; context: Beyoncé headlined with special guests Kelly Rowland and Michelle Williams from Destiny's Child.",
+        "id": "node:scout:bcnd-f1aa072543367612",
+        "label": "Wikipedia article 'Marilyn Manson' links to 'Lady Gaga'; context: He performed vocals on the Chew Fu GhettoHouse Fix remix of Lady Gaga's \"LoveGame\", which was featured as a b-side",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dbed36c6e2afccc5",
-        "label": "Wikipedia article 'Lady Gaga' links to 'Eminem'",
+        "id": "node:scout:bcnd-f20cc64adf8c4b75",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Korn' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dc018bb0325f61c4",
-        "label": "Wikipedia article 'Katy Perry' links to 'Dolly Parton'; context: At the 61st Annual Grammy Awards, Perry performed \"Here You Come Again\", alongside Dolly Parton and Kacey Musgraves",
+        "id": "node:scout:bcnd-f21f3c752d28efe6",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Fred Sablan' (2010-07–2014)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dc0e67513d9a2362",
-        "label": "Wikidata Q240767 states 'Limp Bizkit' has part 'Wes Borland' (P527)",
+        "id": "node:scout:bcnd-f3524d50583028a2",
+        "label": "Wikidata Q285268 states 'Eye of Providence' has part 'triangle' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e8ca9ebe9b542b57",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Corey Taylor' (P527)",
+        "id": "node:scout:bcnd-f65069bff01d81bf",
+        "label": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Faith No More' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e8ff8ef900eaf5ce",
-        "label": "Wikidata Q240767 states 'Limp Bizkit' influenced by 'Smash Mouth' (P737)",
+        "id": "node:scout:bcnd-f749ea7281761327",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'C‐Minus'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ea13d525034fe884",
-        "label": "Wikidata Q180453 states 'Dolly Parton' member of 'Porter Wagoner and Dolly Parton' (P463)",
+        "id": "node:scout:bcnd-f7732f01fced396a",
+        "label": "Wikidata Q188766 states 'Judas (Lady Gaga song)' composer 'RedOne' (P86)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eb7b0644f1fb45c4",
-        "label": "Wikipedia article 'Beyoncé' links to 'Super Bowl XLVII halftime show'; context: 2013–2014: Beyoncé and Super Bowl XLVII halftime show In January 2013, Beyoncé performed the nationa",
+        "id": "node:scout:bcnd-f7b002ec9dfaab55",
+        "label": "Wikidata Q42493 states 'Katy Perry' record label 'The Island Def Jam Music Group' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ebef7c68fa959822",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Korn' and 'Davey Oberlin'",
+        "id": "node:scout:bcnd-ee7f2164f59f9c41",
+        "label": "Wikidata Q104934 states 'Fundamental interaction' has part 'electromagnetic interaction' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ec0970b6f2ac9319",
-        "label": "Wikidata Q240767 states 'Limp Bizkit' has part 'Sammy Siegler' (P527)",
+        "id": "node:scout:bcnd-f052dffa46581070",
+        "label": "Wikidata Q1354917 states 'MIT Computer Science and Artificial Intelligence Laboratory' has part 'Laboratory for Computer Science' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ec1bf08351ca6a8c",
-        "label": "Hop-2 bridge 'Primus (band)' links to 'Korn' on Wikipedia: Legacy Primus have been credited as an influence to the nu metal genre, being cited as an influence by such bands as Limp",
+        "id": "node:scout:bcnd-f4e73b794ca9be81",
+        "label": "'Fundamental physics' is named in the Wikipedia article 'Nima Arkani-Hamed': In 2012 he was an inaugural awardee of the Breakthrough Prize in Fundamental Physics, the creation of p",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eca0bfff92362e6e",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Jane's Addiction' (P737)",
+        "id": "node:scout:bcnd-f56c543eea506031",
+        "label": "Wikidata Q395 states 'Mathematics' has part 'geometry' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ecab069b21c14ad4",
-        "label": "Wikipedia article 'Tool (band)' links to 'Slipknot (band)'",
+        "id": "node:scout:bcnd-f70fad9016b2b0fe",
+        "label": "Wikidata Q395 states 'Mathematics' has part 'arithmetic' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ebc59e93c570c674",
-        "label": "Hop-2 bridge 'Austin Osman Spare' links to 'Emergence' on Wikipedia: Carroll and other writers such as Ray Sherwin are seen as key figures in the emergence of some of Spare's ideas",
+        "id": "node:scout:bcnd-f8a1e27749a53124",
+        "label": "Wikidata Q92894 states 'Geoffrey Hinton' member of 'Royal Society of Canada' (P463)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e90dfa1600f8f9a7",
-        "label": "Hop-2 bridge 'The Clash' links to 'The double' on Wikipedia: Changing style and US breakthrough: 1979–1982 In August and September 1979, the Clash recorded the double album London ",
+        "id": "node:scout:bcnd-f6599c0ffb3d2000",
+        "label": "Hop-2 bridge 'Red Hot Chili Peppers' links to 'Number 33' on Wikipedia: The record failed to chart in the United Kingdom and Europe, but climbed to number 33 in Australia.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d8f8cc8ce4bef3c9",
-        "label": "Wikidata Q459842 states 'Book of Mormon' has part 'Third Book of Nephi' (P527)",
+        "id": "node:scout:bcnd-f351e4919781d299",
+        "label": "Wikipedia article 'Anthroposophy' links to 'Solomon'; context: Steiner also believed that there were two different Jesus children involved in the Incarnation of the Christ: one chi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d9cdd3da036c0438",
-        "label": "Hop-2 bridge 'Book of Enos' links to 'Joseph Smith' on Wikipedia: Envisioning Scripture: Joseph Smith's Revelations in Their Early American Contexts.",
+        "id": "node:scout:bcnd-f753b7b0c021f876",
+        "label": "Hop-2 bridge 'Ars Notoria' links to 'Alchemy' on Wikipedia: This derivative text borrows heavily from the glossed version (Version B), the Ars Brevis, the Ars Nova, and the Agrippa",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dbf113b835c1cee6",
-        "label": "Wikidata Q42504 states 'The Church of Jesus Christ of Latter-day Saints' part of 'Mormonism' (P361)",
+        "id": "node:scout:bcnd-f13ae21b22c6226e",
+        "label": "Wikidata Q164240 states 'Megalith' has part 'menhir' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eaf32f1cf2793fe8",
-        "label": "Hop-2 bridge 'Western philosophy' links to 'Emergence' on Wikipedia: Hellenistic and Roman philosophy The Hellenistic and Roman Imperial periods saw the continuation of Aristotelia",
+        "id": "node:scout:bcnd-f1d4bd7cfc20b328",
+        "label": "'Indus script' is named in the Wikipedia article 'Indus Valley Civilisation': The Harappan language is not directly attested, and its affiliations are uncertain, as the Indus scrip",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-eb225749f5011046",
-        "label": "Wikidata Q185562 states 'Harappa' part of 'Indus Valley Civilization' (P361)",
+        "id": "node:scout:bcnd-f3a632f8ae2f36a6",
+        "label": "Wikidata Q164240 states 'Megalith' has part 'cist' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e9cab77a5ae097f5",
-        "label": "Wikidata Q1062585 states 'Chaos magic' influenced by 'Discordianism' (P737)",
+        "id": "node:scout:bcnd-f6eff2e03c3adbd2",
+        "label": "Wikidata Q164240 states 'Megalith' has part 'dolmen' (P527)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f83ef7434b30c695",
+        "label": "Wikidata Q3409 states 'Sirius' has part 'Sirius A' (P527)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f109893d709ad4ca",
+        "label": "Wikipedia article 'Geoffrey Hinton' links to 'Demis Hassabis'; context: In 2021, he received the Dickson Prize in Science from the Carnegie Mellon University and in 2022 the Prince",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f1dc19846aa926b2",
+        "label": "Wikidata Q11660 states 'Artificial intelligence' has part 'ethical artificial intelligence' (P527)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f56e65848d968eae",
+        "label": "Wikipedia article 'Geoffrey Hinton' links to 'Optical character recognition'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f69c9f2f1c5526cb",
+        "label": "Hop-2 (via existing node 'Reliably completing long software/reasoning tasks'): Wikipedia 'Artificial intelligence' links/names 'Demis Hassabis': AI may be able to advance science a",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f7c5fc9be6c6a2ef",
+        "label": "Hop-2 bridge 'Symbolic artificial intelligence' links to 'Machine translation' on Wikipedia: A revolution came in 2012, when a number of people, including a team of researchers wor",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f855c292a4fdd011",
+        "label": "Wikipedia article 'Rodney Brooks' links to 'Artificial intelligence'; context: He was a Panasonic Professor of Robotics at the Massachusetts Institute of Technology and former dire",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:savant|subject:music:the-samaveda|cross-corpus collision",
+        "id": "link:subject:science:computing-ai-information-artificial|subject:history:wikipedia-hop-2-artifici-intelligence|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -118068,7 +119187,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:gobekli-tepe-megaliths|subject:music:the-samaveda|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:mothman|subject:sigil:the-wormhole-bridge-number|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -118076,15 +119195,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:thelema-crowley-liber|music:tradition/thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:pythagoreanism|subject:music:the-samaveda|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:historical-aerial-sighti-west|subject:sigil:the-wormhole-bridge-number|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -118094,59 +119205,65 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 12866,
-        "to": 13043
+        "from": 13043,
+        "to": 13441
       }
     ],
     "changed_ids": [
-      "node:subject:music:2017-the-old-taylor-is-d-includes",
-      "node:subject:music:2017-the-old-taylor-is-d-band",
-      "node:subject:music:limp-bizkit-p527-member-includes",
-      "node:subject:music:limp-bizkit-p527-member-band",
-      "node:subject:occult:wikidata-p527-includes-indicates",
-      "node:subject:occult:wikidata-p527-includes-nephi",
-      "node:scout:bcnd-ea17ee7eed3484fd",
-      "node:scout:bcnd-ebfb1b6c603e228e",
-      "node:scout:bcnd-da953a0669e4e530",
-      "node:scout:bcnd-dbdc922acae532b2",
-      "node:scout:bcnd-ea1bb73f2a0f4dd9",
-      "node:scout:bcnd-eaf6a979d22a8948",
-      "node:scout:bcnd-eb7d4bca85c82d64",
-      "node:scout:bcnd-d76822429fbc84e2",
-      "node:scout:bcnd-d858b4f49e87da5d",
-      "node:scout:bcnd-d9a81743ea5fb457",
-      "node:scout:bcnd-d9f198e98b6cd6bc",
-      "node:scout:bcnd-da28146f3714ac61",
-      "node:scout:bcnd-da9e167bf6f74bea",
-      "node:scout:bcnd-dad1424df7a76405",
-      "node:scout:bcnd-db98086e94b0bc15",
-      "node:scout:bcnd-dbdee4afa82d76a3",
-      "node:scout:bcnd-dbed36c6e2afccc5",
-      "node:scout:bcnd-dc018bb0325f61c4",
-      "node:scout:bcnd-dc0e67513d9a2362",
-      "node:scout:bcnd-e8ca9ebe9b542b57",
-      "node:scout:bcnd-e8ff8ef900eaf5ce",
-      "node:scout:bcnd-ea13d525034fe884",
-      "node:scout:bcnd-eb7b0644f1fb45c4",
-      "node:scout:bcnd-ebef7c68fa959822",
-      "node:scout:bcnd-ec0970b6f2ac9319",
-      "node:scout:bcnd-ec1bf08351ca6a8c",
-      "node:scout:bcnd-eca0bfff92362e6e",
-      "node:scout:bcnd-ecab069b21c14ad4",
-      "node:scout:bcnd-ebc59e93c570c674",
-      "node:scout:bcnd-e90dfa1600f8f9a7",
-      "node:scout:bcnd-d8f8cc8ce4bef3c9",
-      "node:scout:bcnd-d9cdd3da036c0438",
-      "node:scout:bcnd-dbf113b835c1cee6",
-      "node:scout:bcnd-eaf32f1cf2793fe8",
-      "node:scout:bcnd-eb225749f5011046",
-      "node:scout:bcnd-e9cab77a5ae097f5",
-      "link:subject:consciousness:savant|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:deep-history:gobekli-tepe-megaliths|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:religion:thelema-crowley-liber|music:tradition/thelema|cross-corpus collision",
-      "link:subject:sacred-geometry:pythagoreanism|subject:music:the-samaveda|cross-corpus collision"
+      "node:subject:science:wikidata-p527",
+      "node:subject:science:wikidata-p361",
+      "node:subject:sigil:the-wormhole-bridge-number",
+      "node:subject:sigil:the-wormhole-bridge-gnosticism",
+      "node:subject:history:wikipedia-hop-2-artifici-intelligence",
+      "node:subject:history:wikipedia-hop-2-artifici-self-driving",
+      "node:scout:bcnd-edbcb238953553a6",
+      "node:scout:bcnd-f1415883eeae61b0",
+      "node:scout:bcnd-f6a62b0354af5e97",
+      "node:scout:bcnd-f4f6f4221f327c8a",
+      "node:scout:bcnd-f74ebd4d759c5189",
+      "node:scout:bcnd-ecc723cd5347cc18",
+      "node:scout:bcnd-ed4a7ce660417aea",
+      "node:scout:bcnd-ed65ec044dd5595e",
+      "node:scout:bcnd-ee31ddf01ed3dd40",
+      "node:scout:bcnd-ee89e4d84b7fd901",
+      "node:scout:bcnd-eebfa0d643a9d19f",
+      "node:scout:bcnd-efc645bc07ffd269",
+      "node:scout:bcnd-efdcbbf585f94fa2",
+      "node:scout:bcnd-f005cad76bc22869",
+      "node:scout:bcnd-f1160f11a68cb1bf",
+      "node:scout:bcnd-f1aa072543367612",
+      "node:scout:bcnd-f20cc64adf8c4b75",
+      "node:scout:bcnd-f21f3c752d28efe6",
+      "node:scout:bcnd-f3524d50583028a2",
+      "node:scout:bcnd-f65069bff01d81bf",
+      "node:scout:bcnd-f749ea7281761327",
+      "node:scout:bcnd-f7732f01fced396a",
+      "node:scout:bcnd-f7b002ec9dfaab55",
+      "node:scout:bcnd-ee7f2164f59f9c41",
+      "node:scout:bcnd-f052dffa46581070",
+      "node:scout:bcnd-f4e73b794ca9be81",
+      "node:scout:bcnd-f56c543eea506031",
+      "node:scout:bcnd-f70fad9016b2b0fe",
+      "node:scout:bcnd-f8a1e27749a53124",
+      "node:scout:bcnd-f6599c0ffb3d2000",
+      "node:scout:bcnd-f351e4919781d299",
+      "node:scout:bcnd-f753b7b0c021f876",
+      "node:scout:bcnd-f13ae21b22c6226e",
+      "node:scout:bcnd-f1d4bd7cfc20b328",
+      "node:scout:bcnd-f3a632f8ae2f36a6",
+      "node:scout:bcnd-f6eff2e03c3adbd2",
+      "node:scout:bcnd-f83ef7434b30c695",
+      "node:scout:bcnd-f109893d709ad4ca",
+      "node:scout:bcnd-f1dc19846aa926b2",
+      "node:scout:bcnd-f56e65848d968eae",
+      "node:scout:bcnd-f69c9f2f1c5526cb",
+      "node:scout:bcnd-f7c5fc9be6c6a2ef",
+      "node:scout:bcnd-f855c292a4fdd011",
+      "link:subject:science:computing-ai-information-artificial|subject:history:wikipedia-hop-2-artifici-intelligence|cross-corpus collision",
+      "link:subject:apocrypha-myth:mothman|subject:sigil:the-wormhole-bridge-number|cross-corpus collision",
+      "link:subject:uap-strangeness:historical-aerial-sighti-west|subject:sigil:the-wormhole-bridge-number|cross-corpus collision"
     ],
-    "note": "47 real change(s) since the previous snapshot.",
+    "note": "53 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -119160,16 +120277,6 @@
         "created_at": "2026-12-22T09:17:20Z"
       },
       {
-        "id": "cell-echo-bcnd-3e5fb521960a43be",
-        "corpus": "uap-strangeness",
-        "title": "'Salem witch trials' is referenced in the Wikipedia article 'Flying saucer': During the same time that Margaret Murray's \"Old Religion\" or witch-cult hypothesis was being discredited in academic circles, its core idea—a lost civilization remembered in myth—was being embraced in pulp fiction, occult groups, and the growing UFO movement.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Flying_saucer",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=uap-strangeness | hop=1",
-        "created_at": "2026-12-22T09:17:20Z"
-      },
-      {
         "id": "cell-echo-bcnd-3f3ac7186e0f8ea9",
         "corpus": "ancient-history",
         "title": "'Flood myth' is linked in the Wikipedia article 'Greek mythology'",
@@ -119990,16 +121097,6 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
-        "id": "cell-echo-bcnd-978c2814a60fd68a",
-        "corpus": "sacred-geometry",
-        "title": "Wikidata Q39671 states 'Stonehenge' has part 'Stonehenge stone 150' (P527)",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://www.wikidata.org/wiki/Q39671",
-        "summary": "CANDIDATE — UNGRADED | member_of | strength=strong | target_corpus=sacred-geometry | hop=1",
-        "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
         "id": "cell-echo-bcnd-979225878306107c",
         "corpus": "music",
         "title": "Hop-2 bridge 'Max Martin' links to 'Katy Perry' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Taylor Swift's \"Shake It Off\", \"Blank Space\" (2014) and \"The Fate of Ophelia\" (2025), Ariana Grande's \"Yes, And?\", \"We Can't Be",
@@ -120754,7 +121851,7 @@
         "corpus": "half-life",
         "title": "Wikipedia article 'Geoffrey Hinton' links to 'Optical character recognition'",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=half-life | hop=1",
         "created_at": "2026-12-20T13:28:54Z"
@@ -121260,16 +122357,6 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
-        "id": "cell-echo-orfree-2472d813bb622a71",
-        "corpus": "sacred-geometry",
-        "title": "Stonehenge's Station Stone rectangle aligns with the midsummer sunrise and midwinter sunset, a measurable sacred-geometry orientation dated to the Neolithic/Bronze Age monument (c. 3000–2000 BCE), linking the site to sacred-geometry principles.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Stonehenge",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sacred-geometry | linked_corpus=ancient-history | lead=bcnd-978c2814a60fd68a | snippet=Stonehenge is a prehistoric monument on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury. It consists of an outer ring of vertical sarsen standing stones...",
-        "created_at": "2026-12-22T01:03:37Z"
-      },
-      {
         "id": "cell-echo-orfree-25c0cfbabb8b61bc",
         "corpus": "apocrypha-myth",
         "title": "The Corpus Hermeticum, attributed to Hermes Trismegistus, was translated into Latin by Marsilio Ficino in 1460 for Cosimo de' Medici, linking apocryphal Hermetic texts to Renaissance occult philosophy.",
@@ -121288,16 +122375,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=ancient-history | lead=bcnd-85faf07cc330bc41 | snippet=The Nag Hammadi library is a collection of early Christian and Gnostic texts discovered near the Upper Egyptian town of Nag Hammadi in 1945",
         "created_at": "2026-12-23T06:03:28Z"
-      },
-      {
-        "id": "cell-echo-orfree-2756ecb177b4db7d",
-        "corpus": "uap-strangeness",
-        "title": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered a wave of UAP reports across the United States.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Flying_saucer",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=science | lead=bcnd-3e5fb521960a43be | snippet=On June 24, 1947, civilian pilot Kenneth Arnold reported seeing nine objects flying in formation near Mount Rainier.",
-        "created_at": "2026-12-22T18:01:06Z"
       },
       {
         "id": "cell-echo-orfree-295dfc44cb905c88",
@@ -124666,8 +125743,8 @@
         "from_cell": "cell-echo-orfree-4c18b01870fdf23c",
         "to_cell": "cell-echo-bcnd-f56e65848d968eae",
         "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5833,
+        "tier": "ASSERTED",
+        "score": 0.5806,
         "evidence_quote": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' co-authored the 2012 paper 'ImageNet Classification with",
         "matched_term": "geoffrey hinton"
       },
@@ -125190,16 +126267,6 @@
         "score": 0.62,
         "evidence_quote": "The Sigillum Dei Aemeth, a magical seal described by John Dee and Edward Kelley in their Enochian workings (1582–1587), combines alchemical symbolism with sigil magic, featuring the",
         "matched_term": "edward kelley"
-      },
-      {
-        "id": "bond-7d741ae2aa32",
-        "from_cell": "cell-echo-orfree-2756ecb177b4db7d",
-        "to_cell": "cell-echo-bcnd-3e5fb521960a43be",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5196,
-        "evidence_quote": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier popularized the term 'flying saucer' and triggered a wave of UAP reports across the United States.",
-        "matched_term": "flying"
       },
       {
         "id": "bond-7e92b243bb35",
@@ -127400,16 +128467,6 @@
         "score": 0.55,
         "evidence_quote": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gospel of Philip, a Gnostic text",
         "matched_term": "nag hammadi"
-      },
-      {
-        "id": "bond-f9ccb07fff7e",
-        "from_cell": "cell-echo-orfree-2472d813bb622a71",
-        "to_cell": "cell-echo-bcnd-978c2814a60fd68a",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.527,
-        "evidence_quote": "Stonehenge's Station Stone rectangle aligns with the midsummer sunrise and midwinter sunset, a measurable",
-        "matched_term": "stonehenge"
       },
       {
         "id": "bond-f9f1d4b739a6",
