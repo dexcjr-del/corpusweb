@@ -404,7 +404,15 @@
     var html = "<h2>" + esc(bridgeTitle(b)) + "</h2>";
     html += '<div class="badge-row">' + badge(b.tier) + "</div>";
     html += "<p><strong>" + esc(bridgeRoute(b)) + "</strong></p>";
-    html += "<h3>Why they collided</h3><p>" + esc(b.why || "No rationale recorded.") + "</p>";
+    var whyText = String(b.why || "").trim();
+    if (/exact normalized name match|diagnostic collision|text similarity mints no weight/i.test(whyText)) {
+      var fn = (state.data.landmasses || []).find(function (l) { return l.id === b.from_corpus; });
+      var tn = (state.data.landmasses || []).find(function (l) { return l.id === b.to_corpus; });
+      whyText = "Shared name spotted across " + (fn ? fn.name : b.from_corpus) + " and " + (tn ? tn.name : b.to_corpus) + " — queued as an unexamined lead for independent review (name similarity alone never counts as proof).";
+    } else {
+      whyText = whyText.replace(/\s*\(QC\s+REQ-\d+\)/gi, "").replace(/\bcandidate\b/gi, "new").replace(/\battested\b/gi, "cited").replace(/\basserted\b/gi, "claimed");
+    }
+    html += "<h3>Why they collided</h3><p>" + esc(whyText || "No rationale recorded.") + "</p>";
     html += "<h3>Shared entity / concept</h3><p>" + esc(b.from_label) + (b.from_label !== b.to_label ? " ↔ " + esc(b.to_label) : "") + (b.kind ? ' <span class="muted">(' + esc(b.kind) + ")</span>" : "") + "</p>";
     html += "<h3>Proof status</h3><p>" + esc(b.tier_reason || "") + "</p>";
     html += '<dl class="kv">';

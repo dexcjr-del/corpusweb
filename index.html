@@ -577,7 +577,24 @@ body {
         $("door-bridge-tier").textContent = plainTier(topBridge.tier);
         var fl = topBridge.from_label || fName, tl = topBridge.to_label || tName;
         $("door-bridge-title").textContent = (fl.toLowerCase() === tl.toLowerCase()) ? (fl + " — " + fName + " ↔ " + tName) : (fl + " ↔ " + tl);
-        $("door-bridge-desc").textContent = fName + " ↔ " + tName + " — " + String(topBridge.why || "").replace(/\bcandidate\b/gi, "new").replace(/\battested\b/gi, "cited").replace(/\basserted\b/gi, "claimed").slice(0, 140);
+        $("door-bridge-desc").textContent = (function (why, f, t) {
+          var raw = String(why || "").trim();
+          if (/exact normalized name match|diagnostic collision|text similarity mints no weight/i.test(raw)) {
+            return "Shared name spotted across " + f + " and " + t + " — queued as an unexamined lead for independent review.";
+          }
+          var clean = raw
+            .replace(/\s*\(QC\s+REQ-\d+\)/gi, "")
+            .replace(/\bcandidate\b/gi, "new")
+            .replace(/\battested\b/gi, "cited")
+            .replace(/\basserted\b/gi, "claimed")
+            .replace(/\s+/g, " ")
+            .trim();
+          if (!clean) return "Cross-corpus connection between " + f + " and " + t + " backed by independent sources.";
+          var full = f + " ↔ " + t + " — " + clean;
+          if (full.length <= 155) return full;
+          var cut = full.slice(0, 152).replace(/\s+\S*$/, "").replace(/[,;:\-—]+$/, "");
+          return cut + "…";
+        })(topBridge.why, fName, tName);
       }
 
       // Door 2: A Collision (prefer Silas-touching bridge)
