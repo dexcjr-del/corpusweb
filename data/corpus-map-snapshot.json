@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-23T00:00:07Z",
-  "generated_at_et": "2026-12-22 7:00 PM ET",
+  "generated_at_utc": "2026-12-23T00:30:07Z",
+  "generated_at_et": "2026-12-22 7:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ba27cca437a2e9b10b611db034e586353ba5defa93fbc3bbf432f5464d67264c",
+    "corpus_web.db": "2cbaa9b687ed4539a391cbf1e1f1c54a62c23a2b56f1810d19efeac60502068f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 136
+          "value": 137
         },
         {
           "label": "Drill-down nodes",
-          "value": 231
+          "value": 232
         }
       ],
-      "candidates_targeted": 1266
+      "candidates_targeted": 1272
     },
     {
       "id": "occult",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 140
+          "value": 144
         },
         {
           "label": "Drill-down nodes",
-          "value": 340
+          "value": 344
         }
       ],
       "candidates_targeted": 1318
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 87
+          "value": 88
         },
         {
           "label": "Drill-down nodes",
-          "value": 88
+          "value": 89
         }
       ],
       "candidates_targeted": 418
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 111
+          "value": 113
         },
         {
           "label": "Drill-down nodes",
-          "value": 112
+          "value": 114
         }
       ],
       "candidates_targeted": 382
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 94
+          "value": 95
         },
         {
           "label": "Drill-down nodes",
-          "value": 95
+          "value": 96
         }
       ],
       "candidates_targeted": 296
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 69
+          "value": 71
         },
         {
           "label": "Drill-down nodes",
-          "value": 70
+          "value": 72
         }
       ],
       "candidates_targeted": 572
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 51
+          "value": 54
         },
         {
           "label": "Drill-down nodes",
-          "value": 52
+          "value": 55
         }
       ],
       "candidates_targeted": 345
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 53
+          "value": 55
         },
         {
           "label": "Drill-down nodes",
-          "value": 54
+          "value": 56
         }
       ],
       "candidates_targeted": 312
@@ -1610,13 +1610,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 9832,
-    "web_candidates_ungraded": 8346,
+    "web_candidates_total": 9838,
+    "web_candidates_ungraded": 8320,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 5718,
       "openrouter_free_intake": 3591,
-      "oracle_discovery_mission": 306,
+      "oracle_discovery_mission": 312,
       "owner_research_intake": 4,
       "wikipedia_corpus_seed": 185
     },
@@ -1627,7 +1627,7 @@
       "science": 320,
       "silas": 21,
       "half-life": 254,
-      "religion": 1266,
+      "religion": 1272,
       "occult": 1318,
       "technology": 4,
       "consciousness": 418,
@@ -1642,9 +1642,9 @@
       "dna-graph": 48,
       "retired-source-archive (routed into topical corpora)": 522
     },
-    "web_candidates_latest_ingest_utc": "2026-12-22T23:34:10Z",
-    "web_scout_facts_total": 961,
-    "web_scout_facts_graded": 960,
+    "web_candidates_latest_ingest_utc": "2026-12-23T00:09:17Z",
+    "web_scout_facts_total": 979,
+    "web_scout_facts_graded": 978,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 21,
@@ -11268,9 +11268,249 @@
       "graded_at": "2026-12-22T23:23:27Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Andean_civilizations"
+    },
+    {
+      "id": "orfree-a49603a8127faf62",
+      "title": "Scott Putesky (Daisy Berkowitz) co-wrote Marilyn Manson's 'Antichrist Superstar' (1996), an album drawing on apocryphal and mythic themes of the Antichrist, linking the musician to the apocrypha-myth corpus.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Scott_Putesky"
+    },
+    {
+      "id": "orfree-0b926e6dcad6bb79",
+      "title": "Scythian religion featured the worship of a sword as the god Ares, described by Herodotus in his Histories (c. 440 BCE), where Scythians erected altars of brushwood and sacrificed horses, cattle, and humans to the blade.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Scythian_religion"
+    },
+    {
+      "id": "orfree-177490ebc7cc3abd",
+      "title": "David Chalmers introduced the hard problem of consciousness at the 1994 Toward a Science of Consciousness conference in Tucson, linking philosophical debates about qualia to neuroscience and the scientific study of consc",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+    },
+    {
+      "id": "orfree-e064b690a0a52f3e",
+      "title": "The Apocryphon of John, a Sethian Gnostic text in the Nag Hammadi library, describes the demiurge Yaldabaoth as a lion-faced serpent, a figure echoed in Mandaean and Manichaean cosmology.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q3092752"
+    },
+    {
+      "id": "orfree-a08e25109b18eb46",
+      "title": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study human consciousness and interrogation.",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Project_MKUltra"
+    },
+    {
+      "id": "orfree-5fe370db4e92eb06",
+      "title": "The Wikipedia article 'Sirius' cites Robert K. G. Temple's 1976 book 'The Sirius Mystery', which claims the Dogon people of Mali possessed knowledge of Sirius B prior to Western astronomy.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sirius"
+    },
+    {
+      "id": "orfree-ddef7c9d75d17113",
+      "title": "The Great Pyramid of Khufu, built circa 2580–2560 BCE during the Fourth Dynasty of Egypt, exhibits sacred geometry through its slope angle of approximately 51.84 degrees and its relationship to pi and the golden ratio.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Khufu"
+    },
+    {
+      "id": "orfree-3e2c18c85516b1d7",
+      "title": "Seiðr, a Norse shamanic practice attested in the 13th-century Poetic Edda and sagas such as Ynglinga saga, is linked to chaos magic, a modern occult system formalized in the late 20th century by Peter J. Carroll and Ray ",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
+    },
+    {
+      "id": "bcnd-8e491f1e547f5f75",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Tyler Bates' (2014–2018)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
+    },
+    {
+      "id": "orfree-aaff5eaca4019677",
+      "title": "Project ARTICHOKE was a CIA mind-control program launched April 20, 1951, that researched interrogation methods including hypnosis, drug addiction, and withdrawal, building on earlier Project BLUEBIRD work; it was supers",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Project_Artichoke"
+    },
+    {
+      "id": "orfree-71bed41a1f4343bc",
+      "title": "British writer Graham Hancock's 1995 book 'Fingerprints of the Gods' argues that the Giza pyramid complex and the Sphinx encode astronomical alignments dating to c. 10,500 BCE, positing a lost advanced civilization preda",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Graham_Hancock"
+    },
+    {
+      "id": "orfree-613dc3cecf78264b",
+      "title": "Hermeticism, rooted in the Corpus Hermeticum attributed to Hermes Trismegistus (c. 2nd–3rd century CE), influenced Renaissance occult philosophy and the development of Western esoteric traditions.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-2981efe2d00cb3db",
+      "title": "Gothic architecture (Q176483) employs sacred-geometry principles such as the golden ratio and geometric proportion in the design of cathedrals like Notre-Dame de Paris, begun in 1163.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q176483"
+    },
+    {
+      "id": "orfree-78a83f6c273c86d5",
+      "title": "Aleister Crowley's Thelema, founded with the 1904 reception of \"The Book of the Law\" in Cairo, incorporates elements of Hermetic Qabalah and Enochian magic developed by John Dee and Edward Kelley in the late 16th century",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-03a5a6ff8ecd8888",
+      "title": "Aleister Crowley's Thelema was influenced by the writings of François Rabelais, whose 1532 novel Gargantua and Pantagruel describes the Abbey of Thélème with the rule 'Do what thou wilt'.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-0df3dff48869893f",
+      "title": "The Dogon people of Mali are reported by anthropologists Marcel Griaule and Germaine Dieterlen in the 1940s–1950s to possess traditional knowledge of Sirius B, a white dwarf star not visible to the naked eye and first ob",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sirius"
+    },
+    {
+      "id": "orfree-3a55f91d0d509246",
+      "title": "Graham Hancock's Fingerprints of the Gods (1995) argues that the Great Sphinx of Giza shows water erosion dating it to a pre-dynastic period, challenging established ancient-history chronologies.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fingerprints_of_the_Gods"
+    },
+    {
+      "id": "orfree-d7aca236531102af",
+      "title": "Doubling the cube, also called the Delian problem, was one of the three famous geometric problems of antiquity and was proven impossible with compass and straightedge by Pierre Wantzel in 1837.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-23T00:09:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Doubling_the_cube"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-cf4ea862d6dbac8c",
+      "title": "Jumping to Conclusions: Bull-Leaping in Minoan Crete",
+      "url": "https://doi.org/10.1163/15685306-12341302",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
+    {
+      "id": "odm-61d5d6b91d23ccd3",
+      "title": "Monotheism",
+      "url": "https://doi.org/10.5040/9780755624102.ch-004",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
+    {
+      "id": "odm-23cbbf442983433d",
+      "title": "Indus Valley Civilisation",
+      "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
+    {
+      "id": "odm-22125ff846bf4aa1",
+      "title": "Ares",
+      "url": "https://en.wikipedia.org/wiki/Ares",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
+    {
+      "id": "odm-d509f5bc70810b69",
+      "title": "Metaphysis. Ritual, Myth and Symbolism in the Aegean Bronze Age",
+      "url": "https://doi.org/10.1553/0x003b417e",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
+    {
+      "id": "odm-c6de2769f5518d86",
+      "title": "Early Bronze Age Aegean Glyptic",
+      "url": "https://doi.org/10.1017/9781108630672.009",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-23T00:09:17Z"
+    },
     {
       "id": "odm-17d3ac47c8b1016a",
       "title": "Orchestrated objective reduction",
@@ -11510,56 +11750,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-22T22:38:54Z"
-    },
-    {
-      "id": "odm-f44d3e5538ab392d",
-      "title": "Failure and Success of the Project STARGATE to Develop the Remote Viewing Capacity",
-      "url": "https://doi.org/10.2139/ssrn.3286134",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T22:38:54Z"
-    },
-    {
-      "id": "odm-fe84e51d58de0e06",
-      "title": "Remote Viewing",
-      "url": "https://doi.org/10.5749/9781452973999-004",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T22:38:54Z"
-    },
-    {
-      "id": "odm-efea90b835cbc043",
-      "title": "Reception history",
-      "url": "https://en.wikipedia.org/wiki/Reception_history",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T21:58:44Z"
-    },
-    {
-      "id": "odm-fe181449d3aa806e",
-      "title": "Gilgamesh in the arts and popular culture",
-      "url": "https://en.wikipedia.org/wiki/Gilgamesh_in_the_arts_and_popular_culture",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T21:58:44Z"
-    },
-    {
-      "id": "odm-5a4171eaeb9450e6",
-      "title": "High, Low and In-between: Reception History and the Sociology of Religion and Popular Music",
-      "url": "https://doi.org/10.5040/9780567665393.ch-017",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-22T21:58:44Z"
     }
   ],
   "discovery_engine": {
@@ -11599,7 +11789,7 @@
     ],
     "max_depth": 3,
     "counts": {
-      "nodes": 2995,
+      "nodes": 3013,
       "cells": 303,
       "links": 122,
       "cross_links": 28,
@@ -11614,21 +11804,21 @@
         "silas": 189,
         "science": 125,
         "history": 72,
-        "music": 151,
+        "music": 153,
         "sigil": 156,
         "cryptids": 503,
         "extraterrestrial-life": 240,
         "paranormal": 227,
         "high-strangeness": 219,
         "conspiracy": 71,
-        "religion": 231,
-        "occult": 340,
-        "consciousness": 88,
-        "ancient-history": 112,
-        "uap-strangeness": 95,
-        "apocrypha-myth": 70,
-        "sacred-geometry": 52,
-        "deep-history": 54
+        "religion": 232,
+        "occult": 344,
+        "consciousness": 89,
+        "ancient-history": 114,
+        "uap-strangeness": 96,
+        "apocrypha-myth": 72,
+        "sacred-geometry": 55,
+        "deep-history": 56
       }
     },
     "nodes": [
@@ -11872,7 +12062,9 @@
           "scout:orfree-aeefdbd657a242d1",
           "scout:orfree-2a0f29fede2c4038",
           "scout:orfree-2f42b3045f58ac8c",
-          "scout:orfree-fef844c1aa1ccac7"
+          "scout:orfree-fef844c1aa1ccac7",
+          "scout:orfree-a49603a8127faf62",
+          "scout:bcnd-8e491f1e547f5f75"
         ]
       },
       {
@@ -41138,7 +41330,8 @@
           "scout:orfree-0c619b1661f3bcac",
           "scout:orfree-24b22cbb8998b5db",
           "scout:orfree-a8300c6ac0782adb",
-          "scout:orfree-bcfd97939c638941"
+          "scout:orfree-bcfd97939c638941",
+          "scout:orfree-0b926e6dcad6bb79"
         ]
       },
       {
@@ -41295,7 +41488,11 @@
           "scout:orfree-3a0057e2a048d394",
           "scout:orfree-1ec64263b34d485c",
           "scout:orfree-283073efaf8a4611",
-          "scout:orfree-0b46bbd6a42d0017"
+          "scout:orfree-0b46bbd6a42d0017",
+          "scout:orfree-3e2c18c85516b1d7",
+          "scout:orfree-613dc3cecf78264b",
+          "scout:orfree-78a83f6c273c86d5",
+          "scout:orfree-03a5a6ff8ecd8888"
         ]
       },
       {
@@ -41392,7 +41589,8 @@
           "scout:orfree-8a348b524b70ca79",
           "scout:orfree-5f97756284485049",
           "scout:orfree-525b34b8fe944d39",
-          "scout:orfree-70f5604c99c09144"
+          "scout:orfree-70f5604c99c09144",
+          "scout:orfree-177490ebc7cc3abd"
         ]
       },
       {
@@ -41513,7 +41711,9 @@
           "scout:orfree-1010a1bb24efdf03",
           "scout:orfree-0abbd65183184235",
           "scout:orfree-265f108d8ca17b12",
-          "scout:orfree-00521a4d52a7f527"
+          "scout:orfree-00521a4d52a7f527",
+          "scout:orfree-71bed41a1f4343bc",
+          "scout:orfree-3a55f91d0d509246"
         ]
       },
       {
@@ -41617,7 +41817,8 @@
           "scout:orfree-cc41ef0b1df32586",
           "scout:orfree-7f402ad80a48c630",
           "scout:orfree-18a7f2b8e92aa4f5",
-          "scout:bcnd-8fc38a2adc05a37b"
+          "scout:bcnd-8fc38a2adc05a37b",
+          "scout:orfree-5fe370db4e92eb06"
         ]
       },
       {
@@ -41696,7 +41897,9 @@
           "scout:orfree-a13c30993f095850",
           "scout:orfree-00a9bfd13e6b504e",
           "scout:orfree-3d230f7869abfe12",
-          "scout:orfree-78c88961fa381bd1"
+          "scout:orfree-78c88961fa381bd1",
+          "scout:orfree-e064b690a0a52f3e",
+          "scout:orfree-0df3dff48869893f"
         ]
       },
       {
@@ -41757,7 +41960,10 @@
           "scout:orfree-1b523df3944b6ee8",
           "scout:orfree-5bf228b5f66a46a6",
           "scout:orfree-9531165da39ef038",
-          "scout:orfree-d08dc329faf9308e"
+          "scout:orfree-d08dc329faf9308e",
+          "scout:orfree-ddef7c9d75d17113",
+          "scout:orfree-2981efe2d00cb3db",
+          "scout:orfree-d7aca236531102af"
         ]
       },
       {
@@ -41820,7 +42026,9 @@
           "scout:orfree-de2a70efe7eda79b",
           "scout:orfree-765a14aa618f6cfb",
           "scout:orfree-820a1fbbe81030b3",
-          "scout:orfree-605c3264d6fe81d5"
+          "scout:orfree-605c3264d6fe81d5",
+          "scout:orfree-a08e25109b18eb46",
+          "scout:orfree-aaff5eaca4019677"
         ]
       },
       {
@@ -44198,6 +44406,17 @@
         "url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff"
       },
       {
+        "id": "scout:orfree-177490ebc7cc3abd",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "David Chalmers introduced the hard problem of consciousness at the 1994 Toward a Science of Consciousness conference in Tucson, linking philosophical debates about qualia to neuros",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-177490ebc7cc3abd",
+        "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -44957,6 +45176,28 @@
         "url": "https://en.wikipedia.org/wiki/Mesoamerican_creation_myths"
       },
       {
+        "id": "scout:orfree-e064b690a0a52f3e",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocryphon of John, a Sethian Gnostic text in the Nag Hammadi library, describes the demiurge Yaldabaoth as a lion-faced serpent, a figure echoed in Mandaean and Manichaean cos",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e064b690a0a52f3e",
+        "url": "https://www.wikidata.org/wiki/Q3092752"
+      },
+      {
+        "id": "scout:orfree-0df3dff48869893f",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Dogon people of Mali are reported by anthropologists Marcel Griaule and Germaine Dieterlen in the 1940s–1950s to possess traditional knowledge of Sirius B, a white dwarf star n",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0df3dff48869893f",
+        "url": "https://en.wikipedia.org/wiki/Sirius"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -45538,6 +45779,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-605c3264d6fe81d5",
         "url": "https://en.wikipedia.org/wiki/Sidney_Gottlieb"
+      },
+      {
+        "id": "scout:orfree-a08e25109b18eb46",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a08e25109b18eb46",
+        "url": "https://en.wikipedia.org/wiki/Project_MKUltra"
+      },
+      {
+        "id": "scout:orfree-aaff5eaca4019677",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Project ARTICHOKE was a CIA mind-control program launched April 20, 1951, that researched interrogation methods including hypnosis, drug addiction, and withdrawal, building on earl",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-aaff5eaca4019677",
+        "url": "https://en.wikipedia.org/wiki/Project_Artichoke"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -46572,6 +46835,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-8fc38a2adc05a37b",
         "url": "https://en.wikipedia.org/wiki/Vic_Tandy"
+      },
+      {
+        "id": "scout:orfree-5fe370db4e92eb06",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Wikipedia article 'Sirius' cites Robert K. G. Temple's 1976 book 'The Sirius Mystery', which claims the Dogon people of Mali possessed knowledge of Sirius B prior to Western as",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5fe370db4e92eb06",
+        "url": "https://en.wikipedia.org/wiki/Sirius"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -48070,6 +48344,17 @@
         "url": "https://en.wikipedia.org/wiki/Louisiana_Voodoo"
       },
       {
+        "id": "scout:orfree-0b926e6dcad6bb79",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Scythian religion featured the worship of a sword as the god Ares, described by Herodotus in his Histories (c. 440 BCE), where Scythians erected altars of brushwood and sacrificed ",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0b926e6dcad6bb79",
+        "url": "https://en.wikipedia.org/wiki/Scythian_religion"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -49069,6 +49354,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-fef844c1aa1ccac7",
         "url": "https://en.wikipedia.org/wiki/Ginger_Fish"
+      },
+      {
+        "id": "scout:orfree-a49603a8127faf62",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Scott Putesky (Daisy Berkowitz) co-wrote Marilyn Manson's 'Antichrist Superstar' (1996), an album drawing on apocryphal and mythic themes of the Antichrist, linking the musician to",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a49603a8127faf62",
+        "url": "https://en.wikipedia.org/wiki/Scott_Putesky"
+      },
+      {
+        "id": "scout:bcnd-8e491f1e547f5f75",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Tyler Bates' (2014–2018)",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8e491f1e547f5f75",
+        "url": "https://musicbrainz.org/artist/5dfdca28-9ddc-4853-933c-8bc97d87beec"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -51975,6 +52282,50 @@
         "url": "https://en.wikipedia.org/wiki/New_Thought"
       },
       {
+        "id": "scout:orfree-3e2c18c85516b1d7",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Seiðr, a Norse shamanic practice attested in the 13th-century Poetic Edda and sagas such as Ynglinga saga, is linked to chaos magic, a modern occult system formalized in the late 2",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3e2c18c85516b1d7",
+        "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
+      },
+      {
+        "id": "scout:orfree-613dc3cecf78264b",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hermeticism, rooted in the Corpus Hermeticum attributed to Hermes Trismegistus (c. 2nd–3rd century CE), influenced Renaissance occult philosophy and the development of Western esot",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-613dc3cecf78264b",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-78a83f6c273c86d5",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema, founded with the 1904 reception of \"The Book of the Law\" in Cairo, incorporates elements of Hermetic Qabalah and Enochian magic developed by John Dee an",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-78a83f6c273c86d5",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-03a5a6ff8ecd8888",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema was influenced by the writings of François Rabelais, whose 1532 novel Gargantua and Pantagruel describes the Abbey of Thélème with the rule 'Do what thou",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-03a5a6ff8ecd8888",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -53196,6 +53547,28 @@
         "url": "https://en.wikipedia.org/wiki/Andean_civilizations"
       },
       {
+        "id": "scout:orfree-71bed41a1f4343bc",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "British writer Graham Hancock's 1995 book 'Fingerprints of the Gods' argues that the Giza pyramid complex and the Sphinx encode astronomical alignments dating to c. 10,500 BCE, pos",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-71bed41a1f4343bc",
+        "url": "https://en.wikipedia.org/wiki/Graham_Hancock"
+      },
+      {
+        "id": "scout:orfree-3a55f91d0d509246",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Graham Hancock's Fingerprints of the Gods (1995) argues that the Great Sphinx of Giza shows water erosion dating it to a pre-dynastic period, challenging established ancient-histor",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3a55f91d0d509246",
+        "url": "https://en.wikipedia.org/wiki/Fingerprints_of_the_Gods"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -53755,6 +54128,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-d08dc329faf9308e",
         "url": "https://en.wikipedia.org/wiki/Penrose_tiling"
+      },
+      {
+        "id": "scout:orfree-ddef7c9d75d17113",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "The Great Pyramid of Khufu, built circa 2580–2560 BCE during the Fourth Dynasty of Egypt, exhibits sacred geometry through its slope angle of approximately 51.84 degrees and its re",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ddef7c9d75d17113",
+        "url": "https://en.wikipedia.org/wiki/Khufu"
+      },
+      {
+        "id": "scout:orfree-2981efe2d00cb3db",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Gothic architecture (Q176483) employs sacred-geometry principles such as the golden ratio and geometric proportion in the design of cathedrals like Notre-Dame de Paris, begun in 11",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2981efe2d00cb3db",
+        "url": "https://www.wikidata.org/wiki/Q176483"
+      },
+      {
+        "id": "scout:orfree-d7aca236531102af",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Doubling the cube, also called the Delian problem, was one of the three famous geometric problems of antiquity and was proven impossible with compass and straightedge by Pierre Wan",
+        "parent": "sacred-geometry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d7aca236531102af",
+        "url": "https://en.wikipedia.org/wiki/Doubling_the_cube"
       },
       {
         "id": "scout:orfree-eee6f34cb38a0dda",
@@ -55704,34 +56110,197 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "graded_scout_fact_nodes_added": 960,
+    "graded_scout_fact_nodes_added": 978,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 7:00 PM ET",
-    "previous_snapshot_et": "2026-12-22 6:30 PM ET",
-    "next_scheduled_et": "2026-12-22 7:30 PM ET",
+    "last_pulse_et": "2026-12-22 7:30 PM ET",
+    "previous_snapshot_et": "2026-12-22 7:00 PM ET",
+    "next_scheduled_et": "2026-12-22 8:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 18,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1
+      "total_changes": 19
     },
     "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-177490ebc7cc3abd",
+        "label": "David Chalmers introduced the hard problem of consciousness at the 1994 Toward a Science of Consciousness conference in Tucson, linking philosophical debates about qualia to neuros",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e064b690a0a52f3e",
+        "label": "The Apocryphon of John, a Sethian Gnostic text in the Nag Hammadi library, describes the demiurge Yaldabaoth as a lion-faced serpent, a figure echoed in Mandaean and Manichaean cos",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0df3dff48869893f",
+        "label": "The Dogon people of Mali are reported by anthropologists Marcel Griaule and Germaine Dieterlen in the 1940s–1950s to possess traditional knowledge of Sirius B, a white dwarf star n",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a08e25109b18eb46",
+        "label": "Project MKUltra, a CIA mind-control program running from the early 1950s until 1973, was directed by Sidney Gottlieb and involved experiments with LSD and other substances to study",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-aaff5eaca4019677",
+        "label": "Project ARTICHOKE was a CIA mind-control program launched April 20, 1951, that researched interrogation methods including hypnosis, drug addiction, and withdrawal, building on earl",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-5fe370db4e92eb06",
+        "label": "The Wikipedia article 'Sirius' cites Robert K. G. Temple's 1976 book 'The Sirius Mystery', which claims the Dogon people of Mali possessed knowledge of Sirius B prior to Western as",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0b926e6dcad6bb79",
+        "label": "Scythian religion featured the worship of a sword as the god Ares, described by Herodotus in his Histories (c. 440 BCE), where Scythians erected altars of brushwood and sacrificed ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a49603a8127faf62",
+        "label": "Scott Putesky (Daisy Berkowitz) co-wrote Marilyn Manson's 'Antichrist Superstar' (1996), an album drawing on apocryphal and mythic themes of the Antichrist, linking the musician to",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-8e491f1e547f5f75",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Marilyn Manson' and 'Tyler Bates' (2014–2018)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-3e2c18c85516b1d7",
+        "label": "Seiðr, a Norse shamanic practice attested in the 13th-century Poetic Edda and sagas such as Ynglinga saga, is linked to chaos magic, a modern occult system formalized in the late 2",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-613dc3cecf78264b",
+        "label": "Hermeticism, rooted in the Corpus Hermeticum attributed to Hermes Trismegistus (c. 2nd–3rd century CE), influenced Renaissance occult philosophy and the development of Western esot",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-78a83f6c273c86d5",
+        "label": "Aleister Crowley's Thelema, founded with the 1904 reception of \"The Book of the Law\" in Cairo, incorporates elements of Hermetic Qabalah and Enochian magic developed by John Dee an",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-03a5a6ff8ecd8888",
+        "label": "Aleister Crowley's Thelema was influenced by the writings of François Rabelais, whose 1532 novel Gargantua and Pantagruel describes the Abbey of Thélème with the rule 'Do what thou",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-71bed41a1f4343bc",
+        "label": "British writer Graham Hancock's 1995 book 'Fingerprints of the Gods' argues that the Giza pyramid complex and the Sphinx encode astronomical alignments dating to c. 10,500 BCE, pos",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-3a55f91d0d509246",
+        "label": "Graham Hancock's Fingerprints of the Gods (1995) argues that the Great Sphinx of Giza shows water erosion dating it to a pre-dynastic period, challenging established ancient-histor",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ddef7c9d75d17113",
+        "label": "The Great Pyramid of Khufu, built circa 2580–2560 BCE during the Fourth Dynasty of Egypt, exhibits sacred geometry through its slope angle of approximately 51.84 degrees and its re",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2981efe2d00cb3db",
+        "label": "Gothic architecture (Q176483) employs sacred-geometry principles such as the golden ratio and geometric proportion in the design of cathedrals like Notre-Dame de Paris, begun in 11",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d7aca236531102af",
+        "label": "Doubling the cube, also called the Delian problem, was one of the three famous geometric problems of antiquity and was proven impossible with compass and straightedge by Pierre Wan",
+        "tier": null,
+        "value": null
+      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 9816,
-        "to": 9832
+        "from": 9832,
+        "to": 9838
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:scout:orfree-177490ebc7cc3abd",
+      "node:scout:orfree-e064b690a0a52f3e",
+      "node:scout:orfree-0df3dff48869893f",
+      "node:scout:orfree-a08e25109b18eb46",
+      "node:scout:orfree-aaff5eaca4019677",
+      "node:scout:orfree-5fe370db4e92eb06",
+      "node:scout:orfree-0b926e6dcad6bb79",
+      "node:scout:orfree-a49603a8127faf62",
+      "node:scout:bcnd-8e491f1e547f5f75",
+      "node:scout:orfree-3e2c18c85516b1d7",
+      "node:scout:orfree-613dc3cecf78264b",
+      "node:scout:orfree-78a83f6c273c86d5",
+      "node:scout:orfree-03a5a6ff8ecd8888",
+      "node:scout:orfree-71bed41a1f4343bc",
+      "node:scout:orfree-3a55f91d0d509246",
+      "node:scout:orfree-ddef7c9d75d17113",
+      "node:scout:orfree-2981efe2d00cb3db",
+      "node:scout:orfree-d7aca236531102af"
+    ],
+    "note": "19 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -60109,7 +60678,7 @@
         "corpus": "occult",
         "title": "Aleister Crowley's Thelema, founded with the 1904 reception of \"The Book of the Law\" in Cairo, incorporates elements of Hermetic Qabalah and Enochian magic developed by John Dee and Edward Kelley in the late 16th century, linking Thelema to historical occult practices.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-0691d2893794b674 | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy developed by Aleister Crowley in the early 1900s.",
         "created_at": "2026-12-22T18:01:06Z"
