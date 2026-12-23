@@ -448,3 +448,164 @@ body {
       <a class="fd-door" id="door-subject" href="map.html?q=Solomon">
         <div class="fd-door-top">
           <span class="fd-door-kicker">3 · A Subject</span>
+          <span class="fd-pill fd-pill-gold" id="door-subject-tier">Graded</span>
+        </div>
+        <h3 id="door-subject-title">Loading Subject of the Day…</h3>
+        <p id="door-subject-desc">A graded subject with cited sources and cross-corpus connections.</p>
+        <span class="fd-door-cta">Open Subject card →</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="fd-foot">
+    <span>Read-only public snapshot of the Corpus Web archives. Treat ungraded leads as starting points, not conclusions.</span>
+    <label class="fd-skip-label">
+      <input type="checkbox" id="fd-skip-check">
+      <span>Skip this front door on future visits</span>
+    </label>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  function $(id) { return document.getElementById(id); }
+  function fmt(n) { return typeof n === "number" ? n.toLocaleString("en-US") : "—"; }
+  function formatEtTime(utcStr, fallbackEt) {
+    try {
+      if (utcStr) {
+        var dt = new Date(utcStr);
+        if (!isNaN(dt.getTime())) {
+          var t = new Intl.DateTimeFormat("en-US", {
+            timeZone: "America/New_York",
+            hour: "numeric",
+            minute: "2-digit",
+            hour12: true
+          }).format(dt);
+          return t + " ET";
+        }
+      }
+    } catch (e) {}
+    return fallbackEt || "";
+  }
+  function plainTier(t) {
+    var k = String(t || "").toUpperCase();
+    if (k === "DOCUMENTED") return "Verified";
+    if (k === "ATTESTED") return "Cited";
+    if (k === "ASSERTED") return "Claimed";
+    return "New Lead";
+  }
+  function dailyIndex(len) {
+    if (!len) return 0;
+    try {
+      var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+      var h = 2166136261;
+      for (var i = 0; i < parts.length; i++) { h ^= parts.charCodeAt(i); h = Math.imul(h, 16777619); }
+      return Math.abs(h) % len;
+    } catch (e) { return 0; }
+  }
+
+  // Hydrate immediately from cache (Q5)
+  try {
+    var cached = JSON.parse(localStorage.getItem("cw_snapshot_cache_v1") || "null");
+    if (cached) {
+      if (cached.graded != null) $("fd-graded").textContent = fmt(cached.graded);
+      if (cached.silasVerified != null) $("fd-silas").textContent = fmt(cached.silasVerified);
+      if (cached.bridges != null) $("fd-bridges").textContent = fmt(cached.bridges);
+      if (cached.corpora != null) $("fd-corpora").textContent = fmt(cached.corpora);
+      if (cached.lastUpdateEt) $("fd-cadence-text").textContent = "Updated every 30 minutes · Last update " + cached.lastUpdateEt;
+    }
+    var cb = $("fd-skip-check");
+    if (cb) {
+      cb.checked = localStorage.getItem("cw_skip_frontdoor") === "1";
+      cb.addEventListener("change", function () {
+        if (cb.checked) localStorage.setItem("cw_skip_frontdoor", "1");
+        else localStorage.removeItem("cw_skip_frontdoor");
+      });
+    }
+  } catch (e) {}
+
+  fetch("data/corpus-map-snapshot.json", { cache: "no-cache" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d) return;
+      var c = d.counters || {};
+      var s = (d.silas && d.silas.counts) || {};
+      var etTime = formatEtTime(d.generated_at_utc, d.generated_at_et);
+      $("fd-cadence-text").textContent = "Updated every 30 minutes" + (etTime ? " · Last update " + etTime : "");
+      $("fd-graded").textContent = fmt(c.web_scout_facts_graded);
+      $("fd-silas").textContent = fmt(s.edges_verified);
+      $("fd-bridges").textContent = fmt(c.cross_corpus_bridges);
+      $("fd-corpora").textContent = fmt(c.landmasses || (d.landmasses || []).length);
+      if (c.web_candidates_ungraded != null) {
+        $("fd-queue-note").textContent = "Plus " + fmt(c.web_candidates_ungraded) + " leads in the examination queue (hidden by default on the map until you toggle them on).";
+      }
+
+      // Cache summary for instant paint across index.html and map.html
+      try {
+        localStorage.setItem("cw_snapshot_cache_v1", JSON.stringify({
+          generated_at_utc: d.generated_at_utc,
+          generated_at_et: d.generated_at_et,
+          lastUpdateEt: etTime,
+          graded: c.web_scout_facts_graded,
+          gradedTotal: c.web_scout_facts_total,
+          silasVerified: s.edges_verified,
+          silasTotal: s.edges,
+          silasOpen: s.edges_open,
+          bridges: c.cross_corpus_bridges,
+          themes: s.themes_verified,
+          themesPublic: s.themes_public_listed,
+          parses: s.parse_occurrences,
+          corpora: c.landmasses || (d.landmasses || []).length,
+          ungraded: c.web_candidates_ungraded
+        }));
+      } catch (e) {}
+
+      // Door 1: Strongest bridge (prefer DOCUMENTED, then ATTESTED, then first)
+      var bridges = d.bridges || [];
+      var rank = { DOCUMENTED: 0, ATTESTED: 1, ASSERTED: 2, CANDIDATE: 3 };
+      var sortedBridges = bridges.slice().sort(function (a, b) {
+        return (rank[a.tier] ?? 9) - (rank[b.tier] ?? 9);
+      });
+      var topBridge = sortedBridges[0];
+      if (topBridge) {
+        var landNames = {};
+        (d.landmasses || []).forEach(function (l) { landNames[l.id] = l.name; });
+        var fName = landNames[topBridge.from_corpus] || topBridge.from_corpus;
+        var tName = landNames[topBridge.to_corpus] || topBridge.to_corpus;
+        $("door-bridge").href = "map.html?bridge=" + encodeURIComponent(topBridge.id);
+        $("door-bridge-tier").textContent = plainTier(topBridge.tier);
+        var fl = topBridge.from_label || fName, tl = topBridge.to_label || tName;
+        $("door-bridge-title").textContent = (fl.toLowerCase() === tl.toLowerCase()) ? (fl + " — " + fName + " ↔ " + tName) : (fl + " ↔ " + tl);
+        $("door-bridge-desc").textContent = fName + " ↔ " + tName + " — " + String(topBridge.why || "").slice(0, 140);
+      }
+
+      // Door 2: A Collision (prefer Silas-touching bridge)
+      var silasBridge = bridges.find(function (b) { return b.touches_silas; }) || topBridge;
+      if (silasBridge) {
+        var lNames = {};
+        (d.landmasses || []).forEach(function (l) { lNames[l.id] = l.name; });
+        var cf = lNames[silasBridge.from_corpus] || silasBridge.from_corpus;
+        var ct = lNames[silasBridge.to_corpus] || silasBridge.to_corpus;
+        $("door-collision").href = "map.html?lens=collisions&bridge=" + encodeURIComponent(silasBridge.id);
+        $("door-collision-title").textContent = cf + " ↔ " + ct;
+        $("door-collision-desc").textContent = "Inspect side-by-side evidence quotes, shared motifs, and two-hop threads between " + cf + " and " + ct + ".";
+      }
+
+      // Door 3: Subject of the Day (deterministic graded scout_fact)
+      var facts = (d.scout_facts || []).filter(function (f) { return f && (f.claim || f.title || f.subject); });
+      if (facts.length) {
+        var pick = facts[dailyIndex(facts.length)];
+        var subj = pick.subject || pick.entity || (String(pick.claim || pick.title || "").split(/s+/).slice(0, 4).join(" "));
+        var claimText = String(pick.claim || pick.summary || pick.title || "");
+        $("door-subject").href = "map.html?q=" + encodeURIComponent(subj);
+        $("door-subject-tier").textContent = plainTier(pick.tier || pick.grade || "ATTESTED");
+        $("door-subject-title").textContent = subj;
+        $("door-subject-desc").textContent = claimText.length > 145 ? claimText.slice(0, 142) + "…" : claimText;
+      }
+    })
+    .catch(function () {});
+})();
+</script>
+</body>
+</html>
