@@ -577,7 +577,7 @@ body {
         $("door-bridge-tier").textContent = plainTier(topBridge.tier);
         var fl = topBridge.from_label || fName, tl = topBridge.to_label || tName;
         $("door-bridge-title").textContent = (fl.toLowerCase() === tl.toLowerCase()) ? (fl + " — " + fName + " ↔ " + tName) : (fl + " ↔ " + tl);
-        $("door-bridge-desc").textContent = fName + " ↔ " + tName + " — " + String(topBridge.why || "").slice(0, 140);
+        $("door-bridge-desc").textContent = fName + " ↔ " + tName + " — " + String(topBridge.why || "").replace(/\bcandidate\b/gi, "new").replace(/\battested\b/gi, "cited").replace(/\basserted\b/gi, "claimed").slice(0, 140);
       }
 
       // Door 2: A Collision (prefer Silas-touching bridge)
@@ -596,16 +596,5 @@ body {
       var facts = (d.scout_facts || []).filter(function (f) { return f && (f.claim || f.title || f.subject); });
       if (facts.length) {
         var pick = facts[dailyIndex(facts.length)];
-        var subj = pick.subject || pick.entity || (String(pick.claim || pick.title || "").split(/s+/).slice(0, 4).join(" "));
+        var subj = pick.subject || pick.entity || (String(pick.claim || pick.title || "").split(/\s+/).slice(0, 4).join(" "));
         var claimText = String(pick.claim || pick.summary || pick.title || "");
-        $("door-subject").href = "map.html?q=" + encodeURIComponent(subj);
-        $("door-subject-tier").textContent = plainTier(pick.tier || pick.grade || "ATTESTED");
-        $("door-subject-title").textContent = subj;
-        $("door-subject-desc").textContent = claimText.length > 145 ? claimText.slice(0, 142) + "…" : claimText;
-      }
-    })
-    .catch(function () {});
-})();
-</script>
-</body>
-</html>

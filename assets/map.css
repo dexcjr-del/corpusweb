@@ -4677,3 +4677,20 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .cw-dive-bar { margin: 8px 12px 0; padding: 10px 12px; }
   .cw-dive-actions { width: 100%; justify-content: space-between; }
 }
+
+/* Fix search input dark observatory styling */
+#cw-search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 36px 0 34px;
+  border-radius: 10px;
+  background: rgba(8, 12, 24, 0.88);
+  border: 1px solid rgba(201, 168, 106, 0.34);
+  color: #f3f6ff;
+  font-size: 14.5px;
+}
+#cw-search-input::placeholder { color: #9aa7c7; }
+#cw-search-input:focus {
+  border-color: rgba(242, 193, 78, 0.72);
+  background: rgba(11, 16, 32, 0.96);
+}

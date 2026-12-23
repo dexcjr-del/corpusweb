@@ -94,6 +94,7 @@
     var m = txt.match(/^([^,.;:(]{3,44}?)(?:,|\s+—|\s+is\b|\s+was\b|\s+were\b|\s+are\b|\s+founded\b|\s+links\b|\s+connects\b|\s+\()/i);
     if (m && m[1]) return m[1].trim();
     var words = txt.split(/\s+/).slice(0, 5).join(" ");
+    words = words.replace(/\s+(?:of|in|to|the|and|for|on|at)$/i, "");
     return words.length > 48 ? words.slice(0, 45) + "…" : words;
   }
 
@@ -141,7 +142,7 @@
         '<span class="badge CORPUS_FACT">' + esc(corpusLabel(D, fact.corpus || fact.target_corpus)) + '</span>' +
       '</div>' +
       '<p class="cw-grade-caption">' + esc(explain) + '</p>' +
-      '<p>' + esc(fact.claim || fact.summary || fact.text || "") + '</p>' +
+      '<p>' + esc(fact.claim || fact.summary || fact.text || fact.title || "") + '</p>' +
       sourcesHtml +
       '<div class="orb-insp-actions">' +
         '<button type="button" class="btn-dive-big" id="cw-fact-search-btn">Search related items →</button>' +
@@ -566,7 +567,8 @@
     // Q3: Global keyboard basics (/ focuses search, Esc closes dive/search/modal/inspector)
     document.addEventListener("keydown", function (ev) {
       var tag = (ev.target && ev.target.tagName) || "";
-      var inField = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || (ev.target && ev.target.isContentEditable);
+      var inpType = (ev.target && ev.target.type || "").toLowerCase();
+      var inField = (tag === "INPUT" && inpType !== "checkbox" && inpType !== "radio" && inpType !== "button") || tag === "TEXTAREA" || tag === "SELECT" || (ev.target && ev.target.isContentEditable);
 
       if (ev.key === "/" && !inField && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
         var inp = $("cw-search-input");
