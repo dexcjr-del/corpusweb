@@ -318,7 +318,8 @@ body {
   font-size: 18px;
   line-height: 1.3;
   color: #ffffff;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
+  word-break: normal;
 }
 .fd-door p {
   margin: 0;
@@ -618,7 +619,12 @@ body {
         $("door-subject").href = "map.html?q=" + encodeURIComponent(subj);
         $("door-subject-tier").textContent = plainTier(pick.tier || pick.grade || "ATTESTED");
         $("door-subject-title").textContent = subj;
-        $("door-subject-desc").textContent = claimText.length > 145 ? claimText.slice(0, 142) + "…" : claimText;
+        $("door-subject-desc").textContent = (function (txt) {
+          var clean = String(txt || "").replace(/\s+/g, " ").trim();
+          if (clean.length <= 185) return clean;
+          var cut = clean.slice(0, 182).replace(/\s+\S*$/, "").replace(/[,;:\-—]+$/, "");
+          return (cut || clean.slice(0, 182)) + "…";
+        })(claimText);
       }
     })
     .catch(function () {});
