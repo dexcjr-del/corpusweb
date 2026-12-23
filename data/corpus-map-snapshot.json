@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-23T04:30:34Z",
-  "generated_at_et": "2026-12-22 11:30 PM ET",
+  "generated_at_utc": "2026-12-23T05:00:36Z",
+  "generated_at_et": "2026-12-23 12:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "35ed682ea57a02be1663ff0576faa7cee5a90b221cd753db21be59e74eaab063",
+    "corpus_web.db": "3e2f385ccd691311b7f9022a5983ea5f38882a9abe926a2a4955658ad6bc5200",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1619,7 +1619,7 @@
   },
   "counters": {
     "web_candidates_total": 10990,
-    "web_candidates_ungraded": 9197,
+    "web_candidates_ungraded": 9188,
     "web_candidates_by_channel": {
       "legacy_frontier_28": 28,
       "node_breadcrumber": 6087,
@@ -13259,7 +13259,7 @@
     "max_depth": 5,
     "counts": {
       "nodes": 3910,
-      "cells": 419,
+      "cells": 411,
       "links": 1186,
       "cross_links": 1092,
       "internal_links": 94,
@@ -13354,6 +13354,7 @@
           "subject:science:demis-hassabis",
           "subject:science:egas-moniz",
           "subject:science:isaac-newton",
+          "subject:science:stonehenge",
           "science:event/2",
           "science:motif/emergence",
           "science:motif/resonance",
@@ -13375,8 +13376,7 @@
           "subject:science:frank-olson",
           "subject:science:grand-challenge",
           "subject:science:wccftech",
-          "subject:science:figure",
-          "subject:science:stonehenge"
+          "subject:science:figure"
         ]
       },
       {
@@ -13412,6 +13412,7 @@
           "music:group:claims",
           "subject:music:hiphop-pop-cultural-symbolism",
           "subject:music:esoteric-symbolism-rock-metal",
+          "music:event/1",
           "music:motif/crossroads-deal",
           "music:person/dolly-parton",
           "music:person/eminem",
@@ -13421,6 +13422,7 @@
           "music:person/linkin-park",
           "music:person/marilyn-manson",
           "music:person/robert-johnson",
+          "music:person/slipknot",
           "music:work/lwymmd-video",
           "subject:music:classical-composers-math",
           "subject:music:wikidata",
@@ -13429,7 +13431,6 @@
           "subject:music:boethius",
           "subject:music:sacred-chant-ritual-music",
           "subject:music:gustav-holst",
-          "music:event/1",
           "music:motif/backmasking",
           "music:motif/persona-death",
           "music:motif/ritual-performance",
@@ -13439,7 +13440,6 @@
           "music:person/limp-bizkit",
           "music:person/matchbox-twenty",
           "music:person/nin",
-          "music:person/slipknot",
           "music:person/taylor-swift",
           "music:person/tool",
           "music:symbol/all-seeing-eye",
@@ -42650,10 +42650,10 @@
           "subject:religion:west-african",
           "subject:religion:salem",
           "subject:religion:the-book",
-          "subject:religion:rudolf-steiner",
-          "subject:religion:sidney-rigdon",
           "subject:religion:the-malleus-maleficarum",
-          "subject:religion:yoruba"
+          "subject:religion:yoruba",
+          "subject:religion:rudolf-steiner",
+          "subject:religion:sidney-rigdon"
         ]
       },
       {
@@ -42873,11 +42873,11 @@
           "subject:deep-history:subproject",
           "subject:deep-history:the-office",
           "subject:deep-history:australian-aboriginal",
+          "subject:deep-history:counterintelligence-interrogation",
           "subject:deep-history:frank-church",
           "subject:deep-history:the-terrorist-surveillance",
           "subject:deep-history:the-pentagon-papers",
-          "subject:deep-history:communist-party",
-          "subject:deep-history:counterintelligence-interrogation"
+          "subject:deep-history:communist-party"
         ]
       },
       {
@@ -47559,6 +47559,18 @@
         ]
       },
       {
+        "id": "music:event/1",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "2014 — Dark Horse pendant removed",
+        "parent": "music",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · music:event/1",
+        "children": [
+          "scout:orfree-01e70ca830622b55"
+        ]
+      },
+      {
         "id": "music:motif/crossroads-deal",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -47664,6 +47676,18 @@
           "scout:orfree-522b838d9653a3bc",
           "scout:orfree-6982b94b071d9078",
           "scout:orfree-b9d9bc1ec37d36cd"
+        ]
+      },
+      {
+        "id": "music:person/slipknot",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Slipknot",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · music:person/slipknot",
+        "children": [
+          "scout:orfree-ed34b708a196194a"
         ]
       },
       {
@@ -52340,6 +52364,78 @@
         ]
       },
       {
+        "id": "subject:science:stonehenge",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Stonehenge",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:stonehenge",
+        "children": [
+          "scout:orfree-4647be1d7c4349a6"
+        ]
+      },
+      {
+        "id": "subject:religion:the-malleus-maleficarum",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "The Malleus Maleficarum",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-malleus-maleficarum",
+        "children": [
+          "scout:orfree-57ea1c488fef9963"
+        ]
+      },
+      {
+        "id": "subject:occult:anton",
+        "corpus": "occult",
+        "kind": "micro_corpus",
+        "name": "Anton",
+        "parent": "occult",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:occult:anton",
+        "children": [
+          "scout:orfree-6ec55126bbd7c11d"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:rick-strassman",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "Rick Strassman",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:rick-strassman",
+        "children": [
+          "scout:orfree-93e84b3715ebf948"
+        ]
+      },
+      {
+        "id": "subject:religion:yoruba",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "Yoruba",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:yoruba",
+        "children": [
+          "scout:orfree-c18599758d52b8f1"
+        ]
+      },
+      {
+        "id": "subject:deep-history:counterintelligence-interrogation",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Counterintelligence Interrogation",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:counterintelligence-interrogation",
+        "children": [
+          "scout:orfree-db6c68a28371b8a9"
+        ]
+      },
+      {
         "id": "halflife:phenomenon/missing-time",
         "corpus": "history",
         "kind": "topic",
@@ -52365,18 +52461,6 @@
         "parent": "history",
         "grade": "CANDIDATE",
         "cite": "corpus_web_doctrine.db · nodes · halflife:premise/time-as-variable"
-      },
-      {
-        "id": "music:event/1",
-        "corpus": "music",
-        "kind": "topic",
-        "name": "2014 — Dark Horse pendant removed",
-        "parent": "music",
-        "grade": "CANDIDATE",
-        "cite": "corpus_web_doctrine.db · nodes · music:event/1",
-        "children": [
-          "scout:orfree-01e70ca830622b55"
-        ]
       },
       {
         "id": "music:event/2",
@@ -52476,18 +52560,6 @@
         "parent": "music",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · music:person/nin"
-      },
-      {
-        "id": "music:person/slipknot",
-        "corpus": "music",
-        "kind": "topic",
-        "name": "Slipknot",
-        "parent": "music",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · music:person/slipknot",
-        "children": [
-          "scout:orfree-ed34b708a196194a"
-        ]
       },
       {
         "id": "music:person/taylor-swift",
@@ -53588,78 +53660,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:sidney-rigdon",
         "children": [
           "scout:orfree-2b2994d5e0a5a0ea"
-        ]
-      },
-      {
-        "id": "subject:science:stonehenge",
-        "corpus": "science",
-        "kind": "topic",
-        "name": "Stonehenge",
-        "parent": "science",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:science:stonehenge",
-        "children": [
-          "scout:orfree-4647be1d7c4349a6"
-        ]
-      },
-      {
-        "id": "subject:religion:the-malleus-maleficarum",
-        "corpus": "religion",
-        "kind": "topic",
-        "name": "The Malleus Maleficarum",
-        "parent": "religion",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-malleus-maleficarum",
-        "children": [
-          "scout:orfree-57ea1c488fef9963"
-        ]
-      },
-      {
-        "id": "subject:occult:anton",
-        "corpus": "occult",
-        "kind": "topic",
-        "name": "Anton",
-        "parent": "occult",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:occult:anton",
-        "children": [
-          "scout:orfree-6ec55126bbd7c11d"
-        ]
-      },
-      {
-        "id": "subject:high-strangeness:rick-strassman",
-        "corpus": "high-strangeness",
-        "kind": "topic",
-        "name": "Rick Strassman",
-        "parent": "high-strangeness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:rick-strassman",
-        "children": [
-          "scout:orfree-93e84b3715ebf948"
-        ]
-      },
-      {
-        "id": "subject:religion:yoruba",
-        "corpus": "religion",
-        "kind": "topic",
-        "name": "Yoruba",
-        "parent": "religion",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:religion:yoruba",
-        "children": [
-          "scout:orfree-c18599758d52b8f1"
-        ]
-      },
-      {
-        "id": "subject:deep-history:counterintelligence-interrogation",
-        "corpus": "deep-history",
-        "kind": "topic",
-        "name": "Counterintelligence Interrogation",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:counterintelligence-interrogation",
-        "children": [
-          "scout:orfree-db6c68a28371b8a9"
         ]
       },
       {
@@ -84169,16 +84169,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 142,
-    "micro_corpora": 489,
+    "subjects": 134,
+    "micro_corpora": 497,
     "sub_corpora": 146,
-    "micro_corpora_promoted": 634,
+    "micro_corpora_promoted": 642,
     "sub_corpora_spawned": 145,
     "topic_splits": 373,
     "cross_corpus_edges": 1093,
     "cross_corpus_edges_candidate": 1085,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-23T04:25:16Z"
+    "last_growth_at": "2026-12-23T04:55:16Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -84194,578 +84194,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-22 11:30 PM ET",
-    "previous_snapshot_et": "2026-12-22 11:00 PM ET",
-    "next_scheduled_et": "2026-12-23 12:00 AM ET",
+    "last_pulse_et": "2026-12-23 12:00 AM ET",
+    "previous_snapshot_et": "2026-12-22 11:30 PM ET",
+    "next_scheduled_et": "2026-12-23 12:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 25,
-      "new_sub_nodes": 45,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 71,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 3,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 1,
-      "cross_corpus_edges": 25
+      "total_changes": 0,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 8,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:extraterrestrial-life:alien-encounters-entitie-members",
-        "label": "Alien Encounters & Entities: First-Person: Members",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:stonehenge",
-        "label": "Stonehenge",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-malleus-maleficarum",
-        "label": "The Malleus Maleficarum",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:occult:anton",
-        "label": "Anton",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:rick-strassman",
-        "label": "Rick Strassman",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:yoruba",
-        "label": "Yoruba",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:counterintelligence-interrogation",
-        "label": "Counterintelligence Interrogation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-bac70085a42b726f",
-        "label": "The 'Ascension of Isaiah', an apocryphal text dated to the late 1st or early 2nd century CE, is discussed in scholarship on Gnosticism for its angel Christology and Pneumatology, a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-db6c68a28371b8a9",
-        "label": "The CIA's KUBARK Counterintelligence Interrogation manual (1963) systematized torture techniques used during the Cold War, linking confessionals to deep-history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8e0f9bee2023b9be",
-        "label": "On 19 September 1976, Iranian Air Force F-4 Phantom II jets scrambled to intercept a bright radar and visual UFO over Tehran; the lead jet's weapons and communications failed as it",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cbf5b10323e36c60",
-        "label": "Beyond Nuts and Bolts: High Strangeness, Absurdity, and Vallée’s Control-System Hypothesis in UAP Research",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-609af74c6b363a1f",
-        "label": "On 17 November 1986, Japan Air Lines Cargo Flight 1628 crew reported a UFO sighting over Alaska; the event was investigated by the U.S. Federal Aviation Administration (FAA), linki",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a58ba0af95c1b53e",
-        "label": "Japan Airlines Cargo Flight 1628 crew reported a UFO sighting over Alaska on 17 November 1986; the incident was investigated by the FAA and later discussed in UAP/strangeness liter",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6ee2646ba4647e36",
-        "label": "Betty and Barney Hill reported their alleged alien abduction of September 19–20, 1961, under hypnosis to Dr. Benjamin Simon in 1963–1964, producing one of the first widely publiciz",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ec4f43df4ca4cad7",
-        "label": "Aleister Crowley wrote The Book of the Law (Liber AL vel Legis) in Cairo in April 1904, claiming it was dictated to him by a non-corporeal entity named Aiwass, founding the religio",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-789633d184e18288",
-        "label": "Australian Aboriginal songlines encode navigational routes across the continent, with specific Dreaming tracks such as the Seven Sisters songline spanning thousands of kilometres a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fce907fcc99d44fd",
-        "label": "The Yoruba religion corpus documents the Ifá divination system, in which the babalawo casts palm nuts to generate one of 256 odù (signs), each drawn as a binary pattern on the divi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-57ea1c488fef9963",
-        "label": "The Malleus Maleficarum, published in 1486 by Heinrich Kramer and Jacob Sprenger, served as a procedural guide for witch-hunters during the Early Modern witch trials in Europe.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c18599758d52b8f1",
-        "label": "Yoruba religion's Orisha tradition is directly connected to Santería, whose liturgical music uses the batá drum; the batá are double-headed hourglass drums historically dedicated t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5216c4911e7c35d5",
-        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in December 1945, includes the Gospel of Philip and the Apocryphon of John, linking the religion corpus t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ebf2a98d1e1832eb",
-        "label": "Yoruba Ifá divination utilizes the Opele chain and sacred palm nuts to generate binary-like patterns (odu) that correspond to specific sigils and deities, linking sigil to religion",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3c12bd4986f169bb",
-        "label": "Joseph Smith published the Book of Mormon in Palmyra, New York, in March 1830, stating he translated it from golden plates revealed to him by the angel Moroni beginning in 1823.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-01e70ca830622b55",
-        "label": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note ostinato from Flame's \"Joyful Noi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-364fdd96dc42a62f",
-        "label": "Aleister Crowley's 1904 text 'The Book of the Law' (Liber AL vel Legis), the central scripture of Thelema adopted by Ordo Templi Orientis, inspired Jimmy Page of Led Zeppelin, who ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d4324915f7130c55",
-        "label": "Led Zeppelin's 1971 album Led Zeppelin IV features occult symbolism on its inner sleeve, including the 'Zoso' sigil associated with guitarist Jimmy Page's interest in Aleister Crow",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ed34b708a196194a",
-        "label": "Knotfest, founded by Slipknot in 2012, uses the nonagram (a nine-pointed star sigil) as its central branding symbol, linking the music corpus to the sigil corpus.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5de6802dd9ba21d5",
-        "label": "Tool bassist Justin Chancellor plays on the 2001 album Lateralus, whose title track and album structure incorporate the Fibonacci sequence and the Golden Ratio, concepts central to",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a3c892c0ffc9bfbc",
-        "label": "Linkin Park's song \"In the End\" was used in a 2004 U.S. Army psychological operations (PSYOP) audio product for detainee interrogation at Guantanamo Bay, per a 2008 report by the S",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-16ae0408fc1b47da",
-        "label": "The amplituhedron is a geometric structure introduced in 2013 by Nima Arkani-Hamed and Jaroslav Trnka that simplifies calculations of particle scattering amplitudes in N=4 supersym",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4647be1d7c4349a6",
-        "label": "Stonehenge's sarsen stones were sourced from West Woods, Wiltshire, approximately 15 miles away, as identified by geochemical analysis published in Science Advances in 2020, linkin",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f802c0f6ccc67da7",
-        "label": "The electroweak theory, unified by Sheldon Glashow, Abdus Salam, and Steven Weinberg in the 1960s and experimentally confirmed at CERN in 1983 with the discovery of the W and Z bos",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-38ef5319ae3ebdba",
-        "label": "Isaac Newton published his law of universal gravitation in Philosophiæ Naturalis Principia Mathematica in 1687, providing a mathematical framework for celestial motion across time.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6a4ea1cf7feb97f8",
-        "label": "Sir Isaac Newton published Philosophiæ Naturalis Principia Mathematica in 1687, formulating the law of universal gravitation and the three laws of motion.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2e74043a1b0ddcfb",
-        "label": "Georg Cantor developed set theory in the 1870s–1890s, formalizing infinity and transforming modern mathematics.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0b92a7c32fe852b9",
-        "label": "Thracian religion centered on the god Sabazios, whose cult used the 'hand of Sabazios' bronze ritual sigil, examples of which date to the Roman Imperial period (1st–3rd century CE)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-1583f4440960072e",
-        "label": "Stregheria, an Italian witchcraft tradition documented in Charles Godfrey Leland's 1899 book Aradia, or the Gospel of the Witches, uses the strega sigil and ritual tools in its pra",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-710ebef8787c1a1f",
-        "label": "The 1586–1589 Trier witch trials included accusations involving alleged magical sigils and demonic pacts, recorded in the trial archives of the Electorate of Trier.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-dd4c631cafd0954d",
-        "label": "Cunning folk in early modern Britain used charms and written amulets containing sigils such as the Sator Square and the 'circumscriptio' to protect against witchcraft, as recorded ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-011431629c911995",
-        "label": "The 15th-century grimoire 'The Key of Solomon' contains sigils and seals used to summon spirits, linking the sigil corpus to the occult corpus through documented ritual magic texts",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6d73fdc700bd7f6a",
-        "label": "The Hermetic Order of the Golden Dawn, founded in 1888, synthesized Hermeticism with Kabbalah and Enochian magic, influencing later Western occult and religious movements.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-bba2bf08ef6366d1",
-        "label": "The Hermetic Order of the Golden Dawn, founded in 1888, used sigils derived from Hermetic Qabalah and Enochian magic in their ritual practices, connecting occult symbolism to cerem",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6ec55126bbd7c11d",
-        "label": "Anton LaVey founded the Church of Satan on Walpurgisnacht, April 30, 1966, and Marilyn Manson was later named an honorary priest of the church, linking LaVeyan Satanism to the rock",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-bc680d4a2067fa8e",
-        "label": "H. P. Lovecraft's 1934 short story 'From Beyond' features a resonator that stimulates the pineal gland to perceive alien planes of existence, connecting the gland to occult and sci",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6a79ab1dbe78e95e",
-        "label": "Braucherei, a Pennsylvania Dutch folk-healing tradition dating to the 18th and 19th centuries, employs hex signs and powwow rituals that blend Christian prayer with folk magic, lin",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-93e84b3715ebf948",
-        "label": "Rick Strassman's 1990–1995 DMT studies at the University of New Mexico produced participant reports of insectoid and alien entities, later published in 'DMT: The Spirit Molecule' (",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-in-ro-album|subject:religion:yoruba|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-in-ro-nine|subject:occult:anton|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-folklore-high-strang-abduction|consciousness|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:occult:ceremonial-magic-grimoir-solomon|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:music:event/1|sigil:work/dartmouth-summoning-reel-2026|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:apocrypha-myth:the-norse|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:stonehenge|ancient-history|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:gnosticism-nag-hammadi|subject:apocrypha-myth:gnostic-gospels-nag-hamm-gospel|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-malleus-maleficarum|occult|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:hermeticism-alchemy|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:anton|music:person/marilyn-manson|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-folklore-high-strangeness|high-strangeness|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:symbols-heraldry-semiotics|occult|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:rick-strassman|subject:uap-strangeness:the-beast|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:extraterrestrial-life:alien-encounters-entitie-members",
-      "node:subject:science:stonehenge",
-      "node:subject:religion:the-malleus-maleficarum",
-      "node:subject:occult:anton",
-      "node:subject:high-strangeness:rick-strassman",
-      "node:subject:religion:yoruba",
-      "node:subject:deep-history:counterintelligence-interrogation",
-      "node:scout:orfree-bac70085a42b726f",
-      "node:scout:orfree-db6c68a28371b8a9",
-      "node:scout:orfree-8e0f9bee2023b9be",
-      "node:scout:odm-cbf5b10323e36c60",
-      "node:scout:orfree-609af74c6b363a1f",
-      "node:scout:orfree-a58ba0af95c1b53e",
-      "node:scout:orfree-6ee2646ba4647e36",
-      "node:scout:orfree-ec4f43df4ca4cad7",
-      "node:scout:orfree-789633d184e18288",
-      "node:scout:orfree-fce907fcc99d44fd",
-      "node:scout:orfree-57ea1c488fef9963",
-      "node:scout:orfree-c18599758d52b8f1",
-      "node:scout:orfree-5216c4911e7c35d5",
-      "node:scout:orfree-ebf2a98d1e1832eb",
-      "node:scout:orfree-3c12bd4986f169bb",
-      "node:scout:orfree-01e70ca830622b55",
-      "node:scout:orfree-364fdd96dc42a62f",
-      "node:scout:orfree-d4324915f7130c55",
-      "node:scout:orfree-ed34b708a196194a",
-      "node:scout:orfree-5de6802dd9ba21d5",
-      "node:scout:orfree-a3c892c0ffc9bfbc",
-      "node:scout:orfree-16ae0408fc1b47da",
-      "node:scout:orfree-4647be1d7c4349a6",
-      "node:scout:orfree-f802c0f6ccc67da7",
-      "node:scout:orfree-38ef5319ae3ebdba",
-      "node:scout:orfree-6a4ea1cf7feb97f8",
-      "node:scout:orfree-2e74043a1b0ddcfb",
-      "node:scout:orfree-0b92a7c32fe852b9",
-      "node:scout:orfree-1583f4440960072e",
-      "node:scout:orfree-710ebef8787c1a1f",
-      "node:scout:orfree-dd4c631cafd0954d",
-      "node:scout:orfree-011431629c911995",
-      "node:scout:orfree-6d73fdc700bd7f6a",
-      "node:scout:orfree-bba2bf08ef6366d1",
-      "node:scout:orfree-6ec55126bbd7c11d",
-      "node:scout:orfree-bc680d4a2067fa8e",
-      "node:scout:orfree-6a79ab1dbe78e95e",
-      "node:scout:orfree-93e84b3715ebf948",
-      "link:subject:music:esoteric-symbolism-in-ro-album|subject:religion:yoruba|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-in-ro-nine|subject:occult:anton|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-folklore-high-strang-abduction|consciousness|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|subject:occult:ceremonial-magic-grimoir-solomon|cross-corpus collision",
-      "link:music:event/1|sigil:work/dartmouth-summoning-reel-2026|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|subject:apocrypha-myth:the-norse|cross-corpus collision",
-      "link:subject:science:stonehenge|ancient-history|cross-corpus collision",
-      "link:subject:religion:gnosticism-nag-hammadi|subject:apocrypha-myth:gnostic-gospels-nag-hamm-gospel|cross-corpus collision",
-      "link:subject:religion:the-malleus-maleficarum|occult|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:occult:anton|music:person/marilyn-manson|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-folklore-high-strangeness|high-strangeness|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|occult|cross-corpus collision",
-      "link:subject:high-strangeness:rick-strassman|subject:uap-strangeness:the-beast|cross-corpus collision",
-      "link:music:person/linkin-park|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-historical-sightings|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:uap-strangeness:the-beast|cross-corpus collision",
-      "link:subject:religion:yoruba|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
-      "link:subject:deep-history:counterintelligence-interrogation|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|subject:occult:witchcraft-folk-magic-occult|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|sigil:motif/child_who_sees|cross-corpus collision",
-      "link:subject:religion:the-book|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
-      "link:music:person/slipknot|sigil:symbol/sigil|cross-corpus collision"
-    ],
-    "note": "71 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
