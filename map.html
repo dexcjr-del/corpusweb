@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Corpus Web Unified Observatory — explore 18 topical corpora in 3D Universe, dive inside nested Micro-Cells, and inspect cross-corpus Collisions and evidence bridges in one unified instrument.">
+<meta name="description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 topical corpora in 3D Universe, nested Micro-Cells, and side-by-side Collisions.">
 <title>Corpus Web — Unified Observatory</title>
 <link rel="canonical" href="https://corpusweb.org/map.html">
 <meta property="og:site_name" content="Corpus Web">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Corpus Web — Unified Observatory">
-<meta property="og:description" content="Where separate corpora collide: sovereign landmasses including Silas, cross-corpus bridges labeled by evidence level, interactive drill-downs, and transparent new leads vs graded facts.">
+<meta property="og:description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 corpora, weighted cross-corpus bridges, and collision evidence dossiers.">
 <meta property="og:url" content="https://corpusweb.org/map.html">
 <meta property="og:image" content="https://corpusweb.org/assets/og-preview.png">
+<meta property="og:image:alt" content="Corpus Web Unified Observatory map of 18 corpora and cross-corpus bridges">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Corpus Web — Unified Observatory">
-<meta name="twitter:description" content="Sovereign corpus landmasses including Silas, cross-corpus bridges labeled by evidence level, interactive drill-downs, and transparent new leads vs graded facts.">
+<meta name="twitter:description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 corpora and cross-corpus bridges.">
 <meta name="twitter:image" content="https://corpusweb.org/assets/og-preview.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -27,7 +28,7 @@
 
 <header class="map-top">
   <div class="map-brand-row">
-    <a class="map-brand" href="map.html" aria-label="Corpus Web Unified Observatory">
+    <a class="map-brand" href="index.html?home=1" aria-label="Corpus Web Unified Observatory Home">
       <svg viewBox="0 0 48 48" aria-hidden="true" class="map-emblem">
         <circle cx="24" cy="24" r="21" fill="none" stroke="#c9a86a" stroke-opacity=".45" stroke-width=".9"/>
         <path d="M24 7 L26.2 21.8 L41 24 L26.2 26.2 L24 41 L21.8 26.2 L7 24 L21.8 21.8 Z" fill="#e8cd92"/>
@@ -35,37 +36,62 @@
       </svg>
       <span><strong>CORPUS WEB</strong><small>UNIFIED OBSERVATORY</small></span>
     </a>
-    <nav class="map-nav" aria-label="Corpus Web navigation">
-      <a href="map.html" aria-current="page" class="map-nav-link active">Observatory <span class="nav-live-meta" id="nav-live-meta">18 Corpora</span></a>
-    </nav>
+    <div class="map-header-right">
+      <div class="header-cadence" id="header-cadence" aria-live="polite">
+        <span class="cadence-dot" aria-hidden="true"></span>
+        <span id="header-cadence-text">Updated every 30 minutes</span>
+      </div>
+      <nav class="map-nav" aria-label="Corpus Web navigation">
+        <a href="index.html?home=1" class="map-nav-link">Front Door</a>
+        <a href="map.html" aria-current="page" class="map-nav-link active">Observatory <span class="nav-live-meta" id="nav-live-meta">18 Corpora</span></a>
+      </nav>
+    </div>
   </div>
   <div class="map-intro">
     <div class="map-intro-row">
       <h1>Galaxy to nucleus: where ideas <em>collide</em></h1>
-      <details class="how-to-read">
-        <summary>How to read</summary>
-        <p>One unified observatory with three lenses over the same 18 live corpora: start in <strong>✦ Universe</strong> to orbit all corpora and toggle cross-corpus collision arcs; dive into <strong>◎ Micro-Cell</strong> to zoom from Corpus → Topic → Nucleus with wormhole portals; or switch to <strong>⚡ Collisions</strong> for the Radial Collision Matrix and Side-by-Side Evidence Dossier. Press <strong>/</strong> to search everything.</p>
-      </details>
+      <div class="intro-actions">
+        <button type="button" class="dive-tour-btn" id="btn-guided-dive">▶ Take the 60-second dive</button>
+        <details class="how-to-read">
+          <summary>How to read</summary>
+          <p>One unified observatory with three lenses over the same 18 topical corpora: start in <strong>✦ Universe</strong> to explore corpus landmasses and weighted cross-corpus arcs; dive into <strong>◎ Micro-Cell</strong> to zoom from Corpus → Topic → Nucleus; or switch to <strong>⚡ Collisions</strong> for the Radial Collision Matrix and Side-by-Side Evidence Dossier. Press <strong>/</strong> to search everything or <strong>Esc</strong> to close panels.</p>
+        </details>
+      </div>
     </div>
-    <p class="map-tagline">One unified observatory across 18 topical corpora: 3D Universe, nested Micro-Cells, and the live Collisions &amp; Evidence Engine.</p>
+    <p class="map-trust-line">Machine-found leads, human-graded facts — the grade is shown on everything.</p>
   </div>
 </header>
 
-<section class="counters" id="counters" aria-label="Honest live counters" aria-live="polite">
-  <div class="counter"><span class="counter-value" id="c-candidates">—</span><span class="counter-label">New Leads <small>UNGRADED</small></span></div>
-  <div class="counter"><span class="counter-value" id="c-scout">—</span><span class="counter-label">Graded Facts</span></div>
-  <div class="counter"><span class="counter-value" id="c-bridges">—</span><span class="counter-label">Cross-corpus bridges <small id="c-bridges-sub"></small></span></div>
-  <div class="counter counter-silas"><span class="counter-value" id="c-silas-edges">—</span><span class="counter-label">Silas verified edges <small id="c-silas-sub"></small></span></div>
-  <div class="counter"><span class="counter-value" id="c-themes">—</span><span class="counter-label">Silas themes <small id="c-themes-sub"></small></span></div>
-  <div class="counter"><span class="counter-value" id="c-corpora">—</span><span class="counter-label">Corpora</span></div>
+<section class="counters" id="counters" aria-label="Verified observatory counters" aria-live="polite">
+  <div class="counter counter-primary"><span class="counter-value" id="c-scout">—</span><span class="counter-label">Graded Facts <small id="c-scout-sub">Verified &amp; cited</small></span></div>
+  <div class="counter counter-primary counter-silas"><span class="counter-value" id="c-silas-edges">—</span><span class="counter-label">Silas Verified Edges <small id="c-silas-sub"></small></span></div>
+  <div class="counter"><span class="counter-value" id="c-bridges">—</span><span class="counter-label">Cross-Corpus Bridges <small id="c-bridges-sub"></small></span></div>
+  <div class="counter"><span class="counter-value" id="c-themes">—</span><span class="counter-label">Silas Themes <small id="c-themes-sub"></small></span></div>
+  <div class="counter"><span class="counter-value" id="c-corpora">—</span><span class="counter-label">Topical Corpora</span></div>
+  <div class="counter counter-queue"><span class="counter-value" id="c-candidates">—</span><span class="counter-label">In Examination Queue <small id="c-candidates-sub">Unexamined leads</small></span></div>
   <div class="counter-stamp" id="c-stamp">Loading snapshot…</div>
+</section>
+
+<section class="cw-retention-strip" id="cw-retention-strip" aria-label="What is new since your last visit and Subject of the Day">
+  <div class="ret-card ret-since" id="since-last-visit">
+    <span class="ret-kicker" id="since-kicker">SINCE YOUR LAST VISIT</span>
+    <p class="ret-text" id="since-text">Checking snapshot updates…</p>
+  </div>
+  <div class="ret-card ret-sotd" id="subject-of-the-day">
+    <span class="ret-kicker" id="sotd-kicker">SUBJECT OF THE DAY</span>
+    <div class="ret-sotd-body" id="sotd-body">Loading today's graded subject…</div>
+  </div>
+  <div class="ret-card ret-activity" id="observatory-activity">
+    <span class="ret-kicker">OBSERVATORY ACTIVITY</span>
+    <ul class="ret-activity-list" id="activity-list"><li>Loading recent activity…</li></ul>
+  </div>
 </section>
 
 <div class="map-toolbar" id="map-toolbar" role="region" aria-label="Map navigation, search, and filters">
   <div class="toolbar-row toolbar-primary">
     <div class="mode-switcher" id="cw-mode-switcher" role="tablist" aria-label="Observatory lens">
-      <button type="button" class="mode-btn active" role="tab" id="mode-atlas" data-mode="atlas" aria-selected="true" title="3D Universe with Collision Arcs (1)">✦ Universe</button>
-      <button type="button" class="mode-btn" role="tab" id="mode-cell" data-mode="cell" aria-selected="false" title="Nested Living Micro-Cell Explorer (2)">◎ Micro-Cell</button>
+      <button type="button" class="mode-btn active" role="tab" id="mode-atlas" data-mode="atlas" aria-selected="true" title="3D Universe with weighted collision arcs (1)">✦ Universe</button>
+      <button type="button" class="mode-btn" role="tab" id="mode-cell" data-mode="cell" aria-selected="false" title="Nested Micro-Cell Explorer (2)">◎ Micro-Cell</button>
       <button type="button" class="mode-btn" role="tab" id="mode-collisions" data-mode="collisions" aria-selected="false" title="Radial Collision Ring & Side-by-Side Evidence Dossier (3)">⚡ Collisions</button>
     </div>
     <section class="drill-nav" id="drill-nav" aria-label="Drilldown navigation">
@@ -79,13 +105,17 @@
     </section>
 
     <div class="toolbar-tools">
-      <button type="button" class="tool-btn" id="btn-matrix" title="Open the Proof-Tier Matrix across all corpus pairs">&#9638; Matrix</button>
+      <label class="density-toggle" for="toggle-unexamined" title="Show unexamined machine-found leads on the map (off by default)">
+        <input type="checkbox" id="toggle-unexamined">
+        <span>Show unexamined leads</span>
+      </label>
+      <button type="button" class="tool-btn" id="btn-matrix" title="Open the Evidence-Grade Matrix across all corpus pairs">&#9638; Matrix</button>
       <button type="button" class="tool-btn" id="btn-path-tracer" title="Trace cross-corpus paths between any two corpora or nodes">&#8644; Path Tracer</button>
       <button type="button" class="tool-btn tool-btn-icon" id="btn-shortcuts" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">?</button>
-      <section class="growth" id="growth" aria-label="House Growth Pulse">
+      <section class="growth" id="growth" aria-label="What changed in the latest snapshot">
         <button type="button" class="growth-toggle" id="growth-toggle" aria-expanded="false" aria-controls="growth-body">
           <span class="growth-dot" aria-hidden="true"></span>
-          <strong>Pulse</strong>
+          <strong>What changed</strong>
           <span class="growth-summary" id="growth-summary">Loading&hellip;</span>
           <span class="growth-caret" aria-hidden="true">&#9662;</span>
         </button>
@@ -98,15 +128,14 @@
   <section class="search-bar" id="cw-search-bar" aria-label="Global search and filters">
     <div class="search-input-wrap">
       <span class="search-icon" aria-hidden="true">&#8981;</span>
-      <input type="search" id="cw-search-input" class="cw-search-input" placeholder="Search corpora, topics, facts, bridges, and leads… (press /)" autocomplete="off" aria-label="Search nodes, bridges, themes, scout facts, and candidates" aria-controls="cw-search-results" aria-expanded="false">
-      <button type="button" id="cw-search-clear" class="search-clear" aria-label="Clear search" hidden>✕</button>
-      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <input type="search" id="cw-search-input" placeholder="Search 18 corpora, subjects, bridges, graded facts… (press /)" autocomplete="off" aria-label="Search corpora, subjects, bridges, and graded facts">
+      <button type="button" class="search-clear" id="cw-search-clear" aria-label="Clear search" hidden>✕</button>
     </div>
     <div class="search-filters">
       <select id="cw-filter-corpus" class="cw-select" aria-label="Filter search by corpus">
         <option value="ALL">All corpora</option>
       </select>
-      <select id="cw-filter-kind" class="cw-select" aria-label="Filter search by kind">
+      <select id="cw-filter-kind" class="cw-select" aria-label="Filter search by item kind">
         <option value="ALL">All kinds</option>
       </select>
       <select id="cw-filter-tier" class="cw-select" aria-label="Filter search by evidence strength">
@@ -124,22 +153,35 @@
     <span class="tier-bar-label">Trust:</span>
     <div class="tier-buttons" role="group" aria-label="Evidence strength filter">
       <button type="button" class="tier-btn active" data-tier="ALL" aria-pressed="true">All <span class="tier-count" data-count-for="ALL"></span></button>
-      <button type="button" class="tier-btn t-documented" data-tier="DOCUMENTED" aria-pressed="false"><i class="swatch"></i>Verified <span class="tier-count" data-count-for="DOCUMENTED"></span></button>
-      <button type="button" class="tier-btn t-attested" data-tier="ATTESTED" aria-pressed="false"><i class="swatch"></i>Cited <span class="tier-count" data-count-for="ATTESTED"></span></button>
-      <button type="button" class="tier-btn t-asserted" data-tier="ASSERTED" aria-pressed="false"><i class="swatch"></i>Claimed <span class="tier-count" data-count-for="ASSERTED"></span></button>
-      <button type="button" class="tier-btn t-candidate" data-tier="CANDIDATE" aria-pressed="false"><i class="swatch"></i>New Lead <span class="tier-count" data-count-for="CANDIDATE"></span></button>
+      <button type="button" class="tier-btn t-documented" data-tier="DOCUMENTED" aria-pressed="false" title="Verified directly against primary manuscripts or cited records"><i class="swatch"></i>Verified <span class="tier-count" data-count-for="DOCUMENTED"></span></button>
+      <button type="button" class="tier-btn t-attested" data-tier="ATTESTED" aria-pressed="false" title="Supported by independent cited sources"><i class="swatch"></i>Cited <span class="tier-count" data-count-for="ATTESTED"></span></button>
+      <button type="button" class="tier-btn t-asserted" data-tier="ASSERTED" aria-pressed="false" title="Asserted in a source, awaiting independent verification"><i class="swatch"></i>Claimed <span class="tier-count" data-count-for="ASSERTED"></span></button>
+      <button type="button" class="tier-btn t-candidate" data-tier="CANDIDATE" aria-pressed="false" title="Machine-found lead in the examination queue — not yet graded"><i class="swatch"></i>New Lead <span class="tier-count" data-count-for="CANDIDATE"></span></button>
     </div>
-    <p class="tier-help" id="tier-help">Gold Verified · Blue Cited · Violet Claimed · Dashed New Lead</p>
+    <p class="tier-help" id="tier-help">Gold Verified · Blue Cited · Violet Claimed · Dashed New Lead (click any grade badge for its plain meaning)</p>
   </section>
   <nav class="cw-rabbit-trail" id="cw-rabbit-trail" aria-label="Exploration trail" hidden></nav>
 </div>
 
+<div class="cw-dive-bar" id="cw-dive-bar" hidden role="region" aria-label="60-second guided dive">
+  <div class="cw-dive-progress" id="cw-dive-progress">STEP 1 OF 4</div>
+  <div class="cw-dive-content">
+    <strong id="cw-dive-title">Corpus Landmass</strong>
+    <span id="cw-dive-desc"></span>
+  </div>
+  <div class="cw-dive-actions">
+    <button type="button" class="cw-dive-btn" id="cw-dive-prev">← Back</button>
+    <button type="button" class="cw-dive-btn cw-dive-btn-primary" id="cw-dive-next">Next step →</button>
+    <button type="button" class="cw-dive-close" id="cw-dive-close" aria-label="Exit guided dive">✕</button>
+  </div>
+</div>
+
 <main class="map-main" id="map-stage">
   <section class="map-canvas-wrap" aria-label="Collision map of corpus landmasses">
-    <div id="atlas-orbital-stage" class="atlas-orbital-stage" aria-label="3D Orbital Brain Atlas"></div>
+    <div id="atlas-orbital-stage" class="atlas-orbital-stage" aria-label="3D Corpus Landmass Universe"></div>
     <svg id="map-svg" hidden viewBox="-110 0 1220 720" role="img" aria-labelledby="map-svg-title map-svg-desc" preserveAspectRatio="xMidYMid meet">
       <title id="map-svg-title">Corpus Web collision map</title>
-      <desc id="map-svg-desc">Corpus landmasses arranged around Silas, joined by cross-corpus bridges colored by proof tier.</desc>
+      <desc id="map-svg-desc">Corpus landmasses arranged around Silas, joined by cross-corpus bridges colored by evidence grade.</desc>
       <defs id="map-defs"></defs>
       <g id="stars" aria-hidden="true"></g>
       <g id="arcs"></g>
@@ -147,9 +189,9 @@
     </svg>
     <div class="map-empty" id="map-empty" hidden></div>
     <ul class="landmass-list" id="landmass-list" aria-label="Landmasses (keyboard accessible list)"></ul>
-    <div id="helix-stage" class="helix-stage" hidden aria-label="Legacy connections container"></div>
+    <div id="helix-stage" class="helix-stage" hidden aria-label="Connections container"></div>
     <div id="collisions-stage" class="collisions-stage" hidden aria-label="Unified Collision and Evidence Engine"></div>
-    <div id="cell-stage" class="cell-stage" hidden aria-label="Microscopic Living Cell View"></div>
+    <div id="cell-stage" class="cell-stage" hidden aria-label="Nested Micro-Cell View"></div>
   </section>
 
   <aside class="inspector" id="inspector" aria-label="Inspector" aria-live="polite">
@@ -165,12 +207,23 @@
   </aside>
 </main>
 
-<section class="ticker" id="explorer-bottom" aria-label="Bridges, scout facts, and recent candidates">
+<section class="discoveries-rail" id="discoveries-rail" aria-label="Latest graded discoveries">
+  <div class="discoveries-head">
+    <div>
+      <span class="discoveries-kicker">PERMANENT DISCOVERIES RAIL</span>
+      <h2>Latest Graded Subjects</h2>
+    </div>
+    <span class="discoveries-sub" id="discoveries-sub">Click any graded subject to open its full card and cited evidence.</span>
+  </div>
+  <div class="discoveries-grid" id="discoveries-grid"></div>
+</section>
+
+<section class="ticker" id="explorer-bottom" aria-label="Bridges, graded facts, and examination queue">
   <div class="ticker-head">
-    <div class="ticker-tabs" role="tablist" aria-label="Explore bridges, scout facts, and candidates">
+    <div class="ticker-tabs" role="tablist" aria-label="Explore bridges, graded facts, and examination queue">
       <button type="button" class="ticker-tab active" role="tab" id="tab-bridges" aria-selected="true" aria-controls="panel-bridges">Bridges <span class="tab-count" id="tab-count-bridges"></span></button>
       <button type="button" class="ticker-tab" role="tab" id="tab-scout" aria-selected="false" aria-controls="panel-scout">Graded Facts <span class="tab-count" id="tab-count-scout"></span></button>
-      <button type="button" class="ticker-tab" role="tab" id="tab-candidates" aria-selected="false" aria-controls="panel-candidates">New Leads <span class="tab-count" id="tab-count-candidates"></span></button>
+      <button type="button" class="ticker-tab" role="tab" id="tab-candidates" aria-selected="false" aria-controls="panel-candidates">Examination Queue <span class="tab-count" id="tab-count-candidates"></span></button>
     </div>
     <span class="ticker-note" id="ticker-note"></span>
   </div>
@@ -183,7 +236,7 @@
 
 <footer class="map-footer">
   <p id="footer-honesty"></p>
-  <p>Read-only public snapshot of the Corpus Web archives. One unified observatory combining 3D spatial exploration, nested Micro-Cells, and live cross-corpus collision evidence.</p>
+  <p>Read-only public snapshot of the Corpus Web archives, updated every 30 minutes. Machine-found leads are starting points for investigation, not conclusions.</p>
 </footer>
 
 <div class="cw-modal-backdrop" id="cw-modal" hidden role="dialog" aria-modal="true" aria-labelledby="cw-modal-title">
@@ -203,6 +256,7 @@
   </div>
 </div>
 
+<div class="cw-grade-popover" id="cw-grade-popover" hidden role="tooltip"></div>
 <div id="cw-live-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <script src="assets/map.js"></script>
@@ -212,5 +266,6 @@
 <script src="assets/helix.js"></script>
 <script src="assets/depth-engine.js"></script>
 <script src="assets/explorer.js"></script>
+<script src="assets/observatory-ux.js"></script>
 </body>
 </html>

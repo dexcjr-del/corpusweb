@@ -631,7 +631,7 @@
       {
         id: "all-bridges",
         name: "All Verified Bridges",
-        subtitle: "All " + bridgeRungs.length + " live cross-corpus bridges sorted by proof tier and collision score.",
+        subtitle: "All " + bridgeRungs.length + " cross-corpus bridges sorted by proof tier and collision score.",
         rungs: bridgeRungs,
         isCanonical: true
       },

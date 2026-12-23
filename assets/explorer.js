@@ -387,19 +387,75 @@
       }).join("");
   }
 
+  function normSearchStr(s) {
+    return String(s || "")
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function editDistanceMax(a, b, maxD) {
+    if (Math.abs(a.length - b.length) > maxD) return maxD + 1;
+    var prev = [], curr = [];
+    for (var j = 0; j <= b.length; j++) prev[j] = j;
+    for (var i = 1; i <= a.length; i++) {
+      curr[0] = i;
+      var rowMin = curr[0];
+      for (var k = 1; k <= b.length; k++) {
+        var cost = a.charCodeAt(i - 1) === b.charCodeAt(k - 1) ? 0 : 1;
+        curr[k] = Math.min(prev[k] + 1, curr[k - 1] + 1, prev[k - 1] + cost);
+        if (curr[k] < rowMin) rowMin = curr[k];
+      }
+      if (rowMin > maxD) return maxD + 1;
+      var tmp = prev; prev = curr; curr = tmp;
+    }
+    return prev[b.length];
+  }
+
+  var SEARCH_ALIASES = {
+    "book of the law": ["thelema", "crowley"],
+    "liber al": ["thelema", "crowley"],
+    "aleister": ["crowley", "thelema"],
+    "john dee": ["enochian", "crowley"],
+    "knights templar": ["templar"],
+    "solomon temple": ["solomon"],
+    "king solomon": ["solomon"]
+  };
+
+  function getWatchedTopics() {
+    try { return JSON.parse(localStorage.getItem("cw_watched_topics") || "[]"); } catch (e) { return []; }
+  }
+  function saveWatchedTopics(list) {
+    try { localStorage.setItem("cw_watched_topics", JSON.stringify(list.slice(0, 20))); } catch (e) {}
+  }
+
+  function humanTypeLabel(t) {
+    if (t === "scout_fact") return "Graded Fact";
+    if (t === "candidate") return "Queued Lead";
+    if (t === "silas_lead") return "Silas Lead";
+    if (t === "landmass") return "Corpus";
+    if (t === "bridge") return "Bridge";
+    if (t === "theme") return "Theme";
+    return String(t || "Item").replace(/_/g, " ");
+  }
+
   function runSearch() {
     var inp = $("cw-search-input");
     var box = $("cw-search-results");
     var clr = $("cw-search-clear");
     if (!inp || !box) return;
 
-    var q = inp.value.trim().toLowerCase();
+    var rawQ = inp.value.trim();
+    var q = normSearchStr(rawQ);
     var corpus = $("cw-filter-corpus").value;
     var kind = $("cw-filter-kind").value;
     var tier = $("cw-filter-tier").value;
-    clr.hidden = !q && corpus === "ALL" && kind === "ALL" && tier === "ALL";
+    clr.hidden = !rawQ && corpus === "ALL" && kind === "ALL" && tier === "ALL";
 
-    if (!q && corpus === "ALL" && kind === "ALL" && tier === "ALL") {
+    if (!rawQ && corpus === "ALL" && kind === "ALL" && tier === "ALL") {
       box.hidden = true;
       inp.setAttribute("aria-expanded", "false");
       ACTIVE_SEARCH_IDX = -1;
@@ -407,16 +463,23 @@
     }
 
     var terms = q ? q.split(/\s+/).filter(Boolean) : [];
+    var aliasTerms = SEARCH_ALIASES[q] || [];
     var matches = [];
+    var fuzzyUsed = false;
+
     for (var i = 0; i < INDEX.length; i++) {
       var it = INDEX[i];
+      if (!it._normText) it._normText = normSearchStr(it.searchText + " " + it.title);
       if (corpus !== "ALL" && it.corpus !== corpus && it.corpus2 !== corpus) continue;
       if (kind !== "ALL" && it.kind !== kind) continue;
       if (tier !== "ALL" && it.tier !== tier) continue;
       if (terms.length) {
         var ok = true;
         for (var j = 0; j < terms.length; j++) {
-          if (it.searchText.indexOf(terms[j]) === -1) { ok = false; break; }
+          if (it._normText.indexOf(terms[j]) === -1) { ok = false; break; }
+        }
+        if (!ok && aliasTerms.length) {
+          ok = aliasTerms.some(function (at) { return it._normText.indexOf(at) !== -1; });
         }
         if (!ok) continue;
       }
@@ -424,9 +487,39 @@
       if (it.type === "landmass") score += 40;
       else if (it.type === "bridge") score += 30;
       else if (it.type === "theme") score += 20;
-      if (q && it.title.toLowerCase().indexOf(q) === 0) score += 50;
-      else if (q && it.title.toLowerCase().indexOf(q) !== -1) score += 25;
+      else if (it.type === "scout_fact") score += 16;
+      var normTitle = normSearchStr(it.title);
+      if (q && normTitle.indexOf(q) === 0) score += 50;
+      else if (q && normTitle.indexOf(q) !== -1) score += 25;
       matches.push({ item: it, score: score });
+    }
+
+    // Fuzzy fallback on titles if exact/alias yielded 0 results
+    if (!matches.length && terms.length) {
+      var mainTerm = terms.find(function (t) { return t.length >= 4; }) || terms[0];
+      if (mainTerm && mainTerm.length >= 4) {
+        var maxDist = mainTerm.length >= 7 ? 2 : 1;
+        for (var fi = 0; fi < INDEX.length; fi++) {
+          var fit = INDEX[fi];
+          if (corpus !== "ALL" && fit.corpus !== corpus && fit.corpus2 !== corpus) continue;
+          if (kind !== "ALL" && fit.kind !== kind) continue;
+          if (tier !== "ALL" && fit.tier !== tier) continue;
+          var titleWords = normSearchStr(fit.title).split(/\s+/);
+          var hit = false;
+          for (var wi = 0; wi < titleWords.length; wi++) {
+            var w = titleWords[wi];
+            if (w.length < 4) continue;
+            if (w.indexOf(mainTerm) === 0 || editDistanceMax(mainTerm, w, maxDist) <= maxDist) {
+              hit = true;
+              break;
+            }
+          }
+          if (hit) {
+            fuzzyUsed = true;
+            matches.push({ item: fit, score: fit.type === "bridge" ? 28 : (fit.type === "scout_fact" ? 20 : 12) });
+          }
+        }
+      }
     }
 
     matches.sort(function (a, b) { return b.score - a.score; });
@@ -435,13 +528,83 @@
     ACTIVE_SEARCH_IDX = -1;
 
     if (!shown.length) {
-      box.innerHTML = '<div class="sr-empty">No matching nodes, bridges, themes, or leads. Try a shorter term or reset filters.</div>';
+      // Graceful empty-results state (I3 & B6): nearest subjects, queue activity, and Watch Topic
+      var relatedCorpora = ["occult", "ancient-history", "apocrypha-myth", "deep-history", "religion"];
+      if (/music|song|sound|band/i.test(rawQ)) relatedCorpora = ["music", "pop", "sigil"];
+      else if (/ufo|uap|alien|craft/i.test(rawQ)) relatedCorpora = ["uap-strangeness", "science", "consciousness"];
+      else if (/bible|hebrew|greek|scripture|gospel/i.test(rawQ)) relatedCorpora = ["silas", "religion", "apocrypha-myth"];
+
+      var nearest = [];
+      for (var ni = 0; ni < INDEX.length && nearest.length < 5; ni++) {
+        var nit = INDEX[ni];
+        if ((nit.type === "bridge" || nit.type === "scout_fact" || nit.type === "theme") &&
+            (relatedCorpora.indexOf(nit.corpus) !== -1 || relatedCorpora.indexOf(nit.corpus2) !== -1)) {
+          nearest.push(nit);
+        }
+      }
+      var byCorp = (D && D.counters && D.counters.web_candidates_by_target_corpus) || {};
+      var queueChips = relatedCorpora
+        .filter(function (cid) { return byCorp[cid]; })
+        .slice(0, 3)
+        .map(function (cid) { return esc(corpusName(cid)) + " (" + fmt(byCorp[cid]) + " queued)"; })
+        .join(" · ");
+
+      var watched = getWatchedTopics();
+      var alreadyWatched = watched.some(function (w) { return w.toLowerCase() === rawQ.toLowerCase(); });
+
+      box.innerHTML =
+        '<div class="sr-empty-rich">' +
+          '<div class="sr-empty-head">' +
+            '<strong>No direct entry for “' + esc(rawQ) + '” in the current snapshot.</strong>' +
+            '<p class="muted">This topic is not yet indexed in the 18 public archives. You can watch it on this browser or explore nearby graded subjects below.</p>' +
+          '</div>' +
+          '<div class="sr-watch-row">' +
+            '<button type="button" class="sr-watch-btn" id="sr-watch-btn" ' + (alreadyWatched ? 'disabled' : '') + '>' +
+              (alreadyWatched ? '✓ Watching “' + esc(rawQ) + '” on this browser' : '+ Watch “' + esc(rawQ) + '”') +
+            '</button>' +
+            '<span class="sr-watch-note" id="sr-watch-note">' +
+              (alreadyWatched ? "Saved locally — we'll highlight it if it appears in a future snapshot." : "Saved locally in your browser — highlights automatically if ingested later.") +
+            '</span>' +
+          '</div>' +
+          (queueChips ? '<div class="sr-queue-line"><strong>In the examination queue on related corpora:</strong> ' + queueChips + '</div>' : '') +
+          (nearest.length
+            ? '<div class="sr-nearest-head">Nearest graded subjects &amp; bridges</div><ul class="sr-list">' +
+                nearest.map(function (nit, idx) {
+                  return '<li><button type="button" class="sr-item" role="option" data-sr-near="' + idx + '">' +
+                    '<span class="sr-top"><span class="sr-type">' + esc(humanTypeLabel(nit.type)) + '</span>' +
+                    (nit.tier && nit.tier !== "ALL" ? badge(nit.tier) : "") + '</span>' +
+                    '<strong class="sr-title">' + esc(nit.title) + '</strong>' +
+                    '<span class="sr-sub">' + esc(nit.subtitle) + '</span>' +
+                    '</button></li>';
+                }).join("") + '</ul>'
+            : '') +
+        '</div>';
+
+      var watchBtn = $("sr-watch-btn");
+      if (watchBtn && rawQ) {
+        watchBtn.addEventListener("click", function () {
+          var list = getWatchedTopics();
+          if (!list.some(function (w) { return w.toLowerCase() === rawQ.toLowerCase(); })) {
+            list.unshift(rawQ);
+            saveWatchedTopics(list);
+          }
+          watchBtn.disabled = true;
+          watchBtn.textContent = "✓ Watching “" + rawQ + "” on this browser";
+          var note = $("sr-watch-note");
+          if (note) note.textContent = "Saved locally — we'll highlight it if it appears in a future snapshot.";
+        });
+      }
+      box.querySelectorAll("[data-sr-near]").forEach(function (btn, idx) {
+        btn.addEventListener("click", function () { activateSearchItem(nearest[idx]); });
+      });
     } else {
-      box.innerHTML = '<div class="sr-head"><span>' + fmt(total) + ' match' + (total === 1 ? "" : "es") + (total > 40 ? " · showing top 40" : "") + '</span><span class="muted">Click any item to drill down · Esc to close</span></div>' +
+      box.innerHTML = '<div class="sr-head"><span>' + fmt(total) + ' match' + (total === 1 ? "" : "es") +
+        (fuzzyUsed ? " (fuzzy match)" : "") + (total > 40 ? " · showing top 40" : "") +
+        '</span><span class="muted">Click any item to drill down · Esc to close</span></div>' +
         '<ul class="sr-list">' + shown.map(function (m, idx) {
           var it = m.item;
           return '<li><button type="button" class="sr-item" role="option" data-sr-idx="' + idx + '">' +
-            '<span class="sr-top"><span class="sr-type">' + esc(it.type.replace(/_/g, " ")) + '</span>' +
+            '<span class="sr-top"><span class="sr-type">' + esc(humanTypeLabel(it.type)) + '</span>' +
             (it.tier && it.tier !== "ALL" ? badge(it.tier) : "") + '</span>' +
             '<strong class="sr-title">' + esc(it.title) + '</strong>' +
             '<span class="sr-sub">' + esc(it.subtitle) + '</span>' +
@@ -457,7 +620,7 @@
 
     box.hidden = false;
     inp.setAttribute("aria-expanded", "true");
-    announce(matches.length + " search result" + (matches.length === 1 ? "" : "s") + " for " + (inp ? inp.value.trim() : ""));
+    announce(matches.length + " search result" + (matches.length === 1 ? "" : "s") + " for " + rawQ);
     box._shown = shown;
   }
 
@@ -1552,7 +1715,7 @@
     if (sp) {
       var sfAll = D.scout_facts || [];
       sp.innerHTML = '<div class="subtab-controls">' +
-        '<input type="search" id="scout-search" class="cw-search-input" placeholder="Filter ' + fmt(sfAll.length) + ' scout facts by title, corpus, or outcome…">' +
+        '<input type="search" id="scout-search" class="cw-search-input" placeholder="Filter ' + fmt(sfAll.length) + ' graded facts by title, corpus, or outcome…">' +
         '<span class="muted">' + fmt(D.counters.web_scout_facts_graded) + ' graded of ' + fmt(D.counters.web_scout_facts_total) + ' total</span>' +
         '</div><ol class="explorer-grid" id="scout-grid"></ol>';
 

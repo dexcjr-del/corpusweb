@@ -10,9 +10,9 @@
 
   var TIER_COLORS = {
     DOCUMENTED: "#f2c14e",
-    ATTESTED: "#38d9c0",
-    ASSERTED: "#b28dff",
-    CANDIDATE: "#e0a458",
+    ATTESTED: "#5ab0ff",
+    ASSERTED: "#c39bff",
+    CANDIDATE: "#8d99b8",
     NEGATIVE: "#e06c75"
   };
   var TIER_PLAIN = {
@@ -2378,6 +2378,11 @@
     };
 
     var showCollisionArcs = true;
+    var showUnexaminedLeads = false;
+    var milkySkyImg = new Image();
+    var milkySkyReady = false;
+    milkySkyImg.onload = function () { milkySkyReady = true; };
+    milkySkyImg.src = "assets/milky-way-sky.jpg";
     var spotlight = null; // { id, fromCorpus, toCorpus, fromLabel, toLabel, tier, color }
     var hoveredClusterId = null;
     var selectedClusterId = opts.selectedClusterId || null;
@@ -2529,15 +2534,56 @@
       ctx.restore();
     }
 
-    function drawClusterRing(clu, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, isHot) {
+    function drawNebulaLandmass(clu, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, isHot) {
+      var pCenter = project(clu.cx, 0, clu.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+      if (pCenter.sx < -260 || pCenter.sx > W + 260 || pCenter.sy < -260 || pCenter.sy > H + 260) return;
+
+      var radPx = clamp(clu.radius * pCenter.scale * 1.18, 22, 220);
+      var weightBoost = clamp(Math.log1p(clu.count || 10) / 7, 0.72, 1.32);
+      var baseAlpha = isHot ? 0.34 : 0.21;
+
       ctx.save();
-      ctx.strokeStyle = isHot ? rgba(clu.color, 0.48) : "rgba(255, 255, 255, 0.085)";
-      ctx.lineWidth = isHot ? 1.4 : 0.85;
+      // Organic multi-lobe nebula density field (3-4 lobes per landmass with sky showing through gaps)
+      var lobes = 4;
+      for (var li = 0; li < lobes; li++) {
+        var hAngle = hashStr(clu.id + ":la" + li) * Math.PI * 2;
+        var hDist = (0.18 + hashStr(clu.id + ":ld" + li) * 0.42) * clu.radius;
+        var hSize = (0.62 + hashStr(clu.id + ":ls" + li) * 0.55) * radPx * weightBoost;
+        var lp = project(clu.cx + Math.cos(hAngle) * hDist, 0, clu.cz + Math.sin(hAngle) * hDist, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        var grad = ctx.createRadialGradient(lp.sx, lp.sy, hSize * 0.06, lp.sx, lp.sy, hSize);
+        grad.addColorStop(0, rgba(clu.color, baseAlpha * 1.05));
+        grad.addColorStop(0.45, rgba(clu.color, baseAlpha * 0.44));
+        grad.addColorStop(0.8, rgba(clu.color, baseAlpha * 0.12));
+        grad.addColorStop(1, "rgba(0, 0, 0, 0)");
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.ellipse(lp.sx, lp.sy, hSize * 1.12, hSize * 0.72, (hAngle * 0.35), 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Luminous inner core nebula
+      var coreR = radPx * 0.62 * weightBoost;
+      var coreGrad = ctx.createRadialGradient(pCenter.sx, pCenter.sy, 2, pCenter.sx, pCenter.sy, coreR);
+      coreGrad.addColorStop(0, rgba(clu.sovereign ? "#ffe7a3" : clu.color, isHot ? 0.42 : 0.25));
+      coreGrad.addColorStop(0.55, rgba(clu.color, isHot ? 0.18 : 0.09));
+      coreGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
+      ctx.fillStyle = coreGrad;
+      ctx.beginPath();
+      ctx.ellipse(pCenter.sx, pCenter.sy, coreR * 1.15, coreR * 0.74, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Organic scalloped coastal contour (replaces flat geometric circle)
+      ctx.strokeStyle = isHot ? rgba(clu.color, 0.56) : rgba(clu.color, 0.20);
+      ctx.lineWidth = isHot ? 1.45 : 0.85;
       ctx.beginPath();
       var steps = 48;
+      var p1Seed = hashStr(clu.id + ":c1") * Math.PI * 2;
+      var p2Seed = hashStr(clu.id + ":c2") * Math.PI * 2;
       for (var i = 0; i <= steps; i++) {
         var a = (i / steps) * Math.PI * 2;
-        var p = project(clu.cx + Math.cos(a) * (clu.radius + 5), 0, clu.cz + Math.sin(a) * (clu.radius + 5), sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
+        var coastMod = 1 + 0.13 * Math.sin(a * 3 + p1Seed) + 0.07 * Math.cos(a * 5 + p2Seed);
+        var rC = (clu.radius + 4) * coastMod;
+        var p = project(clu.cx + Math.cos(a) * rC, 0, clu.cz + Math.sin(a) * rC, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
         if (i === 0) ctx.moveTo(p.sx, p.sy); else ctx.lineTo(p.sx, p.sy);
       }
       ctx.stroke();
@@ -2550,35 +2596,39 @@
       var mz = (a.z + b.z) * 0.5;
       var dx = a.x - b.x, dz = a.z - b.z;
       var dist = Math.sqrt(dx * dx + dz * dz);
-      var archY = Math.max(a.y, b.y) + clamp(dist * 0.24, 18, 108);
+      var archY = Math.max(a.y, b.y) + clamp(dist * 0.26, 22, 118);
 
       var p0 = { sx: a.sx, sy: a.sy };
       var p1 = project(mx, archY, mz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
       var p2 = { sx: b.sx, sy: b.sy };
 
-      var col = TIER_COLORS[lk.tier] || (lk.kind === "dna" ? "#f4b8cb" : "#9db4e6");
-      var alpha = (isHot ? 0.82 : (lk.kind === "bridge" ? 0.24 : 0.11)) * alphaMult;
+      var tierKey = String(lk.tier || "CANDIDATE").toUpperCase();
+      var col = TIER_COLORS[tierKey] || (lk.kind === "dna" ? "#f4b8cb" : "#8d99b8");
+      var tierWeight = tierKey === "DOCUMENTED" ? 2.4 : (tierKey === "ATTESTED" ? 2.0 : (tierKey === "ASSERTED" ? 1.4 : 0.85));
+      var baseAlpha = isHot
+        ? 0.88
+        : (tierKey === "DOCUMENTED" || tierKey === "ATTESTED" ? 0.54 : (lk.kind === "bridge" ? 0.24 : 0.11));
+      var alpha = baseAlpha * alphaMult;
       if (alpha <= 0.015) return;
 
       ctx.save();
+      if (tierKey === "CANDIDATE" && !isHot) ctx.setLineDash([4, 5]);
+      // Soft luminous outer aura for weighted bridges
+      if (isHot || tierKey === "DOCUMENTED" || tierKey === "ATTESTED" || lk.kind === "bridge") {
+        ctx.strokeStyle = rgba(col, Math.min(0.32, alpha * 0.42));
+        ctx.lineWidth = (isHot ? 5.2 : 3.2) * (tierWeight * 0.55);
+        ctx.beginPath();
+        ctx.moveTo(p0.sx, p0.sy);
+        ctx.quadraticCurveTo(p1.sx, p1.sy, p2.sx, p2.sy);
+        ctx.stroke();
+      }
+      // Crisp luminous arc core
       ctx.strokeStyle = rgba(col, alpha);
-      ctx.lineWidth = isHot ? (lk.kind === "bridge" ? 2.0 : 1.35) : (lk.kind === "bridge" ? 1.05 : 0.7);
+      ctx.lineWidth = isHot ? Math.max(1.8, tierWeight * 1.15) : Math.max(0.75, tierWeight * 0.72);
       ctx.beginPath();
       ctx.moveTo(p0.sx, p0.sy);
       ctx.quadraticCurveTo(p1.sx, p1.sy, p2.sx, p2.sy);
       ctx.stroke();
-
-      // Subtle animated light pulse on highlighted arcs
-      if (isHot) {
-        var t = (pulsePhase + hashStr(lk.id)) % 1;
-        var it = 1 - t;
-        var qx = it * it * p0.sx + 2 * it * t * p1.sx + t * t * p2.sx;
-        var qy = it * it * p0.sy + 2 * it * t * p1.sy + t * t * p2.sy;
-        ctx.fillStyle = "rgba(255, 250, 240, 0.92)";
-        ctx.beginPath();
-        ctx.arc(qx, qy, 2.2, 0, Math.PI * 2);
-        ctx.fill();
-      }
       ctx.restore();
     }
 
@@ -2600,11 +2650,23 @@
       ctx.save();
       ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
 
-      // 1. Deep atmospheric cosmic backdrop (Company Brain dark-room warmth)
-      var bg = ctx.createRadialGradient(W * 0.5, H * 0.44, 24, W * 0.5, H * 0.5, Math.max(W, H) * 0.72);
-      bg.addColorStop(0, "#12172a");
-      bg.addColorStop(0.45, "#090d1b");
-      bg.addColorStop(1, "#04060e");
+      // 1. Milky Way cosmic sky backdrop showing through the gaps between nebula landmasses
+      ctx.clearRect(0, 0, W, H);
+      if (milkySkyReady && milkySkyImg.naturalWidth > 0) {
+        var imgRatio = milkySkyImg.naturalWidth / milkySkyImg.naturalHeight;
+        var canRatio = W / H;
+        var dw = W, dh = H, dxImg = 0, dyImg = 0;
+        if (canRatio > imgRatio) { dh = W / imgRatio; dyImg = (H - dh) * 0.5; }
+        else { dw = H * imgRatio; dxImg = (W - dw) * 0.5; }
+        ctx.save();
+        ctx.globalAlpha = 0.62;
+        ctx.drawImage(milkySkyImg, dxImg, dyImg, dw, dh);
+        ctx.restore();
+      }
+      var bg = ctx.createRadialGradient(W * 0.5, H * 0.46, 30, W * 0.5, H * 0.5, Math.max(W, H) * 0.75);
+      bg.addColorStop(0, "rgba(10, 14, 30, 0.34)");
+      bg.addColorStop(0.6, "rgba(6, 9, 21, 0.52)");
+      bg.addColorStop(1, "rgba(4, 6, 14, 0.76)");
       ctx.fillStyle = bg;
       ctx.fillRect(0, 0, W, H);
 
@@ -2638,7 +2700,7 @@
 
       var activeCluster = hoveredClusterId || selectedClusterId;
       for (var cri = 0; cri < clusters.length; cri++) {
-        drawClusterRing(clusters[cri], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, activeCluster === clusters[cri].id);
+        drawNebulaLandmass(clusters[cri], sinY, cosY, sinP, cosP, fov, cx, cy, baseScale, activeCluster === clusters[cri].id);
       }
 
       // 3. Project all live particles once
@@ -2716,7 +2778,12 @@
       for (var p2 = 0; p2 < particles.length; p2++) {
         var item = particles[p2];
         if (item.sx < -20 || item.sx > W + 20 || item.sy < -20 || item.sy > H + 20) continue;
+        var itemTier = String(item.tier || "CANDIDATE").toUpperCase();
         var isPicked = (item === hoveredParticle || item === selectedParticle);
+        // Density control (I5): hide unexamined leads by default unless hub/DNA/picked/search-matched
+        if (!showUnexaminedLeads && itemTier === "CANDIDATE" && !item.isHub && !item.isDna && !isPicked && !(filterActive && item.matched)) {
+          continue;
+        }
         var inActiveCluster = activeCluster ? (item.clusterId === activeCluster) : false;
 
         if (isPicked) {
@@ -2732,62 +2799,58 @@
         } else if (activeCluster) {
           if (inActiveCluster) normList.push(item); else dimList.push(item);
         } else {
-          if (item.isHub) hotList.push(item); else normList.push(item);
+          if (item.isHub || itemTier === "DOCUMENTED" || itemTier === "ATTESTED") hotList.push(item); else normList.push(item);
         }
       }
 
       // Pass A: dimmed particles
       for (var iA = 0; iA < dimList.length; iA++) {
         var pA = dimList[iA];
-        var rA = Math.max(0.85, pA.size * pA.scale * 0.78);
+        var degA = (linksByNode[pA.id] && linksByNode[pA.id].length) || 0;
+        var wScaleA = 1 + Math.min(1.2, Math.log1p(degA) * 0.35);
+        var rA = Math.max(0.85, pA.size * pA.scale * 0.78 * wScaleA);
         ctx.fillStyle = "rgba(180, 194, 224, 0.14)";
         ctx.beginPath();
         ctx.arc(pA.sx, pA.sy, rA, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // Pass B: normal luminous orbital particles (warm white + soft rose + corpus tint)
+      // Pass B: normal particles — size encodes weight/connections, color encodes evidence grade
       for (var iB = 0; iB < normList.length; iB++) {
         var pB = normList[iB];
-        var depthFade = clamp(1.08 - (pB.depth + 340) / 1150, 0.34, 1.0);
-        var rB = Math.max(1.05, pB.size * pB.scale * 0.92);
-        if (activeCluster && pB.clusterId === activeCluster) {
-          ctx.fillStyle = pB.tintMode === 0
-            ? "rgba(255, 250, 242, " + (0.94 * depthFade).toFixed(3) + ")"
-            : rgba(pB.color, 0.88 * depthFade);
-        } else if (pB.tintMode === 0) {
-          ctx.fillStyle = "rgba(255, 249, 240, " + (0.88 * depthFade).toFixed(3) + ")";
-        } else if (pB.tintMode === 1) {
-          ctx.fillStyle = "rgba(246, 186, 206, " + (0.84 * depthFade).toFixed(3) + ")";
-        } else {
-          ctx.fillStyle = rgba(pB.color, 0.82 * depthFade);
-        }
+        var depthFade = clamp(1.08 - (pB.depth + 340) / 1150, 0.38, 1.0);
+        var degB = (linksByNode[pB.id] && linksByNode[pB.id].length) || 0;
+        var wScaleB = 1 + Math.min(1.5, Math.log1p(degB) * 0.42);
+        var rB = Math.max(1.15, pB.size * pB.scale * 0.94 * wScaleB);
+        var gradeColB = TIER_COLORS[String(pB.tier || "CANDIDATE").toUpperCase()] || pB.color;
+        ctx.fillStyle = rgba(gradeColB, 0.86 * depthFade);
         ctx.beginPath();
         ctx.arc(pB.sx, pB.sy, rB, 0, Math.PI * 2);
         ctx.fill();
       }
 
-      // Pass C: hubs, search matches, and hovered/selected particles (with luminous glow halo)
+      // Pass C: hubs, verified/cited facts, search matches, and hovered/selected particles
       for (var iC = 0; iC < hotList.length; iC++) {
         var pC = hotList[iC];
         var isExact = (pC === hoveredParticle || pC === selectedParticle);
-        var rC = Math.max(1.6, pC.size * pC.scale * (isExact ? 1.85 : (filterActive ? 1.35 : 1.15)));
-        var colC = isExact ? "#ffffff" : (pC.isDna ? "#ffd4e2" : pC.color);
+        var degC = (linksByNode[pC.id] && linksByNode[pC.id].length) || 0;
+        var wScaleC = 1 + Math.min(1.6, Math.log1p(degC) * 0.45);
+        var rC = Math.max(1.8, pC.size * pC.scale * wScaleC * (isExact ? 1.7 : (filterActive ? 1.3 : 1.1)));
+        var gradeColC = TIER_COLORS[String(pC.tier || "CANDIDATE").toUpperCase()] || pC.color;
+        var colC = isExact ? "#ffffff" : gradeColC;
 
-        // Soft halo
-        ctx.fillStyle = rgba(isExact ? "#f2c14e" : pC.color, isExact ? 0.36 : 0.22);
+        ctx.fillStyle = rgba(isExact ? "#f2c14e" : gradeColC, isExact ? 0.38 : 0.24);
         ctx.beginPath();
-        ctx.arc(pC.sx, pC.sy, rC * (isExact ? 3.4 : 2.3), 0, Math.PI * 2);
+        ctx.arc(pC.sx, pC.sy, rC * (isExact ? 3.2 : 2.2), 0, Math.PI * 2);
         ctx.fill();
 
-        // Crisp core
         ctx.fillStyle = colC;
         ctx.beginPath();
         ctx.arc(pC.sx, pC.sy, rC, 0, Math.PI * 2);
         ctx.fill();
 
         if (isExact) {
-          ctx.strokeStyle = "rgba(242, 193, 78, 0.92)";
+          ctx.strokeStyle = "rgba(242, 193, 78, 0.94)";
           ctx.lineWidth = 1.5;
           ctx.beginPath();
           ctx.arc(pC.sx, pC.sy, rC * 2.1, 0, Math.PI * 2);
@@ -2823,6 +2886,10 @@
         var scItem = sortedClusters[sci];
         var c = scItem.clu;
         var isChipHot = (hoveredClusterId === c.id || selectedClusterId === c.id);
+        // Q4: Do not pile off-screen cluster labels against the viewport edge when zoomed in
+        if (!isChipHot && (scItem.sx < -28 || scItem.sx > W + 28 || scItem.sy < 12 || scItem.sy > H + 20)) continue;
+        var edgeMargin = Math.min(scItem.sx, W - scItem.sx, scItem.sy - 28, H - scItem.sy - 30);
+        var edgeAlpha = isChipHot ? 1.0 : clamp(edgeMargin / 34, 0.25, 1.0);
         var labelText = c.name;
         while (labelText.length > 3 && ctx.measureText(labelText).width > maxLabelW) labelText = labelText.slice(0, -1);
         if (labelText !== c.name) labelText = labelText.replace(/\s+$/, "") + "…";
@@ -2832,7 +2899,7 @@
         var pw = dense ? Math.round(9 + 5 + 5 + lw + 8) : Math.round(12 + 7 + 7 + lw + 10 + cw + 11);
         var ph = chipH;
 
-        var x0 = clamp(Math.round(scItem.sx - pw * 0.5), 6, W - pw - 6);
+        var x0 = clamp(Math.round(scItem.sx - pw * 0.5), 12, Math.max(12, W - pw - 12));
         var y0 = clamp(Math.round(scItem.sy - ph * 0.5), 36, H - ph - 50);
         var bx = x0, by = y0;
         if (chipHits(bx, by, pw, ph)) {
@@ -2864,6 +2931,7 @@
         // Subtle stem line down to cluster crown
         var crown = project(c.cx, c.dome + 4, c.cz, sinY, cosY, sinP, cosP, fov, cx, cy, baseScale);
         ctx.save();
+        ctx.globalAlpha = edgeAlpha;
         ctx.strokeStyle = isChipHot ? rgba(c.color, 0.72) : "rgba(255, 255, 255, 0.16)";
         ctx.lineWidth = isChipHot ? 1.2 : 0.8;
         ctx.beginPath();
@@ -2939,7 +3007,7 @@
           tip.innerHTML =
             '<div class="h3d-tip-kicker" style="color:' + cl.color + '">' + (cl.sovereign ? 'CORE ANCHOR CORPUS' : 'CORPUS') + '</div>' +
             '<div class="h3d-tip-title">' + truncate(cl.name, 48) + '</div>' +
-            '<div class="h3d-tip-sub">' + cl.count.toLocaleString() + ' live items' + (cl.dnaCount ? ' · ' + cl.dnaCount + ' DNA cells' : '') + ' · Click for Summary · Double-click to Dive Inside Cell</div>';
+            '<div class="h3d-tip-sub">' + cl.count.toLocaleString() + ' items' + (cl.dnaCount ? ' · ' + cl.dnaCount + ' DNA cells' : '') + ' · Click for Summary · Double-click to Dive Inside Cell</div>';
           tip.hidden = false;
           var tx = clamp(mx + 14, 10, W - 270);
           var ty = clamp(my - 14, 10, H - 90);
@@ -3162,6 +3230,9 @@
       setSelectedNode: function (nid) {
         selectedParticle = nid ? (particleById[nid] || null) : null;
         if (selectedParticle) selectedClusterId = selectedParticle.clusterId;
+      },
+      setShowUnexamined: function (val) {
+        showUnexaminedLeads = !!val;
       },
       setShowCollisionArcs: function (val) {
         showCollisionArcs = !!val;

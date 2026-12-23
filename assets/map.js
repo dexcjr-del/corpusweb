@@ -38,7 +38,32 @@
     if (id === "external") return "External reference (held at home)";
     return id;
   }
-  function badge(tier) { return '<span class="badge ' + esc(tier) + '">' + esc(TIER_LABEL[tier] || tier) + "</span>"; }
+  var TIER_EXPLAIN = {
+    DOCUMENTED: "Verified directly against primary manuscripts or cited records.",
+    ATTESTED: "Supported by independent cited sources.",
+    ASSERTED: "Claimed in a source and awaiting independent verification.",
+    CANDIDATE: "Machine-found lead in the examination queue — not yet graded.",
+    SOVEREIGN: "Core anchor archive with its own manuscript proof standard.",
+    CORPUS_FACT: "Graded fact backed by cited evidence.",
+    PROMOTED: "Approved after independent review.",
+    NEGATIVE: "Documented counter-case or refuted claim."
+  };
+  function formatEtTime(utcStr, fallbackEt) {
+    try {
+      if (utcStr) {
+        var dt = new Date(utcStr);
+        if (!isNaN(dt.getTime())) {
+          return new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", hour12: true }).format(dt) + " ET";
+        }
+      }
+    } catch (e) {}
+    return fallbackEt || "";
+  }
+  function badge(tier, extra) {
+    var k = String(tier || "CANDIDATE").toUpperCase();
+    var exp = extra || TIER_EXPLAIN[k] || "Evidence grade shown on every item.";
+    return '<span class="badge ' + esc(k) + '" data-grade-explain="' + esc(exp) + '" title="' + esc(exp) + '" tabindex="0">' + esc(TIER_LABEL[k] || tier) + "</span>";
+  }
   function visibleBridges() {
     return (state.data.bridges || []).filter(function (b) {
       return POS[b.from_corpus] && POS[b.to_corpus] && (state.tier === "ALL" || b.tier === state.tier);
@@ -47,24 +72,65 @@
   function safeUrl(u) { return (typeof u === "string" && /^https:\/\//.test(u)) ? u : null; }
 
   // ------------------------------------------------------------- counters
+  function hydrateFromCache() {
+    try {
+      var cached = JSON.parse(localStorage.getItem("cw_snapshot_cache_v1") || "null");
+      if (!cached) return;
+      if (cached.graded != null && $("c-scout")) $("c-scout").textContent = fmt(cached.graded) + (cached.gradedTotal ? " / " + fmt(cached.gradedTotal) : "");
+      if (cached.silasVerified != null && $("c-silas-edges")) $("c-silas-edges").textContent = fmt(cached.silasVerified);
+      if (cached.silasTotal != null && $("c-silas-sub")) $("c-silas-sub").textContent = "of " + fmt(cached.silasTotal) + " Silas edges · " + fmt(cached.silasOpen || 0) + " open";
+      if (cached.bridges != null && $("c-bridges")) $("c-bridges").textContent = fmt(cached.bridges);
+      if (cached.themes != null && $("c-themes")) $("c-themes").textContent = fmt(cached.themes);
+      if (cached.corpora != null && $("c-corpora")) $("c-corpora").textContent = fmt(cached.corpora);
+      if (cached.ungraded != null && $("c-candidates")) $("c-candidates").textContent = fmt(cached.ungraded);
+      if (cached.lastUpdateEt && $("header-cadence-text")) {
+        $("header-cadence-text").textContent = "Updated every 30 minutes · Last update " + cached.lastUpdateEt;
+      }
+      if (cached.lastUpdateEt && $("c-stamp")) {
+        $("c-stamp").textContent = "Updated every 30 minutes · Last update " + cached.lastUpdateEt + " · refreshing…";
+      }
+    } catch (e) {}
+  }
+
   function renderCounters() {
     var d = state.data, c = d.counters, s = d.silas.counts;
-    $("c-candidates").textContent = fmt(c.web_candidates_ungraded);
+    var etTime = formatEtTime(d.generated_at_utc, d.generated_at_et);
+    if ($("header-cadence-text")) {
+      $("header-cadence-text").textContent = "Updated every 30 minutes" + (etTime ? " · Last update " + etTime : "");
+    }
     $("c-scout").textContent = fmt(c.web_scout_facts_graded) + " / " + fmt(c.web_scout_facts_total);
+    if ($("c-scout-sub")) $("c-scout-sub").textContent = "Human-graded facts with citations";
+    $("c-silas-edges").textContent = fmt(s.edges_verified);
+    $("c-silas-sub").textContent = "of " + fmt(s.edges) + " Silas edges · " + fmt(s.edges_open) + " open";
     $("c-bridges").textContent = fmt(c.cross_corpus_bridges);
     var tc = d.bridge_tier_counts || {};
     var drawn = (d.bridges || []).filter(function (b) { return POS[b.from_corpus] && POS[b.to_corpus]; }).length;
-    $("c-bridges-sub").textContent = drawn + " drawn · " + ((d.bridges || []).length - drawn) + " to external reference · " + fmt(tc.DOCUMENTED || 0) + " verified · " + fmt(tc.ATTESTED || 0) + " cited · " +
-      fmt(tc.ASSERTED || 0) + " claimed · " + fmt(tc.CANDIDATE || 0) + " new leads";
-    $("c-silas-edges").textContent = fmt(s.edges_verified);
-    $("c-silas-sub").textContent = "of " + fmt(s.edges) + " Silas edges · " + fmt(s.edges_open) + " open";
+    $("c-bridges-sub").textContent = fmt(tc.DOCUMENTED || 0) + " verified · " + fmt(tc.ATTESTED || 0) + " cited · " +
+      fmt(tc.ASSERTED || 0) + " claimed · " + fmt(tc.CANDIDATE || 0) + " new leads (" + drawn + " mapped)";
     $("c-themes").textContent = fmt(s.themes_verified);
     $("c-themes-sub").textContent = fmt(s.themes_public_listed) + " public-safe listed · " + fmt(s.parse_occurrences) + " Hebrew/Greek parses";
     $("c-corpora").textContent = fmt(c.landmasses);
-    var eng = d.discovery_engine || {};
-    $("c-stamp").textContent = "Snapshot taken " + d.generated_at_et + " · Read-only snapshot of the corpus stores" +
-      (eng.present ? " · includes automated discovery leads (New Lead)" : "") +
-      " · static snapshot";
+    $("c-candidates").textContent = fmt(c.web_candidates_ungraded);
+    if ($("c-candidates-sub")) $("c-candidates-sub").textContent = fmt(c.web_candidates_ungraded) + " leads in the examination queue";
+    $("c-stamp").textContent = "Updated every 30 minutes · Last update " + (etTime || d.generated_at_et) + " · Read-only public archive snapshot";
+    try {
+      localStorage.setItem("cw_snapshot_cache_v1", JSON.stringify({
+        generated_at_utc: d.generated_at_utc,
+        generated_at_et: d.generated_at_et,
+        lastUpdateEt: etTime,
+        graded: c.web_scout_facts_graded,
+        gradedTotal: c.web_scout_facts_total,
+        silasVerified: s.edges_verified,
+        silasTotal: s.edges,
+        silasOpen: s.edges_open,
+        bridges: c.cross_corpus_bridges,
+        themes: s.themes_verified,
+        themesPublic: s.themes_public_listed,
+        parses: s.parse_occurrences,
+        corpora: c.landmasses,
+        ungraded: c.web_candidates_ungraded
+      }));
+    } catch (e) {}
   }
 
   function renderTierCounts() {
@@ -432,6 +498,7 @@
   }
 
   function init() {
+    hydrateFromCache();
     starfield();
     fetch("data/corpus-map-snapshot.json", { cache: "no-cache" }).then(function (r) {
       if (!r.ok) throw new Error("snapshot HTTP " + r.status);
@@ -455,7 +522,15 @@
       var focus = new URLSearchParams(window.location.search).get("corpus");
       if (focus && POS[focus]) state.selected = { type: "land", id: focus };
       setTier(q, false);
-      $("footer-honesty").textContent = (d.honesty_notes || []).join(" ").replace(/Local House Nemo/gi, "editorial review").replace(/\bNemo\b/g, "editorial review").replace(/\b[a-z0-9_-]+\.db\b/gi, "corpus archive");
+      $("footer-honesty").textContent = (d.honesty_notes || []).join(" ")
+        .replace(/Local House Nemo/gi, "editorial review")
+        .replace(/\bNemo\b/gi, "editorial review")
+        .replace(/CANDIDATE\s*—\s*UNGRADED/gi, "New Lead (ungraded)")
+        .replace(/\bCANDIDATE\b/g, "New Lead")
+        .replace(/\bATTESTED\b/g, "Cited")
+        .replace(/\bASSERTED\b/g, "Claimed")
+        .replace(/\bDOCUMENTED\b/g, "Verified")
+        .replace(/\b[a-z0-9_-]+\.db\b/gi, "corpus archive");
       window.__CORPUSWEB_MAP__ = {
         data: d,
         tier: function () { return state.tier; },

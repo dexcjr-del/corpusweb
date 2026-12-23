@@ -2,36 +2,449 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
 <title>Corpus Web — Unified Observatory</title>
-<link rel="canonical" href="https://corpusweb.org/map.html">
-<meta http-equiv="refresh" content="0;url=map.html">
-<meta name="description" content="Corpus Web Unified Observatory — explore 18 topical corpora in 3D Universe, nested Micro-Cells, and the live Collisions & Evidence Engine.">
+<link rel="canonical" href="https://corpusweb.org/">
+<meta name="description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 topical archives, cross-corpus bridges, and side-by-side collision evidence.">
+<meta property="og:site_name" content="Corpus Web">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corpus Web — Unified Observatory">
+<meta property="og:description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 topical archives, cross-corpus bridges, and collision evidence.">
+<meta property="og:url" content="https://corpusweb.org/">
+<meta property="og:image" content="https://corpusweb.org/assets/og-preview.png">
+<meta property="og:image:alt" content="Corpus Web Unified Observatory map of 18 corpora and cross-corpus bridges">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Corpus Web — Unified Observatory">
+<meta name="twitter:description" content="Machine-found leads, human-graded facts — the grade is shown on everything. Explore 18 topical archives and cross-corpus bridges.">
+<meta name="twitter:image" content="https://corpusweb.org/assets/og-preview.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
 <script>
 (function () {
   try {
     var q = new URLSearchParams(location.search || "");
     var h = location.hash || "";
-    var out = new URLSearchParams();
-    if (q.has("lens")) out.set("lens", q.get("lens"));
-    if (q.has("bridge")) out.set("bridge", q.get("bridge"));
-    if (q.has("corpus")) out.set("corpus", q.get("corpus"));
-    if (q.has("subject")) out.set("q", q.get("subject"));
-    if (q.has("q")) out.set("q", q.get("q"));
-    var qs = out.toString();
-    location.replace("map.html" + (qs ? ("?" + qs) : "") + h);
-  } catch (e) {
-    location.replace("map.html");
-  }
+    var hasDeepLink = ["lens", "bridge", "corpus", "subject", "q", "node", "dive", "tour"].some(function (k) { return q.has(k); });
+    if (hasDeepLink) {
+      var out = new URLSearchParams();
+      ["lens", "bridge", "corpus", "node", "dive", "tour"].forEach(function (k) { if (q.has(k)) out.set(k, q.get(k)); });
+      if (q.has("subject")) out.set("q", q.get("subject"));
+      if (q.has("q")) out.set("q", q.get("q"));
+      var qs = out.toString();
+      location.replace("map.html" + (qs ? ("?" + qs) : "") + h);
+      return;
+    }
+    if (!q.has("home") && localStorage.getItem("cw_skip_frontdoor") === "1") {
+      location.replace("map.html" + h);
+    }
+  } catch (e) {}
 })();
 </script>
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #070b17; color: #e8ecf5; font-family: system-ui, -apple-system, sans-serif; }
-  a { color: #f2c14e; text-decoration: none; border-bottom: 1px solid rgba(242,193,78,.4); padding-bottom: 2px; }
+@font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond.ttf") format("truetype"); font-display: swap; }
+:root {
+  --bg: #04060d;
+  --panel: rgba(11, 16, 30, 0.78);
+  --panel-strong: rgba(12, 18, 34, 0.88);
+  --line: rgba(201, 168, 106, 0.30);
+  --text: #f3f5fb;
+  --muted: #c5cde2;
+  --gold: #f2c14e;
+  --blue: #5ab0ff;
+  --violet: #c39bff;
+  --focus: #ffe6a3;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; max-width: 100%; overflow-x: hidden; background: var(--bg); color: var(--text); }
+body {
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+}
+.fd-sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 52% 28%, rgba(74, 62, 138, 0.28), transparent 60%),
+    radial-gradient(ellipse at 18% 82%, rgba(36, 90, 146, 0.24), transparent 55%),
+    url("assets/milky-way-sky.jpg") center / cover no-repeat,
+    #04060d;
+}
+.fd-sky::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 6, 13, 0.34) 0%, rgba(4, 6, 13, 0.56) 55%, rgba(4, 6, 13, 0.82) 100%);
+}
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.fd-wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(16px, 3vw, 32px) clamp(16px, 3.2vw, 32px) 40px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.fd-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.fd-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  min-height: 44px;
+}
+.fd-brand strong { display: block; letter-spacing: .18em; font-size: 15px; line-height: 1.15; }
+.fd-brand small { display: block; letter-spacing: .18em; font-size: 11px; color: var(--gold); line-height: 1.2; }
+.fd-cadence {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(11, 16, 30, 0.78);
+  border: 1px solid rgba(201, 168, 106, 0.36);
+  color: #e9eefb;
+  font-size: 13px;
+  font-weight: 500;
+  backdrop-filter: blur(8px);
+}
+.fd-cadence-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #5ab0ff;
+  box-shadow: 0 0 8px rgba(90, 176, 255, 0.75);
+  flex: none;
+}
+.fd-hero {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: clamp(22px, 4vw, 40px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+}
+.fd-kicker {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.fd-hero h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.06;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+.fd-hero h1 em { color: var(--gold); font-style: italic; }
+.fd-trust {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: rgba(242, 193, 78, 0.12);
+  border: 1px solid rgba(242, 193, 78, 0.36);
+  color: #fff2ce;
+  font-size: 15px;
+  font-weight: 600;
+}
+.fd-lead {
+  max-width: 74ch;
+  margin: 0 0 22px;
+  color: #dde3f3;
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.55;
+}
+.fd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.fd-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform .15s ease, background-color .15s ease, border-color .15s ease;
+}
+.fd-btn-primary {
+  background: linear-gradient(135deg, #f2c14e 0%, #e0a635 100%);
+  color: #0b0e18;
+  box-shadow: 0 10px 26px rgba(242, 193, 78, 0.25);
+}
+.fd-btn-primary:hover { transform: translateY(-1px); background: linear-gradient(135deg, #f8cf6a 0%, #e7b144 100%); }
+.fd-btn-secondary {
+  background: rgba(90, 176, 255, 0.14);
+  color: #e6f2ff;
+  border-color: rgba(90, 176, 255, 0.44);
+}
+.fd-btn-secondary:hover { transform: translateY(-1px); background: rgba(90, 176, 255, 0.22); }
+
+.fd-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+.fd-metric {
+  background: rgba(6, 10, 20, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.fd-metric-primary {
+  border-color: rgba(242, 193, 78, 0.36);
+  background: rgba(242, 193, 78, 0.08);
+}
+.fd-metric-val {
+  display: block;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+}
+.fd-metric-primary .fd-metric-val { color: #ffe7a8; }
+.fd-metric-lbl {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.fd-queue-note {
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.fd-doors-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.fd-doors-head h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(24px, 2.6vw, 30px);
+  font-weight: 600;
+  margin: 0;
+}
+.fd-doors-head span { font-size: 13.5px; color: var(--muted); }
+.fd-doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.fd-door {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--panel-strong);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+  backdrop-filter: blur(8px);
+  transition: border-color .15s ease, transform .15s ease, background-color .15s ease;
+  min-width: 0;
+}
+.fd-door:hover {
+  transform: translateY(-2px);
+  border-color: rgba(242, 193, 78, 0.65);
+  background: rgba(16, 23, 44, 0.94);
+}
+.fd-door-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.fd-door-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.fd-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid rgba(90, 176, 255, 0.45);
+  background: rgba(90, 176, 255, 0.14);
+  color: #cbe6ff;
+}
+.fd-pill-gold {
+  border-color: rgba(242, 193, 78, 0.48);
+  background: rgba(242, 193, 78, 0.14);
+  color: #ffe9ad;
+}
+.fd-door h3 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+.fd-door p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.48;
+  flex: 1;
+}
+.fd-door-cta {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffe39b;
+  margin-top: 4px;
+}
+
+.fd-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  font-size: 13px;
+  color: var(--muted);
+}
+.fd-skip-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  min-height: 44px;
+  color: #dde3f3;
+}
+.fd-skip-label input { width: 18px; height: 18px; accent-color: var(--gold); cursor: pointer; }
+
+@media (max-width: 900px) {
+  .fd-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fd-doors { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .fd-hero { padding: 18px; border-radius: 16px; }
+  .fd-actions { flex-direction: column; align-items: stretch; }
+  .fd-btn { width: 100%; }
+  .fd-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .fd-metric { padding: 10px 11px; }
+}
 </style>
 </head>
 <body>
-  <p>Opening the <a href="map.html">Corpus Web Unified Observatory →</a></p>
-</body>
-</html>
+<div class="fd-sky" aria-hidden="true"></div>
+<div class="fd-wrap">
+  <header class="fd-top">
+    <a class="fd-brand" href="index.html?home=1" aria-label="Corpus Web Unified Observatory">
+      <svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true">
+        <circle cx="24" cy="24" r="21" fill="none" stroke="#c9a86a" stroke-opacity=".55" stroke-width="1"/>
+        <path d="M24 7 L26.2 21.8 L41 24 L26.2 26.2 L24 41 L21.8 26.2 L7 24 L21.8 21.8 Z" fill="#e8cd92"/>
+        <path d="M24 14 L25 23 L34 24 L25 25 L24 34 L23 25 L14 24 L23 23 Z" fill="#fff6df"/>
+      </svg>
+      <span><strong>CORPUS WEB</strong><small>UNIFIED OBSERVATORY</small></span>
+    </a>
+    <div class="fd-cadence" id="fd-cadence" aria-live="polite">
+      <span class="fd-cadence-dot" aria-hidden="true"></span>
+      <span id="fd-cadence-text">Updated every 30 minutes</span>
+    </div>
+  </header>
+
+  <main class="fd-hero">
+    <span class="fd-kicker">18 TOPICAL ARCHIVES · ONE EVIDENCE MAP</span>
+    <h1>Where separate corpora <em>collide</em>.</h1>
+    <p class="fd-trust">Machine-found leads, human-graded facts — the grade is shown on everything.</p>
+    <p class="fd-lead">
+      Corpus Web Observatory maps 18 topical archives—from ancient scripture and deep history to music, myth, and science—and surfaces where independent sources intersect. Every bridge, collision, and subject displays its verification level so you can separate cited evidence from unexamined leads in one glance.
+    </p>
+    <div class="fd-actions">
+      <a class="fd-btn fd-btn-primary" href="map.html" id="fd-enter">Enter the Observatory →</a>
+      <a class="fd-btn fd-btn-secondary" href="map.html?tour=1" id="fd-dive">Take the 60-second dive</a>
+    </div>
+
+    <div class="fd-metrics" aria-label="Verified observatory counts">
+      <div class="fd-metric fd-metric-primary">
+        <span class="fd-metric-val" id="fd-graded">—</span>
+        <span class="fd-metric-lbl">Graded Facts</span>
+      </div>
+      <div class="fd-metric fd-metric-primary">
+        <span class="fd-metric-val" id="fd-silas">—</span>
+        <span class="fd-metric-lbl">Silas Verified Edges</span>
+      </div>
+      <div class="fd-metric">
+        <span class="fd-metric-val" id="fd-bridges">—</span>
+        <span class="fd-metric-lbl">Cross-Corpus Bridges</span>
+      </div>
+      <div class="fd-metric">
+        <span class="fd-metric-val" id="fd-corpora">18</span>
+        <span class="fd-metric-lbl">Topical Corpora</span>
+      </div>
+    </div>
+    <p class="fd-queue-note" id="fd-queue-note">Plus leads waiting in the examination queue (hidden by default on the map until you toggle them on).</p>
+  </main>
+
+  <section aria-label="Three doors into the Observatory">
+    <div class="fd-doors-head">
+      <h2>Three doors in</h2>
+      <span>Real examples from the latest snapshot — click any card to jump straight in.</span>
+    </div>
+    <div class="fd-doors" style="margin-top:12px;">
+      <a class="fd-door" id="door-bridge" href="map.html?lens=collisions">
+        <div class="fd-door-top">
+          <span class="fd-door-kicker">1 · A Bridge</span>
+          <span class="fd-pill" id="door-bridge-tier">Cited</span>
+        </div>
+        <h3 id="door-bridge-title">Loading strongest bridge…</h3>
+        <p id="door-bridge-desc">A cross-corpus connection backed by independent sources.</p>
+        <span class="fd-door-cta">Inspect this bridge →</span>
+      </a>
+
+      <a class="fd-door" id="door-collision" href="map.html?lens=collisions">
+        <div class="fd-door-top">
+          <span class="fd-door-kicker">2 · A Collision</span>
+          <span class="fd-pill fd-pill-gold">Evidence Dossier</span>
+        </div>
+        <h3 id="door-collision-title">Side-by-side Collisions</h3>
+        <p id="door-collision-desc">Compare two corpora directly with cited evidence quotes and two-hop threads.</p>
+        <span class="fd-door-cta">Open Collisions lens →</span>
+      </a>
+
+      <a class="fd-door" id="door-subject" href="map.html?q=Solomon">
+        <div class="fd-door-top">
+          <span class="fd-door-kicker">3 · A Subject</span>

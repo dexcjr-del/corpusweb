@@ -915,36 +915,78 @@
     bindInspector($("insp-body"));
   }
 
-  // ------------------------------------------------------------ growth pulse
+  // ------------------------------------------------------------ growth pulse (public-safe "What changed")
+  function humanizeMutation(m) {
+    var id = String(m.id || "");
+    var rawLbl = String(m.label || m.id || "");
+    var delta = (typeof m.to === "number" && typeof m.from === "number") ? (m.to - m.from) : null;
+    if (/web_candidates/i.test(id) || /web_candidates/i.test(rawLbl)) {
+      if (delta != null && delta > 0) return fmt(delta) + " new lead" + (delta === 1 ? "" : "s") + " added to the examination queue";
+      if (delta != null && delta < 0) return fmt(Math.abs(delta)) + " lead" + (Math.abs(delta) === 1 ? "" : "s") + " cleared from the queue";
+      return "Examination queue updated";
+    }
+    if (/scout_facts/i.test(id) || /scout_facts/i.test(rawLbl)) {
+      if (delta != null && delta > 0) return fmt(delta) + " fact" + (delta === 1 ? "" : "s") + " graded";
+      return "Graded facts updated";
+    }
+    if (/bridge/i.test(id) || /bridge/i.test(rawLbl)) {
+      return "Cross-corpus bridge updated: " + rawLbl.replace(/^bridge:/i, "");
+    }
+    var safeLbl = rawLbl
+      .replace(/web_candidates/gi, "examination queue")
+      .replace(/nemo/gi, "editorial review")
+      .replace(/verdict\.json/gi, "review record");
+    if (delta != null && delta !== 0) {
+      return safeLbl + " (" + (delta > 0 ? "+" : "") + fmt(delta) + ")";
+    }
+    return safeLbl;
+  }
+
   function renderGrowth() {
     var g = D.growth || {};
     var d = g.delta || {};
-    var drivenSafe = "Automated discovery & grading pipeline";
-    var summary = "Snapshot " + (D.generated_at_et || "—") +
-      (g.previous_snapshot_et && !g.baseline ? " · compared with " + g.previous_snapshot_et : "") +
-      " · " + (g.baseline ? "baseline" : (d.total_changes ? d.total_changes + " change" + (d.total_changes === 1 ? "" : "s") : "no changes")) +
-      (g.next_scheduled_et ? " · next sweep " + g.next_scheduled_et : "");
-    $("growth-summary").textContent = summary;
-    var html = '<dl class="kv">' +
-      "<dt>Driven by</dt><dd>" + esc(drivenSafe) + "</dd>" +
-      "<dt>Last pulse</dt><dd>" + esc(g.last_pulse_et || D.generated_at_et || "—") + "</dd>" +
-      "<dt>Next scheduled</dt><dd>" + esc(g.next_scheduled_et || "not scheduled") + "</dd>" +
-      "<dt>New bridges</dt><dd>" + fmt(d.new_bridges || 0) + "</dd>" +
-      "<dt>New sub-nodes</dt><dd>" + fmt(d.new_sub_nodes || 0) + "</dd>" +
-      "<dt>Nemo promotions</dt><dd>" + fmt(d.nemo_promotions || 0) + "</dd>" +
-      "<dt>Removed</dt><dd>" + fmt(d.removed || 0) + "</dd>" +
-      "<dt>Nemo verdict files read</dt><dd>" + ((g.nemo_verdict_files || []).length ? esc((g.nemo_verdict_files || []).join(", ")) : "none completed yet") + "</dd>" +
-      "</dl><p class=\"muted\">" + esc(g.note || "") + "</p>";
     var muts = g.recent_mutations || [];
+    var newLeadsDelta = 0;
+    muts.forEach(function (m) {
+      if (/web_candidates/i.test(String(m.id || m.label || "")) && typeof m.to === "number" && typeof m.from === "number") {
+        newLeadsDelta += Math.max(0, m.to - m.from);
+      }
+    });
+    var gradedCount = d.nemo_promotions || 0;
+    var bridgesCount = d.new_bridges || 0;
+    var subjectsCount = d.new_sub_nodes || 0;
+    var removedCount = d.removed || 0;
+
+    var parts = [];
+    if (newLeadsDelta > 0) parts.push(fmt(newLeadsDelta) + " new lead" + (newLeadsDelta === 1 ? "" : "s") + " found");
+    if (bridgesCount > 0) parts.push(fmt(bridgesCount) + " bridge" + (bridgesCount === 1 ? "" : "s") + " added");
+    if (gradedCount > 0) parts.push(fmt(gradedCount) + " item" + (gradedCount === 1 ? "" : "s") + " graded");
+    if (subjectsCount > 0) parts.push(fmt(subjectsCount) + " subject" + (subjectsCount === 1 ? "" : "s") + " mapped");
+    if (!parts.length) parts.push("No structural changes in latest sweep");
+    parts.push(fmt(removedCount) + " removed");
+
+    $("growth-summary").textContent = parts.join(" · ");
+
+    var html = '<p class="growth-headline">' + esc(parts.join(" · ")) + '</p>' +
+      '<dl class="kv">' +
+      "<dt>Last update</dt><dd>" + esc(g.last_pulse_et || D.generated_at_et || "—") + "</dd>" +
+      "<dt>Next scheduled update</dt><dd>" + esc(g.next_scheduled_et || "Every 30 minutes") + "</dd>" +
+      "<dt>New leads queued</dt><dd>" + fmt(newLeadsDelta) + "</dd>" +
+      "<dt>New bridges mapped</dt><dd>" + fmt(bridgesCount) + "</dd>" +
+      "<dt>Items newly graded</dt><dd>" + fmt(gradedCount) + "</dd>" +
+      "<dt>Removed</dt><dd>" + fmt(removedCount) + "</dd>" +
+      "</dl>";
+
     if (muts.length) {
-      html += '<ol class="growth-log">' + muts.map(function (m) {
-        return "<li><span class=\"mut mut-" + esc(m.change.toLowerCase()) + "\">" + esc(m.change) + "</span> " + esc(m.label || m.id) +
-          (m.from != null ? ' <span class="muted">' + esc(m.from) + " → " + esc(m.to) + "</span>" : "") + "</li>";
-      }).join("") + "</ol>";
+      html += '<details class="cw-update-details"><summary>Update details (' + muts.length + ')</summary><ol class="growth-log">' +
+        muts.map(function (m) {
+          return "<li>" + esc(humanizeMutation(m)) + "</li>";
+        }).join("") +
+        "</ol></details>";
     }
     $("growth-body").innerHTML = html;
     var dot = document.querySelector(".growth-dot");
-    if (dot) dot.classList.toggle("active", !!(d.total_changes));
+    if (dot) dot.classList.remove("active");
   }
 
   // ------------------------------------------------------------ init
