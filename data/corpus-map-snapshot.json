@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-24T15:00:11Z",
-  "generated_at_et": "2026-12-24 10:00 AM ET",
+  "generated_at_utc": "2026-12-24T15:30:15Z",
+  "generated_at_et": "2026-12-24 10:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "06a2e8cec9cea7d7261c749f46150ee0b379c71ea8bc94b7be8d5d544e0fd3e0",
+    "corpus_web.db": "be866ab690d0e1c310e84f19710fc88ad0f057a572b9a11ad822ebb718f88c7a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 500
+      "candidates_targeted": 502
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 2429
+      "candidates_targeted": 2449
     },
     {
       "id": "sigil",
@@ -462,7 +462,7 @@
           "value": 489
         }
       ],
-      "candidates_targeted": 1496
+      "candidates_targeted": 1501
     },
     {
       "id": "ancient-history",
@@ -481,7 +481,7 @@
           "value": 685
         }
       ],
-      "candidates_targeted": 1852
+      "candidates_targeted": 1876
     },
     {
       "id": "uap-strangeness",
@@ -500,7 +500,7 @@
           "value": 360
         }
       ],
-      "candidates_targeted": 555
+      "candidates_targeted": 557
     },
     {
       "id": "apocrypha-myth",
@@ -519,7 +519,7 @@
           "value": 516
         }
       ],
-      "candidates_targeted": 1659
+      "candidates_targeted": 1671
     },
     {
       "id": "sacred-geometry",
@@ -557,7 +557,7 @@
           "value": 358
         }
       ],
-      "candidates_targeted": 1007
+      "candidates_targeted": 1011
     }
   ],
   "bridges": [
@@ -1746,34 +1746,34 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 20635,
-    "web_candidates_ungraded": 11904,
+    "web_candidates_total": 20708,
+    "web_candidates_ungraded": 11958,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 3,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8227,
       "openalex_biblical_science": 220,
       "openrouter_free_intake": 6316,
-      "oracle_discovery_mission": 5646,
+      "oracle_discovery_mission": 5719,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1059,
-      "music": 2429,
+      "music": 2449,
       "sigil": 1428,
       "science": 919,
       "silas": 38,
-      "half-life": 500,
+      "half-life": 502,
       "religion": 3345,
       "occult": 2173,
       "technology": 4,
-      "consciousness": 1496,
-      "ancient-history": 1852,
+      "consciousness": 1501,
+      "ancient-history": 1876,
       "sacred-geometry": 694,
-      "apocrypha-myth": 1659,
-      "deep-history": 1007,
-      "uap-strangeness": 555,
+      "apocrypha-myth": 1671,
+      "deep-history": 1011,
+      "uap-strangeness": 557,
       "time": 16,
       "pop": 159,
       "history": 22,
@@ -1781,9 +1781,9 @@
       "neolithic": 2,
       "epigraphy": 4,
       "archives": 4,
-      "retired-source-archive (routed into topical corpora)": 1127
+      "retired-source-archive (routed into topical corpora)": 1131
     },
-    "web_candidates_latest_ingest_utc": "2026-12-24T14:59:54Z",
+    "web_candidates_latest_ingest_utc": "2026-12-24T15:25:34Z",
     "web_scout_facts_total": 5925,
     "web_scout_facts_graded": 5924,
     "cross_corpus_bridges": 21,
@@ -61214,176 +61214,308 @@
   ],
   "recent_candidates": [
     {
-      "id": "odm-9a8bbf2520a0cf58",
-      "title": "Aliens and apocalypticism: Christian End Times and alien conspiracy theories",
-      "url": "https://doi.org/10.32469/10355/94119",
+      "id": "odm-278ed43cf1776a75",
+      "title": "Ronnie James Dio",
+      "url": "https://en.wikipedia.org/wiki/Ronnie_James_Dio",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-38e4ea1bb9cbf0ca",
+      "title": "Corey Taylor",
+      "url": "https://en.wikipedia.org/wiki/Corey_Taylor",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-cfe7ad376223f162",
+      "title": "Enter Ronnie James Dio",
+      "url": "https://doi.org/10.5040/9798216510697.ch05",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-407dfd93aa2ea129",
+      "title": "Ronnie James Dio",
+      "url": "https://doi.org/10.20415/hyp/023.r09",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-8e3a12debb3b5cac",
+      "title": "Theosophy",
+      "url": "https://en.wikipedia.org/wiki/Theosophy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-0b6dcf5da3437f79",
+      "title": "Hinduism and Theosophy",
+      "url": "https://en.wikipedia.org/wiki/Hinduism_and_Theosophy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-1d2ef144064fb613",
+      "title": "Theosophical Attitudes towards Science: Past and Present",
+      "url": "https://doi.org/10.1163/9789004235977_020",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-0f9b34ea0870827b",
+      "title": "A Youth Discipleship Manual For Pastoral Biblical Counselors",
+      "url": "https://doi.org/10.2986/tren.057-0017",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-c67d767b8567deb6",
+      "title": "Kirtland Temple",
+      "url": "https://en.wikipedia.org/wiki/Kirtland_Temple",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-add286d24d36e896",
+      "title": "Independence Temple",
+      "url": "https://en.wikipedia.org/wiki/Independence_Temple",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-9d0f8996805afb59",
+      "title": "Kirtland Temple",
+      "url": "https://doi.org/10.5406/illinois/9780252038488.001.0001",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-846471bcdcd08bfe",
+      "title": "XIII. Hymn to Nisaba’s Temple at Eresh",
+      "url": "https://doi.org/10.7560/719323-017",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-b5a6339187a755c6",
+      "title": "Les Claypool",
+      "url": "https://en.wikipedia.org/wiki/Les_Claypool",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-8a2baad015eecbac",
+      "title": "Primus (band)",
+      "url": "https://en.wikipedia.org/wiki/Primus_%28band%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-1294e858708a2e67",
+      "title": "Pursuit of Truth, No Matter Where it Lies",
+      "url": "https://doi.org/10.5040/9798216408598.ch-003",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-06f768ac53393476",
+      "title": "Read [pdf]&gt; Messengers: The Guitars of James Hetfield by James Hetfield",
+      "url": "https://doi.org/10.55277/researchhub.ourxsele.1",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-6bb27f5d48332215",
+      "title": "Rick Strassman",
+      "url": "https://en.wikipedia.org/wiki/Rick_Strassman",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-052eb0331da672e5",
+      "title": "Review of the book DMT: The spirit molecule. A doctor's revolutionary research into the biology of near-death and mystical experiences, by R. Strassman",
+      "url": "https://doi.org/10.17514/jnds-2003-21-4-p241-243.",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-96389e62ab171f3a",
+      "title": "[Book Reviews] [Review of the book DMT: The spirit molecule. A doctor's revolutionary research into the biology of near-death and mystical experiences, by R. Strassman].",
+      "url": "https://doi.org/10.17514/jnds-2003-21-4-p241-243",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-294368449098df1b",
+      "title": "Martin Luther",
+      "url": "https://en.wikipedia.org/wiki/Martin_Luther",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-046dee77bae692a0",
+      "title": "Canonical hours",
+      "url": "https://en.wikipedia.org/wiki/Canonical_hours",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-e91ecfbb01724310",
+      "title": "The Setting of the Thanksgiving Hymns",
+      "url": "https://doi.org/10.1163/9789004350090_003",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-e9bb645a9e6ffa18",
+      "title": "Conclusions",
+      "url": "https://doi.org/10.2307/j.ctt14jxv6p.12",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z"
+    },
+    {
+      "id": "odm-8b4f3fd4d0918026",
+      "title": "Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
       "channel": "oracle_discovery_mission",
       "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z",
+      "ingested_at": "2026-12-24T15:25:34Z",
       "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-f6bc2cd3c3bfe8ab",
-      "title": "Criminal Organizations as ‘Alien Conspiracy’",
-      "url": "https://doi.org/10.4324/9781315084565-6",
+      "id": "odm-af4c5c8cd9ab0fc1",
+      "title": "History of magic",
+      "url": "https://en.wikipedia.org/wiki/History_of_magic",
       "channel": "oracle_discovery_mission",
       "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z",
+      "ingested_at": "2026-12-24T15:25:34Z",
       "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-b55194735387503d",
-      "title": "The Gospel of Truth, Commentary",
-      "url": "https://doi.org/10.1163/2214-8426_nh.gostruth.cgl-1-comm2-eng",
+      "id": "odm-ce5a0cbfa2727d5d",
+      "title": "Japan and Temple Geometry",
+      "url": "https://doi.org/10.2307/j.ctv1pzk68d.9",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-48e78f3f5be73537",
+      "title": "Harder Temple Geometry Problems",
+      "url": "https://doi.org/10.2307/j.ctv1pzk68d.13",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T15:25:34Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f65632d52ba3e28e",
+      "title": "Carl Jung",
+      "url": "https://en.wikipedia.org/wiki/Carl_Jung",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
+      "ingested_at": "2026-12-24T15:25:34Z"
     },
     {
-      "id": "odm-49013ad2e1a86daa",
-      "title": "The Gospel of Truth, Commentary",
-      "url": "https://doi.org/10.1163/2214-8426_nh.gostruth.cgl-1-comm1-eng",
+      "id": "odm-7c2978207ab4fb76",
+      "title": "Translation",
+      "url": "https://en.wikipedia.org/wiki/Translation",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
+      "ingested_at": "2026-12-24T15:25:34Z"
     },
     {
-      "id": "odm-c8ba394d4ef5c5b3",
-      "title": "8 Anthroposophical spiritual science and natural scientific medicine",
-      "url": "https://doi.org/10.3726/978-3-653-06753-8/14",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-6dbc3b06e74e05ff",
-      "title": "NURSING PROCESS EXPANDED BY ANTHROPOSOPHY: PERCEPTION OF ANTHROPOSOPHICAL NURSES",
-      "url": "https://doi.org/10.1590/1980-265x-tce-2024-0328en",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-f7bdc80f5f66bb09",
-      "title": "Stadium Australia",
-      "url": "https://en.wikipedia.org/wiki/Stadium_Australia",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-dc6b0e376b0a1071",
-      "title": "MetLife Stadium",
-      "url": "https://en.wikipedia.org/wiki/MetLife_Stadium",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-c05f33cc4c5e91fd",
-      "title": "Most cities too hot to host 2088 summer Olympics",
-      "url": "https://doi.org/10.1038/nature.2016.20503",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-9f0c7f969315c927",
-      "title": "Cauldrons of Noise: Stadium Cheers and Boos at the 2012 London Olympics",
-      "url": "https://doi.org/10.59350/6r1gg-4a580",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-901644036f145e7e",
-      "title": "Backmasking",
-      "url": "https://en.wikipedia.org/wiki/Backmasking",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-947ee322536ad701",
-      "title": "List of backmasked messages",
-      "url": "https://en.wikipedia.org/wiki/List_of_backmasked_messages",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-97c806130ac3852c",
-      "title": "Judas Priest",
-      "url": "https://doi.org/10.1093/gmo/9781561592630.article.49159",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-cfc5b958af7d1c2e",
-      "title": "Judas Priest",
-      "url": "https://doi.org/10.2307/j.ctt20q1vw8.20",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:59:54Z"
-    },
-    {
-      "id": "odm-182e75676b28f194",
-      "title": "ROS2 for consumer robotics: the iRobot use-case",
-      "url": "https://doi.org/10.36288/roscon2019-900899",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:54:35Z"
-    },
-    {
-      "id": "odm-319c4e81daf27e96",
-      "title": "ROS2 for consumer robotics: the iRobot use-case",
-      "url": "https://doi.org/10.36288/roscon2019-900355",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:54:35Z"
-    },
-    {
-      "id": "odm-0b1e0f6eaf0ee43c",
-      "title": "Country Labels in Public Paper-Mill Criticism: Evidence Calibration, Collective-Attribution Risk, and Procedural Safeguards",
-      "url": "https://doi.org/10.20944/preprints202607.1856.v1",
+      "id": "odm-bccb3a78794489d7",
+      "title": "Chapter Three. THE TWO CHARACTERS OF THE FEMININE",
+      "url": "https://doi.org/10.1515/9781400866106-009",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T14:54:35Z"
+      "ingested_at": "2026-12-24T15:25:34Z"
     }
   ],
   "discovery_engine": {
@@ -227566,7 +227698,7 @@
     "cross_corpus_edges": 2882,
     "cross_corpus_edges_candidate": 2874,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-24T14:54:32Z"
+    "last_growth_at": "2026-12-24T15:24:33Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -227582,597 +227714,35 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-24 10:00 AM ET",
-    "previous_snapshot_et": "2026-12-24 9:30 AM ET",
-    "next_scheduled_et": "2026-12-24 10:30 AM ET",
+    "last_pulse_et": "2026-12-24 10:30 AM ET",
+    "previous_snapshot_et": "2026-12-24 10:00 AM ET",
+    "next_scheduled_et": "2026-12-24 11:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 52,
-      "new_sub_nodes": 37,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 90,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 3,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 3,
-      "cross_corpus_edges": 53
+      "total_changes": 1,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-book-mormon-william",
-        "label": "The Book: Mormon: William",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-book-mormon-joseph",
-        "label": "The Book: Mormon: Joseph",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-book-mormon-contains",
-        "label": "The Book: Mormon: Contains",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:martin-harris",
-        "label": "Martin Harris",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:girih",
-        "label": "Girih",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:acoustic",
-        "label": "Acoustic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:ewen-cameron",
-        "label": "Ewen Cameron",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8808198f9e290a82",
-        "label": "George Hunter White led Operation Midnight Climax, an MKUltra subproject operating safe houses in San Francisco and New York from 1955 to 1965, where unwitting subjects were dosed ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-7416b0642d52537f",
-        "label": "The 1934 book 'Extrasensory Perception' by Joseph Banks Rhine reports Duke University laboratory experiments on ESP, linking consciousness claims to controlled scientific research.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3839816e6d52c512",
-        "label": "MKUltra subproject 68, conducted by Dr. Ewen Cameron at the Allan Memorial Institute in Montreal from 1957 to 1964, used sensory deprivation, drug-induced sleep, and electroconvuls",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c9b21a6980a90115",
-        "label": "Marsilio Ficino translated the Corpus Hermeticum into Latin in 1471 under the patronage of Cosimo de' Medici, founding Renaissance Hermeticism and linking Hermetic apocrypha to ear",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3ee4139ab7e2eeef",
-        "label": "Hesiod's Theogony (c. 700 BCE) names Chaos as the first primordial entity in Greek cosmogony, a foundational apocryphal-myth concept.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6dec02a669a9c192",
-        "label": "The Norse cosmological concept of Ginnungagap, the primordial void, shares structural parallels with the 'cosmic egg' motif found in various apocryphal and creation myths worldwide",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a0bbf56cd7c5d679",
-        "label": "The Sumerian myth 'Enki and Ninhursag' describes the goddess Ninhursag healing the god Enki after he consumes sacred plants, a narrative paralleling apocryphal creation motifs.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-862d3422afd23318",
-        "label": "The Nag Hammadi library, discovered in Egypt in 1945, contains apocryphal Gnostic texts such as the Gospel of Thomas, linking ancient-history archaeological finds to apocrypha-myth",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c63e07118d4601c2",
-        "label": "The Corpus Hermeticum, a collection of 17 Greek treatises compiled in the 2nd-3rd century CE, contains the 'Poimandres' tractate describing the creation of the cosmos, linking the ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0472c2a5cc6de543",
-        "label": "In 1828, Martin Harris showed characters copied from the golden plates to scholar Charles Anthon, who initially authenticated them then retracted his opinion upon learning an angel",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cd83d7d6b2958ac6",
-        "label": "The Joy of Satan Ministries merges Theistic Satanism with ancient alien theory, explicitly linking modern esoteric religion to the 'ancient astronaut' narrative popularized by Zech",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-36e29384ab54748f",
-        "label": "Joseph Smith Jr. used a seer stone placed in a hat to translate the golden plates into the Book of Mormon, a practice documented in early Mormon history and linked to 19th-century ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-eb540030ff1159a8",
-        "label": "Cheondoist practice centers on 'cheonbu' prayer, a meditative ritual described by founder Choe Je-u in his 1860 text 'Donggyeong Daejeon' as a means to experience the divine within",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cceb01e873bba4c8",
-        "label": "Critics including Jesuit Wlodimir Ledóchowski characterized Opus Dei as a Catholic or 'White' form of Freemasonry, linking the Catholic organization to Masonic criticism.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-99d4a06cc4ef0c9a",
-        "label": "Opus Dei was founded by Josemaría Escrivá on 2 October 1928 in Madrid, Spain, a date central to modern Catholic institutional history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4670f0a9d92e6232",
-        "label": "Tool's 1996 album Ænima includes the track \"Third Eye\", whose lyrics reference Bill Hicks's 1990 stand-up routine about psychedelic drugs and consciousness; Hicks's voice samples a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-1ae2ca9d023fb3e8",
-        "label": "Linkin Park's 2003 album 'Meteora' is named after the Meteora rock formations in Thessaly, Greece, which host Eastern Orthodox monasteries dating to the 14th century CE.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4db1974062664184",
-        "label": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a 2014 St. Louis Post-Dispatch analysis closely resembles the ostinat",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-7c665dc1f7856191",
-        "label": "Katy Perry's Super Bowl XLIX halftime show on February 1, 2015 featured the song \"Dark Horse\", which contains lyrical and visual references to ancient Egyptian mythology and iconog",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-165215d951b8e7b4",
-        "label": "Marilyn Manson's 1998 album Mechanical Animals features cover art depicting Manson as an androgynous alien with breasts, directly invoking the UFO alien motif.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d6f24452426a8aae",
-        "label": "Acoustic nodes and antinodes in standing waves were measured at the Neolithic passage tomb of Newgrange (c. 3200 BCE), where the chamber resonates at approximately 110 Hz, a freque",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e6b072ec4246fb09",
-        "label": "Astrophysicist Chryssa Kouveliotou wins 2012 Dannie Heineman prize",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-aa1fb5736639f153",
-        "label": "The Beatles' 1967–1968 engagement with Transcendental Meditation and Maharishi Mahesh Yogi, documented in their visit to Rishikesh, India, connects Hinduism to pop music history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-77b81a6a0f2401eb",
-        "label": "The Bon religion's yungdrung symbol, a swastika-like emblem used since at least the 10th century CE in Tibetan manuscripts, is a sigil shared with sacred-geometry traditions.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-adae539011b0d9e3",
-        "label": "John Dee's 1582–1583 Enochian angelic conversations with Edward Kelley were recorded in Dee's private diaries, later published as confessional-style occult journals that influenced",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-15bcf35720c64c6c",
-        "label": "The terms Left-Hand Path and Right-Hand Path originated in Hindu and Buddhist Tantra before being adopted by Western occultism, connecting Eastern religious terminology to Western ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-96235676a3a24763",
-        "label": "The Sumerian Descent of Inanna (c. 1900–1600 BCE) is astronomically linked to Venus's seven-day disappearance before conjunction, a specific celestial cycle that connects ancient m",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-23490d234dfefe1e",
-        "label": "Criticism of Mormon sacred texts",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c33f01229551fde5",
-        "label": "Erich von Däniken's 1968 book Chariots of the Gods? claims the Anunnaki were ancient astronauts who visited prehistoric Earth, linking Sumerian mythology to UFO/alien narratives.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-17ec3fbb2716abb6",
-        "label": "The 2012 paper describes Girih tiling, an Islamic geometric pattern found in medieval architecture, used as a math-gifted education program, linking sacred geometry to consciousnes",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:sacred-architecture-temp-chartres|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:book-of-enoch-watchers-a-angels|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:the-samaveda|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:mesopotamia-sumer-babylo-flood|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:witchcraft-folk-magic-occult|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:ancient-asia-indus-valle-mohenjo-daro|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:hermeticism-alchemy-hermetic|subject:religion:the-book-mormon-william|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-mormon-contains|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:pseudepigrapha-extracano-apocryphal|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-mormon-joseph|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:enoch-watchers-apocalyptic|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:astrophysics-exoplanets-cosmology|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:tarot-divination-astrology|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:sacred-architecture-temples|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:the-book-mormon-contains|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-mormon-william|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:sacred-chant-ritual-music|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 20635,
+        "to": 20708
       }
     ],
-    "changed_ids": [
-      "node:subject:religion:the-book-mormon-william",
-      "node:subject:religion:the-book-mormon-joseph",
-      "node:subject:religion:the-book-mormon-contains",
-      "node:subject:religion:martin-harris",
-      "node:subject:sacred-geometry:girih",
-      "node:subject:science:acoustic",
-      "node:subject:consciousness:ewen-cameron",
-      "node:scout:orfree-8808198f9e290a82",
-      "node:scout:orfree-7416b0642d52537f",
-      "node:scout:orfree-3839816e6d52c512",
-      "node:scout:orfree-c9b21a6980a90115",
-      "node:scout:orfree-3ee4139ab7e2eeef",
-      "node:scout:orfree-6dec02a669a9c192",
-      "node:scout:orfree-a0bbf56cd7c5d679",
-      "node:scout:orfree-862d3422afd23318",
-      "node:scout:orfree-c63e07118d4601c2",
-      "node:scout:orfree-0472c2a5cc6de543",
-      "node:scout:orfree-cd83d7d6b2958ac6",
-      "node:scout:orfree-36e29384ab54748f",
-      "node:scout:orfree-eb540030ff1159a8",
-      "node:scout:orfree-cceb01e873bba4c8",
-      "node:scout:orfree-99d4a06cc4ef0c9a",
-      "node:scout:orfree-4670f0a9d92e6232",
-      "node:scout:orfree-1ae2ca9d023fb3e8",
-      "node:scout:orfree-4db1974062664184",
-      "node:scout:orfree-7c665dc1f7856191",
-      "node:scout:orfree-165215d951b8e7b4",
-      "node:scout:orfree-d6f24452426a8aae",
-      "node:scout:odm-e6b072ec4246fb09",
-      "node:scout:orfree-aa1fb5736639f153",
-      "node:scout:orfree-77b81a6a0f2401eb",
-      "node:scout:orfree-adae539011b0d9e3",
-      "node:scout:orfree-15bcf35720c64c6c",
-      "node:scout:orfree-96235676a3a24763",
-      "node:scout:odm-23490d234dfefe1e",
-      "node:scout:orfree-c33f01229551fde5",
-      "node:scout:orfree-17ec3fbb2716abb6",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:sacred-geometry:sacred-architecture-temp-chartres|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:apocrypha-myth:book-of-enoch-watchers-a-angels|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:music:the-samaveda|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:ancient-history:mesopotamia-sumer-babylo-flood|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic-occult|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:ancient-history:ancient-asia-indus-valle-mohenjo-daro|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy-hermetic|subject:religion:the-book-mormon-william|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-contains|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:apocrypha-myth:pseudepigrapha-extracano-apocryphal|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-joseph|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:apocrypha-myth:enoch-watchers-apocalyptic|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:science:astrophysics-exoplanets-cosmology|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:occult:tarot-divination-astrology|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:sacred-geometry:sacred-architecture-temples|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-mormon-william|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:apocrypha-myth:aradia|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:science:biology-genetics-neuroscience|subject:religion:the-book-mormon-william|cross-corpus collision",
-      "link:subject:occult:wikipedia-bridge-joseph-mormon|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:apocrypha-myth:flood-creation-myths|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:consciousness:philosophy-of-mind-panpsychism|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william|subject:consciousness:consciousness-wikipedia|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:occult:wikipedia-bridge-joseph-hop-2|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-mormon-joseph|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:high-strangeness:book|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:ancient-history:classical-greece-rome-me-religious|subject:religion:the-book-aleister-thelema|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|subject:religion:martin-harris|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-mormon-contains|cross-corpus collision",
-      "link:subject:religion:martin-harris|subject:occult:hermeticism-alchemy-herm-samuel|cross-corpus collision",
-      "link:subject:ancient-history:mesopotamia-sumer-babylon|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:sigil:the-beatles|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:science:acoustic|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|uap-strangeness|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy|subject:high-strangeness:john-dee|cross-corpus collision",
-      "link:subject:ancient-history:mesopotamia-sumer-babylon|subject:uap-strangeness:the-beast|cross-corpus collision",
-      "link:subject:apocrypha-myth:flood-creation-myths|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
-      "link:subject:religion:early-christianity-scripture|occult|cross-corpus collision"
-    ],
-    "note": "90 real change(s) since the previous snapshot.",
+    "changed_ids": [],
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
