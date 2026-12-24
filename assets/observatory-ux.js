@@ -88,14 +88,41 @@
 
   function extractSubjectTitle(fact) {
     if (!fact) return "Graded Subject";
-    if (fact.subject && String(fact.subject).trim().length <= 52) return String(fact.subject).trim();
-    if (fact.entity && String(fact.entity).trim().length <= 52) return String(fact.entity).trim();
-    var txt = String(fact.claim || fact.title || fact.summary || "").trim();
-    var m = txt.match(/^([^,.;:(]{3,44}?)(?:,|\s+—|\s+is\b|\s+was\b|\s+were\b|\s+are\b|\s+founded\b|\s+links\b|\s+connects\b|\s+\()/i);
-    if (m && m[1]) return m[1].trim();
-    var words = txt.split(/\s+/).slice(0, 5).join(" ");
-    words = words.replace(/\s+(?:of|in|to|the|and|for|on|at)$/i, "");
-    return words.length > 48 ? words.slice(0, 45) + "…" : words;
+    var rawSubj = (fact.subject && String(fact.subject).trim()) || (fact.entity && String(fact.entity).trim()) || "";
+    if (rawSubj && rawSubj.length >= 3 && rawSubj.length <= 64 && !/\b(?:on|of|in|to|for|with|by|at|from|and|or|the|a|an)\s*$/i.test(rawSubj)) {
+      return rawSubj;
+    }
+    var txt = String(fact.claim || fact.title || fact.summary || "")
+      .replace(/^Claim:\s*/i, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (!txt) return "Graded Subject";
+
+    // Prefer a complete noun phrase before a natural clause verb or separator
+    var boundary = txt.match(/^(.{4,82}?)(?:\s+—|\s+–|:\s|,\s+(?:which|who|where|a\s|an\s|the\s|discovered|dated|published|founded)|\s+(?:is|was|were|are|has|have|had|links|connects|proposes|proposed|provides|analyzes|co-developed|contains|shares|mentions|cites|refers|explores|describes|uses|used)\b|\s+\()/i);
+    var cand = boundary && boundary[1] ? boundary[1].trim() : txt;
+
+    // If still long, trim cleanly at a word boundary
+    if (cand.length > 82) {
+      cand = cand.slice(0, 82).replace(/\s+\S*$/, "").trim();
+    }
+    // Strip dangling prepositions, articles, conjunctions, and unclosed quotes/punctuation
+    var prev = "";
+    while (cand && cand !== prev) {
+      prev = cand;
+      cand = cand
+        .replace(/[,;:\-—–]+$/, "")
+        .replace(/\s+(?:on|of|in|to|for|with|by|at|from|and|or|the|a|an|that|which|who|as|its|his|her|their|into|about|between)$/i, "")
+        .trim();
+    }
+    // Remove unmatched trailing opening quote or single quote fragment
+    var dblCount = (cand.match(/"/g) || []).length;
+    if (dblCount % 2 === 1) cand = cand.replace(/"[^"]*$/, "").trim();
+    var sglOpen = (cand.match(/['‘]/g) || []).length;
+    var sglClose = (cand.match(/['’]/g) || []).length;
+    if (cand.indexOf(" '") !== -1 && sglOpen > sglClose) cand = cand.replace(/\s+['‘][^'’]*$/, "").trim();
+
+    return cand || "Graded Subject";
   }
 
   function corpusLabel(D, id) {

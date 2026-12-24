@@ -112,7 +112,18 @@
     $("c-corpora").textContent = fmt(c.landmasses);
     $("c-candidates").textContent = fmt(c.web_candidates_ungraded);
     if ($("c-candidates-sub")) $("c-candidates-sub").textContent = fmt(c.web_candidates_ungraded) + " leads in the examination queue";
-    $("c-stamp").textContent = "Updated every 30 minutes · Last update " + (etTime || d.generated_at_et) + " · Read-only public archive snapshot";
+    (function () {
+      var fullEt = d.generated_at_et || etTime || "—";
+      var ageMin = d.generated_at_utc ? Math.max(0, Math.round((Date.now() - Date.parse(d.generated_at_utc)) / 60000)) : 0;
+      var isStale = ageMin > 90;
+      var ageLbl = ageMin >= 120 ? Math.round(ageMin / 60) + "h old" : ageMin + "m old";
+      var stampEl = $("c-stamp");
+      if (!stampEl) return;
+      stampEl.classList.toggle("is-stale", isStale);
+      stampEl.innerHTML = '<strong>Data as of ' + esc(fullEt) + '</strong>' +
+        (isStale ? ' <span class="cw-stale-badge">Stale · ' + esc(ageLbl) + '</span>' : ' · Updated every 30 minutes') +
+        ' · Read-only public archive snapshot';
+    })();
     try {
       localStorage.setItem("cw_snapshot_cache_v1", JSON.stringify({
         generated_at_utc: d.generated_at_utc,

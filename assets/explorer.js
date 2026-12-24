@@ -48,7 +48,7 @@
   }
   function plainTier(tier) {
     var t = String(tier || "CANDIDATE").toUpperCase().replace(/\s*—\s*UNGRADED/i, "").trim();
-    var map = { DOCUMENTED: "Verified", ATTESTED: "Cited", ASSERTED: "Claimed", CANDIDATE: "New Lead", SOVEREIGN: "Core Anchor", Fact: "Fact", PROMOTED: "Approved" };
+    var map = { DOCUMENTED: "Verified", ATTESTED: "Cited", ASSERTED: "Claimed", CANDIDATE: "New Lead", SOVEREIGN: "Core Anchor", CORPUS_FACT: "Fact", FACT: "Fact", PROMOTED: "Approved" };
     return map[t] || t;
   }
   function wikiUrl(label) {
@@ -57,7 +57,59 @@
   }
   function cleanPublicText(s) {
     if (!s) return "";
-    return String(s).replace(/\bBee(?:'s)?\s+discovery engine\b/gi, "Discovery engine");
+    return String(s)
+      .replace(/\bBee(?:'s)?\s+discovery engine\b/gi, "Discovery engine")
+      .replace(/(?:\/(?:home|Users)\/[^\s·,;)]+|\b[a-z0-9_.-]+\.(?:db|sqlite3?|jsonl)\b)/gi, "")
+      .replace(/\b(?:[a-z0-9-]+\.ts\.net|100\.\d{1,3}\.\d{1,3}\.\d{1,3})\b/gi, "")
+      .replace(/\s{2,}/g, " ")
+      .trim();
+  }
+  function humanKindLabel(k) {
+    var s = String(k || "item").toLowerCase();
+    if (s === "micro_corpus") return "Archive";
+    if (s === "sub_corpus") return "Sub-archive";
+    if (s === "scout_fact") return "Graded Fact";
+    if (s === "candidate") return "Queued Lead";
+    return s.replace(/_/g, " ");
+  }
+  function sanitizePublicSubtitle(s) {
+    if (!s) return "";
+    var parts = String(s).split(/\s*[·|]\s*/).map(function (p) { return p.trim(); }).filter(Boolean);
+    var kept = [];
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (/\.(?:db|sqlite3?|jsonl)\b/i.test(p)) continue;
+      if (/\/(?:home|Users)\//i.test(p)) continue;
+      if (/\b(?:sqlite|\.ts\.net|100\.\d{1,3}\.\d{1,3}\.\d{1,3})\b/i.test(p)) continue;
+      if (/^(?:(?:subject|node):[a-z0-9_-]+:|(?:nodes|works|id\s+\d+|\d+\s+rows)$)/i.test(p)) continue;
+      p = p.replace(/\bmicro_corpus\b/gi, "Archive")
+           .replace(/\bsub_corpus\b/gi, "Sub-archive")
+           .replace(/\bCORPUS_FACT\b/g, "Graded Fact");
+      if (p) kept.push(p);
+    }
+    return kept.join(" · ");
+  }
+  function logSearchMiss(rawQ) {
+    var term = String(rawQ || "").trim();
+    if (term.length < 2) return;
+    try {
+      var key = "cw_search_misses_v1";
+      var list = JSON.parse(localStorage.getItem(key) || "[]");
+      if (!Array.isArray(list)) list = [];
+      var low = term.toLowerCase();
+      var nowIso = new Date().toISOString();
+      var found = false;
+      for (var i = 0; i < list.length; i++) {
+        if (list[i] && String(list[i].q || "").toLowerCase() === low) {
+          list[i].count = (list[i].count || 1) + 1;
+          list[i].last_at_utc = nowIso;
+          found = true;
+          break;
+        }
+      }
+      if (!found) list.unshift({ q: term, count: 1, last_at_utc: nowIso });
+      localStorage.setItem(key, JSON.stringify(list.slice(0, 100)));
+    } catch (e) {}
   }
   function shortDate(iso) {
     if (!iso) return "";
@@ -298,15 +350,16 @@
     });
 
     ((D.fractal && D.fractal.nodes) || []).forEach(function (n) {
+      var safeCite = sanitizePublicSubtitle(n.cite || "");
       INDEX.push({
         type: "node",
         id: n.id,
-        title: n.name || n.id,
-        subtitle: corpusName(n.corpus) + " · " + (n.kind || "node") + (n.cite ? " · " + n.cite : ""),
+        title: cleanPublicText(n.name || n.id),
+        subtitle: sanitizePublicSubtitle(corpusName(n.corpus) + " · " + humanKindLabel(n.kind || "node") + (safeCite ? " · " + safeCite : "")),
         corpus: n.corpus || "other",
         kind: n.kind || "node",
         tier: n.tier || "CANDIDATE",
-        searchText: ((n.name || "") + " " + (n.subtitle || "") + " " + (n.cite || "") + " " + (n.desc || "") + " " + (n.note || "") + " " + (n.meaning || "") + " " + (n.role || "") + " " + (n.era || "") + " " + ((n.phenomena || []).join(" "))).toLowerCase()
+        searchText: ((n.name || "") + " " + (n.subtitle || "") + " " + safeCite + " " + (n.desc || "") + " " + (n.note || "") + " " + (n.meaning || "") + " " + (n.role || "") + " " + (n.era || "") + " " + ((n.phenomena || []).join(" "))).toLowerCase()
       });
     });
 
@@ -338,16 +391,19 @@
     });
 
     (D.scout_facts || []).forEach(function (sf) {
+      var outcome = String(sf.graded_outcome || sf.status || "").trim();
+      var isGradedFact = outcome === "CORPUS_FACT" || outcome === "Fact" || outcome.toUpperCase() === "FACT";
+      var corpLabel = sf.target_corpus ? corpusName(sf.target_corpus) : "General archive";
       INDEX.push({
         type: "scout_fact",
         id: sf.id,
-        title: sf.title,
-        subtitle: "Scout fact · " + (sf.target_corpus || "unassigned") + " · " + (sf.graded_outcome || sf.status || "graded"),
+        title: cleanPublicText(sf.title),
+        subtitle: sanitizePublicSubtitle("Graded fact · " + corpLabel + (isGradedFact ? " · Verified Fact" : "")),
         corpus: sf.target_corpus || "other",
         kind: "scout_fact",
-        tier: sf.graded_outcome === "Fact" ? "ATTESTED" : "CANDIDATE",
+        tier: isGradedFact ? "CORPUS_FACT" : "CANDIDATE",
         url: safeUrl(sf.url),
-        searchText: (sf.title + " " + (sf.target_corpus || "") + " " + (sf.graded_outcome || "")).toLowerCase()
+        searchText: (sf.title + " " + corpLabel + " " + (sf.target_corpus || "") + " " + outcome).toLowerCase()
       });
     });
 
@@ -472,7 +528,7 @@
       if (!it._normText) it._normText = normSearchStr(it.searchText + " " + it.title);
       if (corpus !== "ALL" && it.corpus !== corpus && it.corpus2 !== corpus) continue;
       if (kind !== "ALL" && it.kind !== kind) continue;
-      if (tier !== "ALL" && it.tier !== tier) continue;
+      if (tier !== "ALL" && it.tier !== tier && !(tier === "ATTESTED" && it.tier === "CORPUS_FACT")) continue;
       if (terms.length) {
         var ok = true;
         for (var j = 0; j < terms.length; j++) {
@@ -503,7 +559,7 @@
           var fit = INDEX[fi];
           if (corpus !== "ALL" && fit.corpus !== corpus && fit.corpus2 !== corpus) continue;
           if (kind !== "ALL" && fit.kind !== kind) continue;
-          if (tier !== "ALL" && fit.tier !== tier) continue;
+          if (tier !== "ALL" && fit.tier !== tier && !(tier === "ATTESTED" && fit.tier === "CORPUS_FACT")) continue;
           var titleWords = normSearchStr(fit.title).split(/\s+/);
           var hit = false;
           for (var wi = 0; wi < titleWords.length; wi++) {
@@ -528,7 +584,8 @@
     ACTIVE_SEARCH_IDX = -1;
 
     if (!shown.length) {
-      // Graceful empty-results state (I3 & B6): nearest subjects, queue activity, and Watch Topic
+      logSearchMiss(rawQ);
+      // Graceful empty-results state (I3 & B6): watch subject, queue activity, and verified archive highlights
       var relatedCorpora = ["occult", "ancient-history", "apocrypha-myth", "deep-history", "religion"];
       if (/music|song|sound|band/i.test(rawQ)) relatedCorpora = ["music", "pop", "sigil"];
       else if (/ufo|uap|alien|craft/i.test(rawQ)) relatedCorpora = ["uap-strangeness", "science", "consciousness"];
@@ -555,7 +612,7 @@
       box.innerHTML =
         '<div class="sr-empty-rich">' +
           '<div class="sr-empty-head">' +
-            '<strong>No direct entry for “' + esc(rawQ) + '” in the current snapshot.</strong>' +
+            '<strong>No verified entries yet for “' + esc(rawQ) + '” — watch this subject.</strong>' +
             '<p class="muted">This topic is not yet indexed in the 18 public archives. You can watch it on this browser or explore nearby graded subjects below.</p>' +
           '</div>' +
           '<div class="sr-watch-row">' +
@@ -568,7 +625,7 @@
           '</div>' +
           (queueChips ? '<div class="sr-queue-line"><strong>In the examination queue on related corpora:</strong> ' + queueChips + '</div>' : '') +
           (nearest.length
-            ? '<div class="sr-nearest-head">Nearest graded subjects &amp; bridges</div><ul class="sr-list">' +
+            ? '<div class="sr-nearest-head">Explore verified highlights from related archives</div><ul class="sr-list">' +
                 nearest.map(function (nit, idx) {
                   return '<li><button type="button" class="sr-item" role="option" data-sr-near="' + idx + '">' +
                     '<span class="sr-top"><span class="sr-type">' + esc(humanTypeLabel(nit.type)) + '</span>' +

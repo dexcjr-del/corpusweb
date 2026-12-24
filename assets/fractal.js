@@ -24,6 +24,18 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function sanitizeCitation(s) {
+    if (!s) return "";
+    var parts = String(s).split(/\s*[·|]\s*/).map(function (p) { return p.trim(); }).filter(Boolean);
+    var kept = parts.filter(function (p) {
+      if (/\.(?:db|sqlite3?|jsonl)\b/i.test(p)) return false;
+      if (/\/(?:home|Users)\//i.test(p)) return false;
+      if (/\b(?:sqlite|\.ts\.net|100\.\d{1,3}\.\d{1,3}\.\d{1,3})\b/i.test(p)) return false;
+      if (/^(?:(?:subject|node):[a-z0-9_-]+:|(?:nodes|works|id\s+\d+|\d+\s+rows)$)/i.test(p)) return false;
+      return true;
+    });
+    return kept.join(" · ");
+  }
   function fmt(n) { return (typeof n === "number") ? n.toLocaleString("en-US") : (n == null ? "—" : String(n)); }
   function badge(t) { return t ? '<span class="badge ' + esc(t) + '">' + esc(TIER_LABEL[t] || t) + "</span>" : ""; }
   function color(corpus) { return (CORPUS[corpus] && CORPUS[corpus].color) || "#9fb3d9"; }
@@ -831,7 +843,7 @@
     html += '<dl class="kv">';
     if (n.count != null) html += "<dt>Items</dt><dd>" + fmt(n.count) + "</dd>";
     html += "<dt>Cells / nodes inside</dt><dd>" + ch.length + "</dd>";
-    if (n.cite) html += "<dt>Source</dt><dd>" + esc(n.cite) + "</dd>";
+    var safeCiteSrc = sanitizeCitation(n.cite); if (safeCiteSrc) html += "<dt>Source</dt><dd>" + esc(safeCiteSrc) + "</dd>";
     html += "</dl>";
     if (ch.length) html += '<p><button type="button" class="btn-dive-big" data-dive="' + esc(id) + '">⊕ Dive in</button></p>';
     if (selected && ch.length) {
@@ -863,7 +875,7 @@
     if (n.meaning) html += "<p>" + esc(n.meaning) + "</p>";
     if (n.desc) html += "<p>" + esc(n.desc) + "</p>";
     html += '<dl class="kv">';
-    if (n.cite) html += "<dt>Citation</dt><dd>" + esc(n.cite) + "</dd>";
+    var safeCiteDet = sanitizeCitation(n.cite); if (safeCiteDet) html += "<dt>Citation</dt><dd>" + esc(safeCiteDet) + "</dd>";
     if (n.store_grade) html += "<dt>Store grade</dt><dd>" + esc(n.store_grade) + "</dd>";
     if (n.role) html += "<dt>Role</dt><dd>" + esc(n.role) + "</dd>";
     if (n.system) html += "<dt>System</dt><dd>" + esc(n.system) + "</dd>";
@@ -916,6 +928,23 @@
   }
 
   // ------------------------------------------------------------ growth pulse (public-safe "What changed")
+  function cleanPulseLabel(raw) {
+    var s = String(raw || "")
+      .replace(/^Claim:\s*/i, "")
+      .replace(/^bridge:/i, "")
+      .replace(/\bweb_candidates\b/gi, "examination queue")
+      .replace(/\bnemo\b/gi, "editorial review")
+      .replace(/\bverdict\.json\b/gi, "review record")
+      .replace(/(?:\/(?:home|Users)\/[^\s·,;)]+|\b[a-z0-9_.-]+\.(?:db|sqlite3?|jsonl)\b)/gi, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (s.length > 130) {
+      var cut = s.slice(0, 127).replace(/\s+\S*$/, "").replace(/[,;:\-—]+$/, "");
+      s = (cut || s.slice(0, 127)) + "…";
+    }
+    return s;
+  }
+
   function humanizeMutation(m) {
     var id = String(m.id || "");
     var rawLbl = String(m.label || m.id || "");
@@ -929,22 +958,22 @@
       if (delta != null && delta > 0) return fmt(delta) + " fact" + (delta === 1 ? "" : "s") + " graded";
       return "Graded facts updated";
     }
-    if (/bridge/i.test(id) || /bridge/i.test(rawLbl)) {
-      return "Cross-corpus bridge updated: " + rawLbl.replace(/^bridge:/i, "");
+    if (m.kind === "cross-link" || /bridge|cross-corpus/i.test(id + " " + rawLbl)) {
+      var clean = cleanPulseLabel(rawLbl);
+      if (/^cross-corpus collision$/i.test(clean)) return "New cross-corpus link mapped";
+      return "Cross-corpus link updated: " + clean;
     }
-    var safeLbl = rawLbl
-      .replace(/web_candidates/gi, "examination queue")
-      .replace(/nemo/gi, "editorial review")
-      .replace(/verdict\.json/gi, "review record");
+    var safeLbl = cleanPulseLabel(rawLbl);
     if (delta != null && delta !== 0) {
       return safeLbl + " (" + (delta > 0 ? "+" : "") + fmt(delta) + ")";
     }
-    return safeLbl;
+    return safeLbl || "Archive record refreshed";
   }
 
   function renderGrowth() {
     var g = D.growth || {};
     var d = g.delta || {};
+    var c = D.counters || {};
     var muts = g.recent_mutations || [];
     var newLeadsDelta = 0;
     muts.forEach(function (m) {
@@ -953,13 +982,14 @@
       }
     });
     var gradedCount = d.nemo_promotions || 0;
-    var bridgesCount = d.new_bridges || 0;
+    var sweepLinksCount = d.new_bridges || 0;
+    var curatedBridgesTotal = (typeof c.cross_corpus_bridges === "number") ? c.cross_corpus_bridges : ((D.bridges || []).length);
     var subjectsCount = d.new_sub_nodes || 0;
     var removedCount = d.removed || 0;
 
     var parts = [];
     if (newLeadsDelta > 0) parts.push(fmt(newLeadsDelta) + " new lead" + (newLeadsDelta === 1 ? "" : "s") + " found");
-    if (bridgesCount > 0) parts.push(fmt(bridgesCount) + " bridge" + (bridgesCount === 1 ? "" : "s") + " added");
+    if (sweepLinksCount > 0) parts.push(fmt(sweepLinksCount) + " sweep link" + (sweepLinksCount === 1 ? "" : "s") + " added");
     if (gradedCount > 0) parts.push(fmt(gradedCount) + " item" + (gradedCount === 1 ? "" : "s") + " graded");
     if (subjectsCount > 0) parts.push(fmt(subjectsCount) + " subject" + (subjectsCount === 1 ? "" : "s") + " mapped");
     if (!parts.length) parts.push("No structural changes in latest sweep");
@@ -967,18 +997,29 @@
 
     $("growth-summary").textContent = parts.join(" · ");
 
+    var pulseTime = g.last_pulse_et || D.generated_at_et || "the latest snapshot";
+    var humanSummary = "In the " + pulseTime + " sweep: " +
+      (subjectsCount ? fmt(subjectsCount) + " new subject" + (subjectsCount === 1 ? "" : "s") + " mapped, " : "") +
+      (sweepLinksCount ? fmt(sweepLinksCount) + " cross-corpus link" + (sweepLinksCount === 1 ? "" : "s") + " added, " : "") +
+      (gradedCount ? fmt(gradedCount) + " item" + (gradedCount === 1 ? "" : "s") + " newly graded, " : "") +
+      (newLeadsDelta ? fmt(newLeadsDelta) + " lead" + (newLeadsDelta === 1 ? "" : "s") + " queued, " : "") +
+      fmt(removedCount) + " removed. The main map currently holds " + fmt(curatedBridgesTotal) + " curated cross-corpus bridges.";
+
     var html = '<p class="growth-headline">' + esc(parts.join(" · ")) + '</p>' +
+      '<p class="growth-human-summary">' + esc(humanSummary) + '</p>' +
       '<dl class="kv">' +
-      "<dt>Last update</dt><dd>" + esc(g.last_pulse_et || D.generated_at_et || "—") + "</dd>" +
+      "<dt>Data as of</dt><dd>" + esc(g.last_pulse_et || D.generated_at_et || "—") + "</dd>" +
       "<dt>Next scheduled update</dt><dd>" + esc(g.next_scheduled_et || "Every 30 minutes") + "</dd>" +
-      "<dt>New leads queued</dt><dd>" + fmt(newLeadsDelta) + "</dd>" +
-      "<dt>New bridges mapped</dt><dd>" + fmt(bridgesCount) + "</dd>" +
+      "<dt>Curated cross-corpus bridges</dt><dd>" + fmt(curatedBridgesTotal) + "</dd>" +
+      "<dt>New links in latest sweep</dt><dd>" + fmt(sweepLinksCount) + "</dd>" +
+      "<dt>New subjects mapped</dt><dd>" + fmt(subjectsCount) + "</dd>" +
       "<dt>Items newly graded</dt><dd>" + fmt(gradedCount) + "</dd>" +
+      "<dt>New leads queued</dt><dd>" + fmt(newLeadsDelta) + "</dd>" +
       "<dt>Removed</dt><dd>" + fmt(removedCount) + "</dd>" +
       "</dl>";
 
     if (muts.length) {
-      html += '<details class="cw-update-details"><summary>Update details (' + muts.length + ')</summary><ol class="growth-log">' +
+      html += '<details class="cw-operator-details"><summary class="cw-operator-toggle">Operator detail (' + muts.length + ' sweep record' + (muts.length === 1 ? "" : "s") + ')</summary><ol class="growth-log">' +
         muts.map(function (m) {
           return "<li>" + esc(humanizeMutation(m)) + "</li>";
         }).join("") +

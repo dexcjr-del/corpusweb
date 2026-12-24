@@ -354,7 +354,11 @@ body {
   min-height: 44px;
   color: #dde3f3;
 }
-.fd-skip-label input { width: 18px; height: 18px; accent-color: var(--gold); cursor: pointer; }
+.fd-skip-label { min-height: 44px; padding: 6px 4px; }
+.fd-skip-label input { width: 22px; height: 22px; accent-color: var(--gold); cursor: pointer; }
+.fd-cadence.is-stale { border-color: rgba(245, 166, 35, 0.55); background: rgba(245, 166, 35, 0.12); color: #ffd996; }
+.fd-cadence.is-stale .fd-cadence-dot { background: #f5a623; box-shadow: 0 0 8px rgba(245, 166, 35, 0.7); }
+.cw-stale-badge { display: inline-flex; align-items: center; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.03em; background: rgba(245, 166, 35, 0.2); border: 1px solid rgba(245, 166, 35, 0.55); color: #ffd996; margin-left: 6px; }
 
 @media (max-width: 900px) {
   .fd-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -533,7 +537,16 @@ body {
       var c = d.counters || {};
       var s = (d.silas && d.silas.counts) || {};
       var etTime = formatEtTime(d.generated_at_utc, d.generated_at_et);
-      $("fd-cadence-text").textContent = "Updated every 30 minutes" + (etTime ? " · Last update " + etTime : "");
+      (function () {
+        var fullEt = d.generated_at_et || etTime || "";
+        var ageMin = d.generated_at_utc ? Math.max(0, Math.round((Date.now() - Date.parse(d.generated_at_utc)) / 60000)) : 0;
+        var isStale = ageMin > 90;
+        var ageLbl = ageMin >= 120 ? Math.round(ageMin / 60) + "h old" : ageMin + "m old";
+        var cadWrap = $("fd-cadence");
+        if (cadWrap) cadWrap.classList.toggle("is-stale", isStale);
+        $("fd-cadence-text").innerHTML = (fullEt ? "Data as of " + fullEt : "Updated every 30 minutes") +
+          (isStale ? ' <span class="cw-stale-badge">Stale · ' + ageLbl + '</span>' : " · Updated every 30 min");
+      })();
       $("fd-graded").textContent = fmt(c.web_scout_facts_graded);
       $("fd-silas").textContent = fmt(s.edges_verified);
       $("fd-bridges").textContent = fmt(c.cross_corpus_bridges);
@@ -614,7 +627,21 @@ body {
       var facts = (d.scout_facts || []).filter(function (f) { return f && (f.claim || f.title || f.subject); });
       if (facts.length) {
         var pick = facts[dailyIndex(facts.length)];
-        var subj = pick.subject || pick.entity || (String(pick.claim || pick.title || "").split(/\s+/).slice(0, 4).join(" "));
+        var subj = (function (f) {
+          var rawSubj = (f.subject && String(f.subject).trim()) || (f.entity && String(f.entity).trim()) || "";
+          if (rawSubj && rawSubj.length >= 3 && rawSubj.length <= 64 && !/\b(?:on|of|in|to|for|with|by|at|from|and|or|the|a|an)\s*$/i.test(rawSubj)) return rawSubj;
+          var t = String(f.claim || f.title || f.summary || "").replace(/^Claim:\s*/i, "").replace(/\s+/g, " ").trim();
+          var m = t.match(/^(.{4,82}?)(?:\s+—|\s+–|:\s|,\s+(?:which|who|where|a\s|an\s|the\s|discovered|dated|published|founded)|\s+(?:is|was|were|are|has|have|had|links|connects|proposes|proposed|provides|analyzes|co-developed|contains|shares|mentions|cites|refers|explores|describes|uses|used)\b|\s+\()/i);
+          var c = m && m[1] ? m[1].trim() : t;
+          if (c.length > 82) c = c.slice(0, 82).replace(/\s+\S*$/, "").trim();
+          var p = "";
+          while (c && c !== p) {
+            p = c;
+            c = c.replace(/[,;:\-—–]+$/, "").replace(/\s+(?:on|of|in|to|for|with|by|at|from|and|or|the|a|an|that|which|who|as|its|his|her|their|into|about|between)$/i, "").trim();
+          }
+          if (((c.match(/"/g) || []).length % 2) === 1) c = c.replace(/"[^"]*$/, "").trim();
+          return c || "Graded Subject";
+        })(pick);
         var claimText = String(pick.claim || pick.summary || pick.title || "");
         $("door-subject").href = "map.html?q=" + encodeURIComponent(subj);
         $("door-subject-tier").textContent = plainTier(pick.tier || pick.grade || "ATTESTED");
