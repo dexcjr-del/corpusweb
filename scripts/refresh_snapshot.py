@@ -288,6 +288,30 @@ FENCED_TEXT_RE = re.compile(
 )
 
 
+# REP-105 (Dec 24, 2026): deterministic PRE-filter for public candidate/scout preview rows.
+# Uses the exact forbidden-pattern list that audit() enforces (audit() itself is unchanged and
+# remains the final fail-closed gate). A public preview row whose serialized text matches any
+# audit forbidden pattern is omitted from the preview list instead of aborting the whole publish.
+# Only counts are logged; the matched text is never printed.
+AUDIT_FORBIDDEN_PATTERNS = (r"decoy", r"fake_notebook", r"house-internal", r"carteros:", r"disclosure:", r"ancestry",
+                            r"\bDexter\b", r"\bDanielle\b", r"/Users/", r"/home/dex", r"\.ts\.net",
+                            r"100\.\d+\.\d+\.\d+", r"192\.168\.")
+PREFILTER_SKIPPED: dict = {}
+
+
+def audit_forbidden_hit(row) -> bool:
+    blob = json.dumps(row, ensure_ascii=False)
+    return any(re.search(pat, blob, re.I) for pat in AUDIT_FORBIDDEN_PATTERNS)
+
+
+def prefilter_public_row(row, bucket: str) -> bool:
+    """Return True if the public preview row must be omitted (matches an audit forbidden pattern)."""
+    if audit_forbidden_hit(row):
+        PREFILTER_SKIPPED[bucket] = PREFILTER_SKIPPED.get(bucket, 0) + 1
+        return True
+    return False
+
+
 def clean_rationale(text: str) -> str:
     t = (text or "").replace("\n", " ").strip()
     t = t.replace("the owner's judgment", "a review judgment").replace("The owner's named hunt", "A named hunt")
@@ -1163,11 +1187,14 @@ def build(data: dict, where: str, discovery: dict | None, discovery_where: str) 
         blob = json.dumps(cnd, ensure_ascii=False)
         if FENCED_TEXT_RE.search(blob):
             continue
-        silas_cands.append({
+        _row = {
             "id": cnd["candidate_id"], "title": cnd["title"], "url": cnd.get("source_url") or None,
             "tier": "CANDIDATE", "tier_label": TIER_LABEL["CANDIDATE"],
             "ingested_at": cnd.get("ingested_at"),
-        })
+        }
+        if prefilter_public_row(_row, "silas_candidate_leads"):
+            continue
+        silas_cands.append(_row)
 
     # Discovery engine (Bee) leads, if it has produced latest.json.
     # Engine output is always CANDIDATE — UNGRADED (requires Local House Nemo grade);
@@ -1322,11 +1349,14 @@ def build(data: dict, where: str, discovery: dict | None, discovery_where: str) 
         blob = json.dumps(f, ensure_ascii=False)
         if FENCED_TEXT_RE.search(blob):
             continue
-        scout_public.append({
+        _row = {
             "id": f["candidate_id"], "title": (f.get("title") or "")[:220], "target_corpus": f.get("target_corpus"),
             "graded_outcome": f.get("graded_outcome"), "graded_by": f.get("graded_by"), "graded_at": f.get("graded_at"),
             "status": f.get("status"), "url": f.get("source_url"),
-        })
+        }
+        if prefilter_public_row(_row, "scout_facts"):
+            continue
+        scout_public.append(_row)
 
     recent = []
     for cnd in cw.get("recent_candidates", []):
@@ -1334,12 +1364,15 @@ def build(data: dict, where: str, discovery: dict | None, discovery_where: str) 
         if FENCED_TEXT_RE.search(blob) or "decoy" in blob.lower():
             continue
         m = re.search(r"target_corpus=([A-Za-z_\-]+)", cnd.get("summary") or "")
-        recent.append({
+        _row = {
             "id": cnd["candidate_id"], "title": (cnd.get("title") or "")[:200],
             "url": cnd.get("source_url") or None, "channel": cnd.get("source_channel"),
             "target_corpus": (m.group(1) if m and m.group(1) != "None" else None),
             "tier": "CANDIDATE", "tier_label": TIER_LABEL["CANDIDATE"], "ingested_at": cnd.get("ingested_at"),
-        })
+        }
+        if prefilter_public_row(_row, "recent_candidates"):
+            continue
+        recent.append(_row)
         if len(recent) >= 30:
             break
 
@@ -1807,11 +1840,14 @@ def retire_confessionals(snap: dict, routing: dict) -> dict:
                 if cand_parent in nodes and nodes[cand_parent].get("corpus") == corp:
                     parent_id = cand_parent
                     nested_scout += 1
-            nodes[sid] = {"id": sid, "corpus": corp, "kind": "scout-fact", "name": (f.get("title") or "")[:180],
-                          "parent": parent_id, "graded_outcome": f.get("graded_outcome"), "status": "graded",
-                          "cite": "corpus_web.db · web_scout_facts · " + fid}
+            _node = {"id": sid, "corpus": corp, "kind": "scout-fact", "name": (f.get("title") or "")[:180],
+                     "parent": parent_id, "graded_outcome": f.get("graded_outcome"), "status": "graded",
+                     "cite": "corpus_web.db · web_scout_facts · " + fid}
             if f.get("url"):
-                nodes[sid]["url"] = f["url"]
+                _node["url"] = f["url"]
+            if prefilter_public_row(_node, "fractal_scout_fact_nodes"):
+                continue
+            nodes[sid] = _node
             added_scout += 1
     report["graded_scout_fact_nodes_added"] = added_scout
     report["graded_scout_fact_nodes_nested"] = nested_scout
@@ -2064,6 +2100,10 @@ def main() -> None:
     snap["growth"] = compute_growth(prev, snap, now_et)
     snap["growth"]["nemo_verdict_files"] = nemo.get("files", [])
     snap = scrub_internal_hostnames(snap)
+    if PREFILTER_SKIPPED:
+        print("prefilter: omitted %d public preview row(s) matching audit forbidden patterns (%s)" % (
+            sum(PREFILTER_SKIPPED.values()),
+            ", ".join("%s=%d" % kv for kv in sorted(PREFILTER_SKIPPED.items()))), file=sys.stderr)
     problems = audit(snap)
     summary = {
         "generated_at_et": snap["generated_at_et"],
