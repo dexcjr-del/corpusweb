@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-24T10:30:23Z",
-  "generated_at_et": "2026-12-24 5:30 AM ET",
+  "generated_at_utc": "2026-12-24T10:46:47Z",
+  "generated_at_et": "2026-12-24 5:46 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "44ed8dafa4f8ecc0930037ae72985e4668ba2d7fba2bb5421838de96f33aae71",
+    "corpus_web.db": "e116fc1c06ffaeeec2b38bd78e63b9a4e02e20a66ad30063b35b657538a6ebf2",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 2334
+      "candidates_targeted": 2336
     },
     {
       "id": "sigil",
@@ -413,14 +413,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 850
+          "value": 857
         },
         {
           "label": "Drill-down nodes",
-          "value": 1099
+          "value": 1106
         }
       ],
-      "candidates_targeted": 3264
+      "candidates_targeted": 3266
     },
     {
       "id": "occult",
@@ -455,14 +455,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 375
+          "value": 378
         },
         {
           "label": "Drill-down nodes",
-          "value": 471
+          "value": 474
         }
       ],
-      "candidates_targeted": 1391
+      "candidates_targeted": 1393
     },
     {
       "id": "ancient-history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 529
+          "value": 530
         },
         {
           "label": "Drill-down nodes",
-          "value": 659
+          "value": 660
         }
       ],
-      "candidates_targeted": 1646
+      "candidates_targeted": 1656
     },
     {
       "id": "uap-strangeness",
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 271
+          "value": 272
         },
         {
           "label": "Drill-down nodes",
-          "value": 333
+          "value": 334
         }
       ],
       "candidates_targeted": 549
@@ -512,14 +512,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 388
+          "value": 390
         },
         {
           "label": "Drill-down nodes",
-          "value": 474
+          "value": 477
         }
       ],
-      "candidates_targeted": 1495
+      "candidates_targeted": 1503
     },
     {
       "id": "sacred-geometry",
@@ -1746,32 +1746,32 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 19617,
-    "web_candidates_ungraded": 11681,
+    "web_candidates_total": 19645,
+    "web_candidates_ungraded": 11120,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 3,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8214,
       "openalex_biblical_science": 127,
       "openrouter_free_intake": 6233,
-      "oracle_discovery_mission": 4817,
+      "oracle_discovery_mission": 4845,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1046,
-      "music": 2334,
+      "music": 2336,
       "sigil": 1426,
       "science": 827,
       "silas": 38,
       "half-life": 478,
-      "religion": 3264,
+      "religion": 3266,
       "occult": 2114,
       "technology": 4,
-      "consciousness": 1391,
-      "ancient-history": 1646,
+      "consciousness": 1393,
+      "ancient-history": 1656,
       "sacred-geometry": 653,
-      "apocrypha-myth": 1495,
+      "apocrypha-myth": 1503,
       "deep-history": 970,
       "uap-strangeness": 549,
       "time": 16,
@@ -1781,11 +1781,11 @@
       "neolithic": 2,
       "epigraphy": 4,
       "archives": 4,
-      "retired-source-archive (routed into topical corpora)": 1052
+      "retired-source-archive (routed into topical corpora)": 1056
     },
-    "web_candidates_latest_ingest_utc": "2026-12-24T10:25:36Z",
-    "web_scout_facts_total": 5640,
-    "web_scout_facts_graded": 5639,
+    "web_candidates_latest_ingest_utc": "2026-12-24T10:30:57Z",
+    "web_scout_facts_total": 5656,
+    "web_scout_facts_graded": 5655,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -58358,276 +58358,334 @@
       "graded_at": "2026-12-24T09:48:32Z",
       "status": "graded",
       "url": "https://doi.org/10.2139/ssrn.4571579"
+    },
+    {
+      "id": "odm-43cb162cdd2182e3",
+      "title": "Advanced Aerospace Threat Identification Program",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program"
+    },
+    {
+      "id": "orfree-723b6ec623916204",
+      "title": "The Wikipedia article on Spirit possession documents the 1973 Exorcism of Anneliese Michel in Germany, where Catholic priests performed rites based on the Rituale Romanum; her taped confessions and statements during poss",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Spirit_possession"
+    },
+    {
+      "id": "orfree-9a3f31577662ac7c",
+      "title": "The Safavid conversion of Iran under Shah Ismail I in 1501 established Twelver Shia Islam as the state religion, creating a political and theological context in which Sufi orders such as the Nimatullahi and Safavid-affil",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sufism"
+    },
+    {
+      "id": "orfree-eb6e646015d35fca",
+      "title": "Aleister Crowley, founder of Thelema in 1904, is referenced in the lyrics of Led Zeppelin's 'Stairway to Heaven' (1971) and on the cover of The Beatles' 'Sgt. Pepper's Lonely Hearts Club Band' (1967), embedding occult sy",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+      "id": "orfree-8ebc50b692f9f937",
+      "title": "Zoroastrianism's 6th-century BCE 'Avesta' scriptures describe the sacred fire (Atar) as a symbol of divine truth, a concept directly mirrored in the sigil corpus through the use of fire symbols in modern ritual sigils fo",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Zoroastrianism"
+    },
+    {
+      "id": "orfree-ff5579786a872ef8",
+      "title": "William S. Burroughs developed the cut-up technique in the late 1950s and early 1960s, stating it allowed the user to \"break down the barriers that surround consciousness,\" directly linking literary practice to conscious",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/William_S._Burroughs"
+    },
+    {
+      "id": "orfree-0a1870fc63bd0b95",
+      "title": "The lost land of Mu was popularized by James Churchward in The Lost Continent of Mu (1926), who claimed it was the origin of ancient sigil-like symbols found on Naacal tablets, linking lost-lands mythology to sigil studi",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lost_lands"
+    },
+    {
+      "id": "orfree-17eaee04b7ccb3ca",
+      "title": "Hop-2 bridge 'Manichaeism' links to 'Gnosticism' on Wikipedia: Manichaeism was a major religious movement of the 3rd century CE that incorporated Gnostic ideas about a dualistic cosmos.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Manichaeism"
+    },
+    {
+      "id": "odm-4a8269394a78b89a",
+      "title": "On the Possible New Brain Wave 100 MHz and Microtubule Quantum Vibrations",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14704/nq.2015.13.3.790"
+    },
+    {
+      "id": "odm-004b1e56a7deb1dc",
+      "title": "Some Remarks on the Textual Criticism of IV Ezra",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/9789004675544_026"
+    },
+    {
+      "id": "orfree-84eb63d9464f3ac2",
+      "title": "Bábism was founded by the Báb (Siyyid Ali Muhammad) in Shiraz, Persia, in 1844, with the Báb executed in Tabriz in 1850; this connects to the religion corpus through its messianic expectations and its direct lineage to t",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/B%C3%A1bism"
+    },
+    {
+      "id": "orfree-beec22876b7a5d2d",
+      "title": "The Nag Hammadi library, containing Gnostic texts such as the Gospel of Thomas, was discovered in Egypt in 1945, linking Gnosticism to archaeology and ancient-history.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "odm-47774f69e451f0f9",
+      "title": "Dig It (Skinny Puppy song)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dig_It_%28Skinny_Puppy_song%29"
+    },
+    {
+      "id": "orfree-43612b0179f36cc6",
+      "title": "The Wikipedia article 'Gnosticism' contains a reference to Samaritanism as a related mystical tradition, linking to the religion corpus (linked_corpus: religion)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-84c244457155dc3a",
+      "title": "Wikidata Q49377 states that the Oriental Orthodox Churches (Q49377) have a part relationship with the Ethiopian Orthodox Tewahedo Church (Q49377), directly linking the Oriental Orthodox Churches to the Ethiopian Orthodox",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q49377"
+    },
+    {
+      "id": "odm-58a96ae7d0c9f537",
+      "title": "Orchestrated objective reduction",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T10:30:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
     }
   ],
   "recent_candidates": [
     {
-      "id": "odm-bfc42db173fd9ab4",
-      "title": "The Cryptid Tourist Gaze: Cryptid Tourism and the Performance of Monster-Hunting",
-      "url": "https://doi.org/10.31390/gradschool_dissertations.5566",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-7ec32aa3eaee98dc",
-      "title": "From Meetups to Adminship: The Offline Path to Leadership on Wikipedia",
-      "url": "https://doi.org/10.31235/osf.io/xehm3_v2",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-0a86d1ec6d26f8ad",
-      "title": "Copper Scroll (3Q15)",
-      "url": "https://doi.org/10.1163/2212-4241_ehll_ehll_com_00000905",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-2c4e0b6a2a47b7b7",
-      "title": "The Great Isaiah Scroll and the Hebrew Bible at Qumran",
-      "url": "https://doi.org/10.13109/9783666502637.113",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-ece2386032940219",
-      "title": "Sigil",
-      "url": "https://en.wikipedia.org/wiki/Sigil",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-d25dd542d13d2703",
-      "title": "The Book of Pleasure",
-      "url": "https://en.wikipedia.org/wiki/The_Book_of_Pleasure",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-6a9d3592579bbf1e",
-      "title": "The resilience of sigil magic",
-      "url": "https://doi.org/10.1080/0048721x.2026.2766081",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-cc115f2f9942e5cb",
-      "title": "CARA PEMBUATAN E-BOOK (Electronic Book) DENGAN MEMANFAATKAN FITUR SIGIL Ver 0.9.4 FORMAT EPUB",
-      "url": "https://doi.org/10.37859/jf.v10i3.2301",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-a7121225fdf010f6",
-      "title": "Kardashev scale",
-      "url": "https://en.wikipedia.org/wiki/Kardashev_scale",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-2012d89c3ac24b48",
-      "title": "Jack Parsons",
-      "url": "https://en.wikipedia.org/wiki/Jack_Parsons",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-bd0a259b523d52a5",
-      "title": "Early Butterfly sighting",
-      "url": "https://doi.org/10.5962/p.385447",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-597b2cb34f773504",
-      "title": "Evolutionary optimization and long-term stabilization of a white-light seeded two-stage OPCPA seed laser",
-      "url": "https://doi.org/10.1364/oe.504694",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-69913fee3f9f16ef",
-      "title": "“STATUS SOCIETY”: SOCIOLOGICAL THINKING OF GÖBEKLI TEPE AND KARAHAN TEPE IN THE CONTEXT OF SOCIAL STRATIFICATION",
-      "url": "https://doi.org/10.17498/kdeniz.1186376",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-2961d40604a42ef5",
-      "title": "A note on the symbolism of structure AB in the Karahan Tepe site",
-      "url": "https://doi.org/10.2139/ssrn.4809875",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-c205ed47cb3953df",
-      "title": "PROLOGUE:",
-      "url": "https://doi.org/10.2307/j.ctt4cg9cm.9",
+      "id": "odm-a48b1560baf2c275",
+      "title": "Strings",
+      "url": "https://doi.org/10.1007/979-8-8688-2013-7_8",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     },
     {
-      "id": "odm-d740ac5db453edba",
-      "title": "The Antichrist",
-      "url": "https://doi.org/10.5040/9781472556639.ch-012",
+      "id": "odm-595ebda1bf166448",
+      "title": "Zeiger, Strings und dynamisch erzeugte Variablen",
+      "url": "https://doi.org/10.1007/978-3-662-49793-7_6",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     },
     {
-      "id": "odm-3341ba71ba5f6875",
-      "title": "Kabbalah as Politics",
-      "url": "https://doi.org/10.11126/stanford/9781503612006.003.0013",
+      "id": "odm-99a429753227432c",
+      "title": "Tesco Venture Brands",
+      "url": "https://en.wikipedia.org/wiki/Tesco_Venture_Brands",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-7a037947eb469f20",
+      "title": "Warner Music India",
+      "url": "https://en.wikipedia.org/wiki/Warner_Music_India",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-214472bd6cd2cb39",
+      "title": "WikidataR: Read-Write API Client Library for Wikidata",
+      "url": "https://doi.org/10.32614/cran.package.wikidatar",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-d1eb25bf9b3433a7",
+      "title": "Private Equity and Venture Capital in Institutional Portfolios: From Asset-Class Labels to Exposure-Based Allocation",
+      "url": "https://doi.org/10.2139/ssrn.6747058",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-bb7efe77719fe442",
+      "title": "No Official Foundation: UAP, Hauntology, and the Spectral Life of Disclosure from Tintin to The X-Files",
+      "url": "https://doi.org/10.3390/h15090126",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-ba9c6a2c3659aee1",
+      "title": "Nimitz, Jack (Jerome)",
+      "url": "https://doi.org/10.1093/gmo/9781561592630.article.j330500",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-cdffb32bb0a17d43",
+      "title": "Astronomical clock",
+      "url": "https://en.wikipedia.org/wiki/Astronomical_clock",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-82fca0bb7a2b3913",
+      "title": "Stonehenge",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-22d6466a20710854",
+      "title": "The Symbolism of the Kabbalistic Sabbath:",
+      "url": "https://doi.org/10.2307/j.ctv1rmkbt.9",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-e112abe130a70f60",
+      "title": "The Symbolism of the Kabbalistic Sabbath:",
+      "url": "https://doi.org/10.2307/jj.18255247.9",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T10:30:57Z"
+    },
+    {
+      "id": "odm-dc5e9126130f032b",
+      "title": "Hermetica",
+      "url": "https://en.wikipedia.org/wiki/Hermetica",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     },
     {
-      "id": "odm-8c3cfc3d32ec5e56",
-      "title": "Beyond Dualism",
-      "url": "https://doi.org/10.11126/stanford/9781503612006.003.0012",
+      "id": "odm-91b1e8f1dc013dd9",
+      "title": "Divine spark",
+      "url": "https://en.wikipedia.org/wiki/Divine_spark",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     },
     {
-      "id": "odm-7e9d4438ec785290",
-      "title": "Stoicism",
-      "url": "https://en.wikipedia.org/wiki/Stoicism",
+      "id": "odm-60862a6d540ac002",
+      "title": "2. Nag Hammadi Texts",
+      "url": "https://doi.org/10.5040/9780567691408.0012",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     },
     {
-      "id": "odm-38e66c27ab9d4672",
-      "title": "Intuition",
-      "url": "https://en.wikipedia.org/wiki/Intuition",
+      "id": "odm-fe6905b08a6d2b56",
+      "title": "II. Other Gnostic Texts (Non-Nag Hammadi)",
+      "url": "https://doi.org/10.1163/ej.9789004172401.i-262.11",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-e07f00ed2be50da2",
-      "title": "Evidence Favoring Cartesian Mind-Body Dualism and Reincarnation",
-      "url": "https://doi.org/10.5040/9780761892304.ch-2",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-277aaef470468910",
-      "title": "Basic Objections to Mind-Body Dualism Advanced by Reductive Materialists",
-      "url": "https://doi.org/10.5040/9780761892304.ch-1",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-22d60a8ac496612e",
-      "title": "Salem witch trials",
-      "url": "https://en.wikipedia.org/wiki/Salem_witch_trials",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-25e36bbbaa9e0a9a",
-      "title": "William Phips",
-      "url": "https://en.wikipedia.org/wiki/William_Phips",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-190eb01630c60c75",
-      "title": "Scrutinizing the Evidence of a National Witch-Hunt",
-      "url": "https://doi.org/10.1093/acprof:oso/9780199931224.003.0003",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
-    },
-    {
-      "id": "odm-9146f1cd5a82e091",
-      "title": "Perspectives on the witch-hunt",
-      "url": "https://doi.org/10.4324/9781315560458-12",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T10:25:36Z"
+      "ingested_at": "2026-12-24T10:30:57Z"
     }
   ],
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-23T22:47:48Z",
+    "generated_at": "2026-12-24T10:46:44Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -58661,34 +58719,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 9230,
+      "nodes": 9249,
       "cells": 560,
-      "links": 2784,
-      "cross_links": 2690,
+      "links": 2791,
+      "cross_links": 2697,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 2686
+        "CANDIDATE": 2693
       },
       "by_corpus": {
         "silas": 207,
         "science": 617,
         "history": 247,
-        "music": 1187,
+        "music": 1191,
         "sigil": 716,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 387,
         "conspiracy": 85,
-        "religion": 1099,
+        "religion": 1106,
         "occult": 995,
-        "consciousness": 471,
-        "ancient-history": 659,
-        "uap-strangeness": 333,
-        "apocrypha-myth": 474,
+        "consciousness": 474,
+        "ancient-history": 660,
+        "uap-strangeness": 334,
+        "apocrypha-myth": 477,
         "sacred-geometry": 319,
         "deep-history": 347
       }
@@ -88688,6 +88746,7 @@
           "subject:apocrypha-myth:the-nibiru",
           "subject:apocrypha-myth:winged",
           "subject:apocrypha-myth:the-hero",
+          "subject:apocrypha-myth:james-churchward",
           "subject:apocrypha-myth:vedas",
           "subject:apocrypha-myth:hopi",
           "subject:apocrypha-myth:dirty-rotten-imbeciles",
@@ -92609,7 +92668,9 @@
           "scout:odm-7d4702f30cb3a856",
           "scout:odm-0cb5fe6a21210992",
           "scout:odm-0dee8406de38b824",
-          "scout:odm-04de23be5833312d"
+          "scout:odm-04de23be5833312d",
+          "scout:odm-4a8269394a78b89a",
+          "scout:odm-58a96ae7d0c9f537"
         ]
       },
       {
@@ -93836,7 +93897,8 @@
           "scout:bcnd-fa6cbb64c4937266",
           "scout:bcnd-fb5ad91d268ca6af",
           "scout:odm-a78910b081c5fcfc",
-          "scout:orfree-d33d36a0b2114042"
+          "scout:orfree-d33d36a0b2114042",
+          "scout:orfree-eb6e646015d35fca"
         ]
       },
       {
@@ -94308,7 +94370,9 @@
           "scout:orfree-4ec72fea1dc9587e",
           "scout:orfree-41af83e15b3736dd",
           "scout:orfree-b017cec7ae87135a",
-          "scout:orfree-38b55bed693f8256"
+          "scout:orfree-38b55bed693f8256",
+          "scout:orfree-723b6ec623916204",
+          "scout:orfree-84c244457155dc3a"
         ]
       },
       {
@@ -94516,7 +94580,9 @@
           "scout:odm-02ab60f718f08d9c",
           "scout:orfree-c8429584b6e5f8d4",
           "scout:orfree-38a2fe1f99f40fdb",
-          "scout:orfree-b571b93193ba19cd"
+          "scout:orfree-b571b93193ba19cd",
+          "scout:orfree-17eaee04b7ccb3ca",
+          "scout:orfree-43612b0179f36cc6"
         ]
       },
       {
@@ -94794,7 +94860,8 @@
           "scout:orfree-e84e9427a9b5b710",
           "scout:orfree-3e40e2bb88a5e927",
           "scout:orfree-eb33dfce0f106ac6",
-          "scout:orfree-de7e1c14f64d6244"
+          "scout:orfree-de7e1c14f64d6244",
+          "scout:odm-004b1e56a7deb1dc"
         ]
       },
       {
@@ -94890,7 +94957,8 @@
           "scout:orfree-c471003516cc14db",
           "scout:odm-0ddda260d46400c8",
           "scout:orfree-ced15ce696c19b6c",
-          "scout:orfree-d5c85145612c9985"
+          "scout:orfree-d5c85145612c9985",
+          "scout:orfree-beec22876b7a5d2d"
         ]
       },
       {
@@ -95015,7 +95083,8 @@
           "scout:orfree-7ecb7dd7870041c6",
           "scout:orfree-3519f9e5c29d5027",
           "scout:odm-2056ca62da947b00",
-          "scout:odm-c1c8d6ee94f2bcb5"
+          "scout:odm-c1c8d6ee94f2bcb5",
+          "scout:odm-43cb162cdd2182e3"
         ]
       },
       {
@@ -95498,7 +95567,8 @@
           "scout:orfree-b1bc8f10f4379d2e",
           "scout:orfree-def10e138879ee7f",
           "scout:odm-6c58a8d4b3ca5739",
-          "scout:orfree-1bff0dbb336173ac"
+          "scout:orfree-1bff0dbb336173ac",
+          "scout:orfree-8ebc50b692f9f937"
         ]
       },
       {
@@ -95867,7 +95937,9 @@
           "scout:orfree-a047fbb1353c6039",
           "scout:orfree-31d5e94232613b9d",
           "scout:orfree-2430d5174ba83002",
-          "scout:orfree-5bb31c272e49d93f"
+          "scout:orfree-5bb31c272e49d93f",
+          "scout:orfree-9a3f31577662ac7c",
+          "scout:orfree-84eb63d9464f3ac2"
         ]
       },
       {
@@ -97308,6 +97380,21 @@
           "subject:music:nine-inch-nails-wikidata-label",
           "subject:music:nine-inch-nails-wikidata-p737",
           "scout:bcnd-5a0181f9a583ead9"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikipedia",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Nine Inch Nails: Wikipedia",
+        "parent": "music:person/nin",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedia",
+        "children": [
+          "subject:music:nine-inch-nails-wikipedi-bridge",
+          "subject:music:nine-inch-nails-wikipedi-trent",
+          "scout:bcnd-2aa06e2ee126928b",
+          "scout:bcnd-b38ff4d1f64d2be6"
         ]
       },
       {
@@ -103258,26 +103345,6 @@
         ]
       },
       {
-        "id": "subject:music:nine-inch-nails-wikipedia",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Nine Inch Nails: Wikipedia",
-        "parent": "music:person/nin",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedia",
-        "children": [
-          "scout:bcnd-2207983737995cf4",
-          "scout:bcnd-2aa06e2ee126928b",
-          "scout:bcnd-595f4bc1385aefac",
-          "scout:bcnd-7af6de8af10a40c4",
-          "scout:bcnd-ac30a8176fb7fdd2",
-          "scout:bcnd-b38ff4d1f64d2be6",
-          "scout:bcnd-d65313fc2f6cee40",
-          "scout:bcnd-e766651ade31104a",
-          "scout:orfree-ec773b8ead0ddd42"
-        ]
-      },
-      {
         "id": "subject:music:slipknot-p527",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -106824,7 +106891,8 @@
           "scout:odm-ed590a35125a59bf",
           "scout:orfree-2372edc4b83b68aa",
           "scout:orfree-3180a625c721fd1a",
-          "scout:orfree-dcb6d3123a334449"
+          "scout:orfree-dcb6d3123a334449",
+          "scout:orfree-ff5579786a872ef8"
         ]
       },
       {
@@ -110197,6 +110265,48 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:the-bagua",
         "children": [
           "scout:orfree-d39362ca42d220a9"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:james-churchward",
+        "corpus": "apocrypha-myth",
+        "kind": "micro_corpus",
+        "name": "James Churchward",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:james-churchward",
+        "children": [
+          "scout:orfree-0a1870fc63bd0b95"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikipedi-bridge",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikipedia: Bridge",
+        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedi-bridge",
+        "children": [
+          "scout:bcnd-2207983737995cf4",
+          "scout:bcnd-595f4bc1385aefac",
+          "scout:bcnd-7af6de8af10a40c4",
+          "scout:bcnd-ac30a8176fb7fdd2",
+          "scout:bcnd-d65313fc2f6cee40",
+          "scout:bcnd-e766651ade31104a"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikipedi-trent",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikipedia: Trent",
+        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedi-trent",
+        "children": [
+          "scout:orfree-ec773b8ead0ddd42",
+          "scout:odm-47774f69e451f0f9"
         ]
       },
       {
@@ -117439,6 +117549,39 @@
         "url": "https://en.wikipedia.org/wiki/Central_Intelligence_Agency"
       },
       {
+        "id": "scout:orfree-ff5579786a872ef8",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "William S. Burroughs developed the cut-up technique in the late 1950s and early 1960s, stating it allowed the user to \"break down the barriers that surround consciousness,\" directl",
+        "parent": "subject:consciousness:william",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ff5579786a872ef8",
+        "url": "https://en.wikipedia.org/wiki/William_S._Burroughs"
+      },
+      {
+        "id": "scout:odm-4a8269394a78b89a",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "On the Possible New Brain Wave 100 MHz and Microtubule Quantum Vibrations",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-4a8269394a78b89a",
+        "url": "https://doi.org/10.14704/nq.2015.13.3.790"
+      },
+      {
+        "id": "scout:odm-58a96ae7d0c9f537",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Orchestrated objective reduction",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-58a96ae7d0c9f537",
+        "url": "https://en.wikipedia.org/wiki/Orchestrated_objective_reduction"
+      },
+      {
         "id": "scout:orfree-30f1861e349c1acd",
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
@@ -121705,6 +121848,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-de7e1c14f64d6244",
         "url": "https://doi.org/10.26736/hs.2019.02.07"
+      },
+      {
+        "id": "scout:orfree-0a1870fc63bd0b95",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The lost land of Mu was popularized by James Churchward in The Lost Continent of Mu (1926), who claimed it was the origin of ancient sigil-like symbols found on Naacal tablets, lin",
+        "parent": "subject:apocrypha-myth:james-churchward",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0a1870fc63bd0b95",
+        "url": "https://en.wikipedia.org/wiki/Lost_lands"
+      },
+      {
+        "id": "scout:odm-004b1e56a7deb1dc",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Some Remarks on the Textual Criticism of IV Ezra",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-004b1e56a7deb1dc",
+        "url": "https://doi.org/10.1163/9789004675544_026"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -127556,6 +127721,17 @@
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c1c8d6ee94f2bcb5",
+        "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program"
+      },
+      {
+        "id": "scout:odm-43cb162cdd2182e3",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Advanced Aerospace Threat Identification Program",
+        "parent": "subject:uap-strangeness:pentagon-military-uap",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-43cb162cdd2182e3",
         "url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program"
       },
       {
@@ -136909,6 +137085,83 @@
         "url": "https://en.wikipedia.org/wiki/Solomon"
       },
       {
+        "id": "scout:orfree-723b6ec623916204",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Wikipedia article on Spirit possession documents the 1973 Exorcism of Anneliese Michel in Germany, where Catholic priests performed rites based on the Rituale Romanum; her tape",
+        "parent": "subject:religion:early-christianity-scripture",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-723b6ec623916204",
+        "url": "https://en.wikipedia.org/wiki/Spirit_possession"
+      },
+      {
+        "id": "scout:orfree-9a3f31577662ac7c",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Safavid conversion of Iran under Shah Ismail I in 1501 established Twelver Shia Islam as the state religion, creating a political and theological context in which Sufi orders s",
+        "parent": "subject:religion:islam-sufism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9a3f31577662ac7c",
+        "url": "https://en.wikipedia.org/wiki/Sufism"
+      },
+      {
+        "id": "scout:orfree-8ebc50b692f9f937",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Zoroastrianism's 6th-century BCE 'Avesta' scriptures describe the sacred fire (Atar) as a symbol of divine truth, a concept directly mirrored in the sigil corpus through the use of",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8ebc50b692f9f937",
+        "url": "https://en.wikipedia.org/wiki/Zoroastrianism"
+      },
+      {
+        "id": "scout:orfree-17eaee04b7ccb3ca",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Manichaeism' links to 'Gnosticism' on Wikipedia: Manichaeism was a major religious movement of the 3rd century CE that incorporated Gnostic ideas about a dualistic co",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-17eaee04b7ccb3ca",
+        "url": "https://en.wikipedia.org/wiki/Manichaeism"
+      },
+      {
+        "id": "scout:orfree-84eb63d9464f3ac2",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Bábism was founded by the Báb (Siyyid Ali Muhammad) in Shiraz, Persia, in 1844, with the Báb executed in Tabriz in 1850; this connects to the religion corpus through its messianic ",
+        "parent": "subject:religion:islam-sufism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-84eb63d9464f3ac2",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A1bism"
+      },
+      {
+        "id": "scout:orfree-43612b0179f36cc6",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Wikipedia article 'Gnosticism' contains a reference to Samaritanism as a related mystical tradition, linking to the religion corpus (linked_corpus: religion)",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-43612b0179f36cc6",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-84c244457155dc3a",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Wikidata Q49377 states that the Oriental Orthodox Churches (Q49377) have a part relationship with the Ethiopian Orthodox Tewahedo Church (Q49377), directly linking the Oriental Ort",
+        "parent": "subject:religion:early-christianity-scripture",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-84c244457155dc3a",
+        "url": "https://www.wikidata.org/wiki/Q49377"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -138475,7 +138728,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Jeordie White' links to 'Nine Inch Nails' on Wikipedia: Previously, he was the bassist for A Perfect Circle and a touring member of Nine Inch Nails, and is currently ",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2207983737995cf4",
@@ -139938,7 +140191,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Zim Zum' links to 'Nine Inch Nails' on Wikipedia: Linton's first show with the band was Nothing Records' \"A Night of Nothing\" showcase at Irving Plaza in New York on ",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-595f4bc1385aefac",
@@ -140598,7 +140851,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Pantera' links to 'Nine Inch Nails' on Wikipedia: Anselmo recorded the vocals for this release in Nine Inch Nails frontman Trent Reznor's studio in New Orleans while ",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-7af6de8af10a40c4",
@@ -141687,7 +141940,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Maynard James Keenan' links to 'Nine Inch Nails' on Wikipedia: Puscifer was once advertised as a side project with Danny Lohner, who had formerly performed live with ",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-ac30a8176fb7fdd2",
@@ -142501,7 +142754,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Deftones' links to 'Nine Inch Nails' on Wikipedia: Deftones' influences include Faith No More, Primus, Bad Brains, Failure, Meshuggah, Fear Factory, the Smiths, Nine ",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d65313fc2f6cee40",
@@ -143370,7 +143623,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Misfits (band)' links to 'Nine Inch Nails' on Wikipedia: In May 2021, it was announced that the Original Misfits would play Riot Fest as co-headliners with My Chemica",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e766651ade31104a",
@@ -146956,7 +147209,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Nine Inch Nails' 2014 tour lineup included Trent Reznor, Robin Finck, Alessandro Cortini, Josh Freese, and Atticus Ross, documenting a specific music performance configuration.",
-        "parent": "subject:music:nine-inch-nails-wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-trent",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-ec773b8ead0ddd42",
@@ -147126,6 +147379,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-4888685a9b85196e",
         "url": "https://en.wikipedia.org/wiki/Deal_with_the_Devil"
+      },
+      {
+        "id": "scout:orfree-eb6e646015d35fca",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley, founder of Thelema in 1904, is referenced in the lyrics of Led Zeppelin's 'Stairway to Heaven' (1971) and on the cover of The Beatles' 'Sgt. Pepper's Lonely Heart",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-eb6e646015d35fca",
+        "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+      },
+      {
+        "id": "scout:odm-47774f69e451f0f9",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Dig It (Skinny Puppy song)",
+        "parent": "subject:music:nine-inch-nails-wikipedi-trent",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-47774f69e451f0f9",
+        "url": "https://en.wikipedia.org/wiki/Dig_It_%28Skinny_Puppy_song%29"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -169885,6 +170160,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c5efa64f3bb59ae5",
         "url": "https://doi.org/10.12681/eadd/19898"
+      },
+      {
+        "id": "scout:orfree-beec22876b7a5d2d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, containing Gnostic texts such as the Gospel of Thomas, was discovered in Egypt in 1945, linking Gnosticism to archaeology and ancient-history.",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-beec22876b7a5d2d",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -195639,7 +195925,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ce1641007ebf01bd",
           "corpus_web.db · web_scout_facts · orfree-0643e71f64756cf0",
@@ -195648,7 +195934,7 @@
           "corpus_web.db · web_scout_facts · orfree-22a1b99a019d8224",
           "corpus_web.db · web_scout_facts · odm-49eb6a001b4f2547"
         ],
-        "fact_count": 9
+        "fact_count": 10
       },
       {
         "id": "L1323",
@@ -196294,15 +196580,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> occult) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> occult) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:be14174bc950b9d8",
           "corpus_web.db · web_scout_facts · orfree-09ad8133bb184ff9",
           "corpus_web.db · web_scout_facts · orfree-f299c62127a8edb1",
           "corpus_web.db · web_scout_facts · orfree-9ffe2888282e1ebe",
-          "corpus_web.db · web_scout_facts · orfree-35159468c7dcef0d"
+          "corpus_web.db · web_scout_facts · orfree-35159468c7dcef0d",
+          "corpus_web.db · web_scout_facts · orfree-eb6e646015d35fca"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L1364",
@@ -207823,15 +208110,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:976fea3c3d0fac0e",
           "corpus_web.db · web_scout_facts · orfree-70f6c2a8d14782bb",
           "corpus_web.db · web_scout_facts · orfree-5851e033d4c64415",
           "corpus_web.db · web_scout_facts · orfree-0dfb765b846a235d",
-          "corpus_web.db · web_scout_facts · orfree-2430d5174ba83002"
+          "corpus_web.db · web_scout_facts · orfree-2430d5174ba83002",
+          "corpus_web.db · web_scout_facts · orfree-9a3f31577662ac7c"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2110",
@@ -214438,7 +214726,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:903f9a1e83551f02",
           "corpus_web.db · web_scout_facts · odm-93e336bdf74d02fd",
@@ -214447,7 +214735,7 @@
           "corpus_web.db · web_scout_facts · orfree-24e08d24835d08a9",
           "corpus_web.db · web_scout_facts · odm-00df64f250a22baf"
         ],
-        "fact_count": 12
+        "fact_count": 13
       },
       {
         "id": "L2542",
@@ -218115,6 +218403,111 @@
           "corpus_web.db · web_scout_facts · orfree-fec974731567892f"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L2785",
+        "a": "subject:music:nine-inch-nails-wikipedi-trent",
+        "b": "subject:sigil:renaissance-world-tour",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5269f9040dea4af2",
+          "corpus_web.db · web_scout_facts · orfree-ec773b8ead0ddd42"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2786",
+        "a": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "b": "subject:religion:the-textual-significance",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ce494e73d6c1b2ae",
+          "corpus_web.db · web_scout_facts · odm-004b1e56a7deb1dc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2787",
+        "a": "subject:apocrypha-myth:james-churchward",
+        "b": "sigil:motif/child_who_sees",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:2e0ef593e63f1cc5",
+          "corpus_web.db · web_scout_facts · orfree-0a1870fc63bd0b95"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2788",
+        "a": "subject:religion:gnosticism-nag-hammadi",
+        "b": "subject:ancient-history:wikipedia-hop-2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1c152664228b59b8",
+          "corpus_web.db · web_scout_facts · orfree-17eaee04b7ccb3ca"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2789",
+        "a": "subject:religion:early-christianity-scripture",
+        "b": "subject:high-strangeness:the-dead-sea",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1001e60b8a07c0da",
+          "corpus_web.db · web_scout_facts · orfree-723b6ec623916204"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2790",
+        "a": "subject:ancient-history:ancient-egypt-monuments",
+        "b": "subject:religion:gnosticism-nag-hammadi-library",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7edf047f30660f64",
+          "corpus_web.db · web_scout_facts · orfree-beec22876b7a5d2d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L2791",
+        "a": "subject:consciousness:william",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:44ab7a174bc6e2fa",
+          "corpus_web.db · web_scout_facts · orfree-ff5579786a872ef8"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -218222,15 +218615,15 @@
   },
   "living_doctrine": {
     "subjects": 283,
-    "micro_corpora": 1037,
-    "sub_corpora": 262,
-    "micro_corpora_promoted": 1298,
-    "sub_corpora_spawned": 261,
-    "topic_splits": 631,
-    "cross_corpus_edges": 2705,
-    "cross_corpus_edges_candidate": 2697,
+    "micro_corpora": 1039,
+    "sub_corpora": 263,
+    "micro_corpora_promoted": 1301,
+    "sub_corpora_spawned": 262,
+    "topic_splits": 633,
+    "cross_corpus_edges": 2712,
+    "cross_corpus_edges_candidate": 2704,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-24T10:23:39Z"
+    "last_growth_at": "2026-12-24T10:43:40Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -218239,42 +218632,277 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1376,
-    "graded_scout_fact_nodes_added": 5639,
-    "graded_scout_fact_nodes_nested": 5635,
-    "living_collision_links_added": 2662,
+    "living_doctrine_nodes_added": 1379,
+    "graded_scout_fact_nodes_added": 5655,
+    "graded_scout_fact_nodes_nested": 5651,
+    "living_collision_links_added": 2669,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-24 5:30 AM ET",
-    "previous_snapshot_et": "2026-12-24 5:00 AM ET",
+    "last_pulse_et": "2026-12-24 5:46 AM ET",
+    "previous_snapshot_et": "2026-12-24 5:30 AM ET",
     "next_scheduled_et": "2026-12-24 6:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_bridges": 7,
+      "new_sub_nodes": 19,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
-      "new_subjects": 0,
+      "total_changes": 27,
+      "new_subjects": 2,
       "micro_corpora_promoted": 3,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "sub_corpora_spawned": 1,
+      "topic_splits": 2,
+      "cross_corpus_edges": 7
     },
     "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:apocrypha-myth:james-churchward",
+        "label": "James Churchward",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:music:nine-inch-nails-wikipedi-bridge",
+        "label": "Nine Inch Nails: Wikipedia: Bridge",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:music:nine-inch-nails-wikipedi-trent",
+        "label": "Nine Inch Nails: Wikipedia: Trent",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ff5579786a872ef8",
+        "label": "William S. Burroughs developed the cut-up technique in the late 1950s and early 1960s, stating it allowed the user to \"break down the barriers that surround consciousness,\" directl",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-4a8269394a78b89a",
+        "label": "On the Possible New Brain Wave 100 MHz and Microtubule Quantum Vibrations",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-58a96ae7d0c9f537",
+        "label": "Orchestrated objective reduction",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0a1870fc63bd0b95",
+        "label": "The lost land of Mu was popularized by James Churchward in The Lost Continent of Mu (1926), who claimed it was the origin of ancient sigil-like symbols found on Naacal tablets, lin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-004b1e56a7deb1dc",
+        "label": "Some Remarks on the Textual Criticism of IV Ezra",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-43cb162cdd2182e3",
+        "label": "Advanced Aerospace Threat Identification Program",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-723b6ec623916204",
+        "label": "The Wikipedia article on Spirit possession documents the 1973 Exorcism of Anneliese Michel in Germany, where Catholic priests performed rites based on the Rituale Romanum; her tape",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9a3f31577662ac7c",
+        "label": "The Safavid conversion of Iran under Shah Ismail I in 1501 established Twelver Shia Islam as the state religion, creating a political and theological context in which Sufi orders s",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8ebc50b692f9f937",
+        "label": "Zoroastrianism's 6th-century BCE 'Avesta' scriptures describe the sacred fire (Atar) as a symbol of divine truth, a concept directly mirrored in the sigil corpus through the use of",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-17eaee04b7ccb3ca",
+        "label": "Hop-2 bridge 'Manichaeism' links to 'Gnosticism' on Wikipedia: Manichaeism was a major religious movement of the 3rd century CE that incorporated Gnostic ideas about a dualistic co",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-84eb63d9464f3ac2",
+        "label": "Bábism was founded by the Báb (Siyyid Ali Muhammad) in Shiraz, Persia, in 1844, with the Báb executed in Tabriz in 1850; this connects to the religion corpus through its messianic ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-43612b0179f36cc6",
+        "label": "The Wikipedia article 'Gnosticism' contains a reference to Samaritanism as a related mystical tradition, linking to the religion corpus (linked_corpus: religion)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-84c244457155dc3a",
+        "label": "Wikidata Q49377 states that the Oriental Orthodox Churches (Q49377) have a part relationship with the Ethiopian Orthodox Tewahedo Church (Q49377), directly linking the Oriental Ort",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-eb6e646015d35fca",
+        "label": "Aleister Crowley, founder of Thelema in 1904, is referenced in the lyrics of Led Zeppelin's 'Stairway to Heaven' (1971) and on the cover of The Beatles' 'Sgt. Pepper's Lonely Heart",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-47774f69e451f0f9",
+        "label": "Dig It (Skinny Puppy song)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-beec22876b7a5d2d",
+        "label": "The Nag Hammadi library, containing Gnostic texts such as the Gospel of Thomas, was discovered in Egypt in 1945, linking Gnosticism to archaeology and ancient-history.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:nine-inch-nails-wikipedi-trent|subject:sigil:renaissance-world-tour|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-textual-significance|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:james-churchward|sigil:motif/child_who_sees|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:gnosticism-nag-hammadi|subject:ancient-history:wikipedia-hop-2|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:early-christianity-scripture|subject:high-strangeness:the-dead-sea|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:gnosticism-nag-hammadi-library|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:william|sigil:event/2|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 19539,
-        "to": 19617
+        "from": 19617,
+        "to": 19645
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:subject:apocrypha-myth:james-churchward",
+      "node:subject:music:nine-inch-nails-wikipedi-bridge",
+      "node:subject:music:nine-inch-nails-wikipedi-trent",
+      "node:scout:orfree-ff5579786a872ef8",
+      "node:scout:odm-4a8269394a78b89a",
+      "node:scout:odm-58a96ae7d0c9f537",
+      "node:scout:orfree-0a1870fc63bd0b95",
+      "node:scout:odm-004b1e56a7deb1dc",
+      "node:scout:odm-43cb162cdd2182e3",
+      "node:scout:orfree-723b6ec623916204",
+      "node:scout:orfree-9a3f31577662ac7c",
+      "node:scout:orfree-8ebc50b692f9f937",
+      "node:scout:orfree-17eaee04b7ccb3ca",
+      "node:scout:orfree-84eb63d9464f3ac2",
+      "node:scout:orfree-43612b0179f36cc6",
+      "node:scout:orfree-84c244457155dc3a",
+      "node:scout:orfree-eb6e646015d35fca",
+      "node:scout:odm-47774f69e451f0f9",
+      "node:scout:orfree-beec22876b7a5d2d",
+      "link:subject:music:nine-inch-nails-wikipedi-trent|subject:sigil:renaissance-world-tour|cross-corpus collision",
+      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-textual-significance|cross-corpus collision",
+      "link:subject:apocrypha-myth:james-churchward|sigil:motif/child_who_sees|cross-corpus collision",
+      "link:subject:religion:gnosticism-nag-hammadi|subject:ancient-history:wikipedia-hop-2|cross-corpus collision",
+      "link:subject:religion:early-christianity-scripture|subject:high-strangeness:the-dead-sea|cross-corpus collision",
+      "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:gnosticism-nag-hammadi-library|cross-corpus collision",
+      "link:subject:consciousness:william|sigil:event/2|cross-corpus collision"
+    ],
+    "note": "27 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
