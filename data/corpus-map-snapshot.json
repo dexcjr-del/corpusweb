@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-24T19:00:31Z",
-  "generated_at_et": "2026-12-24 2:00 PM ET",
+  "generated_at_utc": "2026-12-24T19:30:27Z",
+  "generated_at_et": "2026-12-24 2:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "30810b0834fd5a4f69d3eff82bd3ef69c43e1a99282bc0278d8de9c2b249baa8",
+    "corpus_web.db": "50842f31510120788dfd6739a5ce8769505dfc8ce51e7479f5fefd981d0855f7",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 124
+          "value": 125
         },
         {
           "label": "Drill-down nodes",
-          "value": 402
+          "value": 403
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 983
+          "value": 999
         },
         {
           "label": "Drill-down nodes",
-          "value": 1250
+          "value": 1266
         }
       ],
       "candidates_targeted": 3431
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 766
+          "value": 785
         },
         {
           "label": "Drill-down nodes",
-          "value": 1095
+          "value": 1114
         }
       ],
       "candidates_targeted": 2216
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 428
+          "value": 440
         },
         {
           "label": "Drill-down nodes",
-          "value": 529
+          "value": 541
         }
       ],
       "candidates_targeted": 1573
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 614
+          "value": 618
         },
         {
           "label": "Drill-down nodes",
-          "value": 748
+          "value": 752
         }
       ],
       "candidates_targeted": 2091
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 326
+          "value": 329
         },
         {
           "label": "Drill-down nodes",
-          "value": 395
+          "value": 398
         }
       ],
       "candidates_targeted": 560
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 461
+          "value": 475
         },
         {
           "label": "Drill-down nodes",
-          "value": 551
+          "value": 565
         }
       ],
       "candidates_targeted": 1739
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 276
+          "value": 277
         },
         {
           "label": "Drill-down nodes",
-          "value": 351
+          "value": 353
         }
       ],
       "candidates_targeted": 722
@@ -557,7 +557,7 @@
           "value": 370
         }
       ],
-      "candidates_targeted": 1038
+      "candidates_targeted": 1040
     }
   ],
   "bridges": [
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 21635,
-    "web_candidates_ungraded": 11544,
+    "web_candidates_total": 21637,
+    "web_candidates_ungraded": 11391,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 4,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8246,
       "openalex_biblical_science": 546,
       "openrouter_free_intake": 6387,
-      "oracle_discovery_mission": 6229,
+      "oracle_discovery_mission": 6231,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1772,7 +1772,7 @@
       "ancient-history": 2091,
       "sacred-geometry": 722,
       "apocrypha-myth": 1739,
-      "deep-history": 1038,
+      "deep-history": 1040,
       "uap-strangeness": 560,
       "time": 20,
       "pop": 159,
@@ -1783,9 +1783,9 @@
       "archives": 4,
       "retired-source-archive (routed into topical corpora)": 1202
     },
-    "web_candidates_latest_ingest_utc": "2026-12-24T18:55:52Z",
-    "web_scout_facts_total": 6309,
-    "web_scout_facts_graded": 6308,
+    "web_candidates_latest_ingest_utc": "2026-12-24T19:26:00Z",
+    "web_scout_facts_total": 6388,
+    "web_scout_facts_graded": 6387,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -65058,9 +65058,821 @@
       "graded_at": "2026-12-24T18:48:30Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+    },
+    {
+      "id": "orfree-56427fcae464fdb6",
+      "title": "The Apocryphon of John, a 2nd-3rd century Sethian Gnostic text found in the Nag Hammadi library (Codex II, discovered 1945), describes the divine realm using the sigil-like symbol of the 'Invisible Spirit' and emanations",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocryphon_of_John"
+    },
+    {
+      "id": "orfree-d1987089637f7420",
+      "title": "The Mithraic Liturgy, a text found in the Paris Magical Papyrus (PGM IV.475-829), describes a seven-grade heavenly ascent through planetary spheres that parallels the seven grades of initiation in the Roman Mithraic cult",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mithraism"
+    },
+    {
+      "id": "orfree-f4dbd004b458b7d6",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, Egypt.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "odm-ef99c21cb0421663",
+      "title": "Surface code model for Fibonacci helical pathways of the Orch OR microtubule",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.biosystems.2025.105414"
+    },
+    {
+      "id": "orfree-3e33d47decc2be1d",
+      "title": "In 1991, Doug Bower and Dave Chorley publicly confessed to creating crop circles in England since 1978 using planks and rope, a confession that links the crop circle phenomenon to the confessionals corpus and debunked pa",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Crop_circle",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-47e0e92c50bae10d",
+      "title": "Anton LaVey founded the Church of Satan in San Francisco in 1966 and published The Satanic Bible in 1969, establishing a formal organization that links occult philosophy to modern new religious movements.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+    },
+    {
+      "id": "orfree-5e58f2d454cbcca7",
+      "title": "The apocryphal Book of Enoch (circa 3rd–2nd century BCE) describes the Watchers, fallen angels who descended to Mount Hermon and taught humanity forbidden knowledge, linking the fallen-angel motif to apocrypha-myth.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fallen_angel"
+    },
+    {
+      "id": "orfree-d4e990849b61e5f4",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888, used Hermetic Qabalah and the Tree of Life as central occult frameworks, directly linking Judaic Kabbalah to Western ceremonial magic.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-3bf9ae1159e7c26c",
+      "title": "Chaos magic was formalized in the late 1970s by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' and 'Psychonaut', linking confessionals to occult.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "id": "orfree-3b718774ed1074be",
+      "title": "The 1717 Premier Grand Lodge of England, founded at the Goose and Gridiron Ale House in London, adopted the 47th Problem of Euclid as a Masonic symbol, linking Masonic ritual to sacred geometry.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "orfree-acfd107f404a1863",
+      "title": "The 15th-century grimoire 'The Sworn Book of Honorius' (Liber Juratus) contains sigils and seals used in necromantic rituals to summon spirits, linking the practice of necromancy to sigil magic.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Necromancy"
+    },
+    {
+      "id": "orfree-63fa530405e84685",
+      "title": "The 1723 Constitutions of Freemasonry, compiled by Presbyterian minister James Anderson and published by Grand Lodge of England, codified Masonic ritual and symbolism used in occult fraternal orders.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "odm-85b5dca5ac1dc155",
+      "title": "Default mode network activation and Transcendental Meditation practice: Focused Attention or Automatic Self-transcending?",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.bandc.2016.08.009"
+    },
+    {
+      "id": "odm-f5c07e666682eff7",
+      "title": "Christianizing the Planetary Week and Globalizing the Seven-Day Cycle",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1525/sla.2019.3.2.128"
+    },
+    {
+      "id": "odm-c41d32c5fc41d1e9",
+      "title": "Experiencia estética y formulación científica: el caso del Harmonices Mundi de Johannes Kepler",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3989/anuariomusical.2013.68.149"
+    },
+    {
+      "id": "orfree-13d304a6ff83ce31",
+      "title": "Aleister Crowley's 1904 text 'The Book of the Law' (Liber AL vel Legis) claims to have been dictated to him by a non-corporeal entity named Aiwass in Cairo, Egypt, linking occult ritual practice to apocryphal-style revel",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+    },
+    {
+      "id": "orfree-72c6cdf48790a1d3",
+      "title": "The Hermetic Order of the Golden Dawn, founded in 1888, systematized ceremonial magic using Enochian magic derived from the 16th-century John Dee and Edward Kelley angelic conversations recorded in Dee's private diaries.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+    },
+    {
+      "id": "orfree-fc05051a7c25c5b6",
+      "title": "The Táin Bó Cúailnge, preserved in the 12th-century CE Lebor na hUidre (Book of the Dun Cow), describes the Ulster hero Cú Chulainn's warp-spasm (ríastrad), a bodily distortion compared by scholars to shamanic possession",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/T%C3%A1in_B%C3%B3_C%C3%BAailnge"
+    },
+    {
+      "id": "orfree-bdd574627d076b7a",
+      "title": "The Corpus Hermeticum, a collection of Hermetic texts compiled in the 2nd or 3rd century CE, describes sacred geometry in the divine creation of the cosmos, linking religious philosophy to geometric proportion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-d0f7b1b83082f445",
+      "title": "The hard problem of consciousness, formulated by David Chalmers in 1995, addresses the explanatory gap between physical processes and subjective experience, relevant to UAP encounter reports involving altered states.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+    },
+    {
+      "id": "orfree-72d23924671aca49",
+      "title": "The Apocalypse of Adam (1st-3rd century CE, Nag Hammadi Codex V) describes Adam receiving a revelation about thirteen kingdoms and a great illuminator, a cosmological schema comparable to sigil-based systems of angelic a",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Adam"
+    },
+    {
+      "id": "odm-8751d5444fb7bb98",
+      "title": "An architectural model of conscious and unconscious brain functions: Global Workspace Theory and IDA",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.neunet.2007.09.013"
+    },
+    {
+      "id": "orfree-dc64c5efa3c3f483",
+      "title": "Newgrange, built c. 3200 BCE in County Meath, Ireland, features a roof-box aligned to the winter solstice sunrise, demonstrating Neolithic sacred-geometry principles also found at Stonehenge (c. 3000 BCE) and other megal",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Newgrange"
+    },
+    {
+      "id": "orfree-e93784c5e97de050",
+      "title": "Jacques Vallée co-developed the Interdimensional Hypothesis (IDH), proposing UFO phenomena originate from other dimensions rather than extraterrestrial planets, detailed in his 1979 book 'Messengers of Deception'.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e"
+    },
+    {
+      "id": "orfree-692de5bd0b744cfc",
+      "title": "The Ouroboros, a sigil depicting a serpent eating its own tail, appears in alchemical texts such as the Chrysopoeia of Cleopatra, dating to late antiquity.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-8b13434da1ce91e3",
+      "title": "The 16th-century occultist Heinrich Cornelius Agrippa wrote 'De Occulta Philosophia' (1533), which systematized necromantic rituals and sigils used to summon spirits.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Necromancy"
+    },
+    {
+      "id": "orfree-f2fac7fa7a5ab8f8",
+      "title": "Jay-Z's 2017 album '4:44' features confessional lyrics addressing his infidelity and marital struggles with Beyoncé, marking a shift toward personal confession in mainstream pop hip-hop.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jay-Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-e245300c03667f19",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Gospel of Thomas, linking the corpus of Gnosticism to the archaeological corpus of ancient-history.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-bc38ec6c2174476e",
+      "title": "The Apocryphon of John, a 2nd-3rd century CE Gnostic text from the Nag Hammadi library discovered in 1945, describes the divine realm using complex emanations and symbolic names.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocryphon_of_John"
+    },
+    {
+      "id": "orfree-d6c11e7a538dfca6",
+      "title": "Zoroastrianism's foundational text, the Avesta, was compiled during the Sassanid Empire (224–651 CE), linking the religion to the political history of ancient Persia.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Zoroastrianism"
+    },
+    {
+      "id": "orfree-8fa600ec597f6a71",
+      "title": "The Pyramid Texts, carved in the pyramid of Unas at Saqqara during the Fifth Dynasty (c. 24th century BCE), are the oldest known religious writings from ancient Egypt.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion"
+    },
+    {
+      "id": "orfree-442b5e0e10679303",
+      "title": "Hermeticism, rooted in the writings attributed to Hermes Trismegistus (circa 2nd-3rd century CE), influenced Renaissance occult philosophy and shares the 'seal of Hermes' or caduceus symbol with sigil traditions, linking",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "odm-9f40091e5247c924",
+      "title": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+    },
+    {
+      "id": "orfree-6881511892fa4dee",
+      "title": "Helena Blavatsky co-founded the Theosophical Society in New York City in 1875; its teachings drew on Hindu and Buddhist concepts and helped shape modern occultism. Linked corpus: occult.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Theosophy"
+    },
+    {
+      "id": "orfree-0347e72f7cf774e2",
+      "title": "The pseudepigraphal Book of Enoch (c. 3rd–1st century BCE) describes the Watchers, angelic beings who descended to Mount Hermon and taught humanity forbidden arts; this mythic framework is echoed in modern UAP narratives",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_Old_Testament_pseudepigrapha"
+    },
+    {
+      "id": "orfree-1da1080b4908891f",
+      "title": "Hermetic Qabalah maps the ten Sephiroth onto the Tree of Life, a diagram whose origins are traced to medieval Jewish mysticism such as the Zohar (13th century, attributed to Moses de León).",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+    },
+    {
+      "id": "orfree-b26a8639ee287150",
+      "title": "John Dee's 16th-century Enochian magic system, recorded in his diaries, involved the creation and use of specific sigils for angelic communication, linking the sigil corpus to occult history.",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:04:14Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/John_Dee"
+    },
+    {
+      "id": "orfree-913015034899e162",
+      "title": "The Gospel of Thomas, a Nag Hammadi library text dated to the 1st or 2nd century CE, contains saying 113 where Jesus states that Mary Magdalene must become male to enter the kingdom of heaven, reflecting gender transform",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+    },
+    {
+      "id": "orfree-fd83dc8396b5a675",
+      "title": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers such as Ingo Swann and Pat Price to gather intelligence; the project was declassi",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+    },
+    {
+      "id": "orfree-72c417b0901b911d",
+      "title": "Aleister Crowley founded Thelema in 1904 after claiming to receive 'The Book of the Law' from a non-physical entity named Aiwass in Cairo, Egypt.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Occult"
+    },
+    {
+      "id": "odm-e2d71a00015d5c38",
+      "title": "Reading Deuteronomy 16:20 in the frame of John Rawls' justice as fairness: Implications for social justice and political order in Nigeria",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4314/njrcs.v13i2.1"
+    },
+    {
+      "id": "orfree-07894915b25a7b53",
+      "title": "The Enūma Eliš Babylonian creation myth (c. 18th–16th century BCE) describes Marduk splitting Tiamat's body to form the heavens and earth, linking apocryphal myth to ancient Near Eastern cosmology preserved on cuneiform ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1"
+    },
+    {
+      "id": "orfree-8f9b900cccb4e1a9",
+      "title": "The Ouroboros symbol appears in the 14th-century alchemical text 'The Chrysopoeia of Cleopatra', linking ancient Egyptian-Greek mystical imagery to the later development of Western occultism.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ouroboros"
+    },
+    {
+      "id": "orfree-95d0b211a1e8b2a2",
+      "title": "Katy Perry's 'Dark Horse' (2013) music video uses Egyptian iconography, including the Eye of Horus and hieroglyphic imagery, linking pop culture to ancient Egyptian religious symbolism studied in the religion corpus.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
+    },
+    {
+      "id": "orfree-ed879f76ce24f67a",
+      "title": "The Malleus Maleficarum, written in 1486 by Heinrich Kramer and Jacob Sprenger, is named in the Witchcraft article, linking the occult corpus to the religion corpus.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Witchcraft"
+    },
+    {
+      "id": "orfree-876412885e1e07d6",
+      "title": "Aleister Crowley founded Thelema after receiving 'The Book of the Law' (Liber AL vel Legis) in Cairo in April 1904, which he dictated from a non-corporeal entity named Aiwass over three days (April 8, 9, and 10).",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-34a740ed408f18e0",
+      "title": "The Greek Magical Papyri, dating from the 2nd century BCE to the 5th century CE, preserve sigils and invocations that syncretize Greek mythological figures such as Hecate with Egyptian deities, forming a direct corpus of",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Greek_mythology"
+    },
+    {
+      "id": "orfree-d0c49b773ee8dd1f",
+      "title": "The Kabbalistic concept of the Tree of Life, with its ten sefirot and twenty-two connecting paths, maps directly onto the twenty-two letters of the Hebrew alphabet, a symbolic system later adopted by occultists such as A",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-56a94833a6579877",
+      "title": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' outlines the monomyth, a narrative pattern found in apocryphal and mythic traditions worldwide, including the descent and return motifs in texts such as the Go",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces"
+    },
+    {
+      "id": "orfree-e9b218e3287202d9",
+      "title": "John Dee and Edward Kelley claimed to receive the Enochian language through scrying sessions between 1582 and 1589, recording it in Dee's private diaries.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q1115585"
+    },
+    {
+      "id": "odm-2ed446a08211ec08",
+      "title": "Brain scans reveal how LSD affects consciousness",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1038/nature.2016.19727"
+    },
+    {
+      "id": "orfree-250ca504edc05224",
+      "title": "The ouroboros symbol appears in ancient Egyptian religion, specifically in the Enigmatic Book of the Netherworld found in the tomb of Tutankhamun (14th century BCE), linking the symbol to ancient-history and religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ouroboros"
+    },
+    {
+      "id": "orfree-3782bd3064f52de7",
+      "title": "Isaac Newton wrote over a million words on alchemy, including his 1704 work Opticks which contains alchemical queries on the transmutation of matter and light.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Alchemy"
+    },
+    {
+      "id": "orfree-23f21a16ea3f9a44",
+      "title": "The Wikipedia article 'Gnosticism' names the Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Egypt in 1945, including the Gospel of Thomas.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-910f389e820d01a9",
+      "title": "The Apocalypse of Peter, a 2nd-century Christian apocryphal text discovered among the Nag Hammadi library codices (codex VII, found in 1945 near Nag Hammadi, Egypt), describes a vision of heaven and hell and was listed i",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Peter"
+    },
+    {
+      "id": "orfree-a9e9834b6a126998",
+      "title": "The Hermetic Order of the Golden Dawn's Second Order, the Rosae Rubeae et Aureae Crucis, taught alchemy and scrying; Aleister Crowley, a member of the Golden Dawn, later founded Thelema and authored 'The Book of the Law'",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn"
+    },
+    {
+      "id": "odm-48a9bd60f1b8ab56",
+      "title": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1007/s11097-015-9435-x"
+    },
+    {
+      "id": "odm-19c86b8ea50a034d",
+      "title": "Failure and Success of the Project STARGATE to Develop the Remote Viewing Capacity",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2139/ssrn.3286134"
+    },
+    {
+      "id": "odm-d5e4604fe025365d",
+      "title": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1007/s11097-015-9435-x"
+    },
+    {
+      "id": "orfree-1c29c2f452a30eff",
+      "title": "The Zohar, a foundational Kabbalistic text attributed to the 2nd-century sage Shimon bar Yochai, was first published in the 13th century by Moses de León in Spain, linking Jewish mysticism to medieval apocryphal traditio",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "orfree-49ce9fc0932b7b53",
+      "title": "Aleister Crowley's Liber AL vel Legis (The Book of the Law), dictated in Cairo in April 1904, contains the central Thelemic law 'Do what thou wilt shall be the whole of the Law' in Chapter I, verse 40.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-2bea4f3272c8c6bb",
+      "title": "Comparative mythology identifies shared structural motifs—such as the dying-and-rising god and flood narratives—across apocryphal texts like the Gospel of Philip and ancient Near Eastern myths such as the Epic of Gilgame",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Comparative_mythology"
+    },
+    {
+      "id": "orfree-cfd898611659d1bf",
+      "title": "The Sumerian King List records that kingship descended from heaven at Eridu before the Flood, a divine-origin narrative echoed in apocryphal traditions of antediluvian patriarchs.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+    },
+    {
+      "id": "orfree-d4e7cd7097ae323a",
+      "title": "The Witch of Endor, described in the First Book of Samuel (circa 630-540 BCE), is a biblical figure associated with necromancy, linking the occult practice to ancient religious narrative.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Necromancy"
+    },
+    {
+      "id": "orfree-8629c16a0c408b33",
+      "title": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, described nine crescent-shaped objects moving like saucers skipping on water, establishing the modern 'flying saucer' motif.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-ba23d73743e55c65",
+      "title": "Machu Picchu was built in the 15th century as an estate for the Inca emperor Pachacuti and was abandoned around the time of the Spanish conquest in the 1530s.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+    },
+    {
+      "id": "orfree-dbdca18a9134be25",
+      "title": "The Sworn Book of Honorius is a medieval grimoire attributed to Honorius of Thebes, and its association with the Theban alphabet links occult ritual practice to the history of esoteric writing systems.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Sworn_Book_of_Honorius"
+    },
+    {
+      "id": "orfree-fe26abbad675877f",
+      "title": "The Babylonian creation epic Enuma Elish, preserved in the library of Ashurbanipal at Nineveh (7th century BCE), describes Marduk's rise to supremacy over the older Sumerian pantheon, directly adapting Sumerian religious",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q797944"
+    },
+    {
+      "id": "odm-2d2e071f5ac2cf12",
+      "title": "Thermodynamic behavior of a Penrose-tiling quasicrystal",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1103/physrevb.41.2469"
+    },
+    {
+      "id": "orfree-700c06aa06895559",
+      "title": "The U.S. government's Stargate Project (1970s-1995) investigated remote viewing and out-of-body experiences for intelligence gathering, linking sigil to consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+    },
+    {
+      "id": "odm-b62e27f763f890c8",
+      "title": "Biblical Roots of Divine Simplicity",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/j.ctt1tm7gkh.10"
+    },
+    {
+      "id": "orfree-9667b4713d29571a",
+      "title": "The Corpus Hermeticum, compiled in the 2nd century CE, links Hellenistic religion with Egyptian priestly traditions attributed to Hermes Trismegistus.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
+    },
+    {
+      "id": "orfree-d6a971dc137dcc35",
+      "title": "The Coptic Apocalypse of Paul is part of the Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, linking apocryphal texts to archaeological discovery.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Coptic_Apocalypse_of_Paul"
+    },
+    {
+      "id": "orfree-585cf6813adacf37",
+      "title": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Bentwaters and RAF Woodbridge reporting unexplained lights and a landed craft near Rendlesham Forest, Suffolk.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+    },
+    {
+      "id": "orfree-65400577644d45e3",
+      "title": "The 1975 book Life After Life by Raymond Moody, published by Bantam Books, documented near-death experiences and helped popularize the NDE phenomenon in American culture.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Near-death_experience"
+    },
+    {
+      "id": "orfree-cdc89c6ead0b3e25",
+      "title": "The Enuma Elish, the Babylonian creation epic compiled in the first millennium BCE, describes Marduk dividing Tiamat's body to create the heavens and earth, a cosmogony echoed in later religious confessionals about divin",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Babylonian_religion"
+    },
+    {
+      "id": "orfree-38307c552d6cc02a",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, contains the 'Apocryphon of John', which describes the Demiurge Yaldabaoth with a lion-faced serpent iconography that parallels later oc",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
+    },
+    {
+      "id": "orfree-dff8cc0849c09f89",
+      "title": "The Ouroboros symbol appears in ancient Egyptian funerary texts and was adopted by Gnostic religions; its depiction in the 14th-century 'The Great Chronicle' links the symbol to religious iconography and sacred geometry ",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ouroboros"
+    },
+    {
+      "id": "orfree-2779d4c6f46ec7c5",
+      "title": "The Nag Hammadi library, a collection of Gnostic texts, was discovered in Egypt in 1945.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-24T19:25:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gnosticism"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-7f4f3324a11ff967",
+      "title": "Morpho-syntactic Tagging of the Spanish C-ORAL-ROM Corpus",
+      "url": "https://doi.org/10.1075/ubli.5.15mor",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T19:26:00Z"
+    },
+    {
+      "id": "odm-5559902108bb1b98",
+      "title": "6.4 Corpus tagging",
+      "url": "https://doi.org/10.1515/9781474471459-061",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-24T19:26:00Z"
+    },
     {
       "id": "odm-da611c9d0745693e",
       "title": "Johannes Kepler",
@@ -65342,26 +66154,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-24T18:55:52Z"
-    },
-    {
-      "id": "odm-6a352afd70d0acdf",
-      "title": "Lose Yourself",
-      "url": "https://doi.org/10.5040/9781784606114.00000002",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T18:55:52Z"
-    },
-    {
-      "id": "odm-c7505c4f448a9857",
-      "title": "Lose Yourself",
-      "url": "https://doi.org/10.5040/9781784606114",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-24T18:55:52Z"
     }
   ],
   "discovery_engine": {
@@ -65401,35 +66193,35 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 9977,
-      "cells": 602,
-      "links": 3148,
-      "cross_links": 3054,
+      "nodes": 10057,
+      "cells": 603,
+      "links": 3157,
+      "cross_links": 3063,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3050
+        "CANDIDATE": 3059
       },
       "by_corpus": {
         "silas": 207,
-        "science": 658,
+        "science": 660,
         "history": 247,
-        "music": 1245,
-        "sigil": 757,
+        "music": 1247,
+        "sigil": 762,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 402,
+        "high-strangeness": 403,
         "conspiracy": 85,
-        "religion": 1250,
-        "occult": 1095,
-        "consciousness": 529,
-        "ancient-history": 748,
-        "uap-strangeness": 395,
-        "apocrypha-myth": 551,
-        "sacred-geometry": 351,
+        "religion": 1266,
+        "occult": 1114,
+        "consciousness": 541,
+        "ancient-history": 752,
+        "uap-strangeness": 398,
+        "apocrypha-myth": 565,
+        "sacred-geometry": 353,
         "deep-history": 370
       }
     },
@@ -65597,7 +66389,9 @@
           "subject:science:grassmannian",
           "subject:science:mathematical",
           "subject:science:oregon-desert-sri",
-          "subject:science:mesopotamian"
+          "subject:science:mesopotamian",
+          "scout:orfree-3782bd3064f52de7",
+          "scout:odm-2d2e071f5ac2cf12"
         ]
       },
       {
@@ -65915,7 +66709,9 @@
           "subject:sigil:cleopatra",
           "subject:sigil:thinking",
           "subject:sigil:parental-knowledge",
-          "subject:sigil:the-trial"
+          "subject:sigil:the-trial",
+          "scout:orfree-95d0b211a1e8b2a2",
+          "scout:orfree-34a740ed408f18e0"
         ]
       },
       {
@@ -95141,7 +95937,16 @@
           "subject:religion:battle",
           "subject:religion:the-ketef-hinnom",
           "subject:religion:the-treaty",
-          "subject:religion:european"
+          "subject:religion:european",
+          "scout:odm-e2d71a00015d5c38",
+          "scout:orfree-d0c49b773ee8dd1f",
+          "scout:orfree-250ca504edc05224",
+          "scout:orfree-23f21a16ea3f9a44",
+          "scout:orfree-fe26abbad675877f",
+          "scout:odm-b62e27f763f890c8",
+          "scout:orfree-9667b4713d29571a",
+          "scout:orfree-dff8cc0849c09f89",
+          "scout:orfree-2779d4c6f46ec7c5"
         ]
       },
       {
@@ -95200,7 +96005,17 @@
           "subject:occult:cornel-west",
           "subject:occult:cultures",
           "subject:occult:palo-mayombe",
-          "subject:occult:the-nag-hammadi"
+          "subject:occult:the-nag-hammadi",
+          "scout:orfree-72c417b0901b911d",
+          "scout:orfree-8f9b900cccb4e1a9",
+          "scout:orfree-ed879f76ce24f67a",
+          "scout:orfree-876412885e1e07d6",
+          "scout:orfree-e9b218e3287202d9",
+          "scout:orfree-a9e9834b6a126998",
+          "scout:orfree-1c29c2f452a30eff",
+          "scout:orfree-49ce9fc0932b7b53",
+          "scout:orfree-d4e7cd7097ae323a",
+          "scout:orfree-dbdca18a9134be25"
         ]
       },
       {
@@ -95275,7 +96090,14 @@
           "subject:consciousness:ewen-cameron",
           "subject:consciousness:nature",
           "subject:consciousness:carl-jung",
-          "subject:consciousness:sam-parnia"
+          "subject:consciousness:sam-parnia",
+          "scout:orfree-fd83dc8396b5a675",
+          "scout:odm-2ed446a08211ec08",
+          "scout:odm-48a9bd60f1b8ab56",
+          "scout:odm-19c86b8ea50a034d",
+          "scout:odm-d5e4604fe025365d",
+          "scout:orfree-700c06aa06895559",
+          "scout:orfree-65400577644d45e3"
         ]
       },
       {
@@ -95387,7 +96209,9 @@
           "subject:ancient-history:german",
           "subject:ancient-history:gulf-war",
           "subject:ancient-history:the-regius-poem",
-          "subject:ancient-history:austrian"
+          "subject:ancient-history:austrian",
+          "scout:orfree-cfd898611659d1bf",
+          "scout:orfree-ba23d73743e55c65"
         ]
       },
       {
@@ -95438,7 +96262,9 @@
           "subject:uap-strangeness:resources",
           "subject:uap-strangeness:the-mothman",
           "subject:uap-strangeness:files",
-          "subject:uap-strangeness:final-environmental-impact"
+          "subject:uap-strangeness:final-environmental-impact",
+          "scout:orfree-8629c16a0c408b33",
+          "scout:orfree-585cf6813adacf37"
         ]
       },
       {
@@ -95507,7 +96333,15 @@
           "subject:apocrypha-myth:kiddush",
           "subject:apocrypha-myth:aleister-crowley",
           "subject:apocrypha-myth:crossref",
-          "subject:apocrypha-myth:black-sabbath"
+          "subject:apocrypha-myth:black-sabbath",
+          "scout:orfree-913015034899e162",
+          "scout:orfree-07894915b25a7b53",
+          "scout:orfree-56a94833a6579877",
+          "scout:orfree-910f389e820d01a9",
+          "scout:orfree-2bea4f3272c8c6bb",
+          "scout:orfree-d6a971dc137dcc35",
+          "scout:orfree-cdc89c6ead0b3e25",
+          "scout:orfree-38307c552d6cc02a"
         ]
       },
       {
@@ -95565,7 +96399,8 @@
           "subject:sacred-geometry:science",
           "subject:sacred-geometry:girih",
           "subject:sacred-geometry:copernicus",
-          "subject:sacred-geometry:hans-jenny"
+          "subject:sacred-geometry:hans-jenny",
+          "subject:sacred-geometry:premier-grand-lodge"
         ]
       },
       {
@@ -99434,7 +100269,9 @@
           "scout:orfree-0e4fe9a6b692f2cb",
           "scout:orfree-2eeb4b6861f5ab51",
           "scout:orfree-f4e8e4e7644859bb",
-          "scout:odm-6a610a3a7113d9a7"
+          "scout:odm-6a610a3a7113d9a7",
+          "scout:odm-ef99c21cb0421663",
+          "scout:odm-9f40091e5247c924"
         ]
       },
       {
@@ -99541,7 +100378,9 @@
           "scout:orfree-64bafc2a1baed80b",
           "scout:orfree-1d044443198bb3eb",
           "scout:orfree-486824407f739d54",
-          "scout:orfree-36011b6ab725cf28"
+          "scout:orfree-36011b6ab725cf28",
+          "scout:orfree-56427fcae464fdb6",
+          "scout:orfree-bc38ec6c2174476e"
         ]
       },
       {
@@ -99708,7 +100547,9 @@
           "scout:orfree-dce2806cc4b8c17e",
           "scout:orfree-0a15fa9ceeae0741",
           "scout:orfree-07ac06eed2b4a1ef",
-          "scout:orfree-3725ede5d37a3deb"
+          "scout:orfree-3725ede5d37a3deb",
+          "scout:orfree-13d304a6ff83ce31",
+          "scout:orfree-8b13434da1ce91e3"
         ]
       },
       {
@@ -99942,7 +100783,9 @@
           "scout:orfree-0c84895985c3484b",
           "scout:orfree-1643561a56510cca",
           "scout:orfree-65854c9115064039",
-          "scout:orfree-a9a677ff2a161656"
+          "scout:orfree-a9a677ff2a161656",
+          "scout:orfree-63fa530405e84685",
+          "scout:orfree-6881511892fa4dee"
         ]
       },
       {
@@ -100219,7 +101062,10 @@
           "scout:orfree-0fd130bce835d54f",
           "scout:orfree-17b64abf5e056e2a",
           "scout:orfree-0fd3163b6133d76b",
-          "scout:orfree-023aa717800f8e83"
+          "scout:orfree-023aa717800f8e83",
+          "scout:orfree-d4e990849b61e5f4",
+          "scout:orfree-72c6cdf48790a1d3",
+          "scout:orfree-1da1080b4908891f"
         ]
       },
       {
@@ -100305,7 +101151,8 @@
           "scout:orfree-a2fb90142fc51743",
           "scout:orfree-081c04e8c3e3c516",
           "scout:orfree-e46425b550d26233",
-          "scout:orfree-8cd1b40ab451ec3e"
+          "scout:orfree-8cd1b40ab451ec3e",
+          "scout:orfree-d1987089637f7420"
         ]
       },
       {
@@ -100814,7 +101661,8 @@
           "scout:orfree-36f005e9768d11fa",
           "scout:orfree-c80cc5415d929c89",
           "scout:orfree-3cb5ce2e870e600b",
-          "scout:orfree-9bb554ceb8b4083d"
+          "scout:orfree-9bb554ceb8b4083d",
+          "scout:orfree-f2fac7fa7a5ab8f8"
         ]
       },
       {
@@ -101211,7 +102059,10 @@
           "scout:orfree-02a3598ad915e1d9",
           "scout:orfree-765a5a81d0f4d9a4",
           "scout:orfree-f1e816ea4d180d39",
-          "scout:orfree-eb802bf2d4c6d8f9"
+          "scout:orfree-eb802bf2d4c6d8f9",
+          "scout:orfree-acfd107f404a1863",
+          "scout:orfree-692de5bd0b744cfc",
+          "scout:orfree-b26a8639ee287150"
         ]
       },
       {
@@ -101364,7 +102215,8 @@
           "scout:orfree-9afedf1eb63b257c",
           "scout:orfree-b936190daf24e43a",
           "scout:orfree-947f698ab066807f",
-          "scout:orfree-7d1bbb8a37abefb4"
+          "scout:orfree-7d1bbb8a37abefb4",
+          "scout:odm-f5c07e666682eff7"
         ]
       },
       {
@@ -101467,7 +102319,9 @@
           "scout:orfree-784a991b634f5b80",
           "scout:orfree-3be57b0a516bc166",
           "scout:orfree-3cf9b4ef499a5963",
-          "scout:odm-5539b0c6fd45d7cf"
+          "scout:odm-5539b0c6fd45d7cf",
+          "scout:odm-85b5dca5ac1dc155",
+          "scout:odm-8751d5444fb7bb98"
         ]
       },
       {
@@ -101618,7 +102472,8 @@
           "scout:orfree-bbb51997c2daa578",
           "scout:orfree-2888e4273c3cf33b",
           "scout:orfree-2f05c185c1d71467",
-          "scout:orfree-d12f7c35c91e8df7"
+          "scout:orfree-d12f7c35c91e8df7",
+          "scout:orfree-e245300c03667f19"
         ]
       },
       {
@@ -101706,7 +102561,10 @@
           "scout:orfree-1c4c4a316f165737",
           "scout:orfree-6b440ea77262baf0",
           "scout:orfree-27edae57d727654c",
-          "scout:orfree-daa4f18ce81338fe"
+          "scout:orfree-daa4f18ce81338fe",
+          "scout:orfree-5e58f2d454cbcca7",
+          "scout:orfree-72d23924671aca49",
+          "scout:orfree-0347e72f7cf774e2"
         ]
       },
       {
@@ -102352,7 +103210,8 @@
           "scout:orfree-e18ded796f157541",
           "scout:orfree-fbd0a4a0ca9c757a",
           "scout:orfree-b3082b82dad358cc",
-          "scout:orfree-178b626670c403c6"
+          "scout:orfree-178b626670c403c6",
+          "scout:orfree-bdd574627d076b7a"
         ]
       },
       {
@@ -102419,7 +103278,9 @@
           "scout:orfree-e5462c48fe175bab",
           "scout:orfree-67502655ee618a94",
           "scout:orfree-1d5bcd75bbfe6edf",
-          "scout:orfree-ef58e34bddf31d76"
+          "scout:orfree-ef58e34bddf31d76",
+          "scout:orfree-f4dbd004b458b7d6",
+          "scout:orfree-8fa600ec597f6a71"
         ]
       },
       {
@@ -102558,7 +103419,9 @@
           "scout:orfree-b6548c4d8924d4bd",
           "scout:orfree-c1f1288f3453859c",
           "scout:orfree-128a98dad6d3ad06",
-          "scout:orfree-594096afbd5f6cca"
+          "scout:orfree-594096afbd5f6cca",
+          "scout:orfree-47e0e92c50bae10d",
+          "scout:orfree-3bf9ae1159e7c26c"
         ]
       },
       {
@@ -102679,7 +103542,8 @@
           "scout:orfree-582f1c7ca2bee12b",
           "scout:orfree-8c8467a36ff19ff8",
           "scout:orfree-4ae5d9d9640ece3d",
-          "scout:orfree-5d8962b0b1f4ce6a"
+          "scout:orfree-5d8962b0b1f4ce6a",
+          "scout:orfree-dc64c5efa3c3f483"
         ]
       },
       {
@@ -102736,7 +103600,8 @@
           "scout:orfree-1bff0dbb336173ac",
           "scout:orfree-8ebc50b692f9f937",
           "scout:orfree-916377e612e40946",
-          "scout:orfree-edc748513e691e52"
+          "scout:orfree-edc748513e691e52",
+          "scout:orfree-d6c11e7a538dfca6"
         ]
       },
       {
@@ -103090,7 +103955,8 @@
           "scout:orfree-9c19ee2c209243f9",
           "scout:orfree-d9bf46df0f5ef85c",
           "scout:orfree-bcf7500eae541a6f",
-          "scout:orfree-ddb9456d6de9d795"
+          "scout:orfree-ddb9456d6de9d795",
+          "scout:odm-c41d32c5fc41d1e9"
         ]
       },
       {
@@ -103343,7 +104209,8 @@
           "scout:orfree-470569b3cd9bc050",
           "scout:orfree-b5ffdd10ffec0561",
           "scout:orfree-bbe456bc8820ed56",
-          "scout:orfree-e5c64ffee3cdc10a"
+          "scout:orfree-e5c64ffee3cdc10a",
+          "scout:orfree-d0f7b1b83082f445"
         ]
       },
       {
@@ -106310,7 +107177,8 @@
         "children": [
           "scout:orfree-00b983f2b639e3e8",
           "scout:orfree-0098d981c8f5ed11",
-          "scout:orfree-3afdff848304bb50"
+          "scout:orfree-3afdff848304bb50",
+          "scout:orfree-3e33d47decc2be1d"
         ]
       },
       {
@@ -108825,7 +109693,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:book-of-enoch-watchers-a-describes",
         "children": [
           "scout:orfree-fd8a31bee8dfc303",
-          "scout:orfree-d62e67f726a17ddf"
+          "scout:orfree-d62e67f726a17ddf",
+          "scout:orfree-fc05051a7c25c5b6"
         ]
       },
       {
@@ -113952,7 +114821,8 @@
           "scout:bcnd-0dea9c8328b67b2c",
           "scout:bcnd-002523d914ffc7d6",
           "scout:bcnd-eae822ec770d5032",
-          "scout:orfree-22abe341cb7d7e9b"
+          "scout:orfree-22abe341cb7d7e9b",
+          "scout:orfree-e93784c5e97de050"
         ]
       },
       {
@@ -117766,7 +118636,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-corpus-hermeticum-he-writings",
         "children": [
           "scout:orfree-01bff78c1783f21b",
-          "scout:orfree-3876a689fd1574f8"
+          "scout:orfree-3876a689fd1574f8",
+          "scout:orfree-442b5e0e10679303"
         ]
       },
       {
@@ -121656,6 +122527,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:hans-jenny",
         "children": [
           "scout:orfree-e407ba6d1340d83a"
+        ]
+      },
+      {
+        "id": "subject:sacred-geometry:premier-grand-lodge",
+        "corpus": "sacred-geometry",
+        "kind": "topic",
+        "name": "Premier Grand Lodge",
+        "parent": "sacred-geometry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:premier-grand-lodge",
+        "children": [
+          "scout:orfree-3b718774ed1074be"
         ]
       },
       {
@@ -126365,6 +127248,138 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-6a610a3a7113d9a7",
         "url": "https://doi.org/10.14704/nq.2007.5.1.114"
+      },
+      {
+        "id": "scout:odm-ef99c21cb0421663",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Surface code model for Fibonacci helical pathways of the Orch OR microtubule",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-ef99c21cb0421663",
+        "url": "https://doi.org/10.1016/j.biosystems.2025.105414"
+      },
+      {
+        "id": "scout:odm-85b5dca5ac1dc155",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Default mode network activation and Transcendental Meditation practice: Focused Attention or Automatic Self-transcending?",
+        "parent": "subject:consciousness:neuroscience-perception-brain",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-85b5dca5ac1dc155",
+        "url": "https://doi.org/10.1016/j.bandc.2016.08.009"
+      },
+      {
+        "id": "scout:orfree-d0f7b1b83082f445",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The hard problem of consciousness, formulated by David Chalmers in 1995, addresses the explanatory gap between physical processes and subjective experience, relevant to UAP encount",
+        "parent": "subject:consciousness:philosophy-of-mind-panpsychism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d0f7b1b83082f445",
+        "url": "https://en.wikipedia.org/wiki/Hard_problem_of_consciousness"
+      },
+      {
+        "id": "scout:odm-8751d5444fb7bb98",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "An architectural model of conscious and unconscious brain functions: Global Workspace Theory and IDA",
+        "parent": "subject:consciousness:neuroscience-perception-brain",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8751d5444fb7bb98",
+        "url": "https://doi.org/10.1016/j.neunet.2007.09.013"
+      },
+      {
+        "id": "scout:odm-9f40091e5247c924",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9f40091e5247c924",
+        "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+      },
+      {
+        "id": "scout:orfree-fd83dc8396b5a675",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers such as Ingo Swann and Pat Price to gathe",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fd83dc8396b5a675",
+        "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+      },
+      {
+        "id": "scout:odm-2ed446a08211ec08",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Brain scans reveal how LSD affects consciousness",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2ed446a08211ec08",
+        "url": "https://doi.org/10.1038/nature.2016.19727"
+      },
+      {
+        "id": "scout:odm-48a9bd60f1b8ab56",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-48a9bd60f1b8ab56",
+        "url": "https://doi.org/10.1007/s11097-015-9435-x"
+      },
+      {
+        "id": "scout:odm-19c86b8ea50a034d",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Failure and Success of the Project STARGATE to Develop the Remote Viewing Capacity",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-19c86b8ea50a034d",
+        "url": "https://doi.org/10.2139/ssrn.3286134"
+      },
+      {
+        "id": "scout:odm-d5e4604fe025365d",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d5e4604fe025365d",
+        "url": "https://doi.org/10.1007/s11097-015-9435-x"
+      },
+      {
+        "id": "scout:orfree-700c06aa06895559",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The U.S. government's Stargate Project (1970s-1995) investigated remote viewing and out-of-body experiences for intelligence gathering, linking sigil to consciousness.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-700c06aa06895559",
+        "url": "https://en.wikipedia.org/wiki/Remote_viewing"
+      },
+      {
+        "id": "scout:orfree-65400577644d45e3",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The 1975 book Life After Life by Raymond Moody, published by Bantam Books, documented near-death experiences and helped popularize the NDE phenomenon in American culture.",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-65400577644d45e3",
+        "url": "https://en.wikipedia.org/wiki/Near-death_experience"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -131436,6 +132451,160 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-daa4f18ce81338fe",
         "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library"
+      },
+      {
+        "id": "scout:orfree-56427fcae464fdb6",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocryphon of John, a 2nd-3rd century Sethian Gnostic text found in the Nag Hammadi library (Codex II, discovered 1945), describes the divine realm using the sigil-like symbol ",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-56427fcae464fdb6",
+        "url": "https://en.wikipedia.org/wiki/Apocryphon_of_John"
+      },
+      {
+        "id": "scout:orfree-5e58f2d454cbcca7",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The apocryphal Book of Enoch (circa 3rd–2nd century BCE) describes the Watchers, fallen angels who descended to Mount Hermon and taught humanity forbidden knowledge, linking the fa",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5e58f2d454cbcca7",
+        "url": "https://en.wikipedia.org/wiki/Fallen_angel"
+      },
+      {
+        "id": "scout:orfree-fc05051a7c25c5b6",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Táin Bó Cúailnge, preserved in the 12th-century CE Lebor na hUidre (Book of the Dun Cow), describes the Ulster hero Cú Chulainn's warp-spasm (ríastrad), a bodily distortion com",
+        "parent": "subject:apocrypha-myth:book-of-enoch-watchers-a-describes",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fc05051a7c25c5b6",
+        "url": "https://en.wikipedia.org/wiki/T%C3%A1in_B%C3%B3_C%C3%BAailnge"
+      },
+      {
+        "id": "scout:orfree-72d23924671aca49",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocalypse of Adam (1st-3rd century CE, Nag Hammadi Codex V) describes Adam receiving a revelation about thirteen kingdoms and a great illuminator, a cosmological schema compar",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-72d23924671aca49",
+        "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Adam"
+      },
+      {
+        "id": "scout:orfree-bc38ec6c2174476e",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocryphon of John, a 2nd-3rd century CE Gnostic text from the Nag Hammadi library discovered in 1945, describes the divine realm using complex emanations and symbolic names.",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bc38ec6c2174476e",
+        "url": "https://en.wikipedia.org/wiki/Apocryphon_of_John"
+      },
+      {
+        "id": "scout:orfree-0347e72f7cf774e2",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The pseudepigraphal Book of Enoch (c. 3rd–1st century BCE) describes the Watchers, angelic beings who descended to Mount Hermon and taught humanity forbidden arts; this mythic fram",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0347e72f7cf774e2",
+        "url": "https://en.wikipedia.org/wiki/List_of_Old_Testament_pseudepigrapha"
+      },
+      {
+        "id": "scout:orfree-913015034899e162",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Gospel of Thomas, a Nag Hammadi library text dated to the 1st or 2nd century CE, contains saying 113 where Jesus states that Mary Magdalene must become male to enter the kingdo",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-913015034899e162",
+        "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+      },
+      {
+        "id": "scout:orfree-07894915b25a7b53",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Enūma Eliš Babylonian creation myth (c. 18th–16th century BCE) describes Marduk splitting Tiamat's body to form the heavens and earth, linking apocryphal myth to ancient Near E",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-07894915b25a7b53",
+        "url": "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1"
+      },
+      {
+        "id": "scout:orfree-56a94833a6579877",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' outlines the monomyth, a narrative pattern found in apocryphal and mythic traditions worldwide, including the descent a",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-56a94833a6579877",
+        "url": "https://en.wikipedia.org/wiki/The_Hero_with_a_Thousand_Faces"
+      },
+      {
+        "id": "scout:orfree-910f389e820d01a9",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Apocalypse of Peter, a 2nd-century Christian apocryphal text discovered among the Nag Hammadi library codices (codex VII, found in 1945 near Nag Hammadi, Egypt), describes a vi",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-910f389e820d01a9",
+        "url": "https://en.wikipedia.org/wiki/Apocalypse_of_Peter"
+      },
+      {
+        "id": "scout:orfree-2bea4f3272c8c6bb",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Comparative mythology identifies shared structural motifs—such as the dying-and-rising god and flood narratives—across apocryphal texts like the Gospel of Philip and ancient Near E",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2bea4f3272c8c6bb",
+        "url": "https://en.wikipedia.org/wiki/Comparative_mythology"
+      },
+      {
+        "id": "scout:orfree-d6a971dc137dcc35",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Coptic Apocalypse of Paul is part of the Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, linking apocryphal texts to archaeological discovery.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d6a971dc137dcc35",
+        "url": "https://en.wikipedia.org/wiki/Coptic_Apocalypse_of_Paul"
+      },
+      {
+        "id": "scout:orfree-cdc89c6ead0b3e25",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Enuma Elish, the Babylonian creation epic compiled in the first millennium BCE, describes Marduk dividing Tiamat's body to create the heavens and earth, a cosmogony echoed in l",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-cdc89c6ead0b3e25",
+        "url": "https://en.wikipedia.org/wiki/Babylonian_religion"
+      },
+      {
+        "id": "scout:orfree-38307c552d6cc02a",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, contains the 'Apocryphon of John', which describes the Demiurge Yaldabaoth with a lion-faced ser",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-38307c552d6cc02a",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -138025,6 +139194,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9837a4391f58f2e8",
         "url": "https://en.wikipedia.org/wiki/Skinwalker_Ranch"
+      },
+      {
+        "id": "scout:orfree-e93784c5e97de050",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Jacques Vallée co-developed the Interdimensional Hypothesis (IDH), proposing UFO phenomena originate from other dimensions rather than extraterrestrial planets, detailed in his 197",
+        "parent": "subject:uap-strangeness:the-wikipedia-context-jacques",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e93784c5e97de050",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Vall%C3%A9e"
+      },
+      {
+        "id": "scout:orfree-8629c16a0c408b33",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, described nine crescent-shaped objects moving like saucers skipping on water, establishing the modern 'flying sauce",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8629c16a0c408b33",
+        "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+      },
+      {
+        "id": "scout:orfree-585cf6813adacf37",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Bentwaters and RAF Woodbridge reporting unexplained lights and a landed craft near Rendle",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-585cf6813adacf37",
+        "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -148840,6 +150042,182 @@
         "url": "https://en.wikipedia.org/wiki/Gnosticism"
       },
       {
+        "id": "scout:orfree-f4dbd004b458b7d6",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, Egypt.",
+        "parent": "subject:religion:egyptian-religion-afterlife",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f4dbd004b458b7d6",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:odm-f5c07e666682eff7",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Christianizing the Planetary Week and Globalizing the Seven-Day Cycle",
+        "parent": "subject:religion:early-christianity-scripture",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f5c07e666682eff7",
+        "url": "https://doi.org/10.1525/sla.2019.3.2.128"
+      },
+      {
+        "id": "scout:orfree-bdd574627d076b7a",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Corpus Hermeticum, a collection of Hermetic texts compiled in the 2nd or 3rd century CE, describes sacred geometry in the divine creation of the cosmos, linking religious philo",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bdd574627d076b7a",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-e245300c03667f19",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Gospel of Thomas, linking the corpus of Gnosticism to the archaeological corpus of ",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e245300c03667f19",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-d6c11e7a538dfca6",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Zoroastrianism's foundational text, the Avesta, was compiled during the Sassanid Empire (224–651 CE), linking the religion to the political history of ancient Persia.",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d6c11e7a538dfca6",
+        "url": "https://en.wikipedia.org/wiki/Zoroastrianism"
+      },
+      {
+        "id": "scout:orfree-8fa600ec597f6a71",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Pyramid Texts, carved in the pyramid of Unas at Saqqara during the Fifth Dynasty (c. 24th century BCE), are the oldest known religious writings from ancient Egypt.",
+        "parent": "subject:religion:egyptian-religion-afterlife",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8fa600ec597f6a71",
+        "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_religion"
+      },
+      {
+        "id": "scout:orfree-442b5e0e10679303",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Hermeticism, rooted in the writings attributed to Hermes Trismegistus (circa 2nd-3rd century CE), influenced Renaissance occult philosophy and shares the 'seal of Hermes' or caduce",
+        "parent": "subject:religion:the-corpus-hermeticum-he-writings",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-442b5e0e10679303",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:odm-e2d71a00015d5c38",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Reading Deuteronomy 16:20 in the frame of John Rawls' justice as fairness: Implications for social justice and political order in Nigeria",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e2d71a00015d5c38",
+        "url": "https://doi.org/10.4314/njrcs.v13i2.1"
+      },
+      {
+        "id": "scout:orfree-d0c49b773ee8dd1f",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Kabbalistic concept of the Tree of Life, with its ten sefirot and twenty-two connecting paths, maps directly onto the twenty-two letters of the Hebrew alphabet, a symbolic syst",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d0c49b773ee8dd1f",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:orfree-250ca504edc05224",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The ouroboros symbol appears in ancient Egyptian religion, specifically in the Enigmatic Book of the Netherworld found in the tomb of Tutankhamun (14th century BCE), linking the sy",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-250ca504edc05224",
+        "url": "https://en.wikipedia.org/wiki/Ouroboros"
+      },
+      {
+        "id": "scout:orfree-23f21a16ea3f9a44",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Wikipedia article 'Gnosticism' names the Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Egypt in 1945, including the Gospel of Thomas.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-23f21a16ea3f9a44",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
+        "id": "scout:orfree-fe26abbad675877f",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Babylonian creation epic Enuma Elish, preserved in the library of Ashurbanipal at Nineveh (7th century BCE), describes Marduk's rise to supremacy over the older Sumerian panthe",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fe26abbad675877f",
+        "url": "https://www.wikidata.org/wiki/Q797944"
+      },
+      {
+        "id": "scout:odm-b62e27f763f890c8",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Biblical Roots of Divine Simplicity",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b62e27f763f890c8",
+        "url": "https://doi.org/10.2307/j.ctt1tm7gkh.10"
+      },
+      {
+        "id": "scout:orfree-9667b4713d29571a",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Corpus Hermeticum, compiled in the 2nd century CE, links Hellenistic religion with Egyptian priestly traditions attributed to Hermes Trismegistus.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9667b4713d29571a",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
+        "id": "scout:orfree-dff8cc0849c09f89",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Ouroboros symbol appears in ancient Egyptian funerary texts and was adopted by Gnostic religions; its depiction in the 14th-century 'The Great Chronicle' links the symbol to re",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dff8cc0849c09f89",
+        "url": "https://en.wikipedia.org/wiki/Ouroboros"
+      },
+      {
+        "id": "scout:orfree-2779d4c6f46ec7c5",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Nag Hammadi library, a collection of Gnostic texts, was discovered in Egypt in 1945.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2779d4c6f46ec7c5",
+        "url": "https://en.wikipedia.org/wiki/Gnosticism"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -159609,6 +160987,28 @@
         "url": "https://en.wikipedia.org/wiki/Hans_Zimmer"
       },
       {
+        "id": "scout:odm-c41d32c5fc41d1e9",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Experiencia estética y formulación científica: el caso del Harmonices Mundi de Johannes Kepler",
+        "parent": "subject:music:acoustic-tuning-harmonics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c41d32c5fc41d1e9",
+        "url": "https://doi.org/10.3989/anuariomusical.2013.68.149"
+      },
+      {
+        "id": "scout:orfree-f2fac7fa7a5ab8f8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Jay-Z's 2017 album '4:44' features confessional lyrics addressing his infidelity and marital struggles with Beyoncé, marking a shift toward personal confession in mainstream pop hi",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f2fac7fa7a5ab8f8",
+        "url": "https://en.wikipedia.org/wiki/Jay-Z"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -164700,6 +166100,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-bba23f56b15e64a4",
         "url": "https://en.wikipedia.org/wiki/Quantum_mind"
+      },
+      {
+        "id": "scout:orfree-3782bd3064f52de7",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Isaac Newton wrote over a million words on alchemy, including his 1704 work Opticks which contains alchemical queries on the transmutation of matter and light.",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3782bd3064f52de7",
+        "url": "https://en.wikipedia.org/wiki/Alchemy"
+      },
+      {
+        "id": "scout:odm-2d2e071f5ac2cf12",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Thermodynamic behavior of a Penrose-tiling quasicrystal",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2d2e071f5ac2cf12",
+        "url": "https://doi.org/10.1103/physrevb.41.2469"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -170013,6 +171435,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-eb802bf2d4c6d8f9",
         "url": "https://en.wikipedia.org/wiki/Austin_Osman_Spare"
+      },
+      {
+        "id": "scout:orfree-acfd107f404a1863",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The 15th-century grimoire 'The Sworn Book of Honorius' (Liber Juratus) contains sigils and seals used in necromantic rituals to summon spirits, linking the practice of necromancy t",
+        "parent": "subject:sigil:symbols-heraldry-semiotics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-acfd107f404a1863",
+        "url": "https://en.wikipedia.org/wiki/Necromancy"
+      },
+      {
+        "id": "scout:orfree-692de5bd0b744cfc",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The Ouroboros, a sigil depicting a serpent eating its own tail, appears in alchemical texts such as the Chrysopoeia of Cleopatra, dating to late antiquity.",
+        "parent": "subject:sigil:symbols-heraldry-semiotics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-692de5bd0b744cfc",
+        "url": "https://en.wikipedia.org/wiki/Alchemy"
+      },
+      {
+        "id": "scout:orfree-b26a8639ee287150",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "John Dee's 16th-century Enochian magic system, recorded in his diaries, involved the creation and use of specific sigils for angelic communication, linking the sigil corpus to occu",
+        "parent": "subject:sigil:symbols-heraldry-semiotics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b26a8639ee287150",
+        "url": "https://en.wikipedia.org/wiki/John_Dee"
+      },
+      {
+        "id": "scout:orfree-95d0b211a1e8b2a2",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Katy Perry's 'Dark Horse' (2013) music video uses Egyptian iconography, including the Eye of Horus and hieroglyphic imagery, linking pop culture to ancient Egyptian religious symbo",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-95d0b211a1e8b2a2",
+        "url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29"
+      },
+      {
+        "id": "scout:orfree-34a740ed408f18e0",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The Greek Magical Papyri, dating from the 2nd century BCE to the 5th century CE, preserve sigils and invocations that syncretize Greek mythological figures such as Hecate with Egyp",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-34a740ed408f18e0",
+        "url": "https://en.wikipedia.org/wiki/Greek_mythology"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -178441,6 +179918,215 @@
         "url": "https://www.wikidata.org/wiki/Q1992642"
       },
       {
+        "id": "scout:orfree-47e0e92c50bae10d",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Anton LaVey founded the Church of Satan in San Francisco in 1966 and published The Satanic Bible in 1969, establishing a formal organization that links occult philosophy to modern ",
+        "parent": "subject:occult:mysticism-astral-occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-47e0e92c50bae10d",
+        "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+      },
+      {
+        "id": "scout:orfree-d4e990849b61e5f4",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Order of the Golden Dawn, founded in 1888, used Hermetic Qabalah and the Tree of Life as central occult frameworks, directly linking Judaic Kabbalah to Western ceremon",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d4e990849b61e5f4",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:orfree-3bf9ae1159e7c26c",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Chaos magic was formalized in the late 1970s by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' and 'Psychonaut', linking confessionals to occult.",
+        "parent": "subject:occult:mysticism-astral-occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3bf9ae1159e7c26c",
+        "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+      },
+      {
+        "id": "scout:orfree-63fa530405e84685",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The 1723 Constitutions of Freemasonry, compiled by Presbyterian minister James Anderson and published by Grand Lodge of England, codified Masonic ritual and symbolism used in occul",
+        "parent": "subject:occult:rosicrucian-secret-orders",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-63fa530405e84685",
+        "url": "https://en.wikipedia.org/wiki/Freemasonry"
+      },
+      {
+        "id": "scout:orfree-13d304a6ff83ce31",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's 1904 text 'The Book of the Law' (Liber AL vel Legis) claims to have been dictated to him by a non-corporeal entity named Aiwass in Cairo, Egypt, linking occult r",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-13d304a6ff83ce31",
+        "url": "https://en.wikipedia.org/wiki/Aleister_Crowley"
+      },
+      {
+        "id": "scout:orfree-72c6cdf48790a1d3",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Order of the Golden Dawn, founded in 1888, systematized ceremonial magic using Enochian magic derived from the 16th-century John Dee and Edward Kelley angelic conversa",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-72c6cdf48790a1d3",
+        "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+      },
+      {
+        "id": "scout:orfree-8b13434da1ce91e3",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The 16th-century occultist Heinrich Cornelius Agrippa wrote 'De Occulta Philosophia' (1533), which systematized necromantic rituals and sigils used to summon spirits.",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8b13434da1ce91e3",
+        "url": "https://en.wikipedia.org/wiki/Necromancy"
+      },
+      {
+        "id": "scout:orfree-6881511892fa4dee",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Helena Blavatsky co-founded the Theosophical Society in New York City in 1875; its teachings drew on Hindu and Buddhist concepts and helped shape modern occultism. Linked corpus: o",
+        "parent": "subject:occult:rosicrucian-secret-orders",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6881511892fa4dee",
+        "url": "https://en.wikipedia.org/wiki/Theosophy"
+      },
+      {
+        "id": "scout:orfree-1da1080b4908891f",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hermetic Qabalah maps the ten Sephiroth onto the Tree of Life, a diagram whose origins are traced to medieval Jewish mysticism such as the Zohar (13th century, attributed to Moses ",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1da1080b4908891f",
+        "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+      },
+      {
+        "id": "scout:orfree-72c417b0901b911d",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema in 1904 after claiming to receive 'The Book of the Law' from a non-physical entity named Aiwass in Cairo, Egypt.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-72c417b0901b911d",
+        "url": "https://en.wikipedia.org/wiki/Occult"
+      },
+      {
+        "id": "scout:orfree-8f9b900cccb4e1a9",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Ouroboros symbol appears in the 14th-century alchemical text 'The Chrysopoeia of Cleopatra', linking ancient Egyptian-Greek mystical imagery to the later development of Western",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8f9b900cccb4e1a9",
+        "url": "https://en.wikipedia.org/wiki/Ouroboros"
+      },
+      {
+        "id": "scout:orfree-ed879f76ce24f67a",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Malleus Maleficarum, written in 1486 by Heinrich Kramer and Jacob Sprenger, is named in the Witchcraft article, linking the occult corpus to the religion corpus.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ed879f76ce24f67a",
+        "url": "https://en.wikipedia.org/wiki/Witchcraft"
+      },
+      {
+        "id": "scout:orfree-876412885e1e07d6",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley founded Thelema after receiving 'The Book of the Law' (Liber AL vel Legis) in Cairo in April 1904, which he dictated from a non-corporeal entity named Aiwass over ",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-876412885e1e07d6",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-e9b218e3287202d9",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "John Dee and Edward Kelley claimed to receive the Enochian language through scrying sessions between 1582 and 1589, recording it in Dee's private diaries.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e9b218e3287202d9",
+        "url": "https://www.wikidata.org/wiki/Q1115585"
+      },
+      {
+        "id": "scout:orfree-a9e9834b6a126998",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Order of the Golden Dawn's Second Order, the Rosae Rubeae et Aureae Crucis, taught alchemy and scrying; Aleister Crowley, a member of the Golden Dawn, later founded Th",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a9e9834b6a126998",
+        "url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn"
+      },
+      {
+        "id": "scout:orfree-1c29c2f452a30eff",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Zohar, a foundational Kabbalistic text attributed to the 2nd-century sage Shimon bar Yochai, was first published in the 13th century by Moses de León in Spain, linking Jewish m",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1c29c2f452a30eff",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:orfree-49ce9fc0932b7b53",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Liber AL vel Legis (The Book of the Law), dictated in Cairo in April 1904, contains the central Thelemic law 'Do what thou wilt shall be the whole of the Law' in",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-49ce9fc0932b7b53",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-d4e7cd7097ae323a",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Witch of Endor, described in the First Book of Samuel (circa 630-540 BCE), is a biblical figure associated with necromancy, linking the occult practice to ancient religious nar",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d4e7cd7097ae323a",
+        "url": "https://en.wikipedia.org/wiki/Necromancy"
+      },
+      {
+        "id": "scout:orfree-dbdca18a9134be25",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Sworn Book of Honorius is a medieval grimoire attributed to Honorius of Thebes, and its association with the Theban alphabet links occult ritual practice to the history of esot",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dbdca18a9134be25",
+        "url": "https://en.wikipedia.org/wiki/The_Sworn_Book_of_Honorius"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -185195,6 +186881,50 @@
         "url": "https://www.wikidata.org/wiki/Q145780"
       },
       {
+        "id": "scout:orfree-d1987089637f7420",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Mithraic Liturgy, a text found in the Paris Magical Papyrus (PGM IV.475-829), describes a seven-grade heavenly ascent through planetary spheres that parallels the seven grades ",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d1987089637f7420",
+        "url": "https://en.wikipedia.org/wiki/Mithraism"
+      },
+      {
+        "id": "scout:orfree-dc64c5efa3c3f483",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Newgrange, built c. 3200 BCE in County Meath, Ireland, features a roof-box aligned to the winter solstice sunrise, demonstrating Neolithic sacred-geometry principles also found at ",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dc64c5efa3c3f483",
+        "url": "https://en.wikipedia.org/wiki/Newgrange"
+      },
+      {
+        "id": "scout:orfree-cfd898611659d1bf",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Sumerian King List records that kingship descended from heaven at Eridu before the Flood, a divine-origin narrative echoed in apocryphal traditions of antediluvian patriarchs.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-cfd898611659d1bf",
+        "url": "https://en.wikipedia.org/wiki/Sumerian_religion"
+      },
+      {
+        "id": "scout:orfree-ba23d73743e55c65",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Machu Picchu was built in the 15th century as an estate for the Inca emperor Pachacuti and was abandoned around the time of the Spanish conquest in the 1530s.",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ba23d73743e55c65",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -188231,6 +189961,17 @@
         "url": "https://en.wikipedia.org/wiki/Cymatics"
       },
       {
+        "id": "scout:orfree-3b718774ed1074be",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "The 1717 Premier Grand Lodge of England, founded at the Goose and Gridiron Ale House in London, adopted the 47th Problem of Euclid as a Masonic symbol, linking Masonic ritual to sa",
+        "parent": "subject:sacred-geometry:premier-grand-lodge",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3b718774ed1074be",
+        "url": "https://en.wikipedia.org/wiki/Freemasonry"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -190913,6 +192654,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cc706a81e7b15790",
         "url": "https://doi.org/10.31390/gradschool_dissertations.5566"
+      },
+      {
+        "id": "scout:orfree-3e33d47decc2be1d",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "In 1991, Doug Bower and Dave Chorley publicly confessed to creating crop circles in England since 1978 using planks and rope, a confession that links the crop circle phenomenon to ",
+        "parent": "subject:high-strangeness:doug-bower",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3e33d47decc2be1d",
+        "url": "https://en.wikipedia.org/wiki/Crop_circle"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -194022,7 +195774,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:502048a785b9a7cd",
           "corpus_web.db · web_scout_facts · orfree-7fce417bcccfed62",
@@ -194031,7 +195783,7 @@
           "corpus_web.db · web_scout_facts · orfree-cc858ba284dc3643",
           "corpus_web.db · web_scout_facts · orfree-78bb3256a69f5744"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L200",
@@ -194781,14 +196533,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (high-strangeness <-> uap-strangeness) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> uap-strangeness) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9d1825d3836e50d0",
           "corpus_web.db · web_scout_facts · orfree-00b983f2b639e3e8",
           "corpus_web.db · web_scout_facts · orfree-0098d981c8f5ed11",
-          "corpus_web.db · web_scout_facts · orfree-3afdff848304bb50"
+          "corpus_web.db · web_scout_facts · orfree-3afdff848304bb50",
+          "corpus_web.db · web_scout_facts · orfree-3e33d47decc2be1d"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L249",
@@ -199204,7 +200957,7 @@
         "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b74fdf6d3b3cc9bf",
-          "corpus_web.db · web_scout_facts · orfree-fc7d5adb6e4c790d"
+          "corpus_web.db · web_scout_facts · orfree-d1987089637f7420"
         ],
         "fact_count": 1
       },
@@ -208846,7 +210599,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 16 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5d169682bea5044f",
           "corpus_web.db · web_scout_facts · orfree-e92b14375f057e17",
@@ -208855,7 +210608,7 @@
           "corpus_web.db · web_scout_facts · orfree-0f76907609f7c18a",
           "corpus_web.db · web_scout_facts · orfree-406046f7937081c1"
         ],
-        "fact_count": 15
+        "fact_count": 16
       },
       {
         "id": "L1160",
@@ -209058,7 +210811,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a06113be4796f6d3",
           "corpus_web.db · web_scout_facts · orfree-bba2bf08ef6366d1",
@@ -209067,7 +210820,7 @@
           "corpus_web.db · web_scout_facts · orfree-dc9ce75d557f7281",
           "corpus_web.db · web_scout_facts · orfree-22d389c782ba196a"
         ],
-        "fact_count": 8
+        "fact_count": 10
       },
       {
         "id": "L1173",
@@ -209497,7 +211250,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 18 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9181f4008c2a604f",
           "corpus_web.db · web_scout_facts · orfree-aa069c27ff4a4ec6",
@@ -209506,7 +211259,7 @@
           "corpus_web.db · web_scout_facts · orfree-01ccf57202714976",
           "corpus_web.db · web_scout_facts · orfree-1ee5c132757d6c24"
         ],
-        "fact_count": 17
+        "fact_count": 18
       },
       {
         "id": "L1201",
@@ -211741,7 +213494,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:66a99b68b8f10b69",
           "corpus_web.db · web_scout_facts · orfree-240df593b0cba897",
@@ -211750,7 +213503,7 @@
           "corpus_web.db · web_scout_facts · orfree-7a625b3963191efd",
           "corpus_web.db · web_scout_facts · orfree-8a0a5809c1ab5229"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L1346",
@@ -213162,7 +214915,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:dbceceb7869281e5",
           "corpus_web.db · web_scout_facts · orfree-86cd76801a27676c",
@@ -213171,7 +214924,7 @@
           "corpus_web.db · web_scout_facts · orfree-32f4febca2c32405",
           "corpus_web.db · web_scout_facts · orfree-c5415c038211f3bb"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L1436",
@@ -213502,14 +215255,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:18cf649b901b0dce",
           "corpus_web.db · web_scout_facts · orfree-937699e9c69a1a37",
           "corpus_web.db · web_scout_facts · orfree-4938f9a9a63a35c6",
-          "corpus_web.db · web_scout_facts · orfree-9e07108a9199b2fb"
+          "corpus_web.db · web_scout_facts · orfree-9e07108a9199b2fb",
+          "corpus_web.db · web_scout_facts · orfree-72c6cdf48790a1d3"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L1458",
@@ -215465,7 +217219,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f7112834e105963d",
           "corpus_web.db · web_scout_facts · orfree-8db3ece1166359ff",
@@ -215474,7 +217228,7 @@
           "corpus_web.db · web_scout_facts · orfree-b1ab9714485ff002",
           "corpus_web.db · web_scout_facts · orfree-1b22a1d1fddbc5e6"
         ],
-        "fact_count": 13
+        "fact_count": 14
       },
       {
         "id": "L1584",
@@ -216108,13 +217862,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:25b456c6c402ddfa",
           "corpus_web.db · web_scout_facts · orfree-fbe9686d957d0efa",
-          "corpus_web.db · web_scout_facts · orfree-c8a12bcb2df0a82d"
+          "corpus_web.db · web_scout_facts · orfree-c8a12bcb2df0a82d",
+          "corpus_web.db · web_scout_facts · orfree-6881511892fa4dee"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L1625",
@@ -216944,7 +218699,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:334a6a4a3620c1d7",
           "corpus_web.db · web_scout_facts · orfree-0571e903df58b648",
@@ -216953,7 +218708,7 @@
           "corpus_web.db · web_scout_facts · orfree-f8df5e6b55810f65",
           "corpus_web.db · web_scout_facts · orfree-b1bc8f10f4379d2e"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L1679",
@@ -217010,7 +218765,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c5ca127b00468a98",
           "corpus_web.db · web_scout_facts · orfree-9ee3a771109d448f",
@@ -217019,7 +218774,7 @@
           "corpus_web.db · web_scout_facts · orfree-229befa2f5d83eb1",
           "corpus_web.db · web_scout_facts · orfree-7447194e6b6faf3e"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L1683",
@@ -217328,7 +219083,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 31 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 32 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d2f700058d67b7e3",
           "corpus_web.db · web_scout_facts · orfree-9cf1608402e45b67",
@@ -217337,7 +219092,7 @@
           "corpus_web.db · web_scout_facts · orfree-7deecf79057e75c9",
           "corpus_web.db · web_scout_facts · orfree-8b0e9e8264e00249"
         ],
-        "fact_count": 31
+        "fact_count": 32
       },
       {
         "id": "L1703",
@@ -219009,7 +220764,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:0a81b0eb4e77e6ed",
           "corpus_web.db · web_scout_facts · orfree-032765bd85d0a1e5",
@@ -219018,7 +220773,7 @@
           "corpus_web.db · web_scout_facts · orfree-20e30074b07bb44a",
           "corpus_web.db · web_scout_facts · orfree-0eedce0339a19a6b"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L1811",
@@ -219151,7 +220906,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1d4a5ce9fca0d244",
           "corpus_web.db · web_scout_facts · orfree-0942458ceb3f80c7",
@@ -219160,7 +220915,7 @@
           "corpus_web.db · web_scout_facts · orfree-42573c82af1b0497",
           "corpus_web.db · web_scout_facts · orfree-d12f7c35c91e8df7"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L1820",
@@ -219316,12 +221071,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5d1ceb0618fd85c9",
-          "corpus_web.db · web_scout_facts · orfree-0d817474a003e777"
+          "corpus_web.db · web_scout_facts · orfree-0d817474a003e777",
+          "corpus_web.db · web_scout_facts · orfree-63fa530405e84685"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L1830",
@@ -228841,14 +230597,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2449d59086f81e2c",
           "corpus_web.db · web_scout_facts · orfree-0e5f6233fe3f6a65",
           "corpus_web.db · web_scout_facts · orfree-18f1dbd16d33125e",
-          "corpus_web.db · web_scout_facts · orfree-527f5d92ea7daf15"
+          "corpus_web.db · web_scout_facts · orfree-527f5d92ea7daf15",
+          "corpus_web.db · web_scout_facts · orfree-f2fac7fa7a5ab8f8"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L2451",
@@ -230276,7 +232033,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 19 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 21 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:903f9a1e83551f02",
           "corpus_web.db · web_scout_facts · odm-93e336bdf74d02fd",
@@ -230285,7 +232042,7 @@
           "corpus_web.db · web_scout_facts · orfree-24e08d24835d08a9",
           "corpus_web.db · web_scout_facts · odm-00df64f250a22baf"
         ],
-        "fact_count": 19
+        "fact_count": 21
       },
       {
         "id": "L2542",
@@ -232516,7 +234273,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b6a797f313e9b260",
           "corpus_web.db · web_scout_facts · orfree-0aff4f4bd684286f",
@@ -232525,7 +234282,7 @@
           "corpus_web.db · web_scout_facts · orfree-79e156797e4bef07",
           "corpus_web.db · web_scout_facts · orfree-af7f564497d425ec"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L2689",
@@ -237302,13 +239059,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6926c07fb045c52f",
           "corpus_web.db · web_scout_facts · orfree-45e729b3a8a7fc79",
-          "corpus_web.db · web_scout_facts · orfree-27edae57d727654c"
+          "corpus_web.db · web_scout_facts · orfree-27edae57d727654c",
+          "corpus_web.db · web_scout_facts · orfree-5e58f2d454cbcca7"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3004",
@@ -239361,12 +241119,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:dd1aa0ec3d321097",
-          "corpus_web.db · web_scout_facts · odm-5539b0c6fd45d7cf"
+          "corpus_web.db · web_scout_facts · odm-5539b0c6fd45d7cf",
+          "corpus_web.db · web_scout_facts · odm-85b5dca5ac1dc155"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3140",
@@ -239421,12 +241180,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f28faee15cf64260",
-          "corpus_web.db · web_scout_facts · orfree-6b440ea77262baf0"
+          "corpus_web.db · web_scout_facts · orfree-6b440ea77262baf0",
+          "corpus_web.db · web_scout_facts · orfree-72d23924671aca49"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3144",
@@ -239500,6 +241260,142 @@
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9d51e53fb2ebcdf7",
           "corpus_web.db · web_scout_facts · orfree-ef58e34bddf31d76"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3149",
+        "a": "subject:deep-history:freemasonry",
+        "b": "subject:sacred-geometry:premier-grand-lodge",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4e82c6e8980d5d68",
+          "corpus_web.db · web_scout_facts · orfree-f8ff773cf50fb801"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3150",
+        "a": "subject:music:acoustic-tuning-harmonics",
+        "b": "subject:science:astrophysics-exoplanets-johannes",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f5f075aa7811e525",
+          "corpus_web.db · web_scout_facts · odm-c41d32c5fc41d1e9"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3151",
+        "a": "subject:religion:early-christianity-scripture",
+        "b": "subject:history:the-alchemy",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7ccbe87fdd7cf56d",
+          "corpus_web.db · web_scout_facts · odm-f5c07e666682eff7"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3152",
+        "a": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "b": "subject:uap-strangeness:the-beast",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:48dc731679880803",
+          "corpus_web.db · web_scout_facts · orfree-0347e72f7cf774e2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3153",
+        "a": "subject:sacred-geometry:premier-grand-lodge",
+        "b": "subject:occult:ceremonial-magic-grimoir-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:15a3c5421b7fadc5",
+          "corpus_web.db · web_scout_facts · orfree-3b718774ed1074be"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3154",
+        "a": "subject:religion:the-corpus-hermeticum-he-writings",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9a48187362344bc4",
+          "corpus_web.db · web_scout_facts · orfree-442b5e0e10679303"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3155",
+        "a": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "b": "subject:sigil:the-nag-hammadi",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:85afa0de8f46e2ec",
+          "corpus_web.db · web_scout_facts · orfree-56427fcae464fdb6",
+          "corpus_web.db · web_scout_facts · orfree-bc38ec6c2174476e"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3156",
+        "a": "subject:consciousness:philosophy-of-mind-panpsychism",
+        "b": "subject:uap-strangeness:the-beast",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c58fd9a3b4d0e7b3",
+          "corpus_web.db · web_scout_facts · orfree-d0f7b1b83082f445"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3157",
+        "a": "subject:apocrypha-myth:book-of-enoch-watchers-a-describes",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:cc28a2fc3a6e38ce",
+          "corpus_web.db · web_scout_facts · orfree-fc05051a7c25c5b6"
         ],
         "fact_count": 1
       }
@@ -239608,16 +241504,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 325,
+    "subjects": 326,
     "micro_corpora": 1064,
     "sub_corpora": 270,
     "micro_corpora_promoted": 1333,
     "sub_corpora_spawned": 269,
     "topic_splits": 647,
-    "cross_corpus_edges": 3074,
-    "cross_corpus_edges_candidate": 3066,
+    "cross_corpus_edges": 3083,
+    "cross_corpus_edges_candidate": 3075,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-24T18:54:53Z"
+    "last_growth_at": "2026-12-24T19:24:54Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -239626,633 +241522,604 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1453,
-    "graded_scout_fact_nodes_added": 6308,
-    "graded_scout_fact_nodes_nested": 6304,
-    "living_collision_links_added": 3026,
+    "living_doctrine_nodes_added": 1454,
+    "graded_scout_fact_nodes_added": 6387,
+    "graded_scout_fact_nodes_nested": 6341,
+    "living_collision_links_added": 3035,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-24 2:00 PM ET",
-    "previous_snapshot_et": "2026-12-24 1:30 PM ET",
-    "next_scheduled_et": "2026-12-24 2:30 PM ET",
+    "last_pulse_et": "2026-12-24 2:30 PM ET",
+    "previous_snapshot_et": "2026-12-24 2:00 PM ET",
+    "next_scheduled_et": "2026-12-24 3:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 28,
-      "new_sub_nodes": 90,
+      "new_bridges": 9,
+      "new_sub_nodes": 80,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 119,
-      "new_subjects": 7,
-      "micro_corpora_promoted": 4,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 3,
-      "cross_corpus_edges": 28
+      "total_changes": 90,
+      "new_subjects": 1,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 9
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wikipedia-bridge-intelli-structure",
-        "label": "Wikipedia: Bridge: Intelligence: Structure",
+        "id": "node:subject:sacred-geometry:premier-grand-lodge",
+        "label": "Premier Grand Lodge",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wikipedia-bridge-intelli-freemasonry",
-        "label": "Wikipedia: Bridge: Intelligence: Freemasonry",
+        "id": "node:scout:odm-ef99c21cb0421663",
+        "label": "Surface code model for Fibonacci helical pathways of the Orch OR microtubule",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wikipedia-bridge-intelli-community",
-        "label": "Wikipedia: Bridge: Intelligence: Community",
+        "id": "node:scout:odm-85b5dca5ac1dc155",
+        "label": "Default mode network activation and Transcendental Meditation practice: Focused Attention or Automatic Self-transcending?",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:sam-parnia",
-        "label": "Sam Parnia",
+        "id": "node:scout:orfree-d0f7b1b83082f445",
+        "label": "The hard problem of consciousness, formulated by David Chalmers in 1995, addresses the explanatory gap between physical processes and subjective experience, relevant to UAP encount",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:the-nag-hammadi",
-        "label": "The Nag Hammadi",
+        "id": "node:scout:odm-8751d5444fb7bb98",
+        "label": "An architectural model of conscious and unconscious brain functions: Global Workspace Theory and IDA",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:the-cryptid-tourist",
-        "label": "The Cryptid Tourist",
+        "id": "node:scout:odm-9f40091e5247c924",
+        "label": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:hans-zimmer",
-        "label": "Hans Zimmer",
+        "id": "node:scout:orfree-fd83dc8396b5a675",
+        "label": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers such as Ingo Swann and Pat Price to gathe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sacred-geometry:hans-jenny",
-        "label": "Hans Jenny",
+        "id": "node:scout:odm-2ed446a08211ec08",
+        "label": "Brain scans reveal how LSD affects consciousness",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b5ffdd10ffec0561",
-        "label": "David Chalmers formulated the hard problem of consciousness in his 1995 paper \"Facing Up to the Problem of Consciousness\" and 1996 book The Conscious Mind, linking the consciousnes",
+        "id": "node:scout:odm-48a9bd60f1b8ab56",
+        "label": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-009dcb9d4ef25b86",
-        "label": "The AWARE study (AWAreness during REsuscitation), led by Sam Parnia and published in Resuscitation in 2014, tested whether conscious awareness persists during cardiac arrest by pla",
+        "id": "node:scout:odm-19c86b8ea50a034d",
+        "label": "Failure and Success of the Project STARGATE to Develop the Remote Viewing Capacity",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-50e41ce005f873cf",
-        "label": "Near-death studies researcher Bruce Greyson at the University of Virginia Division of Perceptual Studies, founded in 1967 by Ian Stevenson, links the science corpus to consciousnes",
+        "id": "node:scout:odm-d5e4604fe025365d",
+        "label": "A case study of a meditation-induced altered state: increased overall gamma synchronization",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-bbe456bc8820ed56",
-        "label": "Neuroscientist Giulio Tononi's Integrated Information Theory (IIT), developed from 2004 onward, proposes that consciousness emerges from the causal properties of complex neural net",
+        "id": "node:scout:orfree-700c06aa06895559",
+        "label": "The U.S. government's Stargate Project (1970s-1995) investigated remote viewing and out-of-body experiences for intelligence gathering, linking sigil to consciousness.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5539b0c6fd45d7cf",
-        "label": "Magnetoencephalographic alpha band connectivity reveals differential default mode network interactions during focused attention and open monitoring meditation",
+        "id": "node:scout:orfree-65400577644d45e3",
+        "label": "The 1975 book Life After Life by Raymond Moody, published by Bantam Books, documented near-death experiences and helped popularize the NDE phenomenon in American culture.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e5c64ffee3cdc10a",
-        "label": "David Chalmers formulated the hard problem of consciousness in his 1995 paper 'Facing Up to the Problem of Consciousness' and his 1996 book The Conscious Mind, distinguishing it fr",
+        "id": "node:scout:orfree-56427fcae464fdb6",
+        "label": "The Apocryphon of John, a 2nd-3rd century Sethian Gnostic text found in the Nag Hammadi library (Codex II, discovered 1945), describes the divine realm using the sigil-like symbol ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-6a610a3a7113d9a7",
-        "label": "Orchestrated Reduction of Quantum Coherence in Brain Microtubules: A Model for Consciousness",
+        "id": "node:scout:orfree-5e58f2d454cbcca7",
+        "label": "The apocryphal Book of Enoch (circa 3rd–2nd century BCE) describes the Watchers, fallen angels who descended to Mount Hermon and taught humanity forbidden knowledge, linking the fa",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1d044443198bb3eb",
-        "label": "The Nag Hammadi library, discovered in Egypt in 1945, contains Gnostic texts such as the Apocryphon of John which describe the Archons as rulers of the material world created by th",
+        "id": "node:scout:orfree-fc05051a7c25c5b6",
+        "label": "The Táin Bó Cúailnge, preserved in the 12th-century CE Lebor na hUidre (Book of the Dun Cow), describes the Ulster hero Cú Chulainn's warp-spasm (ríastrad), a bodily distortion com",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-344729f051d733ac",
-        "label": "Apollodorus's 'Bibliotheca' (2nd century CE) is a surviving Greek mythographic text that systematizes myths of gods and heroes, linking Greek mythology to apocryphal and mythograph",
+        "id": "node:scout:orfree-72d23924671aca49",
+        "label": "The Apocalypse of Adam (1st-3rd century CE, Nag Hammadi Codex V) describes Adam receiving a revelation about thirteen kingdoms and a great illuminator, a cosmological schema compar",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8da9e8ffd8bf40ad",
-        "label": "Hesiod's Theogony, composed circa 700 BCE, describes the Titanomachy, linking apocrypha-myth to ancient-history.",
+        "id": "node:scout:orfree-bc38ec6c2174476e",
+        "label": "The Apocryphon of John, a 2nd-3rd century CE Gnostic text from the Nag Hammadi library discovered in 1945, describes the divine realm using complex emanations and symbolic names.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-486824407f739d54",
-        "label": "The Gnostic figure Sophia appears in apocryphal texts such as the Apocryphon of John, part of the Nag Hammadi library discovered in 1945.",
+        "id": "node:scout:orfree-0347e72f7cf774e2",
+        "label": "The pseudepigraphal Book of Enoch (c. 3rd–1st century BCE) describes the Watchers, angelic beings who descended to Mount Hermon and taught humanity forbidden arts; this mythic fram",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a99285930c8f1a68",
-        "label": "The Samudra Manthana (churning of the ocean of milk) is a Puranic myth in which Vishnu takes the Kurma avatar to support Mount Mandara, linking Hindu apocryphal cosmology to sacred",
+        "id": "node:scout:orfree-913015034899e162",
+        "label": "The Gospel of Thomas, a Nag Hammadi library text dated to the 1st or 2nd century CE, contains saying 113 where Jesus states that Mary Magdalene must become male to enter the kingdo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-6b440ea77262baf0",
-        "label": "The Apocalypse of Adam, a Sethian Gnostic tractate from the Nag Hammadi library (NHC V,5) dated to the 1st-2nd century CE, describes thirteen heavenly kingdoms and their angels, li",
+        "id": "node:scout:orfree-07894915b25a7b53",
+        "label": "The Enūma Eliš Babylonian creation myth (c. 18th–16th century BCE) describes Marduk splitting Tiamat's body to form the heavens and earth, linking apocryphal myth to ancient Near E",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-36011b6ab725cf28",
-        "label": "The Gospel of Thomas, a New Testament apocryphal text dated by many scholars to the 1st or 2nd century CE, contains Saying 112 in which Jesus says, \"Whoever finds the world and fin",
+        "id": "node:scout:orfree-56a94833a6579877",
+        "label": "Joseph Campbell's 1949 book 'The Hero with a Thousand Faces' outlines the monomyth, a narrative pattern found in apocryphal and mythic traditions worldwide, including the descent a",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-27edae57d727654c",
-        "label": "The apocryphal Book of Enoch (3rd–2nd century BCE) describes the Watchers, angels who descended to Mount Hermon and took human wives, producing the Nephilim.",
+        "id": "node:scout:orfree-910f389e820d01a9",
+        "label": "The Apocalypse of Peter, a 2nd-century Christian apocryphal text discovered among the Nag Hammadi library codices (codex VII, found in 1945 near Nag Hammadi, Egypt), describes a vi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-daa4f18ce81338fe",
-        "label": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the apocryphal 'First Apocalypse of James', linking the apocrypha-myth corpus to ancient-history throu",
+        "id": "node:scout:orfree-2bea4f3272c8c6bb",
+        "label": "Comparative mythology identifies shared structural motifs—such as the dying-and-rising god and flood narratives—across apocryphal texts like the Gospel of Philip and ancient Near E",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-2fd622320da6b385",
-        "label": "Hop-2 bridge 'Organizational structure of the Central Intelligence Agency' links to 'Office of Strategic Services' on Wikipedia: Evaluation techniques for the CIA's World War II pr",
+        "id": "node:scout:orfree-d6a971dc137dcc35",
+        "label": "The Coptic Apocalypse of Paul is part of the Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, linking apocryphal texts to archaeological discovery.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8f27de4dd89cf162",
-        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, popularized the term \"flying saucer\" and launched the modern UFO era, linking personal witness testimony to ",
+        "id": "node:scout:orfree-cdc89c6ead0b3e25",
+        "label": "The Enuma Elish, the Babylonian creation epic compiled in the first millennium BCE, describes Marduk dividing Tiamat's body to create the heavens and earth, a cosmogony echoed in l",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a581790efbadc00a",
-        "label": "The Robertson Panel, convened by the CIA in January 1953 under physicist H. P. Robertson, concluded that UFOs were not a direct threat but could overwhelm military communications d",
+        "id": "node:scout:orfree-38307c552d6cc02a",
+        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, contains the 'Apocryphon of John', which describes the Demiurge Yaldabaoth with a lion-faced ser",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-9837a4391f58f2e8",
-        "label": "'National Institute for Discovery Science' is named in the Wikipedia article 'Skinwalker Ranch': Alexander, who characterized the National Institute for Discovery Science (NIDSci) ",
+        "id": "node:scout:orfree-e93784c5e97de050",
+        "label": "Jacques Vallée co-developed the Interdimensional Hypothesis (IDH), proposing UFO phenomena originate from other dimensions rather than extraterrestrial planets, detailed in his 197",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e18ded796f157541",
-        "label": "The Maya religion's sacred text, the Popol Vuh, describes the Hero Twins' descent into Xibalba, a mythic underworld that archaeologists link to the cave systems of the Yucatán Peni",
+        "id": "node:scout:orfree-8629c16a0c408b33",
+        "label": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, described nine crescent-shaped objects moving like saucers skipping on water, establishing the modern 'flying sauce",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-fbd0a4a0ca9c757a",
-        "label": "The Coligny calendar (2nd century CE), a bronze lunisolar inscription found in Ain, France, structures Celtic religious festivals by lunar months, linking material archaeology to s",
+        "id": "node:scout:orfree-585cf6813adacf37",
+        "label": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Bentwaters and RAF Woodbridge reporting unexplained lights and a landed craft near Rendle",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d085a17480d70e64",
-        "label": "In 1692, Salem witch trials examiner Cotton Mather wrote 'The Wonders of the Invisible World,' defending the use of spectral evidence and linking the trials to a broader Puritan re",
+        "id": "node:scout:orfree-f4dbd004b458b7d6",
+        "label": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-corporeal entity named Aiwass in Cairo, Egypt.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-198a7f8ef265751c",
-        "label": "The Zohar, a foundational Kabbalistic text first circulated in 13th-century Spain by Moses de León, describes the ten Sephirot as divine emanations, a structure later adopted by oc",
+        "id": "node:scout:odm-f5c07e666682eff7",
+        "label": "Christianizing the Planetary Week and Globalizing the Seven-Day Cycle",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b3082b82dad358cc",
-        "label": "The Roman imperial cult deified emperors such as Augustus (divus Augustus, consecrated 14 CE), creating state-sanctioned divine honors that parallel later religious veneration of s",
+        "id": "node:scout:orfree-bdd574627d076b7a",
+        "label": "The Corpus Hermeticum, a collection of Hermetic texts compiled in the 2nd or 3rd century CE, describes sacred geometry in the divine creation of the cosmos, linking religious philo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7d1bbb8a37abefb4",
-        "label": "Manichaeism was founded by the prophet Mani in the Sasanian Empire during the 3rd century CE (c. 240–270 CE), synthesizing Christian, Buddhist, and Zoroastrian elements.",
+        "id": "node:scout:orfree-e245300c03667f19",
+        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in 1945, includes the Gospel of Thomas, linking the corpus of Gnosticism to the archaeological corpus of ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-586da6cef371dc5d",
-        "label": "Aleister Crowley's Liber AL vel Legis (The Book of the Law), dictated in Cairo in April 1904, contains the central Thelemic law 'Do what thou wilt shall be the whole of the Law' (L",
+        "id": "node:scout:orfree-d6c11e7a538dfca6",
+        "label": "Zoroastrianism's foundational text, the Avesta, was compiled during the Sassanid Empire (224–651 CE), linking the religion to the political history of ancient Persia.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2888e4273c3cf33b",
-        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in Upper Egypt in 1945, includes the 'Apocryphon of John,' which describes the demiurge Yaldabaoth and links Gnost",
+        "id": "node:scout:orfree-8fa600ec597f6a71",
+        "label": "The Pyramid Texts, carved in the pyramid of Unas at Saqqara during the Fifth Dynasty (c. 24th century BCE), are the oldest known religious writings from ancient Egypt.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-178b626670c403c6",
-        "label": "Aleister Crowley founded Thelema in 1904 after claiming to receive The Book of the Law from a non-physical entity named Aiwass in Cairo; the religion's central ritual text, Liber A",
+        "id": "node:scout:orfree-442b5e0e10679303",
+        "label": "Hermeticism, rooted in the writings attributed to Hermes Trismegistus (circa 2nd-3rd century CE), influenced Renaissance occult philosophy and shares the 'seal of Hermes' or caduce",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ef58e34bddf31d76",
-        "label": "Helena Blavatsky's Theosophical Society was founded in New York City in 1875, and its early doctrines drew directly on Neoplatonism and the Egyptian Hermetic tradition, connecting ",
+        "id": "node:scout:odm-e2d71a00015d5c38",
+        "label": "Reading Deuteronomy 16:20 in the frame of John Rawls' justice as fairness: Implications for social justice and political order in Nigeria",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2f05c185c1d71467",
-        "label": "The Nag Hammadi library, a collection of Gnostic texts discovered in 1945 near Nag Hammadi, Egypt, includes the Apocryphon of John, which describes the demiurge Yaldabaoth as a bli",
+        "id": "node:scout:orfree-d0c49b773ee8dd1f",
+        "label": "The Kabbalistic concept of the Tree of Life, with its ten sefirot and twenty-two connecting paths, maps directly onto the twenty-two letters of the Hebrew alphabet, a symbolic syst",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d12f7c35c91e8df7",
-        "label": "The Nag Hammadi library, a collection of Gnostic texts including the Gospel of Thomas, was discovered in 1945 near Nag Hammadi, Egypt.",
+        "id": "node:scout:orfree-250ca504edc05224",
+        "label": "The ouroboros symbol appears in ancient Egyptian religion, specifically in the Enigmatic Book of the Netherworld found in the tomb of Tutankhamun (14th century BCE), linking the sy",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-dcca2042ac508c48",
-        "label": "Black Sabbath's 1970 self-titled debut album features the track \"N.I.B.,\" whose lyrics are written from the perspective of Lucifer, directly engaging with apocryphal and mythologic",
+        "id": "node:scout:orfree-23f21a16ea3f9a44",
+        "label": "The Wikipedia article 'Gnosticism' names the Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Egypt in 1945, including the Gospel of Thomas.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-32ed83f8cd6afba5",
-        "label": "Juicy J co-wrote and produced Katy Perry's 2013 single 'Dark Horse', linking the music corpus to pop culture through a Billboard Hot 100 number-one hit.",
+        "id": "node:scout:orfree-fe26abbad675877f",
+        "label": "The Babylonian creation epic Enuma Elish, preserved in the library of Ashurbanipal at Nineveh (7th century BCE), describes Marduk's rise to supremacy over the older Sumerian panthe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-36f005e9768d11fa",
-        "label": "David Bowie's 1976 album 'Station to Station' features the occult symbol of the Tree of Life on its inner sleeve and references Kabbalah in its lyrics, linking music to sacred-geom",
+        "id": "node:scout:odm-b62e27f763f890c8",
+        "label": "Biblical Roots of Divine Simplicity",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c80cc5415d929c89",
-        "label": "Nine Inch Nails' 1994 album The Downward Spiral features the track 'Heresy', which samples a 1977 speech by Anton LaVey, founder of the Church of Satan, linking industrial music to",
+        "id": "node:scout:orfree-9667b4713d29571a",
+        "label": "The Corpus Hermeticum, compiled in the 2nd century CE, links Hellenistic religion with Egyptian priestly traditions attributed to Hermes Trismegistus.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3cb5ce2e870e600b",
-        "label": "David Bowie's 1976 album 'Station to Station' features the occult sigil of the Tree of Life on its inner sleeve and references Kabbalistic themes in its lyrics.",
+        "id": "node:scout:orfree-dff8cc0849c09f89",
+        "label": "The Ouroboros symbol appears in ancient Egyptian funerary texts and was adopted by Gnostic religions; its depiction in the 14th-century 'The Great Chronicle' links the symbol to re",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9bb554ceb8b4083d",
-        "label": "Aleister Crowley's Thelemic philosophy influenced Led Zeppelin guitarist Jimmy Page, who purchased Crowley's Boleskine House and incorporated occult symbolism into the band's music",
+        "id": "node:scout:orfree-2779d4c6f46ec7c5",
+        "label": "The Nag Hammadi library, a collection of Gnostic texts, was discovered in Egypt in 1945.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a79de7f5bdeedd2d",
-        "label": "Hans Zimmer composed the score for the 2014 film Interstellar, in which the tesseract scene visualizes higher-dimensional physics and non-linear time as central plot mechanisms.",
+        "id": "node:scout:odm-c41d32c5fc41d1e9",
+        "label": "Experiencia estética y formulación científica: el caso del Harmonices Mundi de Johannes Kepler",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a81b3b005b710875",
-        "label": "The chapter 'Sound transmission in pipes and horns' examines acoustic impedance and reflection in brass instruments, linking physical measurement to musical tone production.",
+        "id": "node:scout:orfree-f2fac7fa7a5ab8f8",
+        "label": "Jay-Z's 2017 album '4:44' features confessional lyrics addressing his infidelity and marital struggles with Beyoncé, marking a shift toward personal confession in mainstream pop hi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1914dbbb9788ada6",
-        "label": "Wikipedia article 'Demis Hassabis' links to 'Protein structure prediction'; context: Jumper were jointly awarded the Nobel Prize in Chemistry for their AI research contributions to",
+        "id": "node:scout:orfree-3782bd3064f52de7",
+        "label": "Isaac Newton wrote over a million words on alchemy, including his 1704 work Opticks which contains alchemical queries on the transmutation of matter and light.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-bba23f56b15e64a4",
-        "label": "The Orch-OR theory, proposed by Roger Penrose and Stuart Hameroff in the mid-1990s, posits that consciousness arises from quantum computations in microtubules within brain neurons.",
+        "id": "node:scout:odm-2d2e071f5ac2cf12",
+        "label": "Thermodynamic behavior of a Penrose-tiling quasicrystal",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-26257568f0ea15c5",
-        "label": "J. Jayalalithaa was associated with a golden statue and acted as a child in the Kannada film Sri Shaila Mahathme, connecting religion, pop culture, and devotional iconography in Ta",
+        "id": "node:scout:orfree-acfd107f404a1863",
+        "label": "The 15th-century grimoire 'The Sworn Book of Honorius' (Liber Juratus) contains sigils and seals used in necromantic rituals to summon spirits, linking the practice of necromancy t",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f1e816ea4d180d39",
-        "label": "Beyoncé's 2016 visual album Lemonade features the Hoodoo symbol of the 'sweeping the yard' ritual and references to Yoruba orisha Oshun (yellow attire, river imagery), connecting p",
+        "id": "node:scout:orfree-692de5bd0b744cfc",
+        "label": "The Ouroboros, a sigil depicting a serpent eating its own tail, appears in alchemical texts such as the Chrysopoeia of Cleopatra, dating to late antiquity.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-eb802bf2d4c6d8f9",
-        "label": "Austin Osman Spare (1886–1956) developed sigilization as a technique in his 1913 book 'The Book of Pleasure' and later influenced chaos magic, linking the sigil corpus to the occul",
+        "id": "node:scout:orfree-b26a8639ee287150",
+        "label": "John Dee's 16th-century Enochian magic system, recorded in his diaries, involved the creation and use of specific sigils for angelic communication, linking the sigil corpus to occu",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-0c84895985c3484b",
-        "label": "Rudolf Steiner founded Anthroposophy in 1912 and established the first Waldorf school at the Waldorf-Astoria cigarette factory in Stuttgart in 1919, linking occult spiritual scienc",
+        "id": "node:scout:orfree-95d0b211a1e8b2a2",
+        "label": "Katy Perry's 'Dark Horse' (2013) music video uses Egyptian iconography, including the Eye of Horus and hieroglyphic imagery, linking pop culture to ancient Egyptian religious symbo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-0fd3163b6133d76b",
-        "label": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, synthesized Hermeticism with Kabbalah",
+        "id": "node:scout:orfree-34a740ed408f18e0",
+        "label": "The Greek Magical Papyri, dating from the 2nd century BCE to the 5th century CE, preserve sigils and invocations that syncretize Greek mythological figures such as Hecate with Egyp",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-11b8532062571d73",
-        "label": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains Coptic Gnostic texts including the Gospel of Thomas.",
+        "id": "node:scout:orfree-47e0e92c50bae10d",
+        "label": "Anton LaVey founded the Church of Satan in San Francisco in 1966 and published The Satanic Bible in 1969, establishing a formal organization that links occult philosophy to modern ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4933c45548509b32",
-        "label": "French occultist Antoine Court de Gébelin published Le Monde primitif in 1781, advancing the unsubstantiated claim that tarot cards originated in ancient Egypt and contained occult",
+        "id": "node:scout:orfree-d4e990849b61e5f4",
+        "label": "The Hermetic Order of the Golden Dawn, founded in 1888, used Hermetic Qabalah and the Tree of Life as central occult frameworks, directly linking Judaic Kabbalah to Western ceremon",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-15e57057799976e9",
-        "label": "Divination practices such as auspice were central to ancient Roman religion and state rituals, linking occult practices to institutional religion.",
+        "id": "node:scout:orfree-3bf9ae1159e7c26c",
+        "label": "Chaos magic was formalized in the late 1970s by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' and 'Psychonaut', linking confessionals to occult.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-594096afbd5f6cca",
-        "label": "Robert Anton Wilson co-authored 'The Illuminatus! Trilogy' (1975), which popularized the '23 enigma'—the belief that all events are connected to the number 23—linking his work to o",
+        "id": "node:scout:orfree-63fa530405e84685",
+        "label": "The 1723 Constitutions of Freemasonry, compiled by Presbyterian minister James Anderson and published by Grand Lodge of England, codified Masonic ritual and symbolism used in occul",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-1643561a56510cca",
-        "label": "The Theosophical Society, founded in 1875 by Helena Blavatsky, Henry Steel Olcott, and William Quan Judge, drew heavily on apocryphal and mythic traditions from Hinduism and Buddhi",
+        "id": "node:scout:orfree-13d304a6ff83ce31",
+        "label": "Aleister Crowley's 1904 text 'The Book of the Law' (Liber AL vel Legis) claims to have been dictated to him by a non-corporeal entity named Aiwass in Cairo, Egypt, linking occult r",
         "tier": null,
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:deep-history:wikipedia-bridge-intelli-structure",
-      "node:subject:deep-history:wikipedia-bridge-intelli-freemasonry",
-      "node:subject:deep-history:wikipedia-bridge-intelli-community",
-      "node:subject:consciousness:sam-parnia",
-      "node:subject:occult:the-nag-hammadi",
-      "node:subject:high-strangeness:the-cryptid-tourist",
-      "node:subject:music:hans-zimmer",
-      "node:subject:sacred-geometry:hans-jenny",
-      "node:scout:orfree-b5ffdd10ffec0561",
-      "node:scout:orfree-009dcb9d4ef25b86",
-      "node:scout:orfree-50e41ce005f873cf",
-      "node:scout:orfree-bbe456bc8820ed56",
-      "node:scout:odm-5539b0c6fd45d7cf",
-      "node:scout:orfree-e5c64ffee3cdc10a",
-      "node:scout:odm-6a610a3a7113d9a7",
-      "node:scout:orfree-1d044443198bb3eb",
-      "node:scout:orfree-344729f051d733ac",
-      "node:scout:orfree-8da9e8ffd8bf40ad",
-      "node:scout:orfree-486824407f739d54",
-      "node:scout:orfree-a99285930c8f1a68",
-      "node:scout:orfree-6b440ea77262baf0",
-      "node:scout:orfree-36011b6ab725cf28",
-      "node:scout:orfree-27edae57d727654c",
-      "node:scout:orfree-daa4f18ce81338fe",
-      "node:scout:bcnd-2fd622320da6b385",
-      "node:scout:orfree-8f27de4dd89cf162",
-      "node:scout:orfree-a581790efbadc00a",
-      "node:scout:bcnd-9837a4391f58f2e8",
-      "node:scout:orfree-e18ded796f157541",
-      "node:scout:orfree-fbd0a4a0ca9c757a",
-      "node:scout:orfree-d085a17480d70e64",
-      "node:scout:orfree-198a7f8ef265751c",
-      "node:scout:orfree-b3082b82dad358cc",
-      "node:scout:orfree-7d1bbb8a37abefb4",
-      "node:scout:orfree-586da6cef371dc5d",
-      "node:scout:orfree-2888e4273c3cf33b",
-      "node:scout:orfree-178b626670c403c6",
-      "node:scout:orfree-ef58e34bddf31d76",
-      "node:scout:orfree-2f05c185c1d71467",
-      "node:scout:orfree-d12f7c35c91e8df7",
-      "node:scout:orfree-dcca2042ac508c48",
-      "node:scout:orfree-32ed83f8cd6afba5",
-      "node:scout:orfree-36f005e9768d11fa",
-      "node:scout:orfree-c80cc5415d929c89",
-      "node:scout:orfree-3cb5ce2e870e600b",
-      "node:scout:orfree-9bb554ceb8b4083d",
-      "node:scout:orfree-a79de7f5bdeedd2d",
-      "node:scout:orfree-a81b3b005b710875",
-      "node:scout:bcnd-1914dbbb9788ada6",
-      "node:scout:orfree-bba23f56b15e64a4",
-      "node:scout:orfree-26257568f0ea15c5",
-      "node:scout:orfree-f1e816ea4d180d39",
-      "node:scout:orfree-eb802bf2d4c6d8f9",
-      "node:scout:orfree-0c84895985c3484b",
-      "node:scout:orfree-0fd3163b6133d76b",
-      "node:scout:orfree-11b8532062571d73",
-      "node:scout:orfree-4933c45548509b32",
-      "node:scout:orfree-15e57057799976e9",
-      "node:scout:orfree-594096afbd5f6cca",
-      "node:scout:orfree-1643561a56510cca",
-      "node:scout:orfree-19f83b22afe9cc4f",
-      "node:scout:orfree-07ac06eed2b4a1ef",
-      "node:scout:orfree-023aa717800f8e83",
-      "node:scout:orfree-65854c9115064039",
-      "node:scout:orfree-2bdf94d6e1454ba3",
-      "node:scout:orfree-a9a677ff2a161656",
-      "node:scout:orfree-3725ede5d37a3deb",
-      "node:scout:orfree-ba5767de3f9f8d00",
-      "node:scout:orfree-e9f9a2f32d681fa7",
-      "node:scout:orfree-f65623d75f98b3cd",
-      "node:scout:orfree-081c04e8c3e3c516",
-      "node:scout:orfree-cc0decd50fa6e25b",
-      "node:scout:orfree-e46425b550d26233",
-      "node:scout:orfree-582f1c7ca2bee12b",
-      "node:scout:orfree-8cd1b40ab451ec3e",
-      "node:scout:orfree-8c8467a36ff19ff8",
-      "node:scout:orfree-013c79f379a55119",
-      "node:scout:orfree-8051ea0b3e6e12da",
-      "node:scout:orfree-4ae5d9d9640ece3d",
-      "node:scout:orfree-1bef43398ffdefa7",
-      "node:scout:orfree-579dfa0f5576e8c7",
-      "node:scout:orfree-5d8962b0b1f4ce6a",
-      "node:scout:orfree-1c336020a09b9d15",
-      "node:scout:orfree-790c3e7654ac1793",
-      "node:scout:orfree-aa53728783604fba",
-      "node:scout:orfree-9ea490e752d11862",
-      "node:scout:orfree-8a44f332f2fb5e5c",
-      "node:scout:orfree-e42109f29a86bd00",
-      "node:scout:orfree-e407ba6d1340d83a",
-      "node:scout:orfree-cc706a81e7b15790",
-      "link:subject:apocrypha-myth:gnostic-gospels-nag-hamm-describes|subject:occult:the-nag-hammadi|cross-corpus collision",
-      "link:subject:ancient-history:doggerland|subject:deep-history:wikipedia-bridge-mathematics|cross-corpus collision",
-      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:occult:the-nag-hammadi|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:occult:the-nag-hammadi|cross-corpus collision",
-      "link:subject:consciousness:sam-parnia|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:religion:rudolf-steiner|cross-corpus collision",
-      "link:subject:occult:the-nag-hammadi|subject:apocrypha-myth:gnostic-gospels-nag-hamm-gospel|cross-corpus collision",
-      "link:subject:occult:tarot-divination-astrology|subject:religion:early-christianity-scrip-religion|cross-corpus collision",
-      "link:subject:sigil:cinema-tv-mythic-motifs|subject:religion:the-sri-yantra|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:classical-greece-rome-me-greek|cross-corpus collision",
-      "link:subject:sacred-geometry:golden-ratio-fibonacci|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-      "link:subject:uap-strangeness:the-robertson-panel|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:science:acoustic|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:ancient-history:mesopotamia-sumer-babylon|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-      "link:subject:high-strangeness:the-cryptid-tourist|sigil:event/2|cross-corpus collision",
-      "link:subject:ancient-history:indus-asia-silk-road|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|subject:history:the-alchemy|cross-corpus collision",
-      "link:subject:science:hans-jenny|subject:sacred-geometry:hans-jenny|cross-corpus collision",
-      "link:subject:consciousness:neuroscience-perception-brain|science|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:apocrypha-myth:flood-creation-cosmogeni-epic|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoires|subject:apocrypha-myth:wikidata-p527|cross-corpus collision",
-      "link:subject:religion:the-book-aleister-claiming|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:apocrypha-myth:enoch-watchers-apocalyptic|subject:sigil:the-nag-hammadi|cross-corpus collision",
-      "link:subject:sacred-geometry:ernst-chladni-sciences|music|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:sacred-geometry:wikidata-indicates-includes|cross-corpus collision",
-      "link:subject:music:hans-zimmer|subject:history:the-alchemy|cross-corpus collision",
-      "link:subject:sacred-geometry:hans-jenny|subject:music:hans-zimmer|cross-corpus collision",
-      "link:subject:religion:egyptian-religion-afterlife|subject:occult:ceremonial-magic-grimoir-founded|cross-corpus collision"
+      "node:subject:sacred-geometry:premier-grand-lodge",
+      "node:scout:odm-ef99c21cb0421663",
+      "node:scout:odm-85b5dca5ac1dc155",
+      "node:scout:orfree-d0f7b1b83082f445",
+      "node:scout:odm-8751d5444fb7bb98",
+      "node:scout:odm-9f40091e5247c924",
+      "node:scout:orfree-fd83dc8396b5a675",
+      "node:scout:odm-2ed446a08211ec08",
+      "node:scout:odm-48a9bd60f1b8ab56",
+      "node:scout:odm-19c86b8ea50a034d",
+      "node:scout:odm-d5e4604fe025365d",
+      "node:scout:orfree-700c06aa06895559",
+      "node:scout:orfree-65400577644d45e3",
+      "node:scout:orfree-56427fcae464fdb6",
+      "node:scout:orfree-5e58f2d454cbcca7",
+      "node:scout:orfree-fc05051a7c25c5b6",
+      "node:scout:orfree-72d23924671aca49",
+      "node:scout:orfree-bc38ec6c2174476e",
+      "node:scout:orfree-0347e72f7cf774e2",
+      "node:scout:orfree-913015034899e162",
+      "node:scout:orfree-07894915b25a7b53",
+      "node:scout:orfree-56a94833a6579877",
+      "node:scout:orfree-910f389e820d01a9",
+      "node:scout:orfree-2bea4f3272c8c6bb",
+      "node:scout:orfree-d6a971dc137dcc35",
+      "node:scout:orfree-cdc89c6ead0b3e25",
+      "node:scout:orfree-38307c552d6cc02a",
+      "node:scout:orfree-e93784c5e97de050",
+      "node:scout:orfree-8629c16a0c408b33",
+      "node:scout:orfree-585cf6813adacf37",
+      "node:scout:orfree-f4dbd004b458b7d6",
+      "node:scout:odm-f5c07e666682eff7",
+      "node:scout:orfree-bdd574627d076b7a",
+      "node:scout:orfree-e245300c03667f19",
+      "node:scout:orfree-d6c11e7a538dfca6",
+      "node:scout:orfree-8fa600ec597f6a71",
+      "node:scout:orfree-442b5e0e10679303",
+      "node:scout:odm-e2d71a00015d5c38",
+      "node:scout:orfree-d0c49b773ee8dd1f",
+      "node:scout:orfree-250ca504edc05224",
+      "node:scout:orfree-23f21a16ea3f9a44",
+      "node:scout:orfree-fe26abbad675877f",
+      "node:scout:odm-b62e27f763f890c8",
+      "node:scout:orfree-9667b4713d29571a",
+      "node:scout:orfree-dff8cc0849c09f89",
+      "node:scout:orfree-2779d4c6f46ec7c5",
+      "node:scout:odm-c41d32c5fc41d1e9",
+      "node:scout:orfree-f2fac7fa7a5ab8f8",
+      "node:scout:orfree-3782bd3064f52de7",
+      "node:scout:odm-2d2e071f5ac2cf12",
+      "node:scout:orfree-acfd107f404a1863",
+      "node:scout:orfree-692de5bd0b744cfc",
+      "node:scout:orfree-b26a8639ee287150",
+      "node:scout:orfree-95d0b211a1e8b2a2",
+      "node:scout:orfree-34a740ed408f18e0",
+      "node:scout:orfree-47e0e92c50bae10d",
+      "node:scout:orfree-d4e990849b61e5f4",
+      "node:scout:orfree-3bf9ae1159e7c26c",
+      "node:scout:orfree-63fa530405e84685",
+      "node:scout:orfree-13d304a6ff83ce31",
+      "node:scout:orfree-72c6cdf48790a1d3",
+      "node:scout:orfree-8b13434da1ce91e3",
+      "node:scout:orfree-6881511892fa4dee",
+      "node:scout:orfree-1da1080b4908891f",
+      "node:scout:orfree-72c417b0901b911d",
+      "node:scout:orfree-8f9b900cccb4e1a9",
+      "node:scout:orfree-ed879f76ce24f67a",
+      "node:scout:orfree-876412885e1e07d6",
+      "node:scout:orfree-e9b218e3287202d9",
+      "node:scout:orfree-a9e9834b6a126998",
+      "node:scout:orfree-1c29c2f452a30eff",
+      "node:scout:orfree-49ce9fc0932b7b53",
+      "node:scout:orfree-d4e7cd7097ae323a",
+      "node:scout:orfree-dbdca18a9134be25",
+      "node:scout:orfree-d1987089637f7420",
+      "node:scout:orfree-dc64c5efa3c3f483",
+      "node:scout:orfree-cfd898611659d1bf",
+      "node:scout:orfree-ba23d73743e55c65",
+      "node:scout:orfree-3b718774ed1074be",
+      "node:scout:orfree-3e33d47decc2be1d",
+      "link:subject:deep-history:freemasonry|subject:sacred-geometry:premier-grand-lodge|cross-corpus collision",
+      "link:subject:music:acoustic-tuning-harmonics|subject:science:astrophysics-exoplanets-johannes|cross-corpus collision",
+      "link:subject:religion:early-christianity-scripture|subject:history:the-alchemy|cross-corpus collision",
+      "link:subject:apocrypha-myth:enoch-watchers-apocalyptic|subject:uap-strangeness:the-beast|cross-corpus collision",
+      "link:subject:sacred-geometry:premier-grand-lodge|subject:occult:ceremonial-magic-grimoir-founded|cross-corpus collision",
+      "link:subject:religion:the-corpus-hermeticum-he-writings|sigil:event/2|cross-corpus collision",
+      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:sigil:the-nag-hammadi|cross-corpus collision",
+      "link:subject:consciousness:philosophy-of-mind-panpsychism|subject:uap-strangeness:the-beast|cross-corpus collision",
+      "link:subject:apocrypha-myth:book-of-enoch-watchers-a-describes|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision"
     ],
-    "note": "119 real change(s) since the previous snapshot.",
+    "note": "90 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
