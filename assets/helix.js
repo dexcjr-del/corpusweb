@@ -220,6 +220,60 @@
     return '<span class="badge ' + cls + '">' + esc(label) + "</span>";
   }
 
+/* DES-78 short node label: strip a leading The/A/An, never leave a bare article or
+     stopword, prefer a readable 2-3 word label, " and " -> " & " when it helps fit,
+     cut only at a word boundary + ellipsis. Full titles stay on hover (<title>) and click. */
+  function cwShortLabel(raw, max) {
+    max = max || 24;
+    var full = String(raw == null ? "" : raw).replace(/\s+/g, " ").trim();
+    if (!full) return "";
+    var ART = /^(the|a|an)$/i;
+    var STOP = /^(the|a|an|and|or|of|to|in|on|for|with|by|at|from|into)$/i;
+    var SMALL = /^(and|or|of|to|in|on|for|with|by|at|from|into|the|a|an)$/i;
+    var src = full;
+    if (/^[a-z0-9]+(-[a-z0-9]+)+$/.test(src)) src = src.replace(/-/g, " ");
+    var words = src.split(" ");
+    var multi = words.length > 1;
+    if (multi && ART.test(words[0])) words = words.slice(1);
+    var cap = function (w, i) {
+      if (i > 0 && SMALL.test(w)) return w.toLowerCase();
+      return /^[a-z]/.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+    };
+    var build = function (ws, amp) {
+      var out = ws.map(cap);
+      if (amp) out = out.map(function (w) { return /^and$/i.test(w) ? "&" : w; });
+      return out.join(" ");
+    };
+    var plain = build(words, false), amp = build(words, true);
+    var label = (plain.length > max && amp.length < plain.length) || (amp.length <= max && amp.length < plain.length && words.length <= 3 && plain.length > 20) ? amp : plain;
+    if (/ and /i.test(plain) && amp.length <= max && plain.length > max) label = amp;
+    if (label.length <= max) return label;
+    var content = words.filter(function (w) { return !STOP.test(w); });
+    if (content.length < 2) content = words.filter(function (w) { return !ART.test(w); });
+    if (!content.length) content = words;
+    var pick = content.slice(0, 3);
+    var cand = build(pick, false);
+    while (pick.length > 2 && cand.length + 1 > max) { pick = pick.slice(0, -1); cand = build(pick, false); }
+    if (cand.length + 1 <= max || cand.length <= max) return cand + (pick.length < content.length ? "\u2026" : "");
+    var kept = [];
+    for (var i = 0; i < pick.length; i++) {
+      var trial = build(kept.concat([pick[i]]), false);
+      if (trial.length + 1 > max && kept.length) break;
+      kept.push(pick[i]);
+    }
+    if (kept.length < 2 && content.filter(function (w) { return w !== "&"; }).length >= 2) {
+      var alt = content.slice(0, 2).filter(function (w) { return w !== "&"; });
+      if (build(alt, true).length <= max) return build(alt, true);
+      return build(alt, false);
+    }
+    var res = build(kept, false);
+    if (res.length + 1 > max) {
+      var room = Math.max(max - 1, build([kept[0]], false).length + 5);
+      res = res.slice(0, room).replace(/\s+\S*$/, function (m) { return kept.length >= 2 && res.slice(0, room).length - m.length > build([kept[0]], false).length ? "" : m; });
+    }
+    return res.replace(/[\s,;:\-|&]+$/, "") + "\u2026";
+  }
+
   function truncate(s, max) {
     var str = String(s || "");
     return str.length > max ? str.slice(0, max - 1) + "\u2026" : str;
@@ -1576,13 +1630,15 @@
         '<g class="helix-mid-pill"><rect x="' + (cx - pillW / 2).toFixed(1) + '" y="' + (y - 11) + '" width="' + pillW.toFixed(1) + '" height="22" rx="11" fill="#0d1428" stroke="' + tierColor + '" stroke-width="' + (isAct ? 1.8 : 1.1) + '"/>' +
         '<text x="' + cx + '" y="' + (y + 3.5) + '" text-anchor="middle" class="helix-pill-txt">' + esc(badgeTxt) + '</text></g>' +
         '<g class="helix-node-end" ' + (r.left.nodeId ? 'data-jump-cell="' + esc(r.left.nodeId) + '"' : "") + '>' +
+          '<title>' + esc(r.left.label || '') + '</title>' +
           '<circle cx="' + xL.toFixed(1) + '" cy="' + y + '" r="' + (isAct ? 9.5 : 7.5) + '" fill="' + esc(colL) + '" stroke="#0b1122" stroke-width="2"/>' +
-          '<text x="' + (anchorIsLeft ? leftX - 16 : rightX + 16).toFixed(1) + '" y="' + (y - 2) + '" text-anchor="' + (anchorIsLeft ? "end" : "start") + '" class="helix-ep-label">' + esc(truncate(r.left.label, 24)) + '</text>' +
+          '<text x="' + (anchorIsLeft ? leftX - 16 : rightX + 16).toFixed(1) + '" y="' + (y - 2) + '" text-anchor="' + (anchorIsLeft ? "end" : "start") + '" class="helix-ep-label">' + esc(cwShortLabel(r.left.label, 24)) + '</text>' +
           '<text x="' + (anchorIsLeft ? leftX - 16 : rightX + 16).toFixed(1) + '" y="' + (y + 12) + '" text-anchor="' + (anchorIsLeft ? "end" : "start") + '" class="helix-ep-sub" fill="' + esc(colL) + '">' + esc(corpusName(r.left.corpus)) + '</text>' +
         '</g>' +
         '<g class="helix-node-end" ' + (r.right.nodeId ? 'data-jump-cell="' + esc(r.right.nodeId) + '"' : "") + '>' +
+          '<title>' + esc(r.right.label || '') + '</title>' +
           '<circle cx="' + xR.toFixed(1) + '" cy="' + y + '" r="' + (isAct ? 9.5 : 7.5) + '" fill="' + esc(colR) + '" stroke="#0b1122" stroke-width="2"/>' +
-          '<text x="' + (anchorIsLeft ? rightX + 16 : leftX - 16).toFixed(1) + '" y="' + (y - 2) + '" text-anchor="' + (anchorIsLeft ? "start" : "end") + '" class="helix-ep-label">' + esc(truncate(r.right.label, 24)) + '</text>' +
+          '<text x="' + (anchorIsLeft ? rightX + 16 : leftX - 16).toFixed(1) + '" y="' + (y - 2) + '" text-anchor="' + (anchorIsLeft ? "start" : "end") + '" class="helix-ep-label">' + esc(cwShortLabel(r.right.label, 24)) + '</text>' +
           '<text x="' + (anchorIsLeft ? rightX + 16 : leftX - 16).toFixed(1) + '" y="' + (y + 12) + '" text-anchor="' + (anchorIsLeft ? "start" : "end") + '" class="helix-ep-sub" fill="' + esc(colR) + '">' + esc(corpusName(r.right.corpus)) + '</text>' +
         '</g>' +
       '</g>';

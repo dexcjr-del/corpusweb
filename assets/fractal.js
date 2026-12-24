@@ -167,6 +167,60 @@
     return out;
   }
 
+/* DES-78 short node label: strip a leading The/A/An, never leave a bare article or
+     stopword, prefer a readable 2-3 word label, " and " -> " & " when it helps fit,
+     cut only at a word boundary + ellipsis. Full titles stay on hover (<title>) and click. */
+  function cwShortLabel(raw, max) {
+    max = max || 24;
+    var full = String(raw == null ? "" : raw).replace(/\s+/g, " ").trim();
+    if (!full) return "";
+    var ART = /^(the|a|an)$/i;
+    var STOP = /^(the|a|an|and|or|of|to|in|on|for|with|by|at|from|into)$/i;
+    var SMALL = /^(and|or|of|to|in|on|for|with|by|at|from|into|the|a|an)$/i;
+    var src = full;
+    if (/^[a-z0-9]+(-[a-z0-9]+)+$/.test(src)) src = src.replace(/-/g, " ");
+    var words = src.split(" ");
+    var multi = words.length > 1;
+    if (multi && ART.test(words[0])) words = words.slice(1);
+    var cap = function (w, i) {
+      if (i > 0 && SMALL.test(w)) return w.toLowerCase();
+      return /^[a-z]/.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+    };
+    var build = function (ws, amp) {
+      var out = ws.map(cap);
+      if (amp) out = out.map(function (w) { return /^and$/i.test(w) ? "&" : w; });
+      return out.join(" ");
+    };
+    var plain = build(words, false), amp = build(words, true);
+    var label = (plain.length > max && amp.length < plain.length) || (amp.length <= max && amp.length < plain.length && words.length <= 3 && plain.length > 20) ? amp : plain;
+    if (/ and /i.test(plain) && amp.length <= max && plain.length > max) label = amp;
+    if (label.length <= max) return label;
+    var content = words.filter(function (w) { return !STOP.test(w); });
+    if (content.length < 2) content = words.filter(function (w) { return !ART.test(w); });
+    if (!content.length) content = words;
+    var pick = content.slice(0, 3);
+    var cand = build(pick, false);
+    while (pick.length > 2 && cand.length + 1 > max) { pick = pick.slice(0, -1); cand = build(pick, false); }
+    if (cand.length + 1 <= max || cand.length <= max) return cand + (pick.length < content.length ? "\u2026" : "");
+    var kept = [];
+    for (var i = 0; i < pick.length; i++) {
+      var trial = build(kept.concat([pick[i]]), false);
+      if (trial.length + 1 > max && kept.length) break;
+      kept.push(pick[i]);
+    }
+    if (kept.length < 2 && content.filter(function (w) { return w !== "&"; }).length >= 2) {
+      var alt = content.slice(0, 2).filter(function (w) { return w !== "&"; });
+      if (build(alt, true).length <= max) return build(alt, true);
+      return build(alt, false);
+    }
+    var res = build(kept, false);
+    if (res.length + 1 > max) {
+      var room = Math.max(max - 1, build([kept[0]], false).length + 5);
+      res = res.slice(0, room).replace(/\s+\S*$/, function (m) { return kept.length >= 2 && res.slice(0, room).length - m.length > build([kept[0]], false).length ? "" : m; });
+    }
+    return res.replace(/[\s,;:\-|&]+$/, "") + "\u2026";
+  }
+
   function wrap(text, max) {
     var words = String(text || "").split(/\s+/), lines = [], cur = "";
     words.forEach(function (w) {
@@ -494,7 +548,7 @@
       grp.appendChild(el("circle", { cx: x + Math.cos(a) * r * 0.72, cy: y + Math.sin(a) * r * 0.72, r: 2.2, fill: col, opacity: "0.75" }));
     }
     var maxChars = Math.max(8, Math.floor(r / 4.2));
-    var lines = wrap(n.name, maxChars);
+    var lines = wrap(cwShortLabel(n.name, Math.max(24, maxChars * 3)), maxChars);
     var fs = Math.max(11, Math.min(17, r / 4.4));
     var startY = y - ((lines.length - 1) * (fs + 2)) / 2 - (n.count != null || kc ? fs * 0.45 : 0) + fs * 0.35;
     lines.forEach(function (ln, i) {
@@ -695,7 +749,7 @@
       var dcol = color(on.corpus);
       grp.appendChild(el("circle", { cx: x, cy: y, r: 62, fill: dcol, opacity: "0.25", filter: "url(#fr-glow)" }));
       grp.appendChild(el("circle", { cx: x, cy: y, r: 54, fill: dcol, "fill-opacity": "0.22", stroke: dcol, "stroke-width": 2.5 }));
-      var lines = wrap(on.name, 13);
+      var lines = wrap(cwShortLabel(on.name, 26), 13);
       lines.forEach(function (ln, k) {
         grp.appendChild(el("text", { x: x, y: y - 6 + (k - (lines.length - 1) / 2) * 15, "text-anchor": "middle", "class": "fcell-name", "font-size": 13 }, ln));
       });

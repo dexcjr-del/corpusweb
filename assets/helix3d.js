@@ -33,6 +33,60 @@
 
   function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
 
+/* DES-78 short node label: strip a leading The/A/An, never leave a bare article or
+     stopword, prefer a readable 2-3 word label, " and " -> " & " when it helps fit,
+     cut only at a word boundary + ellipsis. Full titles stay on hover (<title>) and click. */
+  function cwShortLabel(raw, max) {
+    max = max || 24;
+    var full = String(raw == null ? "" : raw).replace(/\s+/g, " ").trim();
+    if (!full) return "";
+    var ART = /^(the|a|an)$/i;
+    var STOP = /^(the|a|an|and|or|of|to|in|on|for|with|by|at|from|into)$/i;
+    var SMALL = /^(and|or|of|to|in|on|for|with|by|at|from|into|the|a|an)$/i;
+    var src = full;
+    if (/^[a-z0-9]+(-[a-z0-9]+)+$/.test(src)) src = src.replace(/-/g, " ");
+    var words = src.split(" ");
+    var multi = words.length > 1;
+    if (multi && ART.test(words[0])) words = words.slice(1);
+    var cap = function (w, i) {
+      if (i > 0 && SMALL.test(w)) return w.toLowerCase();
+      return /^[a-z]/.test(w) ? w.charAt(0).toUpperCase() + w.slice(1) : w;
+    };
+    var build = function (ws, amp) {
+      var out = ws.map(cap);
+      if (amp) out = out.map(function (w) { return /^and$/i.test(w) ? "&" : w; });
+      return out.join(" ");
+    };
+    var plain = build(words, false), amp = build(words, true);
+    var label = (plain.length > max && amp.length < plain.length) || (amp.length <= max && amp.length < plain.length && words.length <= 3 && plain.length > 20) ? amp : plain;
+    if (/ and /i.test(plain) && amp.length <= max && plain.length > max) label = amp;
+    if (label.length <= max) return label;
+    var content = words.filter(function (w) { return !STOP.test(w); });
+    if (content.length < 2) content = words.filter(function (w) { return !ART.test(w); });
+    if (!content.length) content = words;
+    var pick = content.slice(0, 3);
+    var cand = build(pick, false);
+    while (pick.length > 2 && cand.length + 1 > max) { pick = pick.slice(0, -1); cand = build(pick, false); }
+    if (cand.length + 1 <= max || cand.length <= max) return cand + (pick.length < content.length ? "\u2026" : "");
+    var kept = [];
+    for (var i = 0; i < pick.length; i++) {
+      var trial = build(kept.concat([pick[i]]), false);
+      if (trial.length + 1 > max && kept.length) break;
+      kept.push(pick[i]);
+    }
+    if (kept.length < 2 && content.filter(function (w) { return w !== "&"; }).length >= 2) {
+      var alt = content.slice(0, 2).filter(function (w) { return w !== "&"; });
+      if (build(alt, true).length <= max) return build(alt, true);
+      return build(alt, false);
+    }
+    var res = build(kept, false);
+    if (res.length + 1 > max) {
+      var room = Math.max(max - 1, build([kept[0]], false).length + 5);
+      res = res.slice(0, room).replace(/\s+\S*$/, function (m) { return kept.length >= 2 && res.slice(0, room).length - m.length > build([kept[0]], false).length ? "" : m; });
+    }
+    return res.replace(/[\s,;:\-|&]+$/, "") + "\u2026";
+  }
+
   function truncate(s, max) {
     s = String(s == null ? "" : s).trim();
     return s.length > max ? s.slice(0, max - 1) + "\u2026" : s;
@@ -956,7 +1010,7 @@
                 depth: pA.depth,
                 sx: pA.sx, sy: pA.sy, rad: rA,
                 onLeft: pA.sx <= pE.sx,
-                text: truncate(r.left.label, isHot ? 30 : 20),
+                text: cwShortLabel(r.left.label, isHot ? 30 : 20),
                 color: colL,
                 hot: isHot,
                 act: isAct
@@ -968,7 +1022,7 @@
                 depth: pE.depth,
                 sx: pE.sx, sy: pE.sy, rad: rE,
                 onLeft: pE.sx < pA.sx,
-                text: truncate(r.right.label, isHot ? 30 : 20),
+                text: cwShortLabel(r.right.label, isHot ? 30 : 20),
                 color: colR,
                 hot: isHot,
                 act: isAct
@@ -1221,7 +1275,7 @@
           labelCandidates.push({
             priority: 4, depth: pRoot.depth - 50,
             sx: pRoot.sx, sy: pRoot.sy - rootMemR - 4, rad: 4, onLeft: false, centered: true,
-            text: truncate(node.name || node.id, 28), color: nucColor, hot: true
+            text: cwShortLabel(node.name || node.id, 28), color: nucColor, hot: true
           });
 
           // 2-Hop filaments first
@@ -1315,7 +1369,7 @@
                 depth: p1.depth,
                 sx: p1.sx, sy: p1.sy, rad: rCell1 * 1.65,
                 onLeft: p1.sx < pRoot.sx,
-                text: truncate(h1.name, isHot1 ? 26 : 18),
+                text: cwShortLabel(h1.name, isHot1 ? 26 : 18),
                 color: cCol1,
                 hot: isHot1
               });
@@ -1355,7 +1409,7 @@
                 depth: p2.depth,
                 sx: p2.sx, sy: p2.sy, rad: rCell2 + 2,
                 onLeft: p2.sx < pRoot.sx,
-                text: truncate(h2.name, isHot2 ? 36 : 20),
+                text: cwShortLabel(h2.name, isHot2 ? 36 : 20),
                 color: cCol2,
                 hot: isHot2
               });
@@ -1694,7 +1748,7 @@
               depth: pCh.depth,
               sx: pCh.sx, sy: pCh.sy, rad: hasSub ? chRad * 1.55 : chRad,
               onLeft: pCh.sx < pCenter.sx,
-              text: truncate(ch.name, isHotCh ? 42 : 24) + (hasSub && !isHotCh ? " (" + subCount + ")" : ""),
+              text: cwShortLabel(ch.name, isHotCh ? 42 : 24) + (hasSub && !isHotCh ? " (" + subCount + ")" : ""),
               color: chCol,
               hot: isHotCh
             });
@@ -1816,7 +1870,7 @@
               depth: pExt.depth,
               sx: pExt.sx, sy: pExt.sy, rad: pt.isWormhole ? extRad * 1.7 : extRad,
               onLeft: pExt.sx < pCenter.sx,
-              text: truncate(ed.targetName, isHot ? 42 : 24),
+              text: cwShortLabel(ed.targetName, isHot ? 42 : 24),
               color: cCol,
               hot: isHot
             });
