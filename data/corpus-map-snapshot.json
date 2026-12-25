@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T04:00:21Z",
-  "generated_at_et": "2026-12-24 11:00 PM ET",
+  "generated_at_utc": "2026-12-25T04:30:32Z",
+  "generated_at_et": "2026-12-24 11:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "8eb8a2547220bc8a20cbcb817aada01c5c0417d621a5d9a8d8b951d9429f5aa2",
+    "corpus_web.db": "e353bc9de26c196b5ba640a95e20012f9bbc7a7144c5a7e046fd9e846f9daabf",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1245
+          "value": 1246
         },
         {
           "label": "Drill-down nodes",
-          "value": 1532
+          "value": 1533
         }
       ],
       "candidates_targeted": 3545
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 506
+          "value": 507
         },
         {
           "label": "Drill-down nodes",
-          "value": 614
+          "value": 615
         }
       ],
       "candidates_targeted": 1802
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 756
+          "value": 769
         },
         {
           "label": "Drill-down nodes",
-          "value": 911
+          "value": 924
         }
       ],
       "candidates_targeted": 2424
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 387
+          "value": 388
         },
         {
           "label": "Drill-down nodes",
-          "value": 463
+          "value": 464
         }
       ],
       "candidates_targeted": 579
@@ -1746,12 +1746,12 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23451,
-    "web_candidates_ungraded": 9150,
+    "web_candidates_total": 23455,
+    "web_candidates_ungraded": 8864,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 8246,
+      "node_breadcrumber": 8250,
       "openalex_biblical_science": 546,
       "openrouter_free_intake": 6568,
       "oracle_discovery_mission": 7863,
@@ -1759,7 +1759,7 @@
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
-      "unassigned": 1080,
+      "unassigned": 1084,
       "music": 2720,
       "sigil": 1437,
       "science": 1231,
@@ -1783,9 +1783,9 @@
       "archives": 8,
       "retired-source-archive (routed into topical corpora)": 1361
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T03:55:23Z",
-    "web_scout_facts_total": 7350,
-    "web_scout_facts_graded": 7349,
+    "web_candidates_latest_ingest_utc": "2026-12-25T04:16:16Z",
+    "web_scout_facts_total": 7377,
+    "web_scout_facts_graded": 7376,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -75495,9 +75495,319 @@
       "graded_at": "2026-12-25T03:56:47Z",
       "status": "graded",
       "url": "https://doi.org/10.1002/oa.3027"
+    },
+    {
+      "id": "oalex-4b994b543f42c015",
+      "title": "Late Holocene hydroclimatic history of the Galilee Mountains from sedimentary records of the Sea of Galilee, Israel",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:08:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/qua.2022.26"
+    },
+    {
+      "id": "oalex-51a4a4d0863b4002",
+      "title": "Le sommet de l’iceberg ? Colonisation pionnière et néolithisation de la France méditerranéenne",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:08:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3406/bspf.2019.15002"
+    },
+    {
+      "id": "oalex-625515b355eff09c",
+      "title": "Farming legumes in the pre-pottery Neolithic: New discoveries from the site of Ahihud (Israel)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:08:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0177859"
+    },
+    {
+      "id": "oalex-62b80d25ff07620a",
+      "title": "Early Iron Age Radiometric Dates from Tel Dor: Preliminary Implications for Phoenicia and Beyond",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:08:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200038583"
+    },
+    {
+      "id": "oalex-6b8d6a28ba3f2cb8",
+      "title": "Radiocarbon Dates from Iron Age Strata at Tel Beth Shean and Tel Rehov",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:08:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200038571"
+    },
+    {
+      "id": "oalex-614b83d629ac0202",
+      "title": "Pluvial deposits in Mudawwara, Jordan and their implications for Mediterranean and monsoonal precipitation in the Levant",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://openalex.org/W2595323354"
+    },
+    {
+      "id": "oalex-73f695730043d974",
+      "title": "Bat guano and historical evidence of climate changes in the west of Iran during the Late Holocene (Meghalayan Stage)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3986/ac.v48i2.6787"
+    },
+    {
+      "id": "oalex-a256edb3bb7e78cd",
+      "title": "Human-environmental interactions in Mediterranean climate regions from the Pleistocene to the Anthropocene",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.ancene.2020.100253"
+    },
+    {
+      "id": "bcnd-6219ed76c5ee72b4",
+      "title": "'uap' is named in the Wikipedia article 'Pentagon UFO videos': The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UAP) in 2020, and confirmed the provenance of t",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
+    },
+    {
+      "id": "oalex-3f235be0b5a136fb",
+      "title": "Toward a Socionatural Reconstruction of the Early Iron Age Settlement System in Jordan’s Wadi al-Mujib Canyon",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://openalex.org/W3138830397"
+    },
+    {
+      "id": "oalex-536c190f1141f75c",
+      "title": "Contribution of an accurate growth rate reconstruction of a stalagmite from the Kanaan Cave-Lebanon to the understanding of humidity variations in the Levant during the MIS 5",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://openalex.org/W1434341525"
+    },
+    {
+      "id": "oalex-a77e431a0d5986bd",
+      "title": "Magnetic Properties of Late Holocene Dead Sea Sediments as a Monitor of Regional Hydroclimate",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1029/2020gc009176"
+    },
+    {
+      "id": "bcnd-94005ed29c33722c",
+      "title": "'Consciousness' is named in the Wikipedia article 'Quantum biology': Hypotheses such as orchestrated objective reduction which postulate a link between quantum mechanics and consciousness have been controversial in the s",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quantum_biology"
+    },
+    {
+      "id": "bcnd-8d103ffc4963ef69",
+      "title": "Wikidata Q2914567 states 'Canaanite religion' part of 'Canaanite mythology' (P361)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q2914567"
+    },
+    {
+      "id": "odm-eb920afb6fa19b70",
+      "title": "THE WORKSHOPS AND WORKING AREAS OF MINOAN CRETE. THE EVIDENCE OF THE PALACE ANDTOWN OF ZAKROS FOR A COMPARATIVE STUDY",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://doi.org/10.12681/eadd/4677"
+    },
+    {
+      "id": "bcnd-deab4c91289bf0a5",
+      "title": "'Resonance' is named in the Wikipedia article 'Archaeoacoustics': They identified within the site held the same resonance produced by pututu shells (also used as instruments in the Chavín culture).",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T04:13:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Archaeoacoustics"
+    },
+    {
+      "id": "oalex-6d4803ebb9f8d482",
+      "title": "Genetic Insight into an Extinct Population of Asian Elephants (Elephas maximus) in the Near East",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5334/oq.36"
+    },
+    {
+      "id": "oalex-7785f90a5291cf92",
+      "title": "Ancient genomes suggest the eastern Pontic-Caspian steppe as the source of western Iron Age nomads",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1126/sciadv.aat4457"
+    },
+    {
+      "id": "oalex-7adc188377193279",
+      "title": "The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1126/sciadv.abi7673"
+    },
+    {
+      "id": "oalex-7dba60c04551f71b",
+      "title": "FURTHER EVIDENCE FOR A “LATE ASSYRIAN DRY PHASE” IN THE NEAR EAST DURING THE MID-TO-LATE SEVENTH CENTURY B.C.?",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/irq.2016.5"
+    },
+    {
+      "id": "oalex-7ee87b0e30f943d3",
+      "title": "Stratigraphic record reveals contrasting roles of overflows and underflows over glacial cycles in a hypersaline lake (Dead Sea)",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.epsl.2022.117723"
+    },
+    {
+      "id": "oalex-831f2ce111a9a9ad",
+      "title": "Meta-analysis of last interglacial (MIS 5e) sea-level proxies along the Egyptian Red Sea",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.quascirev.2025.109513"
+    },
+    {
+      "id": "oalex-832f0344dfb80c61",
+      "title": "Ancient genomes illuminate Eastern Arabian population history and adaptation against malaria",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.xgen.2024.100507"
+    },
+    {
+      "id": "oalex-881255f1b33a9b63",
+      "title": "Warfare in Late Neolithic\\Early Chalcolithic Pisidia, southwestern Turkey. Climate induced social unrest in the late 7th millennium calBC",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4312/dp.35.6"
+    },
+    {
+      "id": "oalex-88e3eb7fa64abca8",
+      "title": "Death, fire and abandonment: Ritual practice at late neolithic Tell Sabi Abyad, Syria",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s1380203800001598"
+    },
+    {
+      "id": "oalex-8b7eaa37b8bbf459",
+      "title": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5615/bullamerschoorie.375.0053"
+    },
+    {
+      "id": "oalex-90609bd211249e33",
+      "title": "A history of olive and grape cultivation in Southwest Asia using charcoal and seed remains",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T04:17:54Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0303578"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "bcnd-72946b7a65887842",
+      "title": "MusicBrainz lists a 'label founder' relationship between 'Katy Perry' and label 'Metamorphosis Music'",
+      "url": "https://musicbrainz.org/artist/122d63fc-8671-43e4-9752-34e846d62a9c",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T04:16:16Z"
+    },
+    {
+      "id": "bcnd-fb0752f2ee28e3d6",
+      "title": "MusicBrainz lists a 'label founder' relationship between 'Katy Perry' and label 'Unsub Records'",
+      "url": "https://musicbrainz.org/artist/122d63fc-8671-43e4-9752-34e846d62a9c",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T04:16:16Z"
+    },
+    {
+      "id": "cand:label/metamorphosis-music",
+      "title": "Metamorphosis Music",
+      "url": "https://en.wikipedia.org/wiki/Metamorphosis_Music",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T04:16:16Z"
+    },
+    {
+      "id": "cand:label/unsub-records",
+      "title": "Unsub Records",
+      "url": "https://en.wikipedia.org/wiki/Unsub_Records",
+      "channel": "node_breadcrumber",
+      "target_corpus": null,
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T04:16:16Z"
+    },
     {
       "id": "odm-10a4a4bc61930b87",
       "title": "Industrial engineering",
@@ -75696,20 +76006,20 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11136,
-      "cells": 670,
-      "links": 3642,
-      "cross_links": 3548,
+      "nodes": 11169,
+      "cells": 676,
+      "links": 3654,
+      "cross_links": 3560,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3544
+        "CANDIDATE": 3556
       },
       "by_corpus": {
         "silas": 207,
-        "science": 723,
+        "science": 740,
         "history": 252,
         "music": 1338,
         "sigil": 801,
@@ -75718,11 +76028,11 @@
         "paranormal": 249,
         "high-strangeness": 446,
         "conspiracy": 85,
-        "religion": 1532,
+        "religion": 1533,
         "occult": 1266,
-        "consciousness": 614,
-        "ancient-history": 911,
-        "uap-strangeness": 463,
+        "consciousness": 615,
+        "ancient-history": 924,
+        "uap-strangeness": 464,
         "apocrypha-myth": 637,
         "sacred-geometry": 373,
         "deep-history": 401
@@ -75905,10 +76215,12 @@
           "subject:science:mated",
           "subject:science:reconstructing",
           "subject:science:blood",
-          "scout:oalex-2b5aa5858d604583",
-          "scout:oalex-33fcd0c514c61a0d",
-          "scout:oalex-3d3059fe24f98ed1",
-          "scout:oalex-4548ef0deee86cb4"
+          "subject:science:unveiling",
+          "subject:science:studying-ancient-anthropogenic",
+          "subject:science:once",
+          "subject:science:contribution",
+          "subject:science:pluvial",
+          "subject:science:meta"
         ]
       },
       {
@@ -105760,10 +106072,7 @@
           "subject:ancient-history:the-osiris",
           "subject:ancient-history:the-birth-day",
           "subject:ancient-history:second-council",
-          "subject:ancient-history:detecting",
-          "scout:oalex-3111be37641b7723",
-          "scout:oalex-350f734b61e5ad35",
-          "scout:oalex-3f08438c72a80fb6"
+          "subject:ancient-history:detecting"
         ]
       },
       {
@@ -109836,7 +110145,8 @@
           "scout:bcnd-9771636d06b18c3a",
           "scout:bcnd-b2b28f835df70f5e",
           "scout:bcnd-815b9c4b3d1d04e3",
-          "scout:bcnd-5eb69973f831cdd4"
+          "scout:bcnd-5eb69973f831cdd4",
+          "scout:bcnd-94005ed29c33722c"
         ]
       },
       {
@@ -110271,7 +110581,10 @@
           "scout:bcnd-e5e1ba77fa932cf7",
           "scout:oalex-c4ca7fac5fcbc39f",
           "scout:orfree-8a994e8771f5c9c6",
-          "scout:odm-c9fcb93324db0790"
+          "scout:odm-c9fcb93324db0790",
+          "scout:oalex-4b994b543f42c015",
+          "scout:oalex-7dba60c04551f71b",
+          "scout:oalex-90609bd211249e33"
         ]
       },
       {
@@ -110909,7 +111222,11 @@
           "scout:odm-2984ad6c53f5a388",
           "scout:oalex-153c0320ce2e4962",
           "scout:oalex-1a94a3630a3d778c",
-          "scout:oalex-24fafed8a2952eed"
+          "scout:oalex-24fafed8a2952eed",
+          "scout:oalex-350f734b61e5ad35",
+          "scout:oalex-62b80d25ff07620a",
+          "scout:odm-eb920afb6fa19b70",
+          "scout:oalex-7adc188377193279"
         ]
       },
       {
@@ -112885,7 +113202,9 @@
           "scout:bcnd-1914dbbb9788ada6",
           "scout:bcnd-dbe4805796103866",
           "scout:bcnd-86565174a4156c77",
-          "scout:oalex-1362108b9c1fb396"
+          "scout:oalex-1362108b9c1fb396",
+          "scout:oalex-6d4803ebb9f8d482",
+          "scout:oalex-832f0344dfb80c61"
         ]
       },
       {
@@ -112958,7 +113277,8 @@
           "scout:bcnd-ae980da35562c1a7",
           "scout:bcnd-549f885cb75a7a6f",
           "scout:orfree-366daac2aab0fe13",
-          "scout:oalex-27ceb630fc1b351a"
+          "scout:oalex-27ceb630fc1b351a",
+          "scout:oalex-3111be37641b7723"
         ]
       },
       {
@@ -113133,7 +113453,8 @@
           "scout:bcnd-9afa28ea27c52bc2",
           "scout:bcnd-c3a6eaef66a4d4e8",
           "scout:bcnd-85346b95862e4e0b",
-          "scout:bcnd-5c20f1c8accec005"
+          "scout:bcnd-5c20f1c8accec005",
+          "scout:bcnd-6219ed76c5ee72b4"
         ]
       },
       {
@@ -113693,7 +114014,12 @@
           "scout:odm-b1dfc16c484867e4",
           "scout:odm-311e6a1854abbf8e",
           "scout:oalex-227664e97de73a0b",
-          "scout:oalex-2969ce3d853539f4"
+          "scout:oalex-2969ce3d853539f4",
+          "scout:oalex-3f08438c72a80fb6",
+          "scout:oalex-6b8d6a28ba3f2cb8",
+          "scout:oalex-3f235be0b5a136fb",
+          "scout:oalex-7785f90a5291cf92",
+          "scout:oalex-8b7eaa37b8bbf459"
         ]
       },
       {
@@ -113758,7 +114084,8 @@
           "scout:orfree-ab4f92cdebf084f8",
           "scout:bcnd-3d2d2ae83710bb7a",
           "scout:orfree-da362846b7d8a51e",
-          "scout:odm-a4ed28ff78c07ae5"
+          "scout:odm-a4ed28ff78c07ae5",
+          "scout:bcnd-8d103ffc4963ef69"
         ]
       },
       {
@@ -114386,7 +114713,10 @@
           "scout:bcnd-96f6ff65f6ea4368",
           "scout:bcnd-1ec7708fdefaebd6",
           "scout:bcnd-218ef84f34e61df7",
-          "scout:oalex-2559ad88f0a384c3"
+          "scout:oalex-2559ad88f0a384c3",
+          "scout:oalex-625515b355eff09c",
+          "scout:oalex-881255f1b33a9b63",
+          "scout:oalex-88e3eb7fa64abca8"
         ]
       },
       {
@@ -114595,7 +114925,11 @@
           "scout:oalex-1e65718ebf632320",
           "scout:oalex-46d325b5a043f016",
           "scout:orfree-134fe187bdb945b7",
-          "scout:oalex-535610af265c15ce"
+          "scout:oalex-535610af265c15ce",
+          "scout:oalex-3d3059fe24f98ed1",
+          "scout:oalex-73f695730043d974",
+          "scout:oalex-a77e431a0d5986bd",
+          "scout:oalex-7ee87b0e30f943d3"
         ]
       },
       {
@@ -116539,7 +116873,8 @@
           "scout:bcnd-e93ebf8da8f8aff0",
           "scout:orfree-ecb8c25c2c70d42d",
           "scout:odm-e71e82fc5ecd24ff",
-          "scout:bcnd-ef1b905f35409233"
+          "scout:bcnd-ef1b905f35409233",
+          "scout:bcnd-deab4c91289bf0a5"
         ]
       },
       {
@@ -124603,7 +124938,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-discovery",
         "children": [
-          "scout:oalex-613ff83291f73903"
+          "scout:oalex-613ff83291f73903",
+          "scout:oalex-51a4a4d0863b4002"
         ]
       },
       {
@@ -125075,7 +125411,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mediterranean",
         "children": [
           "scout:oalex-78ce76cacad9c3d2",
-          "scout:oalex-cf425863cb6887e7"
+          "scout:oalex-cf425863cb6887e7",
+          "scout:oalex-a256edb3bb7e78cd"
         ]
       },
       {
@@ -134420,6 +134757,78 @@
         ]
       },
       {
+        "id": "subject:science:unveiling",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Unveiling",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:unveiling",
+        "children": [
+          "scout:oalex-2b5aa5858d604583"
+        ]
+      },
+      {
+        "id": "subject:science:studying-ancient-anthropogenic",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Studying Ancient Anthropogenic",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:studying-ancient-anthropogenic",
+        "children": [
+          "scout:oalex-33fcd0c514c61a0d"
+        ]
+      },
+      {
+        "id": "subject:science:once",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Once",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:once",
+        "children": [
+          "scout:oalex-4548ef0deee86cb4"
+        ]
+      },
+      {
+        "id": "subject:science:contribution",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Contribution",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:contribution",
+        "children": [
+          "scout:oalex-536c190f1141f75c"
+        ]
+      },
+      {
+        "id": "subject:science:pluvial",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Pluvial",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:pluvial",
+        "children": [
+          "scout:oalex-614b83d629ac0202"
+        ]
+      },
+      {
+        "id": "subject:science:meta",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Meta",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:meta",
+        "children": [
+          "scout:oalex-831f2ce111a9a9ad"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -139984,6 +140393,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-ddd7d1f62fb87ffc",
         "url": "https://en.wikipedia.org/wiki/Sleep_paralysis"
+      },
+      {
+        "id": "scout:bcnd-94005ed29c33722c",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "'Consciousness' is named in the Wikipedia article 'Quantum biology': Hypotheses such as orchestrated objective reduction which postulate a link between quantum mechanics and consci",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-94005ed29c33722c",
+        "url": "https://en.wikipedia.org/wiki/Quantum_biology"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -153470,6 +153890,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-1304777eaad53a28",
         "url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident"
+      },
+      {
+        "id": "scout:bcnd-6219ed76c5ee72b4",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "'uap' is named in the Wikipedia article 'Pentagon UFO videos': The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UAP) in",
+        "parent": "subject:uap-strangeness:pentagon-military-uap",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-6219ed76c5ee72b4",
+        "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -167165,6 +167596,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9493a8575b81d0c0",
         "url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn"
+      },
+      {
+        "id": "scout:bcnd-8d103ffc4963ef69",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Wikidata Q2914567 states 'Canaanite religion' part of 'Canaanite mythology' (P361)",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8d103ffc4963ef69",
+        "url": "https://www.wikidata.org/wiki/Q2914567"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -184529,7 +184971,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Unveiling the Transition From Paleolake Lisan to Dead Sea Through the Analysis of Lake Paleoshorelines and Radiometric Dating of Fossil Stromatolites",
-        "parent": "science",
+        "parent": "subject:science:unveiling",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-2b5aa5858d604583",
@@ -184540,7 +184982,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Studying Ancient Anthropogenic Impacts on Current Floral Biodiversity in the Southern Levant as reflected by the Philistine Migration",
-        "parent": "science",
+        "parent": "subject:science:studying-ancient-anthropogenic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-33fcd0c514c61a0d",
@@ -184551,7 +184993,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Abrupt climate change at the MIS 5/4 transition recorded in a speleothem from the Eastern Mediterranean",
-        "parent": "science",
+        "parent": "subject:science:earth-climate-geophysics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-3d3059fe24f98ed1",
@@ -184562,11 +185004,132 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Once were warriors: Challenging occupation preconceptions in Lebanese weapon‐associated burials (Middle Bronze Age, Sidon)",
-        "parent": "science",
+        "parent": "subject:science:once",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-4548ef0deee86cb4",
         "url": "https://doi.org/10.1002/oa.3027"
+      },
+      {
+        "id": "scout:oalex-4b994b543f42c015",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Late Holocene hydroclimatic history of the Galilee Mountains from sedimentary records of the Sea of Galilee, Israel",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-4b994b543f42c015",
+        "url": "https://doi.org/10.1017/qua.2022.26"
+      },
+      {
+        "id": "scout:oalex-614b83d629ac0202",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Pluvial deposits in Mudawwara, Jordan and their implications for Mediterranean and monsoonal precipitation in the Levant",
+        "parent": "subject:science:pluvial",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-614b83d629ac0202",
+        "url": "https://openalex.org/W2595323354"
+      },
+      {
+        "id": "scout:oalex-73f695730043d974",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Bat guano and historical evidence of climate changes in the west of Iran during the Late Holocene (Meghalayan Stage)",
+        "parent": "subject:science:earth-climate-geophysics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-73f695730043d974",
+        "url": "https://doi.org/10.3986/ac.v48i2.6787"
+      },
+      {
+        "id": "scout:oalex-536c190f1141f75c",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Contribution of an accurate growth rate reconstruction of a stalagmite from the Kanaan Cave-Lebanon to the understanding of humidity variations in the Levant during the MIS 5",
+        "parent": "subject:science:contribution",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-536c190f1141f75c",
+        "url": "https://openalex.org/W1434341525"
+      },
+      {
+        "id": "scout:oalex-a77e431a0d5986bd",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Magnetic Properties of Late Holocene Dead Sea Sediments as a Monitor of Regional Hydroclimate",
+        "parent": "subject:science:earth-climate-geophysics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a77e431a0d5986bd",
+        "url": "https://doi.org/10.1029/2020gc009176"
+      },
+      {
+        "id": "scout:oalex-6d4803ebb9f8d482",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Genetic Insight into an Extinct Population of Asian Elephants (Elephas maximus) in the Near East",
+        "parent": "subject:science:biology-genetics-neuroscience",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-6d4803ebb9f8d482",
+        "url": "https://doi.org/10.5334/oq.36"
+      },
+      {
+        "id": "scout:oalex-7dba60c04551f71b",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "FURTHER EVIDENCE FOR A “LATE ASSYRIAN DRY PHASE” IN THE NEAR EAST DURING THE MID-TO-LATE SEVENTH CENTURY B.C.?",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7dba60c04551f71b",
+        "url": "https://doi.org/10.1017/irq.2016.5"
+      },
+      {
+        "id": "scout:oalex-7ee87b0e30f943d3",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Stratigraphic record reveals contrasting roles of overflows and underflows over glacial cycles in a hypersaline lake (Dead Sea)",
+        "parent": "subject:science:earth-climate-geophysics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7ee87b0e30f943d3",
+        "url": "https://doi.org/10.1016/j.epsl.2022.117723"
+      },
+      {
+        "id": "scout:oalex-831f2ce111a9a9ad",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Meta-analysis of last interglacial (MIS 5e) sea-level proxies along the Egyptian Red Sea",
+        "parent": "subject:science:meta",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-831f2ce111a9a9ad",
+        "url": "https://doi.org/10.1016/j.quascirev.2025.109513"
+      },
+      {
+        "id": "scout:oalex-832f0344dfb80c61",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Ancient genomes illuminate Eastern Arabian population history and adaptation against malaria",
+        "parent": "subject:science:biology-genetics-neuroscience",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-832f0344dfb80c61",
+        "url": "https://doi.org/10.1016/j.xgen.2024.100507"
+      },
+      {
+        "id": "scout:oalex-90609bd211249e33",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "A history of olive and grape cultivation in Southwest Asia using charcoal and seed remains",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-90609bd211249e33",
+        "url": "https://doi.org/10.1371/journal.pone.0303578"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -208806,7 +209369,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Mediterranean radiocarbon offsets and calendar dates for prehistory",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-3111be37641b7723",
@@ -208817,7 +209380,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Iron Age Mediterranean Chronology: A Rejoinder",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-350f734b61e5ad35",
@@ -208828,11 +209391,154 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The Pre-Aksumite Period: indigenous origins and development in the Horn of Africa",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-3f08438c72a80fb6",
         "url": "https://doi.org/10.1080/0067270x.2023.2236484"
+      },
+      {
+        "id": "scout:oalex-51a4a4d0863b4002",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Le sommet de l’iceberg ? Colonisation pionnière et néolithisation de la France méditerranéenne",
+        "parent": "subject:ancient-history:the-discovery",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-51a4a4d0863b4002",
+        "url": "https://doi.org/10.3406/bspf.2019.15002"
+      },
+      {
+        "id": "scout:oalex-625515b355eff09c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Farming legumes in the pre-pottery Neolithic: New discoveries from the site of Ahihud (Israel)",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-625515b355eff09c",
+        "url": "https://doi.org/10.1371/journal.pone.0177859"
+      },
+      {
+        "id": "scout:oalex-62b80d25ff07620a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Early Iron Age Radiometric Dates from Tel Dor: Preliminary Implications for Phoenicia and Beyond",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-62b80d25ff07620a",
+        "url": "https://doi.org/10.1017/s0033822200038583"
+      },
+      {
+        "id": "scout:oalex-6b8d6a28ba3f2cb8",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Radiocarbon Dates from Iron Age Strata at Tel Beth Shean and Tel Rehov",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-6b8d6a28ba3f2cb8",
+        "url": "https://doi.org/10.1017/s0033822200038571"
+      },
+      {
+        "id": "scout:oalex-a256edb3bb7e78cd",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Human-environmental interactions in Mediterranean climate regions from the Pleistocene to the Anthropocene",
+        "parent": "subject:ancient-history:mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a256edb3bb7e78cd",
+        "url": "https://doi.org/10.1016/j.ancene.2020.100253"
+      },
+      {
+        "id": "scout:oalex-3f235be0b5a136fb",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Toward a Socionatural Reconstruction of the Early Iron Age Settlement System in Jordan’s Wadi al-Mujib Canyon",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-3f235be0b5a136fb",
+        "url": "https://openalex.org/W3138830397"
+      },
+      {
+        "id": "scout:odm-eb920afb6fa19b70",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "THE WORKSHOPS AND WORKING AREAS OF MINOAN CRETE. THE EVIDENCE OF THE PALACE ANDTOWN OF ZAKROS FOR A COMPARATIVE STUDY",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-eb920afb6fa19b70",
+        "url": "https://doi.org/10.12681/eadd/4677"
+      },
+      {
+        "id": "scout:bcnd-deab4c91289bf0a5",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "'Resonance' is named in the Wikipedia article 'Archaeoacoustics': They identified within the site held the same resonance produced by pututu shells (also used as instruments in the",
+        "parent": "subject:ancient-history:wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-deab4c91289bf0a5",
+        "url": "https://en.wikipedia.org/wiki/Archaeoacoustics"
+      },
+      {
+        "id": "scout:oalex-7785f90a5291cf92",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Ancient genomes suggest the eastern Pontic-Caspian steppe as the source of western Iron Age nomads",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7785f90a5291cf92",
+        "url": "https://doi.org/10.1126/sciadv.aat4457"
+      },
+      {
+        "id": "scout:oalex-7adc188377193279",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7adc188377193279",
+        "url": "https://doi.org/10.1126/sciadv.abi7673"
+      },
+      {
+        "id": "scout:oalex-881255f1b33a9b63",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Warfare in Late Neolithic\\Early Chalcolithic Pisidia, southwestern Turkey. Climate induced social unrest in the late 7th millennium calBC",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-881255f1b33a9b63",
+        "url": "https://doi.org/10.4312/dp.35.6"
+      },
+      {
+        "id": "scout:oalex-88e3eb7fa64abca8",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Death, fire and abandonment: Ritual practice at late neolithic Tell Sabi Abyad, Syria",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-88e3eb7fa64abca8",
+        "url": "https://doi.org/10.1017/s1380203800001598"
+      },
+      {
+        "id": "scout:oalex-8b7eaa37b8bbf459",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-8b7eaa37b8bbf459",
+        "url": "https://doi.org/10.5615/bullamerschoorie.375.0053"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -224803,15 +225509,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:7fe1fa9fb357867f",
           "corpus_web.db · web_scout_facts · orfree-3d7fc78b457e7b89",
           "corpus_web.db · web_scout_facts · oalex-a2a2d7aaf902e88b",
           "corpus_web.db · web_scout_facts · oalex-56f8094dcedda142",
-          "corpus_web.db · web_scout_facts · orfree-b13ef0160defdb47"
+          "corpus_web.db · web_scout_facts · orfree-b13ef0160defdb47",
+          "corpus_web.db · web_scout_facts · oalex-4b994b543f42c015"
         ],
-        "fact_count": 4
+        "fact_count": 6
       },
       {
         "id": "L626",
@@ -238474,7 +239181,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:aa9484ada2c61209",
           "corpus_web.db · web_scout_facts · oalex-7f195e72dd694ee4",
@@ -238483,7 +239190,7 @@
           "corpus_web.db · web_scout_facts · oalex-94835ad6d6eec7cc",
           "corpus_web.db · web_scout_facts · oalex-ad037c9fd230b93b"
         ],
-        "fact_count": 12
+        "fact_count": 14
       },
       {
         "id": "L1505",
@@ -238570,7 +239277,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:447a24f42c0c7bf8",
           "corpus_web.db · web_scout_facts · oalex-64804f94c01161f8",
@@ -238579,7 +239286,7 @@
           "corpus_web.db · web_scout_facts · oalex-fba0a1fdbf260c63",
           "corpus_web.db · web_scout_facts · oalex-26dc405df133d7cc"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L1511",
@@ -253874,7 +254581,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5a5652b913e9f59b",
           "corpus_web.db · web_scout_facts · orfree-30be172904745ec6",
@@ -253883,7 +254590,7 @@
           "corpus_web.db · web_scout_facts · orfree-7f6a5409fbc214cf",
           "corpus_web.db · web_scout_facts · orfree-240d3fb827911dc0"
         ],
-        "fact_count": 12
+        "fact_count": 17
       },
       {
         "id": "L2499",
@@ -254357,13 +255064,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:cffc3b701acb2ad7",
           "corpus_web.db · web_scout_facts · orfree-63c31a9cb323ea10",
-          "corpus_web.db · web_scout_facts · orfree-ced15ce696c19b6c"
+          "corpus_web.db · web_scout_facts · orfree-ced15ce696c19b6c",
+          "corpus_web.db · web_scout_facts · oalex-3111be37641b7723"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L2529",
@@ -254573,12 +255281,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:7247f5daf6a4a66f",
-          "corpus_web.db · web_scout_facts · oalex-613ff83291f73903"
+          "corpus_web.db · web_scout_facts · oalex-613ff83291f73903",
+          "corpus_web.db · web_scout_facts · oalex-51a4a4d0863b4002"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2543",
@@ -254588,15 +255297,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6024a228be3287c4",
           "corpus_web.db · web_scout_facts · oalex-631ed160e1c22f07",
           "corpus_web.db · web_scout_facts · orfree-0c3668ef322e2d53",
           "corpus_web.db · web_scout_facts · orfree-081c04e8c3e3c516",
-          "corpus_web.db · web_scout_facts · oalex-1a94a3630a3d778c"
+          "corpus_web.db · web_scout_facts · oalex-1a94a3630a3d778c",
+          "corpus_web.db · web_scout_facts · oalex-350f734b61e5ad35"
         ],
-        "fact_count": 4
+        "fact_count": 6
       },
       {
         "id": "L2544",
@@ -267735,13 +268445,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8f902cd9b1ae4c97",
           "corpus_web.db · web_scout_facts · bcnd-4e94909c43533c54",
-          "corpus_web.db · web_scout_facts · bcnd-5eb69973f831cdd4"
+          "corpus_web.db · web_scout_facts · bcnd-5eb69973f831cdd4",
+          "corpus_web.db · web_scout_facts · bcnd-94005ed29c33722c"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3406",
@@ -269748,12 +270459,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4e2704ab6d6dd0b7",
-          "corpus_web.db · web_scout_facts · oalex-c4ca7fac5fcbc39f"
+          "corpus_web.db · web_scout_facts · oalex-c4ca7fac5fcbc39f",
+          "corpus_web.db · web_scout_facts · oalex-90609bd211249e33"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3538",
@@ -271275,12 +271987,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ce832f8d96289618",
-          "corpus_web.db · web_scout_facts · oalex-24fafed8a2952eed"
+          "corpus_web.db · web_scout_facts · oalex-24fafed8a2952eed",
+          "corpus_web.db · web_scout_facts · oalex-62b80d25ff07620a"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3639",
@@ -271290,12 +272003,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:34f50d7a5e5c9c13",
-          "corpus_web.db · web_scout_facts · oalex-2559ad88f0a384c3"
+          "corpus_web.db · web_scout_facts · oalex-2559ad88f0a384c3",
+          "corpus_web.db · web_scout_facts · oalex-625515b355eff09c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3640",
@@ -271341,6 +272055,188 @@
           "corpus_web.db · web_scout_facts · oalex-29e3737f837848d3"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3643",
+        "a": "subject:science:unveiling",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:aa280d374f4bb48e",
+          "corpus_web.db · web_scout_facts · oalex-2b5aa5858d604583"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3644",
+        "a": "subject:science:studying-ancient-anthropogenic",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:2df25765b755536f",
+          "corpus_web.db · web_scout_facts · oalex-33fcd0c514c61a0d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3645",
+        "a": "subject:science:once",
+        "b": "subject:deep-history:bronze-age",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:14dc1cb5f9fd6007",
+          "corpus_web.db · web_scout_facts · oalex-4548ef0deee86cb4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3646",
+        "a": "subject:religion:mesopotamian-near-east-religion",
+        "b": "subject:apocrypha-myth:classical-norse-celtic-m-prose",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f861613c12d8d7f8",
+          "corpus_web.db · web_scout_facts · bcnd-8d103ffc4963ef69"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3647",
+        "a": "subject:ancient-history:wikipedia",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5fb9244aeb82876b",
+          "corpus_web.db · web_scout_facts · bcnd-deab4c91289bf0a5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3648",
+        "a": "subject:science:contribution",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6963d6dc39173fff",
+          "corpus_web.db · web_scout_facts · oalex-536c190f1141f75c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3649",
+        "a": "subject:science:pluvial",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:61f050d263cfed7f",
+          "corpus_web.db · web_scout_facts · oalex-614b83d629ac0202"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3650",
+        "a": "subject:ancient-history:mediterranean",
+        "b": "subject:science:earth-science-climate-ge-mediterranean",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3ef50d0f782c0cb8",
+          "corpus_web.db · web_scout_facts · oalex-a256edb3bb7e78cd"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3651",
+        "a": "subject:science:earth-climate-geophysics",
+        "b": "deep-history",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ca2d9e3f70e4d643",
+          "corpus_web.db · web_scout_facts · oalex-a77e431a0d5986bd",
+          "corpus_web.db · web_scout_facts · oalex-7ee87b0e30f943d3"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3652",
+        "a": "subject:science:meta",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:24989cb63791ad2b",
+          "corpus_web.db · web_scout_facts · oalex-831f2ce111a9a9ad"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3653",
+        "a": "subject:science:biology-genetics-neuroscience",
+        "b": "subject:deep-history:eastern-taurus",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d813210676f0a5ea",
+          "corpus_web.db · web_scout_facts · oalex-832f0344dfb80c61"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3654",
+        "a": "subject:ancient-history:neolithic",
+        "b": "subject:science:earth-science-climate-ge-late",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:08b4c13bdc12a5ab",
+          "corpus_web.db · web_scout_facts · oalex-881255f1b33a9b63",
+          "corpus_web.db · web_scout_facts · oalex-88e3eb7fa64abca8"
+        ],
+        "fact_count": 2
       }
     ],
     "weather_report": {
@@ -271447,16 +272343,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 393,
+    "subjects": 399,
     "micro_corpora": 1095,
     "sub_corpora": 290,
     "micro_corpora_promoted": 1384,
     "sub_corpora_spawned": 289,
     "topic_splits": 685,
-    "cross_corpus_edges": 3571,
-    "cross_corpus_edges_candidate": 3563,
+    "cross_corpus_edges": 3583,
+    "cross_corpus_edges_candidate": 3575,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T03:55:26Z"
+    "last_growth_at": "2026-12-25T04:25:46Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -271465,467 +272361,299 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1572,
-    "graded_scout_fact_nodes_added": 7348,
-    "graded_scout_fact_nodes_nested": 7333,
-    "living_collision_links_added": 3520,
+    "living_doctrine_nodes_added": 1578,
+    "graded_scout_fact_nodes_added": 7375,
+    "graded_scout_fact_nodes_nested": 7367,
+    "living_collision_links_added": 3532,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-24 11:00 PM ET",
-    "previous_snapshot_et": "2026-12-24 10:30 PM ET",
-    "next_scheduled_et": "2026-12-24 11:30 PM ET",
+    "last_pulse_et": "2026-12-24 11:30 PM ET",
+    "previous_snapshot_et": "2026-12-24 11:00 PM ET",
+    "next_scheduled_et": "2026-12-25 12:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 28,
-      "new_sub_nodes": 54,
+      "new_bridges": 12,
+      "new_sub_nodes": 33,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 83,
-      "new_subjects": 13,
-      "micro_corpora_promoted": 4,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 28
+      "total_changes": 46,
+      "new_subjects": 6,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 12
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:uap-strangeness:ernst-chladni",
-        "label": "Ernst Chladni",
+        "id": "node:subject:science:unveiling",
+        "label": "Unveiling",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:younger-dryas-paleoclima-hypothesis",
-        "label": "Younger Dryas & Paleoclimate: Hypothesis",
+        "id": "node:subject:science:studying-ancient-anthropogenic",
+        "label": "Studying Ancient Anthropogenic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:younger-dryas-paleoclima-wikipedia",
-        "label": "Younger Dryas & Paleoclimate: Wikipedia",
+        "id": "node:subject:science:once",
+        "label": "Once",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:reality",
-        "label": "Reality",
+        "id": "node:subject:science:contribution",
+        "label": "Contribution",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:donald-keyhoe",
-        "label": "Donald Keyhoe",
+        "id": "node:subject:science:pluvial",
+        "label": "Pluvial",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:peace",
-        "label": "Peace",
+        "id": "node:subject:science:meta",
+        "label": "Meta",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:blood",
-        "label": "Blood",
+        "id": "node:scout:bcnd-94005ed29c33722c",
+        "label": "'Consciousness' is named in the Wikipedia article 'Quantum biology': Hypotheses such as orchestrated objective reduction which postulate a link between quantum mechanics and consci",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:religion:word",
-        "label": "Word",
+        "id": "node:scout:bcnd-6219ed76c5ee72b4",
+        "label": "'uap' is named in the Wikipedia article 'Pentagon UFO videos': The Pentagon later addressed and officially released the first three videos of unidentified aerial phenomena (UAP) in",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:second-council",
-        "label": "Second Council",
+        "id": "node:scout:bcnd-8d103ffc4963ef69",
+        "label": "Wikidata Q2914567 states 'Canaanite religion' part of 'Canaanite mythology' (P361)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:religion:review",
-        "label": "Review",
+        "id": "node:scout:oalex-4b994b543f42c015",
+        "label": "Late Holocene hydroclimatic history of the Galilee Mountains from sedimentary records of the Sea of Galilee, Israel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:charlie-brooker",
-        "label": "Charlie Brooker",
+        "id": "node:scout:oalex-614b83d629ac0202",
+        "label": "Pluvial deposits in Mudawwara, Jordan and their implications for Mediterranean and monsoonal precipitation in the Levant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:detecting",
-        "label": "Detecting",
+        "id": "node:scout:oalex-73f695730043d974",
+        "label": "Bat guano and historical evidence of climate changes in the west of Iran during the Late Holocene (Meghalayan Stage)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:reconstructing",
-        "label": "Reconstructing",
+        "id": "node:scout:oalex-536c190f1141f75c",
+        "label": "Contribution of an accurate growth rate reconstruction of a stalagmite from the Kanaan Cave-Lebanon to the understanding of humidity variations in the Levant during the MIS 5",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:blood",
-        "label": "Blood",
+        "id": "node:scout:oalex-a77e431a0d5986bd",
+        "label": "Magnetic Properties of Late Holocene Dead Sea Sediments as a Monitor of Regional Hydroclimate",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-40f1219f65c43cc7",
-        "label": "'Greek myth' is named in the Wikipedia article 'Consciousness': In artificial intelligence The idea of an artifact made conscious is an ancient theme of mythology, appearing for ex",
+        "id": "node:scout:oalex-6d4803ebb9f8d482",
+        "label": "Genetic Insight into an Extinct Population of Asian Elephants (Elephas maximus) in the Near East",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-ddd7d1f62fb87ffc",
-        "label": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Sleep paralysis': It is believed to have played a role in the creation of stories about alien abduction and other v",
+        "id": "node:scout:oalex-7dba60c04551f71b",
+        "label": "FURTHER EVIDENCE FOR A “LATE ASSYRIAN DRY PHASE” IN THE NEAR EAST DURING THE MID-TO-LATE SEVENTH CENTURY B.C.?",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-14f664e9daf32371",
-        "label": "Carpocratians",
+        "id": "node:scout:oalex-7ee87b0e30f943d3",
+        "label": "Stratigraphic record reveals contrasting roles of overflows and underflows over glacial cycles in a hypersaline lake (Dead Sea)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-56073b5510d65bd1",
-        "label": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Younger Dryas': For instance, mineral inclusions from YD-period sediments in Hall's Cave, Texas, have been interpre",
+        "id": "node:scout:oalex-831f2ce111a9a9ad",
+        "label": "Meta-analysis of last interglacial (MIS 5e) sea-level proxies along the Egyptian Red Sea",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1304777eaad53a28",
-        "label": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Rendlesham Forest incident': The Rendlesham Forest incident was a series of reported sightings of unexplained light",
+        "id": "node:scout:oalex-832f0344dfb80c61",
+        "label": "Ancient genomes illuminate Eastern Arabian population history and adaptation against malaria",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5145795f0911bfa0",
-        "label": "Review for \"Differences in bumblebee outbound and inbound strategies across sun elevations\"",
+        "id": "node:scout:oalex-90609bd211249e33",
+        "label": "A history of olive and grape cultivation in Southwest Asia using charcoal and seed remains",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-71f10d478bbbc881",
-        "label": "Wikidata Q11884379 states 'Etruscan religion' part of 'Etruscan mythology' (P361)",
+        "id": "node:scout:oalex-51a4a4d0863b4002",
+        "label": "Le sommet de l’iceberg ? Colonisation pionnière et néolithisation de la France méditerranéenne",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-9493a8575b81d0c0",
-        "label": "Motif/figure 'satanism' is referenced in the Wikipedia article 'West African Vodún': Reception and influence In the view of some foreign observers, Vodún is considered a form of Sa",
+        "id": "node:scout:oalex-625515b355eff09c",
+        "label": "Farming legumes in the pre-pottery Neolithic: New discoveries from the site of Ahihud (Israel)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e6e45fb38eb833d4",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Limp Bizkit' and 'Rob Waters' (1994–1995)",
+        "id": "node:scout:oalex-62b80d25ff07620a",
+        "label": "Early Iron Age Radiometric Dates from Tel Dor: Preliminary Implications for Phoenicia and Beyond",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-1362108b9c1fb396",
-        "label": "Ancient Yersinia pestis and Salmonella enterica genomes from Bronze Age Crete",
+        "id": "node:scout:oalex-6b8d6a28ba3f2cb8",
+        "label": "Radiocarbon Dates from Iron Age Strata at Tel Beth Shean and Tel Rehov",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-26603376179013a0",
-        "label": "Reconstructing post‐crisis recovery in the hinterlands of Constantinople: A high‐resolution first‐millennium CE pollen record from Lake Yeniçağa (NW Türkiye)",
+        "id": "node:scout:oalex-a256edb3bb7e78cd",
+        "label": "Human-environmental interactions in Mediterranean climate regions from the Pleistocene to the Anthropocene",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-29e3737f837848d3",
-        "label": "Blood companions: the Holocene record of ectoparasites",
+        "id": "node:scout:oalex-3f235be0b5a136fb",
+        "label": "Toward a Socionatural Reconstruction of the Early Iron Age Settlement System in Jordan’s Wadi al-Mujib Canyon",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-2b5aa5858d604583",
-        "label": "Unveiling the Transition From Paleolake Lisan to Dead Sea Through the Analysis of Lake Paleoshorelines and Radiometric Dating of Fossil Stromatolites",
+        "id": "node:scout:odm-eb920afb6fa19b70",
+        "label": "THE WORKSHOPS AND WORKING AREAS OF MINOAN CRETE. THE EVIDENCE OF THE PALACE ANDTOWN OF ZAKROS FOR A COMPARATIVE STUDY",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-33fcd0c514c61a0d",
-        "label": "Studying Ancient Anthropogenic Impacts on Current Floral Biodiversity in the Southern Levant as reflected by the Philistine Migration",
+        "id": "node:scout:bcnd-deab4c91289bf0a5",
+        "label": "'Resonance' is named in the Wikipedia article 'Archaeoacoustics': They identified within the site held the same resonance produced by pututu shells (also used as instruments in the",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-3d3059fe24f98ed1",
-        "label": "Abrupt climate change at the MIS 5/4 transition recorded in a speleothem from the Eastern Mediterranean",
+        "id": "node:scout:oalex-7785f90a5291cf92",
+        "label": "Ancient genomes suggest the eastern Pontic-Caspian steppe as the source of western Iron Age nomads",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-4548ef0deee86cb4",
-        "label": "Once were warriors: Challenging occupation preconceptions in Lebanese weapon‐associated burials (Middle Bronze Age, Sidon)",
+        "id": "node:scout:oalex-7adc188377193279",
+        "label": "The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-4b375b6e88ec0f40",
-        "label": "'Wicca' is named in the Wikipedia article 'LaVeyan Satanism': He may have chosen the term grotto over coven because the latter term had come to be used by practitioners of the mode",
+        "id": "node:scout:oalex-881255f1b33a9b63",
+        "label": "Warfare in Late Neolithic\\Early Chalcolithic Pisidia, southwestern Turkey. Climate induced social unrest in the late 7th millennium calBC",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-8bd50789f021bd9a",
-        "label": "'Thelema' is named in the Wikipedia article 'Marilyn Manson': He quotes Crowley throughout his autobiography, including Thelema's principal dictum: \"Do what thou wilt shall be the ",
+        "id": "node:scout:oalex-88e3eb7fa64abca8",
+        "label": "Death, fire and abandonment: Ritual practice at late neolithic Tell Sabi Abyad, Syria",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d1fe93a394c32949",
-        "label": "Hop-2 bridge 'Choronzon' links to 'Thelema' on Wikipedia: In the 20th century he became an important element within the mystical system of Thelema, founded by Aleister Crowley, whe",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-ff5bc5f679bed916",
-        "label": "Hop-2 bridge 'Hermetic Qabalah' links to 'Gnosticism' on Wikipedia: In the mid-twentieth century, Gershom Scholem hypothesized that Medieval Kabbalah had its roots in an earlier Je",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-7c080faca7a8bca6",
-        "label": "Motif/figure 'occult' is referenced in the Wikipedia article 'Gardnerian Wicca': After attending a performance staged by the Rosicrucian Order Crotona Fellowship, he reports meetin",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1d445df998a86255",
-        "label": "Currents and Swells in Maltese Identity: Representations of Community in Maltese Poetry in English Since Independence",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-53453c11a3f3d9a7",
-        "label": "Non-cyanide copper process",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-9a844d58f3c3a409",
-        "label": "Motif/figure 'ufo_alien' is referenced in the Wikipedia article 'Younger Dryas': For instance, mineral inclusions from YD-period sediments in Hall's Cave, Texas, have been interpre",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-afb08e632a7c3c1c",
-        "label": "'Younger Dryas impact hypothesis' is named in the Wikipedia article 'Younger Dryas': Younger Dryas impact hypothesis The Younger Dryas impact hypothesis (YDIH) attributes the cooli",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-153c0320ce2e4962",
-        "label": "Prehistoric cereal foods of southeastern Europe: An archaeobotanical exploration",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-1a94a3630a3d778c",
-        "label": "Dating the End of the Greek Bronze Age: A Robust Radiocarbon-Based Chronology from Assiros Toumba",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-2242602343206275",
-        "label": "Ancient technology and punctuated change: Detecting the emergence of the Edomite Kingdom in the Southern Levant",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-227664e97de73a0b",
-        "label": "Pre-Classical Activity in the Basalt Landscape of the Homs Region, Syria: Implications for the Development of 'Sub-Optimal' Zones in the Levant During the Chalcolithic-Early Bronze",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-24fafed8a2952eed",
-        "label": "La colonización fenicia inicial en el Mediterráneo Central: nuevas excavaciones arqueológicas en Utica (Túnez)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-2559ad88f0a384c3",
-        "label": "Vittrup Man–The life-history of a genetic foreigner in Neolithic Denmark",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-27ceb630fc1b351a",
-        "label": "The Chronology of Tell El-Daba: A Crucial Meeting Point of14C Dating, Archaeology, and Egyptology in the 2nd Millennium BC",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-2969ce3d853539f4",
-        "label": "Between the Danube and the Deep Blue Sea: Zooarchaeological Meta-Analysis Reveals Variability in the Spread and Development of Neolithic Farming across the Western Balkans",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-3111be37641b7723",
-        "label": "Mediterranean radiocarbon offsets and calendar dates for prehistory",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-350f734b61e5ad35",
-        "label": "Iron Age Mediterranean Chronology: A Rejoinder",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-3f08438c72a80fb6",
-        "label": "The Pre-Aksumite Period: indigenous origins and development in the Horn of Africa",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-fe5e535ab4df7b32",
-        "label": "Hop-2 (via existing node 'Gothic architecture'): Wikipedia 'Gothic architecture' links/names 'The double': At Lincoln the double-skin Norman wall continued to be used, so that vaul",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e2b0bad13c65511c",
-        "label": "New religious movements in the United States",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0dc51a2763dae0c0",
-        "label": "Zecharia Sitchin's 1976 book The 12th Planet claimed the Anunnaki were extraterrestrials from a planet called Nibiru who visited Earth in antiquity, a claim repeated in Erich von D",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0e3cbb8222601bbf",
-        "label": "The 2024 academic article analyzes Charlie Brooker's Black Mirror as a dystopian mirror, connecting contemporary television narrative to social and technological critique.",
+        "id": "node:scout:oalex-8b7eaa37b8bbf459",
+        "label": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:donald-keyhoe|subject:high-strangeness:donald-keyhoe|cross-corpus collision",
+        "id": "link:subject:science:unveiling|subject:deep-history:the-church-committee|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -271933,7 +272661,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:blood|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:science:studying-ancient-anthropogenic|subject:deep-history:the-church-committee|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -271941,7 +272669,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:religious|subject:religion:west-african|cross-corpus collision",
+        "id": "link:subject:science:once|subject:deep-history:bronze-age|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -271949,7 +272677,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:west-african|subject:occult:wikipedia-mormon|cross-corpus collision",
+        "id": "link:subject:religion:mesopotamian-near-east-religion|subject:apocrypha-myth:classical-norse-celtic-m-prose|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -271957,7 +272685,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:occult:hermeticism-alchemy|subject:religion:egyptian-religion-afterl-hop-2|cross-corpus collision",
+        "id": "link:subject:ancient-history:wikipedia|subject:music:the-samaveda|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -271965,97 +272693,116 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:vedic-hindu-cosmology|subject:occult:wikipedia-mormon|cross-corpus collision",
+        "id": "link:subject:science:contribution|subject:deep-history:the-church-committee|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:pluvial|subject:deep-history:the-church-committee|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:mediterranean|subject:science:earth-science-climate-ge-mediterranean|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:earth-climate-geophysics|deep-history|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:meta|subject:deep-history:the-church-committee|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:biology-genetics-neuroscience|subject:deep-history:eastern-taurus|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:neolithic|subject:science:earth-science-climate-ge-late|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 23451,
+        "to": 23455
       }
     ],
     "changed_ids": [
-      "node:subject:uap-strangeness:ernst-chladni",
-      "node:subject:deep-history:younger-dryas-paleoclima-hypothesis",
-      "node:subject:deep-history:younger-dryas-paleoclima-wikipedia",
-      "node:subject:high-strangeness:reality",
-      "node:subject:high-strangeness:donald-keyhoe",
-      "node:subject:high-strangeness:peace",
-      "node:subject:high-strangeness:blood",
-      "node:subject:religion:word",
-      "node:subject:ancient-history:second-council",
-      "node:subject:religion:review",
-      "node:subject:high-strangeness:charlie-brooker",
-      "node:subject:ancient-history:detecting",
-      "node:subject:science:reconstructing",
-      "node:subject:science:blood",
-      "node:scout:bcnd-40f1219f65c43cc7",
-      "node:scout:bcnd-ddd7d1f62fb87ffc",
-      "node:scout:odm-14f664e9daf32371",
-      "node:scout:bcnd-56073b5510d65bd1",
-      "node:scout:bcnd-1304777eaad53a28",
-      "node:scout:odm-5145795f0911bfa0",
-      "node:scout:bcnd-71f10d478bbbc881",
-      "node:scout:bcnd-9493a8575b81d0c0",
-      "node:scout:bcnd-e6e45fb38eb833d4",
-      "node:scout:oalex-1362108b9c1fb396",
-      "node:scout:oalex-26603376179013a0",
-      "node:scout:oalex-29e3737f837848d3",
-      "node:scout:oalex-2b5aa5858d604583",
-      "node:scout:oalex-33fcd0c514c61a0d",
-      "node:scout:oalex-3d3059fe24f98ed1",
-      "node:scout:oalex-4548ef0deee86cb4",
-      "node:scout:bcnd-4b375b6e88ec0f40",
-      "node:scout:bcnd-8bd50789f021bd9a",
-      "node:scout:bcnd-d1fe93a394c32949",
-      "node:scout:bcnd-ff5bc5f679bed916",
-      "node:scout:bcnd-7c080faca7a8bca6",
-      "node:scout:odm-1d445df998a86255",
-      "node:scout:odm-53453c11a3f3d9a7",
-      "node:scout:bcnd-9a844d58f3c3a409",
-      "node:scout:bcnd-afb08e632a7c3c1c",
-      "node:scout:oalex-153c0320ce2e4962",
-      "node:scout:oalex-1a94a3630a3d778c",
-      "node:scout:oalex-2242602343206275",
-      "node:scout:oalex-227664e97de73a0b",
-      "node:scout:oalex-24fafed8a2952eed",
-      "node:scout:oalex-2559ad88f0a384c3",
-      "node:scout:oalex-27ceb630fc1b351a",
-      "node:scout:oalex-2969ce3d853539f4",
-      "node:scout:oalex-3111be37641b7723",
-      "node:scout:oalex-350f734b61e5ad35",
-      "node:scout:oalex-3f08438c72a80fb6",
-      "node:scout:bcnd-fe5e535ab4df7b32",
-      "node:scout:odm-e2b0bad13c65511c",
-      "node:scout:orfree-0dc51a2763dae0c0",
-      "node:scout:orfree-0e3cbb8222601bbf",
-      "link:subject:uap-strangeness:donald-keyhoe|subject:high-strangeness:donald-keyhoe|cross-corpus collision",
-      "link:subject:high-strangeness:blood|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:high-strangeness:religious|subject:religion:west-african|cross-corpus collision",
-      "link:subject:religion:west-african|subject:occult:wikipedia-mormon|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy|subject:religion:egyptian-religion-afterl-hop-2|cross-corpus collision",
-      "link:subject:religion:vedic-hindu-cosmology|subject:occult:wikipedia-mormon|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william-hop-2|subject:uap-strangeness:the-wikipedia-figure|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william-hop-2|subject:occult:hermeticism-alchemy-influenced|cross-corpus collision",
-      "link:subject:ancient-history:second-council|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:religion:review|cross-corpus collision",
-      "link:subject:science:computing-ai-information-circa|subject:deep-history:younger-dryas-paleoclima-hypothesis|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclima-hypothesis|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas|subject:deep-history:younger-dryas-paleoclima-hypothesis|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclima-hypothesis|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas|subject:deep-history:younger-dryas-paleoclima-wikipedia|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclima-wikipedia|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:the-book|subject:apocrypha-myth:the-anunnaki|cross-corpus collision",
-      "link:subject:high-strangeness:charlie-brooker|sigil:work/black_mirror|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclima-wikipedia|subject:uap-strangeness:the-wikipedia-figure|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoires|music:person/marilyn-manson|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas|subject:uap-strangeness:the-wikipedia-figure|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:science:data|cross-corpus collision",
-      "link:subject:ancient-history:detecting|science:motif/emergence|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|science|cross-corpus collision",
-      "link:subject:ancient-history:neolithic|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:science:reconstructing|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:science:the-archaeology|cross-corpus collision",
-      "link:subject:science:blood|subject:deep-history:the-church-committee|cross-corpus collision"
+      "node:subject:science:unveiling",
+      "node:subject:science:studying-ancient-anthropogenic",
+      "node:subject:science:once",
+      "node:subject:science:contribution",
+      "node:subject:science:pluvial",
+      "node:subject:science:meta",
+      "node:scout:bcnd-94005ed29c33722c",
+      "node:scout:bcnd-6219ed76c5ee72b4",
+      "node:scout:bcnd-8d103ffc4963ef69",
+      "node:scout:oalex-4b994b543f42c015",
+      "node:scout:oalex-614b83d629ac0202",
+      "node:scout:oalex-73f695730043d974",
+      "node:scout:oalex-536c190f1141f75c",
+      "node:scout:oalex-a77e431a0d5986bd",
+      "node:scout:oalex-6d4803ebb9f8d482",
+      "node:scout:oalex-7dba60c04551f71b",
+      "node:scout:oalex-7ee87b0e30f943d3",
+      "node:scout:oalex-831f2ce111a9a9ad",
+      "node:scout:oalex-832f0344dfb80c61",
+      "node:scout:oalex-90609bd211249e33",
+      "node:scout:oalex-51a4a4d0863b4002",
+      "node:scout:oalex-625515b355eff09c",
+      "node:scout:oalex-62b80d25ff07620a",
+      "node:scout:oalex-6b8d6a28ba3f2cb8",
+      "node:scout:oalex-a256edb3bb7e78cd",
+      "node:scout:oalex-3f235be0b5a136fb",
+      "node:scout:odm-eb920afb6fa19b70",
+      "node:scout:bcnd-deab4c91289bf0a5",
+      "node:scout:oalex-7785f90a5291cf92",
+      "node:scout:oalex-7adc188377193279",
+      "node:scout:oalex-881255f1b33a9b63",
+      "node:scout:oalex-88e3eb7fa64abca8",
+      "node:scout:oalex-8b7eaa37b8bbf459",
+      "link:subject:science:unveiling|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:science:studying-ancient-anthropogenic|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:science:once|subject:deep-history:bronze-age|cross-corpus collision",
+      "link:subject:religion:mesopotamian-near-east-religion|subject:apocrypha-myth:classical-norse-celtic-m-prose|cross-corpus collision",
+      "link:subject:ancient-history:wikipedia|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:science:contribution|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:science:pluvial|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:ancient-history:mediterranean|subject:science:earth-science-climate-ge-mediterranean|cross-corpus collision",
+      "link:subject:science:earth-climate-geophysics|deep-history|cross-corpus collision",
+      "link:subject:science:meta|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:science:biology-genetics-neuroscience|subject:deep-history:eastern-taurus|cross-corpus collision",
+      "link:subject:ancient-history:neolithic|subject:science:earth-science-climate-ge-late|cross-corpus collision"
     ],
-    "note": "83 real change(s) since the previous snapshot.",
+    "note": "46 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -272127,6 +272874,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Samuel_Liddell_MacGregor_Mathers",
         "summary": "The Wikipedia article for Samuel Liddell MacGregor Mathers contains a link to Thelema.",
         "created_at": "2026-12-23T06:00:30Z"
+      },
+      {
+        "id": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "corpus": "ancient-history",
+        "title": "Wikipedia article 'Sea Peoples' links to 'Late Bronze Age collapse'",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Sea_Peoples",
+        "summary": "The Wikipedia article on the Sea Peoples is related to the Late Bronze Age collapse.",
+        "created_at": "2026-12-23T15:21:50Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-02a8a1f22a3faad1",
@@ -272206,16 +272963,6 @@
         "proof_tier": "ATTESTED",
         "source_url": "https://en.wikipedia.org/wiki/Alchemy",
         "summary": "John Dee's 1564 alchemical work Monas Hieroglyphica was his most popular and influential work, despite his fame for angel summoning and divination.",
-        "created_at": "2026-12-23T06:00:30Z"
-      },
-      {
-        "id": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "corpus": "occult",
-        "title": "Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditional religions influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn",
-        "summary": "West African Vodún and Candomblé are traditional religions that influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
         "created_at": "2026-12-23T06:00:30Z"
       },
       {
@@ -272759,16 +273506,6 @@
         "created_at": "2026-12-23T17:18:42Z"
       },
       {
-        "id": "cell-echo-bcnd-236fd9fb64f601f1",
-        "corpus": "occult",
-        "title": "'Occult' is named in the Wikipedia article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part of an \"occult revival\" that took place in Western countries during the late 19th century.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Theosophy",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
-        "created_at": "2026-12-22T02:23:38Z"
-      },
-      {
         "id": "cell-echo-bcnd-23d468d32b72b16d",
         "corpus": "apocrypha-myth",
         "title": "'Essenes' is named in the Wikipedia article 'Gnosticism': According to Joseph Lightfoot, the Church Father Epiphanius (writing in the 4th century AD) seems to make a distinction between two main groups within the Essenes: \"Of those that came before his [Elxai (Elkesai), an Ossaean prophet] time and during it, the Ossaeans and the Nasara",
@@ -272999,16 +273736,6 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
-        "id": "cell-echo-bcnd-45f42f68774b7a3b",
-        "corpus": "consciousness",
-        "title": "Wikipedia article 'Remote viewing' links to 'Spiritualism (beliefs)'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Remote_viewing",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=consciousness | hop=1",
-        "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
         "id": "cell-echo-bcnd-474ad45429b4fc80",
         "corpus": "consciousness",
         "title": "Wikipedia article 'Remote viewing' links to 'Thelema'",
@@ -273129,16 +273856,6 @@
         "created_at": "2026-12-20T13:28:54Z"
       },
       {
-        "id": "cell-echo-bcnd-57590d3d32f0c889",
-        "corpus": "apocrypha-myth",
-        "title": "'Emergence' is named in the Wikipedia article 'Dead Sea Scrolls': As such, they cast new light on the emergence of Rabbinic Judaism and of Christianity, and their relationship with Jewish religious traditions.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=apocrypha-myth | hop=1",
-        "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
         "id": "cell-echo-bcnd-5964e1decba1dbfc",
         "corpus": "music",
         "title": "Hop-2 bridge 'Ginger Fish' links to 'Nine Inch Nails' on Wikipedia",
@@ -273207,16 +273924,6 @@
         "source_url": "https://www.wikidata.org/wiki/Q208118",
         "summary": "CANDIDATE — UNGRADED | member_of | strength=strong | target_corpus=consciousness | hop=1",
         "created_at": "2026-12-22T03:18:10Z"
-      },
-      {
-        "id": "cell-echo-bcnd-635ae3ab8a360d2b",
-        "corpus": "occult",
-        "title": "Wikipedia article 'Occult' links to 'Thelema'; context: Occultism is thus often used to categorise such esoteric traditions as Qabalah, Spiritualism, Theosophy, Anthroposophy, Wicca, the Hermetic Order of the Golden Dawn, New Age, Thelema and the left-hand path and right-hand path.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Occult",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
-        "created_at": "2026-12-22T02:23:38Z"
       },
       {
         "id": "cell-echo-bcnd-6709bbcddb6986af",
@@ -273319,16 +274026,6 @@
         "created_at": "2026-12-20T13:28:54Z"
       },
       {
-        "id": "cell-echo-bcnd-7640981b60f80b36",
-        "corpus": "occult",
-        "title": "Hop-2 (via existing node 'Kabbalah'): Wikipedia 'Kabbalah' links/names 'Hermetic Qabalah': The syncretic traditions of Christian Kabbalah and Hermetic Qabalah developed independently of Judaic Kabbalah, reading the Jewish texts as universalist ancient wisdom preserved from Gnosticism of antiquity.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Kabbalah",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
-        "created_at": "2026-12-21T23:57:01Z"
-      },
-      {
         "id": "cell-echo-bcnd-777769152a2121a5",
         "corpus": "apocrypha-myth",
         "title": "Hop-2 bridge 'Eddic poems' links to 'Norse myth' on Wikipedia: Up to three translated titles are given below, taken from the translations of Bellows, Hollander, and Larrington with proper names in the normalized English forms found in John Lindow's Norse Mythology and in Andy Orchard's Cassell's Dictio",
@@ -273397,16 +274094,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Feng_shui",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=sacred-geometry | hop=1",
         "created_at": "2026-12-23T07:18:20Z"
-      },
-      {
-        "id": "cell-echo-bcnd-8a48ed312f8c8de4",
-        "corpus": "consciousness",
-        "title": "'Meditation' is linked in the Wikipedia article 'Spiritualism (movement)'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Spiritualism_%28movement%29",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=consciousness | hop=1",
-        "created_at": "2026-12-22T21:17:25Z"
       },
       {
         "id": "cell-echo-bcnd-8b48f2db79c68ad0",
@@ -273519,16 +274206,6 @@
         "created_at": "2026-12-22T00:53:22Z"
       },
       {
-        "id": "cell-echo-bcnd-9602bcd1ddc2886b",
-        "corpus": "consciousness",
-        "title": "'Psilocybin' is named in the Wikipedia article 'Default mode network': Psilocybin produces the largest changes in areas of the DMN associated with neuropsychiatric disorders.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Default_mode_network",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=consciousness | hop=1",
-        "created_at": "2026-12-22T03:18:10Z"
-      },
-      {
         "id": "cell-echo-bcnd-96cff2e6a2472461",
         "corpus": "music",
         "title": "Hop-2 bridge 'L.A. Rats' links to 'Marilyn Manson' on Wikipedia: The supergroup includes frontman Rob Zombie, current Mötley Crüe and former Rob Zombie and Marilyn Manson guitarist John 5, Mötley Crüe bassist Nikki Sixx, and Ted Nugent/Black Sabbath drummer Tommy Clufetos.",
@@ -273629,16 +274306,6 @@
         "created_at": "2026-12-22T03:18:10Z"
       },
       {
-        "id": "cell-echo-bcnd-a27312d7fe21d8a1",
-        "corpus": "religion",
-        "title": "Wikidata Q2914567 states 'Canaanite religion' has part 'Ugaritic religion' (P527)",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://www.wikidata.org/wiki/Q2914567",
-        "summary": "CANDIDATE — UNGRADED | member_of | strength=strong | target_corpus=religion | hop=1",
-        "created_at": "2026-12-21T23:57:01Z"
-      },
-      {
         "id": "cell-echo-bcnd-a66aca4775b18591",
         "corpus": "occult",
         "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Kabbalah' on Wikipedia: Hermetic Qabalah arose from Christian Kabbalah, which itself was derived from Jewish Kabbalah, during the European Renaissance, becoming variously Esoteric Christian, non-Christian, or anti-Christian across its different schools in the mode",
@@ -273647,16 +274314,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
         "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
-        "id": "cell-echo-bcnd-a7406aa1bc09d343",
-        "corpus": "music",
-        "title": "Wikipedia article 'Taylor Swift' links to 'Lady Gaga'; context: She performed \"Soon You'll Get Better\" on the One World: Together At Home television special, a benefit concert curated by Lady Gaga for Global Citizen to raise funds for the World Health Organization's COVID-19 Solidarity Response Fund.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Taylor_Swift",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-a84915dad38a5f16",
@@ -273707,16 +274364,6 @@
         "source_url": "https://en.wikipedia.org/wiki/List_of_cryptids",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=sigil | hop=1",
         "created_at": "2026-12-20T13:28:54Z"
-      },
-      {
-        "id": "cell-echo-bcnd-b571a6d8d86e1236",
-        "corpus": "occult",
-        "title": "'Lucifer' is named in the Wikipedia article 'Crossroads (folklore)': For example, Papa Legba is considered by Haitian Vodou practitioners to be closest to Saint Peter, although in Brazilian Quimbanda it is not uncommon to see Exu closely associated with demonic entities such as Lucifer, clad in Mephistophelean attire and bearing a trident.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
-        "created_at": "2026-12-23T08:17:24Z"
       },
       {
         "id": "cell-echo-bcnd-b70be104da051b1c",
@@ -273847,6 +274494,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Lockheed_A-12",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=deep-history | hop=1",
         "created_at": "2026-12-23T13:17:31Z"
+      },
+      {
+        "id": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah, Western astrology, Alchemy, Pagan religions, especially Egyptian and Greco-Roman, Neoplatonism, Hermeticism,  and the symbolism of the tarot.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
+        "created_at": "2026-12-22T00:53:22Z"
       },
       {
         "id": "cell-echo-bcnd-d258c44971d31460",
@@ -274069,14 +274726,34 @@
         "created_at": "2026-12-21T14:43:08Z"
       },
       {
-        "id": "cell-echo-odm-b4a002591ef28625",
-        "corpus": "occult",
-        "title": "List of religions and spiritual traditions",
+        "id": "cell-echo-oalex-227664e97de73a0b",
+        "corpus": "ancient-history",
+        "title": "Pre-Classical Activity in the Basalt Landscape of the Homs Region, Syria: Implications for the Development of 'Sub-Optimal' Zones in the Levant During the Chalcolithic-Early Bronze Age",
         "rail": "ECHO",
         "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions",
-        "summary": "CANDIDATE — UNGRADED | source_mission_id=dm-68b758cdb236 | trial_id=conjecture_falsification | target_corpus=occult | purpose=corroborate_conjecture | provider=wikipedia | Haitian Vodou Bizango Hoodoo Jamaican Maroon religion Jarê Kélé Kumina Louisiana Voodoo New Orleans Voodoo Montamentu Myal Obeah Palo Quimbanda Rada Sanctity",
-        "created_at": "2026-12-23T13:29:19Z"
+        "source_url": "https://doi.org/10.1179/175638010x12797237885659",
+        "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=radiocarbon,source:openalex,tier:1-peer-reviewed,collision:science | track=radiocarbon | track_group=levantine_archaeology_material | target_corpus=ancient-history | linked_corpus=science | openalex_id=W2086927262 | doi=10.1179/175638010x12797237885659 | year=2010 | cited_by=64 | venue=Levant | is_oa=true | oa_url=https://durham-repository.worktribe.com/file/1553181/1/Accepted%20Journal%20Article | abstract=The article presents new evidence for activity of 4th and 3rd millennium BC date, from the basaltic landscape west of the Orontes River, near modern Homs, which provides an indication of the nature and extent of human activity at this time outside the main riverine basins. Through a consideration of the potential of the landscape, an analysis of the form, distribution and function of the main categories of structural evidence, and of the associated material culture, the article seeks to understand the nature of the activity undertaken in the area at this time. The material culture evidence is used to investigate the probable connections linking the communities exploiting this landscape with those in other parts of the Levant, including those occupying the marl landscape on the east side of the Orontes River. A consideration of contemporary activity in the Hauran, Jaulan and Negev, sets activity in the Homs basalts in the context of a region-wide increase in the exploitation of 'sub-optimal' landscapes, which lay beyond the prime agricultural areas.",
+        "created_at": "2026-12-24T17:53:21Z"
+      },
+      {
+        "id": "cell-echo-oalex-2b5aa5858d604583",
+        "corpus": "science",
+        "title": "Unveiling the Transition From Paleolake Lisan to Dead Sea Through the Analysis of Lake Paleoshorelines and Radiometric Dating of Fossil Stromatolites",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://doi.org/10.1029/2024gc011541",
+        "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=paleoclimate,source:openalex,tier:1-peer-reviewed,collision:deep-history | track=paleoclimate | track_group=hard_science_supplements | target_corpus=science | linked_corpus=deep-history | openalex_id=W4401337755 | doi=10.1029/2024gc011541 | year=2024 | cited_by=7 | venue=Geochemistry, Geophysics, Geosystems | is_oa=true | oa_url=https://doi.org/10.1029/2024gc011541 | abstract=To date, the most complete paleolake‐level reconstructions for the late Pleistocene water bodies that once occupied the Dead Sea depression have been based on the combination of dating of lake sediments and terrestrial materials. However, despite these major accomplishments, there is still limited spatial control regarding the water levels, suggesting some degree of uncertainty concerning the magnitude and rate of lake‐level changes. Here, we re‐examine the late Pleistocene lake‐level changes in the Dead Sea during the transition from paleolake Lisan to the present‐day Dead Sea. We rely on systematic dating of fossil stromatolites including 84 radiocarbon and 15 U‐series ages, stable‐isotope measurements, paleobiology, high‐resolution topography, and numerical modeling to assess lake‐level changes. Our results indicate that the highstand of paleolake Lisan was of shorter duration and the transition between Lake Lisan and the Dead Sea occurred at least 5 Kyrs earlier than previously indicated. By refining the timeline and accuracy of lake‐level positions during the transition paleolake Lisan—Dead Sea, our study offers new insights into the regional and local paleo‐climatic condit...",
+        "created_at": "2026-12-24T16:53:15Z"
+      },
+      {
+        "id": "cell-echo-oalex-8b7eaa37b8bbf459",
+        "corpus": "ancient-history",
+        "title": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://doi.org/10.5615/bullamerschoorie.375.0053",
+        "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=radiocarbon,source:openalex,tier:1-peer-reviewed,collision:science | track=radiocarbon | track_group=levantine_archaeology_material | target_corpus=ancient-history | linked_corpus=science | openalex_id=W2353044666 | doi=10.5615/bullamerschoorie.375.0053 | year=2016 | cited_by=58 | venue=Bulletin of the American Schools of Oriental Research | is_oa=true | oa_url=https://scholarworks.aub.edu.lb/bitstreams/eb293a60-ec57-4a41-bf52-8f3a2f2bd221/download | abstract=We report a set of radiocarbon data for the Middle Bronze Age monumental building at Tell el-Burak in Lebanon, dating it to the 19th century b.c., and summarize the relevant archaeological information concerning the stratigraphy and dating of the building. The radiocarbon data from Tell el-Burak is consistent with the high Middle Bronze Age radiocarbon dates recently reported for Tell el-Dabʿa in the eastern Nile Delta and with radiocarbon dates for Middle Bronze Age Tel Ifshar in the coastal plain of Israel. A comparison of these radiocarbon dates questions the current (low) Middle Bronze Age absolute chronology of the southern Levant, which is largely based on the stratigraphic sequence of Tell el-Dabʿa. Due to open questions in the archaeological dating of Tell el-Dabʿa, we argue against using a single site as a main reference for dating the Middle Bronze Age in the Levant and argue for adopting a comprehensive and independent approach based on archaeological, historical, and radiocarbon evidence from all relevant sites.",
+        "created_at": "2026-12-24T17:53:21Z"
       },
       {
         "id": "cell-echo-orfree-004d158a84ff534c",
@@ -274489,6 +275166,16 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
+        "id": "cell-echo-orfree-2472d813bb622a71",
+        "corpus": "sacred-geometry",
+        "title": "Stonehenge's Station Stone rectangle aligns with the midsummer sunrise and midwinter sunset, a measurable sacred-geometry orientation dated to the Neolithic/Bronze Age monument (c. 3000–2000 BCE), linking the site to sacred-geometry principles.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Stonehenge",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sacred-geometry | linked_corpus=ancient-history | lead=bcnd-978c2814a60fd68a | snippet=Stonehenge is a prehistoric monument on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury. It consists of an outer ring of vertical sarsen standing stones...",
+        "created_at": "2026-12-22T01:03:37Z"
+      },
+      {
         "id": "cell-echo-orfree-24e08d24835d08a9",
         "corpus": "consciousness",
         "title": "The quantum mind hypothesis proposes that quantum mechanical phenomena such as entanglement and superposition play a role in brain function and consciousness; physicist Roger Penrose and anesthesiologist Stuart Hameroff developed the Orch-OR (orchestrated objective reduction) model in the mid-1990s, linking consciousness studies to quantum physics.",
@@ -274709,14 +275396,14 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
-        "id": "cell-echo-orfree-3d05b4d5036e46c0",
-        "corpus": "music",
-        "title": "Taylor Swift performed \"Soon You'll Get Better\" on the One World: Together At Home television special, a benefit concert curated by Lady Gaga for Global Citizen on April 18, 2020.",
+        "id": "cell-echo-orfree-3c35a5f17e78c268",
+        "corpus": "ancient-history",
+        "title": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, linking Puranic myth to a physical Bronze Age site off the Gujarat coast.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Taylor_Swift",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-a7406aa1bc09d343 | snippet=She performed \"Soon You'll Get Better\" on the One World: Together At Home television special, a benefit concert curated by Lady Gaga for Global Citizen to raise funds for the World Health Organization's COVID-19 Solidarity Response Fund.",
-        "created_at": "2026-12-22T06:13:26Z"
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Dwarka",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=apocrypha-myth | lead=topicseed-ancient-history-bdmpomnojnia | snippet=Dwarka is a city and municipality of Devbhoomi Dwarka district in the state of Gujarat in northwestern India.",
+        "created_at": "2026-12-22T02:10:10Z"
       },
       {
         "id": "cell-echo-orfree-3e0543214fb6b313",
@@ -274757,16 +275444,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Bulgarian_Orthodox_Church",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=bcnd-3a6516cd2c5d0d98 | snippet=Finally, in 1203, the latter proclaimed the Tarnovo Archbishop Vassily \"Primate and Archbishop of all Bulgaria and Walachia.\" The union with the Roman Catholic Church continued for well over two decades.",
         "created_at": "2026-12-24T01:49:13Z"
-      },
-      {
-        "id": "cell-echo-orfree-42ed8062e48178c0",
-        "corpus": "consciousness",
-        "title": "A 2014 Imperial College London psilocybin study led by Robin Carhart-Harris found that psilocybin decreases activity and connectivity in the brain's Default Mode Network, correlating with ego dissolution, linking the consciousness corpus to the science corpus.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Default_mode_network",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-9602bcd1ddc2886b | snippet=Psilocybin produces the largest changes in areas of the DMN associated with neuropsychiatric disorders.",
-        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-438dd48cb909ba8e",
@@ -275027,16 +275704,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Sacred_Valley",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=deep-history | lead=bcnd-9375c8c822552516 | snippet=The Sacred Valley of the Incas or the Urubamba Valley is a valley in the Andes of Peru, close to the Inca capital of Cusco and below the sacred city of Machu Picchu.",
         "created_at": "2026-12-23T22:13:16Z"
-      },
-      {
-        "id": "cell-echo-orfree-6df580dacc60c3b7",
-        "corpus": "occult",
-        "title": "The Wikipedia list entry for 'Hoodoo' links to the 'Mojo' article, which cites Harry M. Hyatt's 5-volume 'Hoodoo-Conjuration-Witchcraft-Rootwork' (1970–1978) — a 4,000-page ethnographic corpus of recorded oral spells that functions as a de facto 'grimoire dataset' for computational analysis in the sigil corpus.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3-ultra-550b-a55b:free | target_corpus=occult | linked_corpus=sigil | lead=odm:odm-b4a002591ef28625 | snippet=Haitian Vodou Bizango Hoodoo Jamaican Maroon religion... Louisiana Voodoo New Orleans Voodoo.",
-        "created_at": "2026-12-23T14:07:58Z"
       },
       {
         "id": "cell-echo-orfree-6e707925be2368c0",
@@ -275389,6 +276056,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-a56b9c721df5f408",
+        "corpus": "sigil",
+        "title": "The Theosophical Society, founded in 1875 by Helena Blavatsky, adopted a monistic worldview drawing on Advaita Vedanta, linking the sigil corpus's interest in esoteric symbols to a specific dated religious organization and its published diagrams.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Monism",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-5aef3ea8bbcef9a3 | snippet=This monism, according to Flood, is at the foundation of earlier Upanishads, to theosophy in the later Vedanta tradition and in modern Neo-Hinduism.",
+        "created_at": "2026-12-23T10:16:35Z"
+      },
+      {
         "id": "cell-echo-orfree-a61bfd4fb2cb791c",
         "corpus": "sigil",
         "title": "The Hittite 'Song of Kumarbi' (circa 14th-13th century BCE), preserved in Hittite mythology and religion, features the divine kingship succession of Kumarbi, Anu, and the Storm God, a mythic structure that parallels the apocryphal 'Book of Enoch' narratives of fallen divine beings, linking the sigil corpus to the apocrypha-myth corpus.",
@@ -275439,16 +276116,6 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
-        "id": "cell-echo-orfree-aa990b2afd3c2a9c",
-        "corpus": "occult",
-        "title": "The Kabbalah article describes Hermetic Qabalah, a syncretic occult tradition that emerged in the late 19th and early 20th centuries through the Hermetic Order of the Golden Dawn; figures such as S.L. MacGregor Mathers adapted Kabbalistic symbolism (the Tree of Life, the Sephiroth) into Western occult practice.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Kabbalah",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-7640981b60f80b36 | snippet=The syncretic traditions of Christian Kabbalah and Hermetic Qabalah developed independently of Judaic Kabbalah, reading the Jewish texts as universalist ancient wisdom preserved from Gnosticism of antiquity.",
-        "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
         "id": "cell-echo-orfree-aaff5eaca4019677",
         "corpus": "deep-history",
         "title": "Project ARTICHOKE was a CIA mind-control program launched April 20, 1951, that researched interrogation methods including hypnosis, drug addiction, and withdrawal, building on earlier Project BLUEBIRD work; it was superseded by Project MKULTRA in 1953.",
@@ -275467,16 +276134,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=science | lead=bcnd-5ed14bb0362e9c0e | snippet=The field of AI research was born at a workshop at Dartmouth College in 1956.",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-b2bc7bcb749d5c62",
-        "corpus": "occult",
-        "title": "The Theosophical Society was founded in New York City in 1875 by Helena Blavatsky, Henry Steel Olcott, and William Quan Judge, linking the occult corpus to religion through its stated aim of forming a nucleus of the universal brotherhood of humanity without distinction of race, creed, sex, caste, or color.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Theosophy",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=religion | lead=bcnd-236fd9fb64f601f1 | snippet=The Theosophical Society was formed in New York City in November 1875 by Helena Blavatsky, Henry Steel Olcott, William Quan Judge and others.",
-        "created_at": "2026-12-22T06:13:26Z"
       },
       {
         "id": "cell-echo-orfree-b375a15596c207bd",
@@ -275727,16 +276384,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-d0c05e31165b0b8f | snippet=In Late Antiquity, Hermetism emerged in parallel with early Christianity, Gnosticism, Neoplatonism, the Chaldaean Oracles, and late Orphic and Pythagorean literature.",
         "created_at": "2026-12-22T06:13:26Z"
-      },
-      {
-        "id": "cell-echo-orfree-e26ef2ff0d525986",
-        "corpus": "consciousness",
-        "title": "The Spiritualism movement emerged from the 1848 Fox sisters' rappings in Hydesville, New York, and its central claim—that consciousness survives death and can communicate through mediums—was investigated by scientists including William Crookes, who in 1874 published his research on mediums such as Florence Cook in the Quarterly Journal of Science.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Spiritualism_%28movement%29",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-8a48ed312f8c8de4 | snippet=Spiritualism is a new religious movement based on the belief that the spirits of the dead exist and have both the ability and the inclination to communicate with the living",
-        "created_at": "2026-12-23T06:03:28Z"
       },
       {
         "id": "cell-echo-orfree-e286c26f73ab70e5",
@@ -275991,6 +276638,16 @@
         "matched_term": "hermes trismegistus"
       },
       {
+        "id": "bond-0048070dff1e",
+        "from_cell": "cell-echo-orfree-2472d813bb622a71",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5125,
+        "evidence_quote": "midsummer sunrise and midwinter sunset, a measurable sacred-geometry orientation dated to the Neolithic/Bronze Age monument (c. 3000–2000 BCE), linking the site to sacred-geometry principles.",
+        "matched_term": "bronze age"
+      },
+      {
         "id": "bond-01c5ca8a734a",
         "from_cell": "cell-echo-bcnd-9e7703b4bb888472",
         "to_cell": "cell-anchor-scout-fact-bcnd-499975b40a51d226",
@@ -276001,16 +276658,6 @@
         "matched_term": "near eastern"
       },
       {
-        "id": "bond-02237f6690df",
-        "from_cell": "cell-echo-bcnd-236fd9fb64f601f1",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0ab25b242d5aaddd",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5405,
-        "evidence_quote": "article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part of an \"occult revival\" that took place in Western countries during the late",
-        "matched_term": "theosophical society"
-      },
-      {
         "id": "bond-03347357bb09",
         "from_cell": "cell-echo-bcnd-e64437a82f0ff7b0",
         "to_cell": "cell-anchor-scout-fact-bcnd-499975b40a51d226",
@@ -276019,6 +276666,16 @@
         "score": 0.527,
         "evidence_quote": "and Philistines in the Period of the Emergence of Early Israel, paper by Itamar Singer at the UCLA Near Eastern Languages & Culture site",
         "matched_term": "near eastern"
+      },
+      {
+        "id": "bond-04e363911861",
+        "from_cell": "cell-echo-orfree-36eda8a5448eca1b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5435,
+        "evidence_quote": "The Dead Sea Scrolls, discovered between 1946 and 1956 in the Qumran Caves near the Dead Sea, include the Great Isaiah",
+        "matched_term": "sea scrolls"
       },
       {
         "id": "bond-056c79e990df",
@@ -276051,16 +276708,6 @@
         "matched_term": "project mkultra"
       },
       {
-        "id": "bond-05e2191362f7",
-        "from_cell": "cell-echo-bcnd-08f9120da527330b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 1.0,
-        "evidence_quote": "Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditional religions influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
-        "matched_term": "haitian vodou"
-      },
-      {
         "id": "bond-073472ad00e1",
         "from_cell": "cell-echo-orfree-1587102a8080ac48",
         "to_cell": "cell-anchor-scout-fact-bcnd-0f113050d026f921",
@@ -276091,16 +276738,6 @@
         "matched_term": "bowl xlvii"
       },
       {
-        "id": "bond-07f31f7ff72d",
-        "from_cell": "cell-echo-orfree-36eda8a5448eca1b",
-        "to_cell": "cell-echo-bcnd-57590d3d32f0c889",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.6875,
-        "evidence_quote": "The Dead Sea Scrolls, discovered between 1946 and 1956 in the Qumran Caves near the Dead Sea, include the Great Isaiah",
-        "matched_term": "sea scrolls"
-      },
-      {
         "id": "bond-082e48d0ebb4",
         "from_cell": "cell-echo-orfree-7f402ad80a48c630",
         "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
@@ -276119,16 +276756,6 @@
         "score": 0.5395,
         "evidence_quote": "Hermeticism, also called Hermetism, is a religious and philosophical tradition based primarily upon writings attributed to Hermes Trismegistus.",
         "matched_term": "hermes trismegistus"
-      },
-      {
-        "id": "bond-0889cd5cc7f6",
-        "from_cell": "cell-echo-orfree-b2bc7bcb749d5c62",
-        "to_cell": "cell-echo-bcnd-236fd9fb64f601f1",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5349,
-        "evidence_quote": "The Theosophical Society was founded in New York City in 1875 by Helena Blavatsky, Henry Steel Olcott, and William Quan",
-        "matched_term": "theosophical society"
       },
       {
         "id": "bond-08cac0fd45c7",
@@ -276209,16 +276836,6 @@
         "score": 0.6038,
         "evidence_quote": "The Wikipedia article 'Remote viewing' documents the 1970s Stanford Research Institute (SRI) program led by Harold Puthoff and Russell Targ, which was funded by the U.S.",
         "matched_term": "stanford research"
-      },
-      {
-        "id": "bond-0e1bcf17ca32",
-        "from_cell": "cell-echo-odm-b4a002591ef28625",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5735,
-        "evidence_quote": "The candidate asserts that Haitian Vodou, Hoodoo, Jamaican Maroon religion, Jarê, Kélé, Kumina, Louisiana Voodoo, New Orleans Voodoo,",
-        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-0e6e8f585f11",
@@ -276351,16 +276968,6 @@
         "matched_term": "roman catholic"
       },
       {
-        "id": "bond-19acbc517272",
-        "from_cell": "cell-echo-bcnd-236fd9fb64f601f1",
-        "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.6,
-        "evidence_quote": "'Occult' is named in the Wikipedia article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part of an \"occult revival\" that took",
-        "matched_term": "hermetic order"
-      },
-      {
         "id": "bond-19bf8595ecb3",
         "from_cell": "cell-echo-orfree-4788aa80449490e0",
         "to_cell": "cell-anchor-scout-fact-bcnd-e79cd748572c579c",
@@ -276369,6 +276976,16 @@
         "score": 0.5811,
         "evidence_quote": "Ingo Swann was a principal subject and co-developer in the Stanford Research Institute (SRI) remote viewing program funded by the U.S. Defense Intelligence Agency and CIA from 1972,",
         "matched_term": "research institute"
+      },
+      {
+        "id": "bond-19c691b23699",
+        "from_cell": "cell-echo-bcnd-8c55c931f946e3e7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5938,
+        "evidence_quote": "article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah, Enochian magic,",
+        "matched_term": "golden dawn"
       },
       {
         "id": "bond-1b78fb2d880c",
@@ -276419,6 +277036,16 @@
         "score": 0.85,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded",
         "matched_term": "stargate project"
+      },
+      {
+        "id": "bond-1efcc8b27424",
+        "from_cell": "cell-echo-bcnd-cf60406ba5c2f96c",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5375,
+        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Alchemy' on Wikipedia: It draws on a great many influences, most notably: Kabbalah,",
+        "matched_term": "hermetic qabalah"
       },
       {
         "id": "bond-20807519dd61",
@@ -276491,16 +277118,6 @@
         "matched_term": "harold puthoff"
       },
       {
-        "id": "bond-2466b195a24a",
-        "from_cell": "cell-echo-orfree-f8df5e6b55810f65",
-        "to_cell": "cell-echo-bcnd-a27312d7fe21d8a1",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5484,
-        "evidence_quote": "featured the god Baal and the goddess Anat, whose mythic cycle shares structural parallels with later Canaanite and Levantine religious texts.",
-        "matched_term": "canaanite"
-      },
-      {
         "id": "bond-2475990e61bc",
         "from_cell": "cell-echo-orfree-6a37916d15e3fbea",
         "to_cell": "cell-echo-bcnd-26a2f9edb890fa6c",
@@ -276519,6 +277136,16 @@
         "score": 0.5333,
         "evidence_quote": "Law' in Cairo, draws on Egyptian deities such as Nuit, Hadit, and Ra-Hoor-Khut, connecting modern occult religion to ancient Egyptian mythology.",
         "matched_term": "religion"
+      },
+      {
+        "id": "bond-258aa8736898",
+        "from_cell": "cell-echo-bcnd-8c55c931f946e3e7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.6379,
+        "evidence_quote": "Wikipedia article 'Ceremonial magic' links to 'Thelema'; context: Popularized by the Hermetic Order of the Golden Dawn, it draws on such schools of philosophical and occult thought as Hermetic Qabalah,",
+        "matched_term": "hermetic order"
       },
       {
         "id": "bond-2601dde19354",
@@ -276649,6 +277276,16 @@
         "score": 0.9,
         "evidence_quote": "Aerospace Threat Identification Program'; context: AATIP (2007–2012) In 2007, the United States Defense Intelligence Agency set up an unclassified but low-profile program titled the Advanced Aerospace Threat",
         "matched_term": "defense intelligence"
+      },
+      {
+        "id": "bond-2f311a7daf27",
+        "from_cell": "cell-echo-oalex-227664e97de73a0b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5152,
+        "evidence_quote": "Pre-Classical Activity in the Basalt Landscape of the Homs Region, Syria: Implications for the Development of 'Sub-Optimal' Zones in the Levant During the Chalcolithic-Early Bronze Age",
+        "matched_term": "bronze age"
       },
       {
         "id": "bond-2fcaec81c7cb",
@@ -276921,6 +277558,16 @@
         "matched_term": "jesus christ"
       },
       {
+        "id": "bond-3e67e7aceb9a",
+        "from_cell": "cell-echo-bcnd-6f1fd491ffbf9dd7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.6154,
+        "evidence_quote": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Thelema'; context: Many present-day concepts of ritual and magic that",
+        "matched_term": "hermetic order"
+      },
+      {
         "id": "bond-3f57483776b8",
         "from_cell": "cell-echo-orfree-2ab27a480533daca",
         "to_cell": "cell-anchor-scout-fact-bcnd-8ce82875a85c9b71",
@@ -276971,16 +277618,6 @@
         "matched_term": "chaos"
       },
       {
-        "id": "bond-44f28a405c8d",
-        "from_cell": "cell-echo-bcnd-635ae3ab8a360d2b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5714,
-        "evidence_quote": "traditions as Qabalah, Spiritualism, Theosophy, Anthroposophy, Wicca, the Hermetic Order of the Golden Dawn, New Age, Thelema and the left-hand path and right-hand path.",
-        "matched_term": "golden dawn"
-      },
-      {
         "id": "bond-4524ab13af79",
         "from_cell": "cell-echo-orfree-8e7e1714d8d8f65f",
         "to_cell": "cell-echo-bcnd-1fe9f7b8faf45e2e",
@@ -277019,26 +277656,6 @@
         "score": 0.7561,
         "evidence_quote": "Senholt argues that the ONA incorporation of \"Tree of Wyrd\" concept to the \"seven fold ways\" system were a conscious attempt to differentiate their own teaching from the concept of tree of life in Kabbalah mysticism.",
         "matched_term": "differentiate"
-      },
-      {
-        "id": "bond-4679327fa009",
-        "from_cell": "cell-echo-bcnd-236fd9fb64f601f1",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5606,
-        "evidence_quote": "named in the Wikipedia article 'Theosophy': Along with other groups such as the Hermetic Order of the Golden Dawn, the Theosophical Society has been seen as part of an \"occult revival\" that took place in Western",
-        "matched_term": "golden dawn"
-      },
-      {
-        "id": "bond-47205d9d6f1f",
-        "from_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5968,
-        "evidence_quote": "Wikipedia article 'Haitian Vodou' links to 'Candomblé'; context: The late 20th century saw growing links between Vodou and related",
-        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-472cadd2ad46",
@@ -277211,16 +277828,6 @@
         "matched_term": "lawrence college"
       },
       {
-        "id": "bond-5352a3c1f96f",
-        "from_cell": "cell-echo-orfree-790c3e7654ac1793",
-        "to_cell": "cell-echo-bcnd-95c55b56e808715d",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.5429,
-        "evidence_quote": "4QMMT (Miqsat Ma'ase Ha-Torah), a Dead Sea Scroll fragment dated to the late 2nd century BCE, contains a unique solar calendar and halakhic rulings",
-        "matched_term": "dead sea"
-      },
-      {
         "id": "bond-5383803cab7a",
         "from_cell": "cell-echo-bcnd-0ac0e9a37a403201",
         "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
@@ -277351,16 +277958,6 @@
         "matched_term": "antichrist superstar"
       },
       {
-        "id": "bond-5e76e7caf5ef",
-        "from_cell": "cell-echo-bcnd-7640981b60f80b36",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5676,
-        "evidence_quote": "Hop-2 (via existing node 'Kabbalah'): Wikipedia 'Kabbalah' links/names 'Hermetic Qabalah': The syncretic traditions of Christian Kabbalah and Hermetic Qabalah developed independently of",
-        "matched_term": "hermetic qabalah"
-      },
-      {
         "id": "bond-5e86fe346877",
         "from_cell": "cell-echo-bcnd-0969bbb74ba3dc0b",
         "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
@@ -277369,16 +277966,6 @@
         "score": 0.8333,
         "evidence_quote": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices",
         "matched_term": "nag hammadi"
-      },
-      {
-        "id": "bond-5ed40b4ee42c",
-        "from_cell": "cell-echo-orfree-6df580dacc60c3b7",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5488,
-        "evidence_quote": "Haitian Vodou Bizango Hoodoo Jamaican Maroon religion... Louisiana Voodoo New Orleans Voodoo.",
-        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-5ef344901e26",
@@ -277489,6 +278076,16 @@
         "score": 0.5806,
         "evidence_quote": "Geoffrey Hinton, known as the 'Godfather of Deep Learning,' co-authored the 2012 paper 'ImageNet Classification with",
         "matched_term": "geoffrey hinton"
+      },
+      {
+        "id": "bond-66238ea65649",
+        "from_cell": "cell-echo-orfree-a56b9c721df5f408",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0ab25b242d5aaddd",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.57,
+        "evidence_quote": "The Theosophical Society, founded in 1875 by Helena Blavatsky, adopted a monistic worldview drawing on Advaita Vedanta,",
+        "matched_term": "theosophical society"
       },
       {
         "id": "bond-665f2c9622a9",
@@ -277781,16 +278378,6 @@
         "matched_term": "hermes trismegistus"
       },
       {
-        "id": "bond-7b4e8e0f87e4",
-        "from_cell": "cell-echo-orfree-aa990b2afd3c2a9c",
-        "to_cell": "cell-echo-bcnd-7640981b60f80b36",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.725,
-        "evidence_quote": "The syncretic traditions of Christian Kabbalah and Hermetic Qabalah developed independently of Judaic Kabbalah, reading the Jewish texts as universalist ancient wisdom preserved from Gnosticism of antiquity.",
-        "matched_term": "christian kabbalah"
-      },
-      {
         "id": "bond-7b65bdc875d9",
         "from_cell": "cell-echo-orfree-3e8d3c05368af503",
         "to_cell": "cell-echo-bcnd-cc5b5e0875119c16",
@@ -278011,16 +278598,6 @@
         "matched_term": "golden dawn"
       },
       {
-        "id": "bond-882c3aec67f2",
-        "from_cell": "cell-echo-orfree-3d05b4d5036e46c0",
-        "to_cell": "cell-echo-bcnd-a7406aa1bc09d343",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.963,
-        "evidence_quote": "special, a benefit concert curated by Lady Gaga for Global Citizen to raise funds for the World Health Organization's COVID-19 Solidarity Response Fund.",
-        "matched_term": "health organization"
-      },
-      {
         "id": "bond-8a601228b38f",
         "from_cell": "cell-echo-bcnd-e79cd748572c579c",
         "to_cell": "cell-anchor-scout-fact-bcnd-e79cd748572c579c",
@@ -278051,16 +278628,6 @@
         "matched_term": "samuel liddell"
       },
       {
-        "id": "bond-8de49a7453e1",
-        "from_cell": "cell-echo-orfree-94f202c9be235109",
-        "to_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.7625,
-        "evidence_quote": "Haitian Vodou's syncretism with Roman Catholicism maps Vodou lwa onto Catholic saints, a concrete religious",
-        "matched_term": "haitian vodou"
-      },
-      {
         "id": "bond-8e29f5cc96ba",
         "from_cell": "cell-echo-bcnd-e79cd748572c579c",
         "to_cell": "cell-anchor-scout-fact-orfree-1d3994a657bc0e50",
@@ -278079,16 +278646,6 @@
         "score": 0.5921,
         "evidence_quote": "Physicist Harold E. Puthoff co-founded the Stanford Research Institute (SRI) remote-viewing program in the 1970s, later funded by the U.S. Defense Intelligence Agency's",
         "matched_term": "research institute"
-      },
-      {
-        "id": "bond-8f29cc833d5b",
-        "from_cell": "cell-echo-orfree-fdd72d5194a5e275",
-        "to_cell": "cell-echo-bcnd-45f42f68774b7a3b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5286,
-        "evidence_quote": "(1978–1995), a U.S. Army and Defense Intelligence Agency program at Fort Meade, researched remote viewing under the Stanford Research Institute, with participants such as Ingo Swann and Harold Puthoff.",
-        "matched_term": "viewing"
       },
       {
         "id": "bond-90a6471567de",
@@ -278159,6 +278716,16 @@
         "score": 0.5581,
         "evidence_quote": "Hermeticism, a Hellenistic mysticism associated with Hermes Trismegistus (the Hellenized Egyptian deity Thoth), influenced the symbolic framework of speculative",
         "matched_term": "hermes trismegistus"
+      },
+      {
+        "id": "bond-94b05b8a47d5",
+        "from_cell": "cell-echo-bcnd-6f1fd491ffbf9dd7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5568,
+        "evidence_quote": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Thelema'; context: Many present-day concepts of ritual and magic that are at the centre of",
+        "matched_term": "golden dawn"
       },
       {
         "id": "bond-95f5f36a2973",
@@ -278271,16 +278838,6 @@
         "matched_term": "dark horse"
       },
       {
-        "id": "bond-9995d7de531a",
-        "from_cell": "cell-echo-bcnd-635ae3ab8a360d2b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.8864,
-        "evidence_quote": "to categorise such esoteric traditions as Qabalah, Spiritualism, Theosophy, Anthroposophy, Wicca, the Hermetic Order of the Golden Dawn, New Age, Thelema and the left-hand path and right-hand path.",
-        "matched_term": "hermetic order"
-      },
-      {
         "id": "bond-9ab0e0509aa5",
         "from_cell": "cell-echo-orfree-3399c72009bdc8c4",
         "to_cell": "cell-echo-bcnd-42923beb0a0257c2",
@@ -278289,6 +278846,16 @@
         "score": 0.8194,
         "evidence_quote": "In 1982, televangelist Paul Crouch of the Trinity Broadcasting Network claimed rock musicians cooperated with the Church of Satan to embed backmasked messages, linking",
         "matched_term": "broadcasting network"
+      },
+      {
+        "id": "bond-9af22e8f6e63",
+        "from_cell": "cell-echo-orfree-f8df5e6b55810f65",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5323,
+        "evidence_quote": "Ugaritic religion, centered at the ancient city of Ugarit (modern Ras Shamra, Syria) in the Late Bronze Age (c. 14th–12th century BCE), featured the god Baal and the goddess Anat, whose mythic cycle shares",
+        "matched_term": "bronze age"
       },
       {
         "id": "bond-9b73dd5d639e",
@@ -278461,16 +279028,6 @@
         "matched_term": "proto-indo-iranian"
       },
       {
-        "id": "bond-a6b9eeb37bb9",
-        "from_cell": "cell-echo-bcnd-57590d3d32f0c889",
-        "to_cell": "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5769,
-        "evidence_quote": "'Emergence' is named in the Wikipedia article 'Dead Sea Scrolls': As such, they cast new light on the emergence of Rabbinic Judaism and of Christianity, and their relationship with Jewish religious traditions.",
-        "matched_term": "dead sea"
-      },
-      {
         "id": "bond-a7bda27aafc5",
         "from_cell": "cell-echo-orfree-438dd48cb909ba8e",
         "to_cell": "cell-echo-bcnd-8e385224eccbea12",
@@ -278509,16 +279066,6 @@
         "score": 0.5222,
         "evidence_quote": "John Dee and Edward Kelley recorded the Enochian language and angelic sigils between 1582 and 1587; Led Zeppelin guitarist Jimmy Page owned Boleskine",
         "matched_term": "enochian"
-      },
-      {
-        "id": "bond-a96ac6d5c86d",
-        "from_cell": "cell-echo-bcnd-57590d3d32f0c889",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5357,
-        "evidence_quote": "'Emergence' is named in the Wikipedia article 'Dead Sea Scrolls': As such, they cast new light on the emergence of Rabbinic Judaism and of Christianity, and their relationship with Jewish religious traditions.",
-        "matched_term": "sea scrolls"
       },
       {
         "id": "bond-a9bfd79aa4b8",
@@ -278921,6 +279468,16 @@
         "matched_term": "defense intelligence"
       },
       {
+        "id": "bond-c0244eff3141",
+        "from_cell": "cell-echo-orfree-3c35a5f17e78c268",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5172,
+        "evidence_quote": "dated by the Archaeological Survey of India to roughly 1500 BCE, linking Puranic myth to a physical Bronze Age site off the Gujarat coast.",
+        "matched_term": "bronze age"
+      },
+      {
         "id": "bond-c04770944c1c",
         "from_cell": "cell-echo-orfree-37e02b0e7f9e3b2b",
         "to_cell": "cell-echo-bcnd-c6bc6f9c0e17e4c0",
@@ -279029,16 +279586,6 @@
         "score": 0.6154,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers",
         "matched_term": "stargate project"
-      },
-      {
-        "id": "bond-c52452c79530",
-        "from_cell": "cell-echo-orfree-87ac431681599a97",
-        "to_cell": "cell-echo-bcnd-08f9120da527330b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.7414,
-        "evidence_quote": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19th centuries,",
-        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-c54e033dd622",
@@ -279301,16 +279848,6 @@
         "matched_term": "led zeppelin"
       },
       {
-        "id": "bond-d6ed3b943733",
-        "from_cell": "cell-echo-orfree-e26ef2ff0d525986",
-        "to_cell": "cell-echo-bcnd-8a48ed312f8c8de4",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5286,
-        "evidence_quote": "The Spiritualism movement emerged from the 1848 Fox sisters' rappings in Hydesville, New York, and its central",
-        "matched_term": "spiritualism"
-      },
-      {
         "id": "bond-d7dae14b2e92",
         "from_cell": "cell-echo-orfree-143ede3723c064a1",
         "to_cell": "cell-anchor-scout-fact-bcnd-0d147b76995d6611",
@@ -279401,16 +279938,6 @@
         "matched_term": "mutilation"
       },
       {
-        "id": "bond-dd0362daf42d",
-        "from_cell": "cell-echo-bcnd-0691d2893794b674",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5625,
-        "evidence_quote": "'Haitian Vodou' is linked in the Wikipedia article 'Thelema'",
-        "matched_term": "haitian vodou"
-      },
-      {
         "id": "bond-dd18a7855f26",
         "from_cell": "cell-echo-orfree-9d0e50ced33da69a",
         "to_cell": "cell-echo-bcnd-39a851f44574e950",
@@ -279469,16 +279996,6 @@
         "score": 0.5161,
         "evidence_quote": "Psilocybin is the active compound studied in the Marsh Chapel Experiment (Good Friday Experiment, 1962), conducted",
         "matched_term": "psilocybin"
-      },
-      {
-        "id": "bond-df0563872210",
-        "from_cell": "cell-echo-bcnd-b571a6d8d86e1236",
-        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5395,
-        "evidence_quote": "is named in the Wikipedia article 'Crossroads (folklore)': For example, Papa Legba is considered by Haitian Vodou practitioners to be closest to Saint Peter, although in Brazilian Quimbanda it is not uncommon to see",
-        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-df0c4e57f385",
@@ -279661,6 +280178,16 @@
         "matched_term": "golden dawn"
       },
       {
+        "id": "bond-e7032baf95c3",
+        "from_cell": "cell-echo-oalex-2b5aa5858d604583",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5114,
+        "evidence_quote": "Unveiling the Transition From Paleolake Lisan to Dead Sea Through the Analysis of Lake Paleoshorelines and Radiometric Dating of Fossil Stromatolites",
+        "matched_term": "dead sea"
+      },
+      {
         "id": "bond-e7657495e4f4",
         "from_cell": "cell-echo-orfree-03eaa4f64c08e27b",
         "to_cell": "cell-anchor-scout-fact-bcnd-34a2fb32f582dc27",
@@ -279689,16 +280216,6 @@
         "score": 0.6207,
         "evidence_quote": "Qabalah' links to 'Thelema'; context: A∴A∴ and Ordo Templi Orientis After the dissolution of the Hermetic Order of the Golden Dawn, Crowley integrated Hermetic Qabalah into his new religious philosophy, Thelema.",
         "matched_term": "hermetic order"
-      },
-      {
-        "id": "bond-e887feadf4b1",
-        "from_cell": "cell-echo-orfree-42ed8062e48178c0",
-        "to_cell": "cell-echo-bcnd-9602bcd1ddc2886b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.6833,
-        "evidence_quote": "Psilocybin produces the largest changes in areas of the DMN associated with neuropsychiatric disorders.",
-        "matched_term": "neuropsychiatric"
       },
       {
         "id": "bond-e8e309384ba1",
@@ -279739,6 +280256,16 @@
         "score": 0.5303,
         "evidence_quote": "Thelema, including Crowley's Gnostic Mass and the Hermetic Order of the Golden Dawn's sigil-based ritual magic, which Gardner adapted into Wiccan circle casting and tool consecration (1950s).",
         "matched_term": "magic"
+      },
+      {
+        "id": "bond-ea1213feed37",
+        "from_cell": "cell-echo-orfree-790c3e7654ac1793",
+        "to_cell": "cell-echo-bcnd-95c55b56e808715d",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.5429,
+        "evidence_quote": "Dead Sea Scrolls has part 4QMMT",
+        "matched_term": "sea scrolls"
       },
       {
         "id": "bond-ec7e03a48b08",
@@ -279809,6 +280336,16 @@
         "score": 0.5306,
         "evidence_quote": "Archbishop Vassily \"Primate and Archbishop of all Bulgaria and Walachia,\" creating a union with the Roman Catholic Church that lasted over two decades, linking the religion corpus to the ancient-history corpus",
         "matched_term": "roman catholic"
+      },
+      {
+        "id": "bond-f1a78da09f1b",
+        "from_cell": "cell-echo-orfree-94f202c9be235109",
+        "to_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.7625,
+        "evidence_quote": "late 20th century growth of links between Vodou and related traditions such as Cuban Santería and Brazilian Candomblé.",
+        "matched_term": "brazilian candomblé"
       },
       {
         "id": "bond-f235829f66a9",
@@ -279891,6 +280428,16 @@
         "matched_term": "aleister crowley"
       },
       {
+        "id": "bond-f497bb5ff139",
+        "from_cell": "cell-echo-oalex-8b7eaa37b8bbf459",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5192,
+        "evidence_quote": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
+        "matched_term": "bronze age"
+      },
+      {
         "id": "bond-f54f49fd9de5",
         "from_cell": "cell-echo-orfree-15a36c79265dc0b8",
         "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
@@ -279969,6 +280516,16 @@
         "score": 0.5078,
         "evidence_quote": "John Dee and Edward Kelley recorded the Enochian language and angelic sigils between 1582 and 1587; Led Zeppelin",
         "matched_term": "john dee"
+      },
+      {
+        "id": "bond-fd3a43d78f56",
+        "from_cell": "cell-echo-orfree-87ac431681599a97",
+        "to_cell": "cell-echo-bcnd-08f9120da527330b",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.7414,
+        "evidence_quote": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19th centuries, connecting West",
+        "matched_term": "brazilian candomblé"
       },
       {
         "id": "bond-feaf240ab5c1",
@@ -280060,6 +280617,28 @@
         ]
       },
       {
+        "id": "strand-bronze-age",
+        "title": "Motif: bronze age",
+        "motif": "bronze age",
+        "anchor_cells": [
+          "cell-anchor-scout-fact-bcnd-02738208a096f6e9"
+        ],
+        "echo_cells": [
+          "cell-echo-oalex-227664e97de73a0b",
+          "cell-echo-oalex-8b7eaa37b8bbf459",
+          "cell-echo-orfree-2472d813bb622a71",
+          "cell-echo-orfree-3c35a5f17e78c268",
+          "cell-echo-orfree-f8df5e6b55810f65"
+        ],
+        "rung_bond_ids": [
+          "bond-2f311a7daf27",
+          "bond-f497bb5ff139",
+          "bond-0048070dff1e",
+          "bond-c0244eff3141",
+          "bond-9af22e8f6e63"
+        ]
+      },
+      {
         "id": "strand-catholic-church",
         "title": "Motif: catholic church",
         "motif": "catholic church",
@@ -280092,26 +280671,25 @@
         "title": "Motif: dead sea",
         "motif": "dead sea",
         "anchor_cells": [
+          "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
           "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
           "cell-anchor-scout-fact-bcnd-26a2f9edb890fa6c"
         ],
         "echo_cells": [
           "cell-echo-bcnd-0969bbb74ba3dc0b",
           "cell-echo-bcnd-26a2f9edb890fa6c",
-          "cell-echo-bcnd-57590d3d32f0c889",
           "cell-echo-bcnd-95c55b56e808715d",
+          "cell-echo-oalex-2b5aa5858d604583",
           "cell-echo-orfree-0c4ca5d6a97a25be",
-          "cell-echo-orfree-2eea85ae061c9a97",
-          "cell-echo-orfree-790c3e7654ac1793"
+          "cell-echo-orfree-2eea85ae061c9a97"
         ],
         "rung_bond_ids": [
           "bond-dd387999ace9",
           "bond-9c17d4798667",
-          "bond-a6b9eeb37bb9",
           "bond-29fbbeede44d",
+          "bond-e7032baf95c3",
           "bond-aa8f4ef89918",
-          "bond-7ff904669507",
-          "bond-5352a3c1f96f"
+          "bond-7ff904669507"
         ]
       },
       {
@@ -280177,49 +280755,20 @@
         "echo_cells": [
           "cell-echo-bcnd-137d031c4e3ef450",
           "cell-echo-bcnd-1f6cfc3ec5f756e2",
-          "cell-echo-bcnd-236fd9fb64f601f1",
           "cell-echo-bcnd-2cd936f2fab31d00",
           "cell-echo-bcnd-37e0af44d5c71785",
-          "cell-echo-bcnd-635ae3ab8a360d2b",
-          "cell-echo-bcnd-6f1fd491ffbf9dd7"
+          "cell-echo-bcnd-6f1fd491ffbf9dd7",
+          "cell-echo-bcnd-8c55c931f946e3e7"
         ],
         "rung_bond_ids": [
           "bond-62d41ab18601",
           "bond-e08867c2e009",
-          "bond-4679327fa009",
           "bond-87c9b18dfc22",
           "bond-96b2a0209788",
-          "bond-44f28a405c8d",
+          "bond-94b05b8a47d5",
+          "bond-19c691b23699",
           "bond-f427650b3197",
           "bond-e6e3d6935e6e"
-        ]
-      },
-      {
-        "id": "strand-haitian-vodou",
-        "title": "Motif: haitian vodou",
-        "motif": "haitian vodou",
-        "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-08f9120da527330b"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-0691d2893794b674",
-          "cell-echo-bcnd-08f9120da527330b",
-          "cell-echo-bcnd-19ab8ab21ec31e52",
-          "cell-echo-bcnd-b571a6d8d86e1236",
-          "cell-echo-odm-b4a002591ef28625",
-          "cell-echo-orfree-6df580dacc60c3b7",
-          "cell-echo-orfree-87ac431681599a97",
-          "cell-echo-orfree-94f202c9be235109"
-        ],
-        "rung_bond_ids": [
-          "bond-dd0362daf42d",
-          "bond-05e2191362f7",
-          "bond-47205d9d6f1f",
-          "bond-df0563872210",
-          "bond-0e1bcf17ca32",
-          "bond-5ed40b4ee42c",
-          "bond-c52452c79530",
-          "bond-8de49a7453e1"
         ]
       },
       {
@@ -280310,18 +280859,18 @@
         "echo_cells": [
           "cell-echo-bcnd-137d031c4e3ef450",
           "cell-echo-bcnd-1f6cfc3ec5f756e2",
-          "cell-echo-bcnd-236fd9fb64f601f1",
           "cell-echo-bcnd-2cd936f2fab31d00",
           "cell-echo-bcnd-37e0af44d5c71785",
-          "cell-echo-bcnd-635ae3ab8a360d2b"
+          "cell-echo-bcnd-6f1fd491ffbf9dd7",
+          "cell-echo-bcnd-8c55c931f946e3e7"
         ],
         "rung_bond_ids": [
           "bond-4a69716d100d",
           "bond-1c8753697708",
-          "bond-19acbc517272",
           "bond-682ed2b29a6d",
           "bond-e86fef980d57",
-          "bond-9995d7de531a",
+          "bond-3e67e7aceb9a",
+          "bond-258aa8736898",
           "bond-c5a9754449af",
           "bond-b9c3e2e74d55"
         ]
@@ -280336,19 +280885,19 @@
         "echo_cells": [
           "cell-echo-bcnd-37e0af44d5c71785",
           "cell-echo-bcnd-4f5b8b0b4c61ddb4",
-          "cell-echo-bcnd-7640981b60f80b36",
           "cell-echo-bcnd-8c55c931f946e3e7",
           "cell-echo-bcnd-9c6e1e7b6b93bdce",
           "cell-echo-bcnd-a66aca4775b18591",
+          "cell-echo-bcnd-cf60406ba5c2f96c",
           "cell-echo-orfree-77c9ab557d346aa6"
         ],
         "rung_bond_ids": [
           "bond-812384fd5dc1",
           "bond-3af78f52f288",
-          "bond-5e76e7caf5ef",
           "bond-c004baa451a3",
           "bond-b9d335f3b5fe",
           "bond-ddf127e75c45",
+          "bond-1efcc8b27424",
           "bond-32a74bdbdb0b",
           "bond-9fed807ed50c"
         ]
@@ -280587,6 +281136,19 @@
         ]
       },
       {
+        "id": "strand-lineage-bcnd-08f9120da527330b",
+        "title": "Lineage: Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditio",
+        "motif": "lead=bcnd-08f9120da527330b",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-08f9120da527330b",
+          "cell-echo-orfree-87ac431681599a97"
+        ],
+        "rung_bond_ids": [
+          "bond-fd3a43d78f56"
+        ]
+      },
+      {
         "id": "strand-lineage-bcnd-09dd21da16c36ef3",
         "title": "Lineage: Wikipedia article 'Ayyavazhi' links to 'Gnosticism'",
         "motif": "lead=bcnd-09dd21da16c36ef3",
@@ -280701,19 +281263,6 @@
         ],
         "rung_bond_ids": [
           "bond-7ab2c4f5826e"
-        ]
-      },
-      {
-        "id": "strand-lineage-bcnd-19862ed504db2729",
-        "title": "Lineage: Wikipedia article 'Tell Qaramel' links to 'Jericho'; context: The excavators find an unbro",
-        "motif": "lead=bcnd-19862ed504db2729",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-19862ed504db2729",
-          "cell-echo-orfree-ec5f69e1d34125ba"
-        ],
-        "rung_bond_ids": [
-          "bond-98cf71202fcc"
         ]
       },
       {
@@ -281061,22 +281610,22 @@
         "echo_cells": [
           "cell-echo-bcnd-0969bbb74ba3dc0b",
           "cell-echo-bcnd-26a2f9edb890fa6c",
-          "cell-echo-bcnd-57590d3d32f0c889",
           "cell-echo-bcnd-95c55b56e808715d",
           "cell-echo-orfree-0c4ca5d6a97a25be",
           "cell-echo-orfree-2eea85ae061c9a97",
           "cell-echo-orfree-36eda8a5448eca1b",
-          "cell-echo-orfree-6a37916d15e3fbea"
+          "cell-echo-orfree-6a37916d15e3fbea",
+          "cell-echo-orfree-790c3e7654ac1793"
         ],
         "rung_bond_ids": [
           "bond-57945dc51743",
           "bond-34b743abb72c",
-          "bond-a96ac6d5c86d",
           "bond-dbbfc3e86288",
           "bond-d518698e70f8",
           "bond-5a9064b38645",
+          "bond-04e363911861",
           "bond-2475990e61bc",
-          "bond-07f31f7ff72d"
+          "bond-ea1213feed37"
         ]
       },
       {
@@ -281163,22 +281712,20 @@
           "cell-anchor-scout-fact-bcnd-0ab25b242d5aaddd"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-236fd9fb64f601f1",
           "cell-echo-bcnd-ce80660596178402",
           "cell-echo-orfree-1643561a56510cca",
           "cell-echo-orfree-3624ac5f44ba8fc1",
           "cell-echo-orfree-5d67f81ae8535785",
           "cell-echo-orfree-73ee75a6a5486ce9",
-          "cell-echo-orfree-b2bc7bcb749d5c62"
+          "cell-echo-orfree-a56b9c721df5f408"
         ],
         "rung_bond_ids": [
-          "bond-02237f6690df",
           "bond-e8e309384ba1",
           "bond-585985dc90a0",
           "bond-a2faa0e0dd8f",
           "bond-dd21abbd0733",
           "bond-ee470b2da87f",
-          "bond-0889cd5cc7f6",
+          "bond-66238ea65649",
           "bond-c8528a9856f8"
         ]
       }
