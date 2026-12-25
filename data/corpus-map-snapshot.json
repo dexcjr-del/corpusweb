@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T18:30:26Z",
-  "generated_at_et": "2026-12-25 1:30 PM ET",
+  "generated_at_utc": "2026-12-25T19:00:21Z",
+  "generated_at_et": "2026-12-25 2:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e077a4a6e7fb1b3adfe5e4b093be57a20f5a247d7cf0fab8ef7159e277e74c38",
+    "corpus_web.db": "54b4f231ee7046a3aa47c80ac4d18c481fe740d2d2e329319ae25da7d94fc504",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1283
+      "candidates_targeted": 1285
     },
     {
       "id": "history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 852
+          "value": 868
         },
         {
           "label": "Drill-down nodes",
-          "value": 1033
+          "value": 1053
         }
       ],
-      "candidates_targeted": 2577
+      "candidates_targeted": 2581
     },
     {
       "id": "uap-strangeness",
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 573
+          "value": 574
         },
         {
           "label": "Drill-down nodes",
-          "value": 679
+          "value": 680
         }
       ],
       "candidates_targeted": 2002
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 24139,
-    "web_candidates_ungraded": 7258,
+    "web_candidates_total": 24145,
+    "web_candidates_ungraded": 7232,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
       "openalex_biblical_science": 648,
       "openrouter_free_intake": 6719,
-      "oracle_discovery_mission": 8294,
+      "oracle_discovery_mission": 8300,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1762,14 +1762,14 @@
       "unassigned": 1084,
       "music": 2747,
       "sigil": 1443,
-      "science": 1283,
+      "science": 1285,
       "silas": 38,
       "half-life": 589,
       "religion": 3562,
       "occult": 2449,
       "technology": 4,
       "consciousness": 1860,
-      "ancient-history": 2577,
+      "ancient-history": 2581,
       "sacred-geometry": 811,
       "apocrypha-myth": 2002,
       "deep-history": 1207,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 1400
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T18:20:38Z",
-    "web_scout_facts_total": 7964,
-    "web_scout_facts_graded": 7963,
+    "web_candidates_latest_ingest_utc": "2026-12-25T18:50:54Z",
+    "web_scout_facts_total": 7992,
+    "web_scout_facts_graded": 7991,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -81713,9 +81713,329 @@
       "graded_at": "2026-12-25T18:16:03Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k"
+    },
+    {
+      "id": "bcnd-d738ca8689634e52",
+      "title": "Wikipedia 'Dead to the World Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The Dead to the World Tour was the band's fifth tour, counting their early independent touring and their supporting roles f",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dead_to_the_World_Tour"
+    },
+    {
+      "id": "bcnd-d3d59fd9055b2508",
+      "title": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Limp Bizkit': The Anger Management Tour was a rap and rock music tour, founded and started in the fall of 2000 by Limp Bizkit, Papa Roach and, after t",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+    },
+    {
+      "id": "bcnd-c10221f25ac0da4b",
+      "title": "Wikipedia 'Destiny's Child World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': Alongside tracks from Survivor, the set list for the Destiny's Child World Tour also incorporated songs from De",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child_World_Tour"
+    },
+    {
+      "id": "bcnd-932abca3d44cfd92",
+      "title": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Linkin Park'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+    },
+    {
+      "id": "bcnd-54b40c7b7fc5c477",
+      "title": "Wikipedia 'On the Run Tour: Beyoncé and Jay-Z (TV program)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': On the Run Tour: Beyoncé and Jay Z is a 2014 concert special which documents the September 1",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/On_the_Run_Tour%3A_Beyonc%C3%A9_and_Jay-Z_%28TV_program%29"
+    },
+    {
+      "id": "orfree-6ff5a8043aa5c697",
+      "title": "The \"Treatise on the Resurrection,\" an early Christian apocryphal text, discusses the nature of the risen body and the transformation of matter, a theme that resonates with the archaeological analysis of medieval relics ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/2214-8426_nh.treatres.cgl-1-comm1-eng"
+    },
+    {
+      "id": "bcnd-62bcc4d5102c760d",
+      "title": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Korn'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:35:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+    },
+    {
+      "id": "oalex-010b56d351bf5127",
+      "title": "Making the Most of Soils in Archaeology. A Review",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1553/archaeologia106s319"
+    },
+    {
+      "id": "oalex-1bc4bc29ee2adc59",
+      "title": "Radiocarbon Dating Shows an Early Appearance of Philistine Material Culture in Tell es-Safi/Gath, Philistia",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2458/azu_rc.57.18391"
+    },
+    {
+      "id": "oalex-40e5a388a6a0fb29",
+      "title": "Prehistoric innovations: Wheels and wheeled vehicles",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1556/072.2018.69.2.3"
+    },
+    {
+      "id": "oalex-42c14726f54391b1",
+      "title": "Ancient Maltese genomes and the genetic geography of Neolithic Europe",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.cub.2022.04.069"
+    },
+    {
+      "id": "oalex-5994309268fb233e",
+      "title": "There and back again: A zooarchaeological perspective on Early and Middle Bronze Age urbanism in the southern Levant",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0227255"
+    },
+    {
+      "id": "oalex-74aefac236a51210",
+      "title": "Archaeobotany of Sos Höyük, northeast Turkey",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.22459/ta28.02.2009.09"
+    },
+    {
+      "id": "oalex-7cd08839c7b889d7",
+      "title": "The Need for a Calibrated Radiocarbon Chronology of Near Eastern Archaeology",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:34:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200012662"
+    },
+    {
+      "id": "bcnd-1b84ec8f3caca327",
+      "title": "Wikidata Q180453 states 'Dolly Parton' record label 'RCA Records Nashville' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:43:15Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q180453"
+    },
+    {
+      "id": "bcnd-1d5244139cee9284",
+      "title": "Wikidata Q62766 states 'Jay-Z' record label 'FFRR' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:43:15Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q62766"
+    },
+    {
+      "id": "bcnd-1ddae687da569e50",
+      "title": "Wikidata Q11647 states 'Nine Inch Nails' record label 'TVT Records' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:43:15Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11647"
+    },
+    {
+      "id": "bcnd-e52fcedf8e0abdc4",
+      "title": "Wikidata Q482444 states 'Matchbox Twenty' has part 'Paul Doucette' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:43:15Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q482444"
+    },
+    {
+      "id": "oalex-9de9dcfc45ababaf",
+      "title": "Metal provenance of Iron Age Hacksilber hoards in the southern Levant",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.jas.2021.105472"
+    },
+    {
+      "id": "oalex-a528caa19085ef85",
+      "title": "Fenicios en Huelva, en el siglo X AC, durante el reinado de Hîrãm I de Tiro",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.12795/spal.2006.i15.08"
+    },
+    {
+      "id": "oalex-d5e5dd70edfecbaa",
+      "title": "Holocene formation and evolution of coastal dunes ridges, Brittany (France)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.crte.2015.01.001"
+    },
+    {
+      "id": "oalex-e00a1ade68136ce1",
+      "title": "Understanding climate resilience in Scandinavia during the Neolithic and Early Bronze Age",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.quascirev.2023.108391"
+    },
+    {
+      "id": "oalex-e59e28095fc5bbf2",
+      "title": "A newly excavated private house in Jerash. Reconsidering aspects of continuity and change in material culture from Late Antiquity to the early Islamic period",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1484/j.at.5.112632"
+    },
+    {
+      "id": "oalex-e677506c921efeec",
+      "title": "Barley (Hordeum vulgare) in the Okhotsk culture (5th–10th century AD) of northern Japan and the role of cultivated plants in hunter–gatherer economies",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0174397"
+    },
+    {
+      "id": "oalex-ed720e20bde19801",
+      "title": "Why did the use of antimony-bearing alloys in Bronze Age Anatolia fall dormant after the Early Bronze Age?: A Case from Resuloğlu (Çorum, Turkey)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0234563"
+    },
+    {
+      "id": "oalex-f24e75a04a720d89",
+      "title": "The Iron I/IIA Transition in the Levant: A Reply to Mazar and Bronk Ramsey and a New Perspective",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s003382220005640x"
+    },
+    {
+      "id": "oalex-f4cf0e5d84ca1fe8",
+      "title": "Near East Chronology: Towards an Integrated 14C Time Foundation",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T18:40:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200038443"
+    },
+    {
+      "id": "bcnd-152d503de65ec50a",
+      "title": "Hop-2 bridge 'Cirkut' links to 'Katy Perry' on Wikipedia: His credits include songs and albums for prominent artists including Katy Perry, Becky G, Ava Max, Nicki Minaj, Lady Gaga, Charli XCX, R.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T18:50:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cirkut"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-24c7d6ff414d6d4a",
+      "title": "Sea-Level Changes in the Netherlands During the Last 6500 Years: Basal Peat vs. Coastal Barrier Data",
+      "url": "https://doi.org/10.1007/978-94-009-0873-4_3",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T18:50:54Z"
+    },
+    {
+      "id": "odm-403c54db101ca26b",
+      "title": "Vegetation Dynamics vs. Sediment Supply During the Late Quaternary: Paradigm of Sea Level Change and Two Distinct Time-Bound Stages of the Niger Delta Coastal Evolution",
+      "url": "https://doi.org/10.1002/essoar.10509267.2",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T18:50:54Z"
+    },
+    {
+      "id": "odm-f42e56cae2818428",
+      "title": "Lake Levels and Sequence Stratigraphy of Lake Lisan, the Late Pleistocene Precursor of the Dead Sea",
+      "url": "https://doi.org/10.1006/qres.2001.2284",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T18:50:54Z"
+    },
+    {
+      "id": "odm-1d8eef2df3950c14",
+      "title": "Late-Pleistocene rise of the Sedom diapir on the backdrop of water-level fluctuations of Lake Lisan, Dead Sea basin",
+      "url": "https://doi.org/10.1016/j.quaint.2007.03.007",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T18:50:54Z"
+    },
     {
       "id": "oalex-f24e75a04a720d89",
       "title": "The Iron I/IIA Transition in the Levant: A Reply to Mazar and Bronk Ramsey and a New Perspective",
@@ -81975,48 +82295,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T17:46:31Z"
-    },
-    {
-      "id": "orfree-bc3e57b004429a98",
-      "title": "The JASON advisory group, founded in 1960, conducted classified studies on remote viewing and human consciousness for the U.S. intelligence community during the Cold War.",
-      "url": "https://en.wikipedia.org/wiki/JASON_%28advisory_group%29",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T17:46:31Z"
-    },
-    {
-      "id": "orfree-709d78a03b96cd6d",
-      "title": "The Hermetica, a collection of Greek texts from the 2nd and 3rd centuries CE, influenced the alchemical symbolism used in the progressive rock lyrics of the band Tool.",
-      "url": "https://en.wikipedia.org/wiki/Hermetica",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T17:46:31Z"
-    },
-    {
-      "id": "orfree-39b2def632abc900",
-      "title": "Helena Blavatsky co-founded the Theosophical Society in New York City in 1875, initiating the modern Theosophical movement through her writings and teachings.",
-      "url": "https://en.wikipedia.org/wiki/Theosophy",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T17:46:31Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "orfree-2654eef5f34300b3",
-      "title": "The dissertation 'Dual allegiance in organizational teams; A dual identification perspective' examines how members of religious sects manage conflicting loyalties between their faith community and sec",
-      "url": "https://doi.org/10.26481/dis.20111219mc",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T17:46:31Z",
-      "routed_from_retired_corpus": true
     }
   ],
   "discovery_engine": {
@@ -82056,22 +82334,22 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11938,
-      "cells": 809,
-      "links": 3961,
-      "cross_links": 3867,
+      "nodes": 11970,
+      "cells": 813,
+      "links": 3970,
+      "cross_links": 3876,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3863
+        "CANDIDATE": 3872
       },
       "by_corpus": {
         "silas": 213,
         "science": 856,
         "history": 272,
-        "music": 1503,
+        "music": 1514,
         "sigil": 834,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -82081,9 +82359,9 @@
         "religion": 1574,
         "occult": 1315,
         "consciousness": 631,
-        "ancient-history": 1033,
+        "ancient-history": 1053,
         "uap-strangeness": 490,
-        "apocrypha-myth": 679,
+        "apocrypha-myth": 680,
         "sacred-geometry": 382,
         "deep-history": 436
       }
@@ -112260,7 +112538,11 @@
           "subject:ancient-history:short",
           "subject:ancient-history:sexual-division",
           "subject:ancient-history:konya",
-          "subject:ancient-history:mesolithic"
+          "subject:ancient-history:mesolithic",
+          "subject:ancient-history:prehistoric",
+          "subject:ancient-history:holocene",
+          "subject:ancient-history:barley",
+          "subject:ancient-history:the-iron"
         ]
       },
       {
@@ -117200,7 +117482,9 @@
           "scout:bcnd-0c143426bd9f28c7",
           "scout:bcnd-052f9e5771b6ad23",
           "scout:bcnd-e6d492651a422ffb",
-          "scout:bcnd-41a0c677789f46c7"
+          "scout:bcnd-41a0c677789f46c7",
+          "scout:bcnd-54b40c7b7fc5c477",
+          "scout:bcnd-1d5244139cee9284"
         ]
       },
       {
@@ -117528,7 +117812,8 @@
           "scout:oalex-7adc188377193279",
           "scout:oalex-f22407f18eedf8b3",
           "scout:oalex-c3e3b53dbb5d8f38",
-          "scout:odm-b8063eff375e89ad"
+          "scout:odm-b8063eff375e89ad",
+          "scout:oalex-a528caa19085ef85"
         ]
       },
       {
@@ -118175,7 +118460,11 @@
           "scout:bcnd-152e5dabab56d104",
           "scout:bcnd-12947c8fb52fb740",
           "scout:bcnd-009370f2ac7de686",
-          "scout:orfree-709d78a03b96cd6d"
+          "scout:orfree-709d78a03b96cd6d",
+          "scout:bcnd-d738ca8689634e52",
+          "scout:bcnd-d3d59fd9055b2508",
+          "scout:bcnd-c10221f25ac0da4b",
+          "scout:bcnd-152d503de65ec50a"
         ]
       },
       {
@@ -119563,7 +119852,8 @@
           "scout:orfree-c122391dc310476f",
           "scout:orfree-d29cba083b3df663",
           "scout:orfree-80837acb0ca4657c",
-          "scout:orfree-7b0081f527950460"
+          "scout:orfree-7b0081f527950460",
+          "scout:orfree-6ff5a8043aa5c697"
         ]
       },
       {
@@ -119715,7 +120005,8 @@
           "scout:oalex-6a183bba3e74a734",
           "scout:orfree-f7b7b250f3a892a4",
           "scout:orfree-74503af390792afe",
-          "scout:orfree-906b4e9e28e20fc2"
+          "scout:orfree-906b4e9e28e20fc2",
+          "scout:oalex-f4cf0e5d84ca1fe8"
         ]
       },
       {
@@ -120492,7 +120783,16 @@
           "scout:oalex-88bf5554c8c623b0",
           "scout:oalex-abe81da63aeab39a",
           "scout:oalex-b738403cace0d914",
-          "scout:oalex-ec932a230301a0d6"
+          "scout:oalex-ec932a230301a0d6",
+          "scout:oalex-010b56d351bf5127",
+          "scout:oalex-1bc4bc29ee2adc59",
+          "scout:oalex-5994309268fb233e",
+          "scout:oalex-74aefac236a51210",
+          "scout:oalex-7cd08839c7b889d7",
+          "scout:oalex-9de9dcfc45ababaf",
+          "scout:oalex-e00a1ade68136ce1",
+          "scout:oalex-e59e28095fc5bbf2",
+          "scout:oalex-ed720e20bde19801"
         ]
       },
       {
@@ -121224,7 +121524,8 @@
           "scout:oalex-c34f6fb3ec9621f0",
           "scout:odm-0b5aabd4c3ae60d3",
           "scout:oalex-16ae5df7814c8cfd",
-          "scout:oalex-d8ae256ea6235ef7"
+          "scout:oalex-d8ae256ea6235ef7",
+          "scout:oalex-42c14726f54391b1"
         ]
       },
       {
@@ -129025,7 +129326,9 @@
           "scout:bcnd-382a61b38adfe8ec",
           "scout:bcnd-3ac04eb1d62d9737",
           "scout:bcnd-3ba04dd34639fc37",
-          "scout:bcnd-86003b25188af9c5"
+          "scout:bcnd-86003b25188af9c5",
+          "scout:bcnd-932abca3d44cfd92",
+          "scout:bcnd-62bcc4d5102c760d"
         ]
       },
       {
@@ -129853,7 +130156,8 @@
         "children": [
           "scout:bcnd-879a4d410034500d",
           "scout:bcnd-d09b2bd653afe62e",
-          "scout:orfree-68d1aa4c44582014"
+          "scout:orfree-68d1aa4c44582014",
+          "scout:bcnd-1b84ec8f3caca327"
         ]
       },
       {
@@ -129926,7 +130230,8 @@
           "scout:bcnd-9eaf9c3f3a30cdfd",
           "scout:bcnd-db98086e94b0bc15",
           "scout:bcnd-128245aeb7cd377f",
-          "scout:bcnd-042fad5b63c741d1"
+          "scout:bcnd-042fad5b63c741d1",
+          "scout:bcnd-1ddae687da569e50"
         ]
       },
       {
@@ -137296,7 +137601,8 @@
           "scout:bcnd-9a1d79b42b48b37f",
           "scout:bcnd-d430ffbb77c3860d",
           "scout:bcnd-dc0e67513d9a2362",
-          "scout:bcnd-ec0970b6f2ac9319"
+          "scout:bcnd-ec0970b6f2ac9319",
+          "scout:bcnd-e52fcedf8e0abdc4"
         ]
       },
       {
@@ -143661,6 +143967,54 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-laguna-copperplate",
         "children": [
           "scout:orfree-e22beb4b2aabec66"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:prehistoric",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Prehistoric",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:prehistoric",
+        "children": [
+          "scout:oalex-40e5a388a6a0fb29"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:holocene",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Holocene",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:holocene",
+        "children": [
+          "scout:oalex-d5e5dd70edfecbaa"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:barley",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Barley",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:barley",
+        "children": [
+          "scout:oalex-e677506c921efeec"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:the-iron",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "The Iron",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-iron",
+        "children": [
+          "scout:oalex-f24e75a04a720d89"
         ]
       },
       {
@@ -155663,6 +156017,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f8e978677bbba73f",
         "url": "https://en.wikipedia.org/wiki/Ragnar%C3%B6k"
+      },
+      {
+        "id": "scout:orfree-6ff5a8043aa5c697",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The \"Treatise on the Resurrection,\" an early Christian apocryphal text, discusses the nature of the risen body and the transformation of matter, a theme that resonates with the arc",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6ff5a8043aa5c697",
+        "url": "https://doi.org/10.1163/2214-8426_nh.treatres.cgl-1-comm1-eng"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -191030,6 +191395,127 @@
         "url": "https://en.wikipedia.org/wiki/De_architectura"
       },
       {
+        "id": "scout:bcnd-d738ca8689634e52",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Dead to the World Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The Dead to the World Tour was the band's fifth tour, counting their early independ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d738ca8689634e52",
+        "url": "https://en.wikipedia.org/wiki/Dead_to_the_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-d3d59fd9055b2508",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Limp Bizkit': The Anger Management Tour was a rap and rock music tour, founded and started in the fall of 2000",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d3d59fd9055b2508",
+        "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+      },
+      {
+        "id": "scout:bcnd-c10221f25ac0da4b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Destiny's Child World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': Alongside tracks from Survivor, the set list for the Destiny's Child Wo",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-c10221f25ac0da4b",
+        "url": "https://en.wikipedia.org/wiki/Destiny%27s_Child_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-932abca3d44cfd92",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Linkin Park'",
+        "parent": "subject:music:eminem-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-932abca3d44cfd92",
+        "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+      },
+      {
+        "id": "scout:bcnd-54b40c7b7fc5c477",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'On the Run Tour: Beyoncé and Jay-Z (TV program)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': On the Run Tour: Beyoncé and Jay Z is a 2014 concert",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-54b40c7b7fc5c477",
+        "url": "https://en.wikipedia.org/wiki/On_the_Run_Tour%3A_Beyonc%C3%A9_and_Jay-Z_%28TV_program%29"
+      },
+      {
+        "id": "scout:bcnd-62bcc4d5102c760d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Korn'",
+        "parent": "subject:music:eminem-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-62bcc4d5102c760d",
+        "url": "https://en.wikipedia.org/wiki/Anger_Management_Tour"
+      },
+      {
+        "id": "scout:bcnd-1b84ec8f3caca327",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q180453 states 'Dolly Parton' record label 'RCA Records Nashville' (P264)",
+        "parent": "subject:music:dolly-parton-label-parton-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1b84ec8f3caca327",
+        "url": "https://www.wikidata.org/wiki/Q180453"
+      },
+      {
+        "id": "scout:bcnd-1d5244139cee9284",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q62766 states 'Jay-Z' record label 'FFRR' (P264)",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1d5244139cee9284",
+        "url": "https://www.wikidata.org/wiki/Q62766"
+      },
+      {
+        "id": "scout:bcnd-1ddae687da569e50",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'TVT Records' (P264)",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1ddae687da569e50",
+        "url": "https://www.wikidata.org/wiki/Q11647"
+      },
+      {
+        "id": "scout:bcnd-e52fcedf8e0abdc4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q482444 states 'Matchbox Twenty' has part 'Paul Doucette' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e52fcedf8e0abdc4",
+        "url": "https://www.wikidata.org/wiki/Q482444"
+      },
+      {
+        "id": "scout:bcnd-152d503de65ec50a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Cirkut' links to 'Katy Perry' on Wikipedia: His credits include songs and albums for prominent artists including Katy Perry, Becky G, Ava Max, Nicki Minaj, Lady Gaga,",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-152d503de65ec50a",
+        "url": "https://en.wikipedia.org/wiki/Cirkut"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -223799,6 +224285,182 @@
         "url": "https://doi.org/10.1484/j.apocra.2.300951"
       },
       {
+        "id": "scout:oalex-010b56d351bf5127",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Making the Most of Soils in Archaeology. A Review",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-010b56d351bf5127",
+        "url": "https://doi.org/10.1553/archaeologia106s319"
+      },
+      {
+        "id": "scout:oalex-1bc4bc29ee2adc59",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Radiocarbon Dating Shows an Early Appearance of Philistine Material Culture in Tell es-Safi/Gath, Philistia",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-1bc4bc29ee2adc59",
+        "url": "https://doi.org/10.2458/azu_rc.57.18391"
+      },
+      {
+        "id": "scout:oalex-40e5a388a6a0fb29",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Prehistoric innovations: Wheels and wheeled vehicles",
+        "parent": "subject:ancient-history:prehistoric",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-40e5a388a6a0fb29",
+        "url": "https://doi.org/10.1556/072.2018.69.2.3"
+      },
+      {
+        "id": "scout:oalex-42c14726f54391b1",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Ancient Maltese genomes and the genetic geography of Neolithic Europe",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-42c14726f54391b1",
+        "url": "https://doi.org/10.1016/j.cub.2022.04.069"
+      },
+      {
+        "id": "scout:oalex-5994309268fb233e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "There and back again: A zooarchaeological perspective on Early and Middle Bronze Age urbanism in the southern Levant",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-5994309268fb233e",
+        "url": "https://doi.org/10.1371/journal.pone.0227255"
+      },
+      {
+        "id": "scout:oalex-74aefac236a51210",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Archaeobotany of Sos Höyük, northeast Turkey",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-74aefac236a51210",
+        "url": "https://doi.org/10.22459/ta28.02.2009.09"
+      },
+      {
+        "id": "scout:oalex-7cd08839c7b889d7",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Need for a Calibrated Radiocarbon Chronology of Near Eastern Archaeology",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7cd08839c7b889d7",
+        "url": "https://doi.org/10.1017/s0033822200012662"
+      },
+      {
+        "id": "scout:oalex-9de9dcfc45ababaf",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Metal provenance of Iron Age Hacksilber hoards in the southern Levant",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-9de9dcfc45ababaf",
+        "url": "https://doi.org/10.1016/j.jas.2021.105472"
+      },
+      {
+        "id": "scout:oalex-a528caa19085ef85",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Fenicios en Huelva, en el siglo X AC, durante el reinado de Hîrãm I de Tiro",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a528caa19085ef85",
+        "url": "https://doi.org/10.12795/spal.2006.i15.08"
+      },
+      {
+        "id": "scout:oalex-d5e5dd70edfecbaa",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Holocene formation and evolution of coastal dunes ridges, Brittany (France)",
+        "parent": "subject:ancient-history:holocene",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-d5e5dd70edfecbaa",
+        "url": "https://doi.org/10.1016/j.crte.2015.01.001"
+      },
+      {
+        "id": "scout:oalex-e00a1ade68136ce1",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Understanding climate resilience in Scandinavia during the Neolithic and Early Bronze Age",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-e00a1ade68136ce1",
+        "url": "https://doi.org/10.1016/j.quascirev.2023.108391"
+      },
+      {
+        "id": "scout:oalex-e59e28095fc5bbf2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "A newly excavated private house in Jerash. Reconsidering aspects of continuity and change in material culture from Late Antiquity to the early Islamic period",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-e59e28095fc5bbf2",
+        "url": "https://doi.org/10.1484/j.at.5.112632"
+      },
+      {
+        "id": "scout:oalex-e677506c921efeec",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Barley (Hordeum vulgare) in the Okhotsk culture (5th–10th century AD) of northern Japan and the role of cultivated plants in hunter–gatherer economies",
+        "parent": "subject:ancient-history:barley",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-e677506c921efeec",
+        "url": "https://doi.org/10.1371/journal.pone.0174397"
+      },
+      {
+        "id": "scout:oalex-ed720e20bde19801",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Why did the use of antimony-bearing alloys in Bronze Age Anatolia fall dormant after the Early Bronze Age?: A Case from Resuloğlu (Çorum, Turkey)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ed720e20bde19801",
+        "url": "https://doi.org/10.1371/journal.pone.0234563"
+      },
+      {
+        "id": "scout:oalex-f24e75a04a720d89",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Iron I/IIA Transition in the Levant: A Reply to Mazar and Bronk Ramsey and a New Perspective",
+        "parent": "subject:ancient-history:the-iron",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-f24e75a04a720d89",
+        "url": "https://doi.org/10.1017/s003382220005640x"
+      },
+      {
+        "id": "scout:oalex-f4cf0e5d84ca1fe8",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Near East Chronology: Towards an Integrated 14C Time Foundation",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-f4cf0e5d84ca1fe8",
+        "url": "https://doi.org/10.1017/s0033822200038443"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -239412,15 +240074,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a836f0f5d9a95456",
           "corpus_web.db · web_scout_facts · orfree-009b81f499a0b773",
           "corpus_web.db · web_scout_facts · orfree-9334c03de396b801",
           "corpus_web.db · web_scout_facts · orfree-6876519db775e27d",
-          "corpus_web.db · web_scout_facts · orfree-de84e290074e708b"
+          "corpus_web.db · web_scout_facts · orfree-de84e290074e708b",
+          "corpus_web.db · web_scout_facts · bcnd-c10221f25ac0da4b"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L537",
@@ -254211,14 +254874,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3c387b656752e122",
           "corpus_web.db · web_scout_facts · bcnd-468adb2c9a5eb92d",
           "corpus_web.db · web_scout_facts · bcnd-c828cca9d9de1f06",
-          "corpus_web.db · web_scout_facts · bcnd-0c143426bd9f28c7"
+          "corpus_web.db · web_scout_facts · bcnd-0c143426bd9f28c7",
+          "corpus_web.db · web_scout_facts · bcnd-54b40c7b7fc5c477"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L1490",
@@ -265842,12 +266506,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:28069caf1ae3bf9f",
-          "corpus_web.db · web_scout_facts · orfree-939d7afae29f7776"
+          "corpus_web.db · web_scout_facts · orfree-939d7afae29f7776",
+          "corpus_web.db · web_scout_facts · orfree-6ff5a8043aa5c697"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2238",
@@ -269856,7 +270521,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 29 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 33 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5a5652b913e9f59b",
           "corpus_web.db · web_scout_facts · orfree-30be172904745ec6",
@@ -269865,7 +270530,7 @@
           "corpus_web.db · web_scout_facts · orfree-7f6a5409fbc214cf",
           "corpus_web.db · web_scout_facts · orfree-240d3fb827911dc0"
         ],
-        "fact_count": 29
+        "fact_count": 33
       },
       {
         "id": "L2499",
@@ -277198,12 +277863,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:589a111e552b36ad",
-          "corpus_web.db · web_scout_facts · oalex-ec932a230301a0d6"
+          "corpus_web.db · web_scout_facts · oalex-ec932a230301a0d6",
+          "corpus_web.db · web_scout_facts · oalex-74aefac236a51210"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2978",
@@ -287269,12 +287935,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ce832f8d96289618",
-          "corpus_web.db · web_scout_facts · oalex-24fafed8a2952eed"
+          "corpus_web.db · web_scout_facts · oalex-24fafed8a2952eed",
+          "corpus_web.db · web_scout_facts · oalex-a528caa19085ef85"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3639",
@@ -287284,13 +287951,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:34f50d7a5e5c9c13",
           "corpus_web.db · web_scout_facts · oalex-2559ad88f0a384c3",
-          "corpus_web.db · web_scout_facts · oalex-c34f6fb3ec9621f0"
+          "corpus_web.db · web_scout_facts · oalex-c34f6fb3ec9621f0",
+          "corpus_web.db · web_scout_facts · oalex-42c14726f54391b1"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3640",
@@ -288075,13 +288743,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:071e0b2163ad1eab",
           "corpus_web.db · web_scout_facts · oalex-942c5178827a452b",
-          "corpus_web.db · web_scout_facts · oalex-135d78f619b3e873"
+          "corpus_web.db · web_scout_facts · oalex-135d78f619b3e873",
+          "corpus_web.db · web_scout_facts · oalex-9de9dcfc45ababaf"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3692",
@@ -292209,6 +292878,142 @@
           "corpus_web.db · web_scout_facts · orfree-d7ce0443cd4ce26d"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3962",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:the-archaeology",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:acdcfdbf7c0cb03f",
+          "corpus_web.db · web_scout_facts · oalex-010b56d351bf5127",
+          "corpus_web.db · web_scout_facts · oalex-7cd08839c7b889d7"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3963",
+        "a": "subject:ancient-history:prehistoric",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f5d3a2314aae7bbf",
+          "corpus_web.db · web_scout_facts · oalex-40e5a388a6a0fb29"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3964",
+        "a": "subject:science:crop-storage",
+        "b": "subject:ancient-history:the-iron",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3eed5e167ce8f759",
+          "corpus_web.db · web_scout_facts · oalex-b0f67853a916e7d0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3965",
+        "a": "subject:science:the-new-swedish",
+        "b": "subject:ancient-history:the-iron",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9005446789ecad8a",
+          "corpus_web.db · web_scout_facts · oalex-fcb7cd71484879b8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3966",
+        "a": "subject:ancient-history:holocene",
+        "b": "subject:science:biology-genetics-evoluti-consciousness",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0d57fba0eeb58a93",
+          "corpus_web.db · web_scout_facts · oalex-d5e5dd70edfecbaa"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3967",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:disease-continuity-index",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3a43af57f8e66210",
+          "corpus_web.db · web_scout_facts · oalex-e59e28095fc5bbf2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3968",
+        "a": "subject:ancient-history:barley",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c9307cbdcba3eb7f",
+          "corpus_web.db · web_scout_facts · oalex-e677506c921efeec"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3969",
+        "a": "subject:ancient-history:ancient-egypt-monuments",
+        "b": "science:work/angulo-negative-time-prl",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e75454e086b24730",
+          "corpus_web.db · web_scout_facts · oalex-f4cf0e5d84ca1fe8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3970",
+        "a": "subject:music:esoteric-symbolism-rock-metal",
+        "b": "subject:sigil:katy-perry-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:82dcaea5cd4e3343",
+          "corpus_web.db · web_scout_facts · bcnd-152d503de65ec50a"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -292315,16 +293120,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 532,
+    "subjects": 536,
     "micro_corpora": 1136,
     "sub_corpora": 300,
     "micro_corpora_promoted": 1435,
     "sub_corpora_spawned": 299,
     "topic_splits": 706,
-    "cross_corpus_edges": 3893,
-    "cross_corpus_edges_candidate": 3885,
+    "cross_corpus_edges": 3903,
+    "cross_corpus_edges_candidate": 3895,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T18:29:10Z"
+    "last_growth_at": "2026-12-25T18:59:24Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -292333,283 +293138,291 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1762,
-    "graded_scout_fact_nodes_added": 7960,
-    "graded_scout_fact_nodes_nested": 7944,
-    "living_collision_links_added": 3839,
+    "living_doctrine_nodes_added": 1766,
+    "graded_scout_fact_nodes_added": 7988,
+    "graded_scout_fact_nodes_nested": 7972,
+    "living_collision_links_added": 3848,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 1:30 PM ET",
-    "previous_snapshot_et": "2026-12-25 1:00 PM ET",
-    "next_scheduled_et": "2026-12-25 2:00 PM ET",
+    "last_pulse_et": "2026-12-25 2:00 PM ET",
+    "previous_snapshot_et": "2026-12-25 1:30 PM ET",
+    "next_scheduled_et": "2026-12-25 2:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 14,
-      "new_sub_nodes": 31,
+      "new_bridges": 9,
+      "new_sub_nodes": 32,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 46,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 2,
+      "total_changes": 42,
+      "new_subjects": 4,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 14
+      "cross_corpus_edges": 10
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:rudolf-steiner",
-        "label": "Rudolf Steiner",
+        "id": "node:subject:ancient-history:prehistoric",
+        "label": "Prehistoric",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:the-reincarnation",
-        "label": "The Reincarnation",
+        "id": "node:subject:ancient-history:holocene",
+        "label": "Holocene",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:helena-blavatsky",
-        "label": "Helena Blavatsky",
+        "id": "node:subject:ancient-history:barley",
+        "label": "Barley",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:sardinian",
-        "label": "Sardinian",
+        "id": "node:subject:ancient-history:the-iron",
+        "label": "The Iron",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:the-kabbalah",
-        "label": "The Kabbalah",
+        "id": "node:scout:orfree-6ff5a8043aa5c697",
+        "label": "The \"Treatise on the Resurrection,\" an early Christian apocryphal text, discusses the nature of the risen body and the transformation of matter, a theme that resonates with the arc",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-laguna-copperplate",
-        "label": "The Laguna Copperplate",
+        "id": "node:scout:bcnd-d738ca8689634e52",
+        "label": "Wikipedia 'Dead to the World Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The Dead to the World Tour was the band's fifth tour, counting their early independ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-27a59900954ad50d",
-        "label": "The Reincarnation article states the Theosophical Society draws much of its inspiration from India and that Theosophy popularized reincarnation in the West, linking past-life regre",
+        "id": "node:scout:bcnd-d3d59fd9055b2508",
+        "label": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Limp Bizkit': The Anger Management Tour was a rap and rock music tour, founded and started in the fall of 2000",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4a4068077e6409fb",
-        "label": "The Reincarnation article states the Theosophical Society draws much of its inspiration from India, connecting the doctrine of reincarnation to the 19th-century religious movement.",
+        "id": "node:scout:bcnd-c10221f25ac0da4b",
+        "label": "Wikipedia 'Destiny's Child World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': Alongside tracks from Survivor, the set list for the Destiny's Child Wo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9a5df7a9c24d6e45",
-        "label": "The Kabbalah article describes the Theosophical or Theosophical-Practical tradition of theoretical Kabbalah, linking Jewish mysticism to the Theosophical Society's religious framew",
+        "id": "node:scout:bcnd-932abca3d44cfd92",
+        "label": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Linkin Park'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c88847085192f6fa",
-        "label": "Shamanism is studied by religious studies scholars, philosophers, and psychologists as a religious practice involving altered states of consciousness, linking consciousness to reli",
+        "id": "node:scout:bcnd-54b40c7b7fc5c477",
+        "label": "Wikipedia 'On the Run Tour: Beyoncé and Jay-Z (TV program)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': On the Run Tour: Beyoncé and Jay Z is a 2014 concert",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-caf34d85fee88cd3",
-        "label": "The 1992 Journal of Near-Death Studies review of Brian Weiss's Many Lives, Many Masters connects Weiss's past-life regression hypnosis work to Theosophical reincarnation doctrine, ",
+        "id": "node:scout:bcnd-62bcc4d5102c760d",
+        "label": "Wikipedia 'Anger Management Tour' (linked from 'Eminem') lists/links 'Korn'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7b0081f527950460",
-        "label": "Zhang Heng (78–139 CE), Han dynasty polymath, proposed that apocryphal writings (wei 䜟) should be banned, a proposal rejected by Han officials, linking apocrypha-myth to ancient-hi",
+        "id": "node:scout:bcnd-1b84ec8f3caca327",
+        "label": "Wikidata Q180453 states 'Dolly Parton' record label 'RCA Records Nashville' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f8e978677bbba73f",
-        "label": "Ragnarök is attested primarily in the Poetic Edda, compiled in the 13th century from earlier traditional sources, and the Prose Edda, written in the 13th century by Snorri Sturluso",
+        "id": "node:scout:bcnd-1d5244139cee9284",
+        "label": "Wikidata Q62766 states 'Jay-Z' record label 'FFRR' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5a2da67c453bede1",
-        "label": "Sardinian language",
+        "id": "node:scout:bcnd-1ddae687da569e50",
+        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'TVT Records' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e22beb4b2aabec66",
-        "label": "The Laguna Copperplate Inscription (c. 900 CE), a 10th-century epigraphic artifact from the Philippines, connects to the 'deep-history' corpus through its use of Old Malay and Sans",
+        "id": "node:scout:bcnd-e52fcedf8e0abdc4",
+        "label": "Wikidata Q482444 states 'Matchbox Twenty' has part 'Paul Doucette' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7a49ea8c7f2bcae9",
-        "label": "Launched in 2021 by Harvard astrophysicist Avi Loeb, The Galileo Project's deployment of all-sky cameras to detect UAP parallels the 1609 astronomical observations of Galileo Galil",
+        "id": "node:scout:bcnd-152d503de65ec50a",
+        "label": "Hop-2 bridge 'Cirkut' links to 'Katy Perry' on Wikipedia: His credits include songs and albums for prominent artists including Katy Perry, Becky G, Ava Max, Nicki Minaj, Lady Gaga,",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-709d78a03b96cd6d",
-        "label": "The Hermetica, a collection of Greek texts from the 2nd and 3rd centuries CE, influenced the alchemical symbolism used in the progressive rock lyrics of the band Tool.",
+        "id": "node:scout:oalex-010b56d351bf5127",
+        "label": "Making the Most of Soils in Archaeology. A Review",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-26b105a3f3cb01cf",
-        "label": "Vitruvius's 'De architectura' (c. 25–15 BCE) describes the 'Golden Ratio' (1:√2) as a fundamental principle of proportion, later referenced in Renaissance music theory as a harmoni",
+        "id": "node:scout:oalex-1bc4bc29ee2adc59",
+        "label": "Radiocarbon Dating Shows an Early Appearance of Philistine Material Culture in Tell es-Safi/Gath, Philistia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-4797d13829d0fd5c",
-        "label": "Postdoctoral perspectives on data protection enforcement under climate pressure in Russia",
+        "id": "node:scout:oalex-40e5a388a6a0fb29",
+        "label": "Prehistoric innovations: Wheels and wheeled vehicles",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-a7995dc690cbfe9e",
-        "label": "American Revolution",
+        "id": "node:scout:oalex-42c14726f54391b1",
+        "label": "Ancient Maltese genomes and the genetic geography of Neolithic Europe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9c5f6d6c486584f0",
-        "label": "The Hermetica includes translations of the three Hermetic treatises found in the Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Egypt in 1945.",
+        "id": "node:scout:oalex-5994309268fb233e",
+        "label": "There and back again: A zooarchaeological perspective on Early and Middle Bronze Age urbanism in the southern Levant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-0f15b35d789ad7aa",
-        "label": "PHYSICAL AND HISTORICAL GEOGRAPHY",
+        "id": "node:scout:oalex-74aefac236a51210",
+        "label": "Archaeobotany of Sos Höyük, northeast Turkey",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c8630127cce50e19",
-        "label": "List of common misconceptions about history",
+        "id": "node:scout:oalex-7cd08839c7b889d7",
+        "label": "The Need for a Calibrated Radiocarbon Chronology of Near Eastern Archaeology",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b24c77a659a67703",
-        "label": "The preliminary material of this Crossref book chapter (DOI:10.1163/9789004525771_001) contains structural analysis of an ancient Near Eastern seal, linking the sigil corpus to anc",
+        "id": "node:scout:oalex-9de9dcfc45ababaf",
+        "label": "Metal provenance of Iron Age Hacksilber hoards in the southern Levant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d7ce0443cd4ce26d",
-        "label": "The journal article 'Myth and History in the Gospel of Thomas' (DOI:10.1484/j.apocra.2.300951) directly compares sayings traditions with historical events in the 1st-century CE Med",
+        "id": "node:scout:oalex-a528caa19085ef85",
+        "label": "Fenicios en Huelva, en el siglo X AC, durante el reinado de Hîrãm I de Tiro",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-66c557dfef982787",
-        "label": "The formalization of scholarly peer review in the 1730s, notably through the Royal Society's 'Philosophical Transactions', directly parallels the 'confession' rituals in early mode",
+        "id": "node:scout:oalex-d5e5dd70edfecbaa",
+        "label": "Holocene formation and evolution of coastal dunes ridges, Brittany (France)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-39b2def632abc900",
-        "label": "Helena Blavatsky co-founded the Theosophical Society in New York City in 1875, initiating the modern Theosophical movement through her writings and teachings.",
+        "id": "node:scout:oalex-e00a1ade68136ce1",
+        "label": "Understanding climate resilience in Scandinavia during the Neolithic and Early Bronze Age",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-56b10e0e6b87f796",
-        "label": "The 1890 Wounded Knee Massacre, a pivotal event in Native American genocide, is documented in the U.S. Army's 1891 Annual Report (linked to the 'confessionals' corpus) which detail",
+        "id": "node:scout:oalex-e59e28095fc5bbf2",
+        "label": "A newly excavated private house in Jerash. Reconsidering aspects of continuity and change in material culture from Late Antiquity to the early Islamic period",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-76337c10fe756e64",
-        "label": "Rudolf Steiner joined the Theosophical Society in 1902 and became General Secretary of its German section, later founding Anthroposophy in 1912 after splitting from the Theosophist",
+        "id": "node:scout:oalex-e677506c921efeec",
+        "label": "Barley (Hordeum vulgare) in the Okhotsk culture (5th–10th century AD) of northern Japan and the role of cultivated plants in hunter–gatherer economies",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-886f68e731e3a644",
-        "label": "Rudolf Steiner joined the Theosophical Society and maintained his interest in Theosophy before founding Anthroposophy, linking the esoteric spiritual teacher to the 19th-century re",
+        "id": "node:scout:oalex-ed720e20bde19801",
+        "label": "Why did the use of antimony-bearing alloys in Bronze Age Anatolia fall dormant after the Early Bronze Age?: A Case from Resuloğlu (Çorum, Turkey)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ca649f5efc363766",
-        "label": "Annie Besant led Rudolf Steiner to separate from the Theosophical Society Adyar, taking the majority of German Theosophical Society members with him to form Anthroposophy.",
+        "id": "node:scout:oalex-f24e75a04a720d89",
+        "label": "The Iron I/IIA Transition in the Levant: A Reply to Mazar and Bronk Ramsey and a New Perspective",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-f4cf0e5d84ca1fe8",
+        "label": "Near East Chronology: Towards an Integrated 14C Time Foundation",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:helena-blavatsky|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:the-archaeology|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292617,7 +293430,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:history:historical-anomalies-cycles|subject:high-strangeness:the-dead-sea|cross-corpus collision",
+        "id": "link:subject:ancient-history:prehistoric|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292625,7 +293438,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
+        "id": "link:subject:science:crop-storage|subject:ancient-history:the-iron|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292633,7 +293446,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:rudolf-steiner|subject:religion:rudolf-steiner|cross-corpus collision",
+        "id": "link:subject:science:the-new-swedish|subject:ancient-history:the-iron|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292641,7 +293454,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-astronomy-seti|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+        "id": "link:subject:ancient-history:holocene|subject:science:biology-genetics-evoluti-consciousness|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292649,7 +293462,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:consciousness:the-kabbalah|cross-corpus collision",
+        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:disease-continuity-index|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292657,7 +293470,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:sacred-ritual-comparative|subject:consciousness:the-reincarnation|cross-corpus collision",
+        "id": "link:subject:ancient-history:barley|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292665,7 +293478,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:the-reincarnation|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:ancient-history:ancient-egypt-monuments|science:work/angulo-negative-time-prl|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292673,47 +293486,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:the-reincarnation|subject:religion:the-doctrine|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:the-kabbalah|subject:religion:kabbalah-jewish-mysticis-describes|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:hermeticism-alchemy|subject:apocrypha-myth:gnostic-gospels-nag-hamm-gospel|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-book|sigil:symbol/sigil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:altered-states-psychedel-consciousness|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-historical-vedic|subject:apocrypha-myth:the-norse-myth|cross-corpus collision",
+        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -292723,58 +293496,54 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 24115,
-        "to": 24139
+        "from": 24139,
+        "to": 24145
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:rudolf-steiner",
-      "node:subject:consciousness:the-reincarnation",
-      "node:subject:high-strangeness:helena-blavatsky",
-      "node:subject:deep-history:sardinian",
-      "node:subject:consciousness:the-kabbalah",
-      "node:subject:deep-history:the-laguna-copperplate",
-      "node:scout:orfree-27a59900954ad50d",
-      "node:scout:orfree-4a4068077e6409fb",
-      "node:scout:orfree-9a5df7a9c24d6e45",
-      "node:scout:orfree-c88847085192f6fa",
-      "node:scout:orfree-caf34d85fee88cd3",
-      "node:scout:orfree-7b0081f527950460",
-      "node:scout:orfree-f8e978677bbba73f",
-      "node:scout:odm-5a2da67c453bede1",
-      "node:scout:orfree-e22beb4b2aabec66",
-      "node:scout:orfree-7a49ea8c7f2bcae9",
-      "node:scout:orfree-709d78a03b96cd6d",
-      "node:scout:orfree-26b105a3f3cb01cf",
-      "node:scout:odm-4797d13829d0fd5c",
-      "node:scout:odm-a7995dc690cbfe9e",
-      "node:scout:orfree-9c5f6d6c486584f0",
-      "node:scout:odm-0f15b35d789ad7aa",
-      "node:scout:odm-c8630127cce50e19",
-      "node:scout:orfree-b24c77a659a67703",
-      "node:scout:orfree-d7ce0443cd4ce26d",
-      "node:scout:orfree-66c557dfef982787",
-      "node:scout:orfree-39b2def632abc900",
-      "node:scout:orfree-56b10e0e6b87f796",
-      "node:scout:orfree-76337c10fe756e64",
-      "node:scout:orfree-886f68e731e3a644",
-      "node:scout:orfree-ca649f5efc363766",
-      "link:subject:high-strangeness:helena-blavatsky|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:history:historical-anomalies-cycles|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
-      "link:subject:high-strangeness:rudolf-steiner|subject:religion:rudolf-steiner|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-astronomy-seti|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:religion:kabbalah-jewish-mysticism|subject:consciousness:the-kabbalah|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|subject:consciousness:the-reincarnation|cross-corpus collision",
-      "link:subject:consciousness:the-reincarnation|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:consciousness:the-reincarnation|subject:religion:the-doctrine|cross-corpus collision",
-      "link:subject:consciousness:the-kabbalah|subject:religion:kabbalah-jewish-mysticis-describes|cross-corpus collision",
-      "link:subject:occult:hermeticism-alchemy|subject:apocrypha-myth:gnostic-gospels-nag-hamm-gospel|cross-corpus collision",
-      "link:subject:ancient-history:the-book|sigil:symbol/sigil|cross-corpus collision",
-      "link:subject:consciousness:altered-states-psychedel-consciousness|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
-      "link:subject:ancient-history:the-historical-vedic|subject:apocrypha-myth:the-norse-myth|cross-corpus collision"
+      "node:subject:ancient-history:prehistoric",
+      "node:subject:ancient-history:holocene",
+      "node:subject:ancient-history:barley",
+      "node:subject:ancient-history:the-iron",
+      "node:scout:orfree-6ff5a8043aa5c697",
+      "node:scout:bcnd-d738ca8689634e52",
+      "node:scout:bcnd-d3d59fd9055b2508",
+      "node:scout:bcnd-c10221f25ac0da4b",
+      "node:scout:bcnd-932abca3d44cfd92",
+      "node:scout:bcnd-54b40c7b7fc5c477",
+      "node:scout:bcnd-62bcc4d5102c760d",
+      "node:scout:bcnd-1b84ec8f3caca327",
+      "node:scout:bcnd-1d5244139cee9284",
+      "node:scout:bcnd-1ddae687da569e50",
+      "node:scout:bcnd-e52fcedf8e0abdc4",
+      "node:scout:bcnd-152d503de65ec50a",
+      "node:scout:oalex-010b56d351bf5127",
+      "node:scout:oalex-1bc4bc29ee2adc59",
+      "node:scout:oalex-40e5a388a6a0fb29",
+      "node:scout:oalex-42c14726f54391b1",
+      "node:scout:oalex-5994309268fb233e",
+      "node:scout:oalex-74aefac236a51210",
+      "node:scout:oalex-7cd08839c7b889d7",
+      "node:scout:oalex-9de9dcfc45ababaf",
+      "node:scout:oalex-a528caa19085ef85",
+      "node:scout:oalex-d5e5dd70edfecbaa",
+      "node:scout:oalex-e00a1ade68136ce1",
+      "node:scout:oalex-e59e28095fc5bbf2",
+      "node:scout:oalex-e677506c921efeec",
+      "node:scout:oalex-ed720e20bde19801",
+      "node:scout:oalex-f24e75a04a720d89",
+      "node:scout:oalex-f4cf0e5d84ca1fe8",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:the-archaeology|cross-corpus collision",
+      "link:subject:ancient-history:prehistoric|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:science:crop-storage|subject:ancient-history:the-iron|cross-corpus collision",
+      "link:subject:science:the-new-swedish|subject:ancient-history:the-iron|cross-corpus collision",
+      "link:subject:ancient-history:holocene|subject:science:biology-genetics-evoluti-consciousness|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:disease-continuity-index|cross-corpus collision",
+      "link:subject:ancient-history:barley|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:ancient-egypt-monuments|science:work/angulo-negative-time-prl|cross-corpus collision",
+      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-wikipedia|cross-corpus collision"
     ],
-    "note": "46 real change(s) since the previous snapshot.",
+    "note": "42 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -294298,6 +295067,16 @@
         "created_at": "2026-12-23T03:18:04Z"
       },
       {
+        "id": "cell-echo-bcnd-c30ae41066d67678",
+        "corpus": "music",
+        "title": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Korn': Marilyn Manson resumed the tour on March 21, 1999, renaming it the Rock Is Dead Tour after their single \"Rock Is Dead\", despite the fact that the name was already being used by American rock bands Korn and Rob Zombie for their own concurren",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-c5c73f032afab7d8",
         "corpus": "apocrypha-myth",
         "title": "'Comparative mythology' is named in the Wikipedia article 'Norse mythology': By way of comparative mythology and historical linguistics, scholars have identified elements of Germanic mythology reaching as far back as Proto-Indo-European mythology.",
@@ -294416,16 +295195,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermeticism",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=deep-history | hop=1",
         "created_at": "2026-12-22T02:23:38Z"
-      },
-      {
-        "id": "cell-echo-bcnd-da9ec337d1c37b14",
-        "corpus": "music",
-        "title": "Wikipedia article 'Limp Bizkit' links to 'Nine Inch Nails'; context: Manson, along with Nine Inch Nails frontman Trent Reznor, once again took aim at Durst and the band in Nine Inch Nails' video for the song \"Starfuckers, Inc.\", in which the two take aim at multiple artists, ranging from The Smashing Pumpkins' frontman Billy Co",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Limp_Bizkit",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-dbbbe7a9f3b52179",
@@ -294875,6 +295644,16 @@
         "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Hoodoo_%28spirituality%29",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=apocrypha-myth | lead=bcnd-ec73a8bc94fb9d8d | snippet=Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to work wonders.",
+        "created_at": "2026-12-22T14:09:51Z"
+      },
+      {
+        "id": "cell-echo-orfree-15f42f06e19b43d8",
+        "corpus": "music",
+        "title": "Marilyn Manson's 1999 Beautiful Monsters Tour shared its name with the 1995 Korn album \"Life Is Peachy\" track \"A.D.I.D.A.S.\" era aesthetic and the concurrent Korn and Rob Zombie \"Rock Is Dead\" tour, linking industrial metal to nu-metal touring circuits of the late 1990s.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-c30ae41066d67678 | snippet=Marilyn Manson resumed the tour on March 21, 1999, renaming it the Rock Is Dead Tour after their single \"Rock Is Dead\", despite the fact that the name was already being used by American rock bands Korn and Rob Zombie for their own concurren",
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
@@ -296800,6 +297579,16 @@
         "matched_term": "hermetic qabalah"
       },
       {
+        "id": "bond-207ffd23f08a",
+        "from_cell": "cell-echo-orfree-15f42f06e19b43d8",
+        "to_cell": "cell-echo-bcnd-c30ae41066d67678",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.7794,
+        "evidence_quote": "Marilyn Manson's 1999 Beautiful Monsters Tour shared its name with the 1995 Korn album \"Life Is Peachy\" track \"A.D.I.D.A.S.\" era aesthetic",
+        "matched_term": "beautiful monsters"
+      },
+      {
         "id": "bond-219762b58369",
         "from_cell": "cell-echo-orfree-5216c4911e7c35d5",
         "to_cell": "cell-echo-bcnd-6bf9e974fe022681",
@@ -298540,6 +299329,16 @@
         "matched_term": "snorri sturluson"
       },
       {
+        "id": "bond-9826573d33dd",
+        "from_cell": "cell-echo-bcnd-c30ae41066d67678",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.537,
+        "evidence_quote": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Korn': Marilyn Manson resumed the tour on March 21, 1999, renaming it the Rock Is Dead",
+        "matched_term": "marilyn manson"
+      },
+      {
         "id": "bond-984f67746321",
         "from_cell": "cell-echo-orfree-bf186995164b510a",
         "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
@@ -300160,16 +300959,6 @@
         "matched_term": "macgregor mathers"
       },
       {
-        "id": "bond-f915d79ff887",
-        "from_cell": "cell-echo-bcnd-da9ec337d1c37b14",
-        "to_cell": "cell-anchor-music-person-marilyn-manson",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5278,
-        "evidence_quote": "Marilyn Manson and Trent Reznor included Limp Bizkit disses in Nine Inch Nails' \"Starfuckers, Inc.\" music video.",
-        "matched_term": "marilyn manson"
-      },
-      {
         "id": "bond-f9be6928ee73",
         "from_cell": "cell-echo-orfree-c7e940c67696c24b",
         "to_cell": "cell-echo-bcnd-0ac0e9a37a403201",
@@ -301037,7 +301826,7 @@
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
           "cell-echo-bcnd-90e82da4a3d6e486",
           "cell-echo-bcnd-96cff2e6a2472461",
-          "cell-echo-bcnd-da9ec337d1c37b14",
+          "cell-echo-bcnd-c30ae41066d67678",
           "cell-echo-orfree-0fbe3528988a78a1",
           "cell-echo-orfree-8e4ffc8ef72889ff"
         ],
@@ -301047,7 +301836,7 @@
           "bond-dd481772cb02",
           "bond-b921a14ff1c0",
           "bond-6ea33a01007a",
-          "bond-f915d79ff887",
+          "bond-9826573d33dd",
           "bond-e46566ce6c06",
           "bond-dc576153eda3"
         ]
