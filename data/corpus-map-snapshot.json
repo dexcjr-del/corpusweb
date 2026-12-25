@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T12:00:07Z",
-  "generated_at_et": "2026-12-25 7:00 AM ET",
+  "generated_at_utc": "2026-12-25T12:30:33Z",
+  "generated_at_et": "2026-12-25 7:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "7936d7c1260cfa0dec25387118f82c6adea2f653ae851d6dfac5fc6e44a39f9a",
+    "corpus_web.db": "93358909a836bf0d766bb1bf00507ede6ac3949ea912301c6b89d1addb1331f0",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 966
+          "value": 967
         },
         {
           "label": "Drill-down nodes",
-          "value": 1308
+          "value": 1309
         }
       ],
       "candidates_targeted": 2430
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23772,
-    "web_candidates_ungraded": 7071,
+    "web_candidates_ungraded": 7048,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1784,8 +1784,8 @@
       "retired-source-archive (routed into topical corpora)": 1376
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T11:38:56Z",
-    "web_scout_facts_total": 7807,
-    "web_scout_facts_graded": 7806,
+    "web_scout_facts_total": 7808,
+    "web_scout_facts_graded": 7807,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -80132,6 +80132,16 @@
       "graded_at": "2026-12-25T11:56:46Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Slipknot_%28band%29"
+    },
+    {
+      "id": "bcnd-08cdb4bd787c9e4f",
+      "title": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Kabbalah': Thinkers like Giovanni Pico della Mirandola (1463–1494) supposed that this 'ancient theology' could be reconstructed by studying wh",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T12:11:57Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermeticism"
     }
   ],
   "recent_candidates": [
@@ -80473,7 +80483,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11739,
+      "nodes": 11740,
       "cells": 793,
       "links": 3855,
       "cross_links": 3761,
@@ -80496,7 +80506,7 @@
         "high-strangeness": 535,
         "conspiracy": 85,
         "religion": 1574,
-        "occult": 1308,
+        "occult": 1309,
         "consciousness": 619,
         "ancient-history": 1003,
         "uap-strangeness": 486,
@@ -115785,7 +115795,8 @@
           "scout:orfree-831fd9c9fc28f701",
           "scout:bcnd-1ccdaa82d3a17548",
           "scout:bcnd-6909501be5719378",
-          "scout:bcnd-01470ea2b8d0a487"
+          "scout:bcnd-01470ea2b8d0a487",
+          "scout:bcnd-08cdb4bd787c9e4f"
         ]
       },
       {
@@ -210852,6 +210863,17 @@
         "url": "https://en.wikipedia.org/wiki/Kabbalah"
       },
       {
+        "id": "scout:bcnd-08cdb4bd787c9e4f",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Kabbalah': Thinkers like Giovanni Pico della Mirandola (1463–1494) supposed that this 'ancient theolog",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-08cdb4bd787c9e4f",
+        "url": "https://en.wikipedia.org/wiki/Hermeticism"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -283010,12 +283032,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4bbdc7ea1a5904a7",
-          "corpus_web.db · web_scout_facts · bcnd-908c79bcc899b5c6"
+          "corpus_web.db · web_scout_facts · bcnd-908c79bcc899b5c6",
+          "corpus_web.db · web_scout_facts · bcnd-08cdb4bd787c9e4f"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3620",
@@ -286715,7 +286738,7 @@
     "cross_corpus_edges": 3787,
     "cross_corpus_edges_candidate": 3779,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T11:57:37Z"
+    "last_growth_at": "2026-12-25T12:27:40Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -286725,204 +286748,43 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1720,
-    "graded_scout_fact_nodes_added": 7803,
-    "graded_scout_fact_nodes_nested": 7787,
+    "graded_scout_fact_nodes_added": 7804,
+    "graded_scout_fact_nodes_nested": 7788,
     "living_collision_links_added": 3733,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 7:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 6:30 AM ET",
-    "next_scheduled_et": "2026-12-25 7:30 AM ET",
+    "last_pulse_et": "2026-12-25 7:30 AM ET",
+    "previous_snapshot_et": "2026-12-25 7:00 AM ET",
+    "next_scheduled_et": "2026-12-25 8:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 15,
+      "new_bridges": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 19,
+      "total_changes": 1,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 3
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-fda37382c7d78357",
-        "label": "Cainites",
+        "id": "node:scout:bcnd-08cdb4bd787c9e4f",
+        "label": "Hop-2 (via existing node 'Hermeticism'): Wikipedia 'Hermeticism' links/names 'Kabbalah': Thinkers like Giovanni Pico della Mirandola (1463–1494) supposed that this 'ancient theolog",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-171f24bc10d61f0b",
-        "label": "Wikidata Q19862 states 'Hybrid Theory' performer 'Linkin Park' (P175)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2943e13824a8d9b0",
-        "label": "Hop-2 bridge 'Tammy Wynette' links to 'Taylor Swift' on Wikipedia: Other artists who have cited Wynette as an influence include Garth Brooks, Suzy Bogguss, Rosanne Cash, Brandi Car",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-44e032100ba706fb",
-        "label": "Wikipedia article 'Limp Bizkit' links to 'Eminem'; context: Durst also recorded with Eminem, but the collaboration, \"Turn Me Loose\", was left off the album.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-23c15a44066c6e4a",
-        "label": "Hop-2 bridge 'Matt Serletic' links to 'Matchbox Twenty' on Wikipedia: Serletic has worked with several other popular bands and artists for Atlantic Records, including Matchbox Twen",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-a0901b1746437854",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Shawn Crahan' (P527)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-efc692e227c15afd",
-        "label": "'The double' is named in the Wikipedia article 'Dolly Parton': A second single, the double A‑sided \"Two Doors Down\"/\"It's All Wrong, But It's All Right\", topped the country chart a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-1962592a87caad84",
-        "label": "Wikidata Q261 states 'Linkin Park' has part 'Chester Bennington' (P527)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-d318ac4ad4e00e0f",
-        "label": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Eminem': Headline acts on The Green Stage were Oasis, Neil Young & Crazy Horse, and Eminem.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-a7dbc052a7617c07",
-        "label": "Wikipedia article 'Look What You Made Me Do' links to 'Katy Perry'; context: There were also comments that some parts referenced Swift's fallout with Katy Perry or her ex-boyfriend",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b67f7f8b7fbcbe7c",
-        "label": "Wikipedia 'Prismatic World Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': His analysis concluded that the average price was higher than that of her peers, such as Beyonc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-40db92393aabd983",
-        "label": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spend",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b9a6d8e5fd2889fa",
-        "label": "Wikipedia article 'Slipknot (band)' links to 'Korn'; context: The tour dubbed the \"Prepare for Hell\" was co-headlined by Korn with King 810 as support.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-56754b3abb37957d",
-        "label": "'Rosicrucianism' is named in the Wikipedia article 'Freemasonry': Buhle put forward the theory that Freemasonry may have been an outgrowth of Rosicrucianism, an idea taken up by Th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-01470ea2b8d0a487",
-        "label": "'Occult' is named in the Wikipedia article 'Kabbalah': Through these non-Jewish associations with magic, alchemy and divination, Kabbalah acquired some popular occult connotations ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|sigil:person/duffer_brothers|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:taylor-swift|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 23769,
-        "to": 23772
       }
     ],
     "changed_ids": [
-      "node:scout:odm-fda37382c7d78357",
-      "node:scout:bcnd-171f24bc10d61f0b",
-      "node:scout:bcnd-2943e13824a8d9b0",
-      "node:scout:bcnd-44e032100ba706fb",
-      "node:scout:bcnd-23c15a44066c6e4a",
-      "node:scout:bcnd-a0901b1746437854",
-      "node:scout:bcnd-efc692e227c15afd",
-      "node:scout:bcnd-1962592a87caad84",
-      "node:scout:bcnd-d318ac4ad4e00e0f",
-      "node:scout:bcnd-a7dbc052a7617c07",
-      "node:scout:bcnd-b67f7f8b7fbcbe7c",
-      "node:scout:bcnd-40db92393aabd983",
-      "node:scout:bcnd-b9a6d8e5fd2889fa",
-      "node:scout:bcnd-56754b3abb37957d",
-      "node:scout:bcnd-01470ea2b8d0a487",
-      "link:subject:music:hiphop-pop-cultural-symbolism|sigil:person/duffer_brothers|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:taylor-swift|cross-corpus collision",
-      "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry|cross-corpus collision"
+      "node:scout:bcnd-08cdb4bd787c9e4f"
     ],
-    "note": "19 real change(s) since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
