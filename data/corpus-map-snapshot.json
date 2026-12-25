@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T17:00:07Z",
-  "generated_at_et": "2026-12-25 12:00 PM ET",
+  "generated_at_utc": "2026-12-25T17:30:21Z",
+  "generated_at_et": "2026-12-25 12:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ee304db30b41c0abfd99b5cde4aaf41ef43dc131f0be48f5cf9140ae8911aad1",
+    "corpus_web.db": "b9440a6c4977fce19c67226f11678f657a9c010aef1a192611fdf74780972010",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1277
+      "candidates_targeted": 1278
     },
     {
       "id": "history",
@@ -481,7 +481,7 @@
           "value": 1029
         }
       ],
-      "candidates_targeted": 2518
+      "candidates_targeted": 2542
     },
     {
       "id": "uap-strangeness",
@@ -1746,13 +1746,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23993,
-    "web_candidates_ungraded": 7164,
+    "web_candidates_total": 24018,
+    "web_candidates_ungraded": 7210,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
-      "openalex_biblical_science": 599,
+      "openalex_biblical_science": 624,
       "openrouter_free_intake": 6675,
       "oracle_discovery_mission": 8241,
       "owner_research_intake": 10,
@@ -1762,14 +1762,14 @@
       "unassigned": 1084,
       "music": 2745,
       "sigil": 1443,
-      "science": 1277,
+      "science": 1278,
       "silas": 38,
       "half-life": 589,
       "religion": 3558,
       "occult": 2444,
       "technology": 4,
       "consciousness": 1847,
-      "ancient-history": 2518,
+      "ancient-history": 2542,
       "sacred-geometry": 809,
       "apocrypha-myth": 2000,
       "deep-history": 1198,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 4,
       "retired-source-archive (routed into topical corpora)": 1394
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T16:25:19Z",
-    "web_scout_facts_total": 7929,
-    "web_scout_facts_graded": 7928,
+    "web_candidates_latest_ingest_utc": "2026-12-25T17:20:35Z",
+    "web_scout_facts_total": 7931,
+    "web_scout_facts_graded": 7930,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -81358,9 +81358,269 @@
       "graded_at": "2026-12-25T16:56:18Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Max_Martin"
+    },
+    {
+      "id": "bcnd-0b4c4de342c5c41f",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Kiss' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T17:25:21Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-41a0c677789f46c7",
+      "title": "Hop-2 bridge 'The Carters' links to 'Super Bowl XLVII halftime show' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T17:25:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Carters"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "oalex-f65f34d58ee07297",
+      "title": "The Sea Peoples and the Conquest of Canaan: Aspects of Early Iron Age Mediterranean Migration",
+      "url": "https://doi.org/10.13173/9783447118781.067",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:35Z"
+    },
+    {
+      "id": "oalex-0b344535555b5634",
+      "title": "Climate change and early urbanism in Southwest Asia: A review",
+      "url": "https://doi.org/10.1002/wcc.741",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-268d5bf097f6c849",
+      "title": "Neolithic farmers or Neolithic foragers? Organic residue analysis of early pottery from Rakushechny Yar on the Lower Don (Russia)",
+      "url": "https://doi.org/10.1007/s12520-021-01412-2",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-4c1cb81a136742ae",
+      "title": "High mitochondrial diversity of domesticated goats persisted among Bronze and Iron Age pastoralists in the Inner Asian Mountain Corridor",
+      "url": "https://doi.org/10.1371/journal.pone.0233333",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-7413ea4c9da1988e",
+      "title": "5000 years of dietary variations of prehistoric farmers in the Great Hungarian Plain",
+      "url": "https://doi.org/10.1371/journal.pone.0197214",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-3c7b3cc7bbc40bfc",
+      "title": "Olive production in the 21st century will be threatened by water stress and declining solar activity",
+      "url": "https://doi.org/10.1038/s43247-025-02256-7",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-9490b6ab8fb5355c",
+      "title": "Volcanic ash, victims, and tsunami debris from the Late Bronze Age Thera eruption discovered at Çeşme-Bağlararası (Turkey)",
+      "url": "https://doi.org/10.1073/pnas.2114213118",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-438264b96f088778",
+      "title": "A Unique Assemblage of Engraved Plaquettes from Ein Qashish South, Jezreel Valley, Israel: Figurative and Non-Figurative Symbols of Late Pleistocene Hunters-Gatherers in the Levant",
+      "url": "https://doi.org/10.1371/journal.pone.0160687",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-5e83288143307fc3",
+      "title": "Multi‐proxy geoarchaeological study redefines understanding of the paleocoastlines and ancient harbours of Liman Tepe (Iskele, Turkey)",
+      "url": "https://doi.org/10.1111/j.1365-3121.2008.00861.x",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-e6f131474697fa89",
+      "title": "Stable carbon isotopes in archaeobotanical remains and palaeoclimate",
+      "url": "https://doi.org/10.2436/20.7010.01.32",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-0e236526678ceeea",
+      "title": "RADIOCARBON DATES FROM THE OXFORD AMS SYSTEM: ARCHAEOMETRY DATELIST 23",
+      "url": "https://doi.org/10.1111/j.1475-4754.1997.tb00803.x",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-03796a9d7488817e",
+      "title": "Dung in the dumps: what we can learn from multi-proxy studies of archaeological dung pellets",
+      "url": "https://doi.org/10.1007/s00334-020-00806-x",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-f07bf654376700dd",
+      "title": "Multidisciplinary investigation of two Egyptian child mummies curated at the University of Tartu Art Museum, Estonia (Late/Graeco-Roman Periods)",
+      "url": "https://doi.org/10.1371/journal.pone.0227446",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-3e69c7d5092d617c",
+      "title": "A first absolute chronology for Late Neolithic to Early Bronze Age Myanmar: new AMS14C dates from Nyaung'gan and Oakaie",
+      "url": "https://doi.org/10.15184/aqy.2018.66",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-fe0019aaf82e7087",
+      "title": "Sustainably Managing Reservoir Storage: Ancient Roots of a Modern Challenge",
+      "url": "https://doi.org/10.3390/w10020117",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-b2e235b6595f0fac",
+      "title": "Rock art provides new evidence on the biogeography of kudu (Tragelaphus imberbis), wild dromedary, aurochs (Bos primigenius) and African wild ass (Equus africanus) in the early and middle Holocene of ",
+      "url": "https://doi.org/10.1111/jbi.13165",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-469c7a57db89ce17",
+      "title": "¿Qué hace un micénico como tú en un sitio como éste? Andalucía entre el colapso de los palacios y la presencia semita",
+      "url": "https://doi.org/10.3989/tp.2009.09028",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-fecbff61362517e1",
+      "title": "Radiocarbon Dating the “Wilderness of Zin”",
+      "url": "https://doi.org/10.1017/s0033822200042417",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-92909be72ce19f93",
+      "title": "Estimating human mobility in Holocene Western Eurasia with large-scale ancient genomic data",
+      "url": "https://doi.org/10.1073/pnas.2218375120",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-da1174b0cc1937e3",
+      "title": "New insights on commemoration of the dead through mortuary and architectural use of pigments at Neolithic Çatalhöyük, Turkey",
+      "url": "https://doi.org/10.1038/s41598-022-07284-3",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-69e647a9ea37092e",
+      "title": "Marking the sacral landscape of a north Arabian oasis: a sixth-millennium BC monumental stone platform and surrounding burials",
+      "url": "https://doi.org/10.15184/aqy.2020.81",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-9e47032891bcc4b0",
+      "title": "Minoan Master Builders? A Diachronic Study of Mudbrick Architecture in the Bronze Age Palace at Malia (Crete)",
+      "url": "https://doi.org/10.4000/bch.718",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-6a9a60a23d33548f",
+      "title": "Patterns of metal procurement, manufacture and exchange in Early Bronze Age northwestern Anatolia: Demircihüyük and beyond",
+      "url": "https://doi.org/10.1017/s0066154617000084",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
+    {
+      "id": "oalex-a8d4be5a1c9e162d",
+      "title": "Two Trajectories in the Neolithization of Eurasia: Pottery Versus Agriculture (Spatiotemporal Patterns)",
+      "url": "https://doi.org/10.1017/s0033822200048219",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T17:20:34Z"
+    },
     {
       "id": "odm-a67b4121111f1e2a",
       "title": "Twistor theory",
@@ -81420,246 +81680,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-ea01962e06e6d499",
-      "title": "The Poetic Edda",
-      "url": "https://doi.org/10.1093/oseo/instance.00252705",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-b1afcc60c6e4fe7a",
-      "title": "Skírnismál",
-      "url": "https://doi.org/10.1093/oseo/instance.00252716",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-304f6359117e5f6b",
-      "title": "Helena Blavatsky",
-      "url": "https://en.wikipedia.org/wiki/Helena_Blavatsky",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-8eb18275057efd2b",
-      "title": "Seven rays",
-      "url": "https://en.wikipedia.org/wiki/Seven_rays",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-a5c1a1d0415cb6c4",
-      "title": "Helena Petrovna Blavatsky",
-      "url": "https://doi.org/10.1163/2451-9537_cmrii_com_29075",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-c7b2f2be5f2b360c",
-      "title": "Modern Okültizmde Bir Köşe Taşı: Helena Petrovna Blavatsky",
-      "url": "https://doi.org/10.18498/amauifd.363557",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-bedff55ce609818c",
-      "title": "Hermes Trismegistus",
-      "url": "https://doi.org/10.1007/springerreference_187632",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-b8d87a4de9f1ea1a",
-      "title": "The Way of Hermes : New Translations of the Corpus Hermeticum and the Definitions of Hermes Trismegistus to Asclepius",
-      "url": "https://doi.org/10.5040/9781472598172",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-b5c909f0f1820287",
-      "title": "Temple at Uppsala",
-      "url": "https://en.wikipedia.org/wiki/Temple_at_Uppsala",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-37ecea66494197aa",
-      "title": "Ynglingatal",
-      "url": "https://en.wikipedia.org/wiki/Ynglingatal",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-206b8a00682e633f",
-      "title": "Snorri Sturluson als Hagiograph",
-      "url": "https://doi.org/10.1515/9783110803983.275",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "odm-186332f14fcefb29",
-      "title": "Snorri Sturluson statistisch",
-      "url": "https://doi.org/10.1515/9783110336313.235",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:25:19Z"
-    },
-    {
-      "id": "oalex-f52e2374f1dff63d",
-      "title": "More Rapid 14C Excursions in the Tree-Ring Record: A Record of Different Kind of Solar Activity at About 800 BC?",
-      "url": "https://doi.org/10.1017/rdc.2018.53",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-759c8fba3d948059",
-      "title": "Excavations at Kiriath-jearim Near Jerusalem: Preliminary Report",
-      "url": "https://doi.org/10.2143/se.60.0.3285030",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-d0f2ce8bea00c506",
-      "title": "Iron Age Chronology in Israel: Results from Modeling with a Trapezoidal Bayesian Framework",
-      "url": "https://doi.org/10.1017/s003382220005788x",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-93377c2bc72364af",
-      "title": "ARCHAEOMAGNETIC DATING OF COPPER SMELTING SITE F2 IN THE TIMNA VALLEY (ISRAEL) AND ITS IMPLICATIONS FOR THE MODELLING OF ANCIENT TECHNOLOGICAL DEVELOPMENTS",
-      "url": "https://doi.org/10.1111/j.1475-4754.2010.00528.x",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-ac7f0db258b8d549",
-      "title": "Radiocarbon offsets and old world chronology as relevant to Mesopotamia, Egypt, Anatolia and Thera (Santorini)",
-      "url": "https://doi.org/10.1038/s41598-020-69287-2",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-a82c62a36d6b9a30",
-      "title": "Geomorphology of the Jebel Qara and coastal plain of Salalah (Dhofar, southern Sultanate of Oman)",
-      "url": "https://doi.org/10.1080/17445647.2019.1708488",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-3f37cfdc469cd2f7",
-      "title": "Methodological Implications of New Radiocarbon Dates from the Early Holocene Site of Körtik Tepe, Southeast Anatolia",
-      "url": "https://doi.org/10.1017/s0033822200047081",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-63e04715d87ea91c",
-      "title": "Radiocarbon Results from the Iron IIA Site of Atar Haroa in the Negev Highlands and their Archaeological and Historical Implications",
-      "url": "https://doi.org/10.1017/s0033822200044982",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-ce6d336da2d8662a",
-      "title": "A Data‐Driven Paradigm Shift for the Middle‐to‐Upper Palaeolithic Transition and the Neandertal Debate",
-      "url": "https://doi.org/10.1016/j.qeh.2024.100037",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-5347f0d92d8c1660",
-      "title": "The Urbanization of Northern Italy: Contextualizing Early Settlement Nucleation in the Po Valley",
-      "url": "https://doi.org/10.1007/s10814-020-09151-z",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-4f322565fd1bf024",
-      "title": "Human occupation of the northern Arabian interior during early Marine Isotope Stage 3",
-      "url": "https://doi.org/10.1002/jqs.2920",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
-    },
-    {
-      "id": "oalex-8cf363cc46ddc7d3",
-      "title": "The Early Bronze Age of the Southern Caucasus",
-      "url": "https://doi.org/10.1093/oxfordhb/9780199935413.013.14",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T16:20:30Z"
     }
   ],
   "discovery_engine": {
@@ -81699,22 +81719,22 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11897,
+      "nodes": 11899,
       "cells": 806,
-      "links": 3942,
-      "cross_links": 3848,
+      "links": 3943,
+      "cross_links": 3849,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3844
+        "CANDIDATE": 3845
       },
       "by_corpus": {
         "silas": 213,
         "science": 854,
         "history": 271,
-        "music": 1495,
+        "music": 1497,
         "sigil": 831,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -116835,7 +116855,8 @@
           "scout:bcnd-22512d91cc9b2de8",
           "scout:bcnd-0c143426bd9f28c7",
           "scout:bcnd-052f9e5771b6ad23",
-          "scout:bcnd-e6d492651a422ffb"
+          "scout:bcnd-e6d492651a422ffb",
+          "scout:bcnd-41a0c677789f46c7"
         ]
       },
       {
@@ -136915,7 +136936,8 @@
           "scout:bcnd-10de15bf61120cf9",
           "scout:bcnd-1ab5a383a9d69c27",
           "scout:bcnd-0a11715ff509110d",
-          "scout:bcnd-1f68cd73f60ed322"
+          "scout:bcnd-1f68cd73f60ed322",
+          "scout:bcnd-0b4c4de342c5c41f"
         ]
       },
       {
@@ -190366,6 +190388,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e6d492651a422ffb",
         "url": "https://en.wikipedia.org/wiki/Max_Martin"
+      },
+      {
+        "id": "scout:bcnd-0b4c4de342c5c41f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Kiss' (P737)",
+        "parent": "subject:music:limp-bizkit-p527-member-slipknot",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0b4c4de342c5c41f",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-41a0c677789f46c7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'The Carters' links to 'Super Bowl XLVII halftime show' on Wikipedia",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-41a0c677789f46c7",
+        "url": "https://en.wikipedia.org/wiki/The_Carters"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -291072,6 +291116,21 @@
           "corpus_web.db · web_scout_facts · orfree-ff1119bacc2ce443"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3943",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:the-wormhole-bridge-number",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6a1f8e336cdd6a95",
+          "corpus_web.db · web_scout_facts · bcnd-41a0c677789f46c7"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -291184,10 +291243,10 @@
     "micro_corpora_promoted": 1432,
     "sub_corpora_spawned": 299,
     "topic_splits": 706,
-    "cross_corpus_edges": 3874,
-    "cross_corpus_edges_candidate": 3866,
+    "cross_corpus_edges": 3875,
+    "cross_corpus_edges_candidate": 3867,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T16:58:42Z"
+    "last_growth_at": "2026-12-25T17:28:58Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -291197,250 +291256,69 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1756,
-    "graded_scout_fact_nodes_added": 7925,
-    "graded_scout_fact_nodes_nested": 7909,
-    "living_collision_links_added": 3820,
+    "graded_scout_fact_nodes_added": 7927,
+    "graded_scout_fact_nodes_nested": 7911,
+    "living_collision_links_added": 3821,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 12:00 PM ET",
-    "previous_snapshot_et": "2026-12-25 11:30 AM ET",
-    "next_scheduled_et": "2026-12-25 12:30 PM ET",
+    "last_pulse_et": "2026-12-25 12:30 PM ET",
+    "previous_snapshot_et": "2026-12-25 12:00 PM ET",
+    "next_scheduled_et": "2026-12-25 1:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 21,
+      "new_bridges": 1,
+      "new_sub_nodes": 2,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 24,
-      "new_subjects": 5,
-      "micro_corpora_promoted": 5,
-      "sub_corpora_spawned": 2,
-      "topic_splits": 5,
-      "cross_corpus_edges": 3
+      "total_changes": 4,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:wikidata-beyonc",
-        "label": "Wikidata: Beyonc",
+        "id": "node:scout:bcnd-0b4c4de342c5c41f",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Kiss' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:wikidata-mythology",
-        "label": "Wikidata: Mythology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:lady-gaga-wikidata-label-records",
-        "label": "Lady Gaga: Wikidata: Label: Records",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:lady-gaga-wikidata-label-q19848",
-        "label": "Lady Gaga: Wikidata: Label: Q19848",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:lady-gaga-wikidata-label-released",
-        "label": "Lady Gaga: Wikidata: Label: Released",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:ynglingatal",
-        "label": "Ynglingatal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:intelligence-advanced-research",
-        "label": "Intelligence Advanced Research",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a4d29a17e94beec1",
-        "label": "Intelligence Advanced Research Projects Activity",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-127ab9160fffe9b6",
-        "label": "The Story of Sigurd the Volsung and the Fall of the Niblungs",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-37ecea66494197aa",
-        "label": "Ynglingatal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-1f68cd73f60ed322",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Helmet' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-f02e9ec90c405d07",
-        "label": "Wikidata Q19862 states 'Hybrid Theory' record label 'Warner Music Group' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-190318c061a9ca5b",
-        "label": "Wikidata Q19848 states 'Lady Gaga' influenced by 'Bruce Springsteen' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-042fad5b63c741d1",
-        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Atlantic Records' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-22e9f66df6acaf59",
-        "label": "Wikidata Q5608 states 'Eminem' record label 'Interscope Records' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f2386131680eb196",
-        "label": "Stella Matutina",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-86003b25188af9c5",
-        "label": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Linkin Park': Lollapalooza India's 2026 edition had Playboi Carti and Linkin Park as headliners.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-dc15fa9191375c42",
-        "label": "Wikipedia 'The 1989 World Tour' (linked from 'Look What You Made Me Do') lists/links 'Taylor Swift': The 1989 World Tour was the fourth concert tour by the American singer-songwrit",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-e6d492651a422ffb",
-        "label": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-0e12a2e6f5fe3983",
-        "label": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8eb18275057efd2b",
-        "label": "Seven rays",
+        "id": "node:scout:bcnd-41a0c677789f46c7",
+        "label": "Hop-2 bridge 'The Carters' links to 'Super Bowl XLVII halftime show' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:eminem-q5608-p264|subject:sigil:the-first-ai-was-summone-wikidata|cross-corpus collision",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:the-wormhole-bridge-number|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:allen-dulles|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:mysticism-astral-occult|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 23993,
+        "to": 24018
       }
     ],
     "changed_ids": [
-      "node:subject:sigil:wikidata-beyonc",
-      "node:subject:sigil:wikidata-mythology",
-      "node:subject:music:lady-gaga-wikidata-label-records",
-      "node:subject:music:lady-gaga-wikidata-label-q19848",
-      "node:subject:music:lady-gaga-wikidata-label-released",
-      "node:subject:apocrypha-myth:ynglingatal",
-      "node:subject:consciousness:intelligence-advanced-research",
-      "node:scout:odm-a4d29a17e94beec1",
-      "node:scout:odm-127ab9160fffe9b6",
-      "node:scout:odm-37ecea66494197aa",
-      "node:scout:bcnd-1f68cd73f60ed322",
-      "node:scout:bcnd-f02e9ec90c405d07",
-      "node:scout:bcnd-190318c061a9ca5b",
-      "node:scout:bcnd-042fad5b63c741d1",
-      "node:scout:bcnd-22e9f66df6acaf59",
-      "node:scout:odm-f2386131680eb196",
-      "node:scout:bcnd-86003b25188af9c5",
-      "node:scout:bcnd-dc15fa9191375c42",
-      "node:scout:bcnd-e6d492651a422ffb",
-      "node:scout:bcnd-0e12a2e6f5fe3983",
-      "node:scout:odm-8eb18275057efd2b",
-      "link:subject:music:eminem-q5608-p264|subject:sigil:the-first-ai-was-summone-wikidata|cross-corpus collision",
-      "link:subject:science:allen-dulles|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:consciousness:intelligence-advanced-research|cross-corpus collision"
+      "node:scout:bcnd-0b4c4de342c5c41f",
+      "node:scout:bcnd-41a0c677789f46c7",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:the-wormhole-bridge-number|cross-corpus collision"
     ],
-    "note": "24 real change(s) since the previous snapshot.",
+    "note": "4 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -291928,7 +291806,7 @@
         "corpus": "pop",
         "title": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
         "rail": "ECHO",
-        "proof_tier": "ASSERTED",
+        "proof_tier": "CANDIDATE",
         "source_url": "https://www.wikidata.org/wiki/Q36153",
         "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
@@ -297690,7 +297568,7 @@
         "from_cell": "cell-echo-orfree-dc7e788e4056d7dc",
         "to_cell": "cell-echo-bcnd-0e12a2e6f5fe3983",
         "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.5571,
         "evidence_quote": "Lemonade is the sixth studio album by American singer-songwriter Beyoncé, released on April 23, 2016, by Parkwood Entertainment and Columbia Records.",
         "matched_term": "parkwood entertainment"
