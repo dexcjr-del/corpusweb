@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T10:30:05Z",
-  "generated_at_et": "2026-12-25 5:30 AM ET",
+  "generated_at_utc": "2026-12-25T10:47:04Z",
+  "generated_at_et": "2026-12-25 5:47 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "6ce01c5e0798447cf76deda8d80febb3fbe68471ea8ccfe4b65a0db2a744165c",
+    "corpus_web.db": "4130ff9af78df0f5f6707964e58814fda10574c416b9fba66f246a08befeb476",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -420,7 +420,7 @@
           "value": 1574
         }
       ],
-      "candidates_targeted": 3556
+      "candidates_targeted": 3558
     },
     {
       "id": "occult",
@@ -443,7 +443,7 @@
           "value": 1303
         }
       ],
-      "candidates_targeted": 2426
+      "candidates_targeted": 2430
     },
     {
       "id": "consciousness",
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23751,
-    "web_candidates_ungraded": 7121,
+    "web_candidates_total": 23757,
+    "web_candidates_ungraded": 7210,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
       "openalex_biblical_science": 546,
       "openrouter_free_intake": 6663,
-      "oracle_discovery_mission": 8064,
+      "oracle_discovery_mission": 8070,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1765,8 +1765,8 @@
       "science": 1268,
       "silas": 38,
       "half-life": 585,
-      "religion": 3556,
-      "occult": 2426,
+      "religion": 3558,
+      "occult": 2430,
       "technology": 4,
       "consciousness": 1817,
       "ancient-history": 2454,
@@ -1783,7 +1783,7 @@
       "archives": 8,
       "retired-source-archive (routed into topical corpora)": 1376
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T10:28:32Z",
+    "web_candidates_latest_ingest_utc": "2026-12-25T10:38:42Z",
     "web_scout_facts_total": 7769,
     "web_scout_facts_graded": 7768,
     "cross_corpus_bridges": 21,
@@ -79756,6 +79756,46 @@
   ],
   "recent_candidates": [
     {
+      "id": "odm-76826e6af4057a15",
+      "title": "Latin in Ecclesiastical Contexts",
+      "url": "https://doi.org/10.5871/bacad/9780197266083.003.0008",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T10:38:42Z"
+    },
+    {
+      "id": "odm-3f6a69b3e9542dda",
+      "title": "Ecclesiastical Buildings",
+      "url": "https://doi.org/10.1163/9789004646452_012",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T10:38:42Z"
+    },
+    {
+      "id": "odm-63cbd5918ddac48c",
+      "title": "Women And The Hermetic Order Of The Golden Dawn: Nineteenth Century Occultistic Initiation From A Gender Perspective",
+      "url": "https://doi.org/10.1163/ej.9789004172395.i-442.60",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T10:38:42Z"
+    },
+    {
+      "id": "odm-81150e4dfbe05267",
+      "title": "Hermetic Order of the Golden Dawn",
+      "url": "https://doi.org/10.1163/1873-8338_dgwe_dgwe_162",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T10:38:42Z"
+    },
+    {
       "id": "odm-eab1ceb67e2c6046",
       "title": "Bosque River",
       "url": "https://en.wikipedia.org/wiki/Bosque_River",
@@ -80009,7 +80049,7 @@
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-24T22:46:11Z",
+    "generated_at": "2026-12-25T10:47:01Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -285687,7 +285727,7 @@
     "cross_corpus_edges": 3782,
     "cross_corpus_edges_candidate": 3774,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T10:27:07Z"
+    "last_growth_at": "2026-12-25T10:37:07Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -285703,540 +285743,35 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 5:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 5:00 AM ET",
+    "last_pulse_et": "2026-12-25 5:47 AM ET",
+    "previous_snapshot_et": "2026-12-25 5:30 AM ET",
     "next_scheduled_et": "2026-12-25 6:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 8,
-      "new_sub_nodes": 48,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 57,
-      "new_subjects": 12,
-      "micro_corpora_promoted": 3,
+      "total_changes": 1,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 8
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:cognitive",
-        "label": "Cognitive",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:song",
-        "label": "Song",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:indigenous",
-        "label": "Indigenous",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:tunguska",
-        "label": "Tunguska",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:multimodal-evidence-mapping",
-        "label": "Multimodal Evidence Mapping",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:multimodal",
-        "label": "Multimodal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:writing-the",
-        "label": "Writing & The",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:citizen",
-        "label": "Citizen",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:branches",
-        "label": "Branches",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:scientific",
-        "label": "Scientific",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:theories",
-        "label": "Theories",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:auguste-comte",
-        "label": "Auguste Comte",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-544cd53f44547647",
-        "label": "Indigenous peoples of the United States are associated with deep-history archaeological sites such as Cahokia Mounds (c. 1050–1350 CE) and Chaco Canyon (c. 850–1250 CE).",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6e42828f6e2e775a",
-        "label": "James Thomson's poem \"A Poem to the Memory of Sir Isaac Newton\" (1730 [1727]) links Enlightenment science to deep-history reverence for Newtonian mechanics.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-115e5ccf27dd0c26",
-        "label": "LATE NEOLITHIC VINČA POTTERY FIRING PROCEDURE: RECONSTRUCTION OF NEOLITHIC TECHNOLOGY THROUGH EXPERIMENT",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5fcb75c7dff8cb92",
-        "label": "History of writing",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-81ac70bff83e555e",
-        "label": "The 1908 Tunguska event in Siberia has been claimed by some ufologists to be an extraterrestrial spacecraft explosion, though mainstream science attributes it to a meteoroid air bu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e36825a978dd5c40",
-        "label": "Multimodal Evidence Mapping of a Public Unidentified Anomalous Phenomena Archive",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5c117398885af141",
-        "label": "Beyond Nuts and Bolts: High Strangeness, Absurdity, and Vallée’s Control-System Hypothesis in UAP Research",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-66632d1a18437626",
-        "label": "List of Indian inventions and discoveries",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-79892c1ef9df3efd",
-        "label": "Citizen science",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-d08436646aa449b8",
-        "label": "'Nine Inch Nails' is named in the Wikipedia article 'Black Mirror': The song \"On a Roll\" from \"Rachel, Jack and Ashley Too\" is based on the Nine Inch Nails song \"Head Like a Hole\".",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2e5b6b7e8feef9aa",
-        "label": "Wikipedia 'In Your Area World Tour' (linked from 'Taylor Swift') lists/links 'Beyonce': Variety drew comparisons between the all-dancing concert to Beyonce's 2018 Coachella perform",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-453d27f41c88d506",
-        "label": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': The On the Run Tour was a co-headlining all-stadium tour by Am",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-589aeaef42eeea75",
-        "label": "Hop-2 bridge 'Maynard James Keenan' links to 'Lateralus' on Wikipedia: A month later, the band revealed that the new album was titled Lateralus and that the previous announcement h",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a735044f6d6caae7",
-        "label": "Siberian shamanic drumming commonly uses repetitive beats around 4–7 Hz to induce theta-wave trance states for spirit journeys, a measurable acoustic property documented in ethnomu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-28b9944dddf1f14b",
-        "label": "Cave bear skulls arranged in stone cists at Drachenloch (Switzerland), dated to the Middle Paleolithic (~50,000 years ago), are cited as possible evidence of an Upper Paleolithic b",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-417f1622eafad937",
-        "label": "Indigenous Aryanism (Out of India theory) is rejected by mainstream scholarship because it lacks support from even a single peer-reviewed scientific paper, positioning it outside a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4b9c3fd2cfa8dbf6",
-        "label": "Song dynasty scholars Ouyang Xiu and Zhao Mingcheng pioneered early epigraphy and archaeology by collecting and cataloguing bronze and stone inscriptions during the 11th century CE",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1cd37accd7a94b6e",
-        "label": "Writing and Proto-Writing: From Sign to Metasign",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ac8fb9f7d8714f67",
-        "label": "Auguste Comte's Law of Three Stages (theological, metaphysical, positive), published in Cours de philosophie positive (1830–1842), frames occult and religious thought as the earlie",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0bf60e6bd6383b77",
-        "label": "The Lesser Key of Solomon (17th-century grimoire) contains the Goetia, listing 72 demons each bound to a specific sigil used to command them.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-640ac20275422f69",
-        "label": "Cognitive bias",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d99c608c1e2e41cc",
-        "label": "Musicology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-c6e37c9eafab13e8",
-        "label": "Wikipedia article 'Look What You Made Me Do' links to 'Ouroboros'; context: The lyric video features prominent snake imagery, depicting the chorus with an ouroboros, and its graphi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-249fe82ce943c7ed",
-        "label": "Chaos magic, an occult practice developed in England in the 1970s, drew heavily from the sigilization techniques of artist Austin Osman Spare, who published his methods in 'The Boo",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-c6664625dea8ce57",
-        "label": "Wikipedia article 'Marilyn Manson' links to 'Thelema'; context: He quotes Crowley throughout his autobiography, including Thelema's principal dictum: \"Do what thou wilt shall be th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-831fd9c9fc28f701",
-        "label": "The Hermetic Order of the Golden Dawn, founded in London in 1888, used sigils derived from Enochian magic and the Goetia in its initiation rituals, directly connecting Western esot",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-50f3ab11d43e236b",
-        "label": "Charles Webster Leadbeater claimed to have discovered the boy Jiddu Krishnamurti in 1909 and proclaimed him the vehicle for the coming World Teacher, a central Theosophical expecta",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-0151425569f95116",
-        "label": "Texts, Customs, and Codes: Historical Legal Sources and Codification Methods in India to 1999",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2063e9e3709d8e92",
-        "label": "Self-similar ornaments obtained from girih tiles",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-89331d2090bf4148",
-        "label": "Alexander Thom's 1967 book Megalithic Sites in Britain proposed a standardized 'Megalithic yard' of approximately 2.72 feet used in Neolithic stone circle construction.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5736200fd0051c7d",
-        "label": "Multimodal-TERESA, a 210Pb-based radiometric dating model for recent sediments under largely varying rates of supply",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9651df477f2f23a9",
-        "label": "Scholarly peer review",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cdfab4ca145602a3",
-        "label": "Branches of science",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d72a73d99b55d952",
-        "label": "Scientific misconceptions",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-b1eabc659888fcf2",
-        "label": "New religious movement",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ddbbd05fe8df0889",
-        "label": "Theories of political behavior",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:cave|subject:ancient-history:the-piri-reis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:computing-ai-information|subject:ancient-history:ancient-asia-indus-valle-india|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:song|subject:ancient-history:ancient-egypt-monuments-dynasty|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:indigenous|subject:ancient-history:the-piri-reis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:tunguska|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:nine-inch-nails-wikipedi-bridge|sigil:work/black_mirror|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:acoustic-tuning-harmonics|consciousness|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:auguste-comte|religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
       {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 23704,
-        "to": 23751
+        "from": 23751,
+        "to": 23757
       }
     ],
-    "changed_ids": [
-      "node:subject:sigil:cognitive",
-      "node:subject:science:song",
-      "node:subject:deep-history:indigenous",
-      "node:subject:uap-strangeness:tunguska",
-      "node:subject:uap-strangeness:multimodal-evidence-mapping",
-      "node:subject:history:multimodal",
-      "node:subject:deep-history:writing-the",
-      "node:subject:uap-strangeness:citizen",
-      "node:subject:history:branches",
-      "node:subject:history:scientific",
-      "node:subject:high-strangeness:theories",
-      "node:subject:science:auguste-comte",
-      "node:scout:orfree-544cd53f44547647",
-      "node:scout:orfree-6e42828f6e2e775a",
-      "node:scout:odm-115e5ccf27dd0c26",
-      "node:scout:odm-5fcb75c7dff8cb92",
-      "node:scout:orfree-81ac70bff83e555e",
-      "node:scout:odm-e36825a978dd5c40",
-      "node:scout:odm-5c117398885af141",
-      "node:scout:odm-66632d1a18437626",
-      "node:scout:odm-79892c1ef9df3efd",
-      "node:scout:bcnd-d08436646aa449b8",
-      "node:scout:bcnd-2e5b6b7e8feef9aa",
-      "node:scout:bcnd-453d27f41c88d506",
-      "node:scout:bcnd-589aeaef42eeea75",
-      "node:scout:orfree-a735044f6d6caae7",
-      "node:scout:orfree-28b9944dddf1f14b",
-      "node:scout:orfree-417f1622eafad937",
-      "node:scout:orfree-4b9c3fd2cfa8dbf6",
-      "node:scout:odm-1cd37accd7a94b6e",
-      "node:scout:orfree-ac8fb9f7d8714f67",
-      "node:scout:orfree-0bf60e6bd6383b77",
-      "node:scout:odm-640ac20275422f69",
-      "node:scout:odm-d99c608c1e2e41cc",
-      "node:scout:bcnd-c6e37c9eafab13e8",
-      "node:scout:orfree-249fe82ce943c7ed",
-      "node:scout:bcnd-c6664625dea8ce57",
-      "node:scout:orfree-831fd9c9fc28f701",
-      "node:scout:orfree-50f3ab11d43e236b",
-      "node:scout:odm-0151425569f95116",
-      "node:scout:odm-2063e9e3709d8e92",
-      "node:scout:orfree-89331d2090bf4148",
-      "node:scout:odm-5736200fd0051c7d",
-      "node:scout:odm-9651df477f2f23a9",
-      "node:scout:odm-cdfab4ca145602a3",
-      "node:scout:odm-d72a73d99b55d952",
-      "node:scout:odm-b1eabc659888fcf2",
-      "node:scout:odm-ddbbd05fe8df0889",
-      "link:subject:science:cave|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:ancient-history:ancient-asia-indus-valle-india|cross-corpus collision",
-      "link:subject:science:song|subject:ancient-history:ancient-egypt-monuments-dynasty|cross-corpus collision",
-      "link:subject:deep-history:indigenous|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:uap-strangeness:tunguska|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:music:nine-inch-nails-wikipedi-bridge|sigil:work/black_mirror|cross-corpus collision",
-      "link:subject:music:acoustic-tuning-harmonics|consciousness|cross-corpus collision",
-      "link:subject:science:auguste-comte|religion|cross-corpus collision"
-    ],
-    "note": "57 real change(s) since the previous snapshot.",
+    "changed_ids": [],
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
