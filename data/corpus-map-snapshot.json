@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T07:30:12Z",
-  "generated_at_et": "2026-12-25 2:30 AM ET",
+  "generated_at_utc": "2026-12-25T08:00:27Z",
+  "generated_at_et": "2026-12-25 3:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "a6d467f840cc9dab70f653cbce3865982ea9f6e6ac3fe4e02826fdc93df1e215",
+    "corpus_web.db": "c223c5235c7ca550ac5b070e3ac71f0874e81d29d1f9f46a9214f87924ef7610",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1277
+          "value": 1279
         },
         {
           "label": "Drill-down nodes",
-          "value": 1568
+          "value": 1570
         }
       ],
       "candidates_targeted": 3556
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 947
+          "value": 948
         },
         {
           "label": "Drill-down nodes",
-          "value": 1288
+          "value": 1289
         }
       ],
       "candidates_targeted": 2421
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 820
+          "value": 821
         },
         {
           "label": "Drill-down nodes",
-          "value": 993
+          "value": 994
         }
       ],
       "candidates_targeted": 2438
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 558
+          "value": 559
         },
         {
           "label": "Drill-down nodes",
-          "value": 661
+          "value": 662
         }
       ],
       "candidates_targeted": 1934
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23625,
-    "web_candidates_ungraded": 7313,
+    "web_candidates_ungraded": 7233,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1784,8 +1784,8 @@
       "retired-source-archive (routed into topical corpora)": 1368
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T07:27:17Z",
-    "web_scout_facts_total": 7687,
-    "web_scout_facts_graded": 7686,
+    "web_scout_facts_total": 7695,
+    "web_scout_facts_graded": 7694,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -78929,6 +78929,86 @@
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Canaanite_religion",
       "routed_from_retired_corpus": true
+    },
+    {
+      "id": "oalex-3c36be8891ff4822",
+      "title": "Changes in climate drove vegetation and land use dynamics at the onset of farming in Europe",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/qua.2024.40"
+    },
+    {
+      "id": "orfree-da7b825a34264340",
+      "title": "DOI 10.1080/0015587x.2014.952505 is a review of 'From Gods to God,' which argues biblical texts deliberately revised ancient Near Eastern myths, directly connecting apocryphal myth to canonical religion.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/0015587x.2014.952505"
+    },
+    {
+      "id": "oalex-c6213c6e2db55fa3",
+      "title": "Holocene wet episodes recorded by magnetic minerals in stalagmites from Soreq Cave, Israel",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1130/g49383.1"
+    },
+    {
+      "id": "orfree-92b91d275f4f47ee",
+      "title": "Anton Wagner's University of Toronto Quarterly article reviews his book 'The Spiritualist Prime Minister: Mackenzie King and His Mediums,' documenting Canadian Prime Minister William Lyon Mackenzie King's séances and spi",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3138/utq-95-3-0067"
+    },
+    {
+      "id": "oalex-076131a66593d1c0",
+      "title": "The genomic origins of the world’s first farmers",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.cell.2022.04.008"
+    },
+    {
+      "id": "oalex-d2a7affa387bf7ba",
+      "title": "Abu Hureyra, Syria, Part 3: Comet airbursts triggered major climate change 12,800 years ago that initiated the transition to agriculture",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14293/aci.2023.0004"
+    },
+    {
+      "id": "orfree-80837acb0ca4657c",
+      "title": "W. R. Rodgers's engagement with the Ulster Bull legend connects modern Irish literary mythmaking to apocryphal bull-slaying motifs found in medieval Irish and apocryphal traditions.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1093/eic/iii.4.470"
+    },
+    {
+      "id": "orfree-81de63e31a510849",
+      "title": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian stat",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T07:59:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages"
     }
   ],
   "recent_candidates": [
@@ -79222,34 +79302,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11590,
+      "nodes": 11599,
       "cells": 768,
-      "links": 3811,
-      "cross_links": 3717,
+      "links": 3812,
+      "cross_links": 3718,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3713
+        "CANDIDATE": 3714
       },
       "by_corpus": {
         "silas": 211,
-        "science": 825,
+        "science": 828,
         "history": 263,
-        "music": 1383,
+        "music": 1384,
         "sigil": 807,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 530,
         "conspiracy": 85,
-        "religion": 1568,
-        "occult": 1288,
+        "religion": 1570,
+        "occult": 1289,
         "consciousness": 619,
-        "ancient-history": 993,
+        "ancient-history": 994,
         "uap-strangeness": 478,
-        "apocrypha-myth": 661,
+        "apocrypha-myth": 662,
         "sacred-geometry": 380,
         "deep-history": 412
       }
@@ -79463,7 +79543,10 @@
           "subject:science:genetic",
           "subject:science:the-national-institute",
           "subject:science:george-knapp",
-          "subject:science:biomarkers"
+          "subject:science:biomarkers",
+          "scout:oalex-3c36be8891ff4822",
+          "scout:oalex-c6213c6e2db55fa3",
+          "scout:oalex-d2a7affa387bf7ba"
         ]
       },
       {
@@ -79655,7 +79738,7 @@
           "subject:music:the-september",
           "subject:music:angels-sing",
           "subject:music:ayyavazhi",
-          "scout:orfree-f25afd1b843146ed"
+          "subject:music:mark-isham"
         ]
       },
       {
@@ -108886,6 +108969,7 @@
           "subject:high-strangeness:the-spiritual",
           "subject:high-strangeness:aleister-crowley",
           "subject:high-strangeness:list",
+          "subject:high-strangeness:the-ugaritic",
           "subject:high-strangeness:the-fox-sisters",
           "subject:high-strangeness:project",
           "subject:high-strangeness:island",
@@ -108914,7 +108998,6 @@
           "subject:high-strangeness:giovanni-pico",
           "subject:high-strangeness:kolob",
           "subject:high-strangeness:the-cryptid-tourist",
-          "subject:high-strangeness:the-ugaritic",
           "subject:high-strangeness:dick-cheney",
           "subject:high-strangeness:grantchester",
           "subject:high-strangeness:analysis-wing",
@@ -108963,8 +109046,7 @@
           "scout:odm-170f4e187cbf4556",
           "scout:orfree-e17ccf96740c9056",
           "scout:orfree-e2d26d17f4722738",
-          "scout:orfree-eafda980a1474e74",
-          "scout:orfree-f4e44d4786061650"
+          "scout:orfree-eafda980a1474e74"
         ]
       },
       {
@@ -109101,7 +109183,9 @@
           "subject:religion:apocalipsis",
           "subject:religion:luke",
           "subject:religion:disciples",
-          "subject:religion:tillbakablick"
+          "subject:religion:tillbakablick",
+          "scout:orfree-da7b825a34264340",
+          "scout:orfree-81de63e31a510849"
         ]
       },
       {
@@ -109166,7 +109250,8 @@
           "subject:occult:fire-symbolism",
           "subject:occult:plato",
           "subject:occult:premier-grand-lodge",
-          "subject:occult:arthur-schopenhauer"
+          "subject:occult:arthur-schopenhauer",
+          "scout:orfree-92b91d275f4f47ee"
         ]
       },
       {
@@ -109392,7 +109477,8 @@
           "subject:ancient-history:castlerigg",
           "subject:ancient-history:welsh",
           "subject:ancient-history:sierra-madre",
-          "subject:ancient-history:moloch"
+          "subject:ancient-history:moloch",
+          "scout:oalex-076131a66593d1c0"
         ]
       },
       {
@@ -109530,7 +109616,8 @@
           "subject:apocrypha-myth:ulster",
           "subject:apocrypha-myth:missile",
           "subject:apocrypha-myth:watchmen",
-          "subject:apocrypha-myth:literature"
+          "subject:apocrypha-myth:literature",
+          "scout:orfree-80837acb0ca4657c"
         ]
       },
       {
@@ -133323,6 +133410,19 @@
         ]
       },
       {
+        "id": "subject:high-strangeness:the-ugaritic",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "The Ugaritic",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-ugaritic",
+        "children": [
+          "scout:orfree-291a655c68f0bb24",
+          "scout:orfree-f4e44d4786061650"
+        ]
+      },
+      {
         "id": "subject:high-strangeness:the-fox-sisters",
         "corpus": "high-strangeness",
         "kind": "micro_corpus",
@@ -137652,18 +137752,6 @@
         ]
       },
       {
-        "id": "subject:high-strangeness:the-ugaritic",
-        "corpus": "high-strangeness",
-        "kind": "topic",
-        "name": "The Ugaritic",
-        "parent": "high-strangeness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-ugaritic",
-        "children": [
-          "scout:orfree-291a655c68f0bb24"
-        ]
-      },
-      {
         "id": "subject:sigil:prism",
         "corpus": "sigil",
         "kind": "topic",
@@ -139698,6 +139786,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:uap-strangeness:zero-inflation",
         "children": [
           "scout:odm-ef25beb1549d56d2"
+        ]
+      },
+      {
+        "id": "subject:music:mark-isham",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Mark Isham",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:mark-isham",
+        "children": [
+          "scout:orfree-f25afd1b843146ed"
         ]
       },
       {
@@ -151447,6 +151547,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b77d8eeced3bb5ad",
         "url": "https://en.wikipedia.org/wiki/Literature_of_al-Andalus"
+      },
+      {
+        "id": "scout:orfree-80837acb0ca4657c",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "W. R. Rodgers's engagement with the Ulster Bull legend connects modern Irish literary mythmaking to apocryphal bull-slaying motifs found in medieval Irish and apocryphal traditions",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-80837acb0ca4657c",
+        "url": "https://doi.org/10.1093/eic/iii.4.470"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -173229,6 +173340,28 @@
         "url": "https://doi.org/10.1163/187489210x12597396698780"
       },
       {
+        "id": "scout:orfree-da7b825a34264340",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "DOI 10.1080/0015587x.2014.952505 is a review of 'From Gods to God,' which argues biblical texts deliberately revised ancient Near Eastern myths, directly connecting apocryphal myth",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-da7b825a34264340",
+        "url": "https://doi.org/10.1080/0015587x.2014.952505"
+      },
+      {
+        "id": "scout:orfree-81de63e31a510849",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicae",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-81de63e31a510849",
+        "url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -185333,7 +185466,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Mark Isham composed the score for the 1993 film Fire in the Sky, which dramatizes the 1975 Travis Walton UFO abduction claim, linking the music corpus to UAP-strangeness through a ",
-        "parent": "music",
+        "parent": "subject:music:mark-isham",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f25afd1b843146ed",
@@ -191795,6 +191928,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-d2281c89aa24a492",
         "url": "https://en.wikipedia.org/wiki/George_Knapp_%28television_journalist%29"
+      },
+      {
+        "id": "scout:oalex-3c36be8891ff4822",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Changes in climate drove vegetation and land use dynamics at the onset of farming in Europe",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-3c36be8891ff4822",
+        "url": "https://doi.org/10.1017/qua.2024.40"
+      },
+      {
+        "id": "scout:oalex-c6213c6e2db55fa3",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Holocene wet episodes recorded by magnetic minerals in stalagmites from Soreq Cave, Israel",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-c6213c6e2db55fa3",
+        "url": "https://doi.org/10.1130/g49383.1"
+      },
+      {
+        "id": "scout:oalex-d2a7affa387bf7ba",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Abu Hureyra, Syria, Part 3: Comet airbursts triggered major climate change 12,800 years ago that initiated the transition to agriculture",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-d2a7affa387bf7ba",
+        "url": "https://doi.org/10.14293/aci.2023.0004"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -208000,6 +208166,17 @@
         "url": "https://en.wikipedia.org/wiki/Spiritualism_%28movement%29"
       },
       {
+        "id": "scout:orfree-92b91d275f4f47ee",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Anton Wagner's University of Toronto Quarterly article reviews his book 'The Spiritualist Prime Minister: Mackenzie King and His Mediums,' documenting Canadian Prime Minister Willi",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-92b91d275f4f47ee",
+        "url": "https://doi.org/10.3138/utq-95-3-0067"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -217020,6 +217197,17 @@
         "url": "https://en.wikipedia.org/wiki/Moloch"
       },
       {
+        "id": "scout:oalex-076131a66593d1c0",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The genomic origins of the world’s first farmers",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-076131a66593d1c0",
+        "url": "https://doi.org/10.1016/j.cell.2022.04.008"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -224053,7 +224241,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "The 1928 discovery of the Ugaritic texts at Ras Shamra (modern Syria) provided the primary source corpus for reconstructing Canaanite religion, including the Baal Cycle and the dei",
-        "parent": "high-strangeness",
+        "parent": "subject:high-strangeness:the-ugaritic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f4e44d4786061650",
@@ -273383,12 +273571,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (high-strangeness <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2387cc7a414330ae",
-          "corpus_web.db · web_scout_facts · orfree-291a655c68f0bb24"
+          "corpus_web.db · web_scout_facts · orfree-291a655c68f0bb24",
+          "corpus_web.db · web_scout_facts · orfree-f4e44d4786061650"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3187",
@@ -282879,6 +283068,21 @@
           "corpus_web.db · web_scout_facts · orfree-ef74eee4a369e1b1"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3812",
+        "a": "subject:music:mark-isham",
+        "b": "subject:uap-strangeness:the-beast",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:99a2eec2f7c72715",
+          "corpus_web.db · web_scout_facts · orfree-f25afd1b843146ed"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -282986,15 +283190,15 @@
   },
   "living_doctrine": {
     "subjects": 491,
-    "micro_corpora": 1115,
+    "micro_corpora": 1116,
     "sub_corpora": 291,
-    "micro_corpora_promoted": 1405,
+    "micro_corpora_promoted": 1406,
     "sub_corpora_spawned": 290,
     "topic_splits": 687,
-    "cross_corpus_edges": 3741,
-    "cross_corpus_edges_candidate": 3733,
+    "cross_corpus_edges": 3742,
+    "cross_corpus_edges_candidate": 3734,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T07:26:09Z"
+    "last_growth_at": "2026-12-25T07:56:19Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -283003,662 +283207,125 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1691,
-    "graded_scout_fact_nodes_added": 7683,
-    "graded_scout_fact_nodes_nested": 7665,
-    "living_collision_links_added": 3689,
+    "living_doctrine_nodes_added": 1692,
+    "graded_scout_fact_nodes_added": 7691,
+    "graded_scout_fact_nodes_nested": 7667,
+    "living_collision_links_added": 3690,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 2:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 2:00 AM ET",
-    "next_scheduled_et": "2026-12-25 3:00 AM ET",
+    "last_pulse_et": "2026-12-25 3:00 AM ET",
+    "previous_snapshot_et": "2026-12-25 2:30 AM ET",
+    "next_scheduled_et": "2026-12-25 3:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 42,
-      "new_sub_nodes": 105,
+      "new_bridges": 1,
+      "new_sub_nodes": 9,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 148,
-      "new_subjects": 27,
-      "micro_corpora_promoted": 7,
+      "total_changes": 10,
+      "new_subjects": 1,
+      "micro_corpora_promoted": 1,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 43
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:the-zohar",
-        "label": "The Zohar",
+        "id": "node:subject:music:mark-isham",
+        "label": "Mark Isham",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:religion",
-        "label": "Religion",
+        "id": "node:scout:orfree-80837acb0ca4657c",
+        "label": "W. R. Rodgers's engagement with the Ulster Bull legend connects modern Irish literary mythmaking to apocryphal bull-slaying motifs found in medieval Irish and apocryphal traditions",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:welsh",
-        "label": "Welsh",
+        "id": "node:scout:orfree-da7b825a34264340",
+        "label": "DOI 10.1080/0015587x.2014.952505 is a review of 'From Gods to God,' which argues biblical texts deliberately revised ancient Near Eastern myths, directly connecting apocryphal myth",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:april",
-        "label": "April",
+        "id": "node:scout:orfree-81de63e31a510849",
+        "label": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicae",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:crop",
-        "label": "Crop",
+        "id": "node:scout:oalex-3c36be8891ff4822",
+        "label": "Changes in climate drove vegetation and land use dynamics at the onset of farming in Europe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:sierra-madre",
-        "label": "Sierra Madre",
+        "id": "node:scout:oalex-c6213c6e2db55fa3",
+        "label": "Holocene wet episodes recorded by magnetic minerals in stalagmites from Soreq Cave, Israel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:list",
-        "label": "List",
+        "id": "node:scout:oalex-d2a7affa387bf7ba",
+        "label": "Abu Hureyra, Syria, Part 3: Comet airbursts triggered major climate change 12,800 years ago that initiated the transition to agriculture",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:alanis-morissette",
-        "label": "Alanis Morissette",
+        "id": "node:scout:orfree-92b91d275f4f47ee",
+        "label": "Anton Wagner's University of Toronto Quarterly article reviews his book 'The Spiritualist Prime Minister: Mackenzie King and His Mediums,' documenting Canadian Prime Minister Willi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:ghost",
-        "label": "Ghost",
+        "id": "node:scout:oalex-076131a66593d1c0",
+        "label": "The genomic origins of the world’s first farmers",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:the-september",
-        "label": "The September",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:texas",
-        "label": "Texas",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:the-church-committee",
-        "label": "The Church Committee",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:silas:the-testament",
-        "label": "The Testament",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:moloch",
-        "label": "Moloch",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:angels-sing",
-        "label": "Angels Sing",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:hermetic-qabalah",
-        "label": "Hermetic Qabalah",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:buddhism",
-        "label": "Buddhism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:the-satanic-temple",
-        "label": "The Satanic Temple",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:max-martin",
-        "label": "Max Martin",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:eschatology",
-        "label": "Eschatology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:operation-condor",
-        "label": "Operation Condor",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:niels-bohr",
-        "label": "Niels Bohr",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:silas:the-wikipedia",
-        "label": "The Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:the-grudge",
-        "label": "The Grudge",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:physicist-harold",
-        "label": "Physicist Harold",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:ayyavazhi",
-        "label": "Ayyavazhi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:zero-inflation",
-        "label": "Zero Inflation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-51488bbafa735fa6",
-        "label": "Radiocarbon chronology of Manot Cave, Israel and Upper Paleolithic dispersals",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4a11ebd72a4b7cf4",
-        "label": "Daniel Ellsberg, a former RAND Corporation analyst, photocopied the 7,000-page Pentagon Papers study in 1969 and gave them to The New York Times, which began publishing excerpts on",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-540fc7fe30b976f3",
-        "label": "The 1971 publication of the Pentagon Papers by The New York Times preceded the 1972 Watergate burglaries, connecting deep-history government secrecy to modern political scandal.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3d53d1ca6f2f7203",
-        "label": "The Flatwoods monster encounter of September 12, 1952 in Braxton County, West Virginia was investigated by ufologist Gray Barker, who wrote about it in Fate Magazine based on tape-",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4c3fe8048ca8a729",
-        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier was investigated by Project Sign, the U.S. Air Force's first official UFO study program, which later evolved into Project",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4ce8b610ad262e7f",
-        "label": "Skinwalker Ranch was the subject of the Advanced Aerospace Weapon System Applications Program (AAWSAP), a U.S. Defense Intelligence Agency study funded from 2007 to 2012 that inves",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-50f2e7ba61e05eb6",
-        "label": "The 1947 Roswell incident is cited in the Wikipedia article on Unidentified flying objects as a foundational event in modern UFO mythology, linking the phenomenon to claims of extr",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-7c3b304b9bba96b9",
-        "label": "The Wikipedia article 'Artificial intelligence' cites the 1951 film 'The Day the Earth Stood Still' and its robot Gort as examples of loyal robots in popular culture, connecting AI",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5d43be0c41fd5754",
-        "label": "The Wikipedia article on Telekinesis references the 'ufo_alien' motif, linking the 'consciousness' corpus by exploring how purported psychokinetic phenomena are often reported in c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-e0d444e4ea34eeb0",
-        "label": "On 18 November 1988, Whitley Strieber, author of \"Communion\" (1987) about alien abduction, appeared on After Dark and met astronaut Buzz Aldrin, connecting UFO abduction narratives",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-eec22b5b37265567",
-        "label": "The crop circle phenomenon was publicly launched in 1976 when Doug Bower and Dave Chorley created formations in Hampshire, England, using planks and rope; they confessed in 1991 th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ef25beb1549d56d2",
-        "label": "Zero Inflation? Zero Worries! Unraveling Count Data with the Hurdle Model",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a1fdd805803f5e8c",
-        "label": "The study of the School of Valentinus connects the religion corpus to apocrypha-myth by analyzing Valentinian Gnostic texts and their relationship to apocryphal Christian writings ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4d3935e684b59df7",
-        "label": "Beyond Gnosticism: Myth, Lifestyle, and Society in the School of Valentinus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8588b27b630c6175",
-        "label": "The song 'Lateralus' by the band Tool uses the Fibonacci sequence in its syllable structure, connecting music to sacred geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cac77879185523df",
-        "label": "Constructing the Antichrist as Superstar: Marilyn Manson and the Mechanics of Eschatological Narrative",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1857a78e0fe06777",
-        "label": "Grammy winner explains why Adele is right – album tracks should not be shuffled",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-789b0fb9e40c275a",
-        "label": "The September 12–13, 2014 On the Run Tour shows documented in the TV program were held at Stade de France in Saint-Denis, France, the same stadium where the November 13, 2015 Paris",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-938bcfca5a32887d",
-        "label": "Marilyn Manson's stage name combines Marilyn Monroe and Charles Manson; Charles Manson's followers murdered actress Sharon Tate at 10050 Cielo Drive on August 8–9, 1969, an event d",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-56df6aca47ea6b36",
-        "label": "The song 'Angels Sing' was produced by Fred Miller and released in 1965.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5cd592cc8e29a3ae",
-        "label": "The Mrs. Carter Show World Tour's title derives from Beyoncé's marriage to Jay-Z, using her married name as a confessional branding device that links pop performance to personal na",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6656b83c5696057c",
-        "label": "Lady Gaga's 2013 single 'Applause' features a music video with religious iconography, including imagery reminiscent of Christian martyrdom and stigmata, linking pop performance to ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6876519db775e27d",
-        "label": "Black Sabbath's album Heaven and Hell (released 1980) was produced by Martin Birch, who also engineered Deep Purple's Machine Head (1972), linking the music corpus to the pop corpu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-728bdc09602bbfc5",
-        "label": "Ira Newborn composed the score for 'Innocent Blood' (1992), a film directed by John Landis that features vampire mythology, connecting pop music composition to apocryphal-myth them",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d50dc9209787773b",
-        "label": "Dolly Parton, a central figure in the 'Confessionals' corpus due to her autobiographical songwriting about personal struggle and faith, founded Dolly Records, linking the 'music' c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-dae41fe8912f1e39",
-        "label": "Lady Gaga's 2011 single \"Born This Way\" samples the melody of Madonna's 1989 song \"Express Yourself\", connecting pop music production to earlier pop works.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-de84e290074e708b",
-        "label": "Linkin Park's Hybrid Theory album cover art was created by Frank Maddocks, who also designed artwork for The Matrix film soundtrack, connecting music to pop culture media.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f25afd1b843146ed",
-        "label": "Mark Isham composed the score for the 1993 film Fire in the Sky, which dramatizes the 1975 Travis Walton UFO abduction claim, linking the music corpus to UAP-strangeness through a ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-607b3ae1731f4d2e",
-        "label": "The Satanic Temple's advocacy for religious freedom and the separation of church and state links to the corpus of confessionals; their public campaigns often involve personal narra",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-61fa5bf24ea0999e",
-        "label": "Max Martin co-wrote and produced Britney Spears' \"...Baby One More Time\" (1998/1999), a pop song whose music video and lyrical themes of longing and confession parallel the confess",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9924460dae809d66",
-        "label": "Helena Petrovna Blavatsky founded the Theosophical Society in New York City in 1875 and authored Isis Unveiled (1877), linking occult corpus to religion corpus through the study of",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8f21c10b1286e2d0",
-        "label": "The Fox sisters of Hydesville, New York, launched the Spiritualist movement in 1848 through reported spirit rappings, later confessing in 1888 that the phenomena were produced by c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-74503af390792afe",
-        "label": "The Pyramid Texts of Unas, including Utterances 254–257 and 260 from the antechamber of his West Wall, date to the Fifth Dynasty of Egypt (c. 24th century BCE) and are among the ol",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:music:mark-isham|subject:uap-strangeness:the-beast|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:the-zohar",
-      "node:subject:high-strangeness:religion",
-      "node:subject:ancient-history:welsh",
-      "node:subject:high-strangeness:april",
-      "node:subject:high-strangeness:crop",
-      "node:subject:ancient-history:sierra-madre",
-      "node:subject:music:list",
-      "node:subject:high-strangeness:alanis-morissette",
-      "node:subject:high-strangeness:ghost",
-      "node:subject:music:the-september",
-      "node:subject:high-strangeness:texas",
-      "node:subject:high-strangeness:the-church-committee",
-      "node:subject:silas:the-testament",
-      "node:subject:ancient-history:moloch",
-      "node:subject:music:angels-sing",
-      "node:subject:high-strangeness:hermetic-qabalah",
-      "node:subject:high-strangeness:buddhism",
-      "node:subject:sigil:the-satanic-temple",
-      "node:subject:sigil:max-martin",
-      "node:subject:high-strangeness:eschatology",
-      "node:subject:high-strangeness:operation-condor",
-      "node:subject:high-strangeness:niels-bohr",
-      "node:subject:silas:the-wikipedia",
-      "node:subject:high-strangeness:the-grudge",
-      "node:subject:high-strangeness:physicist-harold",
-      "node:subject:music:ayyavazhi",
-      "node:subject:uap-strangeness:zero-inflation",
-      "node:scout:oalex-51488bbafa735fa6",
-      "node:scout:orfree-4a11ebd72a4b7cf4",
-      "node:scout:orfree-540fc7fe30b976f3",
-      "node:scout:orfree-3d53d1ca6f2f7203",
-      "node:scout:orfree-4c3fe8048ca8a729",
-      "node:scout:orfree-4ce8b610ad262e7f",
-      "node:scout:orfree-50f2e7ba61e05eb6",
-      "node:scout:orfree-7c3b304b9bba96b9",
-      "node:scout:orfree-5d43be0c41fd5754",
-      "node:scout:orfree-e0d444e4ea34eeb0",
-      "node:scout:orfree-eec22b5b37265567",
-      "node:scout:odm-ef25beb1549d56d2",
-      "node:scout:orfree-a1fdd805803f5e8c",
-      "node:scout:odm-4d3935e684b59df7",
-      "node:scout:orfree-8588b27b630c6175",
-      "node:scout:odm-cac77879185523df",
-      "node:scout:odm-1857a78e0fe06777",
-      "node:scout:orfree-789b0fb9e40c275a",
-      "node:scout:orfree-938bcfca5a32887d",
-      "node:scout:orfree-56df6aca47ea6b36",
-      "node:scout:orfree-5cd592cc8e29a3ae",
-      "node:scout:orfree-6656b83c5696057c",
-      "node:scout:orfree-6876519db775e27d",
-      "node:scout:orfree-728bdc09602bbfc5",
-      "node:scout:orfree-d50dc9209787773b",
-      "node:scout:orfree-dae41fe8912f1e39",
-      "node:scout:orfree-de84e290074e708b",
-      "node:scout:orfree-f25afd1b843146ed",
-      "node:scout:orfree-607b3ae1731f4d2e",
-      "node:scout:orfree-61fa5bf24ea0999e",
-      "node:scout:orfree-9924460dae809d66",
-      "node:scout:orfree-8f21c10b1286e2d0",
-      "node:scout:orfree-74503af390792afe",
-      "node:scout:orfree-36948099e035af7a",
-      "node:scout:orfree-5208d1f7624ae698",
-      "node:scout:orfree-860a9c8741913284",
-      "node:scout:orfree-906b4e9e28e20fc2",
-      "node:scout:orfree-9529fc0cb45032e9",
-      "node:scout:orfree-333339c1c9393bd4",
-      "node:scout:orfree-3d6d806fc48ff192",
-      "node:scout:orfree-3ff7b0b5fd5a1020",
-      "node:scout:orfree-43b76e8a465384d1",
-      "node:scout:orfree-43d5c223d9675b7a",
-      "node:scout:orfree-4994abcd01e733eb",
-      "node:scout:orfree-4a1b9cb7f4417d22",
-      "node:scout:odm-170f4e187cbf4556",
-      "node:scout:odm-1e0ae8f9c09fac05",
-      "node:scout:odm-22951f327a99c93c",
-      "node:scout:odm-26682be2fc15a409",
-      "node:scout:odm-2707b6b8f80466df",
-      "node:scout:odm-2ed8eb82696d6911",
-      "node:scout:odm-6bbd4cdf262e34e5",
-      "node:scout:odm-70179e732f9dc1e1",
-      "node:scout:odm-89d021d8e57f44e7",
-      "node:scout:orfree-78eec49117395394",
-      "node:scout:orfree-7eeadea4cd032bfb",
-      "node:scout:orfree-7efad6c71b1d92ad",
-      "node:scout:orfree-83286e1cf48c6a92",
-      "node:scout:orfree-8b01d50ed12d3c61",
-      "node:scout:orfree-93ab719aa97b4a96",
-      "node:scout:orfree-584ac5dad2d0dc47",
-      "node:scout:orfree-5e0eb33586b646c0",
-      "node:scout:orfree-62853b2f60bc40eb",
-      "node:scout:orfree-65665617cb3e9c2e",
-      "node:scout:orfree-678bee01bb7718cf",
-      "node:scout:orfree-6e32ac45dfed011b",
-      "node:scout:orfree-6f4452b2b8bc4cfe",
-      "node:scout:orfree-763239ef57a4a1db",
-      "node:scout:orfree-cda666f563a47dec",
-      "node:scout:orfree-d4cf21abb45513c5",
-      "node:scout:orfree-d5c8c2b0d1609735",
-      "node:scout:orfree-e17ccf96740c9056",
-      "node:scout:orfree-e2d26d17f4722738",
-      "node:scout:orfree-eafda980a1474e74",
-      "node:scout:orfree-ef74eee4a369e1b1",
-      "node:scout:orfree-f4e44d4786061650",
-      "node:scout:orfree-930d95cfed39d106",
-      "node:scout:orfree-75af96c6ec5f6a09",
-      "link:subject:ancient-history:welsh|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:high-strangeness:april|uap-strangeness|cross-corpus collision",
-      "link:subject:high-strangeness:the-zohar|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:high-strangeness:wikipedia|subject:religion:the-book-mormon-william-hop-2|cross-corpus collision",
-      "link:subject:high-strangeness:crop|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:high-strangeness:angels|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:deep-history:the-pentagon-papers|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:high-strangeness:the-spiritual|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:deep-history:early-hominins-migrations|subject:science:northern-hemisphere-radiocarbon|cross-corpus collision",
-      "link:subject:music:the-september|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:high-strangeness:the-zohar|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:high-strangeness:texas|subject:uap-strangeness:the-beast|cross-corpus collision",
-      "link:subject:high-strangeness:the-church-committee|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:high-strangeness:the-spiritual|subject:ancient-history:the-historical-vedic|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:apocrypha-myth:james-churchward|cross-corpus collision",
-      "link:subject:high-strangeness:blood|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:silas:the-testament|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:high-strangeness:john-dee|subject:occult:esoteric-kabbalah-corres-th-century|cross-corpus collision",
-      "link:subject:ancient-history:moloch|sigil:event/2|cross-corpus collision",
-      "link:subject:deep-history:operation-intelligence|subject:high-strangeness:operation-condor|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:max-martin|cross-corpus collision",
-      "link:subject:occult:kabbalah-esoteric-correspondence|subject:sigil:the-satanic-temple|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoires|subject:sigil:the-satanic-temple|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:sigil:the-satanic-temple|cross-corpus collision",
-      "link:subject:music:angels-sing|subject:sigil:the-first-ai-was-summone-wikidata|cross-corpus collision",
-      "link:subject:high-strangeness:hermetic-qabalah|subject:occult:western-mysticism-astral-occult|cross-corpus collision",
-      "link:subject:high-strangeness:buddhism|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:sigil:the-satanic-temple|subject:high-strangeness:the-church-committee|cross-corpus collision",
-      "link:subject:high-strangeness:eschatology|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:high-strangeness:operation-condor|subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:religion:religious-experiences-pr-first-person|cross-corpus collision",
-      "link:subject:high-strangeness:niels-bohr|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:high-strangeness:jimmy-carter|religion|cross-corpus collision",
-      "link:subject:high-strangeness:wikipedia|subject:uap-strangeness:the-wikipedia-school|cross-corpus collision",
-      "link:subject:silas:the-wikipedia|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:high-strangeness:religious|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
-      "link:subject:high-strangeness:religious|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:high-strangeness:the-grudge|sigil:symbol/shadow|cross-corpus collision",
-      "link:subject:high-strangeness:physicist-harold|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:music:ayyavazhi|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-aleister-thelem-crowley|cross-corpus collision",
-      "link:subject:high-strangeness:project|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision"
+      "node:subject:music:mark-isham",
+      "node:scout:orfree-80837acb0ca4657c",
+      "node:scout:orfree-da7b825a34264340",
+      "node:scout:orfree-81de63e31a510849",
+      "node:scout:oalex-3c36be8891ff4822",
+      "node:scout:oalex-c6213c6e2db55fa3",
+      "node:scout:oalex-d2a7affa387bf7ba",
+      "node:scout:orfree-92b91d275f4f47ee",
+      "node:scout:oalex-076131a66593d1c0",
+      "link:subject:music:mark-isham|subject:uap-strangeness:the-beast|cross-corpus collision"
     ],
-    "note": "148 real change(s) since the previous snapshot.",
+    "note": "10 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -285482,16 +285149,6 @@
         "created_at": "2026-12-22T15:20:11Z"
       },
       {
-        "id": "cell-echo-bcnd-ff4362b964dfee81",
-        "corpus": "religion",
-        "title": "'Babylonian religion' is linked in the Wikipedia article 'Thelema'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Thelema",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
-        "created_at": "2026-12-21T14:43:08Z"
-      },
-      {
         "id": "cell-echo-oalex-227664e97de73a0b",
         "corpus": "ancient-history",
         "title": "Pre-Classical Activity in the Basalt Landscape of the Homs Region, Syria: Implications for the Development of 'Sub-Optimal' Zones in the Levant During the Chalcolithic-Early Bronze Age",
@@ -286280,16 +285937,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Prose_Edda",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=religion | lead=odm:odm-62fe8f6cfb086b34 | snippet=scholar, lawspeaker, and historian Snorri Sturluson c. 1220. It is considered the fullest and most detailed source for modern knowledge of Norse mythology",
         "created_at": "2026-12-23T06:03:28Z"
-      },
-      {
-        "id": "cell-echo-orfree-493f6f8e0cec35ef",
-        "corpus": "religion",
-        "title": "Aleister Crowley's Thelema, founded in 1904 after the reception of 'The Book of the Law' in Cairo, draws on Egyptian deities such as Nuit, Hadit, and Ra-Hoor-Khut, connecting modern occult religion to ancient Egyptian mythology.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Thelema",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=apocrypha-myth | lead=bcnd-ff4362b964dfee81 | snippet=Thelema ... is a Western esoteric and occult social or spiritual philosophy ... developed in the early 1900s by Aleister Crowley ... based on the writing of The Book of the Law.",
-        "created_at": "2026-12-22T06:13:26Z"
       },
       {
         "id": "cell-echo-orfree-4b99ebe75e1a0e36",
@@ -287842,16 +287489,6 @@
         "score": 0.569,
         "evidence_quote": "The Habakkuk Commentary (1QpHab), one of the Dead Sea Scrolls, is a pesher from the late 1st century BCE that interprets Habakkuk 2:4 as referring to the Teacher of",
         "matched_term": "sea scrolls"
-      },
-      {
-        "id": "bond-255bb900841b",
-        "from_cell": "cell-echo-orfree-493f6f8e0cec35ef",
-        "to_cell": "cell-echo-bcnd-ff4362b964dfee81",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5333,
-        "evidence_quote": "Law' in Cairo, draws on Egyptian deities such as Nuit, Hadit, and Ra-Hoor-Khut, connecting modern occult religion to ancient Egyptian mythology.",
-        "matched_term": "religion"
       },
       {
         "id": "bond-255e71fe40b4",
