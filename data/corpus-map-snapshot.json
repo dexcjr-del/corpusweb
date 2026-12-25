@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T11:30:32Z",
-  "generated_at_et": "2026-12-25 6:30 AM ET",
+  "generated_at_utc": "2026-12-25T12:00:07Z",
+  "generated_at_et": "2026-12-25 7:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "fe3bd497ce48f1cfa5e508bcc8e372c8dd9a71da32eff1a3f724830ff3af3d96",
+    "corpus_web.db": "7936d7c1260cfa0dec25387118f82c6adea2f653ae851d6dfac5fc6e44a39f9a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 964
+          "value": 966
         },
         {
           "label": "Drill-down nodes",
-          "value": 1306
+          "value": 1308
         }
       ],
       "candidates_targeted": 2430
@@ -481,7 +481,7 @@
           "value": 1003
         }
       ],
-      "candidates_targeted": 2454
+      "candidates_targeted": 2457
     },
     {
       "id": "uap-strangeness",
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 562
+          "value": 563
         },
         {
           "label": "Drill-down nodes",
-          "value": 665
+          "value": 666
         }
       ],
       "candidates_targeted": 1971
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23769,
-    "web_candidates_ungraded": 7026,
+    "web_candidates_total": 23772,
+    "web_candidates_ungraded": 7071,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
       "openalex_biblical_science": 546,
       "openrouter_free_intake": 6663,
-      "oracle_discovery_mission": 8082,
+      "oracle_discovery_mission": 8085,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1769,7 +1769,7 @@
       "occult": 2430,
       "technology": 4,
       "consciousness": 1817,
-      "ancient-history": 2454,
+      "ancient-history": 2457,
       "sacred-geometry": 805,
       "apocrypha-myth": 1971,
       "deep-history": 1188,
@@ -1783,9 +1783,9 @@
       "archives": 8,
       "retired-source-archive (routed into topical corpora)": 1376
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T11:23:50Z",
-    "web_scout_facts_total": 7792,
-    "web_scout_facts_graded": 7791,
+    "web_candidates_latest_ingest_utc": "2026-12-25T11:38:56Z",
+    "web_scout_facts_total": 7807,
+    "web_scout_facts_graded": 7806,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -79982,9 +79982,189 @@
       "graded_at": "2026-12-25T11:21:09Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q36153"
+    },
+    {
+      "id": "odm-fda37382c7d78357",
+      "title": "Cainites",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T11:33:56Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cainites"
+    },
+    {
+      "id": "bcnd-171f24bc10d61f0b",
+      "title": "Wikidata Q19862 states 'Hybrid Theory' performer 'Linkin Park' (P175)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19862"
+    },
+    {
+      "id": "bcnd-56754b3abb37957d",
+      "title": "'Rosicrucianism' is named in the Wikipedia article 'Freemasonry': Buhle put forward the theory that Freemasonry may have been an outgrowth of Rosicrucianism, an idea taken up by Thomas De Quincey.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry"
+    },
+    {
+      "id": "bcnd-2943e13824a8d9b0",
+      "title": "Hop-2 bridge 'Tammy Wynette' links to 'Taylor Swift' on Wikipedia: Other artists who have cited Wynette as an influence include Garth Brooks, Suzy Bogguss, Rosanne Cash, Brandi Carlile, Terri Clark, Sheryl Crow, Sara Eva",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tammy_Wynette"
+    },
+    {
+      "id": "bcnd-44e032100ba706fb",
+      "title": "Wikipedia article 'Limp Bizkit' links to 'Eminem'; context: Durst also recorded with Eminem, but the collaboration, \"Turn Me Loose\", was left off the album.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Limp_Bizkit"
+    },
+    {
+      "id": "bcnd-23c15a44066c6e4a",
+      "title": "Hop-2 bridge 'Matt Serletic' links to 'Matchbox Twenty' on Wikipedia: Serletic has worked with several other popular bands and artists for Atlantic Records, including Matchbox Twenty, Cher, Edwin McCain, Stacie Orrico, T",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Matt_Serletic"
+    },
+    {
+      "id": "bcnd-01470ea2b8d0a487",
+      "title": "'Occult' is named in the Wikipedia article 'Kabbalah': Through these non-Jewish associations with magic, alchemy and divination, Kabbalah acquired some popular occult connotations forbidden within Judaism, where Jewish P",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "bcnd-a0901b1746437854",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' has part 'Shawn Crahan' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-efc692e227c15afd",
+      "title": "'The double' is named in the Wikipedia article 'Dolly Parton': A second single, the double A‑sided \"Two Doors Down\"/\"It's All Wrong, But It's All Right\", topped the country chart and crossed into the pop Top 20.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dolly_Parton"
+    },
+    {
+      "id": "bcnd-1962592a87caad84",
+      "title": "Wikidata Q261 states 'Linkin Park' has part 'Chester Bennington' (P527)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:40:28Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-d318ac4ad4e00e0f",
+      "title": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Eminem': Headline acts on The Green Stage were Oasis, Neil Young & Crazy Horse, and Eminem.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:56:46Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fuji_Rock_Festival"
+    },
+    {
+      "id": "bcnd-a7dbc052a7617c07",
+      "title": "Wikipedia article 'Look What You Made Me Do' links to 'Katy Perry'; context: There were also comments that some parts referenced Swift's fallout with Katy Perry or her ex-boyfriends Calvin Harris and Tom Hiddleston.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:56:46Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do"
+    },
+    {
+      "id": "bcnd-b67f7f8b7fbcbe7c",
+      "title": "Wikipedia 'Prismatic World Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': His analysis concluded that the average price was higher than that of her peers, such as Beyoncé and Lady Gaga, adding \"with Prismatic ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:56:46Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prismatic_World_Tour"
+    },
+    {
+      "id": "bcnd-40db92393aabd983",
+      "title": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spending, not including the money spent on ti",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:56:46Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Impact_of_the_Eras_Tour"
+    },
+    {
+      "id": "bcnd-b9a6d8e5fd2889fa",
+      "title": "Wikipedia article 'Slipknot (band)' links to 'Korn'; context: The tour dubbed the \"Prepare for Hell\" was co-headlined by Korn with King 810 as support.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:56:46Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Slipknot_%28band%29"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-d641a147cd8e3c02",
+      "title": "Genetic history of Europe",
+      "url": "https://en.wikipedia.org/wiki/Genetic_history_of_Europe",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:38:56Z"
+    },
+    {
+      "id": "odm-94e7115b71c642d1",
+      "title": "Possible Correlation between COVID-19 Contagion and Y-DNA Haplogroup R1b",
+      "url": "https://doi.org/10.31219/osf.io/yv8kc",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:38:56Z"
+    },
+    {
+      "id": "odm-783bf10fa64cf582",
+      "title": "The Ural River, Volga River, and Pontic–Caspian Steppe",
+      "url": "https://doi.org/10.1515/9789629378288-007",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:38:56Z"
+    },
     {
       "id": "odm-454a2548651c3ab7",
       "title": "Berlin Codex",
@@ -80254,36 +80434,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-2f3e8678cc1a1ecf",
-      "title": "Nous",
-      "url": "https://en.wikipedia.org/wiki/Nous",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-dd52e3d0fc85392b",
-      "title": "WHO IS US?",
-      "url": "https://doi.org/10.2307/j.ctv1q26s26.6",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-65310e2732647509",
-      "title": "5. THE ANTI-CANON OF THE NAG HAMMADI LIBRARY",
-      "url": "https://doi.org/10.31826/9781463215378-008",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
     }
   ],
   "discovery_engine": {
@@ -80323,22 +80473,22 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11724,
+      "nodes": 11739,
       "cells": 793,
-      "links": 3852,
-      "cross_links": 3758,
+      "links": 3855,
+      "cross_links": 3761,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3754
+        "CANDIDATE": 3757
       },
       "by_corpus": {
         "silas": 211,
         "science": 854,
         "history": 270,
-        "music": 1403,
+        "music": 1415,
         "sigil": 815,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -80346,11 +80496,11 @@
         "high-strangeness": 535,
         "conspiracy": 85,
         "religion": 1574,
-        "occult": 1306,
+        "occult": 1308,
         "consciousness": 619,
         "ancient-history": 1003,
         "uap-strangeness": 486,
-        "apocrypha-myth": 665,
+        "apocrypha-myth": 666,
         "sacred-geometry": 382,
         "deep-history": 429
       }
@@ -114752,7 +114902,8 @@
           "scout:odm-14f664e9daf32371",
           "scout:orfree-4c32c659bf627dc2",
           "scout:odm-1e3816965b8ff7fb",
-          "scout:odm-7b018d288fe3e0ce"
+          "scout:odm-7b018d288fe3e0ce",
+          "scout:odm-fda37382c7d78357"
         ]
       },
       {
@@ -115273,7 +115424,8 @@
           "scout:orfree-41c1a2a10a41d5a2",
           "scout:orfree-06418f169ba4fdec",
           "scout:orfree-6350074ed36b6038",
-          "scout:orfree-50f3ab11d43e236b"
+          "scout:orfree-50f3ab11d43e236b",
+          "scout:bcnd-56754b3abb37957d"
         ]
       },
       {
@@ -115418,7 +115570,12 @@
           "scout:bcnd-468adb2c9a5eb92d",
           "scout:bcnd-2e5b6b7e8feef9aa",
           "scout:bcnd-453d27f41c88d506",
-          "scout:bcnd-c828cca9d9de1f06"
+          "scout:bcnd-c828cca9d9de1f06",
+          "scout:bcnd-2943e13824a8d9b0",
+          "scout:bcnd-23c15a44066c6e4a",
+          "scout:bcnd-efc692e227c15afd",
+          "scout:bcnd-b67f7f8b7fbcbe7c",
+          "scout:bcnd-40db92393aabd983"
         ]
       },
       {
@@ -115627,7 +115784,8 @@
           "scout:orfree-e192de96e38e869c",
           "scout:orfree-831fd9c9fc28f701",
           "scout:bcnd-1ccdaa82d3a17548",
-          "scout:bcnd-6909501be5719378"
+          "scout:bcnd-6909501be5719378",
+          "scout:bcnd-01470ea2b8d0a487"
         ]
       },
       {
@@ -116355,7 +116513,10 @@
           "scout:bcnd-1ce62231420c2b19",
           "scout:bcnd-5a3773fab2c1966f",
           "scout:bcnd-c987542917083bdb",
-          "scout:bcnd-49568f1e9e1e46f7"
+          "scout:bcnd-49568f1e9e1e46f7",
+          "scout:bcnd-171f24bc10d61f0b",
+          "scout:bcnd-44e032100ba706fb",
+          "scout:bcnd-d318ac4ad4e00e0f"
         ]
       },
       {
@@ -127286,7 +127447,8 @@
           "scout:bcnd-78552af53b78648f",
           "scout:bcnd-a4b72ee9ff72cb4d",
           "scout:bcnd-dfd3bea4942a3226",
-          "scout:bcnd-57082f684e9f465d"
+          "scout:bcnd-57082f684e9f465d",
+          "scout:bcnd-a7dbc052a7617c07"
         ]
       },
       {
@@ -134863,7 +135025,9 @@
           "scout:bcnd-d430ffbb77c3860d",
           "scout:bcnd-dc0e67513d9a2362",
           "scout:bcnd-ec0970b6f2ac9319",
-          "scout:bcnd-ee31ddf01ed3dd40"
+          "scout:bcnd-ee31ddf01ed3dd40",
+          "scout:bcnd-a0901b1746437854",
+          "scout:bcnd-1962592a87caad84"
         ]
       },
       {
@@ -135299,7 +135463,8 @@
           "scout:bcnd-24e6ba27d4b2da4d",
           "scout:bcnd-e8ca9ebe9b542b57",
           "scout:bcnd-528daabe531785cc",
-          "scout:orfree-23e056a5e0b8b09f"
+          "scout:orfree-23e056a5e0b8b09f",
+          "scout:bcnd-b9a6d8e5fd2889fa"
         ]
       },
       {
@@ -153045,6 +153210,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-0662e30df7230f59",
         "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:odm-fda37382c7d78357",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Cainites",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fda37382c7d78357",
+        "url": "https://en.wikipedia.org/wiki/Cainites"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -187356,6 +187532,138 @@
         "url": "https://www.wikidata.org/wiki/Q11647"
       },
       {
+        "id": "scout:bcnd-171f24bc10d61f0b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q19862 states 'Hybrid Theory' performer 'Linkin Park' (P175)",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-171f24bc10d61f0b",
+        "url": "https://www.wikidata.org/wiki/Q19862"
+      },
+      {
+        "id": "scout:bcnd-2943e13824a8d9b0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Tammy Wynette' links to 'Taylor Swift' on Wikipedia: Other artists who have cited Wynette as an influence include Garth Brooks, Suzy Bogguss, Rosanne Cash, Brandi Car",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-2943e13824a8d9b0",
+        "url": "https://en.wikipedia.org/wiki/Tammy_Wynette"
+      },
+      {
+        "id": "scout:bcnd-44e032100ba706fb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Limp Bizkit' links to 'Eminem'; context: Durst also recorded with Eminem, but the collaboration, \"Turn Me Loose\", was left off the album.",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-44e032100ba706fb",
+        "url": "https://en.wikipedia.org/wiki/Limp_Bizkit"
+      },
+      {
+        "id": "scout:bcnd-23c15a44066c6e4a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Matt Serletic' links to 'Matchbox Twenty' on Wikipedia: Serletic has worked with several other popular bands and artists for Atlantic Records, including Matchbox Twen",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-23c15a44066c6e4a",
+        "url": "https://en.wikipedia.org/wiki/Matt_Serletic"
+      },
+      {
+        "id": "scout:bcnd-a0901b1746437854",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' has part 'Shawn Crahan' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-a0901b1746437854",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-efc692e227c15afd",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "'The double' is named in the Wikipedia article 'Dolly Parton': A second single, the double A‑sided \"Two Doors Down\"/\"It's All Wrong, But It's All Right\", topped the country chart a",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-efc692e227c15afd",
+        "url": "https://en.wikipedia.org/wiki/Dolly_Parton"
+      },
+      {
+        "id": "scout:bcnd-1962592a87caad84",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q261 states 'Linkin Park' has part 'Chester Bennington' (P527)",
+        "parent": "subject:music:limp-bizkit-p527-member-wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1962592a87caad84",
+        "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-d318ac4ad4e00e0f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Eminem': Headline acts on The Green Stage were Oasis, Neil Young & Crazy Horse, and Eminem.",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d318ac4ad4e00e0f",
+        "url": "https://en.wikipedia.org/wiki/Fuji_Rock_Festival"
+      },
+      {
+        "id": "scout:bcnd-a7dbc052a7617c07",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Look What You Made Me Do' links to 'Katy Perry'; context: There were also comments that some parts referenced Swift's fallout with Katy Perry or her ex-boyfriend",
+        "parent": "subject:music:look-what-you-made-me-do-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-a7dbc052a7617c07",
+        "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do"
+      },
+      {
+        "id": "scout:bcnd-b67f7f8b7fbcbe7c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Prismatic World Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': His analysis concluded that the average price was higher than that of her peers, such as Beyonc",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b67f7f8b7fbcbe7c",
+        "url": "https://en.wikipedia.org/wiki/Prismatic_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-40db92393aabd983",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spend",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-40db92393aabd983",
+        "url": "https://en.wikipedia.org/wiki/Impact_of_the_Eras_Tour"
+      },
+      {
+        "id": "scout:bcnd-b9a6d8e5fd2889fa",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Slipknot (band)' links to 'Korn'; context: The tour dubbed the \"Prepare for Hell\" was co-headlined by Korn with King 810 as support.",
+        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b9a6d8e5fd2889fa",
+        "url": "https://en.wikipedia.org/wiki/Slipknot_%28band%29"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -210519,6 +210827,28 @@
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-f98903f8c1d079ec",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:bcnd-56754b3abb37957d",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "'Rosicrucianism' is named in the Wikipedia article 'Freemasonry': Buhle put forward the theory that Freemasonry may have been an outgrowth of Rosicrucianism, an idea taken up by Th",
+        "parent": "subject:occult:rosicrucian-secret-orders",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-56754b3abb37957d",
+        "url": "https://en.wikipedia.org/wiki/Freemasonry"
+      },
+      {
+        "id": "scout:bcnd-01470ea2b8d0a487",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "'Occult' is named in the Wikipedia article 'Kabbalah': Through these non-Jewish associations with magic, alchemy and divination, Kabbalah acquired some popular occult connotations ",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-01470ea2b8d0a487",
         "url": "https://en.wikipedia.org/wiki/Kabbalah"
       },
       {
@@ -257586,12 +257916,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:47aa5c31c4739428",
-          "corpus_web.db · web_scout_facts · orfree-2c5e89e879b37e17"
+          "corpus_web.db · web_scout_facts · orfree-2c5e89e879b37e17",
+          "corpus_web.db · web_scout_facts · bcnd-efc692e227c15afd"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L1981",
@@ -279740,7 +280071,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b3bf650eef9c7e8e",
           "corpus_web.db · web_scout_facts · orfree-16d2b40970f63c08",
@@ -279749,7 +280080,7 @@
           "corpus_web.db · web_scout_facts · bcnd-8079919505f166e0",
           "corpus_web.db · web_scout_facts · bcnd-7c080faca7a8bca6"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L3427",
@@ -281314,14 +281645,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c64c45817012e6ef",
           "corpus_web.db · web_scout_facts · bcnd-4c5ddf6878a6ba2f",
           "corpus_web.db · web_scout_facts · bcnd-ff5bc5f679bed916",
-          "corpus_web.db · web_scout_facts · bcnd-6909501be5719378"
+          "corpus_web.db · web_scout_facts · bcnd-6909501be5719378",
+          "corpus_web.db · web_scout_facts · bcnd-01470ea2b8d0a487"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3530",
@@ -286223,6 +286555,51 @@
           "corpus_web.db · web_scout_facts · orfree-c937a7469d33b3b3"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3853",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "sigil:person/duffer_brothers",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:07e9ae140ead396f",
+          "corpus_web.db · web_scout_facts · bcnd-23c15a44066c6e4a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3854",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:taylor-swift",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0fdd264c526a9b27",
+          "corpus_web.db · web_scout_facts · bcnd-2943e13824a8d9b0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3855",
+        "a": "subject:music:look-what-you-made-me-do-wikipedia",
+        "b": "subject:sigil:katy-perry",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3c0da17cfc26289c",
+          "corpus_web.db · web_scout_facts · bcnd-a7dbc052a7617c07"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -286335,10 +286712,10 @@
     "micro_corpora_promoted": 1409,
     "sub_corpora_spawned": 290,
     "topic_splits": 687,
-    "cross_corpus_edges": 3784,
-    "cross_corpus_edges_candidate": 3776,
+    "cross_corpus_edges": 3787,
+    "cross_corpus_edges_candidate": 3779,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T11:27:24Z"
+    "last_growth_at": "2026-12-25T11:57:37Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -286348,210 +286725,154 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1720,
-    "graded_scout_fact_nodes_added": 7788,
-    "graded_scout_fact_nodes_nested": 7772,
-    "living_collision_links_added": 3730,
+    "graded_scout_fact_nodes_added": 7803,
+    "graded_scout_fact_nodes_nested": 7787,
+    "living_collision_links_added": 3733,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 6:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 6:00 AM ET",
-    "next_scheduled_et": "2026-12-25 7:00 AM ET",
+    "last_pulse_et": "2026-12-25 7:00 AM ET",
+    "previous_snapshot_et": "2026-12-25 6:30 AM ET",
+    "next_scheduled_et": "2026-12-25 7:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 2,
-      "new_sub_nodes": 22,
+      "new_bridges": 3,
+      "new_sub_nodes": 15,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 25,
-      "new_subjects": 3,
+      "total_changes": 19,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 2
+      "cross_corpus_edges": 3
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:the-significance",
-        "label": "The & Significance",
+        "id": "node:scout:odm-fda37382c7d78357",
+        "label": "Cainites",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:arnold-schoenberg",
-        "label": "Arnold Schoenberg",
+        "id": "node:scout:bcnd-171f24bc10d61f0b",
+        "label": "Wikidata Q19862 states 'Hybrid Theory' performer 'Linkin Park' (P175)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:anatoly-fomenko",
-        "label": "Anatoly Fomenko",
+        "id": "node:scout:bcnd-2943e13824a8d9b0",
+        "label": "Hop-2 bridge 'Tammy Wynette' links to 'Taylor Swift' on Wikipedia: Other artists who have cited Wynette as an influence include Garth Brooks, Suzy Bogguss, Rosanne Cash, Brandi Car",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0662e30df7230f59",
-        "label": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may",
+        "id": "node:scout:bcnd-44e032100ba706fb",
+        "label": "Wikipedia article 'Limp Bizkit' links to 'Eminem'; context: Durst also recorded with Eminem, but the collaboration, \"Turn Me Loose\", was left off the album.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c937a7469d33b3b3",
-        "label": "Anatoly Fomenko's New Chronology, developed from the 1970s onward and published in books such as History: Fiction or Science? (2003–2006), applies statistical and mathematical meth",
+        "id": "node:scout:bcnd-23c15a44066c6e4a",
+        "label": "Hop-2 bridge 'Matt Serletic' links to 'Matchbox Twenty' on Wikipedia: Serletic has worked with several other popular bands and artists for Atlantic Records, including Matchbox Twen",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-15141cb301d4ea51",
-        "label": "Wikipedia article 'Linkin Park' links to 'Limp Bizkit'; context: Additionally, Metallica invited Linkin Park to play at the Summer Sanitarium Tour 2003, which included Limp Bizkit,",
+        "id": "node:scout:bcnd-a0901b1746437854",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Shawn Crahan' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-c828cca9d9de1f06",
-        "label": "Wikipedia article 'Eminem' links to 'Beyoncé'; context: In November, the first single, \"Walk on Water\", featuring Beyoncé, was released.",
+        "id": "node:scout:bcnd-efc692e227c15afd",
+        "label": "'The double' is named in the Wikipedia article 'Dolly Parton': A second single, the double A‑sided \"Two Doors Down\"/\"It's All Wrong, But It's All Right\", topped the country chart a",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-e61f7b36a2dcb6e1",
-        "label": "Wikipedia '11th Annual Honda Civic Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The 11th Annual Honda Civic Tour was a concert tour co-headlined by the American r",
+        "id": "node:scout:bcnd-1962592a87caad84",
+        "label": "Wikidata Q261 states 'Linkin Park' has part 'Chester Bennington' (P527)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1a0792732d8e7e03",
-        "label": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Korn': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal acts Korn,",
+        "id": "node:scout:bcnd-d318ac4ad4e00e0f",
+        "label": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Eminem': Headline acts on The Green Stage were Oasis, Neil Young & Crazy Horse, and Eminem.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1ce62231420c2b19",
-        "label": "'Tool' is named in the Wikipedia article 'Limp Bizkit': The progressive metal band Tool provided a strong influence in shaping the album's sound, particularly in the song \"Nobody L",
+        "id": "node:scout:bcnd-a7dbc052a7617c07",
+        "label": "Wikipedia article 'Look What You Made Me Do' links to 'Katy Perry'; context: There were also comments that some parts referenced Swift's fallout with Katy Perry or her ex-boyfriend",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-5a3773fab2c1966f",
-        "label": "Wikipedia article 'Eminem' links to 'Jay-Z'; context: Eminem was also the only guest artist to appear on fellow rapper Jay-Z's critically acclaimed album The Blueprint, producing a",
+        "id": "node:scout:bcnd-b67f7f8b7fbcbe7c",
+        "label": "Wikipedia 'Prismatic World Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': His analysis concluded that the average price was higher than that of her peers, such as Beyonc",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-22cbc8e500bcc8cb",
-        "label": "Arnold Schoenberg's twelve-tone technique, first fully articulated in the early 1920s, is a defining musical expression of modernism, paralleling the visual modernism of the 1907 S",
+        "id": "node:scout:bcnd-40db92393aabd983",
+        "label": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spend",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-c987542917083bdb",
-        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': The great thing about my working relationship with Manson and how the band is set up is",
+        "id": "node:scout:bcnd-b9a6d8e5fd2889fa",
+        "label": "Wikipedia article 'Slipknot (band)' links to 'Korn'; context: The tour dubbed the \"Prepare for Hell\" was co-headlined by Korn with King 810 as support.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-49568f1e9e1e46f7",
-        "label": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "id": "node:scout:bcnd-56754b3abb37957d",
+        "label": "'Rosicrucianism' is named in the Wikipedia article 'Freemasonry': Buhle put forward the theory that Freemasonry may have been an outgrowth of Rosicrucianism, an idea taken up by Th",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-128245aeb7cd377f",
-        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-d234896b3c2c7892",
-        "label": "The significance of aragonite in the interpretation of the microscopic archaeological record",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-3feae81ee0c99db6",
-        "label": "Wikipedia 'Witness: The Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': The tour was the third best-selling female tour in the United Kingdom in 2018, according to Stu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-85b70587fe4f1af3",
-        "label": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vit",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-15b71c739e05ab16",
-        "label": "Wikidata Q36153 states 'Beyoncé' influenced by 'Tina Turner' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-1ccdaa82d3a17548",
-        "label": "Wikipedia article 'Hermetic Qabalah' links to 'Thelema'; context: A∴A∴ and Ordo Templi Orientis After the dissolution of the Hermetic Order of the Golden Dawn, Crowley integrated H",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-6909501be5719378",
-        "label": "Wikipedia article 'Ceremonial magic' links to 'Freemasons'; context: The three founders, William Robert Woodman, William Wynn Westcott, and Samuel Liddell Mathers, were Freemasons.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-f98903f8c1d079ec",
-        "label": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as ",
+        "id": "node:scout:bcnd-01470ea2b8d0a487",
+        "label": "'Occult' is named in the Wikipedia article 'Kabbalah': Through these non-Jewish associations with magic, alchemy and divination, Kabbalah acquired some popular occult connotations ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:the-significance|subject:deep-history:the-church-committee|cross-corpus collision",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|sigil:person/duffer_brothers|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -286559,7 +286880,15 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:anatoly-fomenko|subject:science:the-new-swedish|cross-corpus collision",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:taylor-swift|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -286569,37 +286898,31 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 23757,
-        "to": 23769
+        "from": 23769,
+        "to": 23772
       }
     ],
     "changed_ids": [
-      "node:subject:science:the-significance",
-      "node:subject:music:arnold-schoenberg",
-      "node:subject:deep-history:anatoly-fomenko",
-      "node:scout:bcnd-0662e30df7230f59",
-      "node:scout:orfree-c937a7469d33b3b3",
-      "node:scout:bcnd-15141cb301d4ea51",
-      "node:scout:bcnd-c828cca9d9de1f06",
-      "node:scout:bcnd-e61f7b36a2dcb6e1",
-      "node:scout:bcnd-1a0792732d8e7e03",
-      "node:scout:bcnd-1ce62231420c2b19",
-      "node:scout:bcnd-5a3773fab2c1966f",
-      "node:scout:orfree-22cbc8e500bcc8cb",
-      "node:scout:bcnd-c987542917083bdb",
-      "node:scout:bcnd-49568f1e9e1e46f7",
-      "node:scout:bcnd-128245aeb7cd377f",
-      "node:scout:oalex-d234896b3c2c7892",
-      "node:scout:bcnd-3feae81ee0c99db6",
-      "node:scout:bcnd-85b70587fe4f1af3",
-      "node:scout:bcnd-15b71c739e05ab16",
-      "node:scout:bcnd-1ccdaa82d3a17548",
-      "node:scout:bcnd-6909501be5719378",
-      "node:scout:bcnd-f98903f8c1d079ec",
-      "link:subject:science:the-significance|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:subject:deep-history:anatoly-fomenko|subject:science:the-new-swedish|cross-corpus collision"
+      "node:scout:odm-fda37382c7d78357",
+      "node:scout:bcnd-171f24bc10d61f0b",
+      "node:scout:bcnd-2943e13824a8d9b0",
+      "node:scout:bcnd-44e032100ba706fb",
+      "node:scout:bcnd-23c15a44066c6e4a",
+      "node:scout:bcnd-a0901b1746437854",
+      "node:scout:bcnd-efc692e227c15afd",
+      "node:scout:bcnd-1962592a87caad84",
+      "node:scout:bcnd-d318ac4ad4e00e0f",
+      "node:scout:bcnd-a7dbc052a7617c07",
+      "node:scout:bcnd-b67f7f8b7fbcbe7c",
+      "node:scout:bcnd-40db92393aabd983",
+      "node:scout:bcnd-b9a6d8e5fd2889fa",
+      "node:scout:bcnd-56754b3abb37957d",
+      "node:scout:bcnd-01470ea2b8d0a487",
+      "link:subject:music:hiphop-pop-cultural-symbolism|sigil:person/duffer_brothers|cross-corpus collision",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:taylor-swift|cross-corpus collision",
+      "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry|cross-corpus collision"
     ],
-    "note": "25 real change(s) since the previous snapshot.",
+    "note": "19 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -286640,16 +286963,6 @@
         "proof_tier": "ATTESTED",
         "source_url": null,
         "summary": "Church of Satan; atheistic philosophy using Satan as symbol.",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
-      {
-        "id": "cell-anchor-music-work-antichrist-superstar",
-        "corpus": "music",
-        "title": "Antichrist Superstar",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": null,
-        "summary": "",
         "created_at": "2026-12-19T20:38:43-05:00"
       },
       {
@@ -287071,6 +287384,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Enki",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=apocrypha-myth | hop=1",
         "created_at": "2026-12-23T05:40:01Z"
+      },
+      {
+        "id": "cell-echo-bcnd-0bf69047ce0dd4a2",
+        "corpus": "music",
+        "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, including an October 22 appearance at the Sacramento-based Aftershock Festival, at which Nine Inch Nails was also scheduled to appear.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-0c135101cf89937b",
@@ -287797,7 +288120,7 @@
         "corpus": "music",
         "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's choreography \"unimpressive\" and \"middle-school-musical level.\" Vito said that Perry's presentation fell flat",
         "rail": "ECHO",
-        "proof_tier": "ASSERTED",
+        "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
@@ -289513,6 +289836,16 @@
         "created_at": "2026-12-22T10:14:43Z"
       },
       {
+        "id": "cell-echo-orfree-8e4ffc8ef72889ff",
+        "corpus": "music",
+        "title": "Marilyn Manson's Heaven Upside Down Tour (2017) shared the Aftershock Festival bill on October 22, 2017 with Nine Inch Nails, whose frontman Trent Reznor had previously produced Manson's 1994 album Antichrist Superstar.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-0bf69047ce0dd4a2 | snippet=an October 22 appearance at the Sacramento-based Aftershock Festival, at which Nine Inch Nails was also scheduled to appear.",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-8e7e1714d8d8f65f",
         "corpus": "sigil",
         "title": "The CIA's Gateway Process (1983), a declassified U.S. Army Intelligence and Security Command study by Robert Monroe, used Hemi-Sync binaural beats to induce out-of-body experiences and was later declassified and released by the CIA in 2003.",
@@ -290805,16 +291138,6 @@
         "matched_term": "laveyan satanism"
       },
       {
-        "id": "bond-2bf41ebc2802",
-        "from_cell": "cell-echo-orfree-942e4313045cfda7",
-        "to_cell": "cell-echo-orfree-fef844c1aa1ccac7",
-        "bond_type": "CORROBORATES",
-        "tier": "ASSERTED",
-        "score": 0.7347,
-        "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor,",
-        "matched_term": "antichrist superstar"
-      },
-      {
         "id": "bond-2cf085a36eeb",
         "from_cell": "cell-echo-orfree-1ecd232ac2612b1c",
         "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
@@ -291133,6 +291456,16 @@
         "score": 0.6154,
         "evidence_quote": "Wikipedia article 'Hermetic Order of the Golden Dawn' links to 'Thelema'; context: Many present-day concepts of ritual and magic that",
         "matched_term": "hermetic order"
+      },
+      {
+        "id": "bond-3e88c5f5475e",
+        "from_cell": "cell-echo-bcnd-939080fdcfcda971",
+        "to_cell": "cell-echo-orfree-8e4ffc8ef72889ff",
+        "bond_type": "CORROBORATES",
+        "tier": "ASSERTED",
+        "score": 0.6071,
+        "evidence_quote": "Wikipedia article 'Antichrist Superstar' links to 'Nine Inch Nails'; context: It was recorded at Nothing Studios in New Orleans and",
+        "matched_term": "antichrist superstar"
       },
       {
         "id": "bond-3f57483776b8",
@@ -291665,16 +291998,6 @@
         "matched_term": "stargate project"
       },
       {
-        "id": "bond-67cba13a4e6a",
-        "from_cell": "cell-echo-orfree-942e4313045cfda7",
-        "to_cell": "cell-echo-orfree-bf29c758eabb92fd",
-        "bond_type": "CORROBORATES",
-        "tier": "ASSERTED",
-        "score": 0.6316,
-        "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by",
-        "matched_term": "marilyn manson"
-      },
-      {
         "id": "bond-682ed2b29a6d",
         "from_cell": "cell-echo-bcnd-2cd936f2fab31d00",
         "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
@@ -292049,10 +292372,30 @@
         "from_cell": "cell-echo-bcnd-85b70587fe4f1af3",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.5238,
         "evidence_quote": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night",
         "matched_term": "katy perry"
+      },
+      {
+        "id": "bond-7ef17a7a5bc4",
+        "from_cell": "cell-echo-orfree-8e4ffc8ef72889ff",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5484,
+        "evidence_quote": "Marilyn Manson's Heaven Upside Down Tour (2017) shared the Aftershock Festival bill on October 22, 2017 with Nine Inch Nails, whose frontman Trent Reznor had previously produced Manson's 1994 album Antichrist Superstar.",
+        "matched_term": "antichrist superstar"
+      },
+      {
+        "id": "bond-7ef8a49c77c2",
+        "from_cell": "cell-echo-orfree-942e4313045cfda7",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5476,
+        "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor,",
+        "matched_term": "antichrist superstar"
       },
       {
         "id": "bond-7ff904669507",
@@ -292593,6 +292936,16 @@
         "score": 0.6282,
         "evidence_quote": "The Kalash people of Chitral, Pakistan, practice a religion retaining Proto-Indo-Iranian elements, including the worship of the deity Balumain linked to the winter solstice festival",
         "matched_term": "proto-indo-iranian"
+      },
+      {
+        "id": "bond-a4cea03433ee",
+        "from_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5345,
+        "evidence_quote": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music",
+        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-a7bda27aafc5",
@@ -293185,16 +293538,6 @@
         "matched_term": "liddell macgregor"
       },
       {
-        "id": "bond-c6e9e73e7e97",
-        "from_cell": "cell-echo-orfree-942e4313045cfda7",
-        "to_cell": "cell-anchor-music-person-marilyn-manson",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5476,
-        "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by",
-        "matched_term": "marilyn manson"
-      },
-      {
         "id": "bond-c72b39869678",
         "from_cell": "cell-echo-orfree-c4c8026109c8103d",
         "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
@@ -293253,16 +293596,6 @@
         "score": 0.5556,
         "evidence_quote": "features Russell Targ and Harold Puthoff of SRI International, remote viewer Ingo Swann, and the Stargate Project at Fort Meade, Maryland, linking television documentary to government consciousness research.",
         "matched_term": "stargate project"
-      },
-      {
-        "id": "bond-ce455ed85e2a",
-        "from_cell": "cell-echo-orfree-942e4313045cfda7",
-        "to_cell": "cell-anchor-music-work-antichrist-superstar",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.527,
-        "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor,",
-        "matched_term": "antichrist superstar"
       },
       {
         "id": "bond-cfce1a96663c",
@@ -293603,6 +293936,16 @@
         "score": 0.5161,
         "evidence_quote": "Freemasonry's York Rite includes the 'Knights Templar' degree, which explicitly adopts the historical narrative",
         "matched_term": "freemasonry"
+      },
+      {
+        "id": "bond-e46566ce6c06",
+        "from_cell": "cell-echo-orfree-8e4ffc8ef72889ff",
+        "to_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.7344,
+        "evidence_quote": "Marilyn Manson's Heaven Upside Down Tour (2017) shared the Aftershock Festival bill on October 22, 2017 with Nine Inch Nails, whose frontman Trent Reznor had previously produced Manson's 1994 album Antichrist Superstar.",
+        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-e46ceb556d8f",
@@ -294104,12 +294447,12 @@
         "title": "Motif: antichrist superstar",
         "motif": "antichrist superstar",
         "anchor_cells": [
-          "cell-anchor-music-person-marilyn-manson",
-          "cell-anchor-music-work-antichrist-superstar"
+          "cell-anchor-music-person-marilyn-manson"
         ],
         "echo_cells": [
           "cell-echo-bcnd-6d3f22e86cb7fabd",
           "cell-echo-bcnd-939080fdcfcda971",
+          "cell-echo-orfree-8e4ffc8ef72889ff",
           "cell-echo-orfree-942e4313045cfda7",
           "cell-echo-orfree-bf29c758eabb92fd",
           "cell-echo-orfree-fef844c1aa1ccac7"
@@ -294117,12 +294460,12 @@
         "rung_bond_ids": [
           "bond-e60eb1a3f5be",
           "bond-35e3daca8078",
-          "bond-ce455ed85e2a",
+          "bond-7ef17a7a5bc4",
+          "bond-7ef8a49c77c2",
           "bond-5e576cb63c04",
           "bond-824bb9109a59",
           "bond-ac07a2aeb246",
-          "bond-54ca6866fa4c",
-          "bond-2bf41ebc2802"
+          "bond-3e88c5f5475e"
         ]
       },
       {
@@ -294825,23 +295168,23 @@
           "cell-anchor-music-person-marilyn-manson"
         ],
         "echo_cells": [
+          "cell-echo-bcnd-0bf69047ce0dd4a2",
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
           "cell-echo-bcnd-90e82da4a3d6e486",
           "cell-echo-bcnd-96cff2e6a2472461",
           "cell-echo-bcnd-f849ae9cdff24ebd",
           "cell-echo-orfree-0fbe3528988a78a1",
-          "cell-echo-orfree-942e4313045cfda7",
-          "cell-echo-orfree-bf29c758eabb92fd"
+          "cell-echo-orfree-8e4ffc8ef72889ff"
         ],
         "rung_bond_ids": [
+          "bond-a4cea03433ee",
           "bond-dd481772cb02",
           "bond-b921a14ff1c0",
           "bond-6ea33a01007a",
           "bond-a9f9f057f43b",
           "bond-d044d814b77d",
-          "bond-c6e9e73e7e97",
-          "bond-dc576153eda3",
-          "bond-67cba13a4e6a"
+          "bond-e46566ce6c06",
+          "bond-dc576153eda3"
         ]
       },
       {
