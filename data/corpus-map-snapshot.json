@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T15:30:26Z",
-  "generated_at_et": "2026-12-25 10:30 AM ET",
+  "generated_at_utc": "2026-12-25T16:00:22Z",
+  "generated_at_et": "2026-12-25 11:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ae5037f42dd3983c2f3b7223e5fd93f06738f3b2b97a3a33ac71ad9fc404f4a5",
+    "corpus_web.db": "1c30612c94538503dbe71cf3bbd7e9b36c1160d175b17446efc2089cf9bbe62f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -462,7 +462,7 @@
           "value": 619
         }
       ],
-      "candidates_targeted": 1827
+      "candidates_targeted": 1839
     },
     {
       "id": "ancient-history",
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 832
+          "value": 848
         },
         {
           "label": "Drill-down nodes",
-          "value": 1007
+          "value": 1029
         }
       ],
       "candidates_targeted": 2494
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23913,
-    "web_candidates_ungraded": 7149,
+    "web_candidates_total": 23937,
+    "web_candidates_ungraded": 7111,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
       "openalex_biblical_science": 575,
       "openrouter_free_intake": 6675,
-      "oracle_discovery_mission": 8185,
+      "oracle_discovery_mission": 8209,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1768,7 +1768,7 @@
       "religion": 3558,
       "occult": 2436,
       "technology": 4,
-      "consciousness": 1827,
+      "consciousness": 1839,
       "ancient-history": 2494,
       "sacred-geometry": 809,
       "apocrypha-myth": 1992,
@@ -1783,11 +1783,11 @@
       "archives": 12,
       "primary": 4,
       "peer-reviewed": 4,
-      "retired-source-archive (routed into topical corpora)": 1382
+      "retired-source-archive (routed into topical corpora)": 1394
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T15:20:26Z",
-    "web_scout_facts_total": 7888,
-    "web_scout_facts_graded": 7887,
+    "web_candidates_latest_ingest_utc": "2026-12-25T15:55:02Z",
+    "web_scout_facts_total": 7909,
+    "web_scout_facts_graded": 7908,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -80947,9 +80947,387 @@
       "graded_at": "2026-12-25T15:15:48Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-96b3fb10881aaa08",
+      "title": "Wikipedia article 'Tool (band)' links to 'Limp Bizkit'; context: Keenan's style of singing has been seen as heavily influencing artists such as Pete Loeffler of Chevelle, Benjamin Burnley of Breaking Benjamin, Will Marti",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:34:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+    },
+    {
+      "id": "bcnd-bda90077cce59baa",
+      "title": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:34:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour"
+    },
+    {
+      "id": "bcnd-1eded6dee145049e",
+      "title": "Hop-2 bridge 'Max Martin' links to 'Taylor Swift' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Taylor Swift's \"Shake It Off\", \"Blank Space",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:34:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Max_Martin"
+    },
+    {
+      "id": "bcnd-052f9e5771b6ad23",
+      "title": "Wikipedia article 'Eminem' links to 'Korn'; context: Acting career After small roles in the 2001 film The Wash and as an extra in the 1998 Korn music video for \"Got the Life\" (during which he gave the band a demo tape), ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:34:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "bcnd-eeff82a756ce6529",
+      "title": "Wikipedia 'California Dreams Tour' (linked from 'Katy Perry') lists/links 'Jay Z': Then, she goes on to perform an acoustic medley of songs such as Rihanna's \"Only Girl (In the World)\", Jay Z's \"Big Pimpin'\", Willow Smit",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:34:02Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/California_Dreams_Tour"
+    },
+    {
+      "id": "oalex-31628b3c41f757ce",
+      "title": "Radiocarbon Dating in Near-Eastern Contexts: Confusion and Quality Control",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200038455"
+    },
+    {
+      "id": "oalex-31d2faf07740d6d2",
+      "title": "British Museum Natural Radiocarbon Measurements XIV",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200005142"
+    },
+    {
+      "id": "oalex-412fbc32eb25115a",
+      "title": "The earliest Neolithic complex in Siberia: the Ust-Karenga 12 site and its significance for the Neolithisation process in Eurasia",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4312/dp.34.2"
+    },
+    {
+      "id": "oalex-5932785b0eebb9c5",
+      "title": "The origins of saddles and riding technology in East Asia: discoveries from the Mongolian Altai",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.15184/aqy.2023.172"
+    },
+    {
+      "id": "oalex-5f7f2b22d6a407c8",
+      "title": "Short-term occupations at high elevation during the Middle Paleolithic at Kalavan 2 (Republic of Armenia)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0245700"
+    },
+    {
+      "id": "oalex-6fac14507690f55a",
+      "title": "Climate change and water management in the biblical city of Dan",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1126/sciadv.1700954"
+    },
+    {
+      "id": "oalex-7f13c9d470c73fd1",
+      "title": "Revisiting Late Bronze Age oxhide ingots: meanings, questions and perspectives",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://openalex.org/W2614789077"
+    },
+    {
+      "id": "oalex-82d059f5a0957aa2",
+      "title": "A sexual division of labour at the start of agriculture? A multi-proxy comparison through grave good stone tool technological and use-wear analysis",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0249130"
+    },
+    {
+      "id": "oalex-88bf5554c8c623b0",
+      "title": "Metalworking at Megiddo during the Late Bronze and Iron Ages",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1086/690635"
+    },
+    {
+      "id": "oalex-a2a799be98586773",
+      "title": "7,200 years old constructions and mudbrick technology: The evidence from Tel Tsaf, Jordan Valley, Israel",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:38:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0227288"
+    },
+    {
+      "id": "oalex-abe81da63aeab39a",
+      "title": "Characterization of Contexts for Radiocarbon Dating: Results from the Early Iron Age at Tell Es-Safi/Gath, Israel",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200047159"
+    },
+    {
+      "id": "oalex-b51c5bdffd04fe13",
+      "title": "A landscape-oriented approach to urbanisation and early state formation on the Konya and Karaman plains, Turkey",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0066154620000034"
+    },
+    {
+      "id": "oalex-b738403cace0d914",
+      "title": "Chronology of the Early Pre-Pottery Neolithic Settlement Tell Qaramel, Northern Syria, in the Light of Radiocarbon Dating",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200056083"
+    },
+    {
+      "id": "oalex-d8ae256ea6235ef7",
+      "title": "Aggressive or funerary cannibalism? Skull‐cup and human bone manipulation in Cueva de El Toro (Early Neolithic, southern Iberia)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1002/ajpa.23805"
+    },
+    {
+      "id": "oalex-ec932a230301a0d6",
+      "title": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3989/tp.1996.v53.i2.394"
+    },
+    {
+      "id": "oalex-f2e677efc74b6719",
+      "title": "Mesolithic cremations as secondary mortuary practices at Vlasac (Serbia)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T15:47:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4312/dp.36.16"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-ff4cccad9c1370fb",
+      "title": "Reincarnation",
+      "url": "https://en.wikipedia.org/wiki/Reincarnation",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-eb8b5b3ccd05b2cb",
+      "title": "Kabbalah",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-00d9aba2758290b2",
+      "title": "Theosophical Attitudes towards Science: Past and Present",
+      "url": "https://doi.org/10.1163/9789004235977_020",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-8400965a76667430",
+      "title": "A Youth Discipleship Manual For Pastoral Biblical Counselors",
+      "url": "https://doi.org/10.2986/tren.057-0017",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-5d6475f3e750f3a0",
+      "title": "Reincarnation",
+      "url": "https://en.wikipedia.org/wiki/Reincarnation",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-f1b2b88a12d92edc",
+      "title": "Biblical criticism",
+      "url": "https://en.wikipedia.org/wiki/Biblical_criticism",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-e3444af7eb03b31f",
+      "title": "Review of the book Many lives, many masters, by B. L. Weiss",
+      "url": "https://doi.org/10.17514/jnds-1992-11-1-p57-61.",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-08cd023e2b94dea3",
+      "title": "[Book Reviews] [Review of the book Many lives, many masters, by B. L. Weiss].",
+      "url": "https://doi.org/10.17514/jnds-1992-11-1-p57-61",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z"
+    },
+    {
+      "id": "odm-dbef734ec8321be6",
+      "title": "Theosophy",
+      "url": "https://en.wikipedia.org/wiki/Theosophy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-1140ea3a7af61439",
+      "title": "Rudolf Steiner",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-b7e456dc86fafe2c",
+      "title": "Dual allegiance in organizational teams; A dual identification perspective",
+      "url": "https://doi.org/10.26481/dis.20111219mc",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-513347fe42924535",
+      "title": "CHAPTER XV. Three Patterns of Dual Allegiance",
+      "url": "https://doi.org/10.4159/harvard.9780674429277.c22",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-ed4a1b434b64938e",
+      "title": "Theosophy",
+      "url": "https://en.wikipedia.org/wiki/Theosophy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-c65e2243e8213efb",
+      "title": "Christianity and Theosophy",
+      "url": "https://en.wikipedia.org/wiki/Christianity_and_Theosophy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-e067ca2ce90816c9",
+      "title": "“To Spread Theosophical Teachings among the Jews”:",
+      "url": "https://doi.org/10.2307/jj.33722013.13",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-13a53fe69901b652",
+      "title": "Jewish Theosophists Facing Anti-Judaism and Antisemitism within the Theosophical Society",
+      "url": "https://doi.org/10.2307/jj.33722013.14",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:55:02Z",
+      "routed_from_retired_corpus": true
+    },
     {
       "id": "oalex-5932785b0eebb9c5",
       "title": "The origins of saddles and riding technology in East Asia: discoveries from the Mongolian Altai",
@@ -81089,166 +81467,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-abe81da63aeab39a",
-      "title": "Characterization of Contexts for Radiocarbon Dating: Results from the Early Iron Age at Tell Es-Safi/Gath, Israel",
-      "url": "https://doi.org/10.1017/s0033822200047159",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-ec932a230301a0d6",
-      "title": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
-      "url": "https://doi.org/10.3989/tp.1996.v53.i2.394",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-e0a17a5b6f411ec7",
-      "title": "8,000 years of climate, vegetation, fire and land-use dynamics in the thermo-mediterranean vegetation belt of northern Sardinia (Italy)",
-      "url": "https://doi.org/10.1007/s00334-021-00832-3",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-db8c82d1f632803e",
-      "title": "Beyond megadrought and collapse in the Northern Levant: The chronology of Tell Tayinat and two historical inflection episodes, around 4.2ka BP, and following 3.2ka BP",
-      "url": "https://doi.org/10.1371/journal.pone.0240799",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-002a1ad387200ddc",
-      "title": "Annual Variation in Atmospheric 14C Between 1700 BC and 1480 BC",
-      "url": "https://doi.org/10.1017/rdc.2020.14",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-88bf5554c8c623b0",
-      "title": "Metalworking at Megiddo during the Late Bronze and Iron Ages",
-      "url": "https://doi.org/10.1086/690635",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-b738403cace0d914",
-      "title": "Chronology of the Early Pre-Pottery Neolithic Settlement Tell Qaramel, Northern Syria, in the Light of Radiocarbon Dating",
-      "url": "https://doi.org/10.1017/s0033822200056083",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-31d2faf07740d6d2",
-      "title": "British Museum Natural Radiocarbon Measurements XIV",
-      "url": "https://doi.org/10.1017/s0033822200005142",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-a2a799be98586773",
-      "title": "7,200 years old constructions and mudbrick technology: The evidence from Tel Tsaf, Jordan Valley, Israel",
-      "url": "https://doi.org/10.1371/journal.pone.0227288",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-d8ae256ea6235ef7",
-      "title": "Aggressive or funerary cannibalism? Skull‐cup and human bone manipulation in Cueva de El Toro (Early Neolithic, southern Iberia)",
-      "url": "https://doi.org/10.1002/ajpa.23805",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:26Z"
-    },
-    {
-      "id": "oalex-b60aeb3b90937702",
-      "title": "Impact of climate change on the transition of Neanderthals to modern humans in Europe",
-      "url": "https://doi.org/10.1073/pnas.1808647115",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:24Z"
-    },
-    {
-      "id": "oalex-d6f35df2fc931fc4",
-      "title": "African climate response to orbital and glacial forcing in 140,000-y simulation with implications for early modern human environments",
-      "url": "https://doi.org/10.1073/pnas.1917673117",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:24Z"
-    },
-    {
-      "id": "oalex-939e48a47ddd272a",
-      "title": "The 4.2 ka BP event in the Levant",
-      "url": "https://doi.org/10.5194/cp-14-1529-2018",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:24Z"
-    },
-    {
-      "id": "oalex-8524e465ba96ddeb",
-      "title": "The history of olive cultivation in the southern Levant",
-      "url": "https://doi.org/10.3389/fpls.2023.1131557",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:24Z"
-    },
-    {
-      "id": "oalex-ad2fc7f355779c07",
-      "title": "Reversed Holocene temperature–moisture relationship in the Horn of Africa",
-      "url": "https://doi.org/10.1038/s41586-023-06272-5",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T15:20:24Z"
-    },
-    {
-      "id": "odm-cede0fd8e265bbd9",
-      "title": "Shamanism",
-      "url": "https://en.wikipedia.org/wiki/Shamanism",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
     }
   ],
   "discovery_engine": {
@@ -81288,23 +81506,23 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11838,
-      "cells": 800,
-      "links": 3877,
-      "cross_links": 3783,
+      "nodes": 11867,
+      "cells": 803,
+      "links": 3939,
+      "cross_links": 3845,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3779
+        "CANDIDATE": 3841
       },
       "by_corpus": {
         "silas": 213,
         "science": 854,
         "history": 271,
-        "music": 1474,
-        "sigil": 825,
+        "music": 1478,
+        "sigil": 828,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
@@ -81313,7 +81531,7 @@
         "religion": 1574,
         "occult": 1312,
         "consciousness": 619,
-        "ancient-history": 1007,
+        "ancient-history": 1029,
         "uap-strangeness": 489,
         "apocrypha-myth": 674,
         "sacred-geometry": 382,
@@ -81758,6 +81976,7 @@
           "subject:sigil:symbols-heraldry-semiotics",
           "subject:sigil:lady-gaga",
           "subject:sigil:internet-folklore-memetics",
+          "subject:sigil:katy-perry",
           "sigil:event/2",
           "sigil:event/6",
           "sigil:motif/child_who_sees",
@@ -81785,7 +82004,6 @@
           "sigil:work/black_mirror",
           "sigil:work/stranger_things",
           "subject:sigil:salvador",
-          "subject:sigil:katy-perry",
           "subject:sigil:the-beatles",
           "subject:sigil:literature-comics-worldbuilding",
           "subject:sigil:wikidata",
@@ -111356,6 +111574,7 @@
           "subject:ancient-history:the-dead-sea",
           "subject:ancient-history:wikipedia",
           "subject:ancient-history:the-copper-scroll",
+          "subject:ancient-history:the-old-norse",
           "subject:ancient-history:tepeler",
           "subject:ancient-history:plato",
           "subject:ancient-history:derinkuyu",
@@ -111413,7 +111632,6 @@
           "subject:ancient-history:western",
           "subject:ancient-history:the-hittite",
           "subject:ancient-history:alaska",
-          "subject:ancient-history:the-old-norse",
           "subject:ancient-history:loch-ness-monster",
           "subject:ancient-history:the-hebrew-bible",
           "subject:ancient-history:maeshowe",
@@ -111422,6 +111640,7 @@
           "subject:ancient-history:islamic-arabian",
           "subject:ancient-history:letters",
           "subject:ancient-history:the-carthaginian-tophet",
+          "subject:ancient-history:the-earliest",
           "subject:ancient-history:european-holocene",
           "subject:ancient-history:atlantis",
           "subject:ancient-history:sirius",
@@ -111464,7 +111683,6 @@
           "subject:ancient-history:the-birth-day",
           "subject:ancient-history:second-council",
           "subject:ancient-history:detecting",
-          "subject:ancient-history:the-earliest",
           "subject:ancient-history:collapse",
           "subject:ancient-history:steppe",
           "subject:ancient-history:purpose",
@@ -111482,7 +111700,11 @@
           "subject:ancient-history:sierra-madre",
           "subject:ancient-history:moloch",
           "subject:ancient-history:bosque-river",
-          "subject:ancient-history:loftus"
+          "subject:ancient-history:loftus",
+          "subject:ancient-history:short",
+          "subject:ancient-history:sexual-division",
+          "subject:ancient-history:konya",
+          "subject:ancient-history:mesolithic"
         ]
       },
       {
@@ -116414,7 +116636,8 @@
           "scout:bcnd-8ed6a58aa158412b",
           "scout:bcnd-d456c03f4f959c09",
           "scout:bcnd-22512d91cc9b2de8",
-          "scout:bcnd-0c143426bd9f28c7"
+          "scout:bcnd-0c143426bd9f28c7",
+          "scout:bcnd-052f9e5771b6ad23"
         ]
       },
       {
@@ -117378,7 +117601,9 @@
           "scout:bcnd-0bf69047ce0dd4a2",
           "scout:bcnd-1fd5891bb606de27",
           "scout:bcnd-b4ab356bd0e6411a",
-          "scout:bcnd-212fa90e902302a6"
+          "scout:bcnd-212fa90e902302a6",
+          "scout:bcnd-96b3fb10881aaa08",
+          "scout:bcnd-bda90077cce59baa"
         ]
       },
       {
@@ -119684,7 +119909,15 @@
           "scout:orfree-860a9c8741913284",
           "scout:oalex-afa3615b41e102c9",
           "scout:odm-91d603333971c2ec",
-          "scout:odm-e57f9c1405eefabe"
+          "scout:odm-e57f9c1405eefabe",
+          "scout:oalex-31628b3c41f757ce",
+          "scout:oalex-31d2faf07740d6d2",
+          "scout:oalex-5932785b0eebb9c5",
+          "scout:oalex-7f13c9d470c73fd1",
+          "scout:oalex-88bf5554c8c623b0",
+          "scout:oalex-abe81da63aeab39a",
+          "scout:oalex-b738403cace0d914",
+          "scout:oalex-ec932a230301a0d6"
         ]
       },
       {
@@ -120157,6 +120390,20 @@
         ]
       },
       {
+        "id": "subject:sigil:katy-perry",
+        "corpus": "sigil",
+        "kind": "sub_corpus",
+        "name": "Katy Perry",
+        "parent": "sigil",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:katy-perry",
+        "children": [
+          "subject:sigil:katy-perry-song",
+          "subject:sigil:katy-perry-wikipedia",
+          "scout:orfree-bffb776e9914a07a"
+        ]
+      },
+      {
         "id": "subject:religion:islam-sufism",
         "corpus": "religion",
         "kind": "sub_corpus",
@@ -120398,7 +120645,8 @@
           "scout:oalex-b11ee249af4e2809",
           "scout:oalex-c34f6fb3ec9621f0",
           "scout:odm-0b5aabd4c3ae60d3",
-          "scout:oalex-16ae5df7814c8cfd"
+          "scout:oalex-16ae5df7814c8cfd",
+          "scout:oalex-d8ae256ea6235ef7"
         ]
       },
       {
@@ -122849,6 +123097,20 @@
         ]
       },
       {
+        "id": "subject:ancient-history:the-old-norse",
+        "corpus": "ancient-history",
+        "kind": "sub_corpus",
+        "name": "The Old Norse",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-old-norse",
+        "children": [
+          "subject:ancient-history:the-old-norse-large-scale",
+          "subject:ancient-history:the-old-norse-religion",
+          "scout:oalex-a2a799be98586773"
+        ]
+      },
+      {
         "id": "subject:religion:the-book-mormon-william",
         "corpus": "religion",
         "kind": "sub_corpus",
@@ -124035,24 +124297,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sigil:salvador",
         "children": [
           "scout:orfree-309bef264a0437ad"
-        ]
-      },
-      {
-        "id": "subject:sigil:katy-perry",
-        "corpus": "sigil",
-        "kind": "micro_corpus",
-        "name": "Katy Perry",
-        "parent": "sigil",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:katy-perry",
-        "children": [
-          "scout:orfree-4d0bc33aabd9c31a",
-          "scout:bcnd-4821852f9e9a9424",
-          "scout:orfree-71edbdbe70b4a763",
-          "scout:orfree-bffb776e9914a07a",
-          "scout:orfree-4c77f86441697783",
-          "scout:bcnd-9de733f0a27933a4",
-          "scout:bcnd-85b70587fe4f1af3"
         ]
       },
       {
@@ -132873,7 +133117,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:climate-change",
         "children": [
           "scout:odm-6d41f6083c09acae",
-          "scout:oalex-951b5d10e4d7615a"
+          "scout:oalex-951b5d10e4d7615a",
+          "scout:oalex-6fac14507690f55a"
         ]
       },
       {
@@ -134472,24 +134717,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:doug-bower",
         "children": [
           "scout:orfree-99284da331e7e045"
-        ]
-      },
-      {
-        "id": "subject:ancient-history:the-old-norse",
-        "corpus": "ancient-history",
-        "kind": "micro_corpus",
-        "name": "The Old Norse",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-old-norse",
-        "children": [
-          "scout:orfree-c0f9ee08499e7e91",
-          "scout:orfree-5ca7c673bfb3decd",
-          "scout:orfree-5a935f8fc5ea403a",
-          "scout:orfree-e08bfc3d3b44aa4d",
-          "scout:odm-af7581a87ce16bbd",
-          "scout:odm-748506a3dae6d2c9",
-          "scout:odm-79d014780794ef65"
         ]
       },
       {
@@ -136240,6 +136467,19 @@
         ]
       },
       {
+        "id": "subject:ancient-history:the-earliest",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "The & Earliest",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-earliest",
+        "children": [
+          "scout:oalex-9455380f46240563",
+          "scout:oalex-412fbc32eb25115a"
+        ]
+      },
+      {
         "id": "subject:ancient-history:european-holocene",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -136505,7 +136745,8 @@
         "children": [
           "scout:bcnd-979225878306107c",
           "scout:bcnd-f7b002ec9dfaab55",
-          "scout:bcnd-4391e1dbef5b74ac"
+          "scout:bcnd-4391e1dbef5b74ac",
+          "scout:bcnd-1eded6dee145049e"
         ]
       },
       {
@@ -136547,6 +136788,64 @@
           "scout:bcnd-41ac17b581c07fcf",
           "scout:bcnd-474e3bf74b7ecb8a",
           "scout:bcnd-d37bb09c27f10c2f"
+        ]
+      },
+      {
+        "id": "subject:sigil:katy-perry-song",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "Katy Perry: Song",
+        "parent": "subject:sigil:katy-perry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:katy-perry-song",
+        "children": [
+          "scout:orfree-4d0bc33aabd9c31a",
+          "scout:bcnd-4821852f9e9a9424",
+          "scout:orfree-71edbdbe70b4a763",
+          "scout:orfree-4c77f86441697783",
+          "scout:bcnd-9de733f0a27933a4"
+        ]
+      },
+      {
+        "id": "subject:sigil:katy-perry-wikipedia",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "Katy Perry: Wikipedia",
+        "parent": "subject:sigil:katy-perry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:katy-perry-wikipedia",
+        "children": [
+          "scout:bcnd-85b70587fe4f1af3",
+          "scout:bcnd-eeff82a756ce6529"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:the-old-norse-large-scale",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "The Old Norse: Large-Scale",
+        "parent": "subject:ancient-history:the-old-norse",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-old-norse-large-scale",
+        "children": [
+          "scout:orfree-5ca7c673bfb3decd",
+          "scout:orfree-5a935f8fc5ea403a",
+          "scout:odm-af7581a87ce16bbd",
+          "scout:odm-748506a3dae6d2c9",
+          "scout:odm-79d014780794ef65"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:the-old-norse-religion",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "The Old Norse: Religion",
+        "parent": "subject:ancient-history:the-old-norse",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-old-norse-religion",
+        "children": [
+          "scout:orfree-c0f9ee08499e7e91",
+          "scout:orfree-e08bfc3d3b44aa4d"
         ]
       },
       {
@@ -140888,18 +141187,6 @@
         ]
       },
       {
-        "id": "subject:ancient-history:the-earliest",
-        "corpus": "ancient-history",
-        "kind": "topic",
-        "name": "The & Earliest",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-earliest",
-        "children": [
-          "scout:oalex-9455380f46240563"
-        ]
-      },
-      {
         "id": "subject:ancient-history:collapse",
         "corpus": "ancient-history",
         "kind": "topic",
@@ -142529,6 +142816,54 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:silas:havelock-ellis",
         "children": [
           "scout:odm-fc3c3a711eadb335"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:short",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Short",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:short",
+        "children": [
+          "scout:oalex-5f7f2b22d6a407c8"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:sexual-division",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Sexual & Division",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:sexual-division",
+        "children": [
+          "scout:oalex-82d059f5a0957aa2"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:konya",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Konya",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:konya",
+        "children": [
+          "scout:oalex-b51c5bdffd04fe13"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:mesolithic",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Mesolithic",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mesolithic",
+        "children": [
+          "scout:oalex-f2e677efc74b6719"
         ]
       },
       {
@@ -189469,6 +189804,50 @@
         "url": "https://www.wikidata.org/wiki/Q254138"
       },
       {
+        "id": "scout:bcnd-96b3fb10881aaa08",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Tool (band)' links to 'Limp Bizkit'; context: Keenan's style of singing has been seen as heavily influencing artists such as Pete Loeffler of Chevelle, Benjamin ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-96b3fb10881aaa08",
+        "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-bda90077cce59baa",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-bda90077cce59baa",
+        "url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour"
+      },
+      {
+        "id": "scout:bcnd-1eded6dee145049e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Max Martin' links to 'Taylor Swift' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Tay",
+        "parent": "subject:music:katy-perry-wikipedia-perry-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1eded6dee145049e",
+        "url": "https://en.wikipedia.org/wiki/Max_Martin"
+      },
+      {
+        "id": "scout:bcnd-052f9e5771b6ad23",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Eminem' links to 'Korn'; context: Acting career After small roles in the 2001 film The Wash and as an extra in the 1998 Korn music video for \"Got the Life\" (duri",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-052f9e5771b6ad23",
+        "url": "https://en.wikipedia.org/wiki/Eminem"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -196337,7 +196716,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Katy Perry's 2010 song 'E.T.' features Kanye West and uses extraterrestrial visitation imagery, directly engaging UAP-strangeness themes in mainstream pop music.",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-song",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-4d0bc33aabd9c31a",
@@ -197228,7 +197607,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "'The Key' is named in the Wikipedia article 'Dark Horse (Katy Perry song)': According to the sheet music published at Musicnotes.com, \"Dark Horse\" is written in the key of B♭ minor",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-song",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-4821852f9e9a9424",
@@ -199758,7 +200137,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Katy Perry's 2010 song 'E.T.' features Kanye West and samples themes of extraterrestrial visitation; the music video's imagery of alien abduction and celestial beings connects pop ",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-song",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-71edbdbe70b4a763",
@@ -201089,7 +201468,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Katy Perry's 2013 single 'Dark Horse' contains imagery of Egyptian mythology and was accused of copying the 2009 song 'Joyful Noise' by Christian rap artist Flame, linking the pop ",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-song",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-4c77f86441697783",
@@ -201837,7 +202216,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "'other' is named in the Wikipedia article 'Dark Horse (Katy Perry song)': In 2014, Flame, a Christian rap artist, filed a copyright infringement lawsuit against Perry and the other",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-song",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9de733f0a27933a4",
@@ -202013,7 +202392,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vit",
-        "parent": "subject:sigil:katy-perry",
+        "parent": "subject:sigil:katy-perry-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-85b70587fe4f1af3",
@@ -202084,6 +202463,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2358316dc1596d85",
         "url": "https://www.wikidata.org/wiki/Q36153"
+      },
+      {
+        "id": "scout:bcnd-eeff82a756ce6529",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'California Dreams Tour' (linked from 'Katy Perry') lists/links 'Jay Z': Then, she goes on to perform an acoustic medley of songs such as Rihanna's \"Only Girl (In the Wor",
+        "parent": "subject:sigil:katy-perry-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-eeff82a756ce6529",
+        "url": "https://en.wikipedia.org/wiki/California_Dreams_Tour"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -218073,7 +218463,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The Old Norse religion article documents the 13th-century Prose Edda by Snorri Sturluson, which preserves Norse mythic cosmology including Yggdrasil and the runes, linking Norse sa",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c0f9ee08499e7e91",
@@ -218854,7 +219244,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The chapter \"Yggdrasil as Map\" proposes Norse Yggdrasil as a large-scale \"center\" framework in the Norse landscape integrated with medieval pilgrimages, linking ancient-history Nor",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-5ca7c673bfb3decd",
@@ -219910,7 +220300,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The chapter 'Yggdrasil as Map' proposes that the Norse world tree Yggdrasil functioned as a large-scale 'center' framework in the Norse landscape, integrating spiritual dimensions ",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-5a935f8fc5ea403a",
@@ -220009,7 +220399,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Old Norse religion centered on the world tree Yggdrasil, connecting realms such as Midgard, which parallels sacred-geometry concepts of a cosmic axis or center.",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-e08bfc3d3b44aa4d",
@@ -220053,7 +220443,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Yggdrasil as Map: A Large-Scale, “Center” Framework in the Norse Landscape as a Spiritual Dimension Integrated with Medieval “Pilgrimages”",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-af7581a87ce16bbd",
@@ -220130,7 +220520,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Yggdrasil as Map: A Large-Scale, “Center” Framework in the Norse Landscape as a Spiritual Dimension Integrated with Medieval “Pilgrimages”",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-748506a3dae6d2c9",
@@ -220878,7 +221268,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Yggdrasil as Map: A Large-Scale, “Center” Framework in the Norse Landscape as a Spiritual Dimension Integrated with Medieval “Pilgrimages”",
-        "parent": "subject:ancient-history:the-old-norse",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-79d014780794ef65",
@@ -221906,6 +222296,182 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-63ce4ba9de8356f6",
         "url": "https://en.wikipedia.org/wiki/Genetic_history_of_Europe"
+      },
+      {
+        "id": "scout:oalex-31628b3c41f757ce",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Radiocarbon Dating in Near-Eastern Contexts: Confusion and Quality Control",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-31628b3c41f757ce",
+        "url": "https://doi.org/10.1017/s0033822200038455"
+      },
+      {
+        "id": "scout:oalex-31d2faf07740d6d2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "British Museum Natural Radiocarbon Measurements XIV",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-31d2faf07740d6d2",
+        "url": "https://doi.org/10.1017/s0033822200005142"
+      },
+      {
+        "id": "scout:oalex-412fbc32eb25115a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The earliest Neolithic complex in Siberia: the Ust-Karenga 12 site and its significance for the Neolithisation process in Eurasia",
+        "parent": "subject:ancient-history:the-earliest",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-412fbc32eb25115a",
+        "url": "https://doi.org/10.4312/dp.34.2"
+      },
+      {
+        "id": "scout:oalex-5932785b0eebb9c5",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The origins of saddles and riding technology in East Asia: discoveries from the Mongolian Altai",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-5932785b0eebb9c5",
+        "url": "https://doi.org/10.15184/aqy.2023.172"
+      },
+      {
+        "id": "scout:oalex-5f7f2b22d6a407c8",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Short-term occupations at high elevation during the Middle Paleolithic at Kalavan 2 (Republic of Armenia)",
+        "parent": "subject:ancient-history:short",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-5f7f2b22d6a407c8",
+        "url": "https://doi.org/10.1371/journal.pone.0245700"
+      },
+      {
+        "id": "scout:oalex-6fac14507690f55a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Climate change and water management in the biblical city of Dan",
+        "parent": "subject:ancient-history:climate-change",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-6fac14507690f55a",
+        "url": "https://doi.org/10.1126/sciadv.1700954"
+      },
+      {
+        "id": "scout:oalex-7f13c9d470c73fd1",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Revisiting Late Bronze Age oxhide ingots: meanings, questions and perspectives",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-7f13c9d470c73fd1",
+        "url": "https://openalex.org/W2614789077"
+      },
+      {
+        "id": "scout:oalex-82d059f5a0957aa2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "A sexual division of labour at the start of agriculture? A multi-proxy comparison through grave good stone tool technological and use-wear analysis",
+        "parent": "subject:ancient-history:sexual-division",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-82d059f5a0957aa2",
+        "url": "https://doi.org/10.1371/journal.pone.0249130"
+      },
+      {
+        "id": "scout:oalex-88bf5554c8c623b0",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Metalworking at Megiddo during the Late Bronze and Iron Ages",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-88bf5554c8c623b0",
+        "url": "https://doi.org/10.1086/690635"
+      },
+      {
+        "id": "scout:oalex-a2a799be98586773",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "7,200 years old constructions and mudbrick technology: The evidence from Tel Tsaf, Jordan Valley, Israel",
+        "parent": "subject:ancient-history:the-old-norse",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a2a799be98586773",
+        "url": "https://doi.org/10.1371/journal.pone.0227288"
+      },
+      {
+        "id": "scout:oalex-abe81da63aeab39a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Characterization of Contexts for Radiocarbon Dating: Results from the Early Iron Age at Tell Es-Safi/Gath, Israel",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-abe81da63aeab39a",
+        "url": "https://doi.org/10.1017/s0033822200047159"
+      },
+      {
+        "id": "scout:oalex-b51c5bdffd04fe13",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "A landscape-oriented approach to urbanisation and early state formation on the Konya and Karaman plains, Turkey",
+        "parent": "subject:ancient-history:konya",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-b51c5bdffd04fe13",
+        "url": "https://doi.org/10.1017/s0066154620000034"
+      },
+      {
+        "id": "scout:oalex-b738403cace0d914",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Chronology of the Early Pre-Pottery Neolithic Settlement Tell Qaramel, Northern Syria, in the Light of Radiocarbon Dating",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-b738403cace0d914",
+        "url": "https://doi.org/10.1017/s0033822200056083"
+      },
+      {
+        "id": "scout:oalex-d8ae256ea6235ef7",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Aggressive or funerary cannibalism? Skull‐cup and human bone manipulation in Cueva de El Toro (Early Neolithic, southern Iberia)",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-d8ae256ea6235ef7",
+        "url": "https://doi.org/10.1002/ajpa.23805"
+      },
+      {
+        "id": "scout:oalex-ec932a230301a0d6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ec932a230301a0d6",
+        "url": "https://doi.org/10.3989/tp.1996.v53.i2.394"
+      },
+      {
+        "id": "scout:oalex-f2e677efc74b6719",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Mesolithic cremations as secondary mortuary practices at Vlasac (Serbia)",
+        "parent": "subject:ancient-history:mesolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-f2e677efc74b6719",
+        "url": "https://doi.org/10.4312/dp.36.16"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -255190,16 +255756,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:334a6a4a3620c1d7",
-          "corpus_web.db · web_scout_facts · orfree-0571e903df58b648",
           "corpus_web.db · web_scout_facts · orfree-2b8fa90a13c38f38",
-          "corpus_web.db · web_scout_facts · orfree-b25877962734d9dd",
-          "corpus_web.db · web_scout_facts · orfree-f8df5e6b55810f65",
-          "corpus_web.db · web_scout_facts · orfree-b1bc8f10f4379d2e"
+          "corpus_web.db · web_scout_facts · orfree-def10e138879ee7f",
+          "corpus_web.db · web_scout_facts · orfree-916377e612e40946",
+          "corpus_web.db · web_scout_facts · orfree-be2ae2abeffc2e90"
         ],
-        "fact_count": 10
+        "fact_count": 4
       },
       {
         "id": "L1679",
@@ -255256,16 +255821,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c5ca127b00468a98",
-          "corpus_web.db · web_scout_facts · orfree-9ee3a771109d448f",
           "corpus_web.db · web_scout_facts · orfree-43b013315aebe3c8",
           "corpus_web.db · web_scout_facts · orfree-462606ed90ce0a74",
           "corpus_web.db · web_scout_facts · orfree-229befa2f5d83eb1",
-          "corpus_web.db · web_scout_facts · orfree-7447194e6b6faf3e"
+          "corpus_web.db · web_scout_facts · orfree-ec677d13a84c63e6",
+          "corpus_web.db · web_scout_facts · orfree-8fa600ec597f6a71"
         ],
-        "fact_count": 12
+        "fact_count": 6
       },
       {
         "id": "L1683",
@@ -255480,13 +256045,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c3631cb16831b4f4",
-          "corpus_web.db · web_scout_facts · orfree-db5c8a200b693e4c",
           "corpus_web.db · web_scout_facts · orfree-9845c451e57456c2"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L1697",
@@ -255573,16 +256137,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 31 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 22 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d2f700058d67b7e3",
           "corpus_web.db · web_scout_facts · orfree-9cf1608402e45b67",
-          "corpus_web.db · web_scout_facts · orfree-0b92a7c32fe852b9",
-          "corpus_web.db · web_scout_facts · orfree-33096ae1fb5ecffc",
-          "corpus_web.db · web_scout_facts · orfree-7deecf79057e75c9",
-          "corpus_web.db · web_scout_facts · orfree-8b0e9e8264e00249"
+          "corpus_web.db · web_scout_facts · orfree-ccfb25cb69ebddd6",
+          "corpus_web.db · web_scout_facts · orfree-a119172f2d0f0e33",
+          "corpus_web.db · web_scout_facts · orfree-fcfb5d8f67fb7f00",
+          "corpus_web.db · web_scout_facts · orfree-3c07f2bf5cd24029"
         ],
-        "fact_count": 31
+        "fact_count": 22
       },
       {
         "id": "L1703",
@@ -255698,13 +256262,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5ac8e10872793e39",
-          "corpus_web.db · web_scout_facts · orfree-2e5a16df6ef7e96d",
           "corpus_web.db · web_scout_facts · orfree-5aed41f81f8e0c02"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L1711",
@@ -255759,16 +256322,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 20 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9c70d0c7d7126b1e",
           "corpus_web.db · web_scout_facts · orfree-8d24fa6452cc73f6",
           "corpus_web.db · web_scout_facts · orfree-cbcf96d16bf9167e",
-          "corpus_web.db · web_scout_facts · orfree-550ca6e0b6eb4259",
           "corpus_web.db · web_scout_facts · orfree-6b3ed7158cc84976",
-          "corpus_web.db · web_scout_facts · orfree-6f6a45be8fd9a14a"
+          "corpus_web.db · web_scout_facts · orfree-6f6a45be8fd9a14a",
+          "corpus_web.db · web_scout_facts · orfree-2dc4f6edb0a6de6e"
         ],
-        "fact_count": 25
+        "fact_count": 20
       },
       {
         "id": "L1715",
@@ -255778,16 +256341,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a31abf1e1c176173",
           "corpus_web.db · web_scout_facts · orfree-82da237e0fad5280",
-          "corpus_web.db · web_scout_facts · orfree-c5e9220796bcc7f6",
-          "corpus_web.db · web_scout_facts · orfree-6a3b5a3260aa2b81",
           "corpus_web.db · web_scout_facts · orfree-dbf8bbf340e5ee79",
-          "corpus_web.db · web_scout_facts · orfree-dc48aa5eaa102a61"
+          "corpus_web.db · web_scout_facts · orfree-58d1500a0471068f",
+          "corpus_web.db · web_scout_facts · orfree-974f56b8c7b62b32",
+          "corpus_web.db · web_scout_facts · orfree-bfb2b3ece3fa82b0"
         ],
-        "fact_count": 17
+        "fact_count": 9
       },
       {
         "id": "L1716",
@@ -256212,13 +256775,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:7e6a03846963fd99",
-          "corpus_web.db · web_scout_facts · orfree-c1a6d8448fa60ab2",
           "corpus_web.db · web_scout_facts · orfree-e5633a961eb969ce"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L1744",
@@ -257405,16 +257967,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1d4a5ce9fca0d244",
           "corpus_web.db · web_scout_facts · orfree-0942458ceb3f80c7",
-          "corpus_web.db · web_scout_facts · orfree-e850184bb45a9f91",
-          "corpus_web.db · web_scout_facts · orfree-261bec894156ae1f",
-          "corpus_web.db · web_scout_facts · orfree-42573c82af1b0497",
-          "corpus_web.db · web_scout_facts · orfree-d12f7c35c91e8df7"
+          "corpus_web.db · web_scout_facts · orfree-d12f7c35c91e8df7",
+          "corpus_web.db · web_scout_facts · orfree-e245300c03667f19",
+          "corpus_web.db · web_scout_facts · orfree-2779d4c6f46ec7c5",
+          "corpus_web.db · web_scout_facts · bcnd-9feed0a40f98da5f"
         ],
-        "fact_count": 9
+        "fact_count": 6
       },
       {
         "id": "L1820",
@@ -262824,15 +263386,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ae3b0a6f9e77611f",
-          "corpus_web.db · web_scout_facts · orfree-8ca4dc56d1e51e7e",
           "corpus_web.db · web_scout_facts · orfree-8b2e733715ccde6a",
           "corpus_web.db · web_scout_facts · orfree-e601e4344f9e2b7d",
           "corpus_web.db · web_scout_facts · orfree-8222392e3b94e691"
         ],
-        "fact_count": 4
+        "fact_count": 3
       },
       {
         "id": "L2170",
@@ -263895,13 +264456,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1bf9a1d817d486f3",
-          "corpus_web.db · web_scout_facts · orfree-93f0828a4474c13d",
           "corpus_web.db · web_scout_facts · orfree-221ae510f974a8b7"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L2239",
@@ -267895,7 +268455,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 27 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 29 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5a5652b913e9f59b",
           "corpus_web.db · web_scout_facts · orfree-30be172904745ec6",
@@ -267904,7 +268464,7 @@
           "corpus_web.db · web_scout_facts · orfree-7f6a5409fbc214cf",
           "corpus_web.db · web_scout_facts · orfree-240d3fb827911dc0"
         ],
-        "fact_count": 27
+        "fact_count": 29
       },
       {
         "id": "L2499",
@@ -275240,7 +275800,7 @@
         "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:589a111e552b36ad",
-          "corpus_web.db · web_scout_facts · orfree-68fe0bb25f95cc40"
+          "corpus_web.db · web_scout_facts · oalex-ec932a230301a0d6"
         ],
         "fact_count": 1
       },
@@ -285687,13 +286247,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:fa5d1ba74d8300b9",
           "corpus_web.db · web_scout_facts · oalex-b11ee249af4e2809",
-          "corpus_web.db · web_scout_facts · oalex-16ae5df7814c8cfd"
+          "corpus_web.db · web_scout_facts · oalex-16ae5df7814c8cfd",
+          "corpus_web.db · web_scout_facts · oalex-d8ae256ea6235ef7"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3664",
@@ -288940,6 +289501,978 @@
           "corpus_web.db · web_scout_facts · bcnd-b64f22831be2009b"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3878",
+        "a": "subject:sigil:katy-perry-song",
+        "b": "subject:uap-strangeness:historical-aerial-sighti-west",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:771109bdf6aad60b",
+          "corpus_web.db · web_scout_facts · orfree-4d0bc33aabd9c31a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3879",
+        "a": "subject:music:esoteric-symbolism-rock-metal",
+        "b": "subject:sigil:katy-perry-song",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:505d8c5c22b19195",
+          "corpus_web.db · web_scout_facts · orfree-408d57d322b65c68"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3880",
+        "a": "subject:sigil:katy-perry-song",
+        "b": "subject:uap-strangeness:the-beast",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bede24103426cb06",
+          "corpus_web.db · web_scout_facts · orfree-71edbdbe70b4a763"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3881",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:katy-perry-song",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8ec891b44f281bc0",
+          "corpus_web.db · web_scout_facts · orfree-96419cb1db807b04",
+          "corpus_web.db · web_scout_facts · orfree-4db1974062664184",
+          "corpus_web.db · web_scout_facts · orfree-0dec288595ad5866"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L3882",
+        "a": "subject:sigil:katy-perry-song",
+        "b": "subject:music:2014-dark-horse-pendant-wikidata",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b804746e062aeb2c",
+          "corpus_web.db · web_scout_facts · orfree-4c77f86441697783"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3883",
+        "a": "subject:sigil:katy-perry-song",
+        "b": "subject:religion:the-black-flame",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:320d9141f5c84363",
+          "corpus_web.db · web_scout_facts · bcnd-9de733f0a27933a4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3884",
+        "a": "subject:occult:rosicrucian-secret-orders",
+        "b": "subject:sigil:katy-perry-song",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ed1ec5c083e9c75c",
+          "corpus_web.db · web_scout_facts · bcnd-b69fc01789eef1b6"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3885",
+        "a": "subject:music:look-what-you-made-me-do-wikipedia",
+        "b": "subject:sigil:katy-perry-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0de24d121ea83af5",
+          "corpus_web.db · web_scout_facts · bcnd-a7dbc052a7617c07"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3886",
+        "a": "subject:music:katy-perry-wikipedia-perry-s",
+        "b": "subject:sigil:katy-perry-song",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8122cbb25e9730ca",
+          "corpus_web.db · web_scout_facts · bcnd-4391e1dbef5b74ac"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3887",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:katy-perry-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bd901d20767ee009",
+          "corpus_web.db · web_scout_facts · bcnd-b47fbe62789b53a0",
+          "corpus_web.db · web_scout_facts · bcnd-22512d91cc9b2de8"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3888",
+        "a": "subject:religion:the-ouroboros",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:687d5a70a6ac8462",
+          "corpus_web.db · web_scout_facts · orfree-6d2bf9da1814041e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3889",
+        "a": "subject:religion:ancient-greek",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:88ea1dc082ac21b1",
+          "corpus_web.db · web_scout_facts · orfree-4c12f1c6d8db222d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3890",
+        "a": "subject:religion:mesopotamian-near-east-religion",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:95e568d59733bf68",
+          "corpus_web.db · web_scout_facts · orfree-0571e903df58b648",
+          "corpus_web.db · web_scout_facts · orfree-b25877962734d9dd",
+          "corpus_web.db · web_scout_facts · orfree-f8df5e6b55810f65",
+          "corpus_web.db · web_scout_facts · orfree-b1bc8f10f4379d2e",
+          "corpus_web.db · web_scout_facts · orfree-d6c11e7a538dfca6"
+        ],
+        "fact_count": 6
+      },
+      {
+        "id": "L3891",
+        "a": "subject:religion:egyptian-religion-afterl-aleister",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:587757f13251d1e5",
+          "corpus_web.db · web_scout_facts · orfree-068cec7ac9839eb5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3892",
+        "a": "subject:religion:egyptian-religion-afterlife",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4a3197a2eab4303c",
+          "corpus_web.db · web_scout_facts · orfree-9ee3a771109d448f",
+          "corpus_web.db · web_scout_facts · orfree-7447194e6b6faf3e",
+          "corpus_web.db · web_scout_facts · orfree-b6c2ad2c7be949cf",
+          "corpus_web.db · web_scout_facts · orfree-bf5f9e2e0d2e8d47",
+          "corpus_web.db · web_scout_facts · orfree-9667b4713d29571a"
+        ],
+        "fact_count": 6
+      },
+      {
+        "id": "L3893",
+        "a": "subject:religion:the-mithraic-mysteries",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:10a2640d3e5723af",
+          "corpus_web.db · web_scout_facts · orfree-63dac73684733b96"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3894",
+        "a": "subject:apocrypha-myth:classical-norse-celtic-m-describes",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:be1d625bb7d426fb",
+          "corpus_web.db · web_scout_facts · orfree-578e33096767fb91"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3895",
+        "a": "subject:religion:aztec",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:00cdd22e0af650ea",
+          "corpus_web.db · web_scout_facts · orfree-db5c8a200b693e4c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3896",
+        "a": "subject:apocrypha-myth:classical-norse-celtic-m-prose",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:af7fc4fc5cdba33f",
+          "corpus_web.db · web_scout_facts · orfree-4c60bda862e55ef2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3897",
+        "a": "subject:apocrypha-myth:classical-norse-celtic-m-snorri",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:efe285782b31b243",
+          "corpus_web.db · web_scout_facts · orfree-a735ce4ac1d04fca"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3898",
+        "a": "subject:religion:gnosticism-nag-hammadi-r-gnostic",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fd248485564ce393",
+          "corpus_web.db · web_scout_facts · orfree-f7c52eb9096c188d",
+          "corpus_web.db · web_scout_facts · orfree-c9d944c2280effc4"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3899",
+        "a": "subject:religion:scythian",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7a9eb0284f7812ed",
+          "corpus_web.db · web_scout_facts · orfree-27aa10af50de75c4",
+          "corpus_web.db · web_scout_facts · orfree-0b926e6dcad6bb79"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3900",
+        "a": "subject:apocrypha-myth:inanna",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:abc27161bb7d6f58",
+          "corpus_web.db · web_scout_facts · orfree-6d636fdd10768311"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3901",
+        "a": "subject:religion:sacred-ritual-comparativ-religious",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c5ca75bf33c21e99",
+          "corpus_web.db · web_scout_facts · orfree-2e5a16df6ef7e96d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3902",
+        "a": "subject:occult:western-mysticism-astral-occult",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:03de04ce4f077c55",
+          "corpus_web.db · web_scout_facts · orfree-3ffea0e650da2a0a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3903",
+        "a": "subject:religion:sacred-ritual-comparativ-centered",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c6784dbce89579ed",
+          "corpus_web.db · web_scout_facts · orfree-63d5c3453fdf0c5c",
+          "corpus_web.db · web_scout_facts · orfree-6fda96c1fcca8800",
+          "corpus_web.db · web_scout_facts · orfree-4d7f53dd351008e2",
+          "corpus_web.db · web_scout_facts · orfree-bf6baad09974e8f8"
+        ],
+        "fact_count": 4
+      },
+      {
+        "id": "L3904",
+        "a": "subject:religion:palo",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1cdcd1f02ffbc3f9",
+          "corpus_web.db · web_scout_facts · orfree-ed12ef647d29e1aa"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3905",
+        "a": "subject:religion:the-muisca",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:730b5078ed5cb6e2",
+          "corpus_web.db · web_scout_facts · orfree-a8300c6ac0782adb"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3906",
+        "a": "subject:occult:western-mysticism-astral-saga",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9f4cb5f66de14ee9",
+          "corpus_web.db · web_scout_facts · orfree-3e2c18c85516b1d7"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3907",
+        "a": "subject:sigil:symbols-heraldry-semiotics",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:291d50ff03b35b2b",
+          "corpus_web.db · web_scout_facts · orfree-0b92a7c32fe852b9",
+          "corpus_web.db · web_scout_facts · orfree-33096ae1fb5ecffc",
+          "corpus_web.db · web_scout_facts · orfree-7deecf79057e75c9",
+          "corpus_web.db · web_scout_facts · orfree-8b0e9e8264e00249",
+          "corpus_web.db · web_scout_facts · orfree-439f824f85a5ee45"
+        ],
+        "fact_count": 9
+      },
+      {
+        "id": "L3908",
+        "a": "subject:religion:the-kalash",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b46f743a54e100e2",
+          "corpus_web.db · web_scout_facts · orfree-004d158a84ff534c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3909",
+        "a": "subject:religion:jainism",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:27541cd32bee1278",
+          "corpus_web.db · web_scout_facts · orfree-d3e1e2faf0f9c46e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3910",
+        "a": "subject:religion:sacred-ritual-comparative",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:700f92612fe9fdf9",
+          "corpus_web.db · web_scout_facts · orfree-c5e9220796bcc7f6",
+          "corpus_web.db · web_scout_facts · orfree-6a3b5a3260aa2b81",
+          "corpus_web.db · web_scout_facts · orfree-dc48aa5eaa102a61",
+          "corpus_web.db · web_scout_facts · orfree-93f0828a4474c13d",
+          "corpus_web.db · web_scout_facts · orfree-b5a9254b70134a46"
+        ],
+        "fact_count": 9
+      },
+      {
+        "id": "L3911",
+        "a": "subject:religion:dravidian",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a1bfd714024f8479",
+          "corpus_web.db · web_scout_facts · orfree-005568bf2f110174"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3912",
+        "a": "subject:religion:akan",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a66ce0a2def7480f",
+          "corpus_web.db · web_scout_facts · orfree-11fdd05ceec1ef2b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3913",
+        "a": "subject:religion:early-christianity-scripture",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bdaa8336b053ab96",
+          "corpus_web.db · web_scout_facts · orfree-229111faa71a7c63",
+          "corpus_web.db · web_scout_facts · orfree-e7d42e980c265ea1"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3914",
+        "a": "subject:apocrypha-myth:classical-norse-celtic-myth",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:73cb4f71eee579a5",
+          "corpus_web.db · web_scout_facts · orfree-da70f7c5a3867ad2",
+          "corpus_web.db · web_scout_facts · orfree-e2512f2df2df63aa"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3915",
+        "a": "subject:religion:early-christianity-scripture",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:639af12004fc4012",
+          "corpus_web.db · web_scout_facts · orfree-550ca6e0b6eb4259",
+          "corpus_web.db · web_scout_facts · orfree-71a4746b36dc3b37",
+          "corpus_web.db · web_scout_facts · orfree-8d8bbaaff1ee38b9",
+          "corpus_web.db · web_scout_facts · orfree-8ff49d8d60a9f667",
+          "corpus_web.db · web_scout_facts · orfree-984b4c4b45159164"
+        ],
+        "fact_count": 6
+      },
+      {
+        "id": "L3916",
+        "a": "subject:religion:vedic-hindu-cosmology",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:db89347d4e358725",
+          "corpus_web.db · web_scout_facts · orfree-8ca4dc56d1e51e7e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3917",
+        "a": "subject:religion:gnosticism-nag-hammadi",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5a0b907781c2fdb4",
+          "corpus_web.db · web_scout_facts · orfree-e850184bb45a9f91",
+          "corpus_web.db · web_scout_facts · orfree-261bec894156ae1f",
+          "corpus_web.db · web_scout_facts · orfree-42573c82af1b0497"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L3918",
+        "a": "subject:music:maya",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bc6be0668d7ada8d",
+          "corpus_web.db · web_scout_facts · orfree-86c7d0b99f941355"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3919",
+        "a": "subject:religion:kabbalah-jewish-mysticism",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ee34751fcf132d43",
+          "corpus_web.db · web_scout_facts · orfree-c1a6d8448fa60ab2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3920",
+        "a": "subject:apocrypha-myth:the-norse-myth",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:625c93f15d5c20e8",
+          "corpus_web.db · web_scout_facts · orfree-cd252b1874620ff2",
+          "corpus_web.db · web_scout_facts · orfree-1af6535cad408451",
+          "corpus_web.db · web_scout_facts · orfree-59cf2930f3a5c71d"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L3921",
+        "a": "subject:religion:mycenaean",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d49301a724f4d056",
+          "corpus_web.db · web_scout_facts · orfree-e9aef84998e881b7",
+          "corpus_web.db · web_scout_facts · orfree-d7e6eb273bbe0916"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3922",
+        "a": "subject:sigil:the-sumerian-king",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c3bda95d321a66e2",
+          "corpus_web.db · web_scout_facts · orfree-eac506fab5fc91fe"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3923",
+        "a": "subject:ancient-history:the-old-norse-religion",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:32e19b4386f0240f",
+          "corpus_web.db · web_scout_facts · orfree-c0f9ee08499e7e91"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3924",
+        "a": "subject:religion:religion",
+        "b": "subject:ancient-history:the-old-norse-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7ccd9f8c51b6ebbf",
+          "corpus_web.db · web_scout_facts · orfree-2b851a952df04a2b",
+          "corpus_web.db · web_scout_facts · orfree-cd83d7d6b2958ac6"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3925",
+        "a": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:015cbe6847791711",
+          "corpus_web.db · web_scout_facts · orfree-3e40e2bb88a5e927",
+          "corpus_web.db · web_scout_facts · orfree-2eea85ae061c9a97"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3926",
+        "a": "subject:ancient-history:the-old-norse-large-scale",
+        "b": "subject:sacred-geometry:the-kabbalah",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f7d66b02dde017d7",
+          "corpus_web.db · web_scout_facts · orfree-5ca7c673bfb3decd",
+          "corpus_web.db · web_scout_facts · orfree-5a935f8fc5ea403a"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L3927",
+        "a": "subject:religion:sacred-ritual-comparative",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:818579434ee03708",
+          "corpus_web.db · web_scout_facts · orfree-f325cdae2bd5b24a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3928",
+        "a": "subject:ancient-history:the-old-norse-large-scale",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:85ff658e5abda82f",
+          "corpus_web.db · web_scout_facts · odm-af7581a87ce16bbd",
+          "corpus_web.db · web_scout_facts · odm-748506a3dae6d2c9",
+          "corpus_web.db · web_scout_facts · odm-79d014780794ef65"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L3929",
+        "a": "subject:ancient-history:the-old-norse-religion",
+        "b": "subject:sacred-geometry:the-old-testament",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a0031819b56f4407",
+          "corpus_web.db · web_scout_facts · orfree-e08bfc3d3b44aa4d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3930",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:northern-hemisphere-radiocarbon",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:651a4f0f321a678f",
+          "corpus_web.db · web_scout_facts · oalex-31628b3c41f757ce",
+          "corpus_web.db · web_scout_facts · oalex-31d2faf07740d6d2",
+          "corpus_web.db · web_scout_facts · oalex-b738403cace0d914"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L3931",
+        "a": "subject:ancient-history:the-earliest",
+        "b": "subject:science:the-significance",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f3ce98e4dbe108b3",
+          "corpus_web.db · web_scout_facts · oalex-412fbc32eb25115a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3932",
+        "a": "subject:ancient-history:short",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3639181e44569e0f",
+          "corpus_web.db · web_scout_facts · oalex-5f7f2b22d6a407c8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3933",
+        "a": "subject:ancient-history:climate-change",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ef5c0a409c3322d9",
+          "corpus_web.db · web_scout_facts · oalex-6fac14507690f55a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3934",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:earth-science-climate-ge-late",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:052287d537a8e67b",
+          "corpus_web.db · web_scout_facts · oalex-7f13c9d470c73fd1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3935",
+        "a": "subject:ancient-history:sexual-division",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3068de57bd06319c",
+          "corpus_web.db · web_scout_facts · oalex-82d059f5a0957aa2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3936",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:tel-megiddo",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4307431697dae4af",
+          "corpus_web.db · web_scout_facts · oalex-88bf5554c8c623b0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3937",
+        "a": "subject:ancient-history:the-old-norse",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:29074f734fa96599",
+          "corpus_web.db · web_scout_facts · oalex-a2a799be98586773"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3938",
+        "a": "subject:ancient-history:konya",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3306979c17f28165",
+          "corpus_web.db · web_scout_facts · oalex-b51c5bdffd04fe13"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3939",
+        "a": "subject:ancient-history:mesolithic",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6ff1d06720b0d8fd",
+          "corpus_web.db · web_scout_facts · oalex-f2e677efc74b6719"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -289046,16 +290579,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 523,
-    "micro_corpora": 1126,
-    "sub_corpora": 295,
-    "micro_corpora_promoted": 1420,
-    "sub_corpora_spawned": 294,
-    "topic_splits": 695,
-    "cross_corpus_edges": 3809,
-    "cross_corpus_edges_candidate": 3801,
+    "subjects": 526,
+    "micro_corpora": 1129,
+    "sub_corpora": 297,
+    "micro_corpora_promoted": 1425,
+    "sub_corpora_spawned": 296,
+    "topic_splits": 699,
+    "cross_corpus_edges": 3871,
+    "cross_corpus_edges_candidate": 3863,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T15:28:08Z"
+    "last_growth_at": "2026-12-25T15:58:24Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -289064,142 +290597,606 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1738,
-    "graded_scout_fact_nodes_added": 7884,
-    "graded_scout_fact_nodes_nested": 7868,
-    "living_collision_links_added": 3755,
+    "living_doctrine_nodes_added": 1746,
+    "graded_scout_fact_nodes_added": 7905,
+    "graded_scout_fact_nodes_nested": 7889,
+    "living_collision_links_added": 3817,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 10:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 10:00 AM ET",
-    "next_scheduled_et": "2026-12-25 11:00 AM ET",
+    "last_pulse_et": "2026-12-25 11:00 AM ET",
+    "previous_snapshot_et": "2026-12-25 10:30 AM ET",
+    "next_scheduled_et": "2026-12-25 11:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 11,
+      "new_bridges": 62,
+      "new_sub_nodes": 29,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 12,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "total_changes": 92,
+      "new_subjects": 6,
+      "micro_corpora_promoted": 5,
+      "sub_corpora_spawned": 2,
+      "topic_splits": 4,
+      "cross_corpus_edges": 62
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-8ed6a58aa158412b",
-        "label": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito o",
+        "id": "node:subject:sigil:katy-perry-song",
+        "label": "Katy Perry: Song",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0bf69047ce0dd4a2",
-        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, incl",
+        "id": "node:subject:sigil:katy-perry-wikipedia",
+        "label": "Katy Perry: Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1fd5891bb606de27",
-        "label": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, ",
+        "id": "node:subject:ancient-history:the-old-norse-large-scale",
+        "label": "The Old Norse: Large-Scale",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-b4ab356bd0e6411a",
-        "label": "Hop-2 bridge 'Born This Way (album)' links to 'Taylor Swift' on Wikipedia: Gaga was the fifth woman to sell one million copies in a week, after Whitney Houston (The Bodyguard Sound",
+        "id": "node:subject:ancient-history:the-old-norse-religion",
+        "label": "The Old Norse: Religion",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-212fa90e902302a6",
-        "label": "Wikipedia article 'Jay-Z' links to 'Linkin Park'; context: In 2004, Jay-Z collaborated with rock group Linkin Park, in which they released their collaborative remix EP Collision Co",
+        "id": "node:subject:ancient-history:short",
+        "label": "Short",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d456c03f4f959c09",
-        "label": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Lady Gaga': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spe",
+        "id": "node:subject:ancient-history:sexual-division",
+        "label": "Sexual & Division",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d7e3ce5ac1c42f20",
-        "label": "Hop-2 bridge 'Artists Against AIDS Worldwide' links to 'Limp Bizkit' on Wikipedia: Jermaine Dupri and Bono produced the radio single version, whose performers included Destiny's Ch",
+        "id": "node:subject:ancient-history:konya",
+        "label": "Konya",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-22512d91cc9b2de8",
-        "label": "Hop-2 bridge 'Juicy J' links to 'Katy Perry' on Wikipedia: In the following two years, he made guest appearances on the hit singles \"23\" by Mike Will Made It, \"I Don't Mind\" by Ush",
+        "id": "node:subject:ancient-history:mesolithic",
+        "label": "Mesolithic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-05fc99effbe1894b",
-        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'Jane's Addiction' (P737)",
+        "id": "node:scout:bcnd-96b3fb10881aaa08",
+        "label": "Wikipedia article 'Tool (band)' links to 'Limp Bizkit'; context: Keenan's style of singing has been seen as heavily influencing artists such as Pete Loeffler of Chevelle, Benjamin ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0c143426bd9f28c7",
-        "label": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Linkin Park'",
+        "id": "node:scout:bcnd-bda90077cce59baa",
+        "label": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0a11715ff509110d",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Pantera' (P737)",
+        "id": "node:scout:bcnd-1eded6dee145049e",
+        "label": "Hop-2 bridge 'Max Martin' links to 'Taylor Swift' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Tay",
         "tier": null,
         "value": null
       },
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 23884,
-        "to": 23913
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-052f9e5771b6ad23",
+        "label": "Wikipedia article 'Eminem' links to 'Korn'; context: Acting career After small roles in the 2001 film The Wash and as an extra in the 1998 Korn music video for \"Got the Life\" (duri",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-eeff82a756ce6529",
+        "label": "Wikipedia 'California Dreams Tour' (linked from 'Katy Perry') lists/links 'Jay Z': Then, she goes on to perform an acoustic medley of songs such as Rihanna's \"Only Girl (In the Wor",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-31628b3c41f757ce",
+        "label": "Radiocarbon Dating in Near-Eastern Contexts: Confusion and Quality Control",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-31d2faf07740d6d2",
+        "label": "British Museum Natural Radiocarbon Measurements XIV",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-412fbc32eb25115a",
+        "label": "The earliest Neolithic complex in Siberia: the Ust-Karenga 12 site and its significance for the Neolithisation process in Eurasia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-5932785b0eebb9c5",
+        "label": "The origins of saddles and riding technology in East Asia: discoveries from the Mongolian Altai",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-5f7f2b22d6a407c8",
+        "label": "Short-term occupations at high elevation during the Middle Paleolithic at Kalavan 2 (Republic of Armenia)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-6fac14507690f55a",
+        "label": "Climate change and water management in the biblical city of Dan",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-7f13c9d470c73fd1",
+        "label": "Revisiting Late Bronze Age oxhide ingots: meanings, questions and perspectives",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-82d059f5a0957aa2",
+        "label": "A sexual division of labour at the start of agriculture? A multi-proxy comparison through grave good stone tool technological and use-wear analysis",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-88bf5554c8c623b0",
+        "label": "Metalworking at Megiddo during the Late Bronze and Iron Ages",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-a2a799be98586773",
+        "label": "7,200 years old constructions and mudbrick technology: The evidence from Tel Tsaf, Jordan Valley, Israel",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-abe81da63aeab39a",
+        "label": "Characterization of Contexts for Radiocarbon Dating: Results from the Early Iron Age at Tell Es-Safi/Gath, Israel",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-b51c5bdffd04fe13",
+        "label": "A landscape-oriented approach to urbanisation and early state formation on the Konya and Karaman plains, Turkey",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-b738403cace0d914",
+        "label": "Chronology of the Early Pre-Pottery Neolithic Settlement Tell Qaramel, Northern Syria, in the Light of Radiocarbon Dating",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-d8ae256ea6235ef7",
+        "label": "Aggressive or funerary cannibalism? Skull‐cup and human bone manipulation in Cueva de El Toro (Early Neolithic, southern Iberia)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-ec932a230301a0d6",
+        "label": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-f2e677efc74b6719",
+        "label": "Mesolithic cremations as secondary mortuary practices at Vlasac (Serbia)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:katy-perry-song|subject:uap-strangeness:historical-aerial-sighti-west|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-song|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:katy-perry-song|subject:uap-strangeness:the-beast|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:katy-perry-song|subject:music:2014-dark-horse-pendant-wikidata|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:katy-perry-song|subject:religion:the-black-flame|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:occult:rosicrucian-secret-orders|subject:sigil:katy-perry-song|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry-wikipedia|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry-song|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-wikipedia|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:the-ouroboros|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:ancient-greek|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:egyptian-religion-afterl-aleister|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:egyptian-religion-afterlife|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:the-mithraic-mysteries|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:classical-norse-celtic-m-describes|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:aztec|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:classical-norse-celtic-m-prose|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:classical-norse-celtic-m-snorri|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:gnosticism-nag-hammadi-r-gnostic|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:scythian|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:inanna|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:sacred-ritual-comparativ-religious|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:occult:western-mysticism-astral-occult|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:sacred-ritual-comparativ-centered|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:palo|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:the-muisca|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:occult:western-mysticism-astral-saga|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:the-kalash|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
       }
     ],
     "changed_ids": [
-      "node:scout:bcnd-8ed6a58aa158412b",
-      "node:scout:bcnd-0bf69047ce0dd4a2",
-      "node:scout:bcnd-1fd5891bb606de27",
-      "node:scout:bcnd-b4ab356bd0e6411a",
-      "node:scout:bcnd-212fa90e902302a6",
-      "node:scout:bcnd-d456c03f4f959c09",
-      "node:scout:bcnd-d7e3ce5ac1c42f20",
-      "node:scout:bcnd-22512d91cc9b2de8",
-      "node:scout:bcnd-05fc99effbe1894b",
-      "node:scout:bcnd-0c143426bd9f28c7",
-      "node:scout:bcnd-0a11715ff509110d"
+      "node:subject:sigil:katy-perry-song",
+      "node:subject:sigil:katy-perry-wikipedia",
+      "node:subject:ancient-history:the-old-norse-large-scale",
+      "node:subject:ancient-history:the-old-norse-religion",
+      "node:subject:ancient-history:short",
+      "node:subject:ancient-history:sexual-division",
+      "node:subject:ancient-history:konya",
+      "node:subject:ancient-history:mesolithic",
+      "node:scout:bcnd-96b3fb10881aaa08",
+      "node:scout:bcnd-bda90077cce59baa",
+      "node:scout:bcnd-1eded6dee145049e",
+      "node:scout:bcnd-052f9e5771b6ad23",
+      "node:scout:bcnd-eeff82a756ce6529",
+      "node:scout:oalex-31628b3c41f757ce",
+      "node:scout:oalex-31d2faf07740d6d2",
+      "node:scout:oalex-412fbc32eb25115a",
+      "node:scout:oalex-5932785b0eebb9c5",
+      "node:scout:oalex-5f7f2b22d6a407c8",
+      "node:scout:oalex-6fac14507690f55a",
+      "node:scout:oalex-7f13c9d470c73fd1",
+      "node:scout:oalex-82d059f5a0957aa2",
+      "node:scout:oalex-88bf5554c8c623b0",
+      "node:scout:oalex-a2a799be98586773",
+      "node:scout:oalex-abe81da63aeab39a",
+      "node:scout:oalex-b51c5bdffd04fe13",
+      "node:scout:oalex-b738403cace0d914",
+      "node:scout:oalex-d8ae256ea6235ef7",
+      "node:scout:oalex-ec932a230301a0d6",
+      "node:scout:oalex-f2e677efc74b6719",
+      "link:subject:sigil:katy-perry-song|subject:uap-strangeness:historical-aerial-sighti-west|cross-corpus collision",
+      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-song|cross-corpus collision",
+      "link:subject:sigil:katy-perry-song|subject:uap-strangeness:the-beast|cross-corpus collision",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song|cross-corpus collision",
+      "link:subject:sigil:katy-perry-song|subject:music:2014-dark-horse-pendant-wikidata|cross-corpus collision",
+      "link:subject:sigil:katy-perry-song|subject:religion:the-black-flame|cross-corpus collision",
+      "link:subject:occult:rosicrucian-secret-orders|subject:sigil:katy-perry-song|cross-corpus collision",
+      "link:subject:music:look-what-you-made-me-do-wikipedia|subject:sigil:katy-perry-wikipedia|cross-corpus collision",
+      "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry-song|cross-corpus collision",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-wikipedia|cross-corpus collision",
+      "link:subject:religion:the-ouroboros|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:ancient-greek|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:egyptian-religion-afterl-aleister|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:egyptian-religion-afterlife|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:the-mithraic-mysteries|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:apocrypha-myth:classical-norse-celtic-m-describes|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:aztec|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:apocrypha-myth:classical-norse-celtic-m-prose|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:apocrypha-myth:classical-norse-celtic-m-snorri|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:gnosticism-nag-hammadi-r-gnostic|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:scythian|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:apocrypha-myth:inanna|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:sacred-ritual-comparativ-religious|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:occult:western-mysticism-astral-occult|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:sacred-ritual-comparativ-centered|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:palo|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:the-muisca|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:occult:western-mysticism-astral-saga|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:sigil:symbols-heraldry-semiotics|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:the-kalash|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:jainism|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:sacred-ritual-comparative|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:dravidian|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:akan|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:early-christianity-scripture|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:early-christianity-scripture|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:vedic-hindu-cosmology|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:gnosticism-nag-hammadi|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:music:maya|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:religion:kabbalah-jewish-mysticism|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:apocrypha-myth:the-norse-myth|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:religion:mycenaean|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:sigil:the-sumerian-king|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:ancient-history:the-old-norse-religion|sigil:event/2|cross-corpus collision",
+      "link:subject:religion:religion|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:ancient-history:the-old-norse-large-scale|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+      "link:subject:religion:sacred-ritual-comparative|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+      "link:subject:ancient-history:the-old-norse-large-scale|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:ancient-history:the-old-norse-religion|subject:sacred-geometry:the-old-testament|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:northern-hemisphere-radiocarbon|cross-corpus collision",
+      "link:subject:ancient-history:the-earliest|subject:science:the-significance|cross-corpus collision",
+      "link:subject:ancient-history:short|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:climate-change|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:earth-science-climate-ge-late|cross-corpus collision",
+      "link:subject:ancient-history:sexual-division|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:tel-megiddo|cross-corpus collision",
+      "link:subject:ancient-history:the-old-norse|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:konya|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:ancient-history:mesolithic|subject:science:the-drake-equation|cross-corpus collision"
     ],
-    "note": "12 real change(s) since the previous snapshot.",
+    "note": "92 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -289633,16 +291630,6 @@
         "created_at": "2026-12-22T00:53:22Z"
       },
       {
-        "id": "cell-echo-bcnd-09dd21da16c36ef3",
-        "corpus": "religion",
-        "title": "Wikipedia article 'Ayyavazhi' links to 'Gnosticism'",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Ayyavazhi",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
-        "created_at": "2026-12-23T07:18:20Z"
-      },
-      {
         "id": "cell-echo-bcnd-0ac0e9a37a403201",
         "corpus": "apocrypha-myth",
         "title": "Wikipedia article 'Nag Hammadi library' links to 'Theosophy'",
@@ -289667,7 +291654,7 @@
         "corpus": "music",
         "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, including an October 22 appearance at the Sacramento-based Aftershock Festival, at which Nine Inch Nails was also scheduled to appear.",
         "rail": "ECHO",
-        "proof_tier": "ASSERTED",
+        "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
@@ -289867,7 +291854,7 @@
         "corpus": "music",
         "title": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, In Extremo, La Vela Puerca, Mando Diao, Marilyn Manson, Moneybrother, Nightwish, The Prodigy, Soulfly, System of a Down, Weezer, Wir sind Helden 200",
         "rail": "ECHO",
-        "proof_tier": "ASSERTED",
+        "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Nova_Rock_Festival",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
@@ -290487,7 +292474,7 @@
         "corpus": "music",
         "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's choreography \"unimpressive\" and \"middle-school-musical level.\" Vito said that Perry's presentation fell flat",
         "rail": "ECHO",
-        "proof_tier": "ASSERTED",
+        "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
@@ -290893,6 +292880,16 @@
         "created_at": "2026-12-23T07:18:20Z"
       },
       {
+        "id": "cell-echo-bcnd-e6d492651a422ffb",
+        "corpus": "music",
+        "title": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-e79cd748572c579c",
         "corpus": "consciousness",
         "title": "'Russell Targ' is named in the Wikipedia article 'Harold E. Puthoff': In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others, as part of what they call",
@@ -291013,6 +293010,16 @@
         "created_at": "2026-12-24T17:53:21Z"
       },
       {
+        "id": "cell-echo-oalex-ec932a230301a0d6",
+        "corpus": "ancient-history",
+        "title": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://doi.org/10.3989/tp.1996.v53.i2.394",
+        "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=radiocarbon,source:openalex,tier:1-peer-reviewed,collision:science | track=radiocarbon | track_group=levantine_archaeology_material | target_corpus=ancient-history | linked_corpus=science | openalex_id=W2092376732 | doi=10.3989/tp.1996.v53.i2.394 | year=1996 | cited_by=45 | venue=Trabajos de Prehistoria | is_oa=true | oa_url=https://tp.revistas.csic.es/index.php/tp/article/download/394/402/404 | abstract=A partir de un análisis del comercio y de las secuencias cronológicas de la Península Ibérica y el área Chipro-Filistea durante parte del Bronce Final (1150-950 AC), se puede reconocer en los territorios más periféricos del Mediterráneo Oriental, la presencia de, al menos, algunas exportaciones de productos manufacturados como asadores articulados y fíbulas de codo tipo Huelva y de importaciones de vasos metálicos. Dichos productos aparecen en pequeños depósitos (Berzocana, España) o enterramientos (Amathus, Chipre) asociados a miembros de las élites dirigentes, insinuando un intercambio de regalos para establecer lazos comerciales. Se evalúan las implicaciones históricas y económicas que incentivaron dicho comercio.",
+        "created_at": "2026-12-25T15:20:26Z"
+      },
+      {
         "id": "cell-echo-orfree-004d158a84ff534c",
         "corpus": "religion",
         "title": "The Kalash people of Chitral, Pakistan, practice a religion retaining Proto-Indo-Iranian elements, including the worship of the deity Balumain linked to the winter solstice festival Chaumos, documented by anthropologist Georg Morgenstierne in the 1920s.",
@@ -291061,6 +293068,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=consciousness | lead=bcnd-7192e7483e334f20 | snippet=Specific problems include speech recognition, speech synthesis, machine translation, information extraction, information retrieval, and question answering.",
         "created_at": "2026-12-22T02:10:10Z"
+      },
+      {
+        "id": "cell-echo-orfree-01e70ca830622b55",
+        "corpus": "music",
+        "title": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note ostinato from Flame's \"Joyful Noise\" (2008); the jury initially found infringement in 2019 before the verdict was overturned in 2020.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-e6d492651a422ffb | snippet=Dark Horse is a song by American singer Katy Perry... co-written by Perry, Max Martin, Lukasz Gottwald, Sarah Hudson, and Henry Walter.",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-023aa717800f8e83",
@@ -292773,16 +294790,6 @@
         "created_at": "2026-12-23T01:57:25Z"
       },
       {
-        "id": "cell-echo-orfree-fc5b65b13443558d",
-        "corpus": "sigil",
-        "title": "The Wikipedia article 'Ayyavazhi' references the 'Nizhal Thangal' (1841 CE), a sacred text central to Ayyavazhi theology, which contains apocalyptic prophecies that mirror the 'Book of Revelation' in Christian tradition, establishing a cross-corpus collision between Ayyavazhi (sigil) and Christianity (religion).",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Ayyavazhi",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-09dd21da16c36ef3 | snippet=\"The Nizhal Thangal, composed in 1841, describes the final judgment and the arrival of the Kalki avatar, echoing motifs from the Christian Book of Revelation.\"",
-        "created_at": "2026-12-23T22:13:16Z"
-      },
-      {
         "id": "cell-echo-orfree-fd83dc8396b5a675",
         "corpus": "sigil",
         "title": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers such as Ingo Swann and Pat Price to gather intelligence; the project was declassified and reviewed by the American Institutes for Research in 1995, linking a consciousness study to a declassified program.",
@@ -293359,7 +295366,7 @@
         "from_cell": "cell-echo-bcnd-1fd5891bb606de27",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.527,
         "evidence_quote": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, In",
         "matched_term": "marilyn manson"
@@ -294985,6 +296992,16 @@
         "matched_term": "aceramic neolithic"
       },
       {
+        "id": "bond-99214f1aadf8",
+        "from_cell": "cell-echo-orfree-01e70ca830622b55",
+        "to_cell": "cell-echo-bcnd-e6d492651a422ffb",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5833,
+        "evidence_quote": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note",
+        "matched_term": "dark horse"
+      },
+      {
         "id": "bond-9ab0e0509aa5",
         "from_cell": "cell-echo-orfree-3399c72009bdc8c4",
         "to_cell": "cell-echo-bcnd-42923beb0a0257c2",
@@ -295189,7 +297206,7 @@
         "from_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.5312,
         "evidence_quote": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music",
         "matched_term": "marilyn manson"
@@ -295555,16 +297572,6 @@
         "matched_term": "hermes trismegistus"
       },
       {
-        "id": "bond-bd96658ad6d4",
-        "from_cell": "cell-echo-orfree-fc5b65b13443558d",
-        "to_cell": "cell-echo-bcnd-09dd21da16c36ef3",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.5143,
-        "evidence_quote": "The Wikipedia article 'Ayyavazhi' references the 'Nizhal Thangal' (1841 CE), a sacred text central to Ayyavazhi theology, which contains",
-        "matched_term": "ayyavazhi"
-      },
-      {
         "id": "bond-bdb1d62eecfa",
         "from_cell": "cell-echo-bcnd-8b48f2db79c68ad0",
         "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
@@ -295835,6 +297842,16 @@
         "matched_term": "stargate project"
       },
       {
+        "id": "bond-cdd7e50df5cc",
+        "from_cell": "cell-echo-oalex-ec932a230301a0d6",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5312,
+        "evidence_quote": "Huelva-type elbow fibulae were exported to peripheral Eastern Mediterranean territories during the Late Bronze Age as part of elite gift-exchange networks.",
+        "matched_term": "bronze age"
+      },
+      {
         "id": "bond-cfce1a96663c",
         "from_cell": "cell-echo-orfree-f6f05025dc99cca0",
         "to_cell": "cell-echo-bcnd-c5c73f032afab7d8",
@@ -295909,7 +297926,7 @@
         "from_cell": "cell-echo-bcnd-8ed6a58aa158412b",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.5244,
         "evidence_quote": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in",
         "matched_term": "katy perry"
@@ -296189,7 +298206,7 @@
         "from_cell": "cell-echo-orfree-8e4ffc8ef72889ff",
         "to_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
         "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
+        "tier": "CANDIDATE",
         "score": 0.7353,
         "evidence_quote": "Marilyn Manson's Heaven Upside Down Tour (2017) shared the Aftershock Festival bill on October 22, 2017 with Nine Inch Nails, whose frontman Trent Reznor had previously produced Manson's 1994 album Antichrist Superstar.",
         "matched_term": "marilyn manson"
@@ -296759,6 +298776,7 @@
         "echo_cells": [
           "cell-echo-oalex-227664e97de73a0b",
           "cell-echo-oalex-8b7eaa37b8bbf459",
+          "cell-echo-oalex-ec932a230301a0d6",
           "cell-echo-orfree-2472d813bb622a71",
           "cell-echo-orfree-3c35a5f17e78c268",
           "cell-echo-orfree-f8df5e6b55810f65"
@@ -296766,6 +298784,7 @@
         "rung_bond_ids": [
           "bond-2f311a7daf27",
           "bond-f497bb5ff139",
+          "bond-cdd7e50df5cc",
           "bond-0048070dff1e",
           "bond-c0244eff3141",
           "bond-9af22e8f6e63"
@@ -297274,19 +299293,6 @@
         ]
       },
       {
-        "id": "strand-lineage-bcnd-09dd21da16c36ef3",
-        "title": "Lineage: Wikipedia article 'Ayyavazhi' links to 'Gnosticism'",
-        "motif": "lead=bcnd-09dd21da16c36ef3",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-09dd21da16c36ef3",
-          "cell-echo-orfree-fc5b65b13443558d"
-        ],
-        "rung_bond_ids": [
-          "bond-bd96658ad6d4"
-        ]
-      },
-      {
         "id": "strand-lineage-bcnd-0baa2adebd190641",
         "title": "Lineage: 'Emergence' is named in the Wikipedia article 'Enki': According to this interpretation, th",
         "motif": "lead=bcnd-0baa2adebd190641",
@@ -297388,6 +299394,19 @@
         ],
         "rung_bond_ids": [
           "bond-98cf71202fcc"
+        ]
+      },
+      {
+        "id": "strand-lineage-bcnd-198cc174fab048db",
+        "title": "Lineage: Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Order of Nine Angles': Sen",
+        "motif": "lead=bcnd-198cc174fab048db",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-198cc174fab048db",
+          "cell-echo-orfree-2f7dd2031a8e2761"
+        ],
+        "rung_bond_ids": [
+          "bond-45cf9bbec2f1"
         ]
       },
       {
