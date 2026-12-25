@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T10:47:04Z",
-  "generated_at_et": "2026-12-25 5:47 AM ET",
+  "generated_at_utc": "2026-12-25T11:00:11Z",
+  "generated_at_et": "2026-12-25 6:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "4130ff9af78df0f5f6707964e58814fda10574c416b9fba66f246a08befeb476",
+    "corpus_web.db": "1a8715ac7ea660cc11aa082f4e7de04900e42580bdd4d8ebb32770325c34251b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 826
+          "value": 828
         },
         {
           "label": "Drill-down nodes",
-          "value": 999
+          "value": 1003
         }
       ],
       "candidates_targeted": 2454
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 559
+          "value": 561
         },
         {
           "label": "Drill-down nodes",
-          "value": 662
+          "value": 664
         }
       ],
       "candidates_targeted": 1963
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23757,
-    "web_candidates_ungraded": 7210,
+    "web_candidates_ungraded": 7091,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1784,8 +1784,8 @@
       "retired-source-archive (routed into topical corpora)": 1376
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T10:38:42Z",
-    "web_scout_facts_total": 7769,
-    "web_scout_facts_graded": 7768,
+    "web_scout_facts_total": 7773,
+    "web_scout_facts_graded": 7772,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -79752,6 +79752,46 @@
       "graded_at": "2026-12-25T10:22:09Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Shamanism"
+    },
+    {
+      "id": "odm-1e3816965b8ff7fb",
+      "title": "Historiography of early Christianity",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T10:48:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Historiography_of_early_Christianity"
+    },
+    {
+      "id": "odm-7b018d288fe3e0ce",
+      "title": "Second Treatise of the Great Seth",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T10:48:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth"
+    },
+    {
+      "id": "odm-eab1ceb67e2c6046",
+      "title": "Bosque River",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T10:48:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Bosque_River"
+    },
+    {
+      "id": "odm-efca67671d11c2a4",
+      "title": "Loftus, North Yorkshire",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T10:48:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Loftus%2C_North_Yorkshire"
     }
   ],
   "recent_candidates": [
@@ -80083,8 +80123,8 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11696,
-      "cells": 788,
+      "nodes": 11702,
+      "cells": 790,
       "links": 3850,
       "cross_links": 3756,
       "internal_links": 94,
@@ -80108,9 +80148,9 @@
         "religion": 1574,
         "occult": 1303,
         "consciousness": 619,
-        "ancient-history": 999,
+        "ancient-history": 1003,
         "uap-strangeness": 486,
-        "apocrypha-myth": 662,
+        "apocrypha-myth": 664,
         "sacred-geometry": 382,
         "deep-history": 427
       }
@@ -110266,7 +110306,9 @@
           "subject:ancient-history:castlerigg",
           "subject:ancient-history:welsh",
           "subject:ancient-history:sierra-madre",
-          "subject:ancient-history:moloch"
+          "subject:ancient-history:moloch",
+          "subject:ancient-history:bosque-river",
+          "subject:ancient-history:loftus"
         ]
       },
       {
@@ -114505,7 +114547,9 @@
           "scout:bcnd-ecd8a9e3f98041b3",
           "scout:bcnd-85faf07cc330bc41",
           "scout:odm-14f664e9daf32371",
-          "scout:orfree-4c32c659bf627dc2"
+          "scout:orfree-4c32c659bf627dc2",
+          "scout:odm-1e3816965b8ff7fb",
+          "scout:odm-7b018d288fe3e0ce"
         ]
       },
       {
@@ -140932,6 +140976,30 @@
         ]
       },
       {
+        "id": "subject:ancient-history:bosque-river",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Bosque River",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:bosque-river",
+        "children": [
+          "scout:odm-eab1ceb67e2c6046"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:loftus",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Loftus",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:loftus",
+        "children": [
+          "scout:odm-efca67671d11c2a4"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -152689,6 +152757,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-80837acb0ca4657c",
         "url": "https://doi.org/10.1093/eic/iii.4.470"
+      },
+      {
+        "id": "scout:odm-1e3816965b8ff7fb",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Historiography of early Christianity",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-1e3816965b8ff7fb",
+        "url": "https://en.wikipedia.org/wiki/Historiography_of_early_Christianity"
+      },
+      {
+        "id": "scout:odm-7b018d288fe3e0ce",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Second Treatise of the Great Seth",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7b018d288fe3e0ce",
+        "url": "https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -219052,6 +219142,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-0151425569f95116",
         "url": "https://doi.org/10.83842/f5etpf14"
+      },
+      {
+        "id": "scout:odm-eab1ceb67e2c6046",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Bosque River",
+        "parent": "subject:ancient-history:bosque-river",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-eab1ceb67e2c6046",
+        "url": "https://en.wikipedia.org/wiki/Bosque_River"
+      },
+      {
+        "id": "scout:odm-efca67671d11c2a4",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Loftus, North Yorkshire",
+        "parent": "subject:ancient-history:loftus",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-efca67671d11c2a4",
+        "url": "https://en.wikipedia.org/wiki/Loftus%2C_North_Yorkshire"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -285718,7 +285830,7 @@
     }
   },
   "living_doctrine": {
-    "subjects": 511,
+    "subjects": 513,
     "micro_corpora": 1119,
     "sub_corpora": 291,
     "micro_corpora_promoted": 1409,
@@ -285727,7 +285839,7 @@
     "cross_corpus_edges": 3782,
     "cross_corpus_edges_candidate": 3774,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T10:37:07Z"
+    "last_growth_at": "2026-12-25T10:57:12Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -285736,25 +285848,25 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1715,
-    "graded_scout_fact_nodes_added": 7765,
-    "graded_scout_fact_nodes_nested": 7749,
+    "living_doctrine_nodes_added": 1717,
+    "graded_scout_fact_nodes_added": 7769,
+    "graded_scout_fact_nodes_nested": 7753,
     "living_collision_links_added": 3728,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 5:47 AM ET",
-    "previous_snapshot_et": "2026-12-25 5:30 AM ET",
-    "next_scheduled_et": "2026-12-25 6:00 AM ET",
+    "last_pulse_et": "2026-12-25 6:00 AM ET",
+    "previous_snapshot_et": "2026-12-25 5:47 AM ET",
+    "next_scheduled_et": "2026-12-25 6:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 6,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
-      "new_subjects": 0,
+      "total_changes": 6,
+      "new_subjects": 2,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
@@ -285762,16 +285874,63 @@
     },
     "recent_mutations": [
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 23751,
-        "to": 23757
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:ancient-history:bosque-river",
+        "label": "Bosque River",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:ancient-history:loftus",
+        "label": "Loftus",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-1e3816965b8ff7fb",
+        "label": "Historiography of early Christianity",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-7b018d288fe3e0ce",
+        "label": "Second Treatise of the Great Seth",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-eab1ceb67e2c6046",
+        "label": "Bosque River",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-efca67671d11c2a4",
+        "label": "Loftus, North Yorkshire",
+        "tier": null,
+        "value": null
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:subject:ancient-history:bosque-river",
+      "node:subject:ancient-history:loftus",
+      "node:scout:odm-1e3816965b8ff7fb",
+      "node:scout:odm-7b018d288fe3e0ce",
+      "node:scout:odm-eab1ceb67e2c6046",
+      "node:scout:odm-efca67671d11c2a4"
+    ],
+    "note": "6 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -285823,16 +285982,6 @@
         "source_url": null,
         "summary": "",
         "created_at": "2026-12-19T20:38:43-05:00"
-      },
-      {
-        "id": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "corpus": "religion",
-        "title": "Hop-2 bridge 'Serbian Orthodox Church' links to 'Emergence' on Wikipedia: Metropolitanate of Belgrade The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/Serbian_Orthodox_Church",
-        "summary": "The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality of Serbia after 1815, when the Eastern Orthodoxy became increasingly associated with the politics of the region.",
-        "created_at": "2026-12-23T13:26:30Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
@@ -286173,6 +286322,16 @@
         "source_url": "https://en.wikipedia.org/wiki/List_of_Equinox_episodes",
         "summary": "An Equinox documentary episode featured SRI researchers Targ and Puthoff, remote viewer Ingo Swann, and the Fort Meade Stargate Project.",
         "created_at": "2026-12-25T02:22:39Z"
+      },
+      {
+        "id": "cell-anchor-scout-fact-orfree-c7e940c67696c24b",
+        "corpus": "apocrypha-myth",
+        "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gospel of Philip, a Gnostic text that describes the 'bridal chamber' and sacred marriage symbolism, which connects to sigil corpus through",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+        "summary": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gnostic Gospel of Philip describing bridal chamber and sacred marriage symbolism.",
+        "created_at": "2026-12-24T19:57:43Z"
       },
       {
         "id": "cell-echo-bcnd-0115dc05fec57c1e",
@@ -288685,16 +288844,6 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
-        "id": "cell-echo-orfree-81de63e31a510849",
-        "corpus": "religion",
-        "title": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to papal and Orthodox ecclesiastical recognition.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-9648fd5ef41e3b4f | snippet=Stefan took advantage and obtained the royal crown from the Pope in 1217. In Byzantium, Sava managed to secure autocephaly (independence)",
-        "created_at": "2026-12-25T05:45:49Z"
-      },
-      {
         "id": "cell-echo-orfree-82b684d5b391756c",
         "corpus": "occult",
         "title": "Chaos magic was formalized in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' (1978) and the founding of the Illuminates of Thanateros (IOT) in 1987, linking occult practice to a specific historical and geographical context.",
@@ -289213,6 +289362,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-e79cd748572c579c | snippet=In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others",
         "created_at": "2026-12-23T10:16:35Z"
+      },
+      {
+        "id": "cell-echo-orfree-e1e471a4a646f063",
+        "corpus": "sigil",
+        "title": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gnostic Gospel of Thomas, a Coptic text dated to the 3rd-4th century CE that records sayings attributed to Jesus outside the canonical New Testament.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=apocrypha-myth | lead=bcnd-ecc739dc982fa99e | snippet=The Nag Hammadi library is a collection of early Christian and Gnostic texts discovered near the Upper Egyptian town of Nag Hammadi in 1945.",
+        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-e1ff341b7249d38f",
@@ -290177,16 +290336,6 @@
         "matched_term": "liddell macgregor"
       },
       {
-        "id": "bond-3394e310e6fc",
-        "from_cell": "cell-echo-orfree-41af83e15b3736dd",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5326,
-        "evidence_quote": "In 1203, Pope Innocent III proclaimed Tarnovo Archbishop Vassily Primate of Bulgaria and Walachia, uniting the Bulgarian Orthodox Church with Rome for over two decades.",
-        "matched_term": "orthodox church"
-      },
-      {
         "id": "bond-33b6ce75327e",
         "from_cell": "cell-echo-bcnd-1cc5422c64d8db5b",
         "to_cell": "cell-echo-bcnd-2e27c1b88185e2e9",
@@ -290977,6 +291126,16 @@
         "matched_term": "near east"
       },
       {
+        "id": "bond-6cb279ea8f5e",
+        "from_cell": "cell-echo-orfree-c7e940c67696c24b",
+        "to_cell": "cell-anchor-scout-fact-orfree-c7e940c67696c24b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.8167,
+        "evidence_quote": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gnostic Gospel of Philip describing bridal chamber and sacred marriage symbolism.",
+        "matched_term": "gnostic gospel"
+      },
+      {
         "id": "bond-6d4c18e9f7b5",
         "from_cell": "cell-echo-orfree-1ecd232ac2612b1c",
         "to_cell": "cell-anchor-scout-fact-bcnd-025fbc4108fc3680",
@@ -291025,6 +291184,16 @@
         "score": 0.5227,
         "evidence_quote": "York Times published a story about the Advanced Aerospace Threat Identification Program, a Defense Intelligence Agency program to study \"unidentified aerial phenomenon\" The program's director, Luis Elizondo claimed",
         "matched_term": "intelligence agency"
+      },
+      {
+        "id": "bond-70525f82dc38",
+        "from_cell": "cell-echo-orfree-e1e471a4a646f063",
+        "to_cell": "cell-anchor-scout-fact-orfree-c7e940c67696c24b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.6216,
+        "evidence_quote": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gnostic Gospel of Thomas, a Coptic text dated to the 3rd-4th century CE that records sayings attributed to Jesus",
+        "matched_term": "gnostic gospel"
       },
       {
         "id": "bond-70a184ed77fc",
@@ -291267,16 +291436,6 @@
         "matched_term": "defense intelligence"
       },
       {
-        "id": "bond-7d1016c58472",
-        "from_cell": "cell-echo-bcnd-3a6516cd2c5d0d98",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5441,
-        "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo",
-        "matched_term": "orthodox church"
-      },
-      {
         "id": "bond-7ff904669507",
         "from_cell": "cell-echo-orfree-2eea85ae061c9a97",
         "to_cell": "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
@@ -291315,16 +291474,6 @@
         "score": 0.5455,
         "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo Archbishop Vassily \"Primate and",
         "matched_term": "catholic church"
-      },
-      {
-        "id": "bond-8241c3edef29",
-        "from_cell": "cell-echo-orfree-81de63e31a510849",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5319,
-        "evidence_quote": "obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to",
-        "matched_term": "orthodox church"
       },
       {
         "id": "bond-824bb9109a59",
@@ -291997,16 +292146,6 @@
         "matched_term": "antichrist superstar"
       },
       {
-        "id": "bond-adacf3381a97",
-        "from_cell": "cell-echo-orfree-00812d735563e110",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5333,
-        "evidence_quote": "The deuterocanonical books are books and passages considered by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East to be canonical books of the",
-        "matched_term": "orthodox church"
-      },
-      {
         "id": "bond-b12a97275c10",
         "from_cell": "cell-echo-bcnd-3a6516cd2c5d0d98",
         "to_cell": "cell-anchor-scout-fact-bcnd-85e3b3ddfbd4ab8e",
@@ -292205,16 +292344,6 @@
         "score": 0.5208,
         "evidence_quote": "Hop-2 bridge 'Living Colour' links to 'Robert Johnson' on Wikipedia: \"Shade is the sound of a band coming to terms with its shadows and light, From the",
         "matched_term": "robert johnson"
-      },
-      {
-        "id": "bond-bc901df15d2b",
-        "from_cell": "cell-echo-orfree-2d30666408b335f6",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.53,
-        "evidence_quote": "The deuterocanonical books are books and passages considered canonical by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East.",
-        "matched_term": "orthodox church"
       },
       {
         "id": "bond-bcc5911d8027",
@@ -292595,16 +292724,6 @@
         "score": 0.6471,
         "evidence_quote": "the Pentagon’s Advanced Aerospace Threat Identification Program (AATIP, 2007–2012) run by the Defense Intelligence Agency.",
         "matched_term": "defense intelligence"
-      },
-      {
-        "id": "bond-d1760fc034e5",
-        "from_cell": "cell-echo-orfree-00a704df0577da50",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5189,
-        "evidence_quote": "The Russian Orthodox Church traces its origins to the Christianization of Kievan Rus' under Vladimir the Great in 988 CE,",
-        "matched_term": "orthodox church"
       },
       {
         "id": "bond-d27b3cb59f1c",
@@ -293544,6 +293663,22 @@
         ]
       },
       {
+        "id": "strand-gnostic-gospel",
+        "title": "Motif: gnostic gospel",
+        "motif": "gnostic gospel",
+        "anchor_cells": [
+          "cell-anchor-scout-fact-orfree-c7e940c67696c24b"
+        ],
+        "echo_cells": [
+          "cell-echo-orfree-c7e940c67696c24b",
+          "cell-echo-orfree-e1e471a4a646f063"
+        ],
+        "rung_bond_ids": [
+          "bond-6cb279ea8f5e",
+          "bond-70525f82dc38"
+        ]
+      },
+      {
         "id": "strand-golden-dawn",
         "title": "Motif: golden dawn",
         "motif": "golden dawn",
@@ -294198,30 +294333,6 @@
           "bond-3c1d0e5cdd78",
           "bond-d3f6526799fa",
           "bond-698eae5cb9b0"
-        ]
-      },
-      {
-        "id": "strand-orthodox-church",
-        "title": "Motif: orthodox church",
-        "motif": "orthodox church",
-        "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-3a6516cd2c5d0d98",
-          "cell-echo-orfree-00812d735563e110",
-          "cell-echo-orfree-00a704df0577da50",
-          "cell-echo-orfree-2d30666408b335f6",
-          "cell-echo-orfree-41af83e15b3736dd",
-          "cell-echo-orfree-81de63e31a510849"
-        ],
-        "rung_bond_ids": [
-          "bond-7d1016c58472",
-          "bond-adacf3381a97",
-          "bond-d1760fc034e5",
-          "bond-bc901df15d2b",
-          "bond-3394e310e6fc",
-          "bond-8241c3edef29"
         ]
       },
       {
