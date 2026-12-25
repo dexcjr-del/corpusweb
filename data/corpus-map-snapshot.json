@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T15:00:22Z",
-  "generated_at_et": "2026-12-25 10:00 AM ET",
+  "generated_at_utc": "2026-12-25T15:30:26Z",
+  "generated_at_et": "2026-12-25 10:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "d06d642b6d7ca92aec16097d3905823881e082a9dee678939f0f5a869e3adcb8",
+    "corpus_web.db": "ae5037f42dd3983c2f3b7223e5fd93f06738f3b2b97a3a33ac71ad9fc404f4a5",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1272
+      "candidates_targeted": 1277
     },
     {
       "id": "history",
@@ -481,7 +481,7 @@
           "value": 1007
         }
       ],
-      "candidates_targeted": 2470
+      "candidates_targeted": 2494
     },
     {
       "id": "uap-strangeness",
@@ -1746,13 +1746,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23884,
-    "web_candidates_ungraded": 7101,
+    "web_candidates_total": 23913,
+    "web_candidates_ungraded": 7149,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
-      "openalex_biblical_science": 546,
+      "openalex_biblical_science": 575,
       "openrouter_free_intake": 6675,
       "oracle_discovery_mission": 8185,
       "owner_research_intake": 10,
@@ -1762,14 +1762,14 @@
       "unassigned": 1084,
       "music": 2739,
       "sigil": 1443,
-      "science": 1272,
+      "science": 1277,
       "silas": 38,
       "half-life": 589,
       "religion": 3558,
       "occult": 2436,
       "technology": 4,
       "consciousness": 1827,
-      "ancient-history": 2470,
+      "ancient-history": 2494,
       "sacred-geometry": 809,
       "apocrypha-myth": 1992,
       "deep-history": 1196,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 4,
       "retired-source-archive (routed into topical corpora)": 1382
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T13:49:47Z",
-    "web_scout_facts_total": 7877,
-    "web_scout_facts_graded": 7876,
+    "web_candidates_latest_ingest_utc": "2026-12-25T15:20:26Z",
+    "web_scout_facts_total": 7888,
+    "web_scout_facts_graded": 7887,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -80837,9 +80837,409 @@
       "graded_at": "2026-12-25T14:45:27Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Outside_Tour"
+    },
+    {
+      "id": "bcnd-8ed6a58aa158412b",
+      "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's choreo",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour"
+    },
+    {
+      "id": "bcnd-0bf69047ce0dd4a2",
+      "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, including an October 22 appearance at the Sa",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+    },
+    {
+      "id": "bcnd-1fd5891bb606de27",
+      "title": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, In Extremo, La Vela Puerca, Mando Diao, ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nova_Rock_Festival"
+    },
+    {
+      "id": "bcnd-b4ab356bd0e6411a",
+      "title": "Hop-2 bridge 'Born This Way (album)' links to 'Taylor Swift' on Wikipedia: Gaga was the fifth woman to sell one million copies in a week, after Whitney Houston (The Bodyguard Soundtrack, 1992), Britney Spears (Oops!...I ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Born_This_Way_%28album%29"
+    },
+    {
+      "id": "bcnd-212fa90e902302a6",
+      "title": "Wikipedia article 'Jay-Z' links to 'Linkin Park'; context: In 2004, Jay-Z collaborated with rock group Linkin Park, in which they released their collaborative remix EP Collision Course, which featured mashups of both art",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jay-Z"
+    },
+    {
+      "id": "bcnd-d456c03f4f959c09",
+      "title": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Lady Gaga': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spending, not including the money spent on ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Impact_of_the_Eras_Tour"
+    },
+    {
+      "id": "bcnd-d7e3ce5ac1c42f20",
+      "title": "Hop-2 bridge 'Artists Against AIDS Worldwide' links to 'Limp Bizkit' on Wikipedia: Jermaine Dupri and Bono produced the radio single version, whose performers included Destiny's Child, Backstreet Boys, Britney Spears, Ch",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/What%27s_Going_On_%28song%29"
+    },
+    {
+      "id": "bcnd-22512d91cc9b2de8",
+      "title": "Hop-2 bridge 'Juicy J' links to 'Katy Perry' on Wikipedia: In the following two years, he made guest appearances on the hit singles \"23\" by Mike Will Made It, \"I Don't Mind\" by Usher, \"She Knows\" by Ne-Yo, and the Grammy",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:01:31Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Juicy_J"
+    },
+    {
+      "id": "bcnd-05fc99effbe1894b",
+      "title": "Wikidata Q261 states 'Linkin Park' influenced by 'Jane's Addiction' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:15:48Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-0c143426bd9f28c7",
+      "title": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Linkin Park'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:15:48Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/On_the_Run_II_Tour"
+    },
+    {
+      "id": "bcnd-0a11715ff509110d",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Pantera' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T15:15:48Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "oalex-5932785b0eebb9c5",
+      "title": "The origins of saddles and riding technology in East Asia: discoveries from the Mongolian Altai",
+      "url": "https://doi.org/10.15184/aqy.2023.172",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-b51c5bdffd04fe13",
+      "title": "A landscape-oriented approach to urbanisation and early state formation on the Konya and Karaman plains, Turkey",
+      "url": "https://doi.org/10.1017/s0066154620000034",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-e3b80126e08ffebc",
+      "title": "The eastern part of the Fertile Crescent concealed an unexpected route of olive (Olea europaea L.) differentiation",
+      "url": "https://doi.org/10.1093/aob/mcx027",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-31628b3c41f757ce",
+      "title": "Radiocarbon Dating in Near-Eastern Contexts: Confusion and Quality Control",
+      "url": "https://doi.org/10.1017/s0033822200038455",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-e59dcbf30763ce1d",
+      "title": "Multiproxy study of 7500-year-old wooden sickles from the Lakeshore Village of La Marmotta, Italy",
+      "url": "https://doi.org/10.1038/s41598-022-18597-8",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-fffef715a7f899b8",
+      "title": "Reconstructing genetic histories and social organisation in Neolithic and Bronze Age Croatia",
+      "url": "https://doi.org/10.1038/s41598-021-94932-9",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-5f7f2b22d6a407c8",
+      "title": "Short-term occupations at high elevation during the Middle Paleolithic at Kalavan 2 (Republic of Armenia)",
+      "url": "https://doi.org/10.1371/journal.pone.0245700",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-6fac14507690f55a",
+      "title": "Climate change and water management in the biblical city of Dan",
+      "url": "https://doi.org/10.1126/sciadv.1700954",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-7f13c9d470c73fd1",
+      "title": "Revisiting Late Bronze Age oxhide ingots: meanings, questions and perspectives",
+      "url": "https://openalex.org/W2614789077",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-c8440ad253db5860",
+      "title": "Further work at Kilise Tepe, 2007-2011: refining the Bronze to Iron Age transition",
+      "url": "https://doi.org/10.1017/s0066154614000076",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-f2e677efc74b6719",
+      "title": "Mesolithic cremations as secondary mortuary practices at Vlasac (Serbia)",
+      "url": "https://doi.org/10.4312/dp.36.16",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-412fbc32eb25115a",
+      "title": "The earliest Neolithic complex in Siberia: the Ust-Karenga 12 site and its significance for the Neolithisation process in Eurasia",
+      "url": "https://doi.org/10.4312/dp.34.2",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-82d059f5a0957aa2",
+      "title": "A sexual division of labour at the start of agriculture? A multi-proxy comparison through grave good stone tool technological and use-wear analysis",
+      "url": "https://doi.org/10.1371/journal.pone.0249130",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-e82eb404bcb3c50c",
+      "title": "Paleolithic occupations of the Göllü Dağ, Central Anatolia, Turkey",
+      "url": "https://doi.org/10.1179/2042458215y.0000000020",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-abe81da63aeab39a",
+      "title": "Characterization of Contexts for Radiocarbon Dating: Results from the Early Iron Age at Tell Es-Safi/Gath, Israel",
+      "url": "https://doi.org/10.1017/s0033822200047159",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-ec932a230301a0d6",
+      "title": "La conexión Levantino-Chipriota. Indicios de comercio Atlántico con el Mediterráneo Oriental durante el Bronce Final (1150-950 a.C.)",
+      "url": "https://doi.org/10.3989/tp.1996.v53.i2.394",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-e0a17a5b6f411ec7",
+      "title": "8,000 years of climate, vegetation, fire and land-use dynamics in the thermo-mediterranean vegetation belt of northern Sardinia (Italy)",
+      "url": "https://doi.org/10.1007/s00334-021-00832-3",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-db8c82d1f632803e",
+      "title": "Beyond megadrought and collapse in the Northern Levant: The chronology of Tell Tayinat and two historical inflection episodes, around 4.2ka BP, and following 3.2ka BP",
+      "url": "https://doi.org/10.1371/journal.pone.0240799",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-002a1ad387200ddc",
+      "title": "Annual Variation in Atmospheric 14C Between 1700 BC and 1480 BC",
+      "url": "https://doi.org/10.1017/rdc.2020.14",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-88bf5554c8c623b0",
+      "title": "Metalworking at Megiddo during the Late Bronze and Iron Ages",
+      "url": "https://doi.org/10.1086/690635",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-b738403cace0d914",
+      "title": "Chronology of the Early Pre-Pottery Neolithic Settlement Tell Qaramel, Northern Syria, in the Light of Radiocarbon Dating",
+      "url": "https://doi.org/10.1017/s0033822200056083",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-31d2faf07740d6d2",
+      "title": "British Museum Natural Radiocarbon Measurements XIV",
+      "url": "https://doi.org/10.1017/s0033822200005142",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-a2a799be98586773",
+      "title": "7,200 years old constructions and mudbrick technology: The evidence from Tel Tsaf, Jordan Valley, Israel",
+      "url": "https://doi.org/10.1371/journal.pone.0227288",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-d8ae256ea6235ef7",
+      "title": "Aggressive or funerary cannibalism? Skull‐cup and human bone manipulation in Cueva de El Toro (Early Neolithic, southern Iberia)",
+      "url": "https://doi.org/10.1002/ajpa.23805",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:26Z"
+    },
+    {
+      "id": "oalex-b60aeb3b90937702",
+      "title": "Impact of climate change on the transition of Neanderthals to modern humans in Europe",
+      "url": "https://doi.org/10.1073/pnas.1808647115",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:24Z"
+    },
+    {
+      "id": "oalex-d6f35df2fc931fc4",
+      "title": "African climate response to orbital and glacial forcing in 140,000-y simulation with implications for early modern human environments",
+      "url": "https://doi.org/10.1073/pnas.1917673117",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:24Z"
+    },
+    {
+      "id": "oalex-939e48a47ddd272a",
+      "title": "The 4.2 ka BP event in the Levant",
+      "url": "https://doi.org/10.5194/cp-14-1529-2018",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:24Z"
+    },
+    {
+      "id": "oalex-8524e465ba96ddeb",
+      "title": "The history of olive cultivation in the southern Levant",
+      "url": "https://doi.org/10.3389/fpls.2023.1131557",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:24Z"
+    },
+    {
+      "id": "oalex-ad2fc7f355779c07",
+      "title": "Reversed Holocene temperature–moisture relationship in the Horn of Africa",
+      "url": "https://doi.org/10.1038/s41586-023-06272-5",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T15:20:24Z"
+    },
     {
       "id": "odm-cede0fd8e265bbd9",
       "title": "Shamanism",
@@ -80849,176 +81249,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-b81ce0cdfa81a04e",
-      "title": "On the Pathology of Symbolic Consciousness",
-      "url": "https://doi.org/10.4324/9780429282508-12",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-b7819c089f4001e3",
-      "title": "Symbolic political exploitation in George Orwell’s Animal Farm",
-      "url": "https://doi.org/10.5958/2454-1753.2021.00015.5",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-54e0af211875f444",
-      "title": "Positivism",
-      "url": "https://en.wikipedia.org/wiki/Positivism",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-994bd26923328ddf",
-      "title": "Academic study of new religious movements",
-      "url": "https://en.wikipedia.org/wiki/Academic_study_of_new_religious_movements",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-5784bc182ba5d4ae",
-      "title": "Codes as Archives: Historical Legal Sources and Codification Methods in China",
-      "url": "https://doi.org/10.83842/9c7ze932",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-39f7554f0fd79e0a",
-      "title": "Religious Freedom without Religious Jurisdiction: Islamic Law and the Secular Korean State",
-      "url": "https://doi.org/10.83842/tf07rm75",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:49:47Z"
-    },
-    {
-      "id": "odm-fd7b1f8a6f9f66e0",
-      "title": "Timeline of scientific discoveries",
-      "url": "https://en.wikipedia.org/wiki/Timeline_of_scientific_discoveries",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-758c7992733cb980",
-      "title": "Pseudoscientific metrology",
-      "url": "https://en.wikipedia.org/wiki/Pseudoscientific_metrology",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-c79cdf227b17819d",
-      "title": "Supplemental Information 4: Peer-reviewed and non-peer-reviewed publication sources analysed in the current paper containing studies in the Conservation Evidence database.",
-      "url": "https://doi.org/10.7717/peerj.12245/supp-4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-8a3d42e3e0e5929c",
-      "title": "Sacred landscapes for frontline services and institutional choice in Lesotho: postdoctoral evidence",
-      "url": "https://doi.org/10.83842/sqh8c632",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-59225bae905cc9db",
-      "title": "Scholarly peer review",
-      "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "time",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-16945e9ba1ca2499",
-      "title": "Educational neuroscience",
-      "url": "https://en.wikipedia.org/wiki/Educational_neuroscience",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "time",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-1c44d6d3bf194334",
-      "title": "Caught in Circular Time: Spatiotemporal Narrative Concerns in Cloum McCann’s Let the Great World Spin",
-      "url": "https://doi.org/10.21608/ttaip.2019.123717",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "time",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-ab314f115b8b2cb7",
-      "title": "Figure 3: Publication delay in years for all studies of interventions published in the peer-reviewed and non-peer-reviewed literature.",
-      "url": "https://doi.org/10.7717/peerj.12245/fig-3",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "time",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-e77aa0cdc87e9fae",
-      "title": "2021 in science",
-      "url": "https://en.wikipedia.org/wiki/2021_in_science",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "peer-reviewed",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-0cb2984778a3412e",
-      "title": "2023 in science",
-      "url": "https://en.wikipedia.org/wiki/2023_in_science",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "peer-reviewed",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
-    },
-    {
-      "id": "odm-e78da06724ba6e84",
-      "title": "Beyond Nuts and Bolts: High Strangeness, Absurdity, and Vallée’s Control-System Hypothesis in UAP Research",
-      "url": "https://doi.org/10.59661/001c.164489",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "peer-reviewed",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T13:44:39Z"
     }
   ],
   "discovery_engine": {
@@ -81058,7 +81288,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11827,
+      "nodes": 11838,
       "cells": 800,
       "links": 3877,
       "cross_links": 3783,
@@ -81073,7 +81303,7 @@
         "silas": 213,
         "science": 854,
         "history": 271,
-        "music": 1463,
+        "music": 1474,
         "sigil": 825,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -116180,7 +116410,11 @@
           "scout:bcnd-b64f22831be2009b",
           "scout:bcnd-4108366ebb1ecaf4",
           "scout:bcnd-62f43cac21a6153a",
-          "scout:bcnd-83272ac148df94eb"
+          "scout:bcnd-83272ac148df94eb",
+          "scout:bcnd-8ed6a58aa158412b",
+          "scout:bcnd-d456c03f4f959c09",
+          "scout:bcnd-22512d91cc9b2de8",
+          "scout:bcnd-0c143426bd9f28c7"
         ]
       },
       {
@@ -117140,7 +117374,11 @@
           "scout:bcnd-aad1eed95da2de5a",
           "scout:bcnd-fa6b43ee89d7da1c",
           "scout:bcnd-fa6ba3f02ae93e9e",
-          "scout:bcnd-a9844575c544639e"
+          "scout:bcnd-a9844575c544639e",
+          "scout:bcnd-0bf69047ce0dd4a2",
+          "scout:bcnd-1fd5891bb606de27",
+          "scout:bcnd-b4ab356bd0e6411a",
+          "scout:bcnd-212fa90e902302a6"
         ]
       },
       {
@@ -121640,7 +121878,8 @@
           "scout:bcnd-e1d6053223336f97",
           "scout:bcnd-d9f198e98b6cd6bc",
           "scout:bcnd-da28146f3714ac61",
-          "scout:bcnd-2239d22ed3691c85"
+          "scout:bcnd-2239d22ed3691c85",
+          "scout:bcnd-05fc99effbe1894b"
         ]
       },
       {
@@ -127979,7 +128218,8 @@
           "scout:bcnd-8910b6d52007a7a4",
           "scout:bcnd-999f55be3da6637d",
           "scout:bcnd-4948193f599f8551",
-          "scout:bcnd-3fb98100577b5b4f"
+          "scout:bcnd-3fb98100577b5b4f",
+          "scout:bcnd-d7e3ce5ac1c42f20"
         ]
       },
       {
@@ -136235,7 +136475,8 @@
           "scout:bcnd-a0901b1746437854",
           "scout:bcnd-0e802510f18f010f",
           "scout:bcnd-10de15bf61120cf9",
-          "scout:bcnd-1ab5a383a9d69c27"
+          "scout:bcnd-1ab5a383a9d69c27",
+          "scout:bcnd-0a11715ff509110d"
         ]
       },
       {
@@ -189105,6 +189346,127 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a9844575c544639e",
         "url": "https://en.wikipedia.org/wiki/Outside_Tour"
+      },
+      {
+        "id": "scout:bcnd-8ed6a58aa158412b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito o",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8ed6a58aa158412b",
+        "url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour"
+      },
+      {
+        "id": "scout:bcnd-0bf69047ce0dd4a2",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, incl",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0bf69047ce0dd4a2",
+        "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+      },
+      {
+        "id": "scout:bcnd-1fd5891bb606de27",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1fd5891bb606de27",
+        "url": "https://en.wikipedia.org/wiki/Nova_Rock_Festival"
+      },
+      {
+        "id": "scout:bcnd-b4ab356bd0e6411a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Born This Way (album)' links to 'Taylor Swift' on Wikipedia: Gaga was the fifth woman to sell one million copies in a week, after Whitney Houston (The Bodyguard Sound",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b4ab356bd0e6411a",
+        "url": "https://en.wikipedia.org/wiki/Born_This_Way_%28album%29"
+      },
+      {
+        "id": "scout:bcnd-212fa90e902302a6",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Jay-Z' links to 'Linkin Park'; context: In 2004, Jay-Z collaborated with rock group Linkin Park, in which they released their collaborative remix EP Collision Co",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-212fa90e902302a6",
+        "url": "https://en.wikipedia.org/wiki/Jay-Z"
+      },
+      {
+        "id": "scout:bcnd-d456c03f4f959c09",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Lady Gaga': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spe",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d456c03f4f959c09",
+        "url": "https://en.wikipedia.org/wiki/Impact_of_the_Eras_Tour"
+      },
+      {
+        "id": "scout:bcnd-d7e3ce5ac1c42f20",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Artists Against AIDS Worldwide' links to 'Limp Bizkit' on Wikipedia: Jermaine Dupri and Bono produced the radio single version, whose performers included Destiny's Ch",
+        "parent": "subject:music:limp-bizkit-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d7e3ce5ac1c42f20",
+        "url": "https://en.wikipedia.org/wiki/What%27s_Going_On_%28song%29"
+      },
+      {
+        "id": "scout:bcnd-22512d91cc9b2de8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Juicy J' links to 'Katy Perry' on Wikipedia: In the following two years, he made guest appearances on the hit singles \"23\" by Mike Will Made It, \"I Don't Mind\" by Ush",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-22512d91cc9b2de8",
+        "url": "https://en.wikipedia.org/wiki/Juicy_J"
+      },
+      {
+        "id": "scout:bcnd-05fc99effbe1894b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q261 states 'Linkin Park' influenced by 'Jane's Addiction' (P737)",
+        "parent": "subject:music:linkin-park-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-05fc99effbe1894b",
+        "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-0c143426bd9f28c7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Linkin Park'",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0c143426bd9f28c7",
+        "url": "https://en.wikipedia.org/wiki/On_the_Run_II_Tour"
+      },
+      {
+        "id": "scout:bcnd-0a11715ff509110d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Pantera' (P737)",
+        "parent": "subject:music:limp-bizkit-p527-member-slipknot",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0a11715ff509110d",
+        "url": "https://www.wikidata.org/wiki/Q254138"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -251882,14 +252244,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3c387b656752e122",
           "corpus_web.db · web_scout_facts · bcnd-233230a33932ddb4",
           "corpus_web.db · web_scout_facts · bcnd-468adb2c9a5eb92d",
-          "corpus_web.db · web_scout_facts · bcnd-c828cca9d9de1f06"
+          "corpus_web.db · web_scout_facts · bcnd-c828cca9d9de1f06",
+          "corpus_web.db · web_scout_facts · bcnd-0c143426bd9f28c7"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L1490",
@@ -263594,15 +263957,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:78b74574a59394f9",
           "corpus_web.db · web_scout_facts · orfree-96419cb1db807b04",
           "corpus_web.db · web_scout_facts · orfree-4db1974062664184",
           "corpus_web.db · web_scout_facts · orfree-0dec288595ad5866",
-          "corpus_web.db · web_scout_facts · bcnd-b47fbe62789b53a0"
+          "corpus_web.db · web_scout_facts · bcnd-b47fbe62789b53a0",
+          "corpus_web.db · web_scout_facts · bcnd-22512d91cc9b2de8"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2243",
@@ -288691,7 +289055,7 @@
     "cross_corpus_edges": 3809,
     "cross_corpus_edges_candidate": 3801,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T14:58:05Z"
+    "last_growth_at": "2026-12-25T15:28:08Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -288701,196 +289065,141 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1738,
-    "graded_scout_fact_nodes_added": 7873,
-    "graded_scout_fact_nodes_nested": 7857,
+    "graded_scout_fact_nodes_added": 7884,
+    "graded_scout_fact_nodes_nested": 7868,
     "living_collision_links_added": 3755,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 10:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 9:30 AM ET",
-    "next_scheduled_et": "2026-12-25 10:30 AM ET",
+    "last_pulse_et": "2026-12-25 10:30 AM ET",
+    "previous_snapshot_et": "2026-12-25 10:00 AM ET",
+    "next_scheduled_et": "2026-12-25 11:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 2,
-      "new_sub_nodes": 16,
+      "new_bridges": 0,
+      "new_sub_nodes": 11,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 18,
+      "total_changes": 12,
       "new_subjects": 0,
-      "micro_corpora_promoted": 1,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 2
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-b64f22831be2009b",
-        "label": "Wikipedia 'Renaissance World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Taylor Swift': Jay Peters of The Verge noted that this spreading out of demand appear",
+        "id": "node:scout:bcnd-8ed6a58aa158412b",
+        "label": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito o",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1e908c84941f5392",
-        "label": "Wikipedia 'Carnivores Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Carnivores Tour was a co-headlining concert tour by the American rock bands Linkin Park and",
+        "id": "node:scout:bcnd-0bf69047ce0dd4a2",
+        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, incl",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-4108366ebb1ecaf4",
-        "label": "Wikipedia article 'Beyoncé' links to 'Lady Gaga'; context: In 2010, Beyoncé provided vocals on Lady Gaga's single \"Telephone\", from the latter's extended play The Fame Monster (200",
+        "id": "node:scout:bcnd-1fd5891bb606de27",
+        "label": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0b7ce8c047b4f086",
-        "label": "Wikipedia 'Warped Tour' (linked from 'Katy Perry') lists/links 'Korn': Headliners for the Japan segment were listed as Korn (which had not played the festival previously), Prophets",
+        "id": "node:scout:bcnd-b4ab356bd0e6411a",
+        "label": "Hop-2 bridge 'Born This Way (album)' links to 'Taylor Swift' on Wikipedia: Gaga was the fifth woman to sell one million copies in a week, after Whitney Houston (The Bodyguard Sound",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-5551716675e47af0",
-        "label": "Wikipedia article 'Nine Inch Nails' links to 'Marilyn Manson'; context: A separate performance video for \"Gave Up\" featuring Richard Patrick and Marilyn Manson was filmed at Le Pig",
+        "id": "node:scout:bcnd-212fa90e902302a6",
+        "label": "Wikipedia article 'Jay-Z' links to 'Linkin Park'; context: In 2004, Jay-Z collaborated with rock group Linkin Park, in which they released their collaborative remix EP Collision Co",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-62f43cac21a6153a",
-        "label": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': The On the Run II Tour (stylized as OTR II) was the second co-headlining concer",
+        "id": "node:scout:bcnd-d456c03f4f959c09",
+        "label": "Wikipedia 'Impact of the Eras Tour' (linked from 'Taylor Swift') lists/links 'Lady Gaga': Its tourism board estimated an unprecedented €50 million (US$53.4 million) in consumer spe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-3fb98100577b5b4f",
-        "label": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Limp Bizkit': The 2024 edition happened on March 22–24, with Blink-182, SZA, Kings of Leon, Sam Smith, Arcade Fire, Lim",
+        "id": "node:scout:bcnd-d7e3ce5ac1c42f20",
+        "label": "Hop-2 bridge 'Artists Against AIDS Worldwide' links to 'Limp Bizkit' on Wikipedia: Jermaine Dupri and Bono produced the radio single version, whose performers included Destiny's Ch",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-83272ac148df94eb",
-        "label": "Wikipedia 'Jay-Z 30 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé': The show featured different set lists at various concert stops, with guest appearances by rappers Nas, Eminem",
+        "id": "node:scout:bcnd-22512d91cc9b2de8",
+        "label": "Hop-2 bridge 'Juicy J' links to 'Katy Perry' on Wikipedia: In the following two years, he made guest appearances on the hit singles \"23\" by Mike Will Made It, \"I Don't Mind\" by Ush",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-de6a4fc712aca8ac",
-        "label": "Wikipedia article 'Rob Zombie' links to 'Nine Inch Nails'; context: For the album, Zombie worked with numerous artists, including Charlie Clouser of Nine Inch Nails fame and former",
+        "id": "node:scout:bcnd-05fc99effbe1894b",
+        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'Jane's Addiction' (P737)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-aad1eed95da2de5a",
-        "label": "Hop-2 bridge 'Pantera' links to 'Limp Bizkit' on Wikipedia: PopMatters has stated that, \"[Dimebag Darrell]'s influence on the entire genre of heavy metal is massive; after Cowboys ",
+        "id": "node:scout:bcnd-0c143426bd9f28c7",
+        "label": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Linkin Park'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-fa6b43ee89d7da1c",
-        "label": "Hop-2 bridge 'Rage Against the Machine' links to 'Limp Bizkit' on Wikipedia: After the Best Rock Video award was given to Limp Bizkit, Commerford climbed onto the scaffolding of th",
+        "id": "node:scout:bcnd-0a11715ff509110d",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Pantera' (P737)",
         "tier": null,
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-fa6ba3f02ae93e9e",
-        "label": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-4e29ed92a14a3a85",
-        "label": "Hop-2 bridge 'The Clash' links to 'Dolly Parton' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-01304008ab215b15",
-        "label": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Rob Zombie'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-089d81d08922d953",
-        "label": "Wikidata Q261 states 'Linkin Park' record label 'Machine Shop Recordings' (P264)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-a9844575c544639e",
-        "label": "Wikipedia 'Outside Tour' (linked from 'Nine Inch Nails') lists/links 'Marilyn Manson'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-q19848|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:renaissance-world-tour|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 23884,
+        "to": 23913
       }
     ],
     "changed_ids": [
-      "node:scout:bcnd-b64f22831be2009b",
-      "node:scout:bcnd-1e908c84941f5392",
-      "node:scout:bcnd-4108366ebb1ecaf4",
-      "node:scout:bcnd-0b7ce8c047b4f086",
-      "node:scout:bcnd-5551716675e47af0",
-      "node:scout:bcnd-62f43cac21a6153a",
-      "node:scout:bcnd-3fb98100577b5b4f",
-      "node:scout:bcnd-83272ac148df94eb",
-      "node:scout:bcnd-de6a4fc712aca8ac",
-      "node:scout:bcnd-aad1eed95da2de5a",
-      "node:scout:bcnd-fa6b43ee89d7da1c",
-      "node:scout:bcnd-fa6ba3f02ae93e9e",
-      "node:scout:bcnd-4e29ed92a14a3a85",
-      "node:scout:bcnd-01304008ab215b15",
-      "node:scout:bcnd-089d81d08922d953",
-      "node:scout:bcnd-a9844575c544639e",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-q19848|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:renaissance-world-tour|cross-corpus collision"
+      "node:scout:bcnd-8ed6a58aa158412b",
+      "node:scout:bcnd-0bf69047ce0dd4a2",
+      "node:scout:bcnd-1fd5891bb606de27",
+      "node:scout:bcnd-b4ab356bd0e6411a",
+      "node:scout:bcnd-212fa90e902302a6",
+      "node:scout:bcnd-d456c03f4f959c09",
+      "node:scout:bcnd-d7e3ce5ac1c42f20",
+      "node:scout:bcnd-22512d91cc9b2de8",
+      "node:scout:bcnd-05fc99effbe1894b",
+      "node:scout:bcnd-0c143426bd9f28c7",
+      "node:scout:bcnd-0a11715ff509110d"
     ],
-    "note": "18 real change(s) since the previous snapshot.",
+    "note": "12 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -289358,7 +289667,7 @@
         "corpus": "music",
         "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music festivals, including an October 22 appearance at the Sacramento-based Aftershock Festival, at which Nine Inch Nails was also scheduled to appear.",
         "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
+        "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour",
         "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
@@ -289552,6 +289861,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
         "created_at": "2026-12-21T23:57:01Z"
+      },
+      {
+        "id": "cell-echo-bcnd-1fd5891bb606de27",
+        "corpus": "music",
+        "title": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, In Extremo, La Vela Puerca, Mando Diao, Marilyn Manson, Moneybrother, Nightwish, The Prodigy, Soulfly, System of a Down, Weezer, Wir sind Helden 200",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Nova_Rock_Festival",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-1fe9f7b8faf45e2e",
@@ -290164,6 +290483,16 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
+        "id": "cell-echo-bcnd-8ed6a58aa158412b",
+        "corpus": "music",
+        "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's choreography \"unimpressive\" and \"middle-school-musical level.\" Vito said that Perry's presentation fell flat",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-90e82da4a3d6e486",
         "corpus": "music",
         "title": "Wikipedia 'Ozzfest' (linked from 'Rob Zombie') lists/links 'Linkin Park': 2000–2006: commercial success In the early 2000s, artists and bands including Slipknot, Kittie, Pantera, Marilyn Manson, Mudvayne, Godsmack, Rob Zombie, Incubus, Linkin Park, System of a Down, Chevelle, P.O.D., Papa Roach and Disturbed play",
@@ -290220,16 +290549,6 @@
         "rail": "ECHO",
         "proof_tier": "ASSERTED",
         "source_url": "https://en.wikipedia.org/wiki/L.A._Rats",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-979225878306107c",
-        "corpus": "music",
-        "title": "Hop-2 bridge 'Max Martin' links to 'Katy Perry' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Taylor Swift's \"Shake It Off\", \"Blank Space\" (2014) and \"The Fate of Ophelia\" (2025), Ariana Grande's \"Yes, And?\", \"We Can't Be",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-20T05:04:17Z"
       },
@@ -290574,16 +290893,6 @@
         "created_at": "2026-12-23T07:18:20Z"
       },
       {
-        "id": "cell-echo-bcnd-e6d492651a422ffb",
-        "corpus": "music",
-        "title": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-e79cd748572c579c",
         "corpus": "consciousness",
         "title": "'Russell Targ' is named in the Wikipedia article 'Harold E. Puthoff': In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others, as part of what they call",
@@ -290662,16 +290971,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Enochian_magic",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
         "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
-        "id": "cell-echo-bcnd-f849ae9cdff24ebd",
-        "corpus": "music",
-        "title": "Wikipedia 'Ozzfest lineups by year' (linked from 'Heaven and Hell (Black Sabbath album)') lists/links 'Marilyn Manson': Ozzfest 1996 Line-up Tour dates Ozzfest 1997 Line-up Main stage Black Sabbath Ozzy Osbourne Marilyn Manson (Added to the line-up on June 15) Pantera Type O Negative Fear Factory Machine Head - were on second stage at the East Rutherford sho",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Ozzfest_lineups_by_year",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-21T09:18:29Z"
       },
       {
         "id": "cell-echo-bcnd-fdf41b13834fa5bd",
@@ -290762,16 +291061,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=consciousness | lead=bcnd-7192e7483e334f20 | snippet=Specific problems include speech recognition, speech synthesis, machine translation, information extraction, information retrieval, and question answering.",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-01e70ca830622b55",
-        "corpus": "music",
-        "title": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note ostinato from Flame's \"Joyful Noise\" (2008); the jury initially found infringement in 2019 before the verdict was overturned in 2020.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-e6d492651a422ffb | snippet=Dark Horse is a song by American singer Katy Perry... co-written by Perry, Max Martin, Lukasz Gottwald, Sarah Hudson, and Henry Walter.",
-        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-023aa717800f8e83",
@@ -293066,6 +293355,16 @@
         "matched_term": "dead sea"
       },
       {
+        "id": "bond-2a1026525f90",
+        "from_cell": "cell-echo-bcnd-1fd5891bb606de27",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.527,
+        "evidence_quote": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Marilyn Manson': 2005 lineup Die Ärzte, Audioslave, Bad Acid Trip, Beatsteaks, BoySetsFire, Core, Green Day, In",
+        "matched_term": "marilyn manson"
+      },
+      {
         "id": "bond-2a75a49c624f",
         "from_cell": "cell-echo-orfree-6dbbc9ab2a7e01ad",
         "to_cell": "cell-echo-bcnd-9375c8c822552516",
@@ -294686,16 +294985,6 @@
         "matched_term": "aceramic neolithic"
       },
       {
-        "id": "bond-99214f1aadf8",
-        "from_cell": "cell-echo-orfree-01e70ca830622b55",
-        "to_cell": "cell-echo-bcnd-e6d492651a422ffb",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5833,
-        "evidence_quote": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note",
-        "matched_term": "dark horse"
-      },
-      {
         "id": "bond-9ab0e0509aa5",
         "from_cell": "cell-echo-orfree-3399c72009bdc8c4",
         "to_cell": "cell-echo-bcnd-42923beb0a0257c2",
@@ -294714,16 +295003,6 @@
         "score": 0.5323,
         "evidence_quote": "Ugaritic religion, centered at the ancient city of Ugarit (modern Ras Shamra, Syria) in the Late Bronze Age (c. 14th–12th century BCE), featured the god Baal and the goddess Anat, whose mythic cycle shares",
         "matched_term": "bronze age"
-      },
-      {
-        "id": "bond-9b73dd5d639e",
-        "from_cell": "cell-echo-bcnd-979225878306107c",
-        "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5385,
-        "evidence_quote": "Hop-2 bridge 'Max Martin' links to 'Katy Perry' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's",
-        "matched_term": "katy perry"
       },
       {
         "id": "bond-9c17d4798667",
@@ -294910,8 +295189,8 @@
         "from_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
         "to_cell": "cell-anchor-music-person-marilyn-manson",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5345,
+        "tier": "ASSERTED",
+        "score": 0.5312,
         "evidence_quote": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails': The tour also encompassed several appearances by the band at music",
         "matched_term": "marilyn manson"
       },
@@ -294984,16 +295263,6 @@
         "score": 0.5909,
         "evidence_quote": "Book of Coming Forth by Night (1975) presents Set as the 'Prince of Darkness' and draws directly on Aleister Crowley's Liber AL vel Legis (The Book of the Law, 1904), linking the sigil corpus to the occult corpus",
         "matched_term": "aleister crowley"
-      },
-      {
-        "id": "bond-a9f9f057f43b",
-        "from_cell": "cell-echo-bcnd-f849ae9cdff24ebd",
-        "to_cell": "cell-anchor-music-person-marilyn-manson",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5286,
-        "evidence_quote": "Wikipedia 'Ozzfest lineups by year' (linked from 'Heaven and Hell (Black Sabbath album)') lists/links 'Marilyn Manson': Ozzfest 1996 Line-up Tour dates Ozzfest 1997 Line-up Main stage Black Sabbath Ozzy Osbourne Marilyn",
-        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-aa8f4ef89918",
@@ -295636,6 +295905,16 @@
         "matched_term": "air force"
       },
       {
+        "id": "bond-d2b7ece70bfc",
+        "from_cell": "cell-echo-bcnd-8ed6a58aa158412b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5244,
+        "evidence_quote": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Lady Gaga': Critical reception North America Commenting on the tour's opening night in",
+        "matched_term": "katy perry"
+      },
+      {
         "id": "bond-d3f6526799fa",
         "from_cell": "cell-echo-orfree-9f1ffaa723543b53",
         "to_cell": "cell-echo-bcnd-704b2a935f0427fe",
@@ -295910,8 +296189,8 @@
         "from_cell": "cell-echo-orfree-8e4ffc8ef72889ff",
         "to_cell": "cell-echo-bcnd-0bf69047ce0dd4a2",
         "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.7344,
+        "tier": "ASSERTED",
+        "score": 0.7353,
         "evidence_quote": "Marilyn Manson's Heaven Upside Down Tour (2017) shared the Aftershock Festival bill on October 22, 2017 with Nine Inch Nails, whose frontman Trent Reznor had previously produced Manson's 1994 album Antichrist Superstar.",
         "matched_term": "marilyn manson"
       },
@@ -296859,7 +297138,7 @@
           "cell-echo-bcnd-491788a91a5564dc",
           "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
-          "cell-echo-bcnd-979225878306107c",
+          "cell-echo-bcnd-8ed6a58aa158412b",
           "cell-echo-bcnd-b8355259732db5b6",
           "cell-echo-bcnd-b9d3e40454e15895",
           "cell-echo-orfree-e1ff341b7249d38f",
@@ -296869,7 +297148,7 @@
           "bond-c2a37124497e",
           "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
-          "bond-9b73dd5d639e",
+          "bond-d2b7ece70bfc",
           "bond-b138c3312939",
           "bond-38131760e825",
           "bond-714d8e03fcda",
@@ -297147,21 +297426,21 @@
         ],
         "echo_cells": [
           "cell-echo-bcnd-0bf69047ce0dd4a2",
+          "cell-echo-bcnd-1fd5891bb606de27",
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
           "cell-echo-bcnd-90e82da4a3d6e486",
           "cell-echo-bcnd-96cff2e6a2472461",
           "cell-echo-bcnd-da9ec337d1c37b14",
-          "cell-echo-bcnd-f849ae9cdff24ebd",
           "cell-echo-orfree-0fbe3528988a78a1",
           "cell-echo-orfree-8e4ffc8ef72889ff"
         ],
         "rung_bond_ids": [
           "bond-a4cea03433ee",
+          "bond-2a1026525f90",
           "bond-dd481772cb02",
           "bond-b921a14ff1c0",
           "bond-6ea33a01007a",
           "bond-f915d79ff887",
-          "bond-a9f9f057f43b",
           "bond-e46566ce6c06",
           "bond-dc576153eda3"
         ]
