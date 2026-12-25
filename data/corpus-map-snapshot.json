@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T13:00:07Z",
-  "generated_at_et": "2026-12-25 8:00 AM ET",
+  "generated_at_utc": "2026-12-25T13:30:23Z",
+  "generated_at_et": "2026-12-25 8:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "d0084d2ffa3426ef786bca963fb41ad4bb186779b294c2a7d5e61b0b3bdd3eea",
+    "corpus_web.db": "1919ece9694284661f57670fb3a57e2c4b3f193876a211b824c264102a26d9d6",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 564
+          "value": 567
         },
         {
           "label": "Drill-down nodes",
-          "value": 667
+          "value": 672
         }
       ],
       "candidates_targeted": 1983
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23784,
-    "web_candidates_ungraded": 7016,
+    "web_candidates_ungraded": 7034,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1784,8 +1784,8 @@
       "retired-source-archive (routed into topical corpora)": 1376
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T12:54:06Z",
-    "web_scout_facts_total": 7829,
-    "web_scout_facts_graded": 7828,
+    "web_scout_facts_total": 7832,
+    "web_scout_facts_graded": 7831,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -80352,6 +80352,36 @@
       "graded_at": "2026-12-25T12:59:33Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "odm-5d41773c6a7ec57a",
+      "title": "Social science",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T13:10:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Social_science"
+    },
+    {
+      "id": "odm-be69c35f7497d987",
+      "title": "Mabinogion",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T13:10:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mabinogion"
+    },
+    {
+      "id": "odm-cdb67242d6bf6ea9",
+      "title": "Four Branches of the Mabinogi",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T13:10:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Four_Branches_of_the_Mabinogi"
     }
   ],
   "recent_candidates": [
@@ -80673,8 +80703,8 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11766,
-      "cells": 794,
+      "nodes": 11773,
+      "cells": 795,
       "links": 3864,
       "cross_links": 3770,
       "internal_links": 94,
@@ -80688,7 +80718,7 @@
         "silas": 211,
         "science": 854,
         "history": 270,
-        "music": 1435,
+        "music": 1437,
         "sigil": 818,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -80700,7 +80730,7 @@
         "consciousness": 619,
         "ancient-history": 1003,
         "uap-strangeness": 486,
-        "apocrypha-myth": 667,
+        "apocrypha-myth": 672,
         "sacred-geometry": 382,
         "deep-history": 429
       }
@@ -81118,19 +81148,7 @@
           "subject:music:ayyavazhi",
           "subject:music:mark-isham",
           "subject:music:arnold-schoenberg",
-          "subject:music:soundwave",
-          "scout:bcnd-886b86cdafa99dc6",
-          "scout:bcnd-8f1d1eb700b53ef9",
-          "scout:bcnd-e07c8ed82b7d956c",
-          "scout:bcnd-9d6add73e2f33141",
-          "scout:bcnd-fc88259d00ae54e0",
-          "scout:bcnd-1d7afa2c93489c2b",
-          "scout:bcnd-c223548d2129a1ce",
-          "scout:bcnd-da9ec337d1c37b14",
-          "scout:bcnd-eabfbbce89ded543",
-          "scout:bcnd-9d59f83f60fcd648",
-          "scout:bcnd-f3404256752f6581",
-          "scout:bcnd-fee26b6dbf7d3592"
+          "subject:music:soundwave"
         ]
       },
       {
@@ -110984,6 +111002,7 @@
           "subject:apocrypha-myth:winged",
           "subject:apocrypha-myth:the-hero",
           "subject:apocrypha-myth:james-churchward",
+          "subject:apocrypha-myth:mabinogion",
           "subject:apocrypha-myth:vedas",
           "subject:apocrypha-myth:hopi",
           "subject:apocrypha-myth:dirty-rotten-imbeciles",
@@ -111015,7 +111034,7 @@
           "subject:apocrypha-myth:missile",
           "subject:apocrypha-myth:watchmen",
           "subject:apocrypha-myth:literature",
-          "scout:bcnd-fa2237bf336237df"
+          "subject:apocrypha-myth:social"
         ]
       },
       {
@@ -115790,7 +115809,10 @@
           "scout:bcnd-23c15a44066c6e4a",
           "scout:bcnd-efc692e227c15afd",
           "scout:bcnd-b67f7f8b7fbcbe7c",
-          "scout:bcnd-40db92393aabd983"
+          "scout:bcnd-40db92393aabd983",
+          "scout:bcnd-8f1d1eb700b53ef9",
+          "scout:bcnd-e07c8ed82b7d956c",
+          "scout:bcnd-f3404256752f6581"
         ]
       },
       {
@@ -116733,7 +116755,14 @@
           "scout:bcnd-49568f1e9e1e46f7",
           "scout:bcnd-171f24bc10d61f0b",
           "scout:bcnd-44e032100ba706fb",
-          "scout:bcnd-d318ac4ad4e00e0f"
+          "scout:bcnd-d318ac4ad4e00e0f",
+          "scout:bcnd-886b86cdafa99dc6",
+          "scout:bcnd-9d6add73e2f33141",
+          "scout:bcnd-fc88259d00ae54e0",
+          "scout:bcnd-1d7afa2c93489c2b",
+          "scout:bcnd-da9ec337d1c37b14",
+          "scout:bcnd-eabfbbce89ded543",
+          "scout:bcnd-9d59f83f60fcd648"
         ]
       },
       {
@@ -117832,7 +117861,8 @@
           "scout:bcnd-b25933cca936bbaf",
           "scout:bcnd-6fe198f0801200e6",
           "scout:bcnd-df20a5a9bb79d41d",
-          "scout:bcnd-0662e30df7230f59"
+          "scout:bcnd-0662e30df7230f59",
+          "scout:bcnd-fa2237bf336237df"
         ]
       },
       {
@@ -121148,6 +121178,22 @@
           "subject:music:lady-gaga-wikipedia-link",
           "subject:music:lady-gaga-wikipedia-taylor",
           "scout:bcnd-2d3979a85d39e722"
+        ]
+      },
+      {
+        "id": "subject:music:katy-perry-wikipedia",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Katy Perry: Wikipedia",
+        "parent": "music:person/katy-perry",
+        "grade": "ASSERTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:katy-perry-wikipedia",
+        "children": [
+          "subject:music:katy-perry-wikipedia-link",
+          "subject:music:katy-perry-wikipedia-perry-s",
+          "scout:bcnd-5c38c1ae4bda77b5",
+          "scout:bcnd-e56b16060f6aebff",
+          "scout:bcnd-c223548d2129a1ce"
         ]
       },
       {
@@ -127505,24 +127551,6 @@
         ]
       },
       {
-        "id": "subject:music:katy-perry-wikipedia",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Katy Perry: Wikipedia",
-        "parent": "music:person/katy-perry",
-        "grade": "ASSERTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:katy-perry-wikipedia",
-        "children": [
-          "scout:bcnd-3860aeb0bf68fab7",
-          "scout:bcnd-5c38c1ae4bda77b5",
-          "scout:bcnd-6d328f3d6fabf4cf",
-          "scout:bcnd-76a83259c16cd3b8",
-          "scout:bcnd-979225878306107c",
-          "scout:bcnd-f7b002ec9dfaab55",
-          "scout:bcnd-e56b16060f6aebff"
-        ]
-      },
-      {
         "id": "subject:music:katy-perry-perry-s",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -128727,7 +128755,8 @@
           "scout:bcnd-7aa4e8f79b4f9f13",
           "scout:bcnd-e1f69427c80a6afa",
           "scout:bcnd-ee89e4d84b7fd901",
-          "scout:bcnd-97d851729fd1d4e7"
+          "scout:bcnd-97d851729fd1d4e7",
+          "scout:bcnd-fee26b6dbf7d3592"
         ]
       },
       {
@@ -135792,6 +135821,46 @@
         ]
       },
       {
+        "id": "subject:music:katy-perry-wikipedia-link",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Katy Perry: Wikipedia: Link",
+        "parent": "subject:music:katy-perry-wikipedia",
+        "grade": "ASSERTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:katy-perry-wikipedia-link",
+        "children": [
+          "scout:bcnd-3860aeb0bf68fab7",
+          "scout:bcnd-6d328f3d6fabf4cf",
+          "scout:bcnd-76a83259c16cd3b8"
+        ]
+      },
+      {
+        "id": "subject:music:katy-perry-wikipedia-perry-s",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Katy Perry: Wikipedia: Perry'S",
+        "parent": "subject:music:katy-perry-wikipedia",
+        "grade": "ASSERTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:katy-perry-wikipedia-perry-s",
+        "children": [
+          "scout:bcnd-979225878306107c",
+          "scout:bcnd-f7b002ec9dfaab55"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:mabinogion",
+        "corpus": "apocrypha-myth",
+        "kind": "micro_corpus",
+        "name": "Mabinogion",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:mabinogion",
+        "children": [
+          "scout:odm-be69c35f7497d987",
+          "scout:odm-cdb67242d6bf6ea9"
+        ]
+      },
+      {
         "id": "halflife:phenomenon/missing-time",
         "corpus": "history",
         "kind": "topic",
@@ -141699,6 +141768,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:soundwave",
         "children": [
           "scout:cand:festival/soundwave"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:social",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Social",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:social",
+        "children": [
+          "scout:odm-5d41773c6a7ec57a"
         ]
       },
       {
@@ -153509,11 +153590,44 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-fa2237bf336237df",
         "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:odm-5d41773c6a7ec57a",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Social science",
+        "parent": "subject:apocrypha-myth:social",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5d41773c6a7ec57a",
+        "url": "https://en.wikipedia.org/wiki/Social_science"
+      },
+      {
+        "id": "scout:odm-be69c35f7497d987",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Mabinogion",
+        "parent": "subject:apocrypha-myth:mabinogion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-be69c35f7497d987",
+        "url": "https://en.wikipedia.org/wiki/Mabinogion"
+      },
+      {
+        "id": "scout:odm-cdb67242d6bf6ea9",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Four Branches of the Mabinogi",
+        "parent": "subject:apocrypha-myth:mabinogion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-cdb67242d6bf6ea9",
+        "url": "https://en.wikipedia.org/wiki/Four_Branches_of_the_Mabinogi"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -177896,7 +178010,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Katy Perry' links to 'The Lifetimes Tour'",
-        "parent": "subject:music:katy-perry-wikipedia",
+        "parent": "subject:music:katy-perry-wikipedia-link",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-3860aeb0bf68fab7",
@@ -178952,7 +179066,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Eminem' links to 'Katy Perry'",
-        "parent": "subject:music:katy-perry-wikipedia",
+        "parent": "subject:music:katy-perry-wikipedia-link",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-6d328f3d6fabf4cf",
@@ -179095,7 +179209,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Katy Perry' links to 'Eminem'",
-        "parent": "subject:music:katy-perry-wikipedia",
+        "parent": "subject:music:katy-perry-wikipedia-link",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-76a83259c16cd3b8",
@@ -179854,7 +179968,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Max Martin' links to 'Katy Perry' on Wikipedia: His credits include Katy Perry's \"I Kissed a Girl\" (2008) and \"Roar\" (2013), Maroon 5's \"One More Night\" (2012), Taylo",
-        "parent": "subject:music:katy-perry-wikipedia",
+        "parent": "subject:music:katy-perry-wikipedia-perry-s",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-979225878306107c",
@@ -181779,7 +181893,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q42493 states 'Katy Perry' record label 'The Island Def Jam Music Group' (P264)",
-        "parent": "subject:music:katy-perry-wikipedia",
+        "parent": "subject:music:katy-perry-wikipedia-perry-s",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-f7b002ec9dfaab55",
@@ -188016,7 +188130,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': Monster Magnet's opening slot lasted 45 minutes and, as noted by MTV, displayed \"the sa",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-886b86cdafa99dc6",
@@ -188027,7 +188141,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Taylor Swift: The Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': On October 1, 2023, American singer Beyoncé announced Renaissance: A Film by Beyoncé, a ",
-        "parent": "music",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-8f1d1eb700b53ef9",
@@ -188038,7 +188152,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': The On the Run II Tour (stylized as OTR II) was the second co-headlining concert ",
-        "parent": "music",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e07c8ed82b7d956c",
@@ -188049,7 +188163,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Eminem': This was due to the inclusion of both Eminem and Marilyn Manson on the bill.",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9d6add73e2f33141",
@@ -188060,7 +188174,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Taylor Swift' links to 'Dolly Parton'; context: At the age of 11, Swift traveled to Nashville with her mother to visit record labels and submit demo tapes of Dol",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-fc88259d00ae54e0",
@@ -188071,7 +188185,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Rob Thomas (musician)' links to 'Yourself or Someone Like You' on Wikipedia: 1996–1998: Yourself or Someone Like You Thomas wrote every song on Matchbox 20's debut al",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-1d7afa2c93489c2b",
@@ -188082,7 +188196,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Fearless Tour' (linked from 'Taylor Swift') lists/links 'Katy Perry': During the show in Los Angeles on April 15, 2010, Swift performed \"Hot n Cold\" with Katy Perry.",
-        "parent": "music",
+        "parent": "subject:music:katy-perry-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-c223548d2129a1ce",
@@ -188093,7 +188207,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Limp Bizkit' links to 'Nine Inch Nails'; context: Manson, along with Nine Inch Nails frontman Trent Reznor, once again took aim at Durst and the band in Nine Inc",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-da9ec337d1c37b14",
@@ -188104,7 +188218,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Linkin Park': 2007 lineup Nova Rock Festival 2007 took place from 15 to 17 June with the following lineup: He",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-eabfbbce89ded543",
@@ -188115,7 +188229,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Limp Bizkit': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal act",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9d59f83f60fcd648",
@@ -188126,7 +188240,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': The On the Run Tour was a co-headlining all-stadium tour by Amer",
-        "parent": "music",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-f3404256752f6581",
@@ -188137,7 +188251,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Lady Gaga': Lady Gaga Presents the Monster Ball T",
-        "parent": "music",
+        "parent": "subject:music:lady-gaga-wikipedia-perry",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-fee26b6dbf7d3592",
@@ -280563,14 +280677,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a559ff08180ff8ed",
           "corpus_web.db · web_scout_facts · orfree-376327e61b70be53",
           "corpus_web.db · web_scout_facts · bcnd-6fe198f0801200e6",
-          "corpus_web.db · web_scout_facts · bcnd-df20a5a9bb79d41d"
+          "corpus_web.db · web_scout_facts · bcnd-df20a5a9bb79d41d",
+          "corpus_web.db · web_scout_facts · bcnd-fa2237bf336237df"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3425",
@@ -287367,16 +287482,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 517,
-    "micro_corpora": 1121,
-    "sub_corpora": 293,
-    "micro_corpora_promoted": 1413,
-    "sub_corpora_spawned": 292,
-    "topic_splits": 691,
+    "subjects": 518,
+    "micro_corpora": 1123,
+    "sub_corpora": 294,
+    "micro_corpora_promoted": 1416,
+    "sub_corpora_spawned": 293,
+    "topic_splits": 693,
     "cross_corpus_edges": 3796,
     "cross_corpus_edges_candidate": 3788,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T12:57:46Z"
+    "last_growth_at": "2026-12-25T13:28:00Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -287385,358 +287500,98 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1725,
-    "graded_scout_fact_nodes_added": 7825,
-    "graded_scout_fact_nodes_nested": 7796,
+    "living_doctrine_nodes_added": 1729,
+    "graded_scout_fact_nodes_added": 7828,
+    "graded_scout_fact_nodes_nested": 7812,
     "living_collision_links_added": 3742,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 8:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 7:30 AM ET",
-    "next_scheduled_et": "2026-12-25 8:30 AM ET",
+    "last_pulse_et": "2026-12-25 8:30 AM ET",
+    "previous_snapshot_et": "2026-12-25 8:00 AM ET",
+    "next_scheduled_et": "2026-12-25 9:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 9,
-      "new_sub_nodes": 26,
+      "new_bridges": 0,
+      "new_sub_nodes": 7,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 36,
+      "total_changes": 7,
       "new_subjects": 3,
-      "micro_corpora_promoted": 4,
-      "sub_corpora_spawned": 2,
-      "topic_splits": 4,
-      "cross_corpus_edges": 9
+      "micro_corpora_promoted": 3,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 2,
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:lady-gaga-q19848",
-        "label": "Lady Gaga: Q19848",
+        "id": "node:subject:music:katy-perry-wikipedia-link",
+        "label": "Katy Perry: Wikipedia: Link",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:lady-gaga-song",
-        "label": "Lady Gaga: Song",
+        "id": "node:subject:music:katy-perry-wikipedia-perry-s",
+        "label": "Katy Perry: Wikipedia: Perry'S",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p527-member-asserts",
-        "label": "Limp Bizkit: P527: Member: Band: Wikidata: Asserts",
+        "id": "node:subject:apocrypha-myth:mabinogion",
+        "label": "Mabinogion",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-p527-member-slipknot",
-        "label": "Limp Bizkit: P527: Member: Band: Wikidata: Slipknot",
+        "id": "node:subject:apocrypha-myth:social",
+        "label": "Social",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:soundwave",
-        "label": "Soundwave",
+        "id": "node:scout:odm-5d41773c6a7ec57a",
+        "label": "Social science",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-fa2237bf336237df",
-        "label": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may",
+        "id": "node:scout:odm-be69c35f7497d987",
+        "label": "Mabinogion",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-0e802510f18f010f",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' has part 'Sid Wilson' (P527)",
+        "id": "node:scout:odm-cdb67242d6bf6ea9",
+        "label": "Four Branches of the Mabinogi",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-18b5ff2213db9615",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Rage Against the Machine' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2180dc163aceb788",
-        "label": "Wikidata Q180453 states 'Dolly Parton' influenced by 'Tom Paxton' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-4948193f599f8551",
-        "label": "Wikipedia 'Good Things (music festival)' (linked from 'Sign of the horns') lists/links 'Limp Bizkit': Locations Flemington Racecourse, Melbourne, 2 December 2022 Centennial Park, S",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:cand:festival/soundwave",
-        "label": "Soundwave (Australian music festival)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-886b86cdafa99dc6",
-        "label": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': Monster Magnet's opening slot lasted 45 minutes and, as noted by MTV, displayed \"the sa",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-8f1d1eb700b53ef9",
-        "label": "Wikipedia 'Taylor Swift: The Eras Tour' (linked from 'Taylor Swift') lists/links 'Beyoncé': On October 1, 2023, American singer Beyoncé announced Renaissance: A Film by Beyoncé, a ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-e07c8ed82b7d956c",
-        "label": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': The On the Run II Tour (stylized as OTR II) was the second co-headlining concert ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-9d6add73e2f33141",
-        "label": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Eminem': This was due to the inclusion of both Eminem and Marilyn Manson on the bill.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-fc88259d00ae54e0",
-        "label": "Wikipedia article 'Taylor Swift' links to 'Dolly Parton'; context: At the age of 11, Swift traveled to Nashville with her mother to visit record labels and submit demo tapes of Dol",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-1d7afa2c93489c2b",
-        "label": "Hop-2 bridge 'Rob Thomas (musician)' links to 'Yourself or Someone Like You' on Wikipedia: 1996–1998: Yourself or Someone Like You Thomas wrote every song on Matchbox 20's debut al",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-c223548d2129a1ce",
-        "label": "Wikipedia 'Fearless Tour' (linked from 'Taylor Swift') lists/links 'Katy Perry': During the show in Los Angeles on April 15, 2010, Swift performed \"Hot n Cold\" with Katy Perry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-da9ec337d1c37b14",
-        "label": "Wikipedia article 'Limp Bizkit' links to 'Nine Inch Nails'; context: Manson, along with Nine Inch Nails frontman Trent Reznor, once again took aim at Durst and the band in Nine Inc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-eabfbbce89ded543",
-        "label": "Wikipedia 'Nova Rock Festival' (linked from 'Rob Zombie') lists/links 'Linkin Park': 2007 lineup Nova Rock Festival 2007 took place from 15 to 17 June with the following lineup: He",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-9d59f83f60fcd648",
-        "label": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Limp Bizkit': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal act",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-f3404256752f6581",
-        "label": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Jay-Z': The On the Run Tour was a co-headlining all-stadium tour by Amer",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-fee26b6dbf7d3592",
-        "label": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Lady Gaga': Lady Gaga Presents the Monster Ball T",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-0336a4c41293bc56",
-        "label": "Wikidata Q19848 states 'Lady Gaga' influenced by 'Rainer Maria Rilke' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2ce7ac3bf7869f81",
-        "label": "'Stonehenge' is named in the Wikipedia article 'Theosophy': She said that some Atlanteans were giants and built such ancient monuments as Stonehenge in southern England and that th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-f88455e5c024faa3",
-        "label": "Motif/figure 'occult' is referenced in the Wikipedia article 'Astrology': Adorno drew a parallel with the phrase opium of the people, by Karl Marx, by commenting, \"occultism is the",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:lady-gaga-song|subject:music:lady-gaga-gaga-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:pop-hip-hop-cultural-mot-eminem-s|subject:sigil:lady-gaga-song|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:lady-gaga-song|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-in-ro-music|subject:sigil:marilyn-manson|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:symbols-semiotics-visual-sigil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:lady-gaga-song|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-song|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:ancient-history:the-piri-reis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:tarot-divination-astrology|subject:religion:the-book-mormon-william-hop-2|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 23772,
-        "to": 23784
       }
     ],
     "changed_ids": [
-      "node:subject:sigil:lady-gaga-q19848",
-      "node:subject:sigil:lady-gaga-song",
-      "node:subject:music:limp-bizkit-p527-member-asserts",
-      "node:subject:music:limp-bizkit-p527-member-slipknot",
-      "node:subject:music:soundwave",
-      "node:scout:bcnd-fa2237bf336237df",
-      "node:scout:bcnd-0e802510f18f010f",
-      "node:scout:bcnd-18b5ff2213db9615",
-      "node:scout:bcnd-2180dc163aceb788",
-      "node:scout:bcnd-4948193f599f8551",
-      "node:scout:cand:festival/soundwave",
-      "node:scout:bcnd-886b86cdafa99dc6",
-      "node:scout:bcnd-8f1d1eb700b53ef9",
-      "node:scout:bcnd-e07c8ed82b7d956c",
-      "node:scout:bcnd-9d6add73e2f33141",
-      "node:scout:bcnd-fc88259d00ae54e0",
-      "node:scout:bcnd-1d7afa2c93489c2b",
-      "node:scout:bcnd-c223548d2129a1ce",
-      "node:scout:bcnd-da9ec337d1c37b14",
-      "node:scout:bcnd-eabfbbce89ded543",
-      "node:scout:bcnd-9d59f83f60fcd648",
-      "node:scout:bcnd-f3404256752f6581",
-      "node:scout:bcnd-fee26b6dbf7d3592",
-      "node:scout:bcnd-0336a4c41293bc56",
-      "node:scout:bcnd-2ce7ac3bf7869f81",
-      "node:scout:bcnd-f88455e5c024faa3",
-      "link:subject:sigil:lady-gaga-song|subject:music:lady-gaga-gaga-s|cross-corpus collision",
-      "link:subject:music:pop-hip-hop-cultural-mot-eminem-s|subject:sigil:lady-gaga-song|cross-corpus collision",
-      "link:subject:sigil:lady-gaga-song|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-in-ro-music|subject:sigil:marilyn-manson|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:symbols-semiotics-visual-sigil|cross-corpus collision",
-      "link:subject:sigil:lady-gaga-song|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-song|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:occult:tarot-divination-astrology|subject:religion:the-book-mormon-william-hop-2|cross-corpus collision"
+      "node:subject:music:katy-perry-wikipedia-link",
+      "node:subject:music:katy-perry-wikipedia-perry-s",
+      "node:subject:apocrypha-myth:mabinogion",
+      "node:subject:apocrypha-myth:social",
+      "node:scout:odm-5d41773c6a7ec57a",
+      "node:scout:odm-be69c35f7497d987",
+      "node:scout:odm-cdb67242d6bf6ea9"
     ],
-    "note": "36 real change(s) since the previous snapshot.",
+    "note": "7 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -287749,16 +287604,6 @@
   "dna": {
     "version": 1,
     "cells": [
-      {
-        "id": "cell-anchor-music-motif-crossroads-deal",
-        "corpus": "music",
-        "title": "Crossroads soul-deal",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": null,
-        "summary": "Artist gains genius/fame by a bargain at a crossroads; Robert Johnson is the root case.",
-        "created_at": "2026-12-19T20:38:43-05:00"
-      },
       {
         "id": "cell-anchor-music-person-marilyn-manson",
         "corpus": "music",
@@ -287778,6 +287623,16 @@
         "source_url": null,
         "summary": "Church of Satan; atheistic philosophy using Satan as symbol.",
         "created_at": "2026-12-19T20:38:43-05:00"
+      },
+      {
+        "id": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "corpus": "religion",
+        "title": "Hop-2 bridge 'Serbian Orthodox Church' links to 'Emergence' on Wikipedia: Metropolitanate of Belgrade The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Serbian_Orthodox_Church",
+        "summary": "The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality of Serbia after 1815, when the Eastern Orthodoxy became increasingly associated with the politics of the region.",
+        "created_at": "2026-12-23T13:26:30Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
@@ -289100,16 +288955,6 @@
         "created_at": "2026-12-21T23:57:01Z"
       },
       {
-        "id": "cell-echo-bcnd-9df5fc8a97111786",
-        "corpus": "music",
-        "title": "Hop-2 bridge 'Living Colour' links to 'Robert Johnson' on Wikipedia: \"Shade is the sound of a band coming to terms with its shadows and light, From the blue pulpit of Robert Johnson to the mean red streets of Brooklyn to the golden lure of Hollywood, Shade is the next chapter of a unique American journey,\" R",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Living_Colour",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-9e7703b4bb888472",
         "corpus": "occult",
         "title": "Wikipedia article 'Picatrix' links to 'Hermeticism'; context: Another researcher summarizes it as \"the most thorough exposition of celestial magic in Arabic\", indicating the sources for the work as \"Arabic texts on Hermeticism, Sabianism, Ismailism, astrology, alchemy and magic produced in the Near East in the ninth and",
@@ -289128,16 +288973,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=uap-strangeness | hop=1",
         "created_at": "2026-12-23T07:18:20Z"
-      },
-      {
-        "id": "cell-echo-bcnd-a06d1854dec66504",
-        "corpus": "occult",
-        "title": "Wikipedia article 'Deal with the Devil' links to 'Robert Johnson'; context: A number of famous works dating back to the early Middle Ages refer to pacts with the devil, from the numerous European Devil's Bridges to the violin virtuosity of Giuseppe Tartini and Niccolò Paganini to the \"crossroad\" myth associated with Robert Johnson.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Deal_with_the_Devil",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=1",
-        "created_at": "2026-12-23T08:17:24Z"
       },
       {
         "id": "cell-echo-bcnd-a06fded6c9c5ffae",
@@ -289390,6 +289225,16 @@
         "created_at": "2026-12-22T02:23:38Z"
       },
       {
+        "id": "cell-echo-bcnd-da9ec337d1c37b14",
+        "corpus": "music",
+        "title": "Wikipedia article 'Limp Bizkit' links to 'Nine Inch Nails'; context: Manson, along with Nine Inch Nails frontman Trent Reznor, once again took aim at Durst and the band in Nine Inch Nails' video for the song \"Starfuckers, Inc.\", in which the two take aim at multiple artists, ranging from The Smashing Pumpkins' frontman Billy Co",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Limp_Bizkit",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-dbbbe7a9f3b52179",
         "corpus": "occult",
         "title": "Hop-2 bridge 'Satan' links to 'Robert Johnson' on Wikipedia: Later, Robert Johnson claimed that he had sold his soul in return for becoming a great blues guitarist.",
@@ -289458,16 +289303,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Hoodoo_%28spirituality%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
         "created_at": "2026-12-22T03:18:10Z"
-      },
-      {
-        "id": "cell-echo-bcnd-ee08faffeeaa35bc",
-        "corpus": "music",
-        "title": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'I Am... World Tour (album)'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-ee41afaacdec8a2d",
@@ -290030,16 +289865,6 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
-        "id": "cell-echo-orfree-2d297da2a199a2d7",
-        "corpus": "music",
-        "title": "Beyoncé's Super Bowl XLVII halftime show on February 3, 2013 featured a Destiny's Child reunion with Kelly Rowland and Michelle Williams, linking the pop music event to the group's 1997 formation and their Columbia Records discography.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-ee08faffeeaa35bc | snippet=Beyoncé was joined by Destiny's Child members Kelly Rowland and Michelle Williams for a medley of \"Bootylicious\", \"Independent Women Part I\", and \"Single Ladies (Put a Ring on It)\".",
-        "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
         "id": "cell-echo-orfree-2d30666408b335f6",
         "corpus": "sigil",
         "title": "The Book of Tobit, included in the deuterocanonical canon by the Council of Trent (1546), features the angel Raphael instructing Tobias to burn the heart and liver of a fish to create a fumigatory sigil that drives away the demon Asmodeus.",
@@ -290598,6 +290423,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Michael_Gazzaniga",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-4b4d394b88eccda6 | snippet=Michael S. Gazzaniga is a professor of psychology at the University of California, Santa Barbara, where he heads the SAGE Center for the Study of the Mind.",
         "created_at": "2026-12-22T18:01:06Z"
+      },
+      {
+        "id": "cell-echo-orfree-81de63e31a510849",
+        "corpus": "religion",
+        "title": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to papal and Orthodox ecclesiastical recognition.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-9648fd5ef41e3b4f | snippet=Stefan took advantage and obtained the royal crown from the Pope in 1217. In Byzantium, Sava managed to secure autocephaly (independence)",
+        "created_at": "2026-12-25T05:45:49Z"
       },
       {
         "id": "cell-echo-orfree-82b684d5b391756c",
@@ -291482,16 +291317,6 @@
         "matched_term": "christian kabbalah"
       },
       {
-        "id": "bond-07b4888c5ba9",
-        "from_cell": "cell-echo-orfree-2d297da2a199a2d7",
-        "to_cell": "cell-echo-bcnd-ee08faffeeaa35bc",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5676,
-        "evidence_quote": "Beyoncé's Super Bowl XLVII halftime show on February 3, 2013 featured a Destiny's Child reunion with Kelly Rowland and Michelle",
-        "matched_term": "bowl xlvii"
-      },
-      {
         "id": "bond-0844b8420f54",
         "from_cell": "cell-echo-orfree-0fd3163b6133d76b",
         "to_cell": "cell-anchor-scout-fact-bcnd-34a2fb32f582dc27",
@@ -292090,6 +291915,16 @@
         "score": 0.5625,
         "evidence_quote": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, synthesized Hermeticism with Kabbalah and occult ritual magic.",
         "matched_term": "liddell macgregor"
+      },
+      {
+        "id": "bond-3394e310e6fc",
+        "from_cell": "cell-echo-orfree-41af83e15b3736dd",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5326,
+        "evidence_quote": "In 1203, Pope Innocent III proclaimed Tarnovo Archbishop Vassily Primate of Bulgaria and Walachia, uniting the Bulgarian Orthodox Church with Rome for over two decades.",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-33b6ce75327e",
@@ -292782,16 +292617,6 @@
         "matched_term": "theosophical society"
       },
       {
-        "id": "bond-665f2c9622a9",
-        "from_cell": "cell-echo-bcnd-dbbbe7a9f3b52179",
-        "to_cell": "cell-anchor-music-motif-crossroads-deal",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5455,
-        "evidence_quote": "Hop-2 bridge 'Satan' links to 'Robert Johnson' on Wikipedia: Later, Robert Johnson claimed that he had sold his soul in return for becoming a great blues guitarist.",
-        "matched_term": "robert johnson"
-      },
-      {
         "id": "bond-666c4979002f",
         "from_cell": "cell-echo-orfree-6adc6980c6313a81",
         "to_cell": "cell-anchor-scout-fact-bcnd-089e33cdbce52a94",
@@ -292892,16 +292717,6 @@
         "matched_term": "liddell macgregor"
       },
       {
-        "id": "bond-6d6a91a87a10",
-        "from_cell": "cell-echo-bcnd-a06d1854dec66504",
-        "to_cell": "cell-anchor-music-motif-crossroads-deal",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5244,
-        "evidence_quote": "Wikipedia article 'Deal with the Devil' links to 'Robert Johnson'; context: A number of famous works dating back to the early Middle Ages refer to pacts with the",
-        "matched_term": "robert johnson"
-      },
-      {
         "id": "bond-6e126f3f0f39",
         "from_cell": "cell-echo-orfree-023aa717800f8e83",
         "to_cell": "cell-anchor-scout-fact-bcnd-0ab25b242d5aaddd",
@@ -292960,16 +292775,6 @@
         "score": 0.6383,
         "evidence_quote": "Katy Perry's 2013 music video 'Dark Horse' features Egyptian iconography including the Eye of Horus, pyramids, and",
         "matched_term": "katy perry"
-      },
-      {
-        "id": "bond-71ebb348cfce",
-        "from_cell": "cell-echo-bcnd-13f3ca55952f7f8c",
-        "to_cell": "cell-anchor-music-motif-crossroads-deal",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5667,
-        "evidence_quote": "Hop-2 bridge 'Leonard Bernstein' links to 'Robert Johnson' on Wikipedia",
-        "matched_term": "robert johnson"
       },
       {
         "id": "bond-73536ef4c5a5",
@@ -293182,6 +292987,16 @@
         "matched_term": "defense intelligence"
       },
       {
+        "id": "bond-7d1016c58472",
+        "from_cell": "cell-echo-bcnd-3a6516cd2c5d0d98",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5441,
+        "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo",
+        "matched_term": "orthodox church"
+      },
+      {
         "id": "bond-7dfa48eb6a3b",
         "from_cell": "cell-echo-bcnd-85b70587fe4f1af3",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
@@ -293250,6 +293065,16 @@
         "score": 0.5455,
         "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo Archbishop Vassily \"Primate and",
         "matched_term": "catholic church"
+      },
+      {
+        "id": "bond-8241c3edef29",
+        "from_cell": "cell-echo-orfree-81de63e31a510849",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5319,
+        "evidence_quote": "obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-824bb9109a59",
@@ -293842,16 +293667,6 @@
         "matched_term": "marilyn manson"
       },
       {
-        "id": "bond-a9ff3ae7aad0",
-        "from_cell": "cell-echo-orfree-4b99ebe75e1a0e36",
-        "to_cell": "cell-anchor-music-motif-crossroads-deal",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5217,
-        "evidence_quote": "Robert Johnson claimed that he had sold his soul in return for becoming a great blues guitarist.",
-        "matched_term": "robert johnson"
-      },
-      {
         "id": "bond-aa8f4ef89918",
         "from_cell": "cell-echo-orfree-0c4ca5d6a97a25be",
         "to_cell": "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
@@ -293910,6 +293725,16 @@
         "score": 0.5526,
         "evidence_quote": "Gidget Gein (Bradley Stewart) was the original bassist of Marilyn Manson; Marilyn Manson's album \"Antichrist Superstar\" (1996) was released on Nothing Records, founded by Nine Inch Nails frontman Trent Reznor,",
         "matched_term": "antichrist superstar"
+      },
+      {
+        "id": "bond-adacf3381a97",
+        "from_cell": "cell-echo-orfree-00812d735563e110",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5333,
+        "evidence_quote": "The deuterocanonical books are books and passages considered by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East to be canonical books of the",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-b12a97275c10",
@@ -294102,14 +293927,14 @@
         "matched_term": "harold puthoff"
       },
       {
-        "id": "bond-bc6a8e39f8ae",
-        "from_cell": "cell-echo-bcnd-9df5fc8a97111786",
-        "to_cell": "cell-anchor-music-motif-crossroads-deal",
+        "id": "bond-bc901df15d2b",
+        "from_cell": "cell-echo-orfree-2d30666408b335f6",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5208,
-        "evidence_quote": "Hop-2 bridge 'Living Colour' links to 'Robert Johnson' on Wikipedia: \"Shade is the sound of a band coming to terms with its shadows and light, From the",
-        "matched_term": "robert johnson"
+        "tier": "CANDIDATE",
+        "score": 0.53,
+        "evidence_quote": "The deuterocanonical books are books and passages considered canonical by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East.",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-bcc5911d8027",
@@ -294432,16 +294257,6 @@
         "matched_term": "stanford research"
       },
       {
-        "id": "bond-d044d814b77d",
-        "from_cell": "cell-echo-orfree-0fbe3528988a78a1",
-        "to_cell": "cell-anchor-music-person-marilyn-manson",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5349,
-        "evidence_quote": "Marilyn Manson's 1998 album Mechanical Animals includes the track \"The Dope Show\" and its music video, which",
-        "matched_term": "marilyn manson"
-      },
-      {
         "id": "bond-d0b0825865f2",
         "from_cell": "cell-echo-orfree-00a704df0577da50",
         "to_cell": "cell-anchor-scout-fact-bcnd-85e3b3ddfbd4ab8e",
@@ -294470,6 +294285,16 @@
         "score": 0.6471,
         "evidence_quote": "the Pentagon’s Advanced Aerospace Threat Identification Program (AATIP, 2007–2012) run by the Defense Intelligence Agency.",
         "matched_term": "defense intelligence"
+      },
+      {
+        "id": "bond-d1760fc034e5",
+        "from_cell": "cell-echo-orfree-00a704df0577da50",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5189,
+        "evidence_quote": "The Russian Orthodox Church traces its origins to the Christianization of Kievan Rus' under Vladimir the Great in 988 CE,",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-d27b3cb59f1c",
@@ -295120,6 +294945,16 @@
         "score": 0.561,
         "evidence_quote": "The Hermetic Order of the Golden Dawn, founded in 1888 by William Wynn Westcott, Samuel Liddell MacGregor Mathers, and William Robert Woodman, synthesized Hermeticism with Kabbalah and occult ritual magic.",
         "matched_term": "macgregor mathers"
+      },
+      {
+        "id": "bond-f915d79ff887",
+        "from_cell": "cell-echo-bcnd-da9ec337d1c37b14",
+        "to_cell": "cell-anchor-music-person-marilyn-manson",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5278,
+        "evidence_quote": "Marilyn Manson and Trent Reznor included Limp Bizkit disses in Nine Inch Nails' \"Starfuckers, Inc.\" music video.",
+        "matched_term": "marilyn manson"
       },
       {
         "id": "bond-f9be6928ee73",
@@ -295986,6 +295821,7 @@
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
           "cell-echo-bcnd-90e82da4a3d6e486",
           "cell-echo-bcnd-96cff2e6a2472461",
+          "cell-echo-bcnd-da9ec337d1c37b14",
           "cell-echo-bcnd-f849ae9cdff24ebd",
           "cell-echo-orfree-0fbe3528988a78a1",
           "cell-echo-orfree-8e4ffc8ef72889ff"
@@ -295995,8 +295831,8 @@
           "bond-dd481772cb02",
           "bond-b921a14ff1c0",
           "bond-6ea33a01007a",
+          "bond-f915d79ff887",
           "bond-a9f9f057f43b",
-          "bond-d044d814b77d",
           "bond-e46566ce6c06",
           "bond-dc576153eda3"
         ]
@@ -296080,6 +295916,30 @@
         ]
       },
       {
+        "id": "strand-orthodox-church",
+        "title": "Motif: orthodox church",
+        "motif": "orthodox church",
+        "anchor_cells": [
+          "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-3a6516cd2c5d0d98",
+          "cell-echo-orfree-00812d735563e110",
+          "cell-echo-orfree-00a704df0577da50",
+          "cell-echo-orfree-2d30666408b335f6",
+          "cell-echo-orfree-41af83e15b3736dd",
+          "cell-echo-orfree-81de63e31a510849"
+        ],
+        "rung_bond_ids": [
+          "bond-7d1016c58472",
+          "bond-adacf3381a97",
+          "bond-d1760fc034e5",
+          "bond-bc901df15d2b",
+          "bond-3394e310e6fc",
+          "bond-8241c3edef29"
+        ]
+      },
+      {
         "id": "strand-poetic-edda",
         "title": "Motif: poetic edda",
         "motif": "poetic edda",
@@ -296129,29 +295989,6 @@
           "bond-938229ed3951",
           "bond-9e418348cd26",
           "bond-e46ceb556d8f"
-        ]
-      },
-      {
-        "id": "strand-robert-johnson",
-        "title": "Motif: robert johnson",
-        "motif": "robert johnson",
-        "anchor_cells": [
-          "cell-anchor-music-motif-crossroads-deal"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-13f3ca55952f7f8c",
-          "cell-echo-bcnd-9df5fc8a97111786",
-          "cell-echo-bcnd-a06d1854dec66504",
-          "cell-echo-bcnd-dbbbe7a9f3b52179",
-          "cell-echo-orfree-4b99ebe75e1a0e36"
-        ],
-        "rung_bond_ids": [
-          "bond-71ebb348cfce",
-          "bond-bc6a8e39f8ae",
-          "bond-6d6a91a87a10",
-          "bond-665f2c9622a9",
-          "bond-a9ff3ae7aad0",
-          "bond-b9e1e870ce02"
         ]
       },
       {
