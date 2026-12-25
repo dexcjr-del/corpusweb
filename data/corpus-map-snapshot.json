@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T08:00:27Z",
-  "generated_at_et": "2026-12-25 3:00 AM ET",
+  "generated_at_utc": "2026-12-25T08:30:09Z",
+  "generated_at_et": "2026-12-25 3:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "c223c5235c7ca550ac5b070e3ac71f0874e81d29d1f9f46a9214f87924ef7610",
+    "corpus_web.db": "4bc9fd8028df2ae197d567ef99f65961051753556d85dbe7b013a5540a08ace7",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 821
+          "value": 822
         },
         {
           "label": "Drill-down nodes",
-          "value": 994
+          "value": 995
         }
       ],
       "candidates_targeted": 2438
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 303
+          "value": 304
         },
         {
           "label": "Drill-down nodes",
-          "value": 412
+          "value": 413
         }
       ],
       "candidates_targeted": 1181
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23625,
-    "web_candidates_ungraded": 7233,
+    "web_candidates_ungraded": 7089,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1784,8 +1784,8 @@
       "retired-source-archive (routed into topical corpora)": 1368
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T07:27:17Z",
-    "web_scout_facts_total": 7695,
-    "web_scout_facts_graded": 7694,
+    "web_scout_facts_total": 7703,
+    "web_scout_facts_graded": 7702,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -79009,6 +79009,86 @@
       "graded_at": "2026-12-25T07:59:36Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages"
+    },
+    {
+      "id": "oalex-5ac46c67a2df03f0",
+      "title": "Calibration of the 14C time scale: towards the complete dating range",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s001677460002059x"
+    },
+    {
+      "id": "oalex-a3b5c8a58447b450",
+      "title": "The 4.2 ka Event and the End of the Maltese “Temple Period”",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3389/feart.2021.771683"
+    },
+    {
+      "id": "oalex-2e18e2982312dd84",
+      "title": "Faunal remains from the Upper Paleolithic site of Nahal Rahaf 2 in the southern Judean Desert, Israel",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.24072/pcjournal.155"
+    },
+    {
+      "id": "oalex-27c6a2136178eb92",
+      "title": "Speleothem growth phases in the central Eastern Desert of Egypt reveal enhanced humidity throughout MIS 5",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.quaint.2021.05.006"
+    },
+    {
+      "id": "oalex-afa3615b41e102c9",
+      "title": "Measuring Local Diversity in Early Iron Age Animal Economies: A View from Khirbat al-Mudayna al-ʿAliya (Jordan)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5615/bullamerschoorie.361.0067"
+    },
+    {
+      "id": "oalex-ea35475e8a90055b",
+      "title": "Mid-Holocene hydroclimatic optimum recorded in a stalagmite from Shalaii Cave, northern Iraq",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.quascirev.2025.109286"
+    },
+    {
+      "id": "oalex-a31af2c28f85e747",
+      "title": "New Dates from Submerged Late Pleistocene Sediments in the Southern Sea of Galilee, Israel",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200038467"
+    },
+    {
+      "id": "oalex-c5223a788c632243",
+      "title": "Cult, herding, and ‘pilgrimage’ in the Late Neolithic of north-west Arabia: Excavations at a mustatil east of AlUla",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T08:15:10Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0281904"
     }
   ],
   "recent_candidates": [
@@ -79302,20 +79382,20 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11599,
-      "cells": 768,
-      "links": 3812,
-      "cross_links": 3718,
+      "nodes": 11608,
+      "cells": 769,
+      "links": 3817,
+      "cross_links": 3723,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3714
+        "CANDIDATE": 3719
       },
       "by_corpus": {
         "silas": 211,
-        "science": 828,
+        "science": 835,
         "history": 263,
         "music": 1384,
         "sigil": 807,
@@ -79327,11 +79407,11 @@
         "religion": 1570,
         "occult": 1289,
         "consciousness": 619,
-        "ancient-history": 994,
+        "ancient-history": 995,
         "uap-strangeness": 478,
         "apocrypha-myth": 662,
         "sacred-geometry": 380,
-        "deep-history": 412
+        "deep-history": 413
       }
     },
     "nodes": [
@@ -79544,9 +79624,7 @@
           "subject:science:the-national-institute",
           "subject:science:george-knapp",
           "subject:science:biomarkers",
-          "scout:oalex-3c36be8891ff4822",
-          "scout:oalex-c6213c6e2db55fa3",
-          "scout:oalex-d2a7affa387bf7ba"
+          "subject:science:speleothem"
         ]
       },
       {
@@ -109183,9 +109261,7 @@
           "subject:religion:apocalipsis",
           "subject:religion:luke",
           "subject:religion:disciples",
-          "subject:religion:tillbakablick",
-          "scout:orfree-da7b825a34264340",
-          "scout:orfree-81de63e31a510849"
+          "subject:religion:tillbakablick"
         ]
       },
       {
@@ -109250,8 +109326,7 @@
           "subject:occult:fire-symbolism",
           "subject:occult:plato",
           "subject:occult:premier-grand-lodge",
-          "subject:occult:arthur-schopenhauer",
-          "scout:orfree-92b91d275f4f47ee"
+          "subject:occult:arthur-schopenhauer"
         ]
       },
       {
@@ -109477,8 +109552,7 @@
           "subject:ancient-history:castlerigg",
           "subject:ancient-history:welsh",
           "subject:ancient-history:sierra-madre",
-          "subject:ancient-history:moloch",
-          "scout:oalex-076131a66593d1c0"
+          "subject:ancient-history:moloch"
         ]
       },
       {
@@ -109616,8 +109690,7 @@
           "subject:apocrypha-myth:ulster",
           "subject:apocrypha-myth:missile",
           "subject:apocrypha-myth:watchmen",
-          "subject:apocrypha-myth:literature",
-          "scout:orfree-80837acb0ca4657c"
+          "subject:apocrypha-myth:literature"
         ]
       },
       {
@@ -114017,7 +114090,10 @@
           "scout:oalex-892d29f3eca7c068",
           "scout:oalex-94fa792aae07f6da",
           "scout:oalex-9d1c1da12c3813a6",
-          "scout:oalex-e4ec059f217a2041"
+          "scout:oalex-e4ec059f217a2041",
+          "scout:oalex-2e18e2982312dd84",
+          "scout:oalex-ea35475e8a90055b",
+          "scout:oalex-a31af2c28f85e747"
         ]
       },
       {
@@ -115964,7 +116040,8 @@
           "scout:oalex-a5625c471f39fb4c",
           "scout:oalex-ae2605d5bda35a14",
           "scout:orfree-45a74a442a27a455",
-          "scout:oalex-4f907369fe0e6a47"
+          "scout:oalex-4f907369fe0e6a47",
+          "scout:orfree-81de63e31a510849"
         ]
       },
       {
@@ -116656,7 +116733,8 @@
           "scout:orfree-439bccca3fb6d25e",
           "scout:bcnd-fdae794ef290f5c1",
           "scout:orfree-c122391dc310476f",
-          "scout:orfree-d29cba083b3df663"
+          "scout:orfree-d29cba083b3df663",
+          "scout:orfree-80837acb0ca4657c"
         ]
       },
       {
@@ -117156,7 +117234,8 @@
           "scout:bcnd-71f10d478bbbc881",
           "scout:oalex-46b12e904a3ca931",
           "scout:oalex-d5cf416f855735a8",
-          "scout:odm-37744d4335342cbe"
+          "scout:odm-37744d4335342cbe",
+          "scout:orfree-da7b825a34264340"
         ]
       },
       {
@@ -117558,7 +117637,8 @@
           "scout:oalex-7b8b7dd3455d8dc6",
           "scout:oalex-f4d9d96ba1216948",
           "scout:oalex-fadb9244b2e31eb8",
-          "scout:orfree-860a9c8741913284"
+          "scout:orfree-860a9c8741913284",
+          "scout:oalex-afa3615b41e102c9"
         ]
       },
       {
@@ -118490,7 +118570,10 @@
           "scout:oalex-7484b1f0910d34fa",
           "scout:oalex-5600497d1ffbde31",
           "scout:oalex-deb10893d2019cef",
-          "scout:oalex-04c5c9a37a75ca49"
+          "scout:oalex-04c5c9a37a75ca49",
+          "scout:oalex-3c36be8891ff4822",
+          "scout:oalex-d2a7affa387bf7ba",
+          "scout:oalex-a3b5c8a58447b450"
         ]
       },
       {
@@ -121280,7 +121363,8 @@
           "scout:orfree-4c62a62a5f925a77",
           "scout:odm-43b49da9cc76f0ea",
           "scout:odm-19c29d42f6872ccb",
-          "scout:oalex-51488bbafa735fa6"
+          "scout:oalex-51488bbafa735fa6",
+          "scout:oalex-c5223a788c632243"
         ]
       },
       {
@@ -128462,7 +128546,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:science:towards",
         "children": [
-          "scout:oalex-3c1de5e801835e11"
+          "scout:oalex-3c1de5e801835e11",
+          "scout:oalex-5ac46c67a2df03f0"
         ]
       },
       {
@@ -128535,7 +128620,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:origins",
         "children": [
-          "scout:oalex-71e4b34ff5073c2f"
+          "scout:oalex-71e4b34ff5073c2f",
+          "scout:oalex-076131a66593d1c0"
         ]
       },
       {
@@ -132565,7 +132651,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:occult:the-book",
         "children": [
           "scout:odm-2e82e166b882efa9",
-          "scout:bcnd-2a837463348f0ab6"
+          "scout:bcnd-2a837463348f0ab6",
+          "scout:orfree-92b91d275f4f47ee"
         ]
       },
       {
@@ -134103,7 +134190,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:holocene",
         "children": [
           "scout:oalex-d210c07b6cd62d64",
-          "scout:oalex-40e86bdc43361fe5"
+          "scout:oalex-40e86bdc43361fe5",
+          "scout:oalex-c6213c6e2db55fa3"
         ]
       },
       {
@@ -139798,6 +139886,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:mark-isham",
         "children": [
           "scout:orfree-f25afd1b843146ed"
+        ]
+      },
+      {
+        "id": "subject:science:speleothem",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Speleothem",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:speleothem",
+        "children": [
+          "scout:oalex-27c6a2136178eb92"
         ]
       },
       {
@@ -151553,7 +151653,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "W. R. Rodgers's engagement with the Ulster Bull legend connects modern Irish literary mythmaking to apocryphal bull-slaying motifs found in medieval Irish and apocryphal traditions",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-80837acb0ca4657c",
@@ -154891,6 +154991,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-540fc7fe30b976f3",
         "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+      },
+      {
+        "id": "scout:oalex-c5223a788c632243",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Cult, herding, and ‘pilgrimage’ in the Late Neolithic of north-west Arabia: Excavations at a mustatil east of AlUla",
+        "parent": "subject:deep-history:early-hominins-migrations",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-c5223a788c632243",
+        "url": "https://doi.org/10.1371/journal.pone.0281904"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -173344,7 +173455,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "DOI 10.1080/0015587x.2014.952505 is a review of 'From Gods to God,' which argues biblical texts deliberately revised ancient Near Eastern myths, directly connecting apocryphal myth",
-        "parent": "religion",
+        "parent": "subject:religion:sacred-ritual-comparative",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-da7b825a34264340",
@@ -173355,7 +173466,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicae",
-        "parent": "religion",
+        "parent": "subject:religion:early-christianity-scripture",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-81de63e31a510849",
@@ -191934,7 +192045,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Changes in climate drove vegetation and land use dynamics at the onset of farming in Europe",
-        "parent": "science",
+        "parent": "subject:science:earth-climate-geophysics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-3c36be8891ff4822",
@@ -191945,7 +192056,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Holocene wet episodes recorded by magnetic minerals in stalagmites from Soreq Cave, Israel",
-        "parent": "science",
+        "parent": "subject:science:holocene",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-c6213c6e2db55fa3",
@@ -191956,11 +192067,77 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Abu Hureyra, Syria, Part 3: Comet airbursts triggered major climate change 12,800 years ago that initiated the transition to agriculture",
-        "parent": "science",
+        "parent": "subject:science:earth-climate-geophysics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-d2a7affa387bf7ba",
         "url": "https://doi.org/10.14293/aci.2023.0004"
+      },
+      {
+        "id": "scout:oalex-5ac46c67a2df03f0",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Calibration of the 14C time scale: towards the complete dating range",
+        "parent": "subject:science:towards",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-5ac46c67a2df03f0",
+        "url": "https://doi.org/10.1017/s001677460002059x"
+      },
+      {
+        "id": "scout:oalex-a3b5c8a58447b450",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The 4.2 ka Event and the End of the Maltese “Temple Period”",
+        "parent": "subject:science:earth-climate-geophysics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a3b5c8a58447b450",
+        "url": "https://doi.org/10.3389/feart.2021.771683"
+      },
+      {
+        "id": "scout:oalex-2e18e2982312dd84",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Faunal remains from the Upper Paleolithic site of Nahal Rahaf 2 in the southern Judean Desert, Israel",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-2e18e2982312dd84",
+        "url": "https://doi.org/10.24072/pcjournal.155"
+      },
+      {
+        "id": "scout:oalex-27c6a2136178eb92",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Speleothem growth phases in the central Eastern Desert of Egypt reveal enhanced humidity throughout MIS 5",
+        "parent": "subject:science:speleothem",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-27c6a2136178eb92",
+        "url": "https://doi.org/10.1016/j.quaint.2021.05.006"
+      },
+      {
+        "id": "scout:oalex-ea35475e8a90055b",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Mid-Holocene hydroclimatic optimum recorded in a stalagmite from Shalaii Cave, northern Iraq",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ea35475e8a90055b",
+        "url": "https://doi.org/10.1016/j.quascirev.2025.109286"
+      },
+      {
+        "id": "scout:oalex-a31af2c28f85e747",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "New Dates from Submerged Late Pleistocene Sediments in the Southern Sea of Galilee, Israel",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a31af2c28f85e747",
+        "url": "https://doi.org/10.1017/s0033822200038467"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -208170,7 +208347,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Anton Wagner's University of Toronto Quarterly article reviews his book 'The Spiritualist Prime Minister: Mackenzie King and His Mediums,' documenting Canadian Prime Minister Willi",
-        "parent": "occult",
+        "parent": "subject:occult:the-book",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-92b91d275f4f47ee",
@@ -217201,11 +217378,22 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The genomic origins of the world’s first farmers",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:origins",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-076131a66593d1c0",
         "url": "https://doi.org/10.1016/j.cell.2022.04.008"
+      },
+      {
+        "id": "scout:oalex-afa3615b41e102c9",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Measuring Local Diversity in Early Iron Age Animal Economies: A View from Khirbat al-Mudayna al-ʿAliya (Jordan)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-afa3615b41e102c9",
+        "url": "https://doi.org/10.5615/bullamerschoorie.361.0067"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -229807,7 +229995,7 @@
         "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d5ed2320796b35dd",
-          "corpus_web.db · web_scout_facts · orfree-91e98779597600a6"
+          "corpus_web.db · web_scout_facts · orfree-da7b825a34264340"
         ],
         "fact_count": 1
       },
@@ -233961,7 +234149,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:7fe1fa9fb357867f",
           "corpus_web.db · web_scout_facts · orfree-3d7fc78b457e7b89",
@@ -233970,7 +234158,7 @@
           "corpus_web.db · web_scout_facts · orfree-b13ef0160defdb47",
           "corpus_web.db · web_scout_facts · oalex-4b994b543f42c015"
         ],
-        "fact_count": 11
+        "fact_count": 13
       },
       {
         "id": "L626",
@@ -247632,7 +247820,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 19 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 22 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:aa9484ada2c61209",
           "corpus_web.db · web_scout_facts · oalex-7f195e72dd694ee4",
@@ -247641,7 +247829,7 @@
           "corpus_web.db · web_scout_facts · oalex-94835ad6d6eec7cc",
           "corpus_web.db · web_scout_facts · oalex-ad037c9fd230b93b"
         ],
-        "fact_count": 19
+        "fact_count": 22
       },
       {
         "id": "L1505",
@@ -250908,7 +251096,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 24 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9c70d0c7d7126b1e",
           "corpus_web.db · web_scout_facts · orfree-8d24fa6452cc73f6",
@@ -250917,7 +251105,7 @@
           "corpus_web.db · web_scout_facts · orfree-6b3ed7158cc84976",
           "corpus_web.db · web_scout_facts · orfree-6f6a45be8fd9a14a"
         ],
-        "fact_count": 24
+        "fact_count": 25
       },
       {
         "id": "L1715",
@@ -278909,13 +279097,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4e2704ab6d6dd0b7",
           "corpus_web.db · web_scout_facts · oalex-c4ca7fac5fcbc39f",
-          "corpus_web.db · web_scout_facts · oalex-90609bd211249e33"
+          "corpus_web.db · web_scout_facts · oalex-90609bd211249e33",
+          "corpus_web.db · web_scout_facts · oalex-ea35475e8a90055b"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3538",
@@ -281605,12 +281794,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1e9c726289cc1e49",
-          "corpus_web.db · web_scout_facts · oalex-40e86bdc43361fe5"
+          "corpus_web.db · web_scout_facts · oalex-40e86bdc43361fe5",
+          "corpus_web.db · web_scout_facts · oalex-c6213c6e2db55fa3"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3716",
@@ -283083,6 +283273,81 @@
           "corpus_web.db · web_scout_facts · orfree-f25afd1b843146ed"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3813",
+        "a": "subject:ancient-history:origins",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:690ebf637550e614",
+          "corpus_web.db · web_scout_facts · oalex-076131a66593d1c0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3814",
+        "a": "subject:science:speleothem",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6a0f8bbe07800898",
+          "corpus_web.db · web_scout_facts · oalex-27c6a2136178eb92"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3815",
+        "a": "subject:science:towards",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e1a35b9615c9cf7d",
+          "corpus_web.db · web_scout_facts · oalex-5ac46c67a2df03f0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3816",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:science:local",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b9d28fdc8e45c6bb",
+          "corpus_web.db · web_scout_facts · oalex-afa3615b41e102c9"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3817",
+        "a": "subject:deep-history:early-hominins-migrations",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:cc94f049afbaf8d0",
+          "corpus_web.db · web_scout_facts · oalex-c5223a788c632243"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -283189,16 +283454,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 491,
+    "subjects": 492,
     "micro_corpora": 1116,
     "sub_corpora": 291,
     "micro_corpora_promoted": 1406,
     "sub_corpora_spawned": 290,
     "topic_splits": 687,
-    "cross_corpus_edges": 3742,
-    "cross_corpus_edges_candidate": 3734,
+    "cross_corpus_edges": 3748,
+    "cross_corpus_edges_candidate": 3740,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T07:56:19Z"
+    "last_growth_at": "2026-12-25T08:26:34Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -283207,125 +283472,161 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1692,
-    "graded_scout_fact_nodes_added": 7691,
-    "graded_scout_fact_nodes_nested": 7667,
-    "living_collision_links_added": 3690,
+    "living_doctrine_nodes_added": 1693,
+    "graded_scout_fact_nodes_added": 7699,
+    "graded_scout_fact_nodes_nested": 7683,
+    "living_collision_links_added": 3695,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 3:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 2:30 AM ET",
-    "next_scheduled_et": "2026-12-25 3:30 AM ET",
+    "last_pulse_et": "2026-12-25 3:30 AM ET",
+    "previous_snapshot_et": "2026-12-25 3:00 AM ET",
+    "next_scheduled_et": "2026-12-25 4:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 1,
+      "new_bridges": 5,
       "new_sub_nodes": 9,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 10,
+      "total_changes": 14,
       "new_subjects": 1,
-      "micro_corpora_promoted": 1,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 1
+      "cross_corpus_edges": 6
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:mark-isham",
-        "label": "Mark Isham",
+        "id": "node:subject:science:speleothem",
+        "label": "Speleothem",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-80837acb0ca4657c",
-        "label": "W. R. Rodgers's engagement with the Ulster Bull legend connects modern Irish literary mythmaking to apocryphal bull-slaying motifs found in medieval Irish and apocryphal traditions",
+        "id": "node:scout:oalex-c5223a788c632243",
+        "label": "Cult, herding, and ‘pilgrimage’ in the Late Neolithic of north-west Arabia: Excavations at a mustatil east of AlUla",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-da7b825a34264340",
-        "label": "DOI 10.1080/0015587x.2014.952505 is a review of 'From Gods to God,' which argues biblical texts deliberately revised ancient Near Eastern myths, directly connecting apocryphal myth",
+        "id": "node:scout:oalex-5ac46c67a2df03f0",
+        "label": "Calibration of the 14C time scale: towards the complete dating range",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-81de63e31a510849",
-        "label": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicae",
+        "id": "node:scout:oalex-a3b5c8a58447b450",
+        "label": "The 4.2 ka Event and the End of the Maltese “Temple Period”",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-3c36be8891ff4822",
-        "label": "Changes in climate drove vegetation and land use dynamics at the onset of farming in Europe",
+        "id": "node:scout:oalex-2e18e2982312dd84",
+        "label": "Faunal remains from the Upper Paleolithic site of Nahal Rahaf 2 in the southern Judean Desert, Israel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-c6213c6e2db55fa3",
-        "label": "Holocene wet episodes recorded by magnetic minerals in stalagmites from Soreq Cave, Israel",
+        "id": "node:scout:oalex-27c6a2136178eb92",
+        "label": "Speleothem growth phases in the central Eastern Desert of Egypt reveal enhanced humidity throughout MIS 5",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-d2a7affa387bf7ba",
-        "label": "Abu Hureyra, Syria, Part 3: Comet airbursts triggered major climate change 12,800 years ago that initiated the transition to agriculture",
+        "id": "node:scout:oalex-ea35475e8a90055b",
+        "label": "Mid-Holocene hydroclimatic optimum recorded in a stalagmite from Shalaii Cave, northern Iraq",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-92b91d275f4f47ee",
-        "label": "Anton Wagner's University of Toronto Quarterly article reviews his book 'The Spiritualist Prime Minister: Mackenzie King and His Mediums,' documenting Canadian Prime Minister Willi",
+        "id": "node:scout:oalex-a31af2c28f85e747",
+        "label": "New Dates from Submerged Late Pleistocene Sediments in the Southern Sea of Galilee, Israel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-076131a66593d1c0",
-        "label": "The genomic origins of the world’s first farmers",
+        "id": "node:scout:oalex-afa3615b41e102c9",
+        "label": "Measuring Local Diversity in Early Iron Age Animal Economies: A View from Khirbat al-Mudayna al-ʿAliya (Jordan)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:mark-isham|subject:uap-strangeness:the-beast|cross-corpus collision",
+        "id": "link:subject:ancient-history:origins|subject:science:the-drake-equation|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:speleothem|subject:deep-history:the-church-committee|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:towards|subject:deep-history:the-church-committee|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:local|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:early-hominins-migrations|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:music:mark-isham",
-      "node:scout:orfree-80837acb0ca4657c",
-      "node:scout:orfree-da7b825a34264340",
-      "node:scout:orfree-81de63e31a510849",
-      "node:scout:oalex-3c36be8891ff4822",
-      "node:scout:oalex-c6213c6e2db55fa3",
-      "node:scout:oalex-d2a7affa387bf7ba",
-      "node:scout:orfree-92b91d275f4f47ee",
-      "node:scout:oalex-076131a66593d1c0",
-      "link:subject:music:mark-isham|subject:uap-strangeness:the-beast|cross-corpus collision"
+      "node:subject:science:speleothem",
+      "node:scout:oalex-c5223a788c632243",
+      "node:scout:oalex-5ac46c67a2df03f0",
+      "node:scout:oalex-a3b5c8a58447b450",
+      "node:scout:oalex-2e18e2982312dd84",
+      "node:scout:oalex-27c6a2136178eb92",
+      "node:scout:oalex-ea35475e8a90055b",
+      "node:scout:oalex-a31af2c28f85e747",
+      "node:scout:oalex-afa3615b41e102c9",
+      "link:subject:ancient-history:origins|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:science:speleothem|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:science:towards|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:local|cross-corpus collision",
+      "link:subject:deep-history:early-hominins-migrations|subject:science:the-drake-equation|cross-corpus collision"
     ],
-    "note": "10 real change(s) since the previous snapshot.",
+    "note": "14 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -285399,16 +285700,6 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
-        "id": "cell-echo-orfree-119357c91af2ef1f",
-        "corpus": "science",
-        "title": "Project Mogul, a classified 1947 U.S. Army Air Forces atmospheric acoustics project using high-altitude balloon arrays to detect Soviet nuclear tests, was identified by the 1994 U.S. Air Force report as the source of the Roswell debris.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Roswell_incident",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=uap-strangeness | lead=bcnd-fb510dba3eb2306d | snippet=In the decades between the initial debris recovery and the emergence of Roswell theories, flying saucers became synonymous with alien spacecraft.",
-        "created_at": "2026-12-22T18:01:06Z"
-      },
-      {
         "id": "cell-echo-orfree-11beb04a4832f8ce",
         "corpus": "music",
         "title": "Michael Aquino founded the Temple of Set in 1975, drawing on Aleister Crowley's Thelema and The Book of the Law (1904), linking occult organization to Western esoteric religion.",
@@ -285437,16 +285728,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Picatrix",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=ancient-history | lead=bcnd-9e7703b4bb888472 | snippet=Picatrix is the name given to a modern translation and adaptation of an Arabic treatise on astral magic, the Ghayat al-Hakim, written in the 11th century.",
         "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
-        "id": "cell-echo-orfree-13f8c97aefed029e",
-        "corpus": "sigil",
-        "title": "The Sigillum Dei Aemeth, a magical sigil used by John Dee and Edward Kelley in the 1580s, incorporates Kabbalistic divine names and Hebrew letter structures from the Sefer Yetzirah, linking Jewish mysticism to Renaissance occult sigil practice.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Kabbalah",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-ad8c66a81e51e836 | snippet=Kabbalah or Qabalah ... Hebrew: קַבָּלָה",
-        "created_at": "2026-12-22T06:13:26Z"
       },
       {
         "id": "cell-echo-orfree-143ede3723c064a1",
@@ -286009,6 +286290,16 @@
         "created_at": "2026-12-23T22:13:16Z"
       },
       {
+        "id": "cell-echo-orfree-5a2ce9da745b475e",
+        "corpus": "science",
+        "title": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, applying astrophysics methodology to UFO reports before founding the Center for UFO Studies in 1973.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/J._Allen_Hynek",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=science | linked_corpus=uap-strangeness | lead=bcnd-c72413e42369f775 | snippet=Hynek acted as scientific adviser to UFO studies undertaken by the U.S. Air Force under three consecutive projects: Project Sign (1947–1949), Project Grudge (1949–1952), and Project Blue Book (1952 to 1969).",
+        "created_at": "2026-12-23T06:03:28Z"
+      },
+      {
         "id": "cell-echo-orfree-5a4f425da6db35ca",
         "corpus": "uap-strangeness",
         "title": "John Keel's 1975 book 'The Mothman Prophecies' linked Mothman sightings in Point Pleasant, West Virginia (1966–1967) to the December 15, 1967 Silver Bridge collapse, connecting uap-strangeness to consciousness through alleged precognitive visions.",
@@ -286219,6 +286510,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-81de63e31a510849",
+        "corpus": "religion",
+        "title": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to papal and Orthodox ecclesiastical recognition.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-9648fd5ef41e3b4f | snippet=Stefan took advantage and obtained the royal crown from the Pope in 1217. In Byzantium, Sava managed to secure autocephaly (independence)",
+        "created_at": "2026-12-25T05:45:49Z"
+      },
+      {
         "id": "cell-echo-orfree-82b684d5b391756c",
         "corpus": "occult",
         "title": "Chaos magic was formalized in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' (1978) and the founding of the Illuminates of Thanateros (IOT) in 1987, linking occult practice to a specific historical and geographical context.",
@@ -286267,16 +286568,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Mystical_or_religious_experience",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-a06fded6c9c5ffae | snippet=Recent research points to the relevance of the default mode network, while the anterior insula seems to play a role in the ineffability subjective certainty induced by mystical experiences.",
         "created_at": "2026-12-22T10:14:43Z"
-      },
-      {
-        "id": "cell-echo-orfree-8d8bbaaff1ee38b9",
-        "corpus": "religion",
-        "title": "The East-West Schism of 1054 CE formally divided the Eastern Orthodox Church and the Catholic Church, linking the religion corpus to the ancient-history corpus through the medieval Byzantine-Papal conflict and the mutual excommunications by Cardinal Humbert and Patriarch Michael I Cerularius.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=bcnd-0897f304a8f2ae2c | snippet=the second-largest Christian body in the world after the Catholic Church, and one of the three major doctrinal and jurisdictional groups of Christianity.",
-        "created_at": "2026-12-24T01:49:13Z"
       },
       {
         "id": "cell-echo-orfree-8e7e1714d8d8f65f",
@@ -287291,16 +287582,6 @@
         "matched_term": "helena blavatsky"
       },
       {
-        "id": "bond-129ab9ad82d0",
-        "from_cell": "cell-echo-orfree-119357c91af2ef1f",
-        "to_cell": "cell-anchor-scout-fact-bcnd-1cc5422c64d8db5b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5256,
-        "evidence_quote": "using high-altitude balloon arrays to detect Soviet nuclear tests, was identified by the 1994 U.S. Air Force report as the source of the Roswell debris.",
-        "matched_term": "air force"
-      },
-      {
         "id": "bond-148be21f91ba",
         "from_cell": "cell-echo-orfree-97e9be09c31c4483",
         "to_cell": "cell-echo-bcnd-67d3226bd8920516",
@@ -287991,16 +288272,6 @@
         "matched_term": "poetic edda"
       },
       {
-        "id": "bond-4120adaabc0a",
-        "from_cell": "cell-echo-orfree-8d8bbaaff1ee38b9",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5333,
-        "evidence_quote": "The East-West Schism of 1054 CE formally divided the Eastern Orthodox Church and the Catholic Church, linking the religion corpus to the ancient-history corpus through the",
-        "matched_term": "orthodox church"
-      },
-      {
         "id": "bond-41d59fcc49f4",
         "from_cell": "cell-echo-orfree-e286c26f73ab70e5",
         "to_cell": "cell-echo-bcnd-0115dc05fec57c1e",
@@ -288361,16 +288632,6 @@
         "matched_term": "harold puthoff"
       },
       {
-        "id": "bond-5fbab5c370a6",
-        "from_cell": "cell-echo-orfree-13f8c97aefed029e",
-        "to_cell": "cell-anchor-scout-fact-bcnd-089e33cdbce52a94",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5111,
-        "evidence_quote": "The Sigillum Dei Aemeth, a magical sigil used by John Dee and Edward Kelley in the 1580s, incorporates Kabbalistic divine names and Hebrew letter structures from",
-        "matched_term": "john dee"
-      },
-      {
         "id": "bond-629dbea908ea",
         "from_cell": "cell-echo-orfree-bf186995164b510a",
         "to_cell": "cell-echo-bcnd-a66aca4775b18591",
@@ -288479,6 +288740,16 @@
         "score": 0.5455,
         "evidence_quote": "Hop-2 bridge 'Satan' links to 'Robert Johnson' on Wikipedia: Later, Robert Johnson claimed that he had sold his soul in return for becoming a great blues guitarist.",
         "matched_term": "robert johnson"
+      },
+      {
+        "id": "bond-666c4979002f",
+        "from_cell": "cell-echo-orfree-6adc6980c6313a81",
+        "to_cell": "cell-anchor-scout-fact-bcnd-089e33cdbce52a94",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.57,
+        "evidence_quote": "John Dee's Monas Hieroglyphica (1564) presents a composite sigil combining the Moon, Sun, elements, Aries, and fire into a single glyph intended to express the unity of creation, linking sigil to sacred-geometry.",
+        "matched_term": "john dee"
       },
       {
         "id": "bond-66dddae79fd0",
@@ -288889,6 +289160,16 @@
         "score": 0.5455,
         "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo Archbishop Vassily \"Primate and",
         "matched_term": "catholic church"
+      },
+      {
+        "id": "bond-8241c3edef29",
+        "from_cell": "cell-echo-orfree-81de63e31a510849",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5319,
+        "evidence_quote": "obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-824bb9109a59",
@@ -289619,6 +289900,16 @@
         "score": 0.5395,
         "evidence_quote": "LaVeyan Satanism ... was founded in 1966 by the American occultist Anton LaVey.",
         "matched_term": "laveyan satanism"
+      },
+      {
+        "id": "bond-b3a969977e9e",
+        "from_cell": "cell-echo-orfree-5a2ce9da745b475e",
+        "to_cell": "cell-anchor-scout-fact-bcnd-1cc5422c64d8db5b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.6552,
+        "evidence_quote": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, applying astrophysics methodology to UFO reports before founding the Center for UFO Studies in 1973.",
+        "matched_term": "air force"
       },
       {
         "id": "bond-b452b83a3df2",
@@ -290883,17 +291174,17 @@
           "cell-echo-bcnd-1cc5422c64d8db5b",
           "cell-echo-bcnd-2e27c1b88185e2e9",
           "cell-echo-orfree-070c3e41279cc7f4",
-          "cell-echo-orfree-119357c91af2ef1f",
           "cell-echo-orfree-2b0d5db70d13203f",
-          "cell-echo-orfree-33ca3da21f5ff242"
+          "cell-echo-orfree-33ca3da21f5ff242",
+          "cell-echo-orfree-5a2ce9da745b475e"
         ],
         "rung_bond_ids": [
           "bond-101196a5937f",
           "bond-2990fe3e02a1",
           "bond-386575de2ed9",
-          "bond-129ab9ad82d0",
           "bond-b9fca636d57f",
           "bond-d27b3cb59f1c",
+          "bond-b3a969977e9e",
           "bond-33b6ce75327e"
         ]
       },
@@ -291319,7 +291610,6 @@
         ],
         "echo_cells": [
           "cell-echo-bcnd-5bb5a0c35a517070",
-          "cell-echo-orfree-13f8c97aefed029e",
           "cell-echo-orfree-1bd191a391423759",
           "cell-echo-orfree-2fe376337bbfb05c",
           "cell-echo-orfree-46ec0a97011ac4d9",
@@ -291329,11 +291619,11 @@
         ],
         "rung_bond_ids": [
           "bond-570b8fb4781f",
-          "bond-5fbab5c370a6",
           "bond-30fc4163a97b",
           "bond-c0a0dfa07ee4",
           "bond-920ca6e73c4d",
           "bond-fcf9ce0d1f3f",
+          "bond-666c4979002f",
           "bond-b2573059c436",
           "bond-f282b8f02acc"
         ]
@@ -291723,7 +292013,7 @@
           "cell-echo-orfree-00a704df0577da50",
           "cell-echo-orfree-2d30666408b335f6",
           "cell-echo-orfree-41af83e15b3736dd",
-          "cell-echo-orfree-8d8bbaaff1ee38b9"
+          "cell-echo-orfree-81de63e31a510849"
         ],
         "rung_bond_ids": [
           "bond-7d1016c58472",
@@ -291731,7 +292021,7 @@
           "bond-d1760fc034e5",
           "bond-bc901df15d2b",
           "bond-3394e310e6fc",
-          "bond-4120adaabc0a"
+          "bond-8241c3edef29"
         ]
       },
       {
