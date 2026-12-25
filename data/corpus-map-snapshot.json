@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T11:00:11Z",
-  "generated_at_et": "2026-12-25 6:00 AM ET",
+  "generated_at_utc": "2026-12-25T11:30:32Z",
+  "generated_at_et": "2026-12-25 6:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "1a8715ac7ea660cc11aa082f4e7de04900e42580bdd4d8ebb32770325c34251b",
+    "corpus_web.db": "fe3bd497ce48f1cfa5e508bcc8e372c8dd9a71da32eff1a3f724830ff3af3d96",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 961
+          "value": 964
         },
         {
           "label": "Drill-down nodes",
-          "value": 1303
+          "value": 1306
         }
       ],
       "candidates_targeted": 2430
@@ -512,14 +512,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 561
+          "value": 562
         },
         {
           "label": "Drill-down nodes",
-          "value": 664
+          "value": 665
         }
       ],
-      "candidates_targeted": 1963
+      "candidates_targeted": 1971
     },
     {
       "id": "sacred-geometry",
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 312
+          "value": 313
         },
         {
           "label": "Drill-down nodes",
-          "value": 427
+          "value": 429
         }
       ],
       "candidates_targeted": 1188
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 23757,
-    "web_candidates_ungraded": 7091,
+    "web_candidates_total": 23769,
+    "web_candidates_ungraded": 7026,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8250,
       "openalex_biblical_science": 546,
       "openrouter_free_intake": 6663,
-      "oracle_discovery_mission": 8070,
+      "oracle_discovery_mission": 8082,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1771,21 +1771,21 @@
       "consciousness": 1817,
       "ancient-history": 2454,
       "sacred-geometry": 805,
-      "apocrypha-myth": 1963,
+      "apocrypha-myth": 1971,
       "deep-history": 1188,
       "uap-strangeness": 597,
       "time": 28,
       "pop": 181,
       "history": 22,
-      "dna-graph": 157,
+      "dna-graph": 161,
       "neolithic": 2,
       "epigraphy": 10,
       "archives": 8,
       "retired-source-archive (routed into topical corpora)": 1376
     },
-    "web_candidates_latest_ingest_utc": "2026-12-25T10:38:42Z",
-    "web_scout_facts_total": 7773,
-    "web_scout_facts_graded": 7772,
+    "web_candidates_latest_ingest_utc": "2026-12-25T11:23:50Z",
+    "web_scout_facts_total": 7792,
+    "web_scout_facts_graded": 7791,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -79792,9 +79792,279 @@
       "graded_at": "2026-12-25T10:48:39Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Loftus%2C_North_Yorkshire"
+    },
+    {
+      "id": "oalex-d234896b3c2c7892",
+      "title": "The significance of aragonite in the interpretation of the microscopic archaeological record",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1002/gea.21816"
+    },
+    {
+      "id": "bcnd-1ccdaa82d3a17548",
+      "title": "Wikipedia article 'Hermetic Qabalah' links to 'Thelema'; context: A∴A∴ and Ordo Templi Orientis After the dissolution of the Hermetic Order of the Golden Dawn, Crowley integrated Hermetic Qabalah into his new religious p",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+    },
+    {
+      "id": "bcnd-15141cb301d4ea51",
+      "title": "Wikipedia article 'Linkin Park' links to 'Limp Bizkit'; context: Additionally, Metallica invited Linkin Park to play at the Summer Sanitarium Tour 2003, which included Limp Bizkit, Mudvayne and Deftones.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Linkin_Park"
+    },
+    {
+      "id": "bcnd-c828cca9d9de1f06",
+      "title": "Wikipedia article 'Eminem' links to 'Beyoncé'; context: In November, the first single, \"Walk on Water\", featuring Beyoncé, was released.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "bcnd-e61f7b36a2dcb6e1",
+      "title": "Wikipedia '11th Annual Honda Civic Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The 11th Annual Honda Civic Tour was a concert tour co-headlined by the American rock bands Linkin Park and Incubus.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/11th_Annual_Honda_Civic_Tour"
+    },
+    {
+      "id": "bcnd-1a0792732d8e7e03",
+      "title": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Korn': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal acts Korn, Deftones, Bring Me the Horizon, Avenged",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Knotfest"
+    },
+    {
+      "id": "bcnd-1ce62231420c2b19",
+      "title": "'Tool' is named in the Wikipedia article 'Limp Bizkit': The progressive metal band Tool provided a strong influence in shaping the album's sound, particularly in the song \"Nobody Loves Me\", which contains a breakdown in ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Limp_Bizkit"
+    },
+    {
+      "id": "bcnd-3feae81ee0c99db6",
+      "title": "Wikipedia 'Witness: The Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': The tour was the third best-selling female tour in the United Kingdom in 2018, according to StubHub, only behind Taylor Swift and Britn",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Witness%3A_The_Tour"
+    },
+    {
+      "id": "bcnd-85b70587fe4f1af3",
+      "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's cho",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:04:21Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour"
+    },
+    {
+      "id": "orfree-c937a7469d33b3b3",
+      "title": "Anatoly Fomenko's New Chronology, developed from the 1970s onward and published in books such as History: Fiction or Science? (2003–2006), applies statistical and mathematical methods to historical dating to claim most r",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/New_chronology_%28Fomenko%29"
+    },
+    {
+      "id": "bcnd-5a3773fab2c1966f",
+      "title": "Wikipedia article 'Eminem' links to 'Jay-Z'; context: Eminem was also the only guest artist to appear on fellow rapper Jay-Z's critically acclaimed album The Blueprint, producing and rapping on the song \"Renegade\".",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eminem"
+    },
+    {
+      "id": "bcnd-6909501be5719378",
+      "title": "Wikipedia article 'Ceremonial magic' links to 'Freemasons'; context: The three founders, William Robert Woodman, William Wynn Westcott, and Samuel Liddell Mathers, were Freemasons.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+    },
+    {
+      "id": "orfree-22cbc8e500bcc8cb",
+      "title": "Arnold Schoenberg's twelve-tone technique, first fully articulated in the early 1920s, is a defining musical expression of modernism, paralleling the visual modernism of the 1907 Salon d'Automne Cézanne retrospective.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Modernism"
+    },
+    {
+      "id": "bcnd-c987542917083bdb",
+      "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': The great thing about my working relationship with Manson and how the band is set up is that they can accommodate me when I'm t",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+    },
+    {
+      "id": "bcnd-0662e30df7230f59",
+      "title": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may be almost as old as our extant version ",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "bcnd-f98903f8c1d079ec",
+      "title": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as magic, divination, and astrology was tra",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Kabbalah"
+    },
+    {
+      "id": "bcnd-49568f1e9e1e46f7",
+      "title": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Guns%2C_God_and_Government_Tour"
+    },
+    {
+      "id": "bcnd-128245aeb7cd377f",
+      "title": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11647"
+    },
+    {
+      "id": "bcnd-15b71c739e05ab16",
+      "title": "Wikidata Q36153 states 'Beyoncé' influenced by 'Tina Turner' (P737)",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T11:21:09Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q36153"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-454a2548651c3ab7",
+      "title": "Berlin Codex",
+      "url": "https://en.wikipedia.org/wiki/Berlin_Codex",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-fda37382c7d78357",
+      "title": "Cainites",
+      "url": "https://en.wikipedia.org/wiki/Cainites",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-631671cfbd616e4c",
+      "title": "Gnostic Gospel",
+      "url": "https://doi.org/10.2307/jj.2353924.24",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-fc6bd5c3d0eb11da",
+      "title": "Is the Gospel of Thomas gnostic?",
+      "url": "https://doi.org/10.4324/9781315561608-15",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-723310e6a613b5f0",
+      "title": "Nag Hammadi library",
+      "url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-74c1559d2687734f",
+      "title": "Gospel",
+      "url": "https://en.wikipedia.org/wiki/Gospel",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-58458c7535140209",
+      "title": "Gnostic Gospel",
+      "url": "https://doi.org/10.2307/jj.2353924.24",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
+    {
+      "id": "odm-01abd59df800338b",
+      "title": "Is the Gospel of Thomas gnostic?",
+      "url": "https://doi.org/10.4324/9781315561608-15",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-25T11:23:50Z"
+    },
     {
       "id": "odm-76826e6af4057a15",
       "title": "Latin in Ecclesiastical Contexts",
@@ -80014,76 +80284,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-61b9883c45a51635",
-      "title": "Investigation of Default Mode Network by very low frequency EEG network analysis",
-      "url": "https://doi.org/10.22541/au.172649311.14158529/v1",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-683bd4e4b451a424",
-      "title": "Default Mode Network activation at task switches reflects mental task-set structure",
-      "url": "https://doi.org/10.1101/2024.07.08.602546",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-03127b8df58659e8",
-      "title": "Reflections on Evidence and Criticism in the Theory of Consciousness",
-      "url": "https://doi.org/10.1007/978-94-010-1999-6_7",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-0b9485d1ee2a0aa1",
-      "title": "Brain scans reveal how LSD affects consciousness",
-      "url": "https://doi.org/10.1038/nature.2016.19727",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-6c22d56f87e683b7",
-      "title": "Consciousness",
-      "url": "https://en.wikipedia.org/wiki/Consciousness",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-1757716e69f5a889",
-      "title": "Orchestrated Reduction of Quantum Coherence in Brain Microtubules: A Model for Consciousness",
-      "url": "https://doi.org/10.14704/nq.2007.5.1.114",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
-    },
-    {
-      "id": "odm-77180f691ae8c201",
-      "title": "Orchestrated Reduction of Quantum Coherence in Brain Microtubules: A Model of Consciousness",
-      "url": "https://doi.org/10.7551/mitpress/6860.003.0045",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-25T10:28:32Z"
     }
   ],
   "discovery_engine": {
@@ -80123,36 +80323,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11702,
-      "cells": 790,
-      "links": 3850,
-      "cross_links": 3756,
+      "nodes": 11724,
+      "cells": 793,
+      "links": 3852,
+      "cross_links": 3758,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3752
+        "CANDIDATE": 3754
       },
       "by_corpus": {
         "silas": 211,
-        "science": 852,
+        "science": 854,
         "history": 270,
-        "music": 1392,
-        "sigil": 812,
+        "music": 1403,
+        "sigil": 815,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 535,
         "conspiracy": 85,
         "religion": 1574,
-        "occult": 1303,
+        "occult": 1306,
         "consciousness": 619,
         "ancient-history": 1003,
         "uap-strangeness": 486,
-        "apocrypha-myth": 664,
+        "apocrypha-myth": 665,
         "sacred-geometry": 382,
-        "deep-history": 427
+        "deep-history": 429
       }
     },
     "nodes": [
@@ -80370,7 +80570,8 @@
           "subject:science:tales",
           "subject:science:temperature",
           "subject:science:song",
-          "subject:science:auguste-comte"
+          "subject:science:auguste-comte",
+          "subject:science:the-significance"
         ]
       },
       {
@@ -80565,7 +80766,8 @@
           "subject:music:the-september",
           "subject:music:angels-sing",
           "subject:music:ayyavazhi",
-          "subject:music:mark-isham"
+          "subject:music:mark-isham",
+          "subject:music:arnold-schoenberg"
         ]
       },
       {
@@ -110604,7 +110806,8 @@
           "subject:deep-history:eastern-mediterranean",
           "subject:deep-history:the-age",
           "subject:deep-history:indigenous",
-          "subject:deep-history:writing-the"
+          "subject:deep-history:writing-the",
+          "subject:deep-history:anatoly-fomenko"
         ]
       },
       {
@@ -115214,7 +115417,8 @@
           "scout:bcnd-233230a33932ddb4",
           "scout:bcnd-468adb2c9a5eb92d",
           "scout:bcnd-2e5b6b7e8feef9aa",
-          "scout:bcnd-453d27f41c88d506"
+          "scout:bcnd-453d27f41c88d506",
+          "scout:bcnd-c828cca9d9de1f06"
         ]
       },
       {
@@ -115421,7 +115625,9 @@
           "scout:bcnd-908c79bcc899b5c6",
           "scout:bcnd-ff5bc5f679bed916",
           "scout:orfree-e192de96e38e869c",
-          "scout:orfree-831fd9c9fc28f701"
+          "scout:orfree-831fd9c9fc28f701",
+          "scout:bcnd-1ccdaa82d3a17548",
+          "scout:bcnd-6909501be5719378"
         ]
       },
       {
@@ -115461,7 +115667,8 @@
           "scout:orfree-c39d4daa80333d38",
           "scout:orfree-31a9bd7f12e4dc36",
           "scout:bcnd-f3ed74aef9d5788d",
-          "scout:bcnd-714a361f5d934b81"
+          "scout:bcnd-714a361f5d934b81",
+          "scout:bcnd-f98903f8c1d079ec"
         ]
       },
       {
@@ -116141,7 +116348,14 @@
           "scout:orfree-6876519db775e27d",
           "scout:orfree-de84e290074e708b",
           "scout:orfree-6d30b9099f0e9dcc",
-          "scout:bcnd-589aeaef42eeea75"
+          "scout:bcnd-589aeaef42eeea75",
+          "scout:bcnd-15141cb301d4ea51",
+          "scout:bcnd-e61f7b36a2dcb6e1",
+          "scout:bcnd-1a0792732d8e7e03",
+          "scout:bcnd-1ce62231420c2b19",
+          "scout:bcnd-5a3773fab2c1966f",
+          "scout:bcnd-c987542917083bdb",
+          "scout:bcnd-49568f1e9e1e46f7"
         ]
       },
       {
@@ -117239,7 +117453,8 @@
           "scout:orfree-6a728018edc0331d",
           "scout:bcnd-b25933cca936bbaf",
           "scout:bcnd-6fe198f0801200e6",
-          "scout:bcnd-df20a5a9bb79d41d"
+          "scout:bcnd-df20a5a9bb79d41d",
+          "scout:bcnd-0662e30df7230f59"
         ]
       },
       {
@@ -121401,7 +121616,8 @@
           "scout:odm-6c9f0d95822b0c9d",
           "scout:orfree-51bcebd7f8fafad9",
           "scout:orfree-60b394263565e82b",
-          "scout:orfree-bda336224af4c1e2"
+          "scout:orfree-bda336224af4c1e2",
+          "scout:bcnd-3feae81ee0c99db6"
         ]
       },
       {
@@ -122762,7 +122978,8 @@
           "scout:orfree-71edbdbe70b4a763",
           "scout:orfree-bffb776e9914a07a",
           "scout:orfree-4c77f86441697783",
-          "scout:bcnd-9de733f0a27933a4"
+          "scout:bcnd-9de733f0a27933a4",
+          "scout:bcnd-85b70587fe4f1af3"
         ]
       },
       {
@@ -126758,7 +126975,8 @@
           "scout:bcnd-a1cf1c1d30fd6385",
           "scout:bcnd-a934a51d0004eba2",
           "scout:bcnd-bf5e5135ea6c3893",
-          "scout:bcnd-c5e394a9833c8887"
+          "scout:bcnd-c5e394a9833c8887",
+          "scout:bcnd-15b71c739e05ab16"
         ]
       },
       {
@@ -127811,7 +128029,8 @@
           "scout:bcnd-696a67935bba9978",
           "scout:bcnd-7e13f27f755ab20b",
           "scout:bcnd-9eaf9c3f3a30cdfd",
-          "scout:bcnd-db98086e94b0bc15"
+          "scout:bcnd-db98086e94b0bc15",
+          "scout:bcnd-128245aeb7cd377f"
         ]
       },
       {
@@ -141000,6 +141219,42 @@
         ]
       },
       {
+        "id": "subject:science:the-significance",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "The & Significance",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:the-significance",
+        "children": [
+          "scout:oalex-d234896b3c2c7892"
+        ]
+      },
+      {
+        "id": "subject:music:arnold-schoenberg",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Arnold Schoenberg",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:arnold-schoenberg",
+        "children": [
+          "scout:orfree-22cbc8e500bcc8cb"
+        ]
+      },
+      {
+        "id": "subject:deep-history:anatoly-fomenko",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Anatoly Fomenko",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:anatoly-fomenko",
+        "children": [
+          "scout:orfree-c937a7469d33b3b3"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -152781,6 +153036,17 @@
         "url": "https://en.wikipedia.org/wiki/Second_Treatise_of_the_Great_Seth"
       },
       {
+        "id": "scout:bcnd-0662e30df7230f59",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may",
+        "parent": "subject:apocrypha-myth:enoch-watchers-apocalyptic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0662e30df7230f59",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -156211,6 +156477,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-5fcb75c7dff8cb92",
         "url": "https://en.wikipedia.org/wiki/History_of_writing"
+      },
+      {
+        "id": "scout:orfree-c937a7469d33b3b3",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Anatoly Fomenko's New Chronology, developed from the 1970s onward and published in books such as History: Fiction or Science? (2003–2006), applies statistical and mathematical meth",
+        "parent": "subject:deep-history:anatoly-fomenko",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c937a7469d33b3b3",
+        "url": "https://en.wikipedia.org/wiki/New_chronology_%28Fomenko%29"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -186969,6 +187246,116 @@
         "url": "https://en.wikipedia.org/wiki/Shamanism"
       },
       {
+        "id": "scout:bcnd-15141cb301d4ea51",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Linkin Park' links to 'Limp Bizkit'; context: Additionally, Metallica invited Linkin Park to play at the Summer Sanitarium Tour 2003, which included Limp Bizkit,",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-15141cb301d4ea51",
+        "url": "https://en.wikipedia.org/wiki/Linkin_Park"
+      },
+      {
+        "id": "scout:bcnd-c828cca9d9de1f06",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Eminem' links to 'Beyoncé'; context: In November, the first single, \"Walk on Water\", featuring Beyoncé, was released.",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-c828cca9d9de1f06",
+        "url": "https://en.wikipedia.org/wiki/Eminem"
+      },
+      {
+        "id": "scout:bcnd-e61f7b36a2dcb6e1",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia '11th Annual Honda Civic Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The 11th Annual Honda Civic Tour was a concert tour co-headlined by the American r",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e61f7b36a2dcb6e1",
+        "url": "https://en.wikipedia.org/wiki/11th_Annual_Honda_Civic_Tour"
+      },
+      {
+        "id": "scout:bcnd-1a0792732d8e7e03",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Korn': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal acts Korn,",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1a0792732d8e7e03",
+        "url": "https://en.wikipedia.org/wiki/Knotfest"
+      },
+      {
+        "id": "scout:bcnd-1ce62231420c2b19",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "'Tool' is named in the Wikipedia article 'Limp Bizkit': The progressive metal band Tool provided a strong influence in shaping the album's sound, particularly in the song \"Nobody L",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1ce62231420c2b19",
+        "url": "https://en.wikipedia.org/wiki/Limp_Bizkit"
+      },
+      {
+        "id": "scout:bcnd-5a3773fab2c1966f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Eminem' links to 'Jay-Z'; context: Eminem was also the only guest artist to appear on fellow rapper Jay-Z's critically acclaimed album The Blueprint, producing a",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-5a3773fab2c1966f",
+        "url": "https://en.wikipedia.org/wiki/Eminem"
+      },
+      {
+        "id": "scout:orfree-22cbc8e500bcc8cb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Arnold Schoenberg's twelve-tone technique, first fully articulated in the early 1920s, is a defining musical expression of modernism, paralleling the visual modernism of the 1907 S",
+        "parent": "subject:music:arnold-schoenberg",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-22cbc8e500bcc8cb",
+        "url": "https://en.wikipedia.org/wiki/Modernism"
+      },
+      {
+        "id": "scout:bcnd-c987542917083bdb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': The great thing about my working relationship with Manson and how the band is set up is",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-c987542917083bdb",
+        "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+      },
+      {
+        "id": "scout:bcnd-49568f1e9e1e46f7",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-49568f1e9e1e46f7",
+        "url": "https://en.wikipedia.org/wiki/Guns%2C_God_and_Government_Tour"
+      },
+      {
+        "id": "scout:bcnd-128245aeb7cd377f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-128245aeb7cd377f",
+        "url": "https://www.wikidata.org/wiki/Q11647"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -193657,6 +194044,17 @@
         "url": "https://en.wikipedia.org/wiki/Positivism"
       },
       {
+        "id": "scout:oalex-d234896b3c2c7892",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The significance of aragonite in the interpretation of the microscopic archaeological record",
+        "parent": "subject:science:the-significance",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-d234896b3c2c7892",
+        "url": "https://doi.org/10.1002/gea.21816"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -199485,6 +199883,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-c6e37c9eafab13e8",
         "url": "https://en.wikipedia.org/wiki/Look_What_You_Made_Me_Do"
+      },
+      {
+        "id": "scout:bcnd-3feae81ee0c99db6",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Witness: The Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': The tour was the third best-selling female tour in the United Kingdom in 2018, according to Stu",
+        "parent": "subject:sigil:the-first-ai-was-summone-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-3feae81ee0c99db6",
+        "url": "https://en.wikipedia.org/wiki/Witness%3A_The_Tour"
+      },
+      {
+        "id": "scout:bcnd-85b70587fe4f1af3",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vit",
+        "parent": "subject:sigil:katy-perry",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-85b70587fe4f1af3",
+        "url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour"
+      },
+      {
+        "id": "scout:bcnd-15b71c739e05ab16",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikidata Q36153 states 'Beyoncé' influenced by 'Tina Turner' (P737)",
+        "parent": "subject:sigil:wikidata",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-15b71c739e05ab16",
+        "url": "https://www.wikidata.org/wiki/Q36153"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -210056,6 +210487,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-50f3ab11d43e236b",
         "url": "https://en.wikipedia.org/wiki/Charles_Webster_Leadbeater"
+      },
+      {
+        "id": "scout:bcnd-1ccdaa82d3a17548",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Hermetic Qabalah' links to 'Thelema'; context: A∴A∴ and Ordo Templi Orientis After the dissolution of the Hermetic Order of the Golden Dawn, Crowley integrated H",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1ccdaa82d3a17548",
+        "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+      },
+      {
+        "id": "scout:bcnd-6909501be5719378",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Ceremonial magic' links to 'Freemasons'; context: The three founders, William Robert Woodman, William Wynn Westcott, and Samuel Liddell Mathers, were Freemasons.",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-6909501be5719378",
+        "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+      },
+      {
+        "id": "scout:bcnd-f98903f8c1d079ec",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as ",
+        "parent": "subject:occult:tarot-divination-astrology",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f98903f8c1d079ec",
+        "url": "https://en.wikipedia.org/wiki/Kabbalah"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -249447,13 +249911,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3c387b656752e122",
           "corpus_web.db · web_scout_facts · bcnd-233230a33932ddb4",
-          "corpus_web.db · web_scout_facts · bcnd-468adb2c9a5eb92d"
+          "corpus_web.db · web_scout_facts · bcnd-468adb2c9a5eb92d",
+          "corpus_web.db · web_scout_facts · bcnd-c828cca9d9de1f06"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L1490",
@@ -258865,15 +259330,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b3b4dc69eb5319b7",
           "corpus_web.db · web_scout_facts · orfree-67c5dbf438a114f1",
           "corpus_web.db · web_scout_facts · orfree-040377e646ab460b",
           "corpus_web.db · web_scout_facts · orfree-c39d4daa80333d38",
-          "corpus_web.db · web_scout_facts · orfree-31a9bd7f12e4dc36"
+          "corpus_web.db · web_scout_facts · orfree-31a9bd7f12e4dc36",
+          "corpus_web.db · web_scout_facts · bcnd-f98903f8c1d079ec"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2095",
@@ -268011,12 +268477,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:38bb23eb340c0fa2",
-          "corpus_web.db · web_scout_facts · orfree-a22ad3b04ed6980e"
+          "corpus_web.db · web_scout_facts · orfree-a22ad3b04ed6980e",
+          "corpus_web.db · web_scout_facts · bcnd-0662e30df7230f59"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2688",
@@ -273332,15 +273799,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2dfa95e9d10b1902",
           "corpus_web.db · web_scout_facts · orfree-f089d70084a80188",
           "corpus_web.db · web_scout_facts · orfree-4722f680c86e6b53",
           "corpus_web.db · web_scout_facts · bcnd-0b37e39c92d1ef93",
-          "corpus_web.db · web_scout_facts · bcnd-8075a2e435a6b453"
+          "corpus_web.db · web_scout_facts · bcnd-8075a2e435a6b453",
+          "corpus_web.db · web_scout_facts · bcnd-1ccdaa82d3a17548"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L3036",
@@ -280846,13 +281314,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c64c45817012e6ef",
           "corpus_web.db · web_scout_facts · bcnd-4c5ddf6878a6ba2f",
-          "corpus_web.db · web_scout_facts · bcnd-ff5bc5f679bed916"
+          "corpus_web.db · web_scout_facts · bcnd-ff5bc5f679bed916",
+          "corpus_web.db · web_scout_facts · bcnd-6909501be5719378"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3530",
@@ -285724,6 +286193,36 @@
           "corpus_web.db · web_scout_facts · orfree-ac8fb9f7d8714f67"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3851",
+        "a": "subject:science:the-significance",
+        "b": "subject:deep-history:the-church-committee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1999da27eca6a2f6",
+          "corpus_web.db · web_scout_facts · oalex-d234896b3c2c7892"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3852",
+        "a": "subject:deep-history:anatoly-fomenko",
+        "b": "subject:science:the-new-swedish",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:629fb1d266b291a2",
+          "corpus_web.db · web_scout_facts · orfree-c937a7469d33b3b3"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -285830,16 +286329,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 513,
+    "subjects": 516,
     "micro_corpora": 1119,
     "sub_corpora": 291,
     "micro_corpora_promoted": 1409,
     "sub_corpora_spawned": 290,
     "topic_splits": 687,
-    "cross_corpus_edges": 3782,
-    "cross_corpus_edges_candidate": 3774,
+    "cross_corpus_edges": 3784,
+    "cross_corpus_edges_candidate": 3776,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T10:57:12Z"
+    "last_growth_at": "2026-12-25T11:27:24Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -285848,89 +286347,259 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1717,
-    "graded_scout_fact_nodes_added": 7769,
-    "graded_scout_fact_nodes_nested": 7753,
-    "living_collision_links_added": 3728,
+    "living_doctrine_nodes_added": 1720,
+    "graded_scout_fact_nodes_added": 7788,
+    "graded_scout_fact_nodes_nested": 7772,
+    "living_collision_links_added": 3730,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 6:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 5:47 AM ET",
-    "next_scheduled_et": "2026-12-25 6:30 AM ET",
+    "last_pulse_et": "2026-12-25 6:30 AM ET",
+    "previous_snapshot_et": "2026-12-25 6:00 AM ET",
+    "next_scheduled_et": "2026-12-25 7:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 6,
+      "new_bridges": 2,
+      "new_sub_nodes": 22,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 6,
-      "new_subjects": 2,
+      "total_changes": 25,
+      "new_subjects": 3,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 2
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:bosque-river",
-        "label": "Bosque River",
+        "id": "node:subject:science:the-significance",
+        "label": "The & Significance",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:loftus",
-        "label": "Loftus",
+        "id": "node:subject:music:arnold-schoenberg",
+        "label": "Arnold Schoenberg",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-1e3816965b8ff7fb",
-        "label": "Historiography of early Christianity",
+        "id": "node:subject:deep-history:anatoly-fomenko",
+        "label": "Anatoly Fomenko",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7b018d288fe3e0ce",
-        "label": "Second Treatise of the Great Seth",
+        "id": "node:scout:bcnd-0662e30df7230f59",
+        "label": "'Book of Enoch' is named in the Wikipedia article 'Kabbalah': The book of Enoch (in which conversations between angels and an antediluvian patriarch are recorded), for example, may",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-eab1ceb67e2c6046",
-        "label": "Bosque River",
+        "id": "node:scout:orfree-c937a7469d33b3b3",
+        "label": "Anatoly Fomenko's New Chronology, developed from the 1970s onward and published in books such as History: Fiction or Science? (2003–2006), applies statistical and mathematical meth",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-efca67671d11c2a4",
-        "label": "Loftus, North Yorkshire",
+        "id": "node:scout:bcnd-15141cb301d4ea51",
+        "label": "Wikipedia article 'Linkin Park' links to 'Limp Bizkit'; context: Additionally, Metallica invited Linkin Park to play at the Summer Sanitarium Tour 2003, which included Limp Bizkit,",
         "tier": null,
         "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-c828cca9d9de1f06",
+        "label": "Wikipedia article 'Eminem' links to 'Beyoncé'; context: In November, the first single, \"Walk on Water\", featuring Beyoncé, was released.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-e61f7b36a2dcb6e1",
+        "label": "Wikipedia '11th Annual Honda Civic Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The 11th Annual Honda Civic Tour was a concert tour co-headlined by the American r",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1a0792732d8e7e03",
+        "label": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Korn': Aside from Slipknot, Knotfest has featured a diverse alumni of past performers including metal acts Korn,",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1ce62231420c2b19",
+        "label": "'Tool' is named in the Wikipedia article 'Limp Bizkit': The progressive metal band Tool provided a strong influence in shaping the album's sound, particularly in the song \"Nobody L",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-5a3773fab2c1966f",
+        "label": "Wikipedia article 'Eminem' links to 'Jay-Z'; context: Eminem was also the only guest artist to appear on fellow rapper Jay-Z's critically acclaimed album The Blueprint, producing a",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-22cbc8e500bcc8cb",
+        "label": "Arnold Schoenberg's twelve-tone technique, first fully articulated in the early 1920s, is a defining musical expression of modernism, paralleling the visual modernism of the 1907 S",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-c987542917083bdb",
+        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie': The great thing about my working relationship with Manson and how the band is set up is",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-49568f1e9e1e46f7",
+        "label": "Wikipedia 'Guns, God and Government Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-128245aeb7cd377f",
+        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-d234896b3c2c7892",
+        "label": "The significance of aragonite in the interpretation of the microscopic archaeological record",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-3feae81ee0c99db6",
+        "label": "Wikipedia 'Witness: The Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': The tour was the third best-selling female tour in the United Kingdom in 2018, according to Stu",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-85b70587fe4f1af3",
+        "label": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vit",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-15b71c739e05ab16",
+        "label": "Wikidata Q36153 states 'Beyoncé' influenced by 'Tina Turner' (P737)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1ccdaa82d3a17548",
+        "label": "Wikipedia article 'Hermetic Qabalah' links to 'Thelema'; context: A∴A∴ and Ordo Templi Orientis After the dissolution of the Hermetic Order of the Golden Dawn, Crowley integrated H",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-6909501be5719378",
+        "label": "Wikipedia article 'Ceremonial magic' links to 'Freemasons'; context: The three founders, William Robert Woodman, William Wynn Westcott, and Samuel Liddell Mathers, were Freemasons.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f98903f8c1d079ec",
+        "label": "'Astrology' is named in the Wikipedia article 'Kabbalah': This tendency toward pseudepigraphy has its roots in apocalyptic literature, which claims that esoteric knowledge such as ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:the-significance|subject:deep-history:the-church-committee|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:anatoly-fomenko|subject:science:the-new-swedish|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 23757,
+        "to": 23769
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:bosque-river",
-      "node:subject:ancient-history:loftus",
-      "node:scout:odm-1e3816965b8ff7fb",
-      "node:scout:odm-7b018d288fe3e0ce",
-      "node:scout:odm-eab1ceb67e2c6046",
-      "node:scout:odm-efca67671d11c2a4"
+      "node:subject:science:the-significance",
+      "node:subject:music:arnold-schoenberg",
+      "node:subject:deep-history:anatoly-fomenko",
+      "node:scout:bcnd-0662e30df7230f59",
+      "node:scout:orfree-c937a7469d33b3b3",
+      "node:scout:bcnd-15141cb301d4ea51",
+      "node:scout:bcnd-c828cca9d9de1f06",
+      "node:scout:bcnd-e61f7b36a2dcb6e1",
+      "node:scout:bcnd-1a0792732d8e7e03",
+      "node:scout:bcnd-1ce62231420c2b19",
+      "node:scout:bcnd-5a3773fab2c1966f",
+      "node:scout:orfree-22cbc8e500bcc8cb",
+      "node:scout:bcnd-c987542917083bdb",
+      "node:scout:bcnd-49568f1e9e1e46f7",
+      "node:scout:bcnd-128245aeb7cd377f",
+      "node:scout:oalex-d234896b3c2c7892",
+      "node:scout:bcnd-3feae81ee0c99db6",
+      "node:scout:bcnd-85b70587fe4f1af3",
+      "node:scout:bcnd-15b71c739e05ab16",
+      "node:scout:bcnd-1ccdaa82d3a17548",
+      "node:scout:bcnd-6909501be5719378",
+      "node:scout:bcnd-f98903f8c1d079ec",
+      "link:subject:science:the-significance|subject:deep-history:the-church-committee|cross-corpus collision",
+      "link:subject:deep-history:anatoly-fomenko|subject:science:the-new-swedish|cross-corpus collision"
     ],
-    "note": "6 real change(s) since the previous snapshot.",
+    "note": "25 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -287124,6 +287793,16 @@
         "created_at": "2026-12-23T12:19:17Z"
       },
       {
+        "id": "cell-echo-bcnd-85b70587fe4f1af3",
+        "corpus": "music",
+        "title": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night in Mexico City, Jo Vito of Consequence called the singer's choreography \"unimpressive\" and \"middle-school-musical level.\" Vito said that Perry's presentation fell flat",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/The_Lifetimes_Tour",
+        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-85faf07cc330bc41",
         "corpus": "apocrypha-myth",
         "title": "Hop-2 bridge 'Nag Hammadi library' links to 'On the Origin of the World' on Wikipedia",
@@ -287232,16 +287911,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Antichrist_Superstar",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-94198b4fcbce687f",
-        "corpus": "sacred-geometry",
-        "title": "Wikipedia article 'Islamic geometric patterns' links to 'Tessellation'; context: From the 9th century onward, a range of sophisticated geometric patterns based on polygonal tessellation began to appear in Islamic art, eventually becoming dominant.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=sacred-geometry | hop=1",
-        "created_at": "2026-12-23T03:18:04Z"
       },
       {
         "id": "cell-echo-bcnd-95c55b56e808715d",
@@ -287454,16 +288123,6 @@
         "created_at": "2026-12-22T00:53:22Z"
       },
       {
-        "id": "cell-echo-bcnd-c16a1670124c63dd",
-        "corpus": "music",
-        "title": "Wikipedia article 'Dark Horse (Katy Perry song)' links to 'Katy Perry'; context: \"Dark Horse\" is a song by American singer Katy Perry featuring American rapper Juicy J.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-c2b5f34c7ebda104",
         "corpus": "occult",
         "title": "Wikipedia article 'Latter Day Saint movement' links to 'Church of Satan'",
@@ -287634,16 +288293,6 @@
         "created_at": "2026-12-23T07:18:20Z"
       },
       {
-        "id": "cell-echo-bcnd-e6d492651a422ffb",
-        "corpus": "music",
-        "title": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-e79cd748572c579c",
         "corpus": "consciousness",
         "title": "'Russell Targ' is named in the Wikipedia article 'Harold E. Puthoff': In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others, as part of what they call",
@@ -287774,16 +288423,6 @@
         "created_at": "2026-12-24T16:53:15Z"
       },
       {
-        "id": "cell-echo-oalex-6d4803ebb9f8d482",
-        "corpus": "science",
-        "title": "Genetic Insight into an Extinct Population of Asian Elephants (Elephas maximus) in the Near East",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://doi.org/10.5334/oq.36",
-        "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=paleoclimate,source:openalex,tier:1-peer-reviewed,collision:deep-history | track=paleoclimate | track_group=hard_science_supplements | target_corpus=science | linked_corpus=deep-history | openalex_id=W2791771005 | doi=10.5334/oq.36 | year=2018 | cited_by=8 | venue=Open Quaternary | is_oa=true | oa_url=https://www.openquaternary.com/articles/10.5334/oq.36/galley/51/download/ | abstract=The current range of the Asian elephant is fragmented and restricted to southern Asia. Its historical range was far wider and extended from Anatolia and the Levant to Central China. The fossil record from these peripheral populations is scant and we know little of their relationship to modern Asian elephants. To gain a first insight to the genetic affinity of an E. maximus population that once inhabited Turkey we sequenced ca. 570 bp mtDNA from four individuals dating to ~3500 cal. BP. We show that these elephants carried a rare haplotype previously only observed in one modern elephant from Thailand. These results clarify the taxonomic identity of specimens with indeterminate morphologies and show that this ancient population groups within extant genetic variation. By placing the age of the common ancestor of this haplotype in the interval 3.7–58.7 kya (mean = 23.5 kya) we show that range-wide connectivity occurred at some time or times since the start of MIS 3, ~57 kya, probably reflecting range and population expansion during a favourable climatic episode. The genetic data do not distinguish natural versus anthropogenic origin of the Near Eastern Bronze Age population, but tog...",
-        "created_at": "2026-12-24T16:53:15Z"
-      },
-      {
         "id": "cell-echo-oalex-8b7eaa37b8bbf459",
         "corpus": "ancient-history",
         "title": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
@@ -287844,16 +288483,6 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
-        "id": "cell-echo-orfree-01e70ca830622b55",
-        "corpus": "music",
-        "title": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note ostinato from Flame's \"Joyful Noise\" (2008); the jury initially found infringement in 2019 before the verdict was overturned in 2020.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-e6d492651a422ffb | snippet=Dark Horse is a song by American singer Katy Perry... co-written by Perry, Max Martin, Lukasz Gottwald, Sarah Hudson, and Henry Walter.",
-        "created_at": "2026-12-22T14:09:51Z"
-      },
-      {
         "id": "cell-echo-orfree-023aa717800f8e83",
         "corpus": "occult",
         "title": "Aleister Crowley joined the Hermetic Order of the Golden Dawn in 1899 and later developed Thelema, whose central text Liber AL vel Legis (The Book of the Law) was dictated to him in Cairo in 1904 by the entity Aiwass; the system incorporates Enochian magic, Tarot symbolism, and Gnostic cosmology drawn from occult and apocryphal sources.",
@@ -287872,16 +288501,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Remote_viewing",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=occult | lead=odm:odm-d304ccf867649d04 | snippet=quality ESP experiments published in many years.\" The lab responded that \"none of the stated complaints compromises the PEAR experimental protocols or analytical",
         "created_at": "2026-12-23T10:16:35Z"
-      },
-      {
-        "id": "cell-echo-orfree-03bfa745d498e934",
-        "corpus": "sacred-geometry",
-        "title": "The 15th-century Darb-e Imam shrine in Isfahan, Iran, features girih tile patterns that include quasi-crystalline Penrose-like tilings with fivefold rotational symmetry, predating modern mathematical discovery of quasi-crystals by centuries.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Islamic_geometric_patterns",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sacred-geometry | linked_corpus=ancient-history | lead=bcnd-94198b4fcbce687f | snippet=From the 9th century onward, a range of sophisticated geometric patterns based on polygonal tessellation began to appear in Islamic art, eventually becoming dominant.",
-        "created_at": "2026-12-23T06:03:28Z"
       },
       {
         "id": "cell-echo-orfree-03eaa4f64c08e27b",
@@ -290496,16 +291115,6 @@
         "matched_term": "lockheed"
       },
       {
-        "id": "bond-3dc8dc1bd333",
-        "from_cell": "cell-echo-bcnd-c16a1670124c63dd",
-        "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5417,
-        "evidence_quote": "Wikipedia article 'Dark Horse (Katy Perry song)' links to 'Katy Perry'; context: \"Dark Horse\" is a song by American singer Katy Perry featuring American rapper Juicy J.",
-        "matched_term": "katy perry"
-      },
-      {
         "id": "bond-3e296edfde49",
         "from_cell": "cell-echo-orfree-a62376883cfe7ed6",
         "to_cell": "cell-anchor-scout-fact-bcnd-407bf676983075a1",
@@ -291436,6 +292045,16 @@
         "matched_term": "defense intelligence"
       },
       {
+        "id": "bond-7dfa48eb6a3b",
+        "from_cell": "cell-echo-bcnd-85b70587fe4f1af3",
+        "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5238,
+        "evidence_quote": "Wikipedia 'The Lifetimes Tour' (linked from 'Katy Perry') lists/links 'Taylor Swift': Critical reception North America Commenting on the tour's opening night",
+        "matched_term": "katy perry"
+      },
+      {
         "id": "bond-7ff904669507",
         "from_cell": "cell-echo-orfree-2eea85ae061c9a97",
         "to_cell": "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
@@ -291606,16 +292225,6 @@
         "matched_term": "research institute"
       },
       {
-        "id": "bond-90a6471567de",
-        "from_cell": "cell-echo-orfree-03bfa745d498e934",
-        "to_cell": "cell-echo-bcnd-94198b4fcbce687f",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.6585,
-        "evidence_quote": "From the 9th century onward, a range of sophisticated geometric patterns based on polygonal tessellation began to appear in Islamic art, eventually becoming dominant.",
-        "matched_term": "sophisticated"
-      },
-      {
         "id": "bond-920ca6e73c4d",
         "from_cell": "cell-echo-orfree-46ec0a97011ac4d9",
         "to_cell": "cell-anchor-scout-fact-bcnd-089e33cdbce52a94",
@@ -291774,16 +292383,6 @@
         "score": 0.7262,
         "evidence_quote": "in \"Pre-Pottery Neolithic A\" and \"Pre-Pottery Neolithic B\" phases, instead preferring \"Early Aceramic Neolithic\" for",
         "matched_term": "aceramic neolithic"
-      },
-      {
-        "id": "bond-99214f1aadf8",
-        "from_cell": "cell-echo-orfree-01e70ca830622b55",
-        "to_cell": "cell-echo-bcnd-e6d492651a422ffb",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5833,
-        "evidence_quote": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note",
-        "matched_term": "dark horse"
       },
       {
         "id": "bond-9ab0e0509aa5",
@@ -293196,16 +293795,6 @@
         "matched_term": "theosophical society"
       },
       {
-        "id": "bond-eebb0de2cd68",
-        "from_cell": "cell-echo-oalex-6d4803ebb9f8d482",
-        "to_cell": "cell-anchor-scout-fact-bcnd-3072b28dd7216072",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5233,
-        "evidence_quote": "Genetic Insight into an Extinct Population of Asian Elephants (Elephas maximus) in the Near East",
-        "matched_term": "near east"
-      },
-      {
         "id": "bond-ef157abc718e",
         "from_cell": "cell-echo-bcnd-5316d44e9f43464b",
         "to_cell": "cell-anchor-music-tradition-laveyan-satanism",
@@ -293947,21 +294536,21 @@
         ],
         "echo_cells": [
           "cell-echo-bcnd-491788a91a5564dc",
+          "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-979225878306107c",
           "cell-echo-bcnd-b8355259732db5b6",
           "cell-echo-bcnd-b9d3e40454e15895",
-          "cell-echo-bcnd-c16a1670124c63dd",
           "cell-echo-orfree-e1ff341b7249d38f",
           "cell-echo-orfree-f752fbaea74b0da7"
         ],
         "rung_bond_ids": [
           "bond-c2a37124497e",
+          "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
           "bond-9b73dd5d639e",
           "bond-b138c3312939",
           "bond-38131760e825",
-          "bond-3dc8dc1bd333",
           "bond-714d8e03fcda",
           "bond-9e0847795e14"
         ]
@@ -294293,7 +294882,6 @@
         "echo_cells": [
           "cell-echo-bcnd-9e7703b4bb888472",
           "cell-echo-bcnd-d07a39a15a0fa6a3",
-          "cell-echo-oalex-6d4803ebb9f8d482",
           "cell-echo-orfree-0bc5f544aa4e927d",
           "cell-echo-orfree-2f67f0293473331a",
           "cell-echo-orfree-c9b08a02d121cd0d"
@@ -294301,7 +294889,6 @@
         "rung_bond_ids": [
           "bond-4822b01808fc",
           "bond-1a1786b1553a",
-          "bond-eebb0de2cd68",
           "bond-0b79f88c2ca1",
           "bond-a41cebb64615",
           "bond-6c3b477fc2a4",
