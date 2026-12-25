@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T14:30:17Z",
-  "generated_at_et": "2026-12-25 9:30 AM ET",
+  "generated_at_utc": "2026-12-25T15:00:22Z",
+  "generated_at_et": "2026-12-25 10:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "d3ad0395e3c0e14a4cab19a65e727d75201b4b6d2d0ec5040ba8342efd895064",
+    "corpus_web.db": "d06d642b6d7ca92aec16097d3905823881e082a9dee678939f0f5a869e3adcb8",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23884,
-    "web_candidates_ungraded": 7108,
+    "web_candidates_ungraded": 7101,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1382
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T13:49:47Z",
-    "web_scout_facts_total": 7861,
-    "web_scout_facts_graded": 7860,
+    "web_scout_facts_total": 7877,
+    "web_scout_facts_graded": 7876,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -80677,6 +80677,166 @@
       "graded_at": "2026-12-25T14:14:18Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-b64f22831be2009b",
+      "title": "Wikipedia 'Renaissance World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Taylor Swift': Jay Peters of The Verge noted that this spreading out of demand appeared to be an attempt by Ticketmaster to p",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Renaissance_World_Tour"
+    },
+    {
+      "id": "bcnd-1e908c84941f5392",
+      "title": "Wikipedia 'Carnivores Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Carnivores Tour was a co-headlining concert tour by the American rock bands Linkin Park and Thirty Seconds to Mars.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Carnivores_Tour"
+    },
+    {
+      "id": "bcnd-4108366ebb1ecaf4",
+      "title": "Wikipedia article 'Beyoncé' links to 'Lady Gaga'; context: In 2010, Beyoncé provided vocals on Lady Gaga's single \"Telephone\", from the latter's extended play The Fame Monster (2009).",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+    },
+    {
+      "id": "bcnd-0b7ce8c047b4f086",
+      "title": "Wikipedia 'Warped Tour' (linked from 'Katy Perry') lists/links 'Korn': Headliners for the Japan segment were listed as Korn (which had not played the festival previously), Prophets of Rage, and Limp Bizkit (who appeared ",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Warped_Tour"
+    },
+    {
+      "id": "bcnd-5551716675e47af0",
+      "title": "Wikipedia article 'Nine Inch Nails' links to 'Marilyn Manson'; context: A separate performance video for \"Gave Up\" featuring Richard Patrick and Marilyn Manson was filmed at Le Pig.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+    },
+    {
+      "id": "bcnd-62f43cac21a6153a",
+      "title": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': The On the Run II Tour (stylized as OTR II) was the second co-headlining concert tour by American singer-songwriter Bey",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/On_the_Run_II_Tour"
+    },
+    {
+      "id": "bcnd-3fb98100577b5b4f",
+      "title": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Limp Bizkit': The 2024 edition happened on March 22–24, with Blink-182, SZA, Kings of Leon, Sam Smith, Arcade Fire, Limp Bizkit, and Titãs headlining.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lollapalooza"
+    },
+    {
+      "id": "bcnd-83272ac148df94eb",
+      "title": "Wikipedia 'Jay-Z 30 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé': The show featured different set lists at various concert stops, with guest appearances by rappers Nas, Eminem, Lauryn Hill and Wyclef Jean of the Fug",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jay-Z_30_Tour"
+    },
+    {
+      "id": "bcnd-de6a4fc712aca8ac",
+      "title": "Wikipedia article 'Rob Zombie' links to 'Nine Inch Nails'; context: For the album, Zombie worked with numerous artists, including Charlie Clouser of Nine Inch Nails fame and former White Zombie bandmate John Tempesta.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:30:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rob_Zombie"
+    },
+    {
+      "id": "bcnd-aad1eed95da2de5a",
+      "title": "Hop-2 bridge 'Pantera' links to 'Limp Bizkit' on Wikipedia: PopMatters has stated that, \"[Dimebag Darrell]'s influence on the entire genre of heavy metal is massive; after Cowboys from Hell and Vulgar Display of Power, e",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pantera"
+    },
+    {
+      "id": "bcnd-fa6b43ee89d7da1c",
+      "title": "Hop-2 bridge 'Rage Against the Machine' links to 'Limp Bizkit' on Wikipedia: After the Best Rock Video award was given to Limp Bizkit, Commerford climbed onto the scaffolding of the set.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+    },
+    {
+      "id": "bcnd-fa6ba3f02ae93e9e",
+      "title": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/One_Assassination_Under_God_Tour"
+    },
+    {
+      "id": "bcnd-4e29ed92a14a3a85",
+      "title": "Hop-2 bridge 'The Clash' links to 'Dolly Parton' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Clash"
+    },
+    {
+      "id": "bcnd-01304008ab215b15",
+      "title": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Rob Zombie'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Knotfest"
+    },
+    {
+      "id": "bcnd-089d81d08922d953",
+      "title": "Wikidata Q261 states 'Linkin Park' record label 'Machine Shop Recordings' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q261"
+    },
+    {
+      "id": "bcnd-a9844575c544639e",
+      "title": "Wikipedia 'Outside Tour' (linked from 'Nine Inch Nails') lists/links 'Marilyn Manson'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T14:45:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Outside_Tour"
     }
   ],
   "recent_candidates": [
@@ -80898,22 +81058,22 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11811,
-      "cells": 801,
-      "links": 3875,
-      "cross_links": 3781,
+      "nodes": 11827,
+      "cells": 800,
+      "links": 3877,
+      "cross_links": 3783,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3777
+        "CANDIDATE": 3779
       },
       "by_corpus": {
         "silas": 213,
         "science": 854,
         "history": 271,
-        "music": 1447,
+        "music": 1463,
         "sigil": 825,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -81302,6 +81462,7 @@
           "subject:music:performance",
           "subject:music:king-david",
           "subject:music:rolling-stones",
+          "subject:music:rob-zombie",
           "music:motif/backmasking",
           "music:motif/persona-death",
           "music:motif/ritual-performance",
@@ -81332,7 +81493,6 @@
           "subject:music:hans-zimmer",
           "subject:music:leonard-bernstein",
           "subject:music:journal",
-          "subject:music:rob-zombie",
           "subject:music:inn-sign",
           "subject:music:critical",
           "subject:music:sinergi-cermat-program",
@@ -116016,7 +116176,11 @@
           "scout:bcnd-8f1d1eb700b53ef9",
           "scout:bcnd-e07c8ed82b7d956c",
           "scout:bcnd-f3404256752f6581",
-          "scout:bcnd-b47fbe62789b53a0"
+          "scout:bcnd-b47fbe62789b53a0",
+          "scout:bcnd-b64f22831be2009b",
+          "scout:bcnd-4108366ebb1ecaf4",
+          "scout:bcnd-62f43cac21a6153a",
+          "scout:bcnd-83272ac148df94eb"
         ]
       },
       {
@@ -116969,7 +117133,14 @@
           "scout:bcnd-9d59f83f60fcd648",
           "scout:bcnd-329712c24e24ec6f",
           "scout:bcnd-1255ed17260301cb",
-          "scout:bcnd-07e1cc9647cfafb5"
+          "scout:bcnd-07e1cc9647cfafb5",
+          "scout:bcnd-1e908c84941f5392",
+          "scout:bcnd-5551716675e47af0",
+          "scout:bcnd-de6a4fc712aca8ac",
+          "scout:bcnd-aad1eed95da2de5a",
+          "scout:bcnd-fa6b43ee89d7da1c",
+          "scout:bcnd-fa6ba3f02ae93e9e",
+          "scout:bcnd-a9844575c544639e"
         ]
       },
       {
@@ -127733,7 +127904,8 @@
           "scout:bcnd-474cb57eb85ab772",
           "scout:bcnd-6c461d8a04fdc033",
           "scout:bcnd-e3d14ad03f5e6321",
-          "scout:bcnd-e56c518a518832e7"
+          "scout:bcnd-e56c518a518832e7",
+          "scout:bcnd-4e29ed92a14a3a85"
         ]
       },
       {
@@ -127806,7 +127978,8 @@
           "scout:bcnd-2dc02d21c9a76dc1",
           "scout:bcnd-8910b6d52007a7a4",
           "scout:bcnd-999f55be3da6637d",
-          "scout:bcnd-4948193f599f8551"
+          "scout:bcnd-4948193f599f8551",
+          "scout:bcnd-3fb98100577b5b4f"
         ]
       },
       {
@@ -127854,7 +128027,8 @@
         "children": [
           "scout:orfree-a3c892c0ffc9bfbc",
           "scout:bcnd-7548e0410d49a616",
-          "scout:bcnd-f9920b8988169a1d"
+          "scout:bcnd-f9920b8988169a1d",
+          "scout:bcnd-089d81d08922d953"
         ]
       },
       {
@@ -135465,6 +135639,19 @@
         ]
       },
       {
+        "id": "subject:music:rob-zombie",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Rob Zombie",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:rob-zombie",
+        "children": [
+          "scout:bcnd-5ca8dee4676c62ec",
+          "scout:bcnd-01304008ab215b15"
+        ]
+      },
+      {
         "id": "subject:religion:the-book-mormon-william-hop-2",
         "corpus": "religion",
         "kind": "micro_corpus",
@@ -136062,7 +136249,8 @@
         "children": [
           "scout:bcnd-3860aeb0bf68fab7",
           "scout:bcnd-6d328f3d6fabf4cf",
-          "scout:bcnd-76a83259c16cd3b8"
+          "scout:bcnd-76a83259c16cd3b8",
+          "scout:bcnd-0b7ce8c047b4f086"
         ]
       },
       {
@@ -140000,18 +140188,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:benty-grange",
         "children": [
           "scout:odm-e5e6eb648dccb5dd"
-        ]
-      },
-      {
-        "id": "subject:music:rob-zombie",
-        "corpus": "music",
-        "kind": "topic",
-        "name": "Rob Zombie",
-        "parent": "music",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:rob-zombie",
-        "children": [
-          "scout:bcnd-5ca8dee4676c62ec"
         ]
       },
       {
@@ -188753,6 +188929,182 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2239d22ed3691c85",
         "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-b64f22831be2009b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Renaissance World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Taylor Swift': Jay Peters of The Verge noted that this spreading out of demand appear",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b64f22831be2009b",
+        "url": "https://en.wikipedia.org/wiki/Renaissance_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-1e908c84941f5392",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Carnivores Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Carnivores Tour was a co-headlining concert tour by the American rock bands Linkin Park and",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1e908c84941f5392",
+        "url": "https://en.wikipedia.org/wiki/Carnivores_Tour"
+      },
+      {
+        "id": "scout:bcnd-4108366ebb1ecaf4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Beyoncé' links to 'Lady Gaga'; context: In 2010, Beyoncé provided vocals on Lady Gaga's single \"Telephone\", from the latter's extended play The Fame Monster (200",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-4108366ebb1ecaf4",
+        "url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+      },
+      {
+        "id": "scout:bcnd-0b7ce8c047b4f086",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Warped Tour' (linked from 'Katy Perry') lists/links 'Korn': Headliners for the Japan segment were listed as Korn (which had not played the festival previously), Prophets",
+        "parent": "subject:music:katy-perry-wikipedia-link",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0b7ce8c047b4f086",
+        "url": "https://en.wikipedia.org/wiki/Warped_Tour"
+      },
+      {
+        "id": "scout:bcnd-5551716675e47af0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Nine Inch Nails' links to 'Marilyn Manson'; context: A separate performance video for \"Gave Up\" featuring Richard Patrick and Marilyn Manson was filmed at Le Pig",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-5551716675e47af0",
+        "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+      },
+      {
+        "id": "scout:bcnd-62f43cac21a6153a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': The On the Run II Tour (stylized as OTR II) was the second co-headlining concer",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-62f43cac21a6153a",
+        "url": "https://en.wikipedia.org/wiki/On_the_Run_II_Tour"
+      },
+      {
+        "id": "scout:bcnd-3fb98100577b5b4f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Limp Bizkit': The 2024 edition happened on March 22–24, with Blink-182, SZA, Kings of Leon, Sam Smith, Arcade Fire, Lim",
+        "parent": "subject:music:limp-bizkit-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-3fb98100577b5b4f",
+        "url": "https://en.wikipedia.org/wiki/Lollapalooza"
+      },
+      {
+        "id": "scout:bcnd-83272ac148df94eb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Jay-Z 30 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé': The show featured different set lists at various concert stops, with guest appearances by rappers Nas, Eminem",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-83272ac148df94eb",
+        "url": "https://en.wikipedia.org/wiki/Jay-Z_30_Tour"
+      },
+      {
+        "id": "scout:bcnd-de6a4fc712aca8ac",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Rob Zombie' links to 'Nine Inch Nails'; context: For the album, Zombie worked with numerous artists, including Charlie Clouser of Nine Inch Nails fame and former",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-de6a4fc712aca8ac",
+        "url": "https://en.wikipedia.org/wiki/Rob_Zombie"
+      },
+      {
+        "id": "scout:bcnd-aad1eed95da2de5a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Pantera' links to 'Limp Bizkit' on Wikipedia: PopMatters has stated that, \"[Dimebag Darrell]'s influence on the entire genre of heavy metal is massive; after Cowboys ",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-aad1eed95da2de5a",
+        "url": "https://en.wikipedia.org/wiki/Pantera"
+      },
+      {
+        "id": "scout:bcnd-fa6b43ee89d7da1c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Rage Against the Machine' links to 'Limp Bizkit' on Wikipedia: After the Best Rock Video award was given to Limp Bizkit, Commerford climbed onto the scaffolding of th",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-fa6b43ee89d7da1c",
+        "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+      },
+      {
+        "id": "scout:bcnd-fa6ba3f02ae93e9e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-fa6ba3f02ae93e9e",
+        "url": "https://en.wikipedia.org/wiki/One_Assassination_Under_God_Tour"
+      },
+      {
+        "id": "scout:bcnd-4e29ed92a14a3a85",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'The Clash' links to 'Dolly Parton' on Wikipedia",
+        "parent": "subject:music:dolly-parton-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-4e29ed92a14a3a85",
+        "url": "https://en.wikipedia.org/wiki/The_Clash"
+      },
+      {
+        "id": "scout:bcnd-01304008ab215b15",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Rob Zombie'",
+        "parent": "subject:music:rob-zombie",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-01304008ab215b15",
+        "url": "https://en.wikipedia.org/wiki/Knotfest"
+      },
+      {
+        "id": "scout:bcnd-089d81d08922d953",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q261 states 'Linkin Park' record label 'Machine Shop Recordings' (P264)",
+        "parent": "subject:music:linkin-park-park-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-089d81d08922d953",
+        "url": "https://www.wikidata.org/wiki/Q261"
+      },
+      {
+        "id": "scout:bcnd-a9844575c544639e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Outside Tour' (linked from 'Nine Inch Nails') lists/links 'Marilyn Manson'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-a9844575c544639e",
+        "url": "https://en.wikipedia.org/wiki/Outside_Tour"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -288194,6 +288546,36 @@
           "corpus_web.db · web_scout_facts · orfree-63ce4ba9de8356f6"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3876",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:lady-gaga-q19848",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:192ff736239490d2",
+          "corpus_web.db · web_scout_facts · bcnd-4108366ebb1ecaf4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3877",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:sigil:renaissance-world-tour",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:cd57c3e6c40abb28",
+          "corpus_web.db · web_scout_facts · bcnd-b64f22831be2009b"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -288300,16 +288682,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 524,
-    "micro_corpora": 1125,
+    "subjects": 523,
+    "micro_corpora": 1126,
     "sub_corpora": 295,
-    "micro_corpora_promoted": 1419,
+    "micro_corpora_promoted": 1420,
     "sub_corpora_spawned": 294,
     "topic_splits": 695,
-    "cross_corpus_edges": 3807,
-    "cross_corpus_edges_candidate": 3799,
+    "cross_corpus_edges": 3809,
+    "cross_corpus_edges_candidate": 3801,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T14:28:04Z"
+    "last_growth_at": "2026-12-25T14:58:05Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -288319,282 +288701,162 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1738,
-    "graded_scout_fact_nodes_added": 7857,
-    "graded_scout_fact_nodes_nested": 7841,
-    "living_collision_links_added": 3753,
+    "graded_scout_fact_nodes_added": 7873,
+    "graded_scout_fact_nodes_nested": 7857,
+    "living_collision_links_added": 3755,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 9:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 9:00 AM ET",
-    "next_scheduled_et": "2026-12-25 10:00 AM ET",
+    "last_pulse_et": "2026-12-25 10:00 AM ET",
+    "previous_snapshot_et": "2026-12-25 9:30 AM ET",
+    "next_scheduled_et": "2026-12-25 10:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 11,
-      "new_sub_nodes": 31,
+      "new_bridges": 2,
+      "new_sub_nodes": 16,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 42,
-      "new_subjects": 8,
-      "micro_corpora_promoted": 3,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 11
+      "total_changes": 18,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 1,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 2
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-fama-fraternitatis-w-rosicrucians",
-        "label": "The Fama Fraternitatis: Wikipedia: Confessio: Rosicrucians",
+        "id": "node:scout:bcnd-b64f22831be2009b",
+        "label": "Wikipedia 'Renaissance World Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Taylor Swift': Jay Peters of The Verge noted that this spreading out of demand appear",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-fama-fraternitatis-w-christian",
-        "label": "The Fama Fraternitatis: Wikipedia: Confessio: Christian",
+        "id": "node:scout:bcnd-1e908c84941f5392",
+        "label": "Wikipedia 'Carnivores Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': The Carnivores Tour was a co-headlining concert tour by the American rock bands Linkin Park and",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:uap-strangeness:luxembourg",
-        "label": "Luxembourg",
+        "id": "node:scout:bcnd-4108366ebb1ecaf4",
+        "label": "Wikipedia article 'Beyoncé' links to 'Lady Gaga'; context: In 2010, Beyoncé provided vocals on Lady Gaga's single \"Telephone\", from the latter's extended play The Fame Monster (200",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:animal",
-        "label": "Animal",
+        "id": "node:scout:bcnd-0b7ce8c047b4f086",
+        "label": "Wikipedia 'Warped Tour' (linked from 'Katy Perry') lists/links 'Korn': Headliners for the Japan segment were listed as Korn (which had not played the festival previously), Prophets",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:immigrants",
-        "label": "Immigrants",
+        "id": "node:scout:bcnd-5551716675e47af0",
+        "label": "Wikipedia article 'Nine Inch Nails' links to 'Marilyn Manson'; context: A separate performance video for \"Gave Up\" featuring Richard Patrick and Marilyn Manson was filmed at Le Pig",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:trauma",
-        "label": "Trauma",
+        "id": "node:scout:bcnd-62f43cac21a6153a",
+        "label": "Wikipedia 'On the Run II Tour' (linked from 'Super Bowl XLVII halftime show') lists/links 'Beyoncé': The On the Run II Tour (stylized as OTR II) was the second co-headlining concer",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:the-impact",
-        "label": "The Impact",
+        "id": "node:scout:bcnd-3fb98100577b5b4f",
+        "label": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Limp Bizkit': The 2024 edition happened on March 22–24, with Blink-182, SZA, Kings of Leon, Sam Smith, Arcade Fire, Lim",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:pop-culture-references",
-        "label": "Pop-Culture & References",
+        "id": "node:scout:bcnd-83272ac148df94eb",
+        "label": "Wikipedia 'Jay-Z 30 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé': The show featured different set lists at various concert stops, with guest appearances by rappers Nas, Eminem",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:silas:havelock-ellis",
-        "label": "Havelock Ellis",
+        "id": "node:scout:bcnd-de6a4fc712aca8ac",
+        "label": "Wikipedia article 'Rob Zombie' links to 'Nine Inch Nails'; context: For the album, Zombie worked with numerous artists, including Charlie Clouser of Nine Inch Nails fame and former",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-357f11467d39c865",
-        "label": "The Gospel of John's prologue (John 1:1, 'In the beginning was the Word') shares the concept of the Logos with the Corpus Hermeticum in the occult corpus, where Hermes Trismegistus",
+        "id": "node:scout:bcnd-aad1eed95da2de5a",
+        "label": "Hop-2 bridge 'Pantera' links to 'Limp Bizkit' on Wikipedia: PopMatters has stated that, \"[Dimebag Darrell]'s influence on the entire genre of heavy metal is massive; after Cowboys ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3f08321c1d51113b",
-        "label": "Mary Magdalene is referenced in the Gospel of Philip, a 3rd-century Gnostic text discovered at Nag Hammadi in 1945, linking apocrypha-myth to ancient-history.",
+        "id": "node:scout:bcnd-fa6b43ee89d7da1c",
+        "label": "Hop-2 bridge 'Rage Against the Machine' links to 'Limp Bizkit' on Wikipedia: After the Best Rock Video award was given to Limp Bizkit, Commerford climbed onto the scaffolding of th",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e731a221d2bc5be0",
-        "label": "History of Pakistan",
+        "id": "node:scout:bcnd-fa6ba3f02ae93e9e",
+        "label": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2725f557559aab0e",
-        "label": "Luxembourg in focus: colonial administrative archives with limited data systems as a postdoctoral research problem",
+        "id": "node:scout:bcnd-4e29ed92a14a3a85",
+        "label": "Hop-2 bridge 'The Clash' links to 'Dolly Parton' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e52cb884c5b44ca1",
-        "label": "The Galileo Project",
+        "id": "node:scout:bcnd-01304008ab215b15",
+        "label": "Wikipedia 'Knotfest' (linked from 'Sign of the horns') lists/links 'Rob Zombie'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-07e1cc9647cfafb5",
-        "label": "Wikidata Q11647 states 'Nine Inch Nails' influenced by 'Pink Floyd' (P737)",
+        "id": "node:scout:bcnd-089d81d08922d953",
+        "label": "Wikidata Q261 states 'Linkin Park' record label 'Machine Shop Recordings' (P264)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1ab5a383a9d69c27",
-        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Ozzy Osbourne' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2239d22ed3691c85",
-        "label": "Wikidata Q261 states 'Linkin Park' influenced by 'Rage Against the Machine' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8cc18945cc6be922",
-        "label": "Animal culture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-aa2f7f334a9b2897",
-        "label": "“Immigrants are Stripping Europe of its Culture”: the Far Right narrative of Europe and Two Migrant Responses",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-dff65870a0f761c4",
-        "label": "Pop-culture references in peer-reviewed scientific articles",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2358316dc1596d85",
-        "label": "Wikidata Q36153 states 'Beyoncé' influenced by 'Michael Jackson' (P737)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-10f5483bc77d9a3f",
-        "label": "The occult concept of the \"Astral Light\" as a medium for communication and manifestation shares structural parallels with the acoustic theory of standing waves in enclosed spaces, ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-17b69c17b3ad22b6",
-        "label": "List of Jewish atheists and agnostics",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-91d603333971c2ec",
-        "label": "Outline of history",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e57f9c1405eefabe",
-        "label": "Rosetta Stone",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-63ce4ba9de8356f6",
-        "label": "The 2015 Haak et al. Nature study identified a massive migration of Yamnaya Western Steppe Herders from the Pontic-Caspian steppe into Central Europe around 2500 BCE, associated wi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1a55c02666de9188",
-        "label": "Nuclear fallout",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8843988e325f3328",
-        "label": "Literature Review of Mental Health Among College Students During the COVID-19 Pandemic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c9e8ea1537586fa5",
-        "label": "Trauma culture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cbe8b9d5d75cc139",
-        "label": "The Impact of Psychological Resilience on Depression, Anxiety and Stress among Healthcare Professionals in Psychiatric Units: A Literature Review",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-fc3c3a711eadb335",
-        "label": "Havelock Ellis",
+        "id": "node:scout:bcnd-a9844575c544639e",
+        "label": "Wikipedia 'Outside Tour' (linked from 'Nine Inch Nails') lists/links 'Marilyn Manson'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-historical-sightings|subject:high-strangeness:the-impact|cross-corpus collision",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-q19848|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -288602,129 +288864,33 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:final-environmental-impact|subject:high-strangeness:the-impact|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:deep-history:the-fama-fraternitatis-w-names|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-w-rosicrucians|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:wikipedia-context-father|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:sigil:work/stranger_things|subject:deep-history:the-fama-fraternitatis-w-names|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-w-rosicrucians|subject:occult:wikipedia-mormon|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:flood-creation-myths|subject:occult:hermeticism-alchemy-hermeticum|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:western|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:renaissance-world-tour|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:deep-history:the-fama-fraternitatis-w-rosicrucians",
-      "node:subject:deep-history:the-fama-fraternitatis-w-christian",
-      "node:subject:uap-strangeness:luxembourg",
-      "node:subject:sigil:animal",
-      "node:subject:sigil:immigrants",
-      "node:subject:high-strangeness:trauma",
-      "node:subject:high-strangeness:the-impact",
-      "node:subject:sigil:pop-culture-references",
-      "node:subject:silas:havelock-ellis",
-      "node:scout:orfree-357f11467d39c865",
-      "node:scout:orfree-3f08321c1d51113b",
-      "node:scout:odm-e731a221d2bc5be0",
-      "node:scout:odm-2725f557559aab0e",
-      "node:scout:odm-e52cb884c5b44ca1",
-      "node:scout:bcnd-07e1cc9647cfafb5",
-      "node:scout:bcnd-1ab5a383a9d69c27",
-      "node:scout:bcnd-2239d22ed3691c85",
-      "node:scout:odm-8cc18945cc6be922",
-      "node:scout:odm-aa2f7f334a9b2897",
-      "node:scout:odm-dff65870a0f761c4",
-      "node:scout:bcnd-2358316dc1596d85",
-      "node:scout:orfree-10f5483bc77d9a3f",
-      "node:scout:odm-17b69c17b3ad22b6",
-      "node:scout:odm-91d603333971c2ec",
-      "node:scout:odm-e57f9c1405eefabe",
-      "node:scout:orfree-63ce4ba9de8356f6",
-      "node:scout:odm-1a55c02666de9188",
-      "node:scout:odm-8843988e325f3328",
-      "node:scout:odm-c9e8ea1537586fa5",
-      "node:scout:odm-cbe8b9d5d75cc139",
-      "node:scout:odm-fc3c3a711eadb335",
-      "link:subject:uap-strangeness:uap-historical-sightings|subject:high-strangeness:the-impact|cross-corpus collision",
-      "link:subject:uap-strangeness:final-environmental-impact|subject:high-strangeness:the-impact|cross-corpus collision",
-      "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-      "link:subject:sigil:symbols-heraldry-semiotics|subject:deep-history:the-fama-fraternitatis-w-names|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-w-rosicrucians|cross-corpus collision",
-      "link:subject:occult:wikipedia-context-father|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-      "link:sigil:work/stranger_things|subject:deep-history:the-fama-fraternitatis-w-names|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-w-rosicrucians|subject:occult:wikipedia-mormon|cross-corpus collision",
-      "link:subject:apocrypha-myth:flood-creation-myths|subject:occult:hermeticism-alchemy-hermeticum|cross-corpus collision",
-      "link:subject:ancient-history:western|subject:science:the-drake-equation|cross-corpus collision"
+      "node:scout:bcnd-b64f22831be2009b",
+      "node:scout:bcnd-1e908c84941f5392",
+      "node:scout:bcnd-4108366ebb1ecaf4",
+      "node:scout:bcnd-0b7ce8c047b4f086",
+      "node:scout:bcnd-5551716675e47af0",
+      "node:scout:bcnd-62f43cac21a6153a",
+      "node:scout:bcnd-3fb98100577b5b4f",
+      "node:scout:bcnd-83272ac148df94eb",
+      "node:scout:bcnd-de6a4fc712aca8ac",
+      "node:scout:bcnd-aad1eed95da2de5a",
+      "node:scout:bcnd-fa6b43ee89d7da1c",
+      "node:scout:bcnd-fa6ba3f02ae93e9e",
+      "node:scout:bcnd-4e29ed92a14a3a85",
+      "node:scout:bcnd-01304008ab215b15",
+      "node:scout:bcnd-089d81d08922d953",
+      "node:scout:bcnd-a9844575c544639e",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:lady-gaga-q19848|cross-corpus collision",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:renaissance-world-tour|cross-corpus collision"
     ],
-    "note": "42 real change(s) since the previous snapshot.",
+    "note": "18 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -290408,6 +290574,16 @@
         "created_at": "2026-12-23T07:18:20Z"
       },
       {
+        "id": "cell-echo-bcnd-e6d492651a422ffb",
+        "corpus": "music",
+        "title": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
         "id": "cell-echo-bcnd-e79cd748572c579c",
         "corpus": "consciousness",
         "title": "'Russell Targ' is named in the Wikipedia article 'Harold E. Puthoff': In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others, as part of what they call",
@@ -290586,6 +290762,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=half-life | linked_corpus=consciousness | lead=bcnd-7192e7483e334f20 | snippet=Specific problems include speech recognition, speech synthesis, machine translation, information extraction, information retrieval, and question answering.",
         "created_at": "2026-12-22T02:10:10Z"
+      },
+      {
+        "id": "cell-echo-orfree-01e70ca830622b55",
+        "corpus": "music",
+        "title": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note ostinato from Flame's \"Joyful Noise\" (2008); the jury initially found infringement in 2019 before the verdict was overturned in 2020.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Max_Martin",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-e6d492651a422ffb | snippet=Dark Horse is a song by American singer Katy Perry... co-written by Perry, Max Martin, Lukasz Gottwald, Sarah Hudson, and Henry Walter.",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-023aa717800f8e83",
@@ -294498,6 +294684,16 @@
         "score": 0.7262,
         "evidence_quote": "in \"Pre-Pottery Neolithic A\" and \"Pre-Pottery Neolithic B\" phases, instead preferring \"Early Aceramic Neolithic\" for",
         "matched_term": "aceramic neolithic"
+      },
+      {
+        "id": "bond-99214f1aadf8",
+        "from_cell": "cell-echo-orfree-01e70ca830622b55",
+        "to_cell": "cell-echo-bcnd-e6d492651a422ffb",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5833,
+        "evidence_quote": "Max Martin co-wrote Katy Perry's \"Dark Horse\" (2013), which was the subject of the 2015 copyright lawsuit Gray v. Perry over an alleged eight-note",
+        "matched_term": "dark horse"
       },
       {
         "id": "bond-9ab0e0509aa5",
