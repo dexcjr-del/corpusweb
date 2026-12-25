@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-25T16:30:12Z",
-  "generated_at_et": "2026-12-25 11:30 AM ET",
+  "generated_at_utc": "2026-12-25T17:00:07Z",
+  "generated_at_et": "2026-12-25 12:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "49f1c9e8942fb2c0f2db489b1e857617be6c628f79467f4a102aa06edcbfc01b",
+    "corpus_web.db": "ee304db30b41c0abfd99b5cde4aaf41ef43dc131f0be48f5cf9140ae8911aad1",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 970
+          "value": 971
         },
         {
           "label": "Drill-down nodes",
-          "value": 1312
+          "value": 1313
         }
       ],
       "candidates_targeted": 2444
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 512
+          "value": 513
         },
         {
           "label": "Drill-down nodes",
-          "value": 622
+          "value": 624
         }
       ],
       "candidates_targeted": 1847
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 569
+          "value": 571
         },
         {
           "label": "Drill-down nodes",
-          "value": 674
+          "value": 677
         }
       ],
       "candidates_targeted": 2000
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 23993,
-    "web_candidates_ungraded": 7221,
+    "web_candidates_ungraded": 7164,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1394
     },
     "web_candidates_latest_ingest_utc": "2026-12-25T16:25:19Z",
-    "web_scout_facts_total": 7915,
-    "web_scout_facts_graded": 7914,
+    "web_scout_facts_total": 7929,
+    "web_scout_facts_graded": 7928,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -81218,6 +81218,146 @@
       "graded_at": "2026-12-25T16:05:54Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Biblical_criticism"
+    },
+    {
+      "id": "bcnd-1f68cd73f60ed322",
+      "title": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Helmet' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q254138"
+    },
+    {
+      "id": "bcnd-f02e9ec90c405d07",
+      "title": "Wikidata Q19862 states 'Hybrid Theory' record label 'Warner Music Group' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19862"
+    },
+    {
+      "id": "bcnd-0e12a2e6f5fe3983",
+      "title": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q36153"
+    },
+    {
+      "id": "bcnd-190318c061a9ca5b",
+      "title": "Wikidata Q19848 states 'Lady Gaga' influenced by 'Bruce Springsteen' (P737)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q19848"
+    },
+    {
+      "id": "bcnd-042fad5b63c741d1",
+      "title": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Atlantic Records' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q11647"
+    },
+    {
+      "id": "bcnd-22e9f66df6acaf59",
+      "title": "Wikidata Q5608 states 'Eminem' record label 'Interscope Records' (P264)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:41:49Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q5608"
+    },
+    {
+      "id": "odm-127ab9160fffe9b6",
+      "title": "The Story of Sigurd the Volsung and the Fall of the Niblungs",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T16:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Story_of_Sigurd_the_Volsung_and_the_Fall_of_the_Niblungs"
+    },
+    {
+      "id": "odm-37ecea66494197aa",
+      "title": "Ynglingatal",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T16:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ynglingatal"
+    },
+    {
+      "id": "odm-8eb18275057efd2b",
+      "title": "Seven rays",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T16:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Seven_rays"
+    },
+    {
+      "id": "odm-a4d29a17e94beec1",
+      "title": "Intelligence Advanced Research Projects Activity",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T16:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_Advanced_Research_Projects_Activity"
+    },
+    {
+      "id": "odm-f2386131680eb196",
+      "title": "Stella Matutina",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-25T16:48:09Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Stella_Matutina"
+    },
+    {
+      "id": "bcnd-86003b25188af9c5",
+      "title": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Linkin Park': Lollapalooza India's 2026 edition had Playboi Carti and Linkin Park as headliners.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:56:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lollapalooza"
+    },
+    {
+      "id": "bcnd-dc15fa9191375c42",
+      "title": "Wikipedia 'The 1989 World Tour' (linked from 'Look What You Made Me Do') lists/links 'Taylor Swift': The 1989 World Tour was the fourth concert tour by the American singer-songwriter Taylor Swift, in support of her fifth",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:56:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_1989_World_Tour"
+    },
+    {
+      "id": "bcnd-e6d492651a422ffb",
+      "title": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-25T16:56:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Max_Martin"
     }
   ],
   "recent_candidates": [
@@ -81559,34 +81699,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 11876,
-      "cells": 804,
-      "links": 3939,
-      "cross_links": 3845,
+      "nodes": 11897,
+      "cells": 806,
+      "links": 3942,
+      "cross_links": 3848,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3841
+        "CANDIDATE": 3844
       },
       "by_corpus": {
         "silas": 213,
         "science": 854,
         "history": 271,
-        "music": 1483,
-        "sigil": 828,
+        "music": 1495,
+        "sigil": 831,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 541,
         "conspiracy": 85,
         "religion": 1574,
-        "occult": 1312,
-        "consciousness": 622,
+        "occult": 1313,
+        "consciousness": 624,
         "ancient-history": 1029,
         "uap-strangeness": 489,
-        "apocrypha-myth": 674,
+        "apocrypha-myth": 677,
         "sacred-geometry": 382,
         "deep-history": 432
       }
@@ -82030,6 +82170,7 @@
           "subject:sigil:lady-gaga",
           "subject:sigil:internet-folklore-memetics",
           "subject:sigil:katy-perry",
+          "subject:sigil:wikidata",
           "sigil:event/2",
           "sigil:event/6",
           "sigil:motif/child_who_sees",
@@ -82059,7 +82200,6 @@
           "subject:sigil:salvador",
           "subject:sigil:the-beatles",
           "subject:sigil:literature-comics-worldbuilding",
-          "subject:sigil:wikidata",
           "subject:sigil:the-hypostasis",
           "subject:sigil:australian-aboriginal",
           "subject:sigil:haitian-vodou",
@@ -111605,7 +111745,8 @@
           "subject:consciousness:conspiracy-theories",
           "subject:consciousness:confirmation",
           "subject:consciousness:synthesis",
-          "subject:consciousness:biblical"
+          "subject:consciousness:biblical",
+          "subject:consciousness:intelligence-advanced-research"
         ]
       },
       {
@@ -111902,7 +112043,8 @@
           "subject:apocrypha-myth:missile",
           "subject:apocrypha-myth:watchmen",
           "subject:apocrypha-myth:literature",
-          "subject:apocrypha-myth:social"
+          "subject:apocrypha-myth:social",
+          "subject:apocrypha-myth:ynglingatal"
         ]
       },
       {
@@ -116528,7 +116670,8 @@
           "scout:orfree-6350074ed36b6038",
           "scout:orfree-50f3ab11d43e236b",
           "scout:bcnd-56754b3abb37957d",
-          "scout:bcnd-2ce7ac3bf7869f81"
+          "scout:bcnd-2ce7ac3bf7869f81",
+          "scout:odm-8eb18275057efd2b"
         ]
       },
       {
@@ -116691,7 +116834,8 @@
           "scout:bcnd-d456c03f4f959c09",
           "scout:bcnd-22512d91cc9b2de8",
           "scout:bcnd-0c143426bd9f28c7",
-          "scout:bcnd-052f9e5771b6ad23"
+          "scout:bcnd-052f9e5771b6ad23",
+          "scout:bcnd-e6d492651a422ffb"
         ]
       },
       {
@@ -117659,7 +117803,8 @@
           "scout:bcnd-96b3fb10881aaa08",
           "scout:bcnd-bda90077cce59baa",
           "scout:bcnd-717a3c2b3b8c7fb3",
-          "scout:bcnd-7a70638f1a90081a"
+          "scout:bcnd-7a70638f1a90081a",
+          "scout:bcnd-dc15fa9191375c42"
         ]
       },
       {
@@ -120635,7 +120780,8 @@
           "scout:bcnd-777769152a2121a5",
           "scout:bcnd-74a9c0686449802a",
           "scout:orfree-ef1d781393e51bce",
-          "scout:orfree-91309f0e06d3f669"
+          "scout:orfree-91309f0e06d3f669",
+          "scout:odm-127ab9160fffe9b6"
         ]
       },
       {
@@ -122022,6 +122168,20 @@
         ]
       },
       {
+        "id": "subject:sigil:wikidata",
+        "corpus": "sigil",
+        "kind": "sub_corpus",
+        "name": "Wikidata",
+        "parent": "sigil",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:wikidata",
+        "children": [
+          "subject:sigil:wikidata-beyonc",
+          "subject:sigil:wikidata-mythology",
+          "scout:bcnd-bf5e5135ea6c3893"
+        ]
+      },
+      {
         "id": "subject:music:dolly-parton-p737",
         "corpus": "music",
         "kind": "sub_corpus",
@@ -122623,6 +122783,20 @@
           "subject:occult:wikidata-p527-includes",
           "subject:occult:wikidata-p527-contains",
           "scout:bcnd-43d4ec01851302b7"
+        ]
+      },
+      {
+        "id": "subject:music:lady-gaga-wikidata-label",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Lady Gaga: Wikidata: Label",
+        "parent": "subject:music:lady-gaga-wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-label",
+        "children": [
+          "subject:music:lady-gaga-wikidata-label-records",
+          "subject:music:lady-gaga-wikidata-label-q19848",
+          "subject:music:lady-gaga-wikidata-label-released"
         ]
       },
       {
@@ -128352,24 +128526,6 @@
         ]
       },
       {
-        "id": "subject:sigil:wikidata",
-        "corpus": "sigil",
-        "kind": "micro_corpus",
-        "name": "Wikidata",
-        "parent": "sigil",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:wikidata",
-        "children": [
-          "scout:bcnd-47e6cd2da6f64c51",
-          "scout:bcnd-a1cf1c1d30fd6385",
-          "scout:bcnd-a934a51d0004eba2",
-          "scout:bcnd-bf5e5135ea6c3893",
-          "scout:bcnd-c5e394a9833c8887",
-          "scout:bcnd-15b71c739e05ab16",
-          "scout:bcnd-2358316dc1596d85"
-        ]
-      },
-      {
         "id": "subject:ancient-history:jericho",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -128475,7 +128631,8 @@
           "scout:bcnd-160d5e471ac5a568",
           "scout:bcnd-382a61b38adfe8ec",
           "scout:bcnd-3ac04eb1d62d9737",
-          "scout:bcnd-3ba04dd34639fc37"
+          "scout:bcnd-3ba04dd34639fc37",
+          "scout:bcnd-86003b25188af9c5"
         ]
       },
       {
@@ -129306,24 +129463,6 @@
         ]
       },
       {
-        "id": "subject:music:lady-gaga-wikidata-label",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Lady Gaga: Wikidata: Label",
-        "parent": "subject:music:lady-gaga-wikidata",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-label",
-        "children": [
-          "scout:bcnd-3262696bc3ac3eba",
-          "scout:bcnd-79d7ad05feb4d6c5",
-          "scout:bcnd-a61d719097e90932",
-          "scout:bcnd-a8e020784d1dc776",
-          "scout:bcnd-c83abc57ef426648",
-          "scout:bcnd-d1758b176b26bc79",
-          "scout:bcnd-0ee733cea8264ee3"
-        ]
-      },
-      {
         "id": "subject:music:lady-gaga-wikidata-gaga-s",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -129346,7 +129485,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-p737",
         "children": [
           "scout:bcnd-6f40701060dd3515",
-          "scout:bcnd-cb1c669620b12e4c"
+          "scout:bcnd-cb1c669620b12e4c",
+          "scout:bcnd-190318c061a9ca5b"
         ]
       },
       {
@@ -129391,7 +129531,8 @@
           "scout:bcnd-7e13f27f755ab20b",
           "scout:bcnd-9eaf9c3f3a30cdfd",
           "scout:bcnd-db98086e94b0bc15",
-          "scout:bcnd-128245aeb7cd377f"
+          "scout:bcnd-128245aeb7cd377f",
+          "scout:bcnd-042fad5b63c741d1"
         ]
       },
       {
@@ -129667,7 +129808,8 @@
           "scout:bcnd-336fc7572fc9924a",
           "scout:bcnd-7e41baba08192c79",
           "scout:bcnd-ac82701e56c10c76",
-          "scout:bcnd-ca5c91df9a18208e"
+          "scout:bcnd-ca5c91df9a18208e",
+          "scout:bcnd-22e9f66df6acaf59"
         ]
       },
       {
@@ -130351,7 +130493,8 @@
         "children": [
           "scout:orfree-c38a0d51e10bc20e",
           "scout:orfree-5366369f6495411d",
-          "scout:orfree-dbe906836461f817"
+          "scout:orfree-dbe906836461f817",
+          "scout:odm-f2386131680eb196"
         ]
       },
       {
@@ -136771,7 +136914,8 @@
           "scout:bcnd-0e802510f18f010f",
           "scout:bcnd-10de15bf61120cf9",
           "scout:bcnd-1ab5a383a9d69c27",
-          "scout:bcnd-0a11715ff509110d"
+          "scout:bcnd-0a11715ff509110d",
+          "scout:bcnd-1f68cd73f60ed322"
         ]
       },
       {
@@ -136929,6 +137073,76 @@
           "scout:bcnd-4948193f599f8551",
           "scout:bcnd-3fb98100577b5b4f",
           "scout:bcnd-dfeb10458e3c845e"
+        ]
+      },
+      {
+        "id": "subject:sigil:wikidata-beyonc",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "Wikidata: Beyonc",
+        "parent": "subject:sigil:wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:wikidata-beyonc",
+        "children": [
+          "scout:bcnd-a934a51d0004eba2",
+          "scout:bcnd-15b71c739e05ab16",
+          "scout:bcnd-2358316dc1596d85",
+          "scout:bcnd-0e12a2e6f5fe3983"
+        ]
+      },
+      {
+        "id": "subject:sigil:wikidata-mythology",
+        "corpus": "sigil",
+        "kind": "micro_corpus",
+        "name": "Wikidata: Mythology",
+        "parent": "subject:sigil:wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:wikidata-mythology",
+        "children": [
+          "scout:bcnd-47e6cd2da6f64c51",
+          "scout:bcnd-a1cf1c1d30fd6385",
+          "scout:bcnd-c5e394a9833c8887"
+        ]
+      },
+      {
+        "id": "subject:music:lady-gaga-wikidata-label-records",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Lady Gaga: Wikidata: Label: Records",
+        "parent": "subject:music:lady-gaga-wikidata-label",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-label-records",
+        "children": [
+          "scout:bcnd-79d7ad05feb4d6c5",
+          "scout:bcnd-a61d719097e90932",
+          "scout:bcnd-a8e020784d1dc776",
+          "scout:bcnd-0ee733cea8264ee3"
+        ]
+      },
+      {
+        "id": "subject:music:lady-gaga-wikidata-label-q19848",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Lady Gaga: Wikidata: Label: Q19848",
+        "parent": "subject:music:lady-gaga-wikidata-label",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-label-q19848",
+        "children": [
+          "scout:bcnd-3262696bc3ac3eba",
+          "scout:bcnd-c83abc57ef426648"
+        ]
+      },
+      {
+        "id": "subject:music:lady-gaga-wikidata-label-released",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Lady Gaga: Wikidata: Label: Released",
+        "parent": "subject:music:lady-gaga-wikidata-label",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:lady-gaga-wikidata-label-released",
+        "children": [
+          "scout:bcnd-d1758b176b26bc79",
+          "scout:bcnd-f02e9ec90c405d07"
         ]
       },
       {
@@ -142962,6 +143176,30 @@
         ]
       },
       {
+        "id": "subject:apocrypha-myth:ynglingatal",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Ynglingatal",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:ynglingatal",
+        "children": [
+          "scout:odm-37ecea66494197aa"
+        ]
+      },
+      {
+        "id": "subject:consciousness:intelligence-advanced-research",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Intelligence Advanced Research",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:intelligence-advanced-research",
+        "children": [
+          "scout:odm-a4d29a17e94beec1"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -148592,6 +148830,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f1b2b88a12d92edc",
         "url": "https://en.wikipedia.org/wiki/Biblical_criticism"
+      },
+      {
+        "id": "scout:odm-a4d29a17e94beec1",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Intelligence Advanced Research Projects Activity",
+        "parent": "subject:consciousness:intelligence-advanced-research",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a4d29a17e94beec1",
+        "url": "https://en.wikipedia.org/wiki/Intelligence_Advanced_Research_Projects_Activity"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -154851,6 +155100,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-3f08321c1d51113b",
         "url": "https://en.wikipedia.org/wiki/Mary_Magdalene"
+      },
+      {
+        "id": "scout:odm-127ab9160fffe9b6",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Story of Sigurd the Volsung and the Fall of the Niblungs",
+        "parent": "subject:apocrypha-myth:classical-norse-celtic-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-127ab9160fffe9b6",
+        "url": "https://en.wikipedia.org/wiki/The_Story_of_Sigurd_the_Volsung_and_the_Fall_of_the_Niblungs"
+      },
+      {
+        "id": "scout:odm-37ecea66494197aa",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Ynglingatal",
+        "parent": "subject:apocrypha-myth:ynglingatal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-37ecea66494197aa",
+        "url": "https://en.wikipedia.org/wiki/Ynglingatal"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -179024,7 +179295,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q19848 states 'Lady Gaga' record label 'Def Jam Recordings' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-q19848",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-3262696bc3ac3eba",
@@ -180542,7 +180813,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q188766 states 'Judas (Lady Gaga song)' record label 'Interscope Records' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-records",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-79d7ad05feb4d6c5",
@@ -181488,7 +181759,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q19848 states 'Lady Gaga' record label 'Interscope Records' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-records",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a61d719097e90932",
@@ -181576,7 +181847,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q19848 states 'Lady Gaga' record label 'Cherrytree Records' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-records",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a8e020784d1dc776",
@@ -182148,7 +182419,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q19848 states 'Lady Gaga' record label 'Universal Music Group' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-q19848",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-c83abc57ef426648",
@@ -182335,7 +182606,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q188766 states 'Judas (Lady Gaga song)' record label 'KonLive Distribution' (P264)",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-released",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d1758b176b26bc79",
@@ -184007,7 +184278,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "MusicBrainz lists a 'recording contract' relationship between 'Lady Gaga' and label 'Streamline Records'",
-        "parent": "subject:music:lady-gaga-wikidata-label",
+        "parent": "subject:music:lady-gaga-wikidata-label-records",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-0ee733cea8264ee3",
@@ -189996,6 +190267,105 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-7a70638f1a90081a",
         "url": "https://en.wikipedia.org/wiki/Marilyn_Manson"
+      },
+      {
+        "id": "scout:bcnd-1f68cd73f60ed322",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Helmet' (P737)",
+        "parent": "subject:music:limp-bizkit-p527-member-slipknot",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1f68cd73f60ed322",
+        "url": "https://www.wikidata.org/wiki/Q254138"
+      },
+      {
+        "id": "scout:bcnd-f02e9ec90c405d07",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q19862 states 'Hybrid Theory' record label 'Warner Music Group' (P264)",
+        "parent": "subject:music:lady-gaga-wikidata-label-released",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f02e9ec90c405d07",
+        "url": "https://www.wikidata.org/wiki/Q19862"
+      },
+      {
+        "id": "scout:bcnd-190318c061a9ca5b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q19848 states 'Lady Gaga' influenced by 'Bruce Springsteen' (P737)",
+        "parent": "subject:music:lady-gaga-wikidata-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-190318c061a9ca5b",
+        "url": "https://www.wikidata.org/wiki/Q19848"
+      },
+      {
+        "id": "scout:bcnd-042fad5b63c741d1",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Atlantic Records' (P264)",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-042fad5b63c741d1",
+        "url": "https://www.wikidata.org/wiki/Q11647"
+      },
+      {
+        "id": "scout:bcnd-22e9f66df6acaf59",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q5608 states 'Eminem' record label 'Interscope Records' (P264)",
+        "parent": "subject:music:eminem-q5608-p264",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-22e9f66df6acaf59",
+        "url": "https://www.wikidata.org/wiki/Q5608"
+      },
+      {
+        "id": "scout:odm-f2386131680eb196",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Stella Matutina",
+        "parent": "subject:music:the-hermetic-order",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f2386131680eb196",
+        "url": "https://en.wikipedia.org/wiki/Stella_Matutina"
+      },
+      {
+        "id": "scout:bcnd-86003b25188af9c5",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Linkin Park': Lollapalooza India's 2026 edition had Playboi Carti and Linkin Park as headliners.",
+        "parent": "subject:music:eminem-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-86003b25188af9c5",
+        "url": "https://en.wikipedia.org/wiki/Lollapalooza"
+      },
+      {
+        "id": "scout:bcnd-dc15fa9191375c42",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'The 1989 World Tour' (linked from 'Look What You Made Me Do') lists/links 'Taylor Swift': The 1989 World Tour was the fourth concert tour by the American singer-songwrit",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-dc15fa9191375c42",
+        "url": "https://en.wikipedia.org/wiki/The_1989_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-e6d492651a422ffb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e6d492651a422ffb",
+        "url": "https://en.wikipedia.org/wiki/Max_Martin"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -197746,7 +198116,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q34726 states 'Greek mythology' has part 'Greek underworld' (P527)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-mythology",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-47e6cd2da6f64c51",
@@ -198032,7 +198402,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q34726 states 'Greek mythology' has part 'Greek deity' (P527)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-mythology",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a1cf1c1d30fd6385",
@@ -198054,7 +198424,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q36153 states 'Beyoncé' record label 'Columbia Records' (P264)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-beyonc",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a934a51d0004eba2",
@@ -198131,7 +198501,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q128285 states 'Norse mythology' has part 'Finnish mythology' (P527)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-mythology",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-c5e394a9833c8887",
@@ -202553,7 +202923,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q36153 states 'Beyoncé' influenced by 'Tina Turner' (P737)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-beyonc",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-15b71c739e05ab16",
@@ -202608,7 +202978,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "Wikidata Q36153 states 'Beyoncé' influenced by 'Michael Jackson' (P737)",
-        "parent": "subject:sigil:wikidata",
+        "parent": "subject:sigil:wikidata-beyonc",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2358316dc1596d85",
@@ -202624,6 +202994,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-eeff82a756ce6529",
         "url": "https://en.wikipedia.org/wiki/California_Dreams_Tour"
+      },
+      {
+        "id": "scout:bcnd-0e12a2e6f5fe3983",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
+        "parent": "subject:sigil:wikidata-beyonc",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0e12a2e6f5fe3983",
+        "url": "https://www.wikidata.org/wiki/Q36153"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -213294,6 +213675,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-10f5483bc77d9a3f",
         "url": "https://doi.org/10.1017/cbo9781139163910.006"
+      },
+      {
+        "id": "scout:odm-8eb18275057efd2b",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Seven rays",
+        "parent": "subject:occult:rosicrucian-secret-orders",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8eb18275057efd2b",
+        "url": "https://en.wikipedia.org/wiki/Seven_rays"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -289716,14 +290108,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8ec891b44f281bc0",
           "corpus_web.db · web_scout_facts · orfree-96419cb1db807b04",
           "corpus_web.db · web_scout_facts · orfree-4db1974062664184",
-          "corpus_web.db · web_scout_facts · orfree-0dec288595ad5866"
+          "corpus_web.db · web_scout_facts · orfree-0dec288595ad5866",
+          "corpus_web.db · web_scout_facts · bcnd-e6d492651a422ffb"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3882",
@@ -290634,6 +291027,51 @@
           "corpus_web.db · web_scout_facts · oalex-f2e677efc74b6719"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L3940",
+        "a": "subject:music:eminem-q5608-p264",
+        "b": "subject:sigil:the-first-ai-was-summone-wikidata",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:72208446778b98ce",
+          "corpus_web.db · web_scout_facts · bcnd-22e9f66df6acaf59"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3941",
+        "a": "subject:science:allen-dulles",
+        "b": "subject:consciousness:intelligence-advanced-research",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a75e52e1932411a0",
+          "corpus_web.db · web_scout_facts · orfree-b7fecce700771931"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L3942",
+        "a": "subject:occult:mysticism-astral-occult",
+        "b": "subject:consciousness:intelligence-advanced-research",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7fcecfe54769d378",
+          "corpus_web.db · web_scout_facts · orfree-ff1119bacc2ce443"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -290740,16 +291178,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 527,
-    "micro_corpora": 1130,
-    "sub_corpora": 298,
-    "micro_corpora_promoted": 1427,
-    "sub_corpora_spawned": 297,
-    "topic_splits": 701,
-    "cross_corpus_edges": 3871,
-    "cross_corpus_edges_candidate": 3863,
+    "subjects": 529,
+    "micro_corpora": 1133,
+    "sub_corpora": 300,
+    "micro_corpora_promoted": 1432,
+    "sub_corpora_spawned": 299,
+    "topic_splits": 706,
+    "cross_corpus_edges": 3874,
+    "cross_corpus_edges_candidate": 3866,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-25T16:28:36Z"
+    "last_growth_at": "2026-12-25T16:58:42Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -290758,124 +291196,251 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1749,
-    "graded_scout_fact_nodes_added": 7911,
-    "graded_scout_fact_nodes_nested": 7895,
-    "living_collision_links_added": 3817,
+    "living_doctrine_nodes_added": 1756,
+    "graded_scout_fact_nodes_added": 7925,
+    "graded_scout_fact_nodes_nested": 7909,
+    "living_collision_links_added": 3820,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 11:30 AM ET",
-    "previous_snapshot_et": "2026-12-25 11:00 AM ET",
-    "next_scheduled_et": "2026-12-25 12:00 PM ET",
+    "last_pulse_et": "2026-12-25 12:00 PM ET",
+    "previous_snapshot_et": "2026-12-25 11:30 AM ET",
+    "next_scheduled_et": "2026-12-25 12:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 9,
+      "new_bridges": 3,
+      "new_sub_nodes": 21,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 10,
-      "new_subjects": 2,
-      "micro_corpora_promoted": 2,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 0
+      "total_changes": 24,
+      "new_subjects": 5,
+      "micro_corpora_promoted": 5,
+      "sub_corpora_spawned": 2,
+      "topic_splits": 5,
+      "cross_corpus_edges": 3
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-wikipedia-bridge",
-        "label": "Limp Bizkit: Wikipedia: Bridge",
+        "id": "node:subject:sigil:wikidata-beyonc",
+        "label": "Wikidata: Beyonc",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:limp-bizkit-wikipedia-lists",
-        "label": "Limp Bizkit: Wikipedia: Lists",
+        "id": "node:subject:sigil:wikidata-mythology",
+        "label": "Wikidata: Mythology",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:biblical",
-        "label": "Biblical",
+        "id": "node:subject:music:lady-gaga-wikidata-label-records",
+        "label": "Lady Gaga: Wikidata: Label: Records",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-28b8f46161c8176b",
-        "label": "Brain scans reveal how LSD affects consciousness, showing measurable changes in neural connectivity that parallel the altered states described in the apocryphal Treatise on the Res",
+        "id": "node:subject:music:lady-gaga-wikidata-label-q19848",
+        "label": "Lady Gaga: Wikidata: Label: Q19848",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f1b2b88a12d92edc",
-        "label": "Biblical criticism",
+        "id": "node:subject:music:lady-gaga-wikidata-label-released",
+        "label": "Lady Gaga: Wikidata: Label: Released",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-dfeb10458e3c845e",
-        "label": "Wikipedia 'Warped Tour' (linked from 'Katy Perry') lists/links 'Limp Bizkit': Headliners for the Japan segment were listed as Korn (which had not played the festival previously), P",
+        "id": "node:subject:apocrypha-myth:ynglingatal",
+        "label": "Ynglingatal",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-717a3c2b3b8c7fb3",
-        "label": "'Tool' is named in the Wikipedia article 'Korn': Korn gained more popularity after co-headlining the Lollapalooza summer tour festival in 1997 with Tool.",
+        "id": "node:subject:consciousness:intelligence-advanced-research",
+        "label": "Intelligence Advanced Research",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-7a70638f1a90081a",
-        "label": "Wikipedia article 'Marilyn Manson' links to 'Linkin Park'; context: Manson also contributed a remix of the Linkin Park song \"By Myself\" to that band's remix album Reanimation, and ",
+        "id": "node:scout:odm-a4d29a17e94beec1",
+        "label": "Intelligence Advanced Research Projects Activity",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c65e2243e8213efb",
-        "label": "Christianity and Theosophy",
+        "id": "node:scout:odm-127ab9160fffe9b6",
+        "label": "The Story of Sigurd the Volsung and the Fall of the Niblungs",
         "tier": null,
         "value": null
       },
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 23937,
-        "to": 23993
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-37ecea66494197aa",
+        "label": "Ynglingatal",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1f68cd73f60ed322",
+        "label": "Wikidata Q254138 states 'Slipknot (band)' influenced by 'Helmet' (P737)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f02e9ec90c405d07",
+        "label": "Wikidata Q19862 states 'Hybrid Theory' record label 'Warner Music Group' (P264)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-190318c061a9ca5b",
+        "label": "Wikidata Q19848 states 'Lady Gaga' influenced by 'Bruce Springsteen' (P737)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-042fad5b63c741d1",
+        "label": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Atlantic Records' (P264)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-22e9f66df6acaf59",
+        "label": "Wikidata Q5608 states 'Eminem' record label 'Interscope Records' (P264)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f2386131680eb196",
+        "label": "Stella Matutina",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-86003b25188af9c5",
+        "label": "Wikipedia 'Lollapalooza' (linked from 'Eminem') lists/links 'Linkin Park': Lollapalooza India's 2026 edition had Playboi Carti and Linkin Park as headliners.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-dc15fa9191375c42",
+        "label": "Wikipedia 'The 1989 World Tour' (linked from 'Look What You Made Me Do') lists/links 'Taylor Swift': The 1989 World Tour was the fourth concert tour by the American singer-songwrit",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-e6d492651a422ffb",
+        "label": "Hop-2 bridge 'Max Martin' links to 'Dark Horse (Katy Perry song)' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-0e12a2e6f5fe3983",
+        "label": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-8eb18275057efd2b",
+        "label": "Seven rays",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:eminem-q5608-p264|subject:sigil:the-first-ai-was-summone-wikidata|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:science:allen-dulles|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:occult:mysticism-astral-occult|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:music:limp-bizkit-wikipedia-bridge",
-      "node:subject:music:limp-bizkit-wikipedia-lists",
-      "node:subject:consciousness:biblical",
-      "node:scout:orfree-28b8f46161c8176b",
-      "node:scout:odm-f1b2b88a12d92edc",
-      "node:scout:bcnd-dfeb10458e3c845e",
-      "node:scout:bcnd-717a3c2b3b8c7fb3",
-      "node:scout:bcnd-7a70638f1a90081a",
-      "node:scout:odm-c65e2243e8213efb"
+      "node:subject:sigil:wikidata-beyonc",
+      "node:subject:sigil:wikidata-mythology",
+      "node:subject:music:lady-gaga-wikidata-label-records",
+      "node:subject:music:lady-gaga-wikidata-label-q19848",
+      "node:subject:music:lady-gaga-wikidata-label-released",
+      "node:subject:apocrypha-myth:ynglingatal",
+      "node:subject:consciousness:intelligence-advanced-research",
+      "node:scout:odm-a4d29a17e94beec1",
+      "node:scout:odm-127ab9160fffe9b6",
+      "node:scout:odm-37ecea66494197aa",
+      "node:scout:bcnd-1f68cd73f60ed322",
+      "node:scout:bcnd-f02e9ec90c405d07",
+      "node:scout:bcnd-190318c061a9ca5b",
+      "node:scout:bcnd-042fad5b63c741d1",
+      "node:scout:bcnd-22e9f66df6acaf59",
+      "node:scout:odm-f2386131680eb196",
+      "node:scout:bcnd-86003b25188af9c5",
+      "node:scout:bcnd-dc15fa9191375c42",
+      "node:scout:bcnd-e6d492651a422ffb",
+      "node:scout:bcnd-0e12a2e6f5fe3983",
+      "node:scout:odm-8eb18275057efd2b",
+      "link:subject:music:eminem-q5608-p264|subject:sigil:the-first-ai-was-summone-wikidata|cross-corpus collision",
+      "link:subject:science:allen-dulles|subject:consciousness:intelligence-advanced-research|cross-corpus collision",
+      "link:subject:occult:mysticism-astral-occult|subject:consciousness:intelligence-advanced-research|cross-corpus collision"
     ],
-    "note": "10 real change(s) since the previous snapshot.",
+    "note": "24 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -291357,6 +291922,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=apocrypha-myth | hop=1",
         "created_at": "2026-12-22T03:18:10Z"
+      },
+      {
+        "id": "cell-echo-bcnd-0e12a2e6f5fe3983",
+        "corpus": "pop",
+        "title": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://www.wikidata.org/wiki/Q36153",
+        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-120ddeade7e0463b",
@@ -294239,6 +294814,16 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
+        "id": "cell-echo-orfree-dc7e788e4056d7dc",
+        "corpus": "music",
+        "title": "Beyoncé's 2016 visual album Lemonade features Yoruba orisha imagery (Oshun, Yemoja) and references the Haitian Vodou loa Erzulie Freda, connecting pop music to apocryphal-myth and religion symbolism.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=apocrypha-myth | lead=bcnd-0e12a2e6f5fe3983 | snippet=Lemonade is the sixth studio album by American singer-songwriter Beyoncé, released on April 23, 2016, by Parkwood Entertainment and Columbia Records.",
+        "created_at": "2026-12-22T01:03:37Z"
+      },
+      {
         "id": "cell-echo-orfree-dec74f46e70bd48d",
         "corpus": "consciousness",
         "title": "Harold E. Puthoff and Russell Targ directed the Stanford Research Institute (SRI) remote viewing program in the 1970s and 1980s, studying psychic subjects including Uri Geller and Ingo Swann under U.S. government sponsorship (Project Stargate).",
@@ -297101,6 +297686,16 @@
         "matched_term": "jewish kabbalah"
       },
       {
+        "id": "bond-b52d59578476",
+        "from_cell": "cell-echo-orfree-dc7e788e4056d7dc",
+        "to_cell": "cell-echo-bcnd-0e12a2e6f5fe3983",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.5571,
+        "evidence_quote": "Lemonade is the sixth studio album by American singer-songwriter Beyoncé, released on April 23, 2016, by Parkwood Entertainment and Columbia Records.",
+        "matched_term": "parkwood entertainment"
+      },
+      {
         "id": "bond-b688d12404da",
         "from_cell": "cell-echo-orfree-26b22fdef7ed7849",
         "to_cell": "cell-echo-bcnd-85faf07cc330bc41",
@@ -298955,6 +299550,19 @@
         ]
       },
       {
+        "id": "strand-lineage-bcnd-0e12a2e6f5fe3983",
+        "title": "Lineage: Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
+        "motif": "lead=bcnd-0e12a2e6f5fe3983",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-0e12a2e6f5fe3983",
+          "cell-echo-orfree-dc7e788e4056d7dc"
+        ],
+        "rung_bond_ids": [
+          "bond-b52d59578476"
+        ]
+      },
+      {
         "id": "strand-lineage-bcnd-120ddeade7e0463b",
         "title": "Lineage: Wikipedia article 'National Institute for Discovery Science' links to 'Skinwalker Ranch'; ",
         "motif": "lead=bcnd-120ddeade7e0463b",
@@ -299043,19 +299651,6 @@
         ],
         "rung_bond_ids": [
           "bond-98cf71202fcc"
-        ]
-      },
-      {
-        "id": "strand-lineage-bcnd-198cc174fab048db",
-        "title": "Lineage: Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Order of Nine Angles': Sen",
-        "motif": "lead=bcnd-198cc174fab048db",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-198cc174fab048db",
-          "cell-echo-orfree-2f7dd2031a8e2761"
-        ],
-        "rung_bond_ids": [
-          "bond-45cf9bbec2f1"
         ]
       },
       {
