@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T00:30:09Z",
-  "generated_at_et": "2026-12-25 7:30 PM ET",
+  "generated_at_utc": "2026-12-26T01:00:28Z",
+  "generated_at_et": "2026-12-25 8:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e793f26ca83a7649e740990a70ba8d5c21389b0b22eaf3cb52b0cae618ca071a",
+    "corpus_web.db": "ea05780e6ad24e9ae395a97bb59be8528c9c77bd708ccdd2d5a70316ccc729db",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 240
+          "value": 241
         },
         {
           "label": "Drill-down nodes",
-          "value": 577
+          "value": 578
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1290
+          "value": 1291
         },
         {
           "label": "Drill-down nodes",
-          "value": 1582
+          "value": 1584
         }
       ],
       "candidates_targeted": 3621
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 970
+          "value": 977
         },
         {
           "label": "Drill-down nodes",
-          "value": 1182
+          "value": 1190
         }
       ],
       "candidates_targeted": 2905
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 25327,
-    "web_candidates_ungraded": 7939,
+    "web_candidates_ungraded": 7816,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1523
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T00:28:25Z",
-    "web_scout_facts_total": 8311,
-    "web_scout_facts_graded": 8310,
+    "web_scout_facts_total": 8362,
+    "web_scout_facts_graded": 8361,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -85203,6 +85203,517 @@
       "status": "graded",
       "url": "https://doi.org/10.53053/xuzp6901",
       "routed_from_retired_corpus": true
+    },
+    {
+      "id": "bcnd-09fcfb995e65a831",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lee Mars' (1990–1991)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-152b9bcbdc3cebbe",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Dave Ogilvie' (1997–1999)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-16801a3ac958eb2d",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Trent Reznor' (1988–present)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-2f2264404fb9c48e",
+      "title": "Hop-2 bridge 'Chris Vrenna' links to 'Slipknot (band)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+    },
+    {
+      "id": "bcnd-38d31c0d93f96565",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ilan Rubin' (2008–2009)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-390b069d2e877779",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Gary Talpas' (1989–1989)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-3fdfffa199f61af8",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Charlie Clouser' (1994–2001)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-40c95e4e4cd4b7bc",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Sharlotte Gibson' (2013–2013)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-41a6ee635025945c",
+      "title": "Hop-2 bridge 'Chris Vrenna' links to 'Antichrist Superstar' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+    },
+    {
+      "id": "bcnd-41e721a2e9117c49",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Adrian Belew' (2013–2013)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-47e65f2c9004d81e",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'James Woolley' (1991–1994)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-5642610ad2f13308",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ron Musarra' (1988–1988)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-5bf6e81409048a26",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Chris Vrenna' (1988-10–1990)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-5f7a09d902a6a473",
+      "title": "MusicBrainz lists a 'collaboration' relationship between 'Nine Inch Nails' and 'Nine Inch Noize'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-6c497b5b60d8d981",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Jeff Ward' (1990–1991)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:30:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "odm-40a2eb09221b3ee6",
+      "title": "The Form of Soul in the Phaedo",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:27:30Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14195/2183-4105_11_3"
+    },
+    {
+      "id": "odm-5459ff53576b7a48",
+      "title": "Die Antwoord",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:27:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Die_Antwoord"
+    },
+    {
+      "id": "odm-749a3ef48d62474e",
+      "title": "Prophets and messengers in Islam",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:27:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam"
+    },
+    {
+      "id": "odm-e1118b86c1af6315",
+      "title": "List of 2023 albums",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:27:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_2023_albums"
+    },
+    {
+      "id": "bcnd-b5e498813f9d0909",
+      "title": "Hop-2 bridge 'Paul D'Amour' links to 'Lateralus' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Paul_D%27Amour"
+    },
+    {
+      "id": "bcnd-b705752c2dcbbc2e",
+      "title": "Hop-2 bridge 'White Zombie (band)' links to 'Korn' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/White_Zombie_%28band%29"
+    },
+    {
+      "id": "bcnd-bc1c00bfd36c27cc",
+      "title": "Hop-2 bridge 'Ozzy Osbourne' links to 'Korn' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+    },
+    {
+      "id": "bcnd-ef864349c1c83c78",
+      "title": "Wikipedia 'Fragility Tour' (linked from 'Nine Inch Nails') lists/links 'Korn': It's not like a Korn or Rob Zombie show where they just go into the prop cupboard and pull out as much shit as they can.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fragility_Tour"
+    },
+    {
+      "id": "bcnd-ef8b8c81b42d62e8",
+      "title": "Wikipedia 'Hellbilly Deluxe 2 World Tour' (linked from 'Rob Zombie') lists/links 'Limp Bizkit'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hellbilly_Deluxe_2_World_Tour"
+    },
+    {
+      "id": "bcnd-16b36b768486ab91",
+      "title": "Wikipedia 'Grotesk Burlesk Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Grotesk_Burlesk_Tour"
+    },
+    {
+      "id": "bcnd-3f911f60d9a1577c",
+      "title": "Wikipedia 'Jay-Z Fall Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T00:30:58Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jay-Z_Fall_Tour"
+    },
+    {
+      "id": "bcnd-73b415a6a1f49d72",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Stu Brooks' (2026-02–present)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-7498dd6cd9044988",
+      "title": "Hop-2 bridge 'Chris Vrenna' links to 'Marilyn Manson' on Wikipedia: Vrenna played drums for the industrial rock band Nine Inch Nails from 1988 until 1996, and was the keyboardist and drummer of the American rock band Mar",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+    },
+    {
+      "id": "bcnd-7b89ade707e8d13e",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Danny Lohner' (1993–2003)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-7e13ef351da88435",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Martin Atkins' (1991–1991)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-8de1d55d10454fb8",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Nick Rushe' (1989–1989)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-b3041b01b877d595",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Keith Hillebrandt' (1997–1999)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-b3a778e906d44d50",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Josh Freese' (2005–2008-12)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-ba3e58d7402589b4",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Joshua Eustis' (2013–2013)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:33:30Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-c6ff221774d43ace",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Richard Patrick' (1989–1993)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:36:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-cdcfdfdc58ad9a28",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lisa Fischer' (2013–2013)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:36:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-f694d9da212b6024",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Robin Finck' (1994–1996)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:36:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-fdeb4493f1828f4b",
+      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Atticus Ross' (2004–present)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:36:37Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "cand:band/nine-inch-noize",
+      "title": "Nine Inch Noize",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:36:37Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nine_Inch_Noize"
+    },
+    {
+      "id": "cand:person/pino-palladino",
+      "title": "Pino Palladino",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Pino_Palladino"
+    },
+    {
+      "id": "odm-0b04569f32361618",
+      "title": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:42:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.15184/aqy.2019.102"
+    },
+    {
+      "id": "odm-1f139d905a88788b",
+      "title": "List of Greek inventions and discoveries",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:42:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_Greek_inventions_and_discoveries"
+    },
+    {
+      "id": "odm-a141dea51549cde3",
+      "title": "Nine sorceresses",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:45:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nine_sorceresses"
+    },
+    {
+      "id": "odm-b400dc89b0ff4194",
+      "title": "History of Russia",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:45:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_Russia"
+    },
+    {
+      "id": "odm-bea4e327d377500c",
+      "title": "Daniel Ellsberg",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:45:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Ellsberg",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-e277857afb898cd8",
+      "title": "Historical models of the Solar System",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:45:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Historical_models_of_the_Solar_System"
+    },
+    {
+      "id": "odm-e755949604d26c2e",
+      "title": "Sign Languages: Divination and Providentialism in the \"Primary Chronicle\" of Kievan Rus'",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T00:45:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1353/see.2005.0135"
+    },
+    {
+      "id": "bcnd-62bd2a73eeb04370",
+      "title": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour is the fourth live album and the fifth video by American singer Beyoncé.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:00:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/I_Am..._World_Tour_%28album%29"
+    },
+    {
+      "id": "bcnd-1fa5ef5f679a12b1",
+      "title": "Wikipedia 'Epicenter (music festival)' (linked from 'Tool (band)') lists/links 'Rob Zombie'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:00:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Epicenter_%28music_festival%29"
+    },
+    {
+      "id": "bcnd-881696ba83782174",
+      "title": "Hop-2 bridge 'Suicidal Tendencies' links to 'White Zombie (band)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:00:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Suicidal_Tendencies"
+    },
+    {
+      "id": "bcnd-a347a0cc974c59bd",
+      "title": "Hop-2 bridge 'Primus (band)' links to 'Dio (band)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:00:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
     }
   ],
   "recent_candidates": [
@@ -85534,32 +86045,32 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12388,
-      "cells": 886,
-      "links": 4077,
-      "cross_links": 3983,
+      "nodes": 12450,
+      "cells": 890,
+      "links": 4085,
+      "cross_links": 3991,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 3979
+        "CANDIDATE": 3987
       },
       "by_corpus": {
         "silas": 213,
         "science": 870,
         "history": 284,
-        "music": 1597,
+        "music": 1648,
         "sigil": 842,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 577,
+        "high-strangeness": 578,
         "conspiracy": 85,
-        "religion": 1582,
+        "religion": 1584,
         "occult": 1333,
         "consciousness": 672,
-        "ancient-history": 1182,
+        "ancient-history": 1190,
         "uap-strangeness": 495,
         "apocrypha-myth": 707,
         "sacred-geometry": 400,
@@ -85996,7 +86507,13 @@
           "subject:music:treating-addiction",
           "subject:music:come",
           "subject:music:musique",
-          "subject:music:diana"
+          "subject:music:diana",
+          "subject:music:die-antwoord",
+          "subject:music:pino-palladino",
+          "scout:bcnd-62bd2a73eeb04370",
+          "scout:bcnd-1fa5ef5f679a12b1",
+          "scout:bcnd-881696ba83782174",
+          "scout:bcnd-a347a0cc974c59bd"
         ]
       },
       {
@@ -115461,7 +115978,8 @@
           "subject:religion:luke",
           "subject:religion:disciples",
           "subject:religion:tillbakablick",
-          "subject:religion:hermeneutical"
+          "subject:religion:hermeneutical",
+          "subject:religion:historical"
         ]
       },
       {
@@ -115809,7 +116327,8 @@
           "subject:ancient-history:columbian",
           "subject:ancient-history:enharmonic",
           "subject:ancient-history:sacred-kingship",
-          "subject:ancient-history:golden"
+          "subject:ancient-history:golden",
+          "subject:ancient-history:nine"
         ]
       },
       {
@@ -120805,7 +121324,8 @@
           "scout:bcnd-d075c7d112f1ce22",
           "scout:bcnd-d146c48d1953f2db",
           "scout:bcnd-69606ab7d9c190f9",
-          "scout:odm-e6a7fa805bfc4dc6"
+          "scout:odm-e6a7fa805bfc4dc6",
+          "scout:bcnd-3f911f60d9a1577c"
         ]
       },
       {
@@ -121147,7 +121667,8 @@
           "scout:orfree-6077f05ac4fa43b2",
           "scout:orfree-93ed0aa86accc174",
           "scout:orfree-494ca923896826cd",
-          "scout:oalex-469c7a57db89ce17"
+          "scout:oalex-469c7a57db89ce17",
+          "scout:odm-1f139d905a88788b"
         ]
       },
       {
@@ -121834,7 +122355,13 @@
           "scout:bcnd-0de1ff0bbcf40e2e",
           "scout:bcnd-8ec84c96a73d8fc3",
           "scout:bcnd-e2e95cff753152df",
-          "scout:bcnd-d51f804ea9bacdf4"
+          "scout:bcnd-d51f804ea9bacdf4",
+          "scout:odm-e1118b86c1af6315",
+          "scout:bcnd-b5e498813f9d0909",
+          "scout:bcnd-b705752c2dcbbc2e",
+          "scout:bcnd-bc1c00bfd36c27cc",
+          "scout:bcnd-16b36b768486ab91",
+          "scout:bcnd-7498dd6cd9044988"
         ]
       },
       {
@@ -124235,7 +124762,8 @@
           "scout:oalex-a8d4be5a1c9e162d",
           "scout:odm-0c3fee945e184565",
           "scout:odm-73bbd6e2f274dcf8",
-          "scout:odm-fa225b6a6b31a95e"
+          "scout:odm-fa225b6a6b31a95e",
+          "scout:odm-0b04569f32361618"
         ]
       },
       {
@@ -126949,6 +127477,19 @@
         ]
       },
       {
+        "id": "subject:music:nine-inch-nails-wikidata-label",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label",
+        "parent": "subject:music:nine-inch-nails-wikidata",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-label",
+        "children": [
+          "subject:music:nine-inch-nails-wikidata-musicbrainz",
+          "subject:music:nine-inch-nails-wikidata-record"
+        ]
+      },
+      {
         "id": "subject:occult:tarot-divination-astrolo-names",
         "corpus": "occult",
         "kind": "sub_corpus",
@@ -127629,6 +128170,45 @@
           "subject:high-strangeness:the-candidate-discusses",
           "scout:odm-9f7abf0dc18fbc1b",
           "scout:odm-c672bc0841987c21"
+        ]
+      },
+      {
+        "id": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "2017 — 'the old Taylor is dead': Band: Slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-band",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-slipknot",
+        "children": [
+          "subject:music:2017-the-old-taylor-is-d-wikipedia",
+          "subject:music:2017-the-old-taylor-is-d-member",
+          "scout:bcnd-18b5ff2213db9615"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label: Musicbrainz",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "children": [
+          "subject:music:nine-inch-nails-wikidata-indicates",
+          "subject:music:nine-inch-nails-wikidata-records",
+          "subject:music:nine-inch-nails-wikidata-year",
+          "scout:bcnd-09fcfb995e65a831",
+          "scout:bcnd-390b069d2e877779",
+          "scout:bcnd-40c95e4e4cd4b7bc",
+          "scout:bcnd-47e65f2c9004d81e",
+          "scout:bcnd-5642610ad2f13308",
+          "scout:bcnd-5bf6e81409048a26",
+          "scout:bcnd-6c497b5b60d8d981",
+          "scout:bcnd-7b89ade707e8d13e",
+          "scout:bcnd-b3041b01b877d595",
+          "scout:bcnd-ba3e58d7402589b4",
+          "scout:bcnd-c6ff221774d43ace"
         ]
       },
       {
@@ -133771,26 +134351,6 @@
         ]
       },
       {
-        "id": "subject:music:nine-inch-nails-wikidata-label",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Nine Inch Nails: Wikidata: Label",
-        "parent": "subject:music:nine-inch-nails-wikidata",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-label",
-        "children": [
-          "scout:bcnd-52cf9f87ecc0f922",
-          "scout:bcnd-60b55de663c08033",
-          "scout:bcnd-696a67935bba9978",
-          "scout:bcnd-7e13f27f755ab20b",
-          "scout:bcnd-9eaf9c3f3a30cdfd",
-          "scout:bcnd-db98086e94b0bc15",
-          "scout:bcnd-128245aeb7cd377f",
-          "scout:bcnd-042fad5b63c741d1",
-          "scout:bcnd-1ddae687da569e50"
-        ]
-      },
-      {
         "id": "subject:music:nine-inch-nails-wikidata-p737",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -133802,7 +134362,8 @@
           "scout:bcnd-3623bdeb56c644dd",
           "scout:bcnd-76ad5b14d729e757",
           "scout:bcnd-868286019c627eab",
-          "scout:bcnd-86dcb95dac0909b7"
+          "scout:bcnd-86dcb95dac0909b7",
+          "scout:cand:band/nine-inch-noize"
         ]
       },
       {
@@ -135227,7 +135788,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:primary-chronicle",
         "children": [
-          "scout:orfree-6441dbaf9bdc8120"
+          "scout:orfree-6441dbaf9bdc8120",
+          "scout:odm-e755949604d26c2e"
         ]
       },
       {
@@ -136230,7 +136792,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-slavic",
         "children": [
           "scout:orfree-01df559ce58d0e07",
-          "scout:orfree-05b196e43d2aa319"
+          "scout:orfree-05b196e43d2aa319",
+          "scout:odm-b400dc89b0ff4194"
         ]
       },
       {
@@ -139833,7 +140396,8 @@
           "scout:orfree-ec773b8ead0ddd42",
           "scout:odm-47774f69e451f0f9",
           "scout:orfree-7afc5ffb6c03f01b",
-          "scout:bcnd-1b839a911bbf0537"
+          "scout:bcnd-1b839a911bbf0537",
+          "scout:bcnd-16801a3ac958eb2d"
         ]
       },
       {
@@ -140998,24 +141562,6 @@
         ]
       },
       {
-        "id": "subject:music:2017-the-old-taylor-is-d-slipknot",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "2017 — 'the old Taylor is dead': Band: Slipknot",
-        "parent": "subject:music:2017-the-old-taylor-is-d-band",
-        "grade": "CANDIDATE",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-slipknot",
-        "children": [
-          "scout:bcnd-24e6ba27d4b2da4d",
-          "scout:bcnd-e8ca9ebe9b542b57",
-          "scout:bcnd-528daabe531785cc",
-          "scout:orfree-23e056a5e0b8b09f",
-          "scout:bcnd-b9a6d8e5fd2889fa",
-          "scout:bcnd-18b5ff2213db9615",
-          "scout:bcnd-d3e5303d7d5d2cb8"
-        ]
-      },
-      {
         "id": "subject:music:2017-the-old-taylor-is-d-korn",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -141332,7 +141878,8 @@
         "children": [
           "scout:bcnd-4948193f599f8551",
           "scout:bcnd-3fb98100577b5b4f",
-          "scout:bcnd-dfeb10458e3c845e"
+          "scout:bcnd-dfeb10458e3c845e",
+          "scout:bcnd-ef8b8c81b42d62e8"
         ]
       },
       {
@@ -141541,7 +142088,8 @@
           "scout:bcnd-ac30a8176fb7fdd2",
           "scout:bcnd-d65313fc2f6cee40",
           "scout:bcnd-e766651ade31104a",
-          "scout:bcnd-0d2dd497de8e7da3"
+          "scout:bcnd-0d2dd497de8e7da3",
+          "scout:bcnd-41a6ee635025945c"
         ]
       },
       {
@@ -141555,7 +142103,8 @@
         "children": [
           "scout:bcnd-6deeffe2da8562be",
           "scout:bcnd-526ae7b5f9f18c8a",
-          "scout:bcnd-5343164a8f7dce54"
+          "scout:bcnd-5343164a8f7dce54",
+          "scout:bcnd-ef864349c1c83c78"
         ]
       },
       {
@@ -141569,7 +142118,8 @@
         "children": [
           "scout:odm-521a4a03bdb8f545",
           "scout:orfree-08599604a5f3228f",
-          "scout:orfree-19389b7596619c82"
+          "scout:orfree-19389b7596619c82",
+          "scout:odm-749a3ef48d62474e"
         ]
       },
       {
@@ -141664,7 +142214,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-historical-vedic-candidate",
         "children": [
           "scout:odm-bd42e316d5c5ffe8",
-          "scout:odm-0f15b35d789ad7aa"
+          "scout:odm-0f15b35d789ad7aa",
+          "scout:odm-40a2eb09221b3ee6"
         ]
       },
       {
@@ -141693,7 +142244,8 @@
           "scout:odm-8843988e325f3328",
           "scout:odm-771087766aef1094",
           "scout:odm-e33f47ae76f7a4d8",
-          "scout:odm-32a33dc6cf2456ea"
+          "scout:odm-32a33dc6cf2456ea",
+          "scout:odm-bea4e327d377500c"
         ]
       },
       {
@@ -141708,6 +142260,100 @@
           "scout:odm-26682be2fc15a409",
           "scout:odm-a880662f1edef6e3",
           "scout:odm-54ffe9b347f9df96"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikidata-record",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label: Record",
+        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-record",
+        "children": [
+          "scout:bcnd-52cf9f87ecc0f922",
+          "scout:bcnd-60b55de663c08033",
+          "scout:bcnd-696a67935bba9978",
+          "scout:bcnd-7e13f27f755ab20b",
+          "scout:bcnd-9eaf9c3f3a30cdfd",
+          "scout:bcnd-db98086e94b0bc15",
+          "scout:bcnd-128245aeb7cd377f",
+          "scout:bcnd-042fad5b63c741d1",
+          "scout:bcnd-1ddae687da569e50"
+        ]
+      },
+      {
+        "id": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "2017 — 'the old Taylor is dead': Band: Slipknot: Wikipedia",
+        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "children": [
+          "scout:bcnd-528daabe531785cc",
+          "scout:bcnd-b9a6d8e5fd2889fa",
+          "scout:bcnd-d3e5303d7d5d2cb8",
+          "scout:bcnd-2f2264404fb9c48e"
+        ]
+      },
+      {
+        "id": "subject:music:2017-the-old-taylor-is-d-member",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "2017 — 'the old Taylor is dead': Band: Slipknot: Member",
+        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "grade": "CANDIDATE",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:2017-the-old-taylor-is-d-member",
+        "children": [
+          "scout:bcnd-24e6ba27d4b2da4d",
+          "scout:bcnd-e8ca9ebe9b542b57",
+          "scout:orfree-23e056a5e0b8b09f"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikidata-indicates",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Indicates",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-indicates",
+        "children": [
+          "scout:bcnd-152b9bcbdc3cebbe",
+          "scout:bcnd-38d31c0d93f96565",
+          "scout:bcnd-5f7a09d902a6a473",
+          "scout:bcnd-73b415a6a1f49d72",
+          "scout:bcnd-8de1d55d10454fb8",
+          "scout:bcnd-b3a778e906d44d50",
+          "scout:bcnd-cdcfdfdc58ad9a28",
+          "scout:bcnd-f694d9da212b6024"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikidata-records",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Records",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-records",
+        "children": [
+          "scout:bcnd-3fdfffa199f61af8",
+          "scout:bcnd-fdeb4493f1828f4b"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikidata-year",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Year",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikidata-year",
+        "children": [
+          "scout:bcnd-41e721a2e9117c49",
+          "scout:bcnd-7e13ef351da88435"
         ]
       },
       {
@@ -148722,6 +149368,54 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:anti",
         "children": [
           "scout:odm-f0b9e9dd0af9ed70"
+        ]
+      },
+      {
+        "id": "subject:music:die-antwoord",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Die Antwoord",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:die-antwoord",
+        "children": [
+          "scout:odm-5459ff53576b7a48"
+        ]
+      },
+      {
+        "id": "subject:music:pino-palladino",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Pino Palladino",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:pino-palladino",
+        "children": [
+          "scout:cand:person/pino-palladino"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:nine",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Nine",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:nine",
+        "children": [
+          "scout:odm-a141dea51549cde3"
+        ]
+      },
+      {
+        "id": "subject:religion:historical",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "Historical",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:historical",
+        "children": [
+          "scout:odm-e277857afb898cd8"
         ]
       },
       {
@@ -183661,6 +184355,17 @@
         "url": "https://en.wikipedia.org/wiki/Hindu_temple_architecture"
       },
       {
+        "id": "scout:odm-e277857afb898cd8",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Historical models of the Solar System",
+        "parent": "subject:religion:historical",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e277857afb898cd8",
+        "url": "https://en.wikipedia.org/wiki/Historical_models_of_the_Solar_System"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -185282,7 +185987,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "MusicBrainz lists a 'member of band' relationship between 'Slipknot' and 'Corey Taylor' (1997–present)",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-member",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-24e6ba27d4b2da4d",
@@ -186591,7 +187296,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Island Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-52cf9f87ecc0f922",
@@ -186866,7 +187571,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Columbia Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-60b55de663c08033",
@@ -187031,7 +187736,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Nothing Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-696a67935bba9978",
@@ -187471,7 +188176,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Rykodisc' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-7e13f27f755ab20b",
@@ -188142,7 +188847,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Universal Music Group' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9eaf9c3f3a30cdfd",
@@ -189583,7 +190288,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Interscope Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-db98086e94b0bc15",
@@ -189638,7 +190343,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q254138 states 'Slipknot (band)' has part 'Corey Taylor' (P527)",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-member",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-e8ca9ebe9b542b57",
@@ -193653,7 +194358,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "'other' is named in the Wikipedia article 'Slipknot (band)': During this time, Crahan often went to the Runway on Sundays when the club opened to all ages, where he met other young",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-528daabe531785cc",
@@ -195600,7 +196305,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Slipknot member Michael Pfaff joined the band in 2019, replacing Chris Fehn who was dismissed after filing a lawsuit against the band.",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-member",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-23e056a5e0b8b09f",
@@ -195963,7 +196668,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'The Null Corporation' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-128245aeb7cd377f",
@@ -196095,7 +196800,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Slipknot (band)' links to 'Korn'; context: The tour dubbed the \"Prepare for Hell\" was co-headlined by Korn with King 810 as support.",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-b9a6d8e5fd2889fa",
@@ -196810,7 +197515,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'Atlantic Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-042fad5b63c741d1",
@@ -197052,7 +197757,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q11647 states 'Nine Inch Nails' record label 'TVT Records' (P264)",
-        "parent": "subject:music:nine-inch-nails-wikidata-label",
+        "parent": "subject:music:nine-inch-nails-wikidata-record",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-1ddae687da569e50",
@@ -197184,7 +197889,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Ozzfest' (linked from 'Rob Zombie') lists/links 'Slipknot (band)'",
-        "parent": "subject:music:2017-the-old-taylor-is-d-slipknot",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d3e5303d7d5d2cb8",
@@ -197882,6 +198587,468 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e6a7fa805bfc4dc6",
         "url": "https://en.wikipedia.org/wiki/67th_Annual_Grammy_Awards"
+      },
+      {
+        "id": "scout:bcnd-09fcfb995e65a831",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lee Mars' (1990–1991)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-09fcfb995e65a831",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-152b9bcbdc3cebbe",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Dave Ogilvie' (1997–1999)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-152b9bcbdc3cebbe",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-16801a3ac958eb2d",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Trent Reznor' (1988–present)",
+        "parent": "subject:music:nine-inch-nails-wikipedi-trent",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-16801a3ac958eb2d",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-2f2264404fb9c48e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Chris Vrenna' links to 'Slipknot (band)' on Wikipedia",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-2f2264404fb9c48e",
+        "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+      },
+      {
+        "id": "scout:bcnd-38d31c0d93f96565",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ilan Rubin' (2008–2009)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-38d31c0d93f96565",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-390b069d2e877779",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Gary Talpas' (1989–1989)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-390b069d2e877779",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-3fdfffa199f61af8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Charlie Clouser' (1994–2001)",
+        "parent": "subject:music:nine-inch-nails-wikidata-records",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-3fdfffa199f61af8",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-40c95e4e4cd4b7bc",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Sharlotte Gibson' (2013–2013)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-40c95e4e4cd4b7bc",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-41a6ee635025945c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Chris Vrenna' links to 'Antichrist Superstar' on Wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-41a6ee635025945c",
+        "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+      },
+      {
+        "id": "scout:bcnd-41e721a2e9117c49",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Adrian Belew' (2013–2013)",
+        "parent": "subject:music:nine-inch-nails-wikidata-year",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-41e721a2e9117c49",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-47e65f2c9004d81e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'James Woolley' (1991–1994)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-47e65f2c9004d81e",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-5642610ad2f13308",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ron Musarra' (1988–1988)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-5642610ad2f13308",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-5bf6e81409048a26",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Chris Vrenna' (1988-10–1990)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-5bf6e81409048a26",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-5f7a09d902a6a473",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'collaboration' relationship between 'Nine Inch Nails' and 'Nine Inch Noize'",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-5f7a09d902a6a473",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-6c497b5b60d8d981",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Jeff Ward' (1990–1991)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-6c497b5b60d8d981",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:odm-5459ff53576b7a48",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Die Antwoord",
+        "parent": "subject:music:die-antwoord",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5459ff53576b7a48",
+        "url": "https://en.wikipedia.org/wiki/Die_Antwoord"
+      },
+      {
+        "id": "scout:odm-e1118b86c1af6315",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "List of 2023 albums",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e1118b86c1af6315",
+        "url": "https://en.wikipedia.org/wiki/List_of_2023_albums"
+      },
+      {
+        "id": "scout:bcnd-b5e498813f9d0909",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Paul D'Amour' links to 'Lateralus' on Wikipedia",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b5e498813f9d0909",
+        "url": "https://en.wikipedia.org/wiki/Paul_D%27Amour"
+      },
+      {
+        "id": "scout:bcnd-b705752c2dcbbc2e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'White Zombie (band)' links to 'Korn' on Wikipedia",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b705752c2dcbbc2e",
+        "url": "https://en.wikipedia.org/wiki/White_Zombie_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-bc1c00bfd36c27cc",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Ozzy Osbourne' links to 'Korn' on Wikipedia",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-bc1c00bfd36c27cc",
+        "url": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+      },
+      {
+        "id": "scout:bcnd-ef864349c1c83c78",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Fragility Tour' (linked from 'Nine Inch Nails') lists/links 'Korn': It's not like a Korn or Rob Zombie show where they just go into the prop cupboard and pull out as muc",
+        "parent": "subject:music:nine-inch-nails-wikipedi-zombie",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ef864349c1c83c78",
+        "url": "https://en.wikipedia.org/wiki/Fragility_Tour"
+      },
+      {
+        "id": "scout:bcnd-ef8b8c81b42d62e8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Hellbilly Deluxe 2 World Tour' (linked from 'Rob Zombie') lists/links 'Limp Bizkit'",
+        "parent": "subject:music:limp-bizkit-wikipedia-lists",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ef8b8c81b42d62e8",
+        "url": "https://en.wikipedia.org/wiki/Hellbilly_Deluxe_2_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-16b36b768486ab91",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Grotesk Burlesk Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-16b36b768486ab91",
+        "url": "https://en.wikipedia.org/wiki/Grotesk_Burlesk_Tour"
+      },
+      {
+        "id": "scout:bcnd-3f911f60d9a1577c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Jay-Z Fall Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-3f911f60d9a1577c",
+        "url": "https://en.wikipedia.org/wiki/Jay-Z_Fall_Tour"
+      },
+      {
+        "id": "scout:bcnd-73b415a6a1f49d72",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Stu Brooks' (2026-02–present)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-73b415a6a1f49d72",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-7498dd6cd9044988",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Chris Vrenna' links to 'Marilyn Manson' on Wikipedia: Vrenna played drums for the industrial rock band Nine Inch Nails from 1988 until 1996, and was the keyboardist a",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-7498dd6cd9044988",
+        "url": "https://en.wikipedia.org/wiki/Chris_Vrenna"
+      },
+      {
+        "id": "scout:bcnd-7b89ade707e8d13e",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Danny Lohner' (1993–2003)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-7b89ade707e8d13e",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-7e13ef351da88435",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Martin Atkins' (1991–1991)",
+        "parent": "subject:music:nine-inch-nails-wikidata-year",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-7e13ef351da88435",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-8de1d55d10454fb8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Nick Rushe' (1989–1989)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8de1d55d10454fb8",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-b3041b01b877d595",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Keith Hillebrandt' (1997–1999)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b3041b01b877d595",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-b3a778e906d44d50",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Josh Freese' (2005–2008-12)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b3a778e906d44d50",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-ba3e58d7402589b4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Joshua Eustis' (2013–2013)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ba3e58d7402589b4",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-c6ff221774d43ace",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Richard Patrick' (1989–1993)",
+        "parent": "subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-c6ff221774d43ace",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-cdcfdfdc58ad9a28",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lisa Fischer' (2013–2013)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-cdcfdfdc58ad9a28",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-f694d9da212b6024",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Robin Finck' (1994–1996)",
+        "parent": "subject:music:nine-inch-nails-wikidata-indicates",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f694d9da212b6024",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:bcnd-fdeb4493f1828f4b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Atticus Ross' (2004–present)",
+        "parent": "subject:music:nine-inch-nails-wikidata-records",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-fdeb4493f1828f4b",
+        "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+      },
+      {
+        "id": "scout:cand:band/nine-inch-noize",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Nine Inch Noize",
+        "parent": "subject:music:nine-inch-nails-wikidata-p737",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · cand:band/nine-inch-noize",
+        "url": "https://en.wikipedia.org/wiki/Nine_Inch_Noize"
+      },
+      {
+        "id": "scout:cand:person/pino-palladino",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Pino Palladino",
+        "parent": "subject:music:pino-palladino",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · cand:person/pino-palladino",
+        "url": "https://en.wikipedia.org/wiki/Pino_Palladino"
+      },
+      {
+        "id": "scout:bcnd-62bd2a73eeb04370",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour is the fourth live album and the fifth video by American singer Beyoncé.",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-62bd2a73eeb04370",
+        "url": "https://en.wikipedia.org/wiki/I_Am..._World_Tour_%28album%29"
+      },
+      {
+        "id": "scout:bcnd-1fa5ef5f679a12b1",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Epicenter (music festival)' (linked from 'Tool (band)') lists/links 'Rob Zombie'",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1fa5ef5f679a12b1",
+        "url": "https://en.wikipedia.org/wiki/Epicenter_%28music_festival%29"
+      },
+      {
+        "id": "scout:bcnd-881696ba83782174",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Suicidal Tendencies' links to 'White Zombie (band)' on Wikipedia",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-881696ba83782174",
+        "url": "https://en.wikipedia.org/wiki/Suicidal_Tendencies"
+      },
+      {
+        "id": "scout:bcnd-a347a0cc974c59bd",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Primus (band)' links to 'Dio (band)' on Wikipedia",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-a347a0cc974c59bd",
+        "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -232281,6 +233448,83 @@
         "url": "https://en.wikipedia.org/wiki/Genesis_creation_narrative"
       },
       {
+        "id": "scout:odm-40a2eb09221b3ee6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Form of Soul in the Phaedo",
+        "parent": "subject:ancient-history:the-historical-vedic-candidate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-40a2eb09221b3ee6",
+        "url": "https://doi.org/10.14195/2183-4105_11_3"
+      },
+      {
+        "id": "scout:odm-749a3ef48d62474e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Prophets and messengers in Islam",
+        "parent": "subject:ancient-history:faith",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-749a3ef48d62474e",
+        "url": "https://en.wikipedia.org/wiki/Prophets_and_messengers_in_Islam"
+      },
+      {
+        "id": "scout:odm-0b04569f32361618",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-0b04569f32361618",
+        "url": "https://doi.org/10.15184/aqy.2019.102"
+      },
+      {
+        "id": "scout:odm-1f139d905a88788b",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "List of Greek inventions and discoveries",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-1f139d905a88788b",
+        "url": "https://en.wikipedia.org/wiki/List_of_Greek_inventions_and_discoveries"
+      },
+      {
+        "id": "scout:odm-a141dea51549cde3",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Nine sorceresses",
+        "parent": "subject:ancient-history:nine",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a141dea51549cde3",
+        "url": "https://en.wikipedia.org/wiki/Nine_sorceresses"
+      },
+      {
+        "id": "scout:odm-b400dc89b0ff4194",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "History of Russia",
+        "parent": "subject:ancient-history:the-slavic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b400dc89b0ff4194",
+        "url": "https://en.wikipedia.org/wiki/History_of_Russia"
+      },
+      {
+        "id": "scout:odm-e755949604d26c2e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Sign Languages: Divination and Providentialism in the \"Primary Chronicle\" of Kievan Rus'",
+        "parent": "subject:ancient-history:primary-chronicle",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e755949604d26c2e",
+        "url": "https://doi.org/10.1353/see.2005.0135"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -239935,6 +241179,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f0b9e9dd0af9ed70",
         "url": "https://doi.org/10.53053/xuzp6901"
+      },
+      {
+        "id": "scout:odm-bea4e327d377500c",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Daniel Ellsberg",
+        "parent": "subject:high-strangeness:the-candidate-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-bea4e327d377500c",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Ellsberg"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -302878,6 +304133,127 @@
           "corpus_web.db · web_scout_facts · orfree-22093b08bf22b333"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4078",
+        "a": "subject:consciousness:savant",
+        "b": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:2db4bf67db6dddb4",
+          "corpus_web.db · web_scout_facts · orfree-921fecad75026ce8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4079",
+        "a": "subject:sacred-geometry:ernst-chladni-sciences",
+        "b": "subject:music:2017-the-old-taylor-is-d-member",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4729b905f6fc71de",
+          "corpus_web.db · web_scout_facts · orfree-66ecdda0a6509c97"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4080",
+        "a": "subject:science:ernst-chladni",
+        "b": "subject:music:2017-the-old-taylor-is-d-member",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:98bd5fb894fde35b",
+          "corpus_web.db · web_scout_facts · orfree-72e64991eddd055f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4081",
+        "a": "subject:science:ernst-chladni",
+        "b": "subject:music:die-antwoord",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> music) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f248b1d6cb0eaaaa",
+          "corpus_web.db · web_scout_facts · orfree-1f059534549a1ab0",
+          "corpus_web.db · web_scout_facts · orfree-2f309fdb9f9f819d"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L4082",
+        "a": "subject:sacred-geometry:ernst-chladni-sciences",
+        "b": "subject:music:die-antwoord",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ef368fbe88d40778",
+          "corpus_web.db · web_scout_facts · orfree-8a44f332f2fb5e5c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4083",
+        "a": "subject:sacred-geometry:wikipedia-mathematics",
+        "b": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d89b460ef88ff6af",
+          "corpus_web.db · web_scout_facts · bcnd-91aa5882bbdda1bb"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4084",
+        "a": "subject:ancient-history:wikipedia",
+        "b": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e3cc2a93f40197d8",
+          "corpus_web.db · web_scout_facts · bcnd-deab4c91289bf0a5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4085",
+        "a": "subject:music:2017-the-old-taylor-is-d-member",
+        "b": "subject:high-strangeness:the-dead-sea",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:310727e163d69208",
+          "corpus_web.db · web_scout_facts · orfree-23e056a5e0b8b09f"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -302984,16 +304360,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 609,
-    "micro_corpora": 1157,
-    "sub_corpora": 305,
-    "micro_corpora_promoted": 1461,
-    "sub_corpora_spawned": 304,
-    "topic_splits": 714,
-    "cross_corpus_edges": 4010,
-    "cross_corpus_edges_candidate": 4002,
+    "subjects": 613,
+    "micro_corpora": 1161,
+    "sub_corpora": 308,
+    "micro_corpora_promoted": 1468,
+    "sub_corpora_spawned": 307,
+    "topic_splits": 721,
+    "cross_corpus_edges": 4018,
+    "cross_corpus_edges_candidate": 4010,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T00:20:10Z"
+    "last_growth_at": "2026-12-26T01:00:11Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -303002,232 +304378,585 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 1865,
-    "graded_scout_fact_nodes_added": 8307,
-    "graded_scout_fact_nodes_nested": 8291,
-    "living_collision_links_added": 3955,
+    "living_doctrine_nodes_added": 1876,
+    "graded_scout_fact_nodes_added": 8358,
+    "graded_scout_fact_nodes_nested": 8338,
+    "living_collision_links_added": 3963,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 7:30 PM ET",
-    "previous_snapshot_et": "2026-12-25 7:00 PM ET",
-    "next_scheduled_et": "2026-12-25 8:00 PM ET",
+    "last_pulse_et": "2026-12-25 8:00 PM ET",
+    "previous_snapshot_et": "2026-12-25 7:30 PM ET",
+    "next_scheduled_et": "2026-12-25 8:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 2,
-      "new_sub_nodes": 19,
+      "new_bridges": 8,
+      "new_sub_nodes": 62,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 22,
-      "new_subjects": 4,
-      "micro_corpora_promoted": 1,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 2
+      "total_changes": 70,
+      "new_subjects": 8,
+      "micro_corpora_promoted": 7,
+      "sub_corpora_spawned": 3,
+      "topic_splits": 7,
+      "cross_corpus_edges": 8
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:long-pond-summer",
-        "label": "Long Pond Summer",
+        "id": "node:subject:music:nine-inch-nails-wikidata-musicbrainz",
+        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:brian-weiss",
-        "label": "Brian Weiss",
+        "id": "node:subject:music:nine-inch-nails-wikidata-record",
+        "label": "Nine Inch Nails: Wikidata: Label: Record",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:levantine-basin",
-        "label": "Levantine Basin",
+        "id": "node:subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "label": "2017 — 'the old Taylor is dead': Band: Slipknot: Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:anti",
-        "label": "Anti",
+        "id": "node:subject:music:2017-the-old-taylor-is-d-member",
+        "label": "2017 — 'the old Taylor is dead': Band: Slipknot: Member",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-8ea0af7893673b95",
-        "label": "Brian Weiss",
+        "id": "node:subject:music:nine-inch-nails-wikidata-indicates",
+        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Indicates",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b9c9e2a8673849d0",
-        "label": "Sea surface temperature fronts in the Levantine Basin of the Mediterranean Sea",
+        "id": "node:subject:music:nine-inch-nails-wikidata-records",
+        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Records",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-d51f804ea9bacdf4",
-        "label": "Wikipedia 'A Thousand Suns World Tour' (linked from 'Hybrid Theory') lists/links 'Linkin Park': A Thousand Suns World Tour was the worldwide sixth concert tour by the American rock",
+        "id": "node:subject:music:nine-inch-nails-wikidata-year",
+        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Year",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-61372ab79202efb6",
-        "label": "Wikipedia 'Hellbilly Deluxe 2 World Tour' (linked from 'Rob Zombie') lists/links 'Slipknot (band)'",
+        "id": "node:subject:music:die-antwoord",
+        "label": "Die Antwoord",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-69606ab7d9c190f9",
-        "label": "MusicBrainz lists a 'collaboration' relationship between 'Beyoncé' and 'Artists Against AIDS Worldwide'",
+        "id": "node:subject:music:pino-palladino",
+        "label": "Pino Palladino",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-22c3cae3124cbbd1",
-        "label": "Danceteria (song)",
+        "id": "node:subject:ancient-history:nine",
+        "label": "Nine",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-787ca85d15eca60d",
-        "label": "De XCX World a Brat: autoria de enquadramento e circulação na trajetória de Charli XCX",
+        "id": "node:subject:religion:historical",
+        "label": "Historical",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e6a7fa805bfc4dc6",
-        "label": "67th Annual Grammy Awards",
+        "id": "node:scout:odm-e277857afb898cd8",
+        "label": "Historical models of the Solar System",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c14b177dc5c9d6d6",
-        "label": "Doreen Valiente",
+        "id": "node:scout:bcnd-09fcfb995e65a831",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lee Mars' (1990–1991)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-34b1b8d13411ac52",
-        "label": "Anunnaki",
+        "id": "node:scout:bcnd-152b9bcbdc3cebbe",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Dave Ogilvie' (1997–1999)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-4078a3f4731495fb",
-        "label": "Index of ancient Egypt–related articles",
+        "id": "node:scout:bcnd-16801a3ac958eb2d",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Trent Reznor' (1988–present)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-bdd4603569524647",
-        "label": "Genesis creation narrative",
+        "id": "node:scout:bcnd-2f2264404fb9c48e",
+        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Slipknot (band)' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2f577c7d8a42e7b7",
-        "label": "Long Pond Summer",
+        "id": "node:scout:bcnd-38d31c0d93f96565",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ilan Rubin' (2008–2009)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-459947b4a47492ec",
-        "label": "Startup Idea Validation using Machine Learning",
+        "id": "node:scout:bcnd-390b069d2e877779",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Gary Talpas' (1989–1989)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f0b9e9dd0af9ed70",
-        "label": "Anti-vax blogger retracts critique of study that debunked vaccination-autism link",
+        "id": "node:scout:bcnd-3fdfffa199f61af8",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Charlie Clouser' (1994–2001)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:wikidata-beyonc|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
+        "kind": "node",
+        "id": "node:scout:bcnd-40c95e4e4cd4b7bc",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Sharlotte Gibson' (2013–2013)",
+        "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:history:long-pond-summer|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
+        "kind": "node",
+        "id": "node:scout:bcnd-41a6ee635025945c",
+        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Antichrist Superstar' on Wikipedia",
+        "tier": null,
         "value": null
       },
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 25174,
-        "to": 25327
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-41e721a2e9117c49",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Adrian Belew' (2013–2013)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-47e65f2c9004d81e",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'James Woolley' (1991–1994)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-5642610ad2f13308",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ron Musarra' (1988–1988)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-5bf6e81409048a26",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Chris Vrenna' (1988-10–1990)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-5f7a09d902a6a473",
+        "label": "MusicBrainz lists a 'collaboration' relationship between 'Nine Inch Nails' and 'Nine Inch Noize'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-6c497b5b60d8d981",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Jeff Ward' (1990–1991)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-5459ff53576b7a48",
+        "label": "Die Antwoord",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e1118b86c1af6315",
+        "label": "List of 2023 albums",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-b5e498813f9d0909",
+        "label": "Hop-2 bridge 'Paul D'Amour' links to 'Lateralus' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-b705752c2dcbbc2e",
+        "label": "Hop-2 bridge 'White Zombie (band)' links to 'Korn' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-bc1c00bfd36c27cc",
+        "label": "Hop-2 bridge 'Ozzy Osbourne' links to 'Korn' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-ef864349c1c83c78",
+        "label": "Wikipedia 'Fragility Tour' (linked from 'Nine Inch Nails') lists/links 'Korn': It's not like a Korn or Rob Zombie show where they just go into the prop cupboard and pull out as muc",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-ef8b8c81b42d62e8",
+        "label": "Wikipedia 'Hellbilly Deluxe 2 World Tour' (linked from 'Rob Zombie') lists/links 'Limp Bizkit'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-16b36b768486ab91",
+        "label": "Wikipedia 'Grotesk Burlesk Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-3f911f60d9a1577c",
+        "label": "Wikipedia 'Jay-Z Fall Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-73b415a6a1f49d72",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Stu Brooks' (2026-02–present)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-7498dd6cd9044988",
+        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Marilyn Manson' on Wikipedia: Vrenna played drums for the industrial rock band Nine Inch Nails from 1988 until 1996, and was the keyboardist a",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-7b89ade707e8d13e",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Danny Lohner' (1993–2003)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-7e13ef351da88435",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Martin Atkins' (1991–1991)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-8de1d55d10454fb8",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Nick Rushe' (1989–1989)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-b3041b01b877d595",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Keith Hillebrandt' (1997–1999)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-b3a778e906d44d50",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Josh Freese' (2005–2008-12)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-ba3e58d7402589b4",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Joshua Eustis' (2013–2013)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-c6ff221774d43ace",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Richard Patrick' (1989–1993)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-cdcfdfdc58ad9a28",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lisa Fischer' (2013–2013)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-f694d9da212b6024",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Robin Finck' (1994–1996)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-fdeb4493f1828f4b",
+        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Atticus Ross' (2004–present)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:cand:band/nine-inch-noize",
+        "label": "Nine Inch Noize",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:cand:person/pino-palladino",
+        "label": "Pino Palladino",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-62bd2a73eeb04370",
+        "label": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour is the fourth live album and the fifth video by American singer Beyoncé.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1fa5ef5f679a12b1",
+        "label": "Wikipedia 'Epicenter (music festival)' (linked from 'Tool (band)') lists/links 'Rob Zombie'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-881696ba83782174",
+        "label": "Hop-2 bridge 'Suicidal Tendencies' links to 'White Zombie (band)' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-a347a0cc974c59bd",
+        "label": "Hop-2 bridge 'Primus (band)' links to 'Dio (band)' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-40a2eb09221b3ee6",
+        "label": "The Form of Soul in the Phaedo",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-749a3ef48d62474e",
+        "label": "Prophets and messengers in Islam",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-0b04569f32361618",
+        "label": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-1f139d905a88788b",
+        "label": "List of Greek inventions and discoveries",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a141dea51549cde3",
+        "label": "Nine sorceresses",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-b400dc89b0ff4194",
+        "label": "History of Russia",
+        "tier": null,
+        "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:history:long-pond-summer",
-      "node:subject:consciousness:brian-weiss",
-      "node:subject:deep-history:levantine-basin",
-      "node:subject:high-strangeness:anti",
-      "node:scout:odm-8ea0af7893673b95",
-      "node:scout:odm-b9c9e2a8673849d0",
-      "node:scout:bcnd-d51f804ea9bacdf4",
-      "node:scout:bcnd-61372ab79202efb6",
-      "node:scout:bcnd-69606ab7d9c190f9",
-      "node:scout:odm-22c3cae3124cbbd1",
-      "node:scout:odm-787ca85d15eca60d",
-      "node:scout:odm-e6a7fa805bfc4dc6",
-      "node:scout:odm-c14b177dc5c9d6d6",
-      "node:scout:odm-34b1b8d13411ac52",
-      "node:scout:odm-4078a3f4731495fb",
-      "node:scout:odm-bdd4603569524647",
-      "node:scout:odm-2f577c7d8a42e7b7",
-      "node:scout:odm-459947b4a47492ec",
-      "node:scout:odm-f0b9e9dd0af9ed70",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:wikidata-beyonc|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:history:long-pond-summer|cross-corpus collision"
+      "node:subject:music:nine-inch-nails-wikidata-musicbrainz",
+      "node:subject:music:nine-inch-nails-wikidata-record",
+      "node:subject:music:2017-the-old-taylor-is-d-wikipedia",
+      "node:subject:music:2017-the-old-taylor-is-d-member",
+      "node:subject:music:nine-inch-nails-wikidata-indicates",
+      "node:subject:music:nine-inch-nails-wikidata-records",
+      "node:subject:music:nine-inch-nails-wikidata-year",
+      "node:subject:music:die-antwoord",
+      "node:subject:music:pino-palladino",
+      "node:subject:ancient-history:nine",
+      "node:subject:religion:historical",
+      "node:scout:odm-e277857afb898cd8",
+      "node:scout:bcnd-09fcfb995e65a831",
+      "node:scout:bcnd-152b9bcbdc3cebbe",
+      "node:scout:bcnd-16801a3ac958eb2d",
+      "node:scout:bcnd-2f2264404fb9c48e",
+      "node:scout:bcnd-38d31c0d93f96565",
+      "node:scout:bcnd-390b069d2e877779",
+      "node:scout:bcnd-3fdfffa199f61af8",
+      "node:scout:bcnd-40c95e4e4cd4b7bc",
+      "node:scout:bcnd-41a6ee635025945c",
+      "node:scout:bcnd-41e721a2e9117c49",
+      "node:scout:bcnd-47e65f2c9004d81e",
+      "node:scout:bcnd-5642610ad2f13308",
+      "node:scout:bcnd-5bf6e81409048a26",
+      "node:scout:bcnd-5f7a09d902a6a473",
+      "node:scout:bcnd-6c497b5b60d8d981",
+      "node:scout:odm-5459ff53576b7a48",
+      "node:scout:odm-e1118b86c1af6315",
+      "node:scout:bcnd-b5e498813f9d0909",
+      "node:scout:bcnd-b705752c2dcbbc2e",
+      "node:scout:bcnd-bc1c00bfd36c27cc",
+      "node:scout:bcnd-ef864349c1c83c78",
+      "node:scout:bcnd-ef8b8c81b42d62e8",
+      "node:scout:bcnd-16b36b768486ab91",
+      "node:scout:bcnd-3f911f60d9a1577c",
+      "node:scout:bcnd-73b415a6a1f49d72",
+      "node:scout:bcnd-7498dd6cd9044988",
+      "node:scout:bcnd-7b89ade707e8d13e",
+      "node:scout:bcnd-7e13ef351da88435",
+      "node:scout:bcnd-8de1d55d10454fb8",
+      "node:scout:bcnd-b3041b01b877d595",
+      "node:scout:bcnd-b3a778e906d44d50",
+      "node:scout:bcnd-ba3e58d7402589b4",
+      "node:scout:bcnd-c6ff221774d43ace",
+      "node:scout:bcnd-cdcfdfdc58ad9a28",
+      "node:scout:bcnd-f694d9da212b6024",
+      "node:scout:bcnd-fdeb4493f1828f4b",
+      "node:scout:cand:band/nine-inch-noize",
+      "node:scout:cand:person/pino-palladino",
+      "node:scout:bcnd-62bd2a73eeb04370",
+      "node:scout:bcnd-1fa5ef5f679a12b1",
+      "node:scout:bcnd-881696ba83782174",
+      "node:scout:bcnd-a347a0cc974c59bd",
+      "node:scout:odm-40a2eb09221b3ee6",
+      "node:scout:odm-749a3ef48d62474e",
+      "node:scout:odm-0b04569f32361618",
+      "node:scout:odm-1f139d905a88788b",
+      "node:scout:odm-a141dea51549cde3",
+      "node:scout:odm-b400dc89b0ff4194",
+      "node:scout:odm-e755949604d26c2e",
+      "node:scout:odm-bea4e327d377500c",
+      "link:subject:consciousness:savant|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
+      "link:subject:sacred-geometry:ernst-chladni-sciences|subject:music:2017-the-old-taylor-is-d-member|cross-corpus collision",
+      "link:subject:science:ernst-chladni|subject:music:2017-the-old-taylor-is-d-member|cross-corpus collision",
+      "link:subject:science:ernst-chladni|subject:music:die-antwoord|cross-corpus collision",
+      "link:subject:sacred-geometry:ernst-chladni-sciences|subject:music:die-antwoord|cross-corpus collision",
+      "link:subject:sacred-geometry:wikipedia-mathematics|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
+      "link:subject:ancient-history:wikipedia|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
+      "link:subject:music:2017-the-old-taylor-is-d-member|subject:high-strangeness:the-dead-sea|cross-corpus collision"
     ],
-    "note": "22 real change(s) since the previous snapshot.",
+    "note": "70 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -303619,16 +305348,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Nag_Hammadi_library",
         "summary": "The Nag Hammadi library, discovered in 1945 near Nag Hammadi, Egypt, contains the Gnostic Gospel of Philip describing bridal chamber and sacred marriage symbolism.",
         "created_at": "2026-12-24T19:57:43Z"
-      },
-      {
-        "id": "cell-echo-bcnd-0115dc05fec57c1e",
-        "corpus": "occult",
-        "title": "'Western esotericism' is linked in the Wikipedia article 'Chaos magic'",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
-        "created_at": "2026-12-22T02:23:38Z"
       },
       {
         "id": "cell-echo-bcnd-0691d2893794b674",
@@ -304941,16 +306660,6 @@
         "created_at": "2026-12-22T03:18:10Z"
       },
       {
-        "id": "cell-echo-bcnd-ee08faffeeaa35bc",
-        "corpus": "music",
-        "title": "Wikipedia article 'Super Bowl XLVII halftime show' links to 'I Am... World Tour (album)'",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show",
-        "summary": "CANDIDATE — UNGRADED | toured_with | strength=medium | target_corpus=music | hop=2",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
         "id": "cell-echo-bcnd-ee41afaacdec8a2d",
         "corpus": "religion",
         "title": "Wikipedia article 'Thracian religion' links to 'Thelema'",
@@ -305519,16 +307228,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Comparative_mythology",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=apocrypha-myth | linked_corpus=ancient-history | lead=topicseed-apocrypha-myth-aempcklbihgb | snippet=Comparative mythology is the comparison of myths from different cultures in an attempt to identify shared themes and characteristics.",
         "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
-        "id": "cell-echo-orfree-2d297da2a199a2d7",
-        "corpus": "music",
-        "title": "Beyoncé's Super Bowl XLVII halftime show on February 3, 2013 featured a Destiny's Child reunion with Kelly Rowland and Michelle Williams, linking the pop music event to the group's 1997 formation and their Columbia Records discography.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Super_Bowl_XLVII_halftime_show",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-ee08faffeeaa35bc | snippet=Beyoncé was joined by Destiny's Child members Kelly Rowland and Michelle Williams for a medley of \"Bootylicious\", \"Independent Women Part I\", and \"Single Ladies (Put a Ring on It)\".",
-        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-2d30666408b335f6",
@@ -306661,16 +308360,6 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
-        "id": "cell-echo-orfree-e286c26f73ab70e5",
-        "corpus": "occult",
-        "title": "Chaos magic was developed in England during the 1970s by artists and occultists including Peter J. Carroll and Ray Sherwin, who founded the Illuminates of Thanateros (IOT) in 1978; Carroll's 1987 book Liber Null & Psychoter explicitly treats belief as a tool and the sigil as a core technique, linking occult practice to sigil design.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Chaos_magic",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=sigil | lead=bcnd-0115dc05fec57c1e | snippet=Chaos magic ... was developed in England during the 1970s ... Peter J. Carroll ... Ray Sherwin ... Illuminates of Thanateros ... 1978",
-        "created_at": "2026-12-22T06:13:26Z"
-      },
-      {
         "id": "cell-echo-orfree-e5c180c37d7005fa",
         "corpus": "apocrypha-myth",
         "title": "The goats Tanngrisnir and Tanngnjóstr, attested in the 13th-century Prose Edda by Snorri Sturluson, are ritually slaughtered and resurrected by Thor each night, a death-and-rebirth motif paralleled in the apocryphal Gospel of Nicodemus (4th century CE) where Christ descends to hell and raises the dead.",
@@ -306981,16 +308670,6 @@
         "score": 0.7812,
         "evidence_quote": "The syncretic traditions of Christian Kabbalah and Hermetic Qabalah developed independently of Judaic Kabbalah, reading the Jewish texts as universalist ancient wisdom preserved from Gnosticism of antiquity.",
         "matched_term": "christian kabbalah"
-      },
-      {
-        "id": "bond-07b4888c5ba9",
-        "from_cell": "cell-echo-orfree-2d297da2a199a2d7",
-        "to_cell": "cell-echo-bcnd-ee08faffeeaa35bc",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5676,
-        "evidence_quote": "Beyoncé's Super Bowl XLVII halftime show on February 3, 2013 featured a Destiny's Child reunion with Kelly Rowland and Michelle",
-        "matched_term": "bowl xlvii"
       },
       {
         "id": "bond-0844b8420f54",
@@ -307831,16 +309510,6 @@
         "score": 0.5286,
         "evidence_quote": "The Poetic Edda article provides up to three translated titles per poem from Bellows, Hollander, Larrington, Lindow, and Orchard.",
         "matched_term": "poetic edda"
-      },
-      {
-        "id": "bond-41d59fcc49f4",
-        "from_cell": "cell-echo-orfree-e286c26f73ab70e5",
-        "to_cell": "cell-echo-bcnd-0115dc05fec57c1e",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.5323,
-        "evidence_quote": "Chaos magic was developed in England during the 1970s by artists and occultists including Peter J. Carroll and",
-        "matched_term": "chaos"
       },
       {
         "id": "bond-44f6c26343a7",
@@ -311318,19 +312987,6 @@
         ]
       },
       {
-        "id": "strand-lineage-bcnd-0115dc05fec57c1e",
-        "title": "Lineage: 'Western esotericism' is linked in the Wikipedia article 'Chaos magic'",
-        "motif": "lead=bcnd-0115dc05fec57c1e",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-0115dc05fec57c1e",
-          "cell-echo-orfree-e286c26f73ab70e5"
-        ],
-        "rung_bond_ids": [
-          "bond-41d59fcc49f4"
-        ]
-      },
-      {
         "id": "strand-lineage-bcnd-0691d2893794b674",
         "title": "Lineage: 'Haitian Vodou' is linked in the Wikipedia article 'Thelema'",
         "motif": "lead=bcnd-0691d2893794b674",
@@ -311471,6 +313127,19 @@
         ],
         "rung_bond_ids": [
           "bond-98cf71202fcc"
+        ]
+      },
+      {
+        "id": "strand-lineage-bcnd-198cc174fab048db",
+        "title": "Lineage: Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Order of Nine Angles': Sen",
+        "motif": "lead=bcnd-198cc174fab048db",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-198cc174fab048db",
+          "cell-echo-orfree-2f7dd2031a8e2761"
+        ],
+        "rung_bond_ids": [
+          "bond-45cf9bbec2f1"
         ]
       },
       {
