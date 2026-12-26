@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T19:00:28Z",
-  "generated_at_et": "2026-12-26 2:00 PM ET",
+  "generated_at_utc": "2026-12-26T19:30:18Z",
+  "generated_at_et": "2026-12-26 2:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "932969a9c9cf9486a3d1f883c44f09613335fdb91a1eedc6afe24f6d3cba4c8a",
+    "corpus_web.db": "a5e50eca4eb131defb5c2d4dd070b266d3b369ed0d3cad94afd62a32ed975600",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1355
+      "candidates_targeted": 1359
     },
     {
       "id": "history",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 738
+      "candidates_targeted": 744
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 2931
+      "candidates_targeted": 2935
     },
     {
       "id": "sigil",
@@ -420,7 +420,7 @@
           "value": 1624
         }
       ],
-      "candidates_targeted": 3713
+      "candidates_targeted": 3715
     },
     {
       "id": "occult",
@@ -462,7 +462,7 @@
           "value": 713
         }
       ],
-      "candidates_targeted": 2124
+      "candidates_targeted": 2128
     },
     {
       "id": "ancient-history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1119
+          "value": 1138
         },
         {
           "label": "Drill-down nodes",
-          "value": 1351
+          "value": 1372
         }
       ],
-      "candidates_targeted": 3273
+      "candidates_targeted": 3296
     },
     {
       "id": "uap-strangeness",
@@ -519,7 +519,7 @@
           "value": 736
         }
       ],
-      "candidates_targeted": 2221
+      "candidates_targeted": 2225
     },
     {
       "id": "sacred-geometry",
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 355
+          "value": 356
         },
         {
           "label": "Drill-down nodes",
-          "value": 499
+          "value": 505
         }
       ],
       "candidates_targeted": 1407
@@ -1746,36 +1746,36 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 26808,
-    "web_candidates_ungraded": 8504,
+    "web_candidates_total": 26872,
+    "web_candidates_ungraded": 8671,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 823,
       "openrouter_free_intake": 7051,
-      "oracle_discovery_mission": 10388,
+      "oracle_discovery_mission": 10452,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1148,
-      "music": 2931,
+      "music": 2935,
       "sigil": 1451,
-      "science": 1355,
+      "science": 1359,
       "silas": 38,
-      "half-life": 738,
-      "religion": 3713,
+      "half-life": 744,
+      "religion": 3715,
       "occult": 2565,
       "technology": 4,
-      "consciousness": 2124,
-      "ancient-history": 3273,
+      "consciousness": 2128,
+      "ancient-history": 3296,
       "sacred-geometry": 901,
-      "apocrypha-myth": 2221,
+      "apocrypha-myth": 2225,
       "deep-history": 1407,
       "uap-strangeness": 663,
       "time": 42,
-      "pop": 250,
+      "pop": 254,
       "history": 24,
       "dna-graph": 181,
       "neolithic": 2,
@@ -1783,11 +1783,11 @@
       "archives": 31,
       "primary": 13,
       "peer-reviewed": 7,
-      "retired-source-archive (routed into topical corpora)": 1689
+      "retired-source-archive (routed into topical corpora)": 1702
     },
-    "web_candidates_latest_ingest_utc": "2026-12-26T18:58:16Z",
-    "web_scout_facts_total": 8804,
-    "web_scout_facts_graded": 8803,
+    "web_candidates_latest_ingest_utc": "2026-12-26T19:28:43Z",
+    "web_scout_facts_total": 8826,
+    "web_scout_facts_graded": 8825,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -90179,308 +90179,537 @@
       "graded_at": "2026-12-26T18:56:33Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Welsh_mythology"
-    }
-  ],
-  "recent_candidates": [
-    {
-      "id": "odm-546cf7ed0912a8b8",
-      "title": "Ballyhornan",
-      "url": "https://en.wikipedia.org/wiki/Ballyhornan",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:58:16Z"
-    },
-    {
-      "id": "odm-d59b86aa86a18ac1",
-      "title": "Dead Sea Scrolls",
-      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:58:16Z"
-    },
-    {
-      "id": "odm-375949d025f1b418",
-      "title": "The structure and development of the Dead Sea basin: Recent studies",
-      "url": "https://doi.org/10.1130/2006.2401(01)",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:58:16Z"
-    },
-    {
-      "id": "odm-9af586f60f873289",
-      "title": "The active structure of the Dead Sea Depression",
-      "url": "https://doi.org/10.1130/2006.2401(02)",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:58:16Z"
-    },
-    {
-      "id": "oalex-98e4a4160ccbca7c",
-      "title": "Human-environment dynamics in the ancient Mediterranean: Keywords of a research field",
-      "url": "https://doi.org/10.30549/opathrom-15-07",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-97596415d11b3ad4",
-      "title": "Developing a Geocultural Database of Quaternary Palaeoenvironmental Sites and Archaeological Sites in Southeast Arabia: Inventory, Endangerment Assessment, and a Roadmap for Conservation",
-      "url": "https://doi.org/10.3390/su142114096",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-3604caf99468fed5",
-      "title": "Large-scale investigations of Neolithic settlement dynamics in Central Germany based on machine learning analysis: A case study from the Weiße Elster river catchment",
-      "url": "https://doi.org/10.1371/journal.pone.0265835",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-3312358188ffebf3",
-      "title": "Towards a Spatial Archaeology of Crafting Landscapes",
-      "url": "https://doi.org/10.1017/s095977432200004x",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-90386a90b7f82d86",
-      "title": "Coring, profiling, and trenching: Archaeological field strategies for investigating the Pleistocene-Holocene-Anthropocene continuum",
-      "url": "https://doi.org/10.1016/j.quaint.2022.02.011",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-268b0bfbacfda55a",
-      "title": "Further Evidence of High Intensity During the Levantine Iron Age Anomaly in Southwestern Europe: Full Vector Archeomagnetic Dating of an Early Iron Age Dwelling From Western Spain",
-      "url": "https://doi.org/10.1029/2021jb022614",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-ac6f0869d81d18ae",
-      "title": "MIDDLE BRONZE AGE JERUSALEM: RECALCULATING ITS CHARACTER AND CHRONOLOGY",
-      "url": "https://doi.org/10.1017/rdc.2021.21",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-95f05814a187218d",
-      "title": "The last battle of Anne of Brittany: Solving mass grave through an interdisciplinary approach (paleopathology, biological anthropology, history, multiple isotopes and radiocarbon dating)",
-      "url": "https://doi.org/10.1371/journal.pone.0248086",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-4508c0cea476347a",
-      "title": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
-      "url": "https://doi.org/10.1017/rdc.2021.19",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-ffc685fc535c726d",
-      "title": "Dietary practices, cultural and social identity in the Early Bronze Age southern Caucasus: The case of the Kura-Araxes culture",
-      "url": "https://doi.org/10.4000/paleorient.946",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-d21bd09b70af93f2",
-      "title": "Radiocarbon Dating of Anthropogenic Carbonates: What Is the Benchmark for Sample Selection?",
-      "url": "https://doi.org/10.3390/heritage3040079",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-cbbd0c8f4062e43c",
-      "title": "Early evidence of Prunus and Prunus cf. amygdalus from Palaeolithic sites in the Khorramabad Valley, western Iran",
-      "url": "https://doi.org/10.1016/j.crpv.2018.01.001",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-6b561c6b9a873d96",
-      "title": "Everyday life on the medieval Silk Road: VDSRS excavations at Arpa, Armenia",
-      "url": "https://doi.org/10.32028/ajnes.v12i1.898",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-3bc2ead594006c51",
-      "title": "The Militarization of a Society: The Example of Transcaucasia in the Early Iron Age",
-      "url": "https://doi.org/10.1163/15700577-12341311",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-f971f80c498dc368",
-      "title": "Archaeomagnetic Dating of Pyrotechnological Contexts: a Case Study for Copper Smelting Sites in the Central Timna Valley, Israel",
-      "url": "https://doi.org/10.1111/arcm.12322",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-4f9450cf14173505",
-      "title": "Microliths and maritime mobility: a continental European-style Late Mesolithic flint assemblage from the Isles of Scilly",
-      "url": "https://doi.org/10.15184/aqy.2015.77",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-0e378776da248dbf",
-      "title": "Dendrochronological Dating in Egypt: Work Accomplished and Future Prospects",
-      "url": "https://doi.org/10.1017/s0033822200050402",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-87b10f261af74273",
-      "title": "Radiocarbon and the Old World Archaeology: Shaping a Chronological Framework",
-      "url": "https://doi.org/10.1017/s0033822200033762",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-f3498d0904d54ff4",
-      "title": "Excavations on the Acropolis of Mishrifeh, Operation J. A New Early Bronze Age III - Iron Age III. Sequence for Central Inner Syria. Part 1: Stratigraphy, Chronology and Architecture",
-      "url": "https://doi.org/10.21825/akkadica.99578",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-a0e750320a49d712",
-      "title": "Pottery Makers and Premodern Exchange in the Fringes of Egypt: An Approximation to the Distribution of Iron Age Midianite Pottery",
-      "url": "https://doi.org/10.62614/tq3h9264",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-cc61d67e0580deb2",
-      "title": "New discoveries change existing views on the domestication of the horse and specify its role in human prehistory and history – a review",
-      "url": "https://doi.org/10.35686/ar.2022.15",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-40ba39d4d55488c6",
-      "title": "König Neḥesi in Avaris/Tell el-Dab‘a als levantinischer König und die Plünderung der memphitischen Elite-Nekropolen in der Zeit der 14. Dynastie",
-      "url": "https://doi.org/10.1515/9783110761665-017",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-236a9e9b133e2eb0",
-      "title": "Early evidence of extra‐masticatory dental wear in a Neolithic community at Bestansur, Iraqi Kurdistan",
-      "url": "https://doi.org/10.1002/oa.3162",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
-    },
-    {
-      "id": "oalex-d9703552cf1c178e",
-      "title": "Protohistoric cairns and tower tombs in South-Eastern Arabia (end of the 4th - beginning of the 3rd millennium BCE)",
-      "url": "https://doi.org/10.2307/jj.15135898.67",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
     },
     {
       "id": "oalex-0ca1adfaa9e58e00",
       "title": "Metal consumption of a middle-range society in the late 3rd millennium BC Anatolia: A new socioeconomic approach",
-      "url": "https://doi.org/10.1371/journal.pone.0269189",
-      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0269189"
+    },
+    {
+      "id": "oalex-0e378776da248dbf",
+      "title": "Dendrochronological Dating in Egypt: Work Accomplished and Future Prospects",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200050402"
+    },
+    {
+      "id": "oalex-268b0bfbacfda55a",
+      "title": "Further Evidence of High Intensity During the Levantine Iron Age Anomaly in Southwestern Europe: Full Vector Archeomagnetic Dating of an Early Iron Age Dwelling From Western Spain",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1029/2021jb022614"
+    },
+    {
+      "id": "oalex-3312358188ffebf3",
+      "title": "Towards a Spatial Archaeology of Crafting Landscapes",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s095977432200004x"
+    },
+    {
+      "id": "oalex-3604caf99468fed5",
+      "title": "Large-scale investigations of Neolithic settlement dynamics in Central Germany based on machine learning analysis: A case study from the Weiße Elster river catchment",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0265835"
+    },
+    {
+      "id": "oalex-4508c0cea476347a",
+      "title": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/rdc.2021.19"
+    },
+    {
+      "id": "oalex-87b10f261af74273",
+      "title": "Radiocarbon and the Old World Archaeology: Shaping a Chronological Framework",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200033762"
+    },
+    {
+      "id": "odm-1a6536ab3b880298",
+      "title": "List of Knights Templar sites",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:05:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_Knights_Templar_sites"
+    },
+    {
+      "id": "oalex-4f9450cf14173505",
+      "title": "Microliths and maritime mobility: a continental European-style Late Mesolithic flint assemblage from the Isles of Scilly",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.15184/aqy.2015.77"
+    },
+    {
+      "id": "oalex-6b561c6b9a873d96",
+      "title": "Everyday life on the medieval Silk Road: VDSRS excavations at Arpa, Armenia",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.32028/ajnes.v12i1.898"
+    },
+    {
+      "id": "oalex-90386a90b7f82d86",
+      "title": "Coring, profiling, and trenching: Archaeological field strategies for investigating the Pleistocene-Holocene-Anthropocene continuum",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.quaint.2022.02.011"
+    },
+    {
+      "id": "oalex-95f05814a187218d",
+      "title": "The last battle of Anne of Brittany: Solving mass grave through an interdisciplinary approach (paleopathology, biological anthropology, history, multiple isotopes and radiocarbon dating)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1371/journal.pone.0248086"
+    },
+    {
+      "id": "oalex-98e4a4160ccbca7c",
+      "title": "Human-environment dynamics in the ancient Mediterranean: Keywords of a research field",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.30549/opathrom-15-07"
+    },
+    {
+      "id": "oalex-a0e750320a49d712",
+      "title": "Pottery Makers and Premodern Exchange in the Fringes of Egypt: An Approximation to the Distribution of Iron Age Midianite Pottery",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.62614/tq3h9264"
+    },
+    {
+      "id": "oalex-ac6f0869d81d18ae",
+      "title": "MIDDLE BRONZE AGE JERUSALEM: RECALCULATING ITS CHARACTER AND CHRONOLOGY",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/rdc.2021.21"
+    },
+    {
+      "id": "oalex-cbbd0c8f4062e43c",
+      "title": "Early evidence of Prunus and Prunus cf. amygdalus from Palaeolithic sites in the Khorramabad Valley, western Iran",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/j.crpv.2018.01.001"
+    },
+    {
+      "id": "oalex-cc61d67e0580deb2",
+      "title": "New discoveries change existing views on the domestication of the horse and specify its role in human prehistory and history – a review",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.35686/ar.2022.15"
+    },
+    {
+      "id": "oalex-f971f80c498dc368",
+      "title": "Archaeomagnetic Dating of Pyrotechnological Contexts: a Case Study for Copper Smelting Sites in the Central Timna Valley, Israel",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1111/arcm.12322"
+    },
+    {
+      "id": "oalex-ffc685fc535c726d",
+      "title": "Dietary practices, cultural and social identity in the Early Bronze Age southern Caucasus: The case of the Kura-Araxes culture",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:08:43Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4000/paleorient.946"
+    },
+    {
+      "id": "odm-392f2386e0a3e33a",
+      "title": "Geomagnetic Field Intensity During the First Millennium BCE From Royal Judean Storage Jars: Constraining the Duration of the Levantine Iron Age Anomaly",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:26:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1029/2023gc011263"
+    },
+    {
+      "id": "odm-5aa2e2169e5559b6",
+      "title": "Laboratory Modeling of Archaeomagnetic Recording in the Thellier-Coe Experiments",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:26:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.7868/s3034645225050119"
+    },
+    {
+      "id": "odm-f4ae77ca50b46f8a",
+      "title": "The second generation of the Levantine Archaeomagnetic Curve (LAC.v.2.0) ~6300 BCE - 300 CE: Insight into the evolution of the Iron Age anomaly, geomagnetic spikes and secular variation rates",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T19:26:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5194/egusphere-egu23-11495"
+    }
+  ],
+  "recent_candidates": [
+    {
+      "id": "odm-a38a7e9f151cb356",
+      "title": "Idolatry",
+      "url": "https://en.wikipedia.org/wiki/Idolatry",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-b0b7ec969a92f70e",
+      "title": "Falun Gong",
+      "url": "https://en.wikipedia.org/wiki/Falun_Gong",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-47d6b6a6a219339e",
+      "title": "An Examination Of The Spiritual Mapping Paradigm For Congruence With Biblical Orthodoxy And Ethnography",
+      "url": "https://doi.org/10.2986/tren.080-0006",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-583540d581a536ea",
+      "title": "Reading and Responding to Biblical Texts:",
+      "url": "https://doi.org/10.2307/jj.3485508.18",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-5465fb63468af11a",
+      "title": "History of the nude in art",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_nude_in_art",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-b6a895b074c4926b",
+      "title": "Doctor Moreau Explains",
+      "url": "https://doi.org/10.1093/owc/9780198702665.003.0014",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-05b57fe41c3570e6",
+      "title": "The Finding of Moreau",
+      "url": "https://doi.org/10.1093/owc/9780198702665.003.0018",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-4ac6b63e1af5ae1d",
+      "title": "Ancient history of the Negev",
+      "url": "https://en.wikipedia.org/wiki/Ancient_history_of_the_Negev",
+      "channel": "oracle_discovery_mission",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:51:51Z"
+      "ingested_at": "2026-12-26T19:28:43Z"
     },
     {
-      "id": "odm-a74fd47593cbee85",
-      "title": "Carmine Mirabelli",
-      "url": "https://en.wikipedia.org/wiki/Carmine_Mirabelli",
+      "id": "odm-49e2fa7735c60e9c",
+      "title": "Radiocarbon Dating the “Wilderness of Zin”",
+      "url": "https://doi.org/10.1017/s0033822200042417",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "religion",
+      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T18:48:07Z"
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-e6073b7eef446e9b",
+      "title": "Figure 13: Time-series of AMS radiocarbon dates on\n                      <i>Aenocyon dirus</i>\n                      in southern North America.",
+      "url": "https://doi.org/10.7717/peerj.19219/fig-13",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-9d0b3cd614a8653a",
+      "title": "2026 deaths in the United States",
+      "url": "https://en.wikipedia.org/wiki/2026_deaths_in_the_United_States",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-3bd5e70f4f8dbf29",
+      "title": "Varèse Sarabande albums discography",
+      "url": "https://en.wikipedia.org/wiki/Var%C3%A8se_Sarabande_albums_discography",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-b6be21eaaa91d5d0",
+      "title": "RECORDS OF THE SALEM WITCH-HUNT",
+      "url": "https://doi.org/10.1017/9781107589766.007",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-101724e5cd03a6be",
+      "title": "Prologue",
+      "url": "https://doi.org/10.1093/oso/9780195161298.003.0001",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-a887a388c9ae04ba",
+      "title": "De XCX World a Brat: autoria de enquadramento e circulação na trajetória de Charli XCX",
+      "url": "https://doi.org/10.26439/comunica360.2026.n4.9203",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-894740e1990ccac1",
+      "title": "How to resolve friendship tension like Lorde and Charli XCX",
+      "url": "https://doi.org/10.64628/ab.6f6r3g6fw",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-a9ed34c39993075a",
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-cd425e41361a873d",
+      "title": "Glossary of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-61add202487a1761",
+      "title": "Some Irreducible Polynomials Over a Finite Field",
+      "url": "https://doi.org/10.29020/nybg.ejpam.v18i2.5996",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-dddd0f02acf1adbc",
+      "title": "PERTURBATION OF A TEMPERATURE FIELD BY AN INHOMOGENEITY",
+      "url": "https://doi.org/10.12732/ijpam.v83i2.3",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-945eed579abc80c7",
+      "title": "Mittelalterliche Fachliteratur",
+      "url": "https://doi.org/10.1007/978-3-476-99412-7",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-5b5254a32a18f1dc",
+      "title": "Übersicht Über die Sachgebiete und ihre Literaturdenkmäler",
+      "url": "https://doi.org/10.1007/978-3-476-99412-7_1",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f0461fb3872f752e",
+      "title": "Janus",
+      "url": "https://en.wikipedia.org/wiki/Janus",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-929a89fff5f90cdb",
+      "title": "Glossary of ancient Roman religion",
+      "url": "https://en.wikipedia.org/wiki/Glossary_of_ancient_Roman_religion",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-a5b34d3ac9f10da9",
+      "title": "INDEX OF PLACE NAMES AND LOCAL DEITY NAMES",
+      "url": "https://doi.org/10.2307/j.ctt7zv390.18",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-66271869699337c0",
+      "title": "Late Indo-European Water Deity as Spearman: Greek Triton and Old English gā;rsecg",
+      "url": "https://doi.org/10.1179/nam.1973.21.2.75",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-2b08254f2797879d",
+      "title": "AMI demos UGV power pod on iRobot PackBot",
+      "url": "https://doi.org/10.1016/s1464-2859(09)70350-5",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-b5cd7f9239a0ada4",
+      "title": "IRobot - uMan",
+      "url": "https://doi.org/10.1007/978-3-642-22928-2",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-569e4cf548835a0b",
+      "title": "Stone tool",
+      "url": "https://en.wikipedia.org/wiki/Stone_tool",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
+    },
+    {
+      "id": "odm-073dcdddeb35a136",
+      "title": "List of archaeoastronomical sites by country",
+      "url": "https://en.wikipedia.org/wiki/List_of_archaeoastronomical_sites_by_country",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T19:28:43Z"
     }
   ],
   "discovery_engine": {
@@ -90520,21 +90749,21 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13039,
-      "cells": 1003,
-      "links": 4210,
-      "cross_links": 4116,
+      "nodes": 13069,
+      "cells": 1007,
+      "links": 4214,
+      "cross_links": 4120,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4112
+        "CANDIDATE": 4116
       },
       "by_corpus": {
         "silas": 218,
-        "science": 903,
-        "history": 356,
+        "science": 905,
+        "history": 357,
         "music": 1704,
         "sigil": 857,
         "cryptids": 554,
@@ -90545,11 +90774,11 @@
         "religion": 1624,
         "occult": 1351,
         "consciousness": 713,
-        "ancient-history": 1351,
+        "ancient-history": 1372,
         "uap-strangeness": 505,
         "apocrypha-myth": 736,
         "sacred-geometry": 414,
-        "deep-history": 499
+        "deep-history": 505
       }
     },
     "nodes": [
@@ -90781,7 +91010,9 @@
           "subject:science:skinwalker-the",
           "subject:science:lejeune",
           "subject:science:theodosius",
-          "subject:science:indigenous-australians"
+          "subject:science:indigenous-australians",
+          "scout:odm-392f2386e0a3e33a",
+          "scout:odm-f4ae77ca50b46f8a"
         ]
       },
       {
@@ -90899,8 +91130,7 @@
           "subject:history:betelgeuse",
           "subject:history:hiroshima",
           "subject:history:geiseltal",
-          "scout:odm-3f00e27403644258",
-          "scout:odm-b9a0c23282d6485d"
+          "subject:history:outline"
         ]
       },
       {
@@ -91050,8 +91280,7 @@
           "subject:music:die-antwoord",
           "subject:music:pino-palladino",
           "subject:music:nothing-personal",
-          "subject:music:fig-parameter",
-          "scout:bcnd-7ad71f7f42ff2d80"
+          "subject:music:fig-parameter"
         ]
       },
       {
@@ -120815,6 +121044,7 @@
           "subject:ancient-history:purpose",
           "subject:ancient-history:the-material-turn",
           "subject:ancient-history:scientific",
+          "subject:ancient-history:mesolithic",
           "subject:ancient-history:holocene",
           "subject:ancient-history:architecture",
           "subject:ancient-history:pythagorean",
@@ -120878,7 +121108,6 @@
           "subject:ancient-history:short",
           "subject:ancient-history:sexual-division",
           "subject:ancient-history:konya",
-          "subject:ancient-history:mesolithic",
           "subject:ancient-history:prehistoric",
           "subject:ancient-history:barley",
           "subject:ancient-history:the-iron",
@@ -120922,7 +121151,9 @@
           "subject:ancient-history:parallel",
           "subject:ancient-history:archaeobotanical",
           "subject:ancient-history:rerum",
-          "scout:odm-d3beff9c01bc65d8"
+          "subject:ancient-history:metal",
+          "subject:ancient-history:new-discoveries",
+          "scout:odm-5aa2e2169e5559b6"
         ]
       },
       {
@@ -121080,8 +121311,7 @@
           "subject:apocrypha-myth:rezension",
           "subject:apocrypha-myth:transformations",
           "subject:apocrypha-myth:otogiris-the",
-          "subject:apocrypha-myth:channel",
-          "scout:odm-d452ec0ee9ebac9f"
+          "subject:apocrypha-myth:channel"
         ]
       },
       {
@@ -121169,6 +121399,7 @@
           "subject:deep-history:operation",
           "subject:deep-history:the-fama-fraternitatis",
           "subject:deep-history:the-lockheed",
+          "subject:deep-history:the-knights-templar",
           "subject:deep-history:the-grand-lodge",
           "subject:deep-history:younger-dryas-paleoclimate",
           "subject:deep-history:project",
@@ -121183,7 +121414,6 @@
           "subject:deep-history:hermeticism",
           "subject:deep-history:freemasonry",
           "subject:deep-history:the-trials",
-          "subject:deep-history:the-knights-templar",
           "subject:deep-history:the-bavarian-illuminati",
           "subject:deep-history:the-order",
           "subject:deep-history:the-pentagon-papers",
@@ -121272,8 +121502,8 @@
           "subject:deep-history:red-scare",
           "subject:deep-history:wood-carving",
           "subject:deep-history:rommel",
-          "scout:odm-90b5747902042382",
-          "scout:odm-9f7fe71ceef32644"
+          "subject:deep-history:christ",
+          "subject:deep-history:united-states"
         ]
       },
       {
@@ -128701,7 +128931,9 @@
           "scout:oalex-9047f891066d05f8",
           "scout:oalex-508ddc1e915fbe4e",
           "scout:orfree-8de5adfc6a6217e7",
-          "scout:oalex-8569ff82820ebede"
+          "scout:oalex-8569ff82820ebede",
+          "scout:oalex-0e378776da248dbf",
+          "scout:oalex-a0e750320a49d712"
         ]
       },
       {
@@ -129591,7 +129823,16 @@
           "scout:oalex-ba68a589da85dde7",
           "scout:oalex-f914b35e6b604fd4",
           "scout:odm-b5d6134e2bcfad1e",
-          "scout:odm-2dc1b92e96c5360f"
+          "scout:odm-2dc1b92e96c5360f",
+          "scout:oalex-268b0bfbacfda55a",
+          "scout:oalex-3312358188ffebf3",
+          "scout:oalex-4508c0cea476347a",
+          "scout:oalex-87b10f261af74273",
+          "scout:oalex-90386a90b7f82d86",
+          "scout:oalex-95f05814a187218d",
+          "scout:oalex-ac6f0869d81d18ae",
+          "scout:oalex-f971f80c498dc368",
+          "scout:oalex-ffc685fc535c726d"
         ]
       },
       {
@@ -129940,7 +130181,8 @@
           "scout:orfree-446aad9a08ae9092",
           "scout:orfree-4556c19f6a7fc83c",
           "scout:orfree-dfd4d41744e47d5f",
-          "scout:oalex-d5d03e2eaf8a3b2d"
+          "scout:oalex-d5d03e2eaf8a3b2d",
+          "scout:oalex-6b561c6b9a873d96"
         ]
       },
       {
@@ -130283,7 +130525,8 @@
           "scout:orfree-91309f0e06d3f669",
           "scout:odm-127ab9160fffe9b6",
           "scout:orfree-f8e978677bbba73f",
-          "scout:odm-a51635cb92f4eec7"
+          "scout:odm-a51635cb92f4eec7",
+          "scout:odm-d452ec0ee9ebac9f"
         ]
       },
       {
@@ -130307,6 +130550,21 @@
           "scout:odm-511b4669b70b98de",
           "scout:bcnd-fdcfea2137ed2f27",
           "scout:orfree-fb8cc3936f1a0f70"
+        ]
+      },
+      {
+        "id": "subject:deep-history:the-knights-templar",
+        "corpus": "deep-history",
+        "kind": "sub_corpus",
+        "name": "The Knights Templar",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-knights-templar",
+        "children": [
+          "subject:deep-history:the-knights-templar-wikipedia",
+          "subject:deep-history:the-knights-templar-wikidata",
+          "subject:deep-history:the-knights-templar-suppressed",
+          "scout:odm-1a6536ab3b880298"
         ]
       },
       {
@@ -130355,7 +130613,8 @@
           "scout:oalex-42c14726f54391b1",
           "scout:orfree-324ab1224df46be4",
           "scout:oalex-d016040ddcd66cb6",
-          "scout:oalex-cb822e9eb98c02dc"
+          "scout:oalex-cb822e9eb98c02dc",
+          "scout:oalex-3604caf99468fed5"
         ]
       },
       {
@@ -131512,7 +131771,8 @@
           "scout:odm-1a55c02666de9188",
           "scout:orfree-66c557dfef982787",
           "scout:odm-77c1363e49cddd57",
-          "scout:odm-f2dbaceb1bdf57b9"
+          "scout:odm-f2dbaceb1bdf57b9",
+          "scout:odm-b9a0c23282d6485d"
         ]
       },
       {
@@ -134649,24 +134909,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-nommo",
         "children": [
           "scout:orfree-d7e0a86550fd09e3"
-        ]
-      },
-      {
-        "id": "subject:deep-history:the-knights-templar",
-        "corpus": "deep-history",
-        "kind": "micro_corpus",
-        "name": "The Knights Templar",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-knights-templar",
-        "children": [
-          "scout:orfree-f4831749cf93e237",
-          "scout:orfree-e7692bb87668d9e1",
-          "scout:bcnd-17820c4290310358",
-          "scout:bcnd-2e5d90ae5d258e35",
-          "scout:bcnd-edbcb238953553a6",
-          "scout:bcnd-b318df2b34c5c302",
-          "scout:bcnd-74d3dcd955914355"
         ]
       },
       {
@@ -139267,7 +139509,8 @@
           "scout:bcnd-879a4d410034500d",
           "scout:bcnd-d09b2bd653afe62e",
           "scout:orfree-68d1aa4c44582014",
-          "scout:bcnd-1b84ec8f3caca327"
+          "scout:bcnd-1b84ec8f3caca327",
+          "scout:bcnd-7ad71f7f42ff2d80"
         ]
       },
       {
@@ -141379,7 +141622,8 @@
           "scout:oalex-78ce76cacad9c3d2",
           "scout:oalex-cf425863cb6887e7",
           "scout:oalex-a256edb3bb7e78cd",
-          "scout:oalex-b95b265e2bc0722a"
+          "scout:oalex-b95b265e2bc0722a",
+          "scout:oalex-98e4a4160ccbca7c"
         ]
       },
       {
@@ -144292,7 +144536,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:western",
         "children": [
           "scout:odm-91a6fe84bbaa6142",
-          "scout:orfree-63ce4ba9de8356f6"
+          "scout:orfree-63ce4ba9de8356f6",
+          "scout:oalex-cbbd0c8f4062e43c"
         ]
       },
       {
@@ -146987,6 +147232,19 @@
         ]
       },
       {
+        "id": "subject:ancient-history:mesolithic",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "Mesolithic",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mesolithic",
+        "children": [
+          "scout:oalex-f2e677efc74b6719",
+          "scout:oalex-4f9450cf14173505"
+        ]
+      },
+      {
         "id": "subject:music:limp-bizkit-wikipedia-bridge",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -147421,7 +147679,8 @@
           "scout:odm-40a2eb09221b3ee6",
           "scout:odm-0e4da6172eae71ac",
           "scout:odm-7b48647b1dbb4b33",
-          "scout:odm-e710fba09725fe83"
+          "scout:odm-e710fba09725fe83",
+          "scout:odm-d3beff9c01bc65d8"
         ]
       },
       {
@@ -147736,6 +147995,46 @@
         "children": [
           "scout:odm-7e17cffdce9fcaed",
           "scout:odm-cdce958369fc302a"
+        ]
+      },
+      {
+        "id": "subject:deep-history:the-knights-templar-wikipedia",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "The Knights Templar: Wikipedia",
+        "parent": "subject:deep-history:the-knights-templar",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-knights-templar-wikipedia",
+        "children": [
+          "scout:bcnd-17820c4290310358",
+          "scout:bcnd-2e5d90ae5d258e35",
+          "scout:bcnd-74d3dcd955914355"
+        ]
+      },
+      {
+        "id": "subject:deep-history:the-knights-templar-wikidata",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "The Knights Templar: Wikidata",
+        "parent": "subject:deep-history:the-knights-templar",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-knights-templar-wikidata",
+        "children": [
+          "scout:bcnd-edbcb238953553a6",
+          "scout:bcnd-b318df2b34c5c302"
+        ]
+      },
+      {
+        "id": "subject:deep-history:the-knights-templar-suppressed",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "The Knights Templar: Suppressed",
+        "parent": "subject:deep-history:the-knights-templar",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-knights-templar-suppressed",
+        "children": [
+          "scout:orfree-f4831749cf93e237",
+          "scout:orfree-e7692bb87668d9e1"
         ]
       },
       {
@@ -153529,18 +153828,6 @@
         ]
       },
       {
-        "id": "subject:ancient-history:mesolithic",
-        "corpus": "ancient-history",
-        "kind": "topic",
-        "name": "Mesolithic",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mesolithic",
-        "children": [
-          "scout:oalex-f2e677efc74b6719"
-        ]
-      },
-      {
         "id": "subject:consciousness:biblical",
         "corpus": "consciousness",
         "kind": "topic",
@@ -156025,6 +156312,66 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:rommel",
         "children": [
           "scout:odm-515c2ef417620295"
+        ]
+      },
+      {
+        "id": "subject:history:outline",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Outline",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:outline",
+        "children": [
+          "scout:odm-3f00e27403644258"
+        ]
+      },
+      {
+        "id": "subject:deep-history:christ",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Christ",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:christ",
+        "children": [
+          "scout:odm-90b5747902042382"
+        ]
+      },
+      {
+        "id": "subject:deep-history:united-states",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "United States",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:united-states",
+        "children": [
+          "scout:odm-9f7fe71ceef32644"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:metal",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Metal",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:metal",
+        "children": [
+          "scout:oalex-0ca1adfaa9e58e00"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:new-discoveries",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "New & Discoveries",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:new-discoveries",
+        "children": [
+          "scout:oalex-cc61d67e0580deb2"
         ]
       },
       {
@@ -169188,7 +169535,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Welsh mythology",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:classical-norse-celtic-myth",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d452ec0ee9ebac9f",
@@ -169430,7 +169777,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "The Knights Templar were suppressed beginning in 1307 when King Philip IV of France ordered their mass arrest on Friday, 13 October, a date later entangled in occult and apocryphal",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-suppressed",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f4831749cf93e237",
@@ -169441,7 +169788,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "The Knights Templar (Q41300), a medieval Catholic military order founded circa 1119, were suppressed by Pope Clement V in 1312, linking deep-history institutional records to religi",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-suppressed",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-e7692bb87668d9e1",
@@ -169958,7 +170305,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Trials of the Knights Templar' links to 'Knights Templar'; context: The downfall of the Knights Templar was initiated by King Philip IV of France.",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-17820c4290310358",
@@ -170035,7 +170382,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "'Knights Templar' is named in the Wikipedia article 'Freemasonry': In America the York Rite, with a similar range, administers three orders of Masonry, namely the Royal Arch, Crypt",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-2e5d90ae5d258e35",
@@ -170288,7 +170635,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Wikidata Q41300 states 'Knights Templar' has part 'Knight of the Order of the Temple' (P527)",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-wikidata",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-edbcb238953553a6",
@@ -170508,7 +170855,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Wikidata Q187549 states 'Knights Hospitaller' has part 'hospitaller' (P527)",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-wikidata",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-b318df2b34c5c302",
@@ -170585,7 +170932,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "'disappearance' is named in the Wikipedia article 'Knights Templar': In spite of its dissolution, however, between 1317 and 1319, a number of Templar knights, properties and other ",
-        "parent": "subject:deep-history:the-knights-templar",
+        "parent": "subject:deep-history:the-knights-templar-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-74d3dcd955914355",
@@ -173082,7 +173429,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "History of the Order of Christ",
-        "parent": "deep-history",
+        "parent": "subject:deep-history:christ",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-90b5747902042382",
@@ -173093,11 +173440,22 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "2024 United States drone sightings",
-        "parent": "deep-history",
+        "parent": "subject:deep-history:united-states",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-9f7fe71ceef32644",
         "url": "https://en.wikipedia.org/wiki/2024_United_States_drone_sightings"
+      },
+      {
+        "id": "scout:odm-1a6536ab3b880298",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "List of Knights Templar sites",
+        "parent": "subject:deep-history:the-knights-templar",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-1a6536ab3b880298",
+        "url": "https://en.wikipedia.org/wiki/List_of_Knights_Templar_sites"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -207578,7 +207936,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikidata Q180453 states 'Dolly Parton' record label 'Sugar Hill Records' (P264)",
-        "parent": "music",
+        "parent": "subject:music:dolly-parton-label-parton-s",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-7ad71f7f42ff2d80",
@@ -214645,6 +215003,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-fa49b336e324f93c",
         "url": "https://en.wikipedia.org/wiki/Indigenous_Australians"
+      },
+      {
+        "id": "scout:odm-392f2386e0a3e33a",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Geomagnetic Field Intensity During the First Millennium BCE From Royal Judean Storage Jars: Constraining the Duration of the Levantine Iron Age Anomaly",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-392f2386e0a3e33a",
+        "url": "https://doi.org/10.1029/2023gc011263"
+      },
+      {
+        "id": "scout:odm-f4ae77ca50b46f8a",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The second generation of the Levantine Archaeomagnetic Curve (LAC.v.2.0) ~6300 BCE - 300 CE: Insight into the evolution of the Iron Age anomaly, geomagnetic spikes and secular vari",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f4ae77ca50b46f8a",
+        "url": "https://doi.org/10.5194/egusphere-egu23-11495"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -244153,11 +244533,220 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The dragonesque figure in Maeshowe, Orkney",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-historical-vedic-candidate",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d3beff9c01bc65d8",
         "url": "https://doi.org/10.9750/psas.071.157.173"
+      },
+      {
+        "id": "scout:oalex-0ca1adfaa9e58e00",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Metal consumption of a middle-range society in the late 3rd millennium BC Anatolia: A new socioeconomic approach",
+        "parent": "subject:ancient-history:metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-0ca1adfaa9e58e00",
+        "url": "https://doi.org/10.1371/journal.pone.0269189"
+      },
+      {
+        "id": "scout:oalex-0e378776da248dbf",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Dendrochronological Dating in Egypt: Work Accomplished and Future Prospects",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-0e378776da248dbf",
+        "url": "https://doi.org/10.1017/s0033822200050402"
+      },
+      {
+        "id": "scout:oalex-268b0bfbacfda55a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Further Evidence of High Intensity During the Levantine Iron Age Anomaly in Southwestern Europe: Full Vector Archeomagnetic Dating of an Early Iron Age Dwelling From Western Spain",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-268b0bfbacfda55a",
+        "url": "https://doi.org/10.1029/2021jb022614"
+      },
+      {
+        "id": "scout:oalex-3312358188ffebf3",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Towards a Spatial Archaeology of Crafting Landscapes",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-3312358188ffebf3",
+        "url": "https://doi.org/10.1017/s095977432200004x"
+      },
+      {
+        "id": "scout:oalex-3604caf99468fed5",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Large-scale investigations of Neolithic settlement dynamics in Central Germany based on machine learning analysis: A case study from the Weiße Elster river catchment",
+        "parent": "subject:ancient-history:neolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-3604caf99468fed5",
+        "url": "https://doi.org/10.1371/journal.pone.0265835"
+      },
+      {
+        "id": "scout:oalex-4508c0cea476347a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-4508c0cea476347a",
+        "url": "https://doi.org/10.1017/rdc.2021.19"
+      },
+      {
+        "id": "scout:oalex-87b10f261af74273",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Radiocarbon and the Old World Archaeology: Shaping a Chronological Framework",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-87b10f261af74273",
+        "url": "https://doi.org/10.1017/s0033822200033762"
+      },
+      {
+        "id": "scout:oalex-4f9450cf14173505",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Microliths and maritime mobility: a continental European-style Late Mesolithic flint assemblage from the Isles of Scilly",
+        "parent": "subject:ancient-history:mesolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-4f9450cf14173505",
+        "url": "https://doi.org/10.15184/aqy.2015.77"
+      },
+      {
+        "id": "scout:oalex-6b561c6b9a873d96",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Everyday life on the medieval Silk Road: VDSRS excavations at Arpa, Armenia",
+        "parent": "subject:ancient-history:indus-asia-silk-road",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-6b561c6b9a873d96",
+        "url": "https://doi.org/10.32028/ajnes.v12i1.898"
+      },
+      {
+        "id": "scout:oalex-90386a90b7f82d86",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Coring, profiling, and trenching: Archaeological field strategies for investigating the Pleistocene-Holocene-Anthropocene continuum",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-90386a90b7f82d86",
+        "url": "https://doi.org/10.1016/j.quaint.2022.02.011"
+      },
+      {
+        "id": "scout:oalex-95f05814a187218d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The last battle of Anne of Brittany: Solving mass grave through an interdisciplinary approach (paleopathology, biological anthropology, history, multiple isotopes and radiocarbon d",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-95f05814a187218d",
+        "url": "https://doi.org/10.1371/journal.pone.0248086"
+      },
+      {
+        "id": "scout:oalex-98e4a4160ccbca7c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Human-environment dynamics in the ancient Mediterranean: Keywords of a research field",
+        "parent": "subject:ancient-history:mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-98e4a4160ccbca7c",
+        "url": "https://doi.org/10.30549/opathrom-15-07"
+      },
+      {
+        "id": "scout:oalex-a0e750320a49d712",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Pottery Makers and Premodern Exchange in the Fringes of Egypt: An Approximation to the Distribution of Iron Age Midianite Pottery",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-a0e750320a49d712",
+        "url": "https://doi.org/10.62614/tq3h9264"
+      },
+      {
+        "id": "scout:oalex-ac6f0869d81d18ae",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "MIDDLE BRONZE AGE JERUSALEM: RECALCULATING ITS CHARACTER AND CHRONOLOGY",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ac6f0869d81d18ae",
+        "url": "https://doi.org/10.1017/rdc.2021.21"
+      },
+      {
+        "id": "scout:oalex-cbbd0c8f4062e43c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Early evidence of Prunus and Prunus cf. amygdalus from Palaeolithic sites in the Khorramabad Valley, western Iran",
+        "parent": "subject:ancient-history:western",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-cbbd0c8f4062e43c",
+        "url": "https://doi.org/10.1016/j.crpv.2018.01.001"
+      },
+      {
+        "id": "scout:oalex-cc61d67e0580deb2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "New discoveries change existing views on the domestication of the horse and specify its role in human prehistory and history – a review",
+        "parent": "subject:ancient-history:new-discoveries",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-cc61d67e0580deb2",
+        "url": "https://doi.org/10.35686/ar.2022.15"
+      },
+      {
+        "id": "scout:oalex-f971f80c498dc368",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Archaeomagnetic Dating of Pyrotechnological Contexts: a Case Study for Copper Smelting Sites in the Central Timna Valley, Israel",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-f971f80c498dc368",
+        "url": "https://doi.org/10.1111/arcm.12322"
+      },
+      {
+        "id": "scout:oalex-ffc685fc535c726d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Dietary practices, cultural and social identity in the Early Bronze Age southern Caucasus: The case of the Kura-Araxes culture",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ffc685fc535c726d",
+        "url": "https://doi.org/10.4000/paleorient.946"
+      },
+      {
+        "id": "scout:odm-5aa2e2169e5559b6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Laboratory Modeling of Archaeomagnetic Recording in the Thellier-Coe Experiments",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5aa2e2169e5559b6",
+        "url": "https://doi.org/10.7868/s3034645225050119"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -249499,7 +250088,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Outline of computer science",
-        "parent": "history",
+        "parent": "subject:history:outline",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3f00e27403644258",
@@ -249510,7 +250099,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Automated reasoning",
-        "parent": "history",
+        "parent": "subject:history:historical-anomalies-cycles",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b9a0c23282d6485d",
@@ -291364,15 +291953,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:31e01f19363beb4e",
           "corpus_web.db · web_scout_facts · orfree-ae7ebce2e98c91a4",
           "corpus_web.db · web_scout_facts · oalex-4faf5c4c6a3d1130",
           "corpus_web.db · web_scout_facts · orfree-52ff3ce05f6b1097",
-          "corpus_web.db · web_scout_facts · oalex-bd6f55ee76a53706"
+          "corpus_web.db · web_scout_facts · oalex-bd6f55ee76a53706",
+          "corpus_web.db · web_scout_facts · oalex-6b561c6b9a873d96"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2493",
@@ -291460,7 +292050,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 54 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 59 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5a5652b913e9f59b",
           "corpus_web.db · web_scout_facts · orfree-30161b8c01ea1649",
@@ -291469,7 +292059,7 @@
           "corpus_web.db · web_scout_facts · orfree-240d3fb827911dc0",
           "corpus_web.db · web_scout_facts · orfree-6be831f3082f771e"
         ],
-        "fact_count": 54
+        "fact_count": 59
       },
       {
         "id": "L2499",
@@ -291941,7 +292531,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:cffc3b701acb2ad7",
           "corpus_web.db · web_scout_facts · orfree-63c31a9cb323ea10",
@@ -291950,7 +292540,7 @@
           "corpus_web.db · web_scout_facts · oalex-4c4f73f648fd19b0",
           "corpus_web.db · web_scout_facts · oalex-9047f891066d05f8"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L2529",
@@ -292227,12 +292817,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5f8ab93b5f1998f8",
-          "corpus_web.db · web_scout_facts · oalex-cf425863cb6887e7"
+          "corpus_web.db · web_scout_facts · oalex-cf425863cb6887e7",
+          "corpus_web.db · web_scout_facts · oalex-98e4a4160ccbca7c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2547",
@@ -309275,14 +309866,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:fa5d1ba74d8300b9",
           "corpus_web.db · web_scout_facts · oalex-b11ee249af4e2809",
           "corpus_web.db · web_scout_facts · oalex-16ae5df7814c8cfd",
-          "corpus_web.db · web_scout_facts · oalex-d8ae256ea6235ef7"
+          "corpus_web.db · web_scout_facts · oalex-d8ae256ea6235ef7",
+          "corpus_web.db · web_scout_facts · oalex-3604caf99468fed5"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3664",
@@ -312502,12 +313094,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:adbb37a4bd1dab5d",
-          "corpus_web.db · web_scout_facts · orfree-63ce4ba9de8356f6"
+          "corpus_web.db · web_scout_facts · orfree-63ce4ba9de8356f6",
+          "corpus_web.db · web_scout_facts · oalex-cbbd0c8f4062e43c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3876",
@@ -313510,12 +314103,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6ff1d06720b0d8fd",
-          "corpus_web.db · web_scout_facts · oalex-f2e677efc74b6719"
+          "corpus_web.db · web_scout_facts · oalex-f2e677efc74b6719",
+          "corpus_web.db · web_scout_facts · oalex-4f9450cf14173505"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3940",
@@ -313860,7 +314454,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:acdcfdbf7c0cb03f",
           "corpus_web.db · web_scout_facts · oalex-010b56d351bf5127",
@@ -313869,7 +314463,7 @@
           "corpus_web.db · web_scout_facts · oalex-fecbff61362517e1",
           "corpus_web.db · web_scout_facts · oalex-bd6e0ed1d47e2195"
         ],
-        "fact_count": 5
+        "fact_count": 7
       },
       {
         "id": "L3963",
@@ -314795,7 +315389,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:53c95ffd92c4473e",
           "corpus_web.db · web_scout_facts · oalex-a84207b967a48fc4",
@@ -314804,7 +315398,7 @@
           "corpus_web.db · web_scout_facts · oalex-f4d9d96ba1216948",
           "corpus_web.db · web_scout_facts · oalex-31628b3c41f757ce"
         ],
-        "fact_count": 12
+        "fact_count": 14
       },
       {
         "id": "L4024",
@@ -314829,13 +315423,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:470153113a0e72df",
           "corpus_web.db · web_scout_facts · oalex-f4cf0e5d84ca1fe8",
-          "corpus_web.db · web_scout_facts · oalex-508ddc1e915fbe4e"
+          "corpus_web.db · web_scout_facts · oalex-508ddc1e915fbe4e",
+          "corpus_web.db · web_scout_facts · oalex-0e378776da248dbf"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4026",
@@ -317633,6 +318228,66 @@
           "corpus_web.db · web_scout_facts · orfree-b289f7d69841334c"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4275",
+        "a": "subject:deep-history:the-knights-templar-suppressed",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:99516f8043f54fba",
+          "corpus_web.db · web_scout_facts · orfree-e7692bb87668d9e1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4276",
+        "a": "subject:deep-history:the-knights-templar-suppressed",
+        "b": "subject:occult:the-black-mass",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:94f1803f819d537d",
+          "corpus_web.db · web_scout_facts · orfree-f4831749cf93e237"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4277",
+        "a": "subject:ancient-history:metal",
+        "b": "subject:science:the-new-swedish",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:36be87a617c6ed01",
+          "corpus_web.db · web_scout_facts · oalex-0ca1adfaa9e58e00"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4278",
+        "a": "subject:ancient-history:new-discoveries",
+        "b": "subject:science:the-new-swedish",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6e3e8a11e4470066",
+          "corpus_web.db · web_scout_facts · oalex-cc61d67e0580deb2"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -317739,16 +318394,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6812,
-    "micro_corpora": 1216,
-    "sub_corpora": 326,
-    "micro_corpora_promoted": 1499,
-    "sub_corpora_spawned": 311,
-    "topic_splits": 725,
-    "cross_corpus_edges": 4210,
-    "cross_corpus_edges_candidate": 4202,
+    "subjects": 6816,
+    "micro_corpora": 1219,
+    "sub_corpora": 327,
+    "micro_corpora_promoted": 1503,
+    "sub_corpora_spawned": 312,
+    "topic_splits": 728,
+    "cross_corpus_edges": 4214,
+    "cross_corpus_edges_candidate": 4206,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T18:52:26Z"
+    "last_growth_at": "2026-12-26T19:22:32Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -317757,237 +318412,301 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8148,
-    "graded_scout_fact_nodes_added": 8798,
-    "graded_scout_fact_nodes_nested": 8777,
-    "living_collision_links_added": 4152,
+    "living_doctrine_nodes_added": 8156,
+    "graded_scout_fact_nodes_added": 8820,
+    "graded_scout_fact_nodes_nested": 8803,
+    "living_collision_links_added": 4156,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 2:00 PM ET",
-    "previous_snapshot_et": "2026-12-26 1:30 PM ET",
-    "next_scheduled_et": "2026-12-26 2:30 PM ET",
+    "last_pulse_et": "2026-12-26 2:30 PM ET",
+    "previous_snapshot_et": "2026-12-26 2:00 PM ET",
+    "next_scheduled_et": "2026-12-26 3:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 26,
+      "new_bridges": 4,
+      "new_sub_nodes": 30,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 27,
-      "new_subjects": 8,
-      "micro_corpora_promoted": 1,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "total_changes": 35,
+      "new_subjects": 7,
+      "micro_corpora_promoted": 4,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 3,
+      "cross_corpus_edges": 4
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:gesture",
-        "label": "Gesture",
+        "id": "node:subject:deep-history:the-knights-templar-wikipedia",
+        "label": "The Knights Templar: Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:otogiris-the",
-        "label": "Otogiris & The",
+        "id": "node:subject:deep-history:the-knights-templar-wikidata",
+        "label": "The Knights Templar: Wikidata",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:channel",
-        "label": "Channel",
+        "id": "node:subject:deep-history:the-knights-templar-suppressed",
+        "label": "The Knights Templar: Suppressed",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:euphoria",
-        "label": "Euphoria",
+        "id": "node:subject:history:outline",
+        "label": "Outline",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:language-models",
-        "label": "Language Models",
+        "id": "node:subject:deep-history:christ",
+        "label": "Christ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:red-scare",
-        "label": "Red Scare",
+        "id": "node:subject:deep-history:united-states",
+        "label": "United States",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:wood-carving",
-        "label": "Wood & Carving",
+        "id": "node:subject:ancient-history:metal",
+        "label": "Metal",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:rommel",
-        "label": "Rommel",
+        "id": "node:subject:ancient-history:new-discoveries",
+        "label": "New & Discoveries",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d452ec0ee9ebac9f",
-        "label": "Welsh mythology",
+        "id": "node:scout:odm-1a6536ab3b880298",
+        "label": "List of Knights Templar sites",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b092eccf1a577e54",
-        "label": "Portuguese people",
+        "id": "node:scout:odm-392f2386e0a3e33a",
+        "label": "Geomagnetic Field Intensity During the First Millennium BCE From Royal Judean Storage Jars: Constraining the Duration of the Levantine Iron Age Anomaly",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-bf1b554901cb2dc1",
-        "label": "Red Scare",
+        "id": "node:scout:odm-f4ae77ca50b46f8a",
+        "label": "The second generation of the Levantine Archaeomagnetic Curve (LAC.v.2.0) ~6300 BCE - 300 CE: Insight into the evolution of the Iron Age anomaly, geomagnetic spikes and secular vari",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2688417f95baff1b",
-        "label": "History of wood carving",
+        "id": "node:scout:oalex-0ca1adfaa9e58e00",
+        "label": "Metal consumption of a middle-range society in the late 3rd millennium BC Anatolia: A new socioeconomic approach",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-515c2ef417620295",
-        "label": "Rommel myth",
+        "id": "node:scout:oalex-0e378776da248dbf",
+        "label": "Dendrochronological Dating in Egypt: Work Accomplished and Future Prospects",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-90b5747902042382",
-        "label": "History of the Order of Christ",
+        "id": "node:scout:oalex-268b0bfbacfda55a",
+        "label": "Further Evidence of High Intensity During the Levantine Iron Age Anomaly in Southwestern Europe: Full Vector Archeomagnetic Dating of an Early Iron Age Dwelling From Western Spain",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-9f7fe71ceef32644",
-        "label": "2024 United States drone sightings",
+        "id": "node:scout:oalex-3312358188ffebf3",
+        "label": "Towards a Spatial Archaeology of Crafting Landscapes",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-982fdc40d9dba55d",
-        "label": "Nagarjuna",
+        "id": "node:scout:oalex-3604caf99468fed5",
+        "label": "Large-scale investigations of Neolithic settlement dynamics in Central Germany based on machine learning analysis: A case study from the Weiße Elster river catchment",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-39c7d6effa9b5432",
-        "label": "Buddhist logico-epistemology",
+        "id": "node:scout:oalex-4508c0cea476347a",
+        "label": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-c0e472d553d7eafa",
-        "label": "Hop-2 bridge 'Helmet (band)' links to 'Korn' on Wikipedia: Kids today have no idea at this point, because they [first] got into, say, Korn or System of a Down.",
+        "id": "node:scout:oalex-87b10f261af74273",
+        "label": "Radiocarbon and the Old World Archaeology: Shaping a Chronological Framework",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-7ad71f7f42ff2d80",
-        "label": "Wikidata Q180453 states 'Dolly Parton' record label 'Sugar Hill Records' (P264)",
+        "id": "node:scout:oalex-4f9450cf14173505",
+        "label": "Microliths and maritime mobility: a continental European-style Late Mesolithic flint assemblage from the Isles of Scilly",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b5d6134e2bcfad1e",
-        "label": "Christian Jürgensen Thomsen",
+        "id": "node:scout:oalex-6b561c6b9a873d96",
+        "label": "Everyday life on the medieval Silk Road: VDSRS excavations at Arpa, Armenia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2dc1b92e96c5360f",
-        "label": "Lisbjerg",
+        "id": "node:scout:oalex-90386a90b7f82d86",
+        "label": "Coring, profiling, and trenching: Archaeological field strategies for investigating the Pleistocene-Holocene-Anthropocene continuum",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d3beff9c01bc65d8",
-        "label": "The dragonesque figure in Maeshowe, Orkney",
+        "id": "node:scout:oalex-95f05814a187218d",
+        "label": "The last battle of Anne of Brittany: Solving mass grave through an interdisciplinary approach (paleopathology, biological anthropology, history, multiple isotopes and radiocarbon d",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-3f00e27403644258",
-        "label": "Outline of computer science",
+        "id": "node:scout:oalex-98e4a4160ccbca7c",
+        "label": "Human-environment dynamics in the ancient Mediterranean: Keywords of a research field",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b9a0c23282d6485d",
-        "label": "Automated reasoning",
+        "id": "node:scout:oalex-a0e750320a49d712",
+        "label": "Pottery Makers and Premodern Exchange in the Fringes of Egypt: An Approximation to the Distribution of Iron Age Midianite Pottery",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-9e09b05693346d8b",
-        "label": "NLP - Pre-trained Language Models",
+        "id": "node:scout:oalex-ac6f0869d81d18ae",
+        "label": "MIDDLE BRONZE AGE JERUSALEM: RECALCULATING ITS CHARACTER AND CHRONOLOGY",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-ca7a9603f5f27dfc",
-        "label": "Towards Fairer NLP Models: Handling Gender Bias In Classification Tasks",
+        "id": "node:scout:oalex-cbbd0c8f4062e43c",
+        "label": "Early evidence of Prunus and Prunus cf. amygdalus from Palaeolithic sites in the Khorramabad Valley, western Iran",
         "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-cc61d67e0580deb2",
+        "label": "New discoveries change existing views on the domestication of the horse and specify its role in human prehistory and history – a review",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-f971f80c498dc368",
+        "label": "Archaeomagnetic Dating of Pyrotechnological Contexts: a Case Study for Copper Smelting Sites in the Central Timna Valley, Israel",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-ffc685fc535c726d",
+        "label": "Dietary practices, cultural and social identity in the Early Bronze Age southern Caucasus: The case of the Kura-Araxes culture",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-5aa2e2169e5559b6",
+        "label": "Laboratory Modeling of Archaeomagnetic Recording in the Thellier-Coe Experiments",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:the-knights-templar-suppressed|subject:religion:the-ouroboros|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:the-knights-templar-suppressed|subject:occult:the-black-mass|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:metal|subject:science:the-new-swedish|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:new-discoveries|subject:science:the-new-swedish|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
@@ -317995,39 +318714,47 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 26739,
-        "to": 26808
+        "from": 26808,
+        "to": 26872
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:gesture",
-      "node:subject:apocrypha-myth:otogiris-the",
-      "node:subject:apocrypha-myth:channel",
-      "node:subject:deep-history:euphoria",
-      "node:subject:high-strangeness:language-models",
-      "node:subject:deep-history:red-scare",
-      "node:subject:deep-history:wood-carving",
-      "node:subject:deep-history:rommel",
-      "node:scout:odm-d452ec0ee9ebac9f",
-      "node:scout:odm-b092eccf1a577e54",
-      "node:scout:odm-bf1b554901cb2dc1",
-      "node:scout:odm-2688417f95baff1b",
-      "node:scout:odm-515c2ef417620295",
-      "node:scout:odm-90b5747902042382",
-      "node:scout:odm-9f7fe71ceef32644",
-      "node:scout:odm-982fdc40d9dba55d",
-      "node:scout:odm-39c7d6effa9b5432",
-      "node:scout:bcnd-c0e472d553d7eafa",
-      "node:scout:bcnd-7ad71f7f42ff2d80",
-      "node:scout:odm-b5d6134e2bcfad1e",
-      "node:scout:odm-2dc1b92e96c5360f",
-      "node:scout:odm-d3beff9c01bc65d8",
-      "node:scout:odm-3f00e27403644258",
-      "node:scout:odm-b9a0c23282d6485d",
-      "node:scout:odm-9e09b05693346d8b",
-      "node:scout:odm-ca7a9603f5f27dfc"
+      "node:subject:deep-history:the-knights-templar-wikipedia",
+      "node:subject:deep-history:the-knights-templar-wikidata",
+      "node:subject:deep-history:the-knights-templar-suppressed",
+      "node:subject:history:outline",
+      "node:subject:deep-history:christ",
+      "node:subject:deep-history:united-states",
+      "node:subject:ancient-history:metal",
+      "node:subject:ancient-history:new-discoveries",
+      "node:scout:odm-1a6536ab3b880298",
+      "node:scout:odm-392f2386e0a3e33a",
+      "node:scout:odm-f4ae77ca50b46f8a",
+      "node:scout:oalex-0ca1adfaa9e58e00",
+      "node:scout:oalex-0e378776da248dbf",
+      "node:scout:oalex-268b0bfbacfda55a",
+      "node:scout:oalex-3312358188ffebf3",
+      "node:scout:oalex-3604caf99468fed5",
+      "node:scout:oalex-4508c0cea476347a",
+      "node:scout:oalex-87b10f261af74273",
+      "node:scout:oalex-4f9450cf14173505",
+      "node:scout:oalex-6b561c6b9a873d96",
+      "node:scout:oalex-90386a90b7f82d86",
+      "node:scout:oalex-95f05814a187218d",
+      "node:scout:oalex-98e4a4160ccbca7c",
+      "node:scout:oalex-a0e750320a49d712",
+      "node:scout:oalex-ac6f0869d81d18ae",
+      "node:scout:oalex-cbbd0c8f4062e43c",
+      "node:scout:oalex-cc61d67e0580deb2",
+      "node:scout:oalex-f971f80c498dc368",
+      "node:scout:oalex-ffc685fc535c726d",
+      "node:scout:odm-5aa2e2169e5559b6",
+      "link:subject:deep-history:the-knights-templar-suppressed|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:deep-history:the-knights-templar-suppressed|subject:occult:the-black-mass|cross-corpus collision",
+      "link:subject:ancient-history:metal|subject:science:the-new-swedish|cross-corpus collision",
+      "link:subject:ancient-history:new-discoveries|subject:science:the-new-swedish|cross-corpus collision"
     ],
-    "note": "27 real change(s) since the previous snapshot.",
+    "note": "35 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -318059,6 +318786,16 @@
         "source_url": null,
         "summary": "Church of Satan; atheistic philosophy using Satan as symbol.",
         "created_at": "2026-12-19T20:38:43-05:00"
+      },
+      {
+        "id": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "corpus": "religion",
+        "title": "Hop-2 bridge 'Serbian Orthodox Church' links to 'Emergence' on Wikipedia: Metropolitanate of Belgrade The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/Serbian_Orthodox_Church",
+        "summary": "The emergence of the Metropolitanate of Belgrade was closely linked to the development of the autonomous Principality of Serbia after 1815, when the Eastern Orthodoxy became increasingly associated with the politics of the region.",
+        "created_at": "2026-12-23T13:26:30Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
@@ -318139,16 +318876,6 @@
         "source_url": "https://www.wikidata.org/wiki/Q193803",
         "summary": "Roger Penrose is a member of the Oxford University Scientific Society.",
         "created_at": "2026-12-23T06:00:30Z"
-      },
-      {
-        "id": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
-        "corpus": "occult",
-        "title": "Wikipedia article 'Joseph Smith' links to 'Kabbalah'; context: Freemasonry and temple endowment (1842) The doctrine of endowment evolved through the 1830s until, in 1842, the Nauvoo endowment included an elaborate ceremo",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/Joseph_Smith",
-        "summary": "The Nauvoo endowment ceremony in 1842 included elements similar to those of Freemasonry and the Jewish Kabbalah.",
-        "created_at": "2026-12-23T12:41:22Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
@@ -319421,16 +320148,6 @@
         "created_at": "2026-12-22T03:18:10Z"
       },
       {
-        "id": "cell-echo-bcnd-a66aca4775b18591",
-        "corpus": "occult",
-        "title": "Hop-2 bridge 'Hermetic Qabalah' links to 'Kabbalah' on Wikipedia: Hermetic Qabalah arose from Christian Kabbalah, which itself was derived from Jewish Kabbalah, during the European Renaissance, becoming variously Esoteric Christian, non-Christian, or anti-Christian across its different schools in the mode",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
-        "created_at": "2026-12-22T00:53:22Z"
-      },
-      {
         "id": "cell-echo-bcnd-a84915dad38a5f16",
         "corpus": "uap-strangeness",
         "title": "Wikipedia article 'Mothman' links to 'The Mothman Prophecies'; context: Ufologist John Keel popularized the subject in his 1975 book The Mothman Prophecies, in which he claimed that paranormal events were associated with the sightings and linked them to the collapse of the Silver Bridge.",
@@ -319699,16 +320416,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
         "created_at": "2026-12-21T14:43:08Z"
-      },
-      {
-        "id": "cell-echo-bcnd-ec73a8bc94fb9d8d",
-        "corpus": "occult",
-        "title": "Hop-2 bridge 'Hoodoo (spirituality)' links to 'Kabbalah' on Wikipedia: Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to work wonders.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Hoodoo_%28spirituality%29",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
-        "created_at": "2026-12-22T03:18:10Z"
       },
       {
         "id": "cell-echo-bcnd-ee08faffeeaa35bc",
@@ -320099,16 +320806,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Deuterocanonical_books",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=apocrypha-myth | lead=bcnd-12183a313bc33f4b | snippet=Deuterocanonical books is a term used since the 16th century in the Catholic Church and Eastern Christianity to describe certain books and passages of the Christian Old Testament that are not part of the Hebrew Bible.",
         "created_at": "2026-12-23T01:57:25Z"
-      },
-      {
-        "id": "cell-echo-orfree-15a36c79265dc0b8",
-        "corpus": "sigil",
-        "title": "The 'Sixth and Seventh Books of Moses,' an 18th-century German grimoire circulated in the 19th century, contains Hebrew seals and signs attributed to Moses and is a foundational text in Hoodoo rootwork practice, linking African-American folk spirituality to Jewish Kabbalistic and Solomonic sigil traditions.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Hoodoo_%28spirituality%29",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=apocrypha-myth | lead=bcnd-ec73a8bc94fb9d8d | snippet=Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to work wonders.",
-        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-15f42f06e19b43d8",
@@ -320881,6 +321578,16 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
+        "id": "cell-echo-orfree-81de63e31a510849",
+        "corpus": "religion",
+        "title": "In 1217, Stefan the First-Crowned obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to papal and Orthodox ecclesiastical recognition.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-9648fd5ef41e3b4f | snippet=Stefan took advantage and obtained the royal crown from the Pope in 1217. In Byzantium, Sava managed to secure autocephaly (independence)",
+        "created_at": "2026-12-25T05:45:49Z"
+      },
+      {
         "id": "cell-echo-orfree-82b684d5b391756c",
         "corpus": "occult",
         "title": "Chaos magic was formalized in the late 1970s in West Yorkshire, England, by Peter J. Carroll and Ray Sherwin through the publication of 'Liber Null' (1978) and the founding of the Illuminates of Thanateros (IOT) in 1987, linking occult practice to a specific historical and geographical context.",
@@ -321239,16 +321946,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Penrose_tiling",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sacred-geometry | linked_corpus=science | lead=bcnd-dac8a5dc0a37807a | snippet=A Penrose tiling is an example of an aperiodic tiling.",
         "created_at": "2026-12-23T06:03:28Z"
-      },
-      {
-        "id": "cell-echo-orfree-bf186995164b510a",
-        "corpus": "sigil",
-        "title": "Hermetic Qabalah incorporates the Tetragrammaton (YHWH) as a central sigil in its magical system, derived from Jewish Kabbalah and adapted by Renaissance Christian Kabbalists such as Giovanni Pico della Mirandola in the late 15th century.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-a66aca4775b18591 | snippet=Hermetic Qabalah arose from Christian Kabbalah, which itself was derived from Jewish Kabbalah, during the European Renaissance",
-        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-bf29c758eabb92fd",
@@ -322383,6 +323080,16 @@
         "matched_term": "liddell macgregor"
       },
       {
+        "id": "bond-3394e310e6fc",
+        "from_cell": "cell-echo-orfree-41af83e15b3736dd",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5326,
+        "evidence_quote": "In 1203, Pope Innocent III proclaimed Tarnovo Archbishop Vassily Primate of Bulgaria and Walachia, uniting the Bulgarian Orthodox Church with Rome for over two decades.",
+        "matched_term": "orthodox church"
+      },
+      {
         "id": "bond-33b6ce75327e",
         "from_cell": "cell-echo-bcnd-1cc5422c64d8db5b",
         "to_cell": "cell-echo-bcnd-2e27c1b88185e2e9",
@@ -322963,16 +323670,6 @@
         "matched_term": "york city"
       },
       {
-        "id": "bond-629dbea908ea",
-        "from_cell": "cell-echo-orfree-bf186995164b510a",
-        "to_cell": "cell-echo-bcnd-a66aca4775b18591",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.6471,
-        "evidence_quote": "incorporates the Tetragrammaton (YHWH) as a central sigil in its magical system, derived from Jewish Kabbalah and adapted by Renaissance Christian Kabbalists such as Giovanni Pico della Mirandola in the late",
-        "matched_term": "jewish kabbalah"
-      },
-      {
         "id": "bond-62d41ab18601",
         "from_cell": "cell-echo-bcnd-137d031c4e3ef450",
         "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
@@ -323021,16 +323718,6 @@
         "score": 0.5789,
         "evidence_quote": "Anton LaVey's 'The Satanic Bible' (1969) contains invocations to Lucifer as one of the Four Crown Princes of Hell, assigning him to",
         "matched_term": "satanic bible"
-      },
-      {
-        "id": "bond-645ed54c40f3",
-        "from_cell": "cell-echo-orfree-15a36c79265dc0b8",
-        "to_cell": "cell-echo-bcnd-ec73a8bc94fb9d8d",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.7051,
-        "evidence_quote": "Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to work wonders.",
-        "matched_term": "jewish kabbalah"
       },
       {
         "id": "bond-64ec61a70c90",
@@ -323363,16 +324050,6 @@
         "matched_term": "ceremonial"
       },
       {
-        "id": "bond-7b39170a6107",
-        "from_cell": "cell-echo-bcnd-a66aca4775b18591",
-        "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5286,
-        "evidence_quote": "on Wikipedia: Hermetic Qabalah arose from Christian Kabbalah, which itself was derived from Jewish Kabbalah, during the European Renaissance, becoming variously Esoteric Christian, non-Christian, or",
-        "matched_term": "jewish kabbalah"
-      },
-      {
         "id": "bond-7b4a00c38241",
         "from_cell": "cell-echo-orfree-53fde24a9496b72c",
         "to_cell": "cell-anchor-scout-fact-bcnd-34a2fb32f582dc27",
@@ -323453,6 +324130,16 @@
         "matched_term": "defense intelligence"
       },
       {
+        "id": "bond-7d1016c58472",
+        "from_cell": "cell-echo-bcnd-3a6516cd2c5d0d98",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5441,
+        "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo",
+        "matched_term": "orthodox church"
+      },
+      {
         "id": "bond-7dfa48eb6a3b",
         "from_cell": "cell-echo-bcnd-85b70587fe4f1af3",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
@@ -323521,6 +324208,16 @@
         "score": 0.5455,
         "evidence_quote": "Hop-2 bridge 'Bulgarian Orthodox Church' links to 'Catholic Church' on Wikipedia: Finally, in 1203, the latter proclaimed the Tarnovo Archbishop Vassily \"Primate and",
         "matched_term": "catholic church"
+      },
+      {
+        "id": "bond-8241c3edef29",
+        "from_cell": "cell-echo-orfree-81de63e31a510849",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5319,
+        "evidence_quote": "obtained the royal crown from Pope Honorius III, while his brother Sava secured Serbian Orthodox Church autocephaly from the Patriarchate of Nicaea in 1219, linking medieval Serbian state formation to",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-824bb9109a59",
@@ -323811,16 +324508,6 @@
         "score": 0.5952,
         "evidence_quote": "tree Yggdrasil in Norse mythology is described in the 13th-century Poetic Edda and Prose Edda by Snorri Sturluson, connecting apocryphal myth to medieval religious texts and sacred-geometry concepts of the axis",
         "matched_term": "snorri sturluson"
-      },
-      {
-        "id": "bond-984f67746321",
-        "from_cell": "cell-echo-orfree-bf186995164b510a",
-        "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5256,
-        "evidence_quote": "incorporates the Tetragrammaton (YHWH) as a central sigil in its magical system, derived from Jewish Kabbalah and adapted by Renaissance Christian Kabbalists such as Giovanni Pico della Mirandola in the late",
-        "matched_term": "jewish kabbalah"
       },
       {
         "id": "bond-98cf71202fcc",
@@ -324143,6 +324830,16 @@
         "matched_term": "central intelligence"
       },
       {
+        "id": "bond-adacf3381a97",
+        "from_cell": "cell-echo-orfree-00812d735563e110",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5333,
+        "evidence_quote": "The deuterocanonical books are books and passages considered by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East to be canonical books of the",
+        "matched_term": "orthodox church"
+      },
+      {
         "id": "bond-b12a97275c10",
         "from_cell": "cell-echo-bcnd-3a6516cd2c5d0d98",
         "to_cell": "cell-anchor-scout-fact-bcnd-85e3b3ddfbd4ab8e",
@@ -324221,16 +324918,6 @@
         "score": 0.6552,
         "evidence_quote": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, applying astrophysics methodology to UFO reports before founding the Center for UFO Studies in 1973.",
         "matched_term": "air force"
-      },
-      {
-        "id": "bond-b452b83a3df2",
-        "from_cell": "cell-echo-bcnd-ec73a8bc94fb9d8d",
-        "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5303,
-        "evidence_quote": "Hop-2 bridge 'Hoodoo (spirituality)' links to 'Kabbalah' on Wikipedia: Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to",
-        "matched_term": "jewish kabbalah"
       },
       {
         "id": "bond-b52d59578476",
@@ -324331,6 +325018,16 @@
         "score": 0.602,
         "evidence_quote": "In the 1970s–80s, Harold Puthoff led an SRI program investigating paranormal abilities with Russell Targ, including subjects Uri Geller and Ingo Swann.",
         "matched_term": "harold puthoff"
+      },
+      {
+        "id": "bond-bc901df15d2b",
+        "from_cell": "cell-echo-orfree-2d30666408b335f6",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.53,
+        "evidence_quote": "The deuterocanonical books are books and passages considered canonical by the Catholic Church, the Eastern Orthodox Church, the Oriental Orthodox Churches, and the Assyrian Church of the East.",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-bcc5911d8027",
@@ -324643,6 +325340,16 @@
         "matched_term": "led zeppelin"
       },
       {
+        "id": "bond-cb800c50604f",
+        "from_cell": "cell-echo-orfree-78a83f6c273c86d5",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5435,
+        "evidence_quote": "Thelema, founded with the 1904 reception of \"The Book of the Law\" in Cairo, incorporates elements of Hermetic Qabalah and Enochian magic developed by John Dee and Edward Kelley in the late 16th century, linking Thelema",
+        "matched_term": "hermetic qabalah"
+      },
+      {
         "id": "bond-cc92e69be539",
         "from_cell": "cell-echo-orfree-0e01af6f7fcbdd71",
         "to_cell": "cell-echo-bcnd-0baa2adebd190641",
@@ -324731,6 +325438,16 @@
         "score": 0.6471,
         "evidence_quote": "the Pentagon’s Advanced Aerospace Threat Identification Program (AATIP, 2007–2012) run by the Defense Intelligence Agency.",
         "matched_term": "defense intelligence"
+      },
+      {
+        "id": "bond-d1760fc034e5",
+        "from_cell": "cell-echo-orfree-00a704df0577da50",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5189,
+        "evidence_quote": "The Russian Orthodox Church traces its origins to the Christianization of Kievan Rus' under Vladimir the Great in 988 CE,",
+        "matched_term": "orthodox church"
       },
       {
         "id": "bond-d27b3cb59f1c",
@@ -324941,16 +325658,6 @@
         "score": 0.5303,
         "evidence_quote": "Wikipedia article 'Marilyn Manson' links to 'Thelema'; context: He quotes Crowley throughout his autobiography, including Thelema's",
         "matched_term": "marilyn manson"
-      },
-      {
-        "id": "bond-ddf127e75c45",
-        "from_cell": "cell-echo-bcnd-a66aca4775b18591",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0058d991fb45ddff",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5385,
-        "evidence_quote": "Hop-2 bridge 'Hermetic Qabalah' links to 'Kabbalah' on Wikipedia: Hermetic Qabalah arose from Christian Kabbalah, which itself was",
-        "matched_term": "hermetic qabalah"
       },
       {
         "id": "bond-de5893a93cf6",
@@ -325361,16 +326068,6 @@
         "score": 0.5192,
         "evidence_quote": "New Evidence for Middle Bronze Age Chronology and Synchronisms in the Levant: Radiocarbon Dates from Tell el-Burak, Tell el-Dabʿa, and Tel Ifshar Compared",
         "matched_term": "bronze age"
-      },
-      {
-        "id": "bond-f54f49fd9de5",
-        "from_cell": "cell-echo-orfree-15a36c79265dc0b8",
-        "to_cell": "cell-anchor-scout-fact-bcnd-06427ec9587625bd",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5192,
-        "evidence_quote": "Purportedly based on Jewish Kabbalah, it contains numerous signs, seals, and passages in Hebrew related to the prophet Moses' ability to work wonders.",
-        "matched_term": "jewish kabbalah"
       },
       {
         "id": "bond-f638433362c3",
@@ -325874,19 +326571,19 @@
         "echo_cells": [
           "cell-echo-bcnd-4f5b8b0b4c61ddb4",
           "cell-echo-bcnd-9c6e1e7b6b93bdce",
-          "cell-echo-bcnd-a66aca4775b18591",
           "cell-echo-bcnd-cf60406ba5c2f96c",
           "cell-echo-orfree-381d63ef97402027",
           "cell-echo-orfree-77c9ab557d346aa6",
+          "cell-echo-orfree-78a83f6c273c86d5",
           "cell-echo-orfree-d4e990849b61e5f4"
         ],
         "rung_bond_ids": [
           "bond-3af78f52f288",
           "bond-b9d335f3b5fe",
-          "bond-ddf127e75c45",
           "bond-1efcc8b27424",
           "bond-a978e48b276c",
           "bond-9ec5ce8418bf",
+          "bond-cb800c50604f",
           "bond-9fed807ed50c",
           "bond-2870c9fcc659"
         ]
@@ -325939,28 +326636,6 @@
           "bond-fcbda11743c8",
           "bond-21d990139d14",
           "bond-33034ae7caed"
-        ]
-      },
-      {
-        "id": "strand-jewish-kabbalah",
-        "title": "Motif: jewish kabbalah",
-        "motif": "jewish kabbalah",
-        "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-06427ec9587625bd"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-a66aca4775b18591",
-          "cell-echo-bcnd-ec73a8bc94fb9d8d",
-          "cell-echo-orfree-15a36c79265dc0b8",
-          "cell-echo-orfree-bf186995164b510a"
-        ],
-        "rung_bond_ids": [
-          "bond-7b39170a6107",
-          "bond-b452b83a3df2",
-          "bond-f54f49fd9de5",
-          "bond-984f67746321",
-          "bond-629dbea908ea",
-          "bond-645ed54c40f3"
         ]
       },
       {
@@ -326386,6 +327061,30 @@
           "bond-3c1d0e5cdd78",
           "bond-d3f6526799fa",
           "bond-698eae5cb9b0"
+        ]
+      },
+      {
+        "id": "strand-orthodox-church",
+        "title": "Motif: orthodox church",
+        "motif": "orthodox church",
+        "anchor_cells": [
+          "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-3a6516cd2c5d0d98",
+          "cell-echo-orfree-00812d735563e110",
+          "cell-echo-orfree-00a704df0577da50",
+          "cell-echo-orfree-2d30666408b335f6",
+          "cell-echo-orfree-41af83e15b3736dd",
+          "cell-echo-orfree-81de63e31a510849"
+        ],
+        "rung_bond_ids": [
+          "bond-7d1016c58472",
+          "bond-adacf3381a97",
+          "bond-d1760fc034e5",
+          "bond-bc901df15d2b",
+          "bond-3394e310e6fc",
+          "bond-8241c3edef29"
         ]
       },
       {
