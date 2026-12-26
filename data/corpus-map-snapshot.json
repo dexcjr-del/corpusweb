@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T10:30:15Z",
-  "generated_at_et": "2026-12-26 5:30 AM ET",
+  "generated_at_utc": "2026-12-26T10:47:33Z",
+  "generated_at_et": "2026-12-26 5:47 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "0bc60729c54034ae9f79f6c97c6fe6f2ad60559dd00ed3bc8a6036c40f6f1349",
+    "corpus_web.db": "6e69f6dd6093cad4f875f83e928a7358f18d44085f01671311185a388805558a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 270
+          "value": 271
         },
         {
           "label": "Drill-down nodes",
-          "value": 619
+          "value": 621
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1311
+          "value": 1313
         },
         {
           "label": "Drill-down nodes",
-          "value": 1607
+          "value": 1609
         }
       ],
       "candidates_targeted": 3659
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 612
+          "value": 613
         },
         {
           "label": "Drill-down nodes",
-          "value": 727
+          "value": 728
         }
       ],
       "candidates_targeted": 2174
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 319
+          "value": 320
         },
         {
           "label": "Drill-down nodes",
-          "value": 408
+          "value": 409
         }
       ],
       "candidates_targeted": 879
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26206,
-    "web_candidates_ungraded": 8313,
+    "web_candidates_ungraded": 8095,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1620
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T09:48:32Z",
-    "web_scout_facts_total": 8645,
-    "web_scout_facts_graded": 8644,
+    "web_scout_facts_total": 8651,
+    "web_scout_facts_graded": 8650,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88578,6 +88578,67 @@
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Income_inequality_in_the_United_States",
       "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-f7fb9367e38b0931",
+      "title": "The Minnesota Study of Twins Reared Apart, initiated by Thomas J. Bouchard Jr. at the University of Minnesota in 1979, separated identical twins to study nature versus nurture, producing intimate personal disclosures tha",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Twin_study"
+    },
+    {
+      "id": "orfree-d6ede6517c0e0413",
+      "title": "William Phips established the Court of Oyer and Terminer in 1692 that conducted the Salem witch trials, linking colonial governance to religious persecution and apocryphal narratives of witchcraft.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/William_Phips"
+    },
+    {
+      "id": "orfree-099c978c5c78c2fb",
+      "title": "The JSTOR book chapter \"Even More Trouble\" discusses apocryphal Acts of the Apostles traditions, linking the apocrypha-myth corpus to the religion corpus through early Christian non-canonical texts dated to the 2nd centu",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/j.ctt1bkm6b7.48"
+    },
+    {
+      "id": "orfree-f250515075c74bd2",
+      "title": "Leonardo da Pisa (Fibonacci, c. 1170–c. 1250) popularized Arabic numerals and base-10 positional notation in 13th-century Europe; his Liber Abaci (1202) introduced the Fibonacci sequence, which underlies the golden ratio",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_Europe"
+    },
+    {
+      "id": "orfree-091490560f957482",
+      "title": "The Inquisition's use of torture to extract confessions from heretics, codified in Pope Innocent IV's 1252 papal bull Ad extirpanda, links institutional religious violence to the production of confessionals.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Torture",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-7919b23fdf0341bb",
+      "title": "Mircea Eliade's 1954 book The Myth of the Eternal Return analyzes archaic religious consciousness and the myth of eternal return, linking religious studies to the study of consciousness across cultures.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T10:39:06Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
     }
   ],
   "recent_candidates": [
@@ -88889,7 +88950,7 @@
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-25T22:47:30Z",
+    "generated_at": "2026-12-26T10:47:30Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -88923,35 +88984,35 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12849,
-      "cells": 979,
-      "links": 4170,
-      "cross_links": 4076,
+      "nodes": 12856,
+      "cells": 980,
+      "links": 4175,
+      "cross_links": 4081,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4072
+        "CANDIDATE": 4077
       },
       "by_corpus": {
         "silas": 216,
-        "science": 897,
+        "science": 898,
         "history": 350,
         "music": 1697,
         "sigil": 854,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 619,
+        "high-strangeness": 621,
         "conspiracy": 85,
-        "religion": 1607,
+        "religion": 1609,
         "occult": 1348,
         "consciousness": 710,
         "ancient-history": 1264,
         "uap-strangeness": 503,
-        "apocrypha-myth": 727,
-        "sacred-geometry": 408,
+        "apocrypha-myth": 728,
+        "sacred-geometry": 409,
         "deep-history": 477
       }
     },
@@ -118773,6 +118834,7 @@
           "subject:high-strangeness:dartmouth-down",
           "subject:high-strangeness:richard-helms",
           "subject:high-strangeness:income",
+          "subject:high-strangeness:the-inquisition",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -126867,7 +126929,8 @@
           "scout:odm-22bb04a0cdb9c262",
           "scout:orfree-ba850df6ada1ab6b",
           "scout:orfree-bc87ad0837e155db",
-          "scout:orfree-cf7530773e17b095"
+          "scout:orfree-cf7530773e17b095",
+          "scout:orfree-099c978c5c78c2fb"
         ]
       },
       {
@@ -127404,7 +127467,8 @@
           "scout:orfree-36ce3d6d9eeef46c",
           "scout:odm-2eddb4f7e6222b07",
           "scout:odm-189a0c5522ed28c4",
-          "scout:odm-11fa6694fbe205b0"
+          "scout:odm-11fa6694fbe205b0",
+          "scout:orfree-7919b23fdf0341bb"
         ]
       },
       {
@@ -128336,7 +128400,8 @@
           "scout:orfree-9ea490e752d11862",
           "scout:odm-5e776afa8882b3fa",
           "scout:odm-28a2a4138c94f803",
-          "scout:odm-9ea2624383676e53"
+          "scout:odm-9ea2624383676e53",
+          "scout:orfree-f250515075c74bd2"
         ]
       },
       {
@@ -136319,7 +136384,8 @@
         "children": [
           "scout:orfree-e78eb889f8e395f1",
           "scout:orfree-311ed14c68637173",
-          "scout:orfree-bfd880805042bd34"
+          "scout:orfree-bfd880805042bd34",
+          "scout:orfree-f7fb9367e38b0931"
         ]
       },
       {
@@ -144196,7 +144262,8 @@
           "scout:orfree-404409c00daf3e4a",
           "scout:orfree-028043e30f14b003",
           "scout:orfree-b50f806561c79f16",
-          "scout:orfree-23aaedda9d152523"
+          "scout:orfree-23aaedda9d152523",
+          "scout:orfree-d6ede6517c0e0413"
         ]
       },
       {
@@ -153886,6 +153953,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:income",
         "children": [
           "scout:odm-fa1c816cbe93ec31"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:the-inquisition",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "The Inquisition",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-inquisition",
+        "children": [
+          "scout:orfree-091490560f957482"
         ]
       },
       {
@@ -166944,6 +167023,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cf7530773e17b095",
         "url": "https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29"
+      },
+      {
+        "id": "scout:orfree-099c978c5c78c2fb",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The JSTOR book chapter \"Even More Trouble\" discusses apocryphal Acts of the Apostles traditions, linking the apocrypha-myth corpus to the religion corpus through early Christian no",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-099c978c5c78c2fb",
+        "url": "https://doi.org/10.2307/j.ctt1bkm6b7.48"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -189738,6 +189828,28 @@
         "url": "https://doi.org/10.1558/ijsnr.34562"
       },
       {
+        "id": "scout:orfree-d6ede6517c0e0413",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "William Phips established the Court of Oyer and Terminer in 1692 that conducted the Salem witch trials, linking colonial governance to religious persecution and apocryphal narrativ",
+        "parent": "subject:religion:the-book-mormon-william-cites",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d6ede6517c0e0413",
+        "url": "https://en.wikipedia.org/wiki/William_Phips"
+      },
+      {
+        "id": "scout:orfree-7919b23fdf0341bb",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Mircea Eliade's 1954 book The Myth of the Eternal Return analyzes archaic religious consciousness and the myth of eternal return, linking religious studies to the study of consciou",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7919b23fdf0341bb",
+        "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
+      },
+      {
         "id": "scout:orfree-5074431e744f83ae",
         "corpus": "music",
         "kind": "scout-fact",
@@ -211945,6 +212057,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-3139ed1788ea4287",
         "url": "https://en.wikipedia.org/wiki/Physical_symbol_system"
+      },
+      {
+        "id": "scout:orfree-f7fb9367e38b0931",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The Minnesota Study of Twins Reared Apart, initiated by Thomas J. Bouchard Jr. at the University of Minnesota in 1979, separated identical twins to study nature versus nurture, pro",
+        "parent": "subject:science:nature",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f7fb9367e38b0931",
+        "url": "https://en.wikipedia.org/wiki/Twin_study"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -244034,6 +244157,17 @@
         "url": "https://en.wikipedia.org/wiki/Temporal_envelope_and_fine_structure"
       },
       {
+        "id": "scout:orfree-f250515075c74bd2",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Leonardo da Pisa (Fibonacci, c. 1170–c. 1250) popularized Arabic numerals and base-10 positional notation in 13th-century Europe; his Liber Abaci (1202) introduced the Fibonacci se",
+        "parent": "subject:sacred-geometry:golden-ratio-fibonacci",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f250515075c74bd2",
+        "url": "https://en.wikipedia.org/wiki/History_of_Europe"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -248742,6 +248876,17 @@
         "url": "https://en.wikipedia.org/wiki/Income_inequality_in_the_United_States"
       },
       {
+        "id": "scout:orfree-091490560f957482",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "The Inquisition's use of torture to extract confessions from heretics, codified in Pope Innocent IV's 1252 papal bull Ad extirpanda, links institutional religious violence to the p",
+        "parent": "subject:high-strangeness:the-inquisition",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-091490560f957482",
+        "url": "https://en.wikipedia.org/wiki/Torture"
+      },
+      {
         "id": "scout:bcnd-06c450b3274f35a4",
         "corpus": "silas",
         "kind": "scout-fact",
@@ -253286,14 +253431,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9715018e8e895a7a",
           "corpus_web.db · web_scout_facts · orfree-74093ec202d47a28",
           "corpus_web.db · web_scout_facts · orfree-1e16fd316178920d",
-          "corpus_web.db · web_scout_facts · orfree-72288a45b97a4a85"
+          "corpus_web.db · web_scout_facts · orfree-72288a45b97a4a85",
+          "corpus_web.db · web_scout_facts · orfree-7919b23fdf0341bb"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L289",
@@ -313132,6 +313278,81 @@
           "corpus_web.db · web_scout_facts · orfree-b63c6483b7ec42f4"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4235",
+        "a": "subject:high-strangeness:the-inquisition",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:884211af767eaefb",
+          "corpus_web.db · web_scout_facts · orfree-091490560f957482"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4236",
+        "a": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "b": "subject:religion:the-book-aleister-thelem-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3bd6813cc4958503",
+          "corpus_web.db · web_scout_facts · orfree-099c978c5c78c2fb"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4237",
+        "a": "subject:religion:the-book-mormon-william-cites",
+        "b": "subject:apocrypha-myth:the-jersey-devil",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:690a3379717d4ba8",
+          "corpus_web.db · web_scout_facts · orfree-d6ede6517c0e0413"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4238",
+        "a": "subject:sacred-geometry:golden-ratio-fibonacci",
+        "b": "music:motif/persona-death",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c2a5385a7b16982a",
+          "corpus_web.db · web_scout_facts · orfree-f250515075c74bd2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4239",
+        "a": "subject:science:nature",
+        "b": "subject:high-strangeness:the-dead-sea",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d71988e52c58c3f8",
+          "corpus_web.db · web_scout_facts · orfree-f7fb9367e38b0931"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -313238,16 +313459,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6788,
+    "subjects": 6789,
     "micro_corpora": 1208,
     "sub_corpora": 326,
     "micro_corpora_promoted": 1491,
     "sub_corpora_spawned": 311,
     "topic_splits": 725,
-    "cross_corpus_edges": 4170,
-    "cross_corpus_edges_candidate": 4162,
+    "cross_corpus_edges": 4175,
+    "cross_corpus_edges_candidate": 4167,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T10:21:07Z"
+    "last_growth_at": "2026-12-26T10:41:11Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -313256,197 +313477,143 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8116,
-    "graded_scout_fact_nodes_added": 8640,
-    "graded_scout_fact_nodes_nested": 8625,
-    "living_collision_links_added": 4112,
+    "living_doctrine_nodes_added": 8117,
+    "graded_scout_fact_nodes_added": 8646,
+    "graded_scout_fact_nodes_nested": 8631,
+    "living_collision_links_added": 4117,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 5:30 AM ET",
-    "previous_snapshot_et": "2026-12-26 5:00 AM ET",
+    "last_pulse_et": "2026-12-26 5:47 AM ET",
+    "previous_snapshot_et": "2026-12-26 5:30 AM ET",
     "next_scheduled_et": "2026-12-26 6:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 18,
+      "new_bridges": 5,
+      "new_sub_nodes": 7,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 18,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 1,
-      "sub_corpora_spawned": 1,
+      "total_changes": 12,
+      "new_subjects": 1,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 5
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:peer-review-report",
-        "label": "Peer Review Report",
+        "id": "node:subject:high-strangeness:the-inquisition",
+        "label": "The Inquisition",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:causes",
-        "label": "Causes",
+        "id": "node:scout:orfree-099c978c5c78c2fb",
+        "label": "The JSTOR book chapter \"Even More Trouble\" discusses apocryphal Acts of the Apostles traditions, linking the apocrypha-myth corpus to the religion corpus through early Christian no",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:half",
-        "label": "Half",
+        "id": "node:scout:orfree-d6ede6517c0e0413",
+        "label": "William Phips established the Court of Oyer and Terminer in 1692 that conducted the Salem witch trials, linking colonial governance to religious persecution and apocryphal narrativ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:music",
-        "label": "Music",
+        "id": "node:scout:orfree-7919b23fdf0341bb",
+        "label": "Mircea Eliade's 1954 book The Myth of the Eternal Return analyzes archaic religious consciousness and the myth of eternal return, linking religious studies to the study of consciou",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:regional-harmonisation",
-        "label": "Regional Harmonisation",
+        "id": "node:scout:orfree-f7fb9367e38b0931",
+        "label": "The Minnesota Study of Twins Reared Apart, initiated by Thomas J. Bouchard Jr. at the University of Minnesota in 1979, separated identical twins to study nature versus nurture, pro",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:betelgeuse",
-        "label": "Betelgeuse",
+        "id": "node:scout:orfree-f250515075c74bd2",
+        "label": "Leonardo da Pisa (Fibonacci, c. 1170–c. 1250) popularized Arabic numerals and base-10 positional notation in 13th-century Europe; his Liber Abaci (1202) introduced the Fibonacci se",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:income",
-        "label": "Income",
+        "id": "node:scout:orfree-091490560f957482",
+        "label": "The Inquisition's use of torture to extract confessions from heretics, codified in Pope Innocent IV's 1252 papal bull Ad extirpanda, links institutional religious violence to the p",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-01d0b1f8194fb756",
-        "label": "Brain sources of EEG gamma frequency during volitionally meditation-induced, altered states of consciousness, and experience of the self",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:the-inquisition|subject:religion:the-ouroboros|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7e17cffdce9fcaed",
-        "label": "Music therapy",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a17aa6f3e947a22e",
-        "label": "Background music",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:religion:the-book-mormon-william-cites|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8421415490e56b1a",
-        "label": "Regional Harmonisation and Comparative Borrowing in Southeast Asia",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:sacred-geometry:golden-ratio-fibonacci|music:motif/persona-death|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2244d6391eee2673",
-        "label": "Measurement of 49V half-life",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2c97f6c9fe13fd3d",
-        "label": "Peer Review Report For: Exploring the relationship between preferred bubble tube speeds in sensory rooms and physiological–psychological factors: A study on interoceptive sensitivi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-31acf91daab635c4",
-        "label": "Causes of Student Absenteeism: A Qualitative Investigation of Students’ Perception",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-37711347c37bd221",
-        "label": "The measurement of the half life of plutonium-240 by the U.S. Half-Life Evaluation Committee",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8b8e90b6d809c219",
-        "label": "Betelgeuse",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-27457daf37db23e7",
-        "label": "Appetite: peer-reviewed research across the disciplines",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-fa1c816cbe93ec31",
-        "label": "Income inequality in the United States",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:science:nature|subject:high-strangeness:the-dead-sea|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:history:peer-review-report",
-      "node:subject:history:causes",
-      "node:subject:history:half",
-      "node:subject:sigil:music",
-      "node:subject:occult:regional-harmonisation",
-      "node:subject:history:betelgeuse",
-      "node:subject:high-strangeness:income",
-      "node:scout:odm-01d0b1f8194fb756",
-      "node:scout:odm-7e17cffdce9fcaed",
-      "node:scout:odm-a17aa6f3e947a22e",
-      "node:scout:odm-8421415490e56b1a",
-      "node:scout:odm-2244d6391eee2673",
-      "node:scout:odm-2c97f6c9fe13fd3d",
-      "node:scout:odm-31acf91daab635c4",
-      "node:scout:odm-37711347c37bd221",
-      "node:scout:odm-8b8e90b6d809c219",
-      "node:scout:odm-27457daf37db23e7",
-      "node:scout:odm-fa1c816cbe93ec31"
+      "node:subject:high-strangeness:the-inquisition",
+      "node:scout:orfree-099c978c5c78c2fb",
+      "node:scout:orfree-d6ede6517c0e0413",
+      "node:scout:orfree-7919b23fdf0341bb",
+      "node:scout:orfree-f7fb9367e38b0931",
+      "node:scout:orfree-f250515075c74bd2",
+      "node:scout:orfree-091490560f957482",
+      "link:subject:high-strangeness:the-inquisition|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
+      "link:subject:religion:the-book-mormon-william-cites|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+      "link:subject:sacred-geometry:golden-ratio-fibonacci|music:motif/persona-death|cross-corpus collision",
+      "link:subject:science:nature|subject:high-strangeness:the-dead-sea|cross-corpus collision"
     ],
-    "note": "18 real change(s) since the previous snapshot.",
+    "note": "12 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -313988,16 +314155,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-21T09:18:29Z"
-      },
-      {
-        "id": "cell-echo-bcnd-142cd544c4f98303",
-        "corpus": "unassigned",
-        "title": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://www.wikidata.org/wiki/Q42493",
-        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-14b01a0ef5858a9d",
@@ -314917,6 +315074,16 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=music | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "cell-echo-bcnd-b9d3e40454e15895",
+        "corpus": "music",
+        "title": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various celebrities such as Beyoncé, Lea Michele, Jim Carrey, Jared Leto, and Kevin Spacey for the 25th Annual Elton John AIDS Foundation Academy Award Party, a fundraiser for HIV/AIDS healthcare.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
@@ -316030,16 +316197,6 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
-        "id": "cell-echo-orfree-4db1974062664184",
-        "corpus": "music",
-        "title": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a 2014 St. Louis Post-Dispatch analysis closely resembles the ostinato in the 2008 song 'Joyful Noise' by the Christian rap artist Flame.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://www.wikidata.org/wiki/Q42493",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=music | lead=bcnd-142cd544c4f98303 | snippet=Katy Perry is an American singer, songwriter, and television personality",
-        "created_at": "2026-12-22T10:14:43Z"
-      },
-      {
         "id": "cell-echo-orfree-5216c4911e7c35d5",
         "corpus": "religion",
         "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in December 1945, includes the Gospel of Philip and the Apocryphon of John, linking the religion corpus to apocrypha-myth.",
@@ -316848,6 +317005,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-e79cd748572c579c | snippet=In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others",
         "created_at": "2026-12-23T10:16:35Z"
+      },
+      {
+        "id": "cell-echo-orfree-e1ff341b7249d38f",
+        "corpus": "music",
+        "title": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=ancient-history | lead=bcnd-89a276ae608ef415 | snippet=\"Dark Horse\" combines the genres of trap, hip hop, pop-rap and electropop, replicating what has been described as a \"Southern rap-techno mashup\", and is heavily influenced by witch house: an underground electronic music genre that features occult themes, trap drums, and the heavy bass lines featured",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-e5c180c37d7005fa",
@@ -317672,16 +317839,6 @@
         "matched_term": "samuel liddell"
       },
       {
-        "id": "bond-2d6f9efd903a",
-        "from_cell": "cell-echo-orfree-4db1974062664184",
-        "to_cell": "cell-echo-bcnd-142cd544c4f98303",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5286,
-        "evidence_quote": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a",
-        "matched_term": "katy perry"
-      },
-      {
         "id": "bond-2d9ea4c0ba45",
         "from_cell": "cell-echo-orfree-0c707f22d51c453d",
         "to_cell": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
@@ -317862,13 +318019,13 @@
         "matched_term": "stanford research"
       },
       {
-        "id": "bond-37c736981e2f",
-        "from_cell": "cell-echo-bcnd-142cd544c4f98303",
+        "id": "bond-38131760e825",
+        "from_cell": "cell-echo-bcnd-b9d3e40454e15895",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.55,
-        "evidence_quote": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+        "tier": "ASSERTED",
+        "score": 0.5395,
+        "evidence_quote": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various",
         "matched_term": "katy perry"
       },
       {
@@ -319280,6 +319437,16 @@
         "score": 0.6395,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded",
         "matched_term": "stargate project"
+      },
+      {
+        "id": "bond-9e0847795e14",
+        "from_cell": "cell-echo-orfree-e1ff341b7249d38f",
+        "to_cell": "cell-echo-bcnd-89a276ae608ef415",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8295,
+        "evidence_quote": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
+        "matched_term": "katy perry"
       },
       {
         "id": "bond-9e418348cd26",
@@ -321418,24 +321585,24 @@
           "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-142cd544c4f98303",
           "cell-echo-bcnd-491788a91a5564dc",
           "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-8ed6a58aa158412b",
           "cell-echo-bcnd-b8355259732db5b6",
-          "cell-echo-orfree-4db1974062664184",
+          "cell-echo-bcnd-b9d3e40454e15895",
+          "cell-echo-orfree-e1ff341b7249d38f",
           "cell-echo-orfree-f752fbaea74b0da7"
         ],
         "rung_bond_ids": [
-          "bond-37c736981e2f",
           "bond-c2a37124497e",
           "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
           "bond-d2b7ece70bfc",
           "bond-b138c3312939",
-          "bond-2d6f9efd903a",
-          "bond-714d8e03fcda"
+          "bond-38131760e825",
+          "bond-714d8e03fcda",
+          "bond-9e0847795e14"
         ]
       },
       {
