@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T13:00:16Z",
-  "generated_at_et": "2026-12-26 8:00 AM ET",
+  "generated_at_utc": "2026-12-26T13:30:11Z",
+  "generated_at_et": "2026-12-26 8:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "9f38ffd6d79ed953ae07912c72eb6c5189c46fe2684b57eaa40b423a4bbca493",
+    "corpus_web.db": "6a92241d933ebf0351352888e388f73703c29b23dbc5dce5e1c002f3b1424640",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1313
+          "value": 1318
         },
         {
           "label": "Drill-down nodes",
-          "value": 1609
+          "value": 1616
         }
       ],
       "candidates_targeted": 3684
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26241,
-    "web_candidates_ungraded": 8333,
+    "web_candidates_ungraded": 8207,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1620
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T12:59:15Z",
-    "web_scout_facts_total": 8656,
-    "web_scout_facts_graded": 8655,
+    "web_scout_facts_total": 8661,
+    "web_scout_facts_graded": 8660,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88689,6 +88689,56 @@
       "graded_at": "2026-12-26T12:24:17Z",
       "status": "graded",
       "url": "https://www.wikidata.org/wiki/Q42493"
+    },
+    {
+      "id": "odm-1ac80cd7ba6c23a7",
+      "title": "History of philosophical pessimism",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T13:18:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_philosophical_pessimism"
+    },
+    {
+      "id": "odm-208f773189785322",
+      "title": "Haplogroup G (Y-DNA) by country",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T13:18:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Haplogroup_G_%28Y-DNA%29_by_country"
+    },
+    {
+      "id": "odm-2940fa6e363236e5",
+      "title": "Sophia (Gnosticism)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T13:18:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sophia_%28Gnosticism%29"
+    },
+    {
+      "id": "odm-a403b00b3cbf9c69",
+      "title": "Studies in Later Greek Philosophy and Gnosticism",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T13:18:52Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/1583766"
+    },
+    {
+      "id": "odm-f346b7967b819de2",
+      "title": "Antinatalism",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T13:18:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Antinatalism"
     }
   ],
   "recent_candidates": [
@@ -88930,8 +88980,8 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12861,
-      "cells": 980,
+      "nodes": 12868,
+      "cells": 982,
       "links": 4176,
       "cross_links": 4082,
       "internal_links": 94,
@@ -88952,7 +89002,7 @@
         "paranormal": 249,
         "high-strangeness": 621,
         "conspiracy": 85,
-        "religion": 1609,
+        "religion": 1616,
         "occult": 1348,
         "consciousness": 710,
         "ancient-history": 1264,
@@ -118938,7 +118988,9 @@
           "subject:religion:hermeneutical",
           "subject:religion:ancient-iranian",
           "subject:religion:ceres",
-          "subject:religion:the-adversary"
+          "subject:religion:the-adversary",
+          "subject:religion:haplogroup",
+          "subject:religion:antinatalism"
         ]
       },
       {
@@ -126476,7 +126528,10 @@
           "scout:odm-4d3935e684b59df7",
           "scout:orfree-dbaeae197c41f1db",
           "scout:odm-6a11dffb3b39863e",
-          "scout:odm-dce31c27e48df50d"
+          "scout:odm-dce31c27e48df50d",
+          "scout:odm-1ac80cd7ba6c23a7",
+          "scout:odm-2940fa6e363236e5",
+          "scout:odm-a403b00b3cbf9c69"
         ]
       },
       {
@@ -153916,6 +153971,30 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-inquisition",
         "children": [
           "scout:orfree-091490560f957482"
+        ]
+      },
+      {
+        "id": "subject:religion:haplogroup",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "Haplogroup",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:haplogroup",
+        "children": [
+          "scout:odm-208f773189785322"
+        ]
+      },
+      {
+        "id": "subject:religion:antinatalism",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "Antinatalism",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:antinatalism",
+        "children": [
+          "scout:odm-f346b7967b819de2"
         ]
       },
       {
@@ -189799,6 +189878,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-7919b23fdf0341bb",
         "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
+      },
+      {
+        "id": "scout:odm-1ac80cd7ba6c23a7",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "History of philosophical pessimism",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-1ac80cd7ba6c23a7",
+        "url": "https://en.wikipedia.org/wiki/History_of_philosophical_pessimism"
+      },
+      {
+        "id": "scout:odm-208f773189785322",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Haplogroup G (Y-DNA) by country",
+        "parent": "subject:religion:haplogroup",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-208f773189785322",
+        "url": "https://en.wikipedia.org/wiki/Haplogroup_G_%28Y-DNA%29_by_country"
+      },
+      {
+        "id": "scout:odm-2940fa6e363236e5",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Sophia (Gnosticism)",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2940fa6e363236e5",
+        "url": "https://en.wikipedia.org/wiki/Sophia_%28Gnosticism%29"
+      },
+      {
+        "id": "scout:odm-a403b00b3cbf9c69",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Studies in Later Greek Philosophy and Gnosticism",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a403b00b3cbf9c69",
+        "url": "https://doi.org/10.2307/1583766"
+      },
+      {
+        "id": "scout:odm-f346b7967b819de2",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Antinatalism",
+        "parent": "subject:religion:antinatalism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f346b7967b819de2",
+        "url": "https://en.wikipedia.org/wiki/Antinatalism"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -313480,7 +313614,7 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6789,
+    "subjects": 6791,
     "micro_corpora": 1208,
     "sub_corpora": 326,
     "micro_corpora_promoted": 1491,
@@ -313489,7 +313623,7 @@
     "cross_corpus_edges": 4176,
     "cross_corpus_edges_candidate": 4168,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T12:51:31Z"
+    "last_growth_at": "2026-12-26T13:21:32Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -313498,52 +313632,98 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8117,
-    "graded_scout_fact_nodes_added": 8651,
-    "graded_scout_fact_nodes_nested": 8636,
+    "living_doctrine_nodes_added": 8119,
+    "graded_scout_fact_nodes_added": 8656,
+    "graded_scout_fact_nodes_nested": 8641,
     "living_collision_links_added": 4118,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 8:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 7:30 AM ET",
-    "next_scheduled_et": "2026-12-26 8:30 AM ET",
+    "last_pulse_et": "2026-12-26 8:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 8:00 AM ET",
+    "next_scheduled_et": "2026-12-26 9:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 1,
-      "new_sub_nodes": 0,
+      "new_bridges": 0,
+      "new_sub_nodes": 7,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 2,
-      "new_subjects": 0,
+      "total_changes": 7,
+      "new_subjects": 2,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 1
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:katy-perry-song|subject:music:katy-perry-perry-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
+        "kind": "node",
+        "id": "node:subject:religion:haplogroup",
+        "label": "Haplogroup",
+        "tier": null,
         "value": null
       },
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 26206,
-        "to": 26241
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:antinatalism",
+        "label": "Antinatalism",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-1ac80cd7ba6c23a7",
+        "label": "History of philosophical pessimism",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-208f773189785322",
+        "label": "Haplogroup G (Y-DNA) by country",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-2940fa6e363236e5",
+        "label": "Sophia (Gnosticism)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a403b00b3cbf9c69",
+        "label": "Studies in Later Greek Philosophy and Gnosticism",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f346b7967b819de2",
+        "label": "Antinatalism",
+        "tier": null,
+        "value": null
       }
     ],
     "changed_ids": [
-      "link:subject:sigil:katy-perry-song|subject:music:katy-perry-perry-s|cross-corpus collision"
+      "node:subject:religion:haplogroup",
+      "node:subject:religion:antinatalism",
+      "node:scout:odm-1ac80cd7ba6c23a7",
+      "node:scout:odm-208f773189785322",
+      "node:scout:odm-2940fa6e363236e5",
+      "node:scout:odm-a403b00b3cbf9c69",
+      "node:scout:odm-f346b7967b819de2"
     ],
-    "note": "2 real change(s) since the previous snapshot.",
+    "note": "7 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
