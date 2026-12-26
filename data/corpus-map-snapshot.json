@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T07:00:17Z",
-  "generated_at_et": "2026-12-26 2:00 AM ET",
+  "generated_at_utc": "2026-12-26T07:30:26Z",
+  "generated_at_et": "2026-12-26 2:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b2a70ee94df03a05ab712d7764a69eb8e63b1cd2d1d0e0777cb4ec1cbaad495f",
+    "corpus_web.db": "6f4c933d996033c8305a363b91c443906185ead422b98c6388b41f72a3dc703f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -417,7 +417,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1606
+          "value": 1607
         }
       ],
       "candidates_targeted": 3659
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26124,
-    "web_candidates_ungraded": 8148,
+    "web_candidates_ungraded": 8128,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1614
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T05:47:24Z",
-    "web_scout_facts_total": 8621,
-    "web_scout_facts_graded": 8620,
+    "web_scout_facts_total": 8624,
+    "web_scout_facts_graded": 8623,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88336,6 +88336,36 @@
       "graded_at": "2026-12-26T06:54:37Z",
       "status": "graded",
       "url": "https://doi.org/10.1558/ijsnr.34562"
+    },
+    {
+      "id": "bcnd-111429f741a81505",
+      "title": "Hop-2 bridge 'Roy Acuff' links to 'Robert Johnson' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T07:18:49Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Roy_Acuff"
+    },
+    {
+      "id": "bcnd-736c09340c8efb2f",
+      "title": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T07:18:49Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+    },
+    {
+      "id": "bcnd-86a688880f535381",
+      "title": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Rob Zombie'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T07:18:49Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/One_More_Light_World_Tour"
     }
   ],
   "recent_candidates": [
@@ -88681,29 +88711,29 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12818,
-      "cells": 972,
-      "links": 4169,
-      "cross_links": 4075,
+      "nodes": 12822,
+      "cells": 973,
+      "links": 4170,
+      "cross_links": 4076,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4071
+        "CANDIDATE": 4072
       },
       "by_corpus": {
         "silas": 216,
         "science": 897,
         "history": 341,
-        "music": 1685,
+        "music": 1688,
         "sigil": 851,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 616,
         "conspiracy": 85,
-        "religion": 1606,
+        "religion": 1607,
         "occult": 1346,
         "consciousness": 709,
         "ancient-history": 1264,
@@ -88939,8 +88969,7 @@
           "subject:science:allens-ranch",
           "subject:science:bell-beaker",
           "subject:science:skinwalker-the",
-          "subject:science:lejeune",
-          "scout:orfree-3139ed1788ea4287"
+          "subject:science:lejeune"
         ]
       },
       {
@@ -89360,8 +89389,7 @@
           "subject:sigil:pop-culture-references",
           "subject:sigil:run-tour",
           "subject:sigil:australian",
-          "subject:sigil:lo-fi-music",
-          "scout:odm-1fcfad5746565ba1"
+          "subject:sigil:lo-fi-music"
         ]
       },
       {
@@ -118684,8 +118712,7 @@
           "subject:religion:hermeneutical",
           "subject:religion:ancient-iranian",
           "subject:religion:ceres",
-          "scout:odm-11fa6694fbe205b0",
-          "scout:orfree-b63c6483b7ec42f4"
+          "subject:religion:the-adversary"
         ]
       },
       {
@@ -123698,7 +123725,8 @@
           "scout:odm-adcaf8aacdb7f3ac",
           "scout:odm-e726368e39261b09",
           "scout:odm-efbf7e69ee02d664",
-          "scout:orfree-7eb49cd16b5d9ba7"
+          "scout:orfree-7eb49cd16b5d9ba7",
+          "scout:orfree-3139ed1788ea4287"
         ]
       },
       {
@@ -125176,7 +125204,8 @@
           "scout:odm-03c65afff3b9cb0b",
           "scout:orfree-1a02c3528500edc0",
           "scout:orfree-24cf0d1ed329246b",
-          "scout:orfree-69bcff04ce24373a"
+          "scout:orfree-69bcff04ce24373a",
+          "scout:bcnd-736c09340c8efb2f"
         ]
       },
       {
@@ -125656,7 +125685,8 @@
           "scout:bcnd-5cc0b872de17a55c",
           "scout:orfree-0bf60e6bd6383b77",
           "scout:bcnd-c6e37c9eafab13e8",
-          "scout:orfree-e706c17411fc6300"
+          "scout:orfree-e706c17411fc6300",
+          "scout:odm-1fcfad5746565ba1"
         ]
       },
       {
@@ -127148,7 +127178,8 @@
           "scout:odm-c98da43c95f95bf3",
           "scout:orfree-36ce3d6d9eeef46c",
           "scout:odm-2eddb4f7e6222b07",
-          "scout:odm-189a0c5522ed28c4"
+          "scout:odm-189a0c5522ed28c4",
+          "scout:odm-11fa6694fbe205b0"
         ]
       },
       {
@@ -136515,7 +136546,8 @@
           "scout:orfree-a3c892c0ffc9bfbc",
           "scout:bcnd-7548e0410d49a616",
           "scout:bcnd-f9920b8988169a1d",
-          "scout:bcnd-089d81d08922d953"
+          "scout:bcnd-089d81d08922d953",
+          "scout:bcnd-86a688880f535381"
         ]
       },
       {
@@ -143546,7 +143578,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:robert-johnson-crossroad-johnson-s",
         "children": [
           "scout:orfree-522b838d9653a3bc",
-          "scout:orfree-82afb5b1a16b0998"
+          "scout:orfree-82afb5b1a16b0998",
+          "scout:bcnd-111429f741a81505"
         ]
       },
       {
@@ -153525,6 +153558,18 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:journal",
         "children": [
           "scout:orfree-d19e69b18cfda374"
+        ]
+      },
+      {
+        "id": "subject:religion:the-adversary",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "The Adversary",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-adversary",
+        "children": [
+          "scout:orfree-b63c6483b7ec42f4"
         ]
       },
       {
@@ -189348,7 +189393,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "The Sacred Wisdom and Art of Mandala; Analysis of Plan the Vastu Purusha Mandala and Its effect on the Architectural Structure of Iranian Fire Temples",
-        "parent": "religion",
+        "parent": "subject:religion:sacred-ritual-comparative",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-11fa6694fbe205b0",
@@ -189359,7 +189404,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "The journal article 'The Adversary as a Political Hero' (International Journal for the Study of New Religions, DOI:10.1558/ijsnr.34562) examines the figure of Satan as a political ",
-        "parent": "religion",
+        "parent": "subject:religion:the-adversary",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-b63c6483b7ec42f4",
@@ -204425,6 +204470,39 @@
         "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos"
       },
       {
+        "id": "scout:bcnd-111429f741a81505",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Roy Acuff' links to 'Robert Johnson' on Wikipedia",
+        "parent": "subject:music:robert-johnson-crossroad-johnson-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-111429f741a81505",
+        "url": "https://en.wikipedia.org/wiki/Roy_Acuff"
+      },
+      {
+        "id": "scout:bcnd-736c09340c8efb2f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-736c09340c8efb2f",
+        "url": "https://en.wikipedia.org/wiki/Heaven_Upside_Down_Tour"
+      },
+      {
+        "id": "scout:bcnd-86a688880f535381",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Rob Zombie'",
+        "parent": "subject:music:linkin-park-park-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-86a688880f535381",
+        "url": "https://en.wikipedia.org/wiki/One_More_Light_World_Tour"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -211436,7 +211514,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "The physical symbol system hypothesis by Newell and Simon (1976) claims that a physical symbol system has the necessary and sufficient means for general intelligent action, directl",
-        "parent": "science",
+        "parent": "subject:science:computing-ai-information",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-3139ed1788ea4287",
@@ -217563,7 +217641,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "The resilience of sigil magic",
-        "parent": "sigil",
+        "parent": "subject:sigil:symbols-heraldry-semiotics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-1fcfad5746565ba1",
@@ -251290,7 +251368,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:502048a785b9a7cd",
           "corpus_web.db · web_scout_facts · orfree-7fce417bcccfed62",
@@ -251299,7 +251377,7 @@
           "corpus_web.db · web_scout_facts · orfree-cc858ba284dc3643",
           "corpus_web.db · web_scout_facts · orfree-78bb3256a69f5744"
         ],
-        "fact_count": 12
+        "fact_count": 13
       },
       {
         "id": "L200",
@@ -260188,7 +260266,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:09cdea641bbd30cd",
           "corpus_web.db · web_scout_facts · orfree-7e7daacaa7e9de3f",
@@ -260197,7 +260275,7 @@
           "corpus_web.db · web_scout_facts · orfree-56ce3a53546803b3",
           "corpus_web.db · web_scout_facts · orfree-630b6acb5c6fc0bb"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L778",
@@ -276325,7 +276403,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:0a81b0eb4e77e6ed",
           "corpus_web.db · web_scout_facts · orfree-032765bd85d0a1e5",
@@ -276334,7 +276412,7 @@
           "corpus_web.db · web_scout_facts · orfree-20e30074b07bb44a",
           "corpus_web.db · web_scout_facts · orfree-0eedce0339a19a6b"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L1811",
@@ -312503,6 +312581,21 @@
           "corpus_web.db · web_scout_facts · orfree-e3771ee190b8550a"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4234",
+        "a": "subject:religion:the-adversary",
+        "b": "subject:occult:the-eye",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e629fe3f68c3b7c8",
+          "corpus_web.db · web_scout_facts · orfree-b63c6483b7ec42f4"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -312609,16 +312702,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6781,
+    "subjects": 6782,
     "micro_corpora": 1208,
     "sub_corpora": 325,
     "micro_corpora_promoted": 1490,
     "sub_corpora_spawned": 310,
     "topic_splits": 725,
-    "cross_corpus_edges": 4169,
-    "cross_corpus_edges_candidate": 4161,
+    "cross_corpus_edges": 4170,
+    "cross_corpus_edges_candidate": 4162,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T06:50:43Z"
+    "last_growth_at": "2026-12-26T07:20:47Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -312627,494 +312720,80 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8108,
-    "graded_scout_fact_nodes_added": 8617,
-    "graded_scout_fact_nodes_nested": 8597,
-    "living_collision_links_added": 4111,
+    "living_doctrine_nodes_added": 8109,
+    "graded_scout_fact_nodes_added": 8620,
+    "graded_scout_fact_nodes_nested": 8604,
+    "living_collision_links_added": 4112,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 2:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 1:30 AM ET",
-    "next_scheduled_et": "2026-12-26 2:30 AM ET",
+    "last_pulse_et": "2026-12-26 2:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 2:00 AM ET",
+    "next_scheduled_et": "2026-12-26 3:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 22,
-      "new_sub_nodes": 29,
+      "new_bridges": 1,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 51,
-      "new_subjects": 10,
-      "micro_corpora_promoted": 2,
+      "total_changes": 5,
+      "new_subjects": 1,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 24
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:silas:anton",
-        "label": "Anton",
+        "id": "node:subject:religion:the-adversary",
+        "label": "The Adversary",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:millennials",
-        "label": "Millennials",
+        "id": "node:scout:bcnd-111429f741a81505",
+        "label": "Hop-2 bridge 'Roy Acuff' links to 'Robert Johnson' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:relevancy",
-        "label": "Relevancy",
+        "id": "node:scout:bcnd-736c09340c8efb2f",
+        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:islam",
-        "label": "Islam",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:lo-fi-music",
-        "label": "Lo-Fi & Music",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:dartmouth-down",
-        "label": "Dartmouth Down",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:the-devil",
-        "label": "The Devil",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:rudolf-steiner",
-        "label": "Rudolf Steiner",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:richard-helms",
-        "label": "Richard Helms",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:journal",
-        "label": "Journal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-31f48abeaa6e7853",
-        "label": "The philosophy of artificial intelligence addresses whether machines can possess consciousness, linking AI to the scientific study of consciousness through the Turing test and the ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-461a095f6d22aeb5",
-        "label": "Creation science, rooted in Evangelical Christian Biblical literalism, makes claims about consciousness and the soul that intersect with religious studies and the consciousness cor",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-bdbd63988594a6fd",
-        "label": "Historical negationism involves the deliberate manipulation of collective memory and historical consciousness, linking historiography to the study of consciousness through the psyc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d7235ed23ce05e69",
-        "label": "Project Artichoke, initially Project Bluebird, was a CIA interrogation program succeeded by MKUltra in 1953, linking the consciousness corpus to declassified mind-control history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-e3771ee190b8550a",
-        "label": "IARPA, the Intelligence Advanced Research Projects Activity, funds high-payoff research including neuroscience and cognitive programs, linking a U.S. intelligence agency establishe",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2b1abff70ae80610",
-        "label": "The Nag Hammadi library codices were discovered near Nag Hammadi, Egypt in late 1945 and include three works belonging to the Corpus Hermeticum, linking the apocrypha-myth corpus t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-bc87ad0837e155db",
-        "label": "The pig appears as a central symbol in George Orwell's Animal Farm (1945) and in the Welsh Mabinogion tale of Pwyll and Arawn, connecting an animal to apocryphal and mythic narrati",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cf7530773e17b095",
-        "label": "Marilyn Manson's 1996 album Antichrist Superstar draws its title and themes from Friedrich Nietzsche's 1888 philosophical work The Antichrist, linking pop music to apocryphal and a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2f792fa578891766",
-        "label": "Ancient Semitic religion includes the Phoenician Canaanite religion, linking Semitic religious traditions to the ancient-history corpus through the Phoenician civilization.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cf17c827c5e6dce1",
-        "label": "The Shilpa Shastras are ancient Sanskrit texts on arts and crafts, including temple iconometry, linking the religion corpus to the sacred-geometry corpus through prescribed geometr",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-11fa6694fbe205b0",
-        "label": "The Sacred Wisdom and Art of Mandala; Analysis of Plan the Vastu Purusha Mandala and Its effect on the Architectural Structure of Iranian Fire Temples",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-b63c6483b7ec42f4",
-        "label": "The journal article 'The Adversary as a Political Hero' (International Journal for the Study of New Religions, DOI:10.1558/ijsnr.34562) examines the figure of Satan as a political ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ca4aad19d7c04a20",
-        "label": "The Pentagon UFO videos were recorded by US Navy fighter jets from USS Nimitz and USS Theodore Roosevelt in 2004, 2014, and 2015, directly connecting the confessionals corpus to th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3139ed1788ea4287",
-        "label": "The physical symbol system hypothesis by Newell and Simon (1976) claims that a physical symbol system has the necessary and sufficient means for general intelligent action, directl",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1fcfad5746565ba1",
-        "label": "The resilience of sigil magic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2dd4cb3c95fdb768",
-        "label": "Chapter 11: The Last Cave 4 Scrolls (DOI:10.1163/9789004193741_012) concerns the Dead Sea Scrolls from Cave 4 at Qumran, linking the ancient-history corpus to the apocrypha-myth co",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-30526ead68e04bb5",
-        "label": "The Coligny calendar, found in 1897 in Coligny, Ain, was engraved on a bronze tablet and is a Celtic lunisolar calendar, linking the ancient-history corpus to the sacred-geometry c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-44817200618f4620",
-        "label": "The Coligny calendar is interpreted as a Metonic lunar calendar, linking the ancient-history corpus to the sacred-geometry corpus through its calendrical-astronomical structure.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d19e69b18cfda374",
-        "label": "Research on temporal envelope and fine structure in auditory perception, cited from the Journal of the Acoustical Society of America (1988), connects the measurement of sound to mu",
+        "id": "node:scout:bcnd-86a688880f535381",
+        "label": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Rob Zombie'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:consciousness:rudolf-steiner|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:white-house-plumbers|subject:history:the-alchemy|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:nde-psi-anomalous-cognition|subject:religion:rudolf-steiner|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:dartmouth-down|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:silas:anton|subject:occult:the-hebrew-bible|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:silas:anton|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:the-devil|subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:rudolf-steiner|subject:occult:the-eye|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:consciousness|subject:religion:sacred-ritual-comparativ-religious|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:mesoamerica-andes-americas|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|sigil:event/6|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:richard-helms|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:mysticism-astral-occult|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:consciousness|science:work/angulo-negative-time-prl|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-richat-structure|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:neuroscience-brain-perce-science|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:consciousness|subject:deep-history:the-church-committee|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:sigil:marilyn-manson|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:journal|subject:music:the-samaveda|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:consciousness|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:intelligence-advanced-research|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:religion:the-adversary|subject:occult:the-eye|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:silas:anton",
-      "node:subject:high-strangeness:millennials",
-      "node:subject:high-strangeness:relevancy",
-      "node:subject:consciousness:islam",
-      "node:subject:sigil:lo-fi-music",
-      "node:subject:high-strangeness:dartmouth-down",
-      "node:subject:consciousness:the-devil",
-      "node:subject:consciousness:rudolf-steiner",
-      "node:subject:high-strangeness:richard-helms",
-      "node:subject:sacred-geometry:journal",
-      "node:scout:orfree-31f48abeaa6e7853",
-      "node:scout:orfree-461a095f6d22aeb5",
-      "node:scout:orfree-bdbd63988594a6fd",
-      "node:scout:orfree-d7235ed23ce05e69",
-      "node:scout:orfree-e3771ee190b8550a",
-      "node:scout:orfree-2b1abff70ae80610",
-      "node:scout:orfree-bc87ad0837e155db",
-      "node:scout:orfree-cf7530773e17b095",
-      "node:scout:orfree-2f792fa578891766",
-      "node:scout:orfree-cf17c827c5e6dce1",
-      "node:scout:odm-11fa6694fbe205b0",
-      "node:scout:orfree-b63c6483b7ec42f4",
-      "node:scout:orfree-ca4aad19d7c04a20",
-      "node:scout:orfree-3139ed1788ea4287",
-      "node:scout:odm-1fcfad5746565ba1",
-      "node:scout:orfree-2dd4cb3c95fdb768",
-      "node:scout:orfree-30526ead68e04bb5",
-      "node:scout:orfree-44817200618f4620",
-      "node:scout:orfree-d19e69b18cfda374",
-      "link:subject:occult:rosicrucian-secret-orders|subject:consciousness:rudolf-steiner|cross-corpus collision",
-      "link:subject:high-strangeness:white-house-plumbers|subject:history:the-alchemy|cross-corpus collision",
-      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:religion:rudolf-steiner|cross-corpus collision",
-      "link:subject:high-strangeness:dartmouth-down|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:silas:anton|subject:occult:the-hebrew-bible|cross-corpus collision",
-      "link:subject:silas:anton|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:consciousness:the-devil|subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|cross-corpus collision",
-      "link:subject:consciousness:rudolf-steiner|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:consciousness:consciousness|subject:religion:sacred-ritual-comparativ-religious|cross-corpus collision",
-      "link:subject:ancient-history:mesoamerica-andes-americas|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|sigil:event/6|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-      "link:subject:high-strangeness:richard-helms|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
-      "link:subject:consciousness:consciousness|science:work/angulo-negative-time-prl|cross-corpus collision",
-      "link:subject:ancient-history:the-richat-structure|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:consciousness:neuroscience-brain-perce-science|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:consciousness:consciousness|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:sigil:marilyn-manson|cross-corpus collision",
-      "link:subject:sacred-geometry:journal|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:consciousness:consciousness|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:consciousness:intelligence-advanced-research|subject:science:the-drake-equation|cross-corpus collision"
+      "node:subject:religion:the-adversary",
+      "node:scout:bcnd-111429f741a81505",
+      "node:scout:bcnd-736c09340c8efb2f",
+      "node:scout:bcnd-86a688880f535381",
+      "link:subject:religion:the-adversary|subject:occult:the-eye|cross-corpus collision"
     ],
-    "note": "51 real change(s) since the previous snapshot.",
+    "note": "5 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
