@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T06:00:33Z",
-  "generated_at_et": "2026-12-26 1:00 AM ET",
+  "generated_at_utc": "2026-12-26T06:30:35Z",
+  "generated_at_et": "2026-12-26 1:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "fc8c3c9f9b29ca42bcc616e6ebc00d8bcac6188756a98b1cf4cc9386a676c638",
+    "corpus_web.db": "2f572849685ff7c685d4ac813f9d28ea3b0060f0a3ae34a1d39fc832833afbf7",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 259
+          "value": 268
         },
         {
           "label": "Drill-down nodes",
-          "value": 603
+          "value": 612
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1301
+          "value": 1307
         },
         {
           "label": "Drill-down nodes",
-          "value": 1596
+          "value": 1602
         }
       ],
       "candidates_targeted": 3659
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 993
+          "value": 998
         },
         {
           "label": "Drill-down nodes",
-          "value": 1341
+          "value": 1346
         }
       ],
       "candidates_targeted": 2536
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 561
+          "value": 569
         },
         {
           "label": "Drill-down nodes",
-          "value": 692
+          "value": 701
         }
       ],
       "candidates_targeted": 2105
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1024
+          "value": 1037
         },
         {
           "label": "Drill-down nodes",
-          "value": 1247
+          "value": 1261
         }
       ],
       "candidates_targeted": 3086
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 416
+          "value": 419
         },
         {
           "label": "Drill-down nodes",
-          "value": 500
+          "value": 503
         }
       ],
       "candidates_targeted": 640
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 607
+          "value": 609
         },
         {
           "label": "Drill-down nodes",
-          "value": 722
+          "value": 724
         }
       ],
       "candidates_targeted": 2168
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 317
+          "value": 318
         },
         {
           "label": "Drill-down nodes",
-          "value": 405
+          "value": 406
         }
       ],
       "candidates_targeted": 866
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 341
+          "value": 342
         },
         {
           "label": "Drill-down nodes",
-          "value": 474
+          "value": 477
         }
       ],
       "candidates_targeted": 1321
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26124,
-    "web_candidates_ungraded": 8518,
+    "web_candidates_ungraded": 8279,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1614
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T05:47:24Z",
-    "web_scout_facts_total": 8540,
-    "web_scout_facts_graded": 8539,
+    "web_scout_facts_total": 8602,
+    "web_scout_facts_graded": 8601,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -87515,6 +87515,636 @@
       "graded_at": "2026-12-26T04:16:07Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Presidential_finding"
+    },
+    {
+      "id": "orfree-2a84154cc18cdb0e",
+      "title": "The Brill Encyclopedia of Hermeticism entry on Qabalah (DOI:10.1163/2352-0272_emho_com_021799) documents the Hermetic Order of the Golden Dawn, a 19th-century occult society whose members included W. B. Yeats and Aleiste",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/2352-0272_emho_com_021799"
+    },
+    {
+      "id": "orfree-fa07a3ca47fd751c",
+      "title": "The Coligny calendar, a 2nd-century CE Gaulish bronze inscription discovered near Coligny, France, records a lunisolar year with months such as SAMONIOS and Giamonios, linking ancient Celtic timekeeping to archaeological",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Coligny_calendar"
+    },
+    {
+      "id": "orfree-dd121fb86c6bde8b",
+      "title": "The Shilpa Shastras are ancient Sanskrit texts that codify temple arts and crafts, including iconography and architectural proportions tied to Hindu religious practice.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Shilpa_Shastras"
+    },
+    {
+      "id": "odm-189a0c5522ed28c4",
+      "title": "The Sacred Wisdom and Art of Mandala; Analysis of Plan the Vastu Purusha Mandala and Its effect on the Architectural Structure of Iranian Fire Temples",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.52547/kimiahonar.11.44.55"
+    },
+    {
+      "id": "orfree-0c33af35b1504b10",
+      "title": "The Parapsychological Association was founded in 1957 and became an affiliated organization of the American Association for the Advancement of Science in 1969, linking parapsychology research to institutional science.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Parapsychology"
+    },
+    {
+      "id": "orfree-5d6932de1f411689",
+      "title": "The review of Qumran Cave 4 XVI discusses the Book of Jubilees' 364-day calendar, a text preserved in the Ethiopian Orthodox canon and central to apocryphal chronology.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1093/jss/49.2.346"
+    },
+    {
+      "id": "orfree-211c7e1c26f6701d",
+      "title": "The SSRN paper on LaVeyan Satanism and literalized self-deification in the Age of AI connects the religion corpus (Satanism) to the consciousness corpus through neurotheological and AI frameworks.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2139/ssrn.7500598"
+    },
+    {
+      "id": "orfree-d5e34887009618d5",
+      "title": "The article analyzes the Vastu Purusha Mandala and its effect on Iranian Fire Temples, connecting the religion corpus (Zoroastrianism) to the sacred-geometry corpus through mandala architecture.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.52547/kimiahonar.11.44.55"
+    },
+    {
+      "id": "odm-066747b70b2f66e5",
+      "title": "The Mind in the Cave — the Cave in the Mind: Altered Consciousness in the Upper Paleolithic",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1525/ac.1998.9.1.13"
+    },
+    {
+      "id": "odm-33ea32cce0bf155c",
+      "title": "‘So slide over here’: the aesthetics of masculinity in late twentieth-century Australian pop music",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0261143004000145"
+    },
+    {
+      "id": "odm-434f197d65c63bc3",
+      "title": "Advanced tractography results agree with communication between Global Workspace and Integrated Information consciousness areas",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.21203/rs.3.rs-4849652/v1"
+    },
+    {
+      "id": "orfree-b4411ebb6c19e121",
+      "title": "The 'Flying Saucer Builder' dataset documents George Adamski's 1950s UFO contactee claims, which directly influenced 1950s pop culture flying saucer imagery and music.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3840/002795"
+    },
+    {
+      "id": "orfree-01ffb17833dbbadb",
+      "title": "The Watergate scandal page documents the release of the \"Smoking Gun\" tape on August 5, 1974, in which Nixon ordered the CIA to halt the FBI's investigation, a recorded confession of abuse of power.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Watergate_scandal",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-1d7c9091baac1c2e",
+      "title": "The Dead Sea Scrolls are ancient Jewish biblical manuscripts from the Second Temple period found in the Qumran Caves, linking the ancient-history corpus to the apocrypha-myth corpus through apocryphal and sectarian writi",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    },
+    {
+      "id": "orfree-02d22726320b179f",
+      "title": "The 1998 MMET paper on cross-mode modulation in Schumann resonances measures the Earth-ionosphere cavity at approximately 7.83 Hz, a frequency often mapped in sacred-geometry literature to the geometry of planetary reson",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1109/mmet.1998.709751"
+    },
+    {
+      "id": "orfree-6b6426af30e7b3ce",
+      "title": "The 2017 New York Times story about AATIP and the Nimitz UFO case links government UFO study to public testimony, bridging confessionals and uap-strangeness corpora.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:02:35Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+    },
+    {
+      "id": "odm-04693c5327e943ff",
+      "title": "Spatial Navigation Game in EEG-integrated VR for Screening Cognitive Impairment: Protocol for Feasibility and Pilot Study (Preprint)",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:10:42Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2196/preprints.32779"
+    },
+    {
+      "id": "odm-464c7e09716379d0",
+      "title": "Psychology of religion",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:10:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Psychology_of_religion",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-77c1363e49cddd57",
+      "title": "List of video game genres",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:10:42Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_video_game_genres"
+    },
+    {
+      "id": "orfree-bbde7f181eaab29b",
+      "title": "Kenneth Arnold's June 24, 1947 'flying saucer' sighting launched modern UAP pop culture and directly inspired 1950s science-fiction films and songs.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+    },
+    {
+      "id": "orfree-1a02c3528500edc0",
+      "title": "Tool's album Lateralus (2001) uses the Fibonacci sequence in the syllable structure of its title track, connecting the music corpus to sacred-geometry concepts of mathematical proportion in art.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lateralus"
+    },
+    {
+      "id": "orfree-a2d30c6c730efad4",
+      "title": "The flying saucer meme originated from Kenneth Arnold's June 24, 1947 Mount Rainier sighting and was codified in pop culture by the 1956 film 'Earth vs. the Flying Saucers', linking uap-strangeness to cinema.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+    },
+    {
+      "id": "orfree-b438f1c6339739f5",
+      "title": "Aleister Crowley's Thelema (founded 1904 after the reception of Liber AL vel Legis in Cairo) draws on the ancient Egyptian Book of the Dead and the Stele of Ankh-ef-en-Khonsu (26th Dynasty, c. 664–525 BCE), linking the d",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Thelema"
+    },
+    {
+      "id": "orfree-7eb49cd16b5d9ba7",
+      "title": "The Dartmouth Summer Research Conference on Artificial Intelligence took place in 1956 and included Ray Solomonoff's \"An Inductive Inference Machine,\" linking the confessionals corpus to the consciousness corpus through ",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "id": "orfree-d9b6e942f5f54472",
+      "title": "A phylogenetic chronology of ancient Gaulish, Celtic, and Indo-European languages uses computational phylogenetics to date the divergence of Celtic languages, connecting ancient-history linguistics to the science corpus.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3410/f.1014726.194519"
+    },
+    {
+      "id": "orfree-bc751ae292108a09",
+      "title": "The grimoire tradition includes the \"Key of Solomon,\" a medieval text on ceremonial magic whose sigils and seals are studied in occult corpus for their symbolic geometry and invocation practices.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Grimoire"
+    },
+    {
+      "id": "odm-399355cfb01a93ff",
+      "title": "Confession as an Instrument of Church Discipline: A Study of Catholic and Lutheran Confessional Manuals from the 16th and 17th Centuries",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/9789004240773_013",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-bb7bfef0aa3cf3b9",
+      "title": "The cut-up city concept in Burroughs' work relates to David Bowie's use of cut-up techniques for songwriting in the 1970s, linking consciousness studies to the music corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:15:28Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/j.ctvgs0cjf.25"
+    },
+    {
+      "id": "odm-96688a5aea82860c",
+      "title": "Millennials",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Millennials",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-9cdead453c872a36",
+      "title": "Relevancy, Confession, and Presumption under the Malaysian Evidence Act",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/0f35xa52",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-a199fff7132739cb",
+      "title": "Islam and magic",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Islam_and_magic"
+    },
+    {
+      "id": "odm-a675007b15c8d4b2",
+      "title": "Lo-fi music",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lo-fi_music"
+    },
+    {
+      "id": "odm-cd8f40f9869440f2",
+      "title": "Relevance, Confession, and Witness Credit in Burmese Evidence Law",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/e9fj1922",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f2dbaceb1bdf57b9",
+      "title": "Artificial intelligence in video games",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games"
+    },
+    {
+      "id": "orfree-039adccd22fd7b7f",
+      "title": "Vastu shastra is a traditional Hindu system of architecture described as the \"science of architecture,\" linking the religion corpus to the sacred-geometry corpus through its geometric design principles for temples and dw",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Vastu_shastra"
+    },
+    {
+      "id": "orfree-0704b4359c47fb21",
+      "title": "The Qumran Cave 4 XVI Calendrical Texts include the 364-day solar calendar used by the Qumran community, which is structurally comparable to the 360-day prophetic year and sacred-geometric divisions found in apocalyptic ",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:16:44Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/3268056"
+    },
+    {
+      "id": "orfree-084b6dcc1a032981",
+      "title": "The Hindu temple page describes the Vastu-purusha-mandala as a yantra used to lay out temple architecture, linking religious architecture to sacred geometry diagrams.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hindu_temple"
+    },
+    {
+      "id": "orfree-189fe61a34e14c09",
+      "title": "The article analyzes the information structure of the Nixon White House tapes, including the \"Smoking Gun\" tape from June 23, 1972, linking recorded confessional speech to the Watergate political scandal.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1515/text.1.1982.2.4.293",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-1adfc011ac8d9255",
+      "title": "Rudolf Steiner founded Anthroposophy in the early 20th century and established the first Waldorf school in Stuttgart in 1919, linking his spiritual-scientific model of consciousness to a concrete educational institution ",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Anthroposophy"
+    },
+    {
+      "id": "orfree-1c55778a898f0a62",
+      "title": "Dartmouth Down the Rabbit Hole is a confessionals corpus item tied to the Dartmouth Summer Research Conference on Artificial Intelligence (1956), linking confessionals to the consciousness corpus through the conference's",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1349/ddlp.1368",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-1dc87ed7215ef002",
+      "title": "Gaulish is an ancient Celtic language attested in inscriptions from the 3rd century BCE to the 2nd century CE, linking linguistic analysis to the ancient-history corpus through epigraphic evidence from Roman Gaul.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.16922/jcl.22.5"
+    },
+    {
+      "id": "orfree-23a3ae8d8579b016",
+      "title": "Anton LaVey's The Satanic Bible (1969) includes the Enochian Keys, invocations written in Enochian, the angelic language recorded by John Dee and Edward Kelley in the late 16th century and associated with occult sigil pr",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Satanic_Bible"
+    },
+    {
+      "id": "orfree-24cf0d1ed329246b",
+      "title": "The academic article 'An Analysis Types of Figurative Languages Found in Linkin Park “One More Light Album” Songs Lyrics' (DOI:10.21111/ijelal.v2i1.5724) links the pop corpus to the confessionals corpus by analyzing pers",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:19:47Z",
+      "status": "graded",
+      "url": "https://doi.org/10.21111/ijelal.v2i1.5724",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-562ae0b227f2b3bc",
+      "title": "Qumran, excavated after the 1947 discovery of the Dead Sea Scrolls, yielded nearly 900 Second Temple-period manuscripts, linking the ancient-history site to the apocrypha-myth corpus through texts like the Book of Enoch ",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Qumran"
+    },
+    {
+      "id": "orfree-69bcff04ce24373a",
+      "title": "Nothing Records released Nine Inch Nails' \"The Downward Spiral\" in 1994, an industrial rock album whose themes of psychological disintegration and self-annihilation parallel the study of altered states of consciousness a",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nothing_Records"
+    },
+    {
+      "id": "orfree-72498c678d6d187a",
+      "title": "The Spanish-language article 'Las ideas de Anton Szandor LaVey y sus fundamentos en la psicología, el psicoanálisis y el darwinismo social' (DOI:10.36901/jq5xj329) analyzes LaVey's Satanic Bible through social Darwinism,",
+      "target_corpus": "silas",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://doi.org/10.36901/jq5xj329"
+    },
+    {
+      "id": "orfree-7bbbb540aca28e02",
+      "title": "Samhain is linked to the month name SAMON or SAMONIOS on the Gaulish Coligny calendar from the 2nd century CE, connecting the ancient Celtic festival to an inscribed archaeological artifact in the ancient-history corpus.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Samhain"
+    },
+    {
+      "id": "orfree-7fdfceb4261ab978",
+      "title": "The Devil is linked to the apocrypha-myth corpus via the Book of Enoch (c. 3rd–1st century BCE), an apocryphal text describing the fall of the Watchers and the origin of evil spirits, a narrative tradition that influence",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Devil"
+    },
+    {
+      "id": "orfree-8168416f2539dda7",
+      "title": "In Plato's Cratylus, the etymology of Athena's name is derived from Atheonóa meaning \"god's mind (nous),\" linking the ancient-history corpus to the religion corpus through Greek philosophical theology.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nous"
+    },
+    {
+      "id": "orfree-92934a3bff9f38b3",
+      "title": "The Treatise on the Resurrection is an ancient Gnostic or quasi-Gnostic Christian text found at Nag Hammadi, Egypt, linking the apocrypha-myth corpus to the ancient-history corpus through its archaeological discovery con",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Treatise_on_the_Resurrection"
+    },
+    {
+      "id": "orfree-96c99330d99b5e36",
+      "title": "The Dead Sea Scrolls, discovered in the Qumran Caves between 1947 and 1956, include apocryphal works such as the Book of Enoch and Jubilees, creating a direct ancient-history to apocrypha-myth textual collision.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    },
+    {
+      "id": "orfree-96cab56662a0fdda",
+      "title": "Rudolf Steiner spoke to Theosophists on Nietzsche at the invitation of Count and Countess Brockdorff, and later developed anthroposophy as a spiritual science of consciousness, linking German philosophy to occult spiritu",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner"
+    },
+    {
+      "id": "orfree-9f7a652022019ab0",
+      "title": "Mircea Eliade's 1959 book The Sacred and the Profane analyzes religious consciousness and the experience of the sacred, linking the history of religions to the consciousness corpus.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
+    },
+    {
+      "id": "orfree-a1e0e6d0b9756ad9",
+      "title": "Qumran is the settlement nearest to the Qumran Caves where the Dead Sea Scrolls were hidden, linking the ancient-history corpus to the apocrypha-myth corpus through the archaeological site associated with apocryphal text",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Qumran"
+    },
+    {
+      "id": "orfree-a4a90ee9c794d123",
+      "title": "Plato evinces a belief in the theory of reincarnation in multiple dialogues such as the Phaedo and Timaeus, linking the ancient-history corpus to the religion corpus through classical philosophical doctrines of the soul.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Plato"
+    },
+    {
+      "id": "orfree-ba850df6ada1ab6b",
+      "title": "The film They Will Kill You features a Satanic cult, connecting pop culture to apocryphal and occult themes of Satanism.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T06:25:55Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/They_Will_Kill_You"
+    },
+    {
+      "id": "orfree-c0af72228bba30d7",
+      "title": "Richard Helms, as Director of Central Intelligence under Presidents Johnson and Nixon, oversaw the CIA's MKUltra program, which funded consciousness and mind-control studies at institutions including McGill University un",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Richard_Helms",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-e485554c376ff441",
+      "title": "Journalist George Knapp publicized Skinwalker Ranch in northeast Utah through his work with NIDS deputy administrator Colm Kelleher, linking the science corpus to uap-strangeness via reported anomalous phenomena at the r",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/George_Knapp_%28television_journalist%29"
+    },
+    {
+      "id": "orfree-8dc41c9005d6c1a2",
+      "title": "Anton LaVey founded the Church of Satan in San Francisco in 1966, linking the occult corpus to the religion corpus through the establishment of a formal religious organization.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+    },
+    {
+      "id": "orfree-887ff90028746139",
+      "title": "The SSRN paper on critics of LaVeyan Satanism from a neurotheology perspective connects the religion corpus (Satanism) to the consciousness corpus through the study of religious experience and brain function.",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2139/ssrn.5406746"
+    },
+    {
+      "id": "orfree-dfd4d41744e47d5f",
+      "title": "The Hindu calendar's lunar-solar intercalation system, codified in texts like the Surya Siddhanta (4th-5th century CE), underpins the dating of ancient Indian religious festivals and temple architecture.",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hindu_calendar"
+    },
+    {
+      "id": "orfree-d58a2dc8c768ded2",
+      "title": "Anton LaVey published The Satanic Bible in 1969 as the central religious text of LaVeyan Satanism, linking the occult corpus to the religion corpus through a foundational scripture.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T06:29:51Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Satanic_Bible"
     }
   ],
   "recent_candidates": [
@@ -87860,36 +88490,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12722,
-      "cells": 963,
-      "links": 4134,
-      "cross_links": 4040,
+      "nodes": 12789,
+      "cells": 964,
+      "links": 4147,
+      "cross_links": 4053,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4036
+        "CANDIDATE": 4049
       },
       "by_corpus": {
-        "silas": 213,
-        "science": 894,
-        "history": 338,
-        "music": 1681,
-        "sigil": 844,
+        "silas": 215,
+        "science": 896,
+        "history": 341,
+        "music": 1684,
+        "sigil": 849,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 603,
+        "high-strangeness": 612,
         "conspiracy": 85,
-        "religion": 1596,
-        "occult": 1341,
-        "consciousness": 692,
-        "ancient-history": 1247,
-        "uap-strangeness": 500,
-        "apocrypha-myth": 722,
-        "sacred-geometry": 405,
-        "deep-history": 474
+        "religion": 1602,
+        "occult": 1346,
+        "consciousness": 701,
+        "ancient-history": 1261,
+        "uap-strangeness": 503,
+        "apocrypha-myth": 724,
+        "sacred-geometry": 406,
+        "deep-history": 477
       }
     },
     "nodes": [
@@ -87915,7 +88545,9 @@
           "subject:silas:theosophy",
           "subject:silas:the-testament",
           "subject:silas:the-wikipedia",
-          "subject:silas:havelock-ellis"
+          "subject:silas:havelock-ellis",
+          "scout:orfree-23a3ae8d8579b016",
+          "scout:orfree-72498c678d6d187a"
         ]
       },
       {
@@ -88147,6 +88779,7 @@
           "subject:history:calendars-chronology-timekeeping",
           "subject:history:chloroquine",
           "subject:history:geoffrey-hinton",
+          "subject:history:protocol",
           "subject:history:laboratory",
           "subject:history:trapt",
           "subject:history:the-alchemy",
@@ -88167,7 +88800,6 @@
           "subject:history:radiocarbon",
           "subject:history:ballymun-flats",
           "subject:history:ros2-for",
-          "subject:history:protocol",
           "subject:history:open",
           "subject:history:baran",
           "subject:history:manihot",
@@ -88228,7 +88860,8 @@
           "mandela:tradition/mandela-community",
           "subject:history:caught",
           "subject:history:hiv-aids",
-          "subject:history:covid"
+          "subject:history:covid",
+          "scout:odm-f2dbaceb1bdf57b9"
         ]
       },
       {
@@ -88378,7 +89011,9 @@
           "subject:music:die-antwoord",
           "subject:music:pino-palladino",
           "subject:music:nothing-personal",
-          "subject:music:fig-parameter"
+          "subject:music:fig-parameter",
+          "scout:orfree-24cf0d1ed329246b",
+          "scout:orfree-69bcff04ce24373a"
         ]
       },
       {
@@ -88535,7 +89170,9 @@
           "subject:sigil:animal",
           "subject:sigil:immigrants",
           "subject:sigil:pop-culture-references",
-          "subject:sigil:run-tour"
+          "subject:sigil:run-tour",
+          "subject:sigil:australian",
+          "scout:odm-a675007b15c8d4b2"
         ]
       },
       {
@@ -117629,6 +118266,7 @@
           "subject:high-strangeness:rudolf-steiner",
           "subject:high-strangeness:islam",
           "subject:high-strangeness:white-house-plumbers",
+          "subject:high-strangeness:the-watergate",
           "subject:high-strangeness:demon",
           "subject:high-strangeness:rethinking-early-childhood",
           "subject:high-strangeness:caesars-superdome",
@@ -117693,7 +118331,6 @@
           "subject:high-strangeness:analysis",
           "subject:high-strangeness:misery",
           "subject:high-strangeness:maharishi-mahesh-yogi",
-          "subject:high-strangeness:the-watergate",
           "subject:high-strangeness:refueling",
           "subject:high-strangeness:ronnie-james-dio",
           "subject:high-strangeness:autobiographical-memory",
@@ -117712,7 +118349,13 @@
           "scout:odm-170f4e187cbf4556",
           "scout:orfree-e17ccf96740c9056",
           "scout:orfree-e2d26d17f4722738",
-          "scout:orfree-eafda980a1474e74"
+          "scout:orfree-eafda980a1474e74",
+          "scout:odm-96688a5aea82860c",
+          "scout:odm-9cdead453c872a36",
+          "scout:odm-cd8f40f9869440f2",
+          "scout:orfree-189fe61a34e14c09",
+          "scout:orfree-1c55778a898f0a62",
+          "scout:orfree-c0af72228bba30d7"
         ]
       },
       {
@@ -117853,7 +118496,10 @@
           "subject:religion:tillbakablick",
           "subject:religion:hermeneutical",
           "subject:religion:ancient-iranian",
-          "subject:religion:ceres"
+          "subject:religion:ceres",
+          "scout:orfree-039adccd22fd7b7f",
+          "scout:orfree-084b6dcc1a032981",
+          "scout:orfree-887ff90028746139"
         ]
       },
       {
@@ -117925,7 +118571,9 @@
           "subject:occult:religion",
           "subject:occult:list",
           "subject:occult:child",
-          "subject:occult:buddhism"
+          "subject:occult:buddhism",
+          "scout:orfree-8dc41c9005d6c1a2",
+          "scout:orfree-d58a2dc8c768ded2"
         ]
       },
       {
@@ -118024,7 +118672,13 @@
           "subject:consciousness:brian-weiss",
           "subject:consciousness:ferromagnetism",
           "subject:consciousness:demonic",
-          "subject:consciousness:presidential"
+          "subject:consciousness:presidential",
+          "subject:consciousness:burroughs",
+          "scout:odm-a199fff7132739cb",
+          "scout:orfree-1adfc011ac8d9255",
+          "scout:orfree-7fdfceb4261ab978",
+          "scout:orfree-96cab56662a0fdda",
+          "scout:orfree-9f7a652022019ab0"
         ]
       },
       {
@@ -118217,7 +118871,17 @@
           "subject:ancient-history:william-phips",
           "subject:ancient-history:the-order",
           "subject:ancient-history:scotland",
-          "subject:ancient-history:ballyhornan"
+          "subject:ancient-history:ballyhornan",
+          "subject:ancient-history:gaulish",
+          "scout:orfree-0704b4359c47fb21",
+          "scout:orfree-1dc87ed7215ef002",
+          "scout:orfree-562ae0b227f2b3bc",
+          "scout:orfree-7bbbb540aca28e02",
+          "scout:orfree-8168416f2539dda7",
+          "scout:orfree-96c99330d99b5e36",
+          "scout:orfree-a1e0e6d0b9756ad9",
+          "scout:orfree-a4a90ee9c794d123",
+          "scout:orfree-dfd4d41744e47d5f"
         ]
       },
       {
@@ -118281,7 +118945,8 @@
           "subject:uap-strangeness:citizen",
           "subject:uap-strangeness:luxembourg",
           "subject:uap-strangeness:control",
-          "subject:uap-strangeness:wearable"
+          "subject:uap-strangeness:wearable",
+          "scout:orfree-e485554c376ff441"
         ]
       },
       {
@@ -118373,7 +119038,9 @@
           "subject:apocrypha-myth:tim-barrel",
           "subject:apocrypha-myth:cognitive",
           "subject:apocrypha-myth:rezension",
-          "subject:apocrypha-myth:transformations"
+          "subject:apocrypha-myth:transformations",
+          "scout:orfree-92934a3bff9f38b3",
+          "scout:orfree-ba850df6ada1ab6b"
         ]
       },
       {
@@ -118455,6 +119122,7 @@
         "subtitle": "Deep time & hidden chronologies",
         "color": "#ffa657",
         "children": [
+          "subject:deep-history:early-hominins-migrations",
           "subject:deep-history:gobekli-tepe-megaliths",
           "subject:deep-history:operation",
           "subject:deep-history:the-fama-fraternitatis",
@@ -118464,7 +119132,6 @@
           "subject:deep-history:project",
           "subject:deep-history:wikipedia",
           "subject:deep-history:wikidata",
-          "subject:deep-history:early-hominins-migrations",
           "subject:deep-history:allen-dulles",
           "subject:deep-history:stanford-research-institute",
           "subject:deep-history:the-church-committee",
@@ -122735,7 +123402,24 @@
           "scout:bcnd-c6664625dea8ce57",
           "scout:orfree-2e3ac7e390674070",
           "scout:orfree-f9652c2ed3751510",
-          "scout:odm-28083811b34a747d"
+          "scout:odm-28083811b34a747d",
+          "scout:orfree-b438f1c6339739f5",
+          "scout:orfree-bc751ae292108a09"
+        ]
+      },
+      {
+        "id": "subject:deep-history:early-hominins-migrations",
+        "corpus": "deep-history",
+        "kind": "sub_corpus",
+        "name": "Early Hominins & Human Migrations",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:early-hominins-migrations",
+        "children": [
+          "subject:deep-history:early-hominins-human-mig-neolithic",
+          "subject:deep-history:early-hominins-human-mig-paleolithic",
+          "scout:odm-19c29d42f6872ccb",
+          "scout:odm-c111c2f3c29d866e"
         ]
       },
       {
@@ -122840,7 +123524,8 @@
           "scout:odm-82a57be7aeb3302d",
           "scout:odm-adcaf8aacdb7f3ac",
           "scout:odm-e726368e39261b09",
-          "scout:odm-efbf7e69ee02d664"
+          "scout:odm-efbf7e69ee02d664",
+          "scout:orfree-7eb49cd16b5d9ba7"
         ]
       },
       {
@@ -123458,7 +124143,8 @@
           "scout:orfree-9c5f6d6c486584f0",
           "scout:odm-81150e4dfbe05267",
           "scout:odm-c865e5557d9b4e18",
-          "scout:odm-d559bf2a0dff1c50"
+          "scout:odm-d559bf2a0dff1c50",
+          "scout:orfree-2a84154cc18cdb0e"
         ]
       },
       {
@@ -123781,7 +124467,9 @@
           "scout:orfree-18ede5cf2912431a",
           "scout:orfree-7b254bab4603767e",
           "scout:odm-4a1ad98d461fbf0a",
-          "scout:orfree-e1a5d3993c13cb59"
+          "scout:orfree-e1a5d3993c13cb59",
+          "scout:orfree-bbde7f181eaab29b",
+          "scout:orfree-a2d30c6c730efad4"
         ]
       },
       {
@@ -124308,7 +124996,8 @@
           "scout:orfree-d9dddb90cecd4a9d",
           "scout:orfree-ca6e96f910c7de6e",
           "scout:orfree-301ac62651a2c39b",
-          "scout:odm-03c65afff3b9cb0b"
+          "scout:odm-03c65afff3b9cb0b",
+          "scout:orfree-1a02c3528500edc0"
         ]
       },
       {
@@ -124443,7 +125132,8 @@
           "scout:orfree-af7eef0cdf17f91a",
           "scout:odm-862a3558b2447aa3",
           "scout:odm-8b99906480c72450",
-          "scout:odm-1ed5a27c9888a689"
+          "scout:odm-1ed5a27c9888a689",
+          "scout:orfree-d5e34887009618d5"
         ]
       },
       {
@@ -124529,7 +125219,8 @@
           "scout:bcnd-6bf6f8678def0894",
           "scout:orfree-52238ed70ea7e37c",
           "scout:orfree-24b0c3d2f8651a08",
-          "scout:odm-b3eb3429dc4560ae"
+          "scout:odm-b3eb3429dc4560ae",
+          "scout:orfree-0c33af35b1504b10"
         ]
       },
       {
@@ -125061,7 +125752,8 @@
           "scout:orfree-01f608638cbbf13a",
           "scout:orfree-007a44e7a5b3ab0d",
           "scout:oalex-0bec52b2ede1a683",
-          "scout:orfree-6ad723b3ea3b801f"
+          "scout:orfree-6ad723b3ea3b801f",
+          "scout:orfree-02d22726320b179f"
         ]
       },
       {
@@ -126082,7 +126774,8 @@
           "scout:orfree-4c3fe8048ca8a729",
           "scout:odm-ed2ad2508d571279",
           "scout:orfree-57a0b2f61d06f769",
-          "scout:odm-0e7d096c12a55e27"
+          "scout:odm-0e7d096c12a55e27",
+          "scout:orfree-6b6426af30e7b3ce"
         ]
       },
       {
@@ -126270,7 +126963,8 @@
           "scout:orfree-da7b825a34264340",
           "scout:odm-c98da43c95f95bf3",
           "scout:orfree-36ce3d6d9eeef46c",
-          "scout:odm-2eddb4f7e6222b07"
+          "scout:odm-2eddb4f7e6222b07",
+          "scout:odm-189a0c5522ed28c4"
         ]
       },
       {
@@ -126736,7 +127430,9 @@
           "scout:orfree-ee42dddcdcad07b2",
           "scout:orfree-b67f7920c00040a3",
           "scout:odm-26812740a2944b5a",
-          "scout:odm-02627f7f41dbfc09"
+          "scout:odm-02627f7f41dbfc09",
+          "scout:orfree-fa07a3ca47fd751c",
+          "scout:orfree-1d7c9091baac1c2e"
         ]
       },
       {
@@ -126934,7 +127630,8 @@
           "scout:orfree-f723988f137dfb05",
           "scout:odm-b2ca0f3fdcada23a",
           "scout:orfree-3ba0d637664e74a2",
-          "scout:orfree-a3baee2db61ee838"
+          "scout:orfree-a3baee2db61ee838",
+          "scout:orfree-dd121fb86c6bde8b"
         ]
       },
       {
@@ -127543,7 +128240,8 @@
           "scout:orfree-f7835ef3a52a6267",
           "scout:orfree-e18df1e3a9d3c3c5",
           "scout:bcnd-6d58c5967b20aa15",
-          "scout:bcnd-c166363c1cb1a25d"
+          "scout:bcnd-c166363c1cb1a25d",
+          "scout:odm-434f197d65c63bc3"
         ]
       },
       {
@@ -128634,7 +129332,8 @@
           "scout:odm-3bbcae526e84f372",
           "scout:odm-47624602df4e6838",
           "scout:odm-1a55c02666de9188",
-          "scout:orfree-66c557dfef982787"
+          "scout:orfree-66c557dfef982787",
+          "scout:odm-77c1363e49cddd57"
         ]
       },
       {
@@ -130842,25 +131541,6 @@
           "scout:orfree-cddec98c80df78ae",
           "scout:bcnd-a4c714804fc0aee5",
           "scout:oalex-11d9ae948fbd25cf"
-        ]
-      },
-      {
-        "id": "subject:deep-history:early-hominins-migrations",
-        "corpus": "deep-history",
-        "kind": "micro_corpus",
-        "name": "Early Hominins & Human Migrations",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:early-hominins-migrations",
-        "children": [
-          "scout:orfree-31ba46bc2d30bd2c",
-          "scout:orfree-4c62a62a5f925a77",
-          "scout:odm-43b49da9cc76f0ea",
-          "scout:odm-19c29d42f6872ccb",
-          "scout:oalex-51488bbafa735fa6",
-          "scout:oalex-c5223a788c632243",
-          "scout:odm-115e5ccf27dd0c26",
-          "scout:odm-c111c2f3c29d866e"
         ]
       },
       {
@@ -139054,7 +139734,8 @@
           "scout:orfree-2eb7937265efbc9d",
           "scout:odm-202fc57390a8c8a6",
           "scout:orfree-b24c77a659a67703",
-          "scout:odm-c96dd2121a0e6d75"
+          "scout:odm-c96dd2121a0e6d75",
+          "scout:orfree-5d6932de1f411689"
         ]
       },
       {
@@ -141251,6 +141932,19 @@
         ]
       },
       {
+        "id": "subject:history:protocol",
+        "corpus": "history",
+        "kind": "micro_corpus",
+        "name": "Protocol",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:protocol",
+        "children": [
+          "scout:odm-1118c4fb6323e560",
+          "scout:odm-04693c5327e943ff"
+        ]
+      },
+      {
         "id": "subject:ancient-history:relations",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -142813,7 +143507,8 @@
           "scout:orfree-e6595f7f7423f5df",
           "scout:odm-2cea1e540a46af03",
           "scout:orfree-3499dc3a0444a414",
-          "scout:bcnd-e5dfbc71f5081c36"
+          "scout:bcnd-e5dfbc71f5081c36",
+          "scout:orfree-211c7e1c26f6701d"
         ]
       },
       {
@@ -143314,7 +144009,8 @@
           "scout:bcnd-399e0b52e6b1d365",
           "scout:bcnd-3db786921d8eb361",
           "scout:bcnd-e4da38485b8e1f11",
-          "scout:orfree-18a3647f286d0e56"
+          "scout:orfree-18a3647f286d0e56",
+          "scout:orfree-b4411ebb6c19e121"
         ]
       },
       {
@@ -143750,7 +144446,8 @@
           "scout:odm-a46c0f830ed878db",
           "scout:odm-459cc62e1a6deae6",
           "scout:odm-c5a3a9c45c41b6ee",
-          "scout:odm-4c8876e871f1be66"
+          "scout:odm-4c8876e871f1be66",
+          "scout:odm-399355cfb01a93ff"
         ]
       },
       {
@@ -144404,7 +145101,8 @@
           "scout:odm-32a33dc6cf2456ea",
           "scout:odm-bea4e327d377500c",
           "scout:odm-4c8fd15dc4678f32",
-          "scout:odm-e4c7d6048f7555bc"
+          "scout:odm-e4c7d6048f7555bc",
+          "scout:odm-464c7e09716379d0"
         ]
       },
       {
@@ -144594,6 +145292,19 @@
         ]
       },
       {
+        "id": "subject:high-strangeness:the-watergate",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "The Watergate",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-watergate",
+        "children": [
+          "scout:orfree-614c2996026fa527",
+          "scout:orfree-01ffb17833dbbadb"
+        ]
+      },
+      {
         "id": "subject:consciousness:william-burroughs",
         "corpus": "consciousness",
         "kind": "micro_corpus",
@@ -144634,6 +145345,35 @@
         "children": [
           "scout:odm-fb7585387782fe74",
           "scout:odm-430b6d3b2ddee5a2"
+        ]
+      },
+      {
+        "id": "subject:deep-history:early-hominins-human-mig-neolithic",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Early Hominins & Human Migrations: Neolithic",
+        "parent": "subject:deep-history:early-hominins-migrations",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:early-hominins-human-mig-neolithic",
+        "children": [
+          "scout:orfree-31ba46bc2d30bd2c",
+          "scout:orfree-4c62a62a5f925a77",
+          "scout:odm-43b49da9cc76f0ea",
+          "scout:oalex-c5223a788c632243",
+          "scout:odm-115e5ccf27dd0c26"
+        ]
+      },
+      {
+        "id": "subject:deep-history:early-hominins-human-mig-paleolithic",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Early Hominins & Human Migrations: Paleolithic",
+        "parent": "subject:deep-history:early-hominins-migrations",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:early-hominins-human-mig-paleolithic",
+        "children": [
+          "scout:oalex-51488bbafa735fa6",
+          "scout:odm-066747b70b2f66e5"
         ]
       },
       {
@@ -146884,18 +147624,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:history:ros2-for",
         "children": [
           "scout:odm-058c10d014d6ddad"
-        ]
-      },
-      {
-        "id": "subject:history:protocol",
-        "corpus": "history",
-        "kind": "topic",
-        "name": "Protocol",
-        "parent": "history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:history:protocol",
-        "children": [
-          "scout:odm-1118c4fb6323e560"
         ]
       },
       {
@@ -151813,18 +152541,6 @@
         ]
       },
       {
-        "id": "subject:high-strangeness:the-watergate",
-        "corpus": "high-strangeness",
-        "kind": "topic",
-        "name": "The Watergate",
-        "parent": "high-strangeness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:the-watergate",
-        "children": [
-          "scout:orfree-614c2996026fa527"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:refueling",
         "corpus": "high-strangeness",
         "kind": "topic",
@@ -152443,6 +153159,42 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:presidential",
         "children": [
           "scout:odm-f97f8b8df608d8da"
+        ]
+      },
+      {
+        "id": "subject:sigil:australian",
+        "corpus": "sigil",
+        "kind": "topic",
+        "name": "Australian",
+        "parent": "sigil",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sigil:australian",
+        "children": [
+          "scout:odm-33ea32cce0bf155c"
+        ]
+      },
+      {
+        "id": "subject:consciousness:burroughs",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Burroughs",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:burroughs",
+        "children": [
+          "scout:orfree-bb7bfef0aa3cf3b9"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:gaulish",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Gaulish",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:gaulish",
+        "children": [
+          "scout:orfree-d9b6e942f5f54472"
         ]
       },
       {
@@ -158615,6 +159367,94 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f97f8b8df608d8da",
         "url": "https://en.wikipedia.org/wiki/Presidential_finding"
+      },
+      {
+        "id": "scout:orfree-0c33af35b1504b10",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The Parapsychological Association was founded in 1957 and became an affiliated organization of the American Association for the Advancement of Science in 1969, linking parapsycholo",
+        "parent": "subject:consciousness:nde-psi-anomalous-cognition",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0c33af35b1504b10",
+        "url": "https://en.wikipedia.org/wiki/Parapsychology"
+      },
+      {
+        "id": "scout:odm-434f197d65c63bc3",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Advanced tractography results agree with communication between Global Workspace and Integrated Information consciousness areas",
+        "parent": "subject:consciousness:philosophy-of-mind-panpsychism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-434f197d65c63bc3",
+        "url": "https://doi.org/10.21203/rs.3.rs-4849652/v1"
+      },
+      {
+        "id": "scout:orfree-bb7bfef0aa3cf3b9",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The cut-up city concept in Burroughs' work relates to David Bowie's use of cut-up techniques for songwriting in the 1970s, linking consciousness studies to the music corpus.",
+        "parent": "subject:consciousness:burroughs",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bb7bfef0aa3cf3b9",
+        "url": "https://doi.org/10.2307/j.ctvgs0cjf.25"
+      },
+      {
+        "id": "scout:odm-a199fff7132739cb",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Islam and magic",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a199fff7132739cb",
+        "url": "https://en.wikipedia.org/wiki/Islam_and_magic"
+      },
+      {
+        "id": "scout:orfree-1adfc011ac8d9255",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Rudolf Steiner founded Anthroposophy in the early 20th century and established the first Waldorf school in Stuttgart in 1919, linking his spiritual-scientific model of consciousnes",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1adfc011ac8d9255",
+        "url": "https://en.wikipedia.org/wiki/Anthroposophy"
+      },
+      {
+        "id": "scout:orfree-7fdfceb4261ab978",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The Devil is linked to the apocrypha-myth corpus via the Book of Enoch (c. 3rd–1st century BCE), an apocryphal text describing the fall of the Watchers and the origin of evil spiri",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7fdfceb4261ab978",
+        "url": "https://en.wikipedia.org/wiki/Devil"
+      },
+      {
+        "id": "scout:orfree-96cab56662a0fdda",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Rudolf Steiner spoke to Theosophists on Nietzsche at the invitation of Count and Countess Brockdorff, and later developed anthroposophy as a spiritual science of consciousness, lin",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-96cab56662a0fdda",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_Steiner"
+      },
+      {
+        "id": "scout:orfree-9f7a652022019ab0",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Mircea Eliade's 1959 book The Sacred and the Profane analyzes religious consciousness and the experience of the sacred, linking the history of religions to the consciousness corpus",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-9f7a652022019ab0",
+        "url": "https://en.wikipedia.org/wiki/Mircea_Eliade"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -165294,11 +166134,33 @@
         "url": "https://en.wikipedia.org/wiki/List_of_New_York_University_alumni"
       },
       {
+        "id": "scout:orfree-92934a3bff9f38b3",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Treatise on the Resurrection is an ancient Gnostic or quasi-Gnostic Christian text found at Nag Hammadi, Egypt, linking the apocrypha-myth corpus to the ancient-history corpus ",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-92934a3bff9f38b3",
+        "url": "https://en.wikipedia.org/wiki/Treatise_on_the_Resurrection"
+      },
+      {
+        "id": "scout:orfree-ba850df6ada1ab6b",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The film They Will Kill You features a Satanic cult, connecting pop culture to apocryphal and occult themes of Satanism.",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ba850df6ada1ab6b",
+        "url": "https://en.wikipedia.org/wiki/They_Will_Kill_You"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Taş Tepeler, a Neolithic archaeological region in southeastern Turkey dated to c. 9500–8000 BCE, has part Gürcütepe, one of the pre-pottery Neolithic sites in the Şanlıurfa provinc",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-neolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-31ba46bc2d30bd2c",
@@ -165342,7 +166204,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "The Sayburç site, part of the Taş Tepeler region, features a Neolithic relief (c. 9th millennium BCE) depicting a human figure flanked by leopards, providing archaeological evidenc",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-neolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-4c62a62a5f925a77",
@@ -167344,7 +168206,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Obsidian from Anatolian sources in the Neolithic of the Middle Euphrates region (Syria).",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-neolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-43b49da9cc76f0ea",
@@ -168598,7 +169460,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Radiocarbon chronology of Manot Cave, Israel and Upper Paleolithic dispersals",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-paleolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-51488bbafa735fa6",
@@ -168631,7 +169493,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Cult, herding, and ‘pilgrimage’ in the Late Neolithic of north-west Arabia: Excavations at a mustatil east of AlUla",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-neolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-c5223a788c632243",
@@ -168708,7 +169570,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "LATE NEOLITHIC VINČA POTTERY FIRING PROCEDURE: RECONSTRUCTION OF NEOLITHIC TECHNOLOGY THROUGH EXPERIMENT",
-        "parent": "subject:deep-history:early-hominins-migrations",
+        "parent": "subject:deep-history:early-hominins-human-mig-neolithic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-115e5ccf27dd0c26",
@@ -169043,6 +169905,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-da97aee219305598",
         "url": "https://en.wikipedia.org/wiki/Tobias_Churton"
+      },
+      {
+        "id": "scout:odm-066747b70b2f66e5",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Mind in the Cave — the Cave in the Mind: Altered Consciousness in the Upper Paleolithic",
+        "parent": "subject:deep-history:early-hominins-human-mig-paleolithic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-066747b70b2f66e5",
+        "url": "https://doi.org/10.1525/ac.1998.9.1.13"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -173619,6 +174492,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-0e7d096c12a55e27",
         "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+      },
+      {
+        "id": "scout:orfree-b4411ebb6c19e121",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 'Flying Saucer Builder' dataset documents George Adamski's 1950s UFO contactee claims, which directly influenced 1950s pop culture flying saucer imagery and music.",
+        "parent": "subject:uap-strangeness:the-wikipedia-flying-object",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b4411ebb6c19e121",
+        "url": "https://doi.org/10.3840/002795"
+      },
+      {
+        "id": "scout:orfree-6b6426af30e7b3ce",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "The 2017 New York Times story about AATIP and the Nimitz UFO case links government UFO study to public testimony, bridging confessionals and uap-strangeness corpora.",
+        "parent": "subject:uap-strangeness:pentagon-military-uap",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-6b6426af30e7b3ce",
+        "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories"
+      },
+      {
+        "id": "scout:orfree-e485554c376ff441",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Journalist George Knapp publicized Skinwalker Ranch in northeast Utah through his work with NIDS deputy administrator Colm Kelleher, linking the science corpus to uap-strangeness v",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e485554c376ff441",
+        "url": "https://en.wikipedia.org/wiki/George_Knapp_%28television_journalist%29"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -187930,6 +188836,72 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-dce31c27e48df50d",
         "url": "https://en.wikipedia.org/wiki/Religions_of_the_ancient_Near_East"
+      },
+      {
+        "id": "scout:orfree-dd121fb86c6bde8b",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Shilpa Shastras are ancient Sanskrit texts that codify temple arts and crafts, including iconography and architectural proportions tied to Hindu religious practice.",
+        "parent": "subject:religion:vedic-hindu-cosmology",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dd121fb86c6bde8b",
+        "url": "https://en.wikipedia.org/wiki/Shilpa_Shastras"
+      },
+      {
+        "id": "scout:odm-189a0c5522ed28c4",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Sacred Wisdom and Art of Mandala; Analysis of Plan the Vastu Purusha Mandala and Its effect on the Architectural Structure of Iranian Fire Temples",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-189a0c5522ed28c4",
+        "url": "https://doi.org/10.52547/kimiahonar.11.44.55"
+      },
+      {
+        "id": "scout:orfree-211c7e1c26f6701d",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The SSRN paper on LaVeyan Satanism and literalized self-deification in the Age of AI connects the religion corpus (Satanism) to the consciousness corpus through neurotheological an",
+        "parent": "subject:religion:the-book-aleister-thelem-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-211c7e1c26f6701d",
+        "url": "https://doi.org/10.2139/ssrn.7500598"
+      },
+      {
+        "id": "scout:orfree-039adccd22fd7b7f",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Vastu shastra is a traditional Hindu system of architecture described as the \"science of architecture,\" linking the religion corpus to the sacred-geometry corpus through its geomet",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-039adccd22fd7b7f",
+        "url": "https://en.wikipedia.org/wiki/Vastu_shastra"
+      },
+      {
+        "id": "scout:orfree-084b6dcc1a032981",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Hindu temple page describes the Vastu-purusha-mandala as a yantra used to lay out temple architecture, linking religious architecture to sacred geometry diagrams.",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-084b6dcc1a032981",
+        "url": "https://en.wikipedia.org/wiki/Hindu_temple"
+      },
+      {
+        "id": "scout:orfree-887ff90028746139",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The SSRN paper on critics of LaVeyan Satanism from a neurotheology perspective connects the religion corpus (Satanism) to the consciousness corpus through the study of religious ex",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-887ff90028746139",
+        "url": "https://doi.org/10.2139/ssrn.5406746"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -202947,6 +203919,39 @@
         "url": "https://doi.org/10.57094/relation.v4i1.396"
       },
       {
+        "id": "scout:orfree-1a02c3528500edc0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Tool's album Lateralus (2001) uses the Fibonacci sequence in the syllable structure of its title track, connecting the music corpus to sacred-geometry concepts of mathematical prop",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1a02c3528500edc0",
+        "url": "https://en.wikipedia.org/wiki/Lateralus"
+      },
+      {
+        "id": "scout:orfree-24cf0d1ed329246b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "The academic article 'An Analysis Types of Figurative Languages Found in Linkin Park “One More Light Album” Songs Lyrics' (DOI:10.21111/ijelal.v2i1.5724) links the pop corpus to th",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-24cf0d1ed329246b",
+        "url": "https://doi.org/10.21111/ijelal.v2i1.5724"
+      },
+      {
+        "id": "scout:orfree-69bcff04ce24373a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Nothing Records released Nine Inch Nails' \"The Downward Spiral\" in 1994, an industrial rock album whose themes of psychological disintegration and self-annihilation parallel the st",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-69bcff04ce24373a",
+        "url": "https://en.wikipedia.org/wiki/Nothing_Records"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -209932,6 +210937,28 @@
         "url": "https://en.wikipedia.org/wiki/328th_Armament_Systems_Wing"
       },
       {
+        "id": "scout:orfree-02d22726320b179f",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The 1998 MMET paper on cross-mode modulation in Schumann resonances measures the Earth-ionosphere cavity at approximately 7.83 Hz, a frequency often mapped in sacred-geometry liter",
+        "parent": "subject:science:astrophysics-exoplanets-cosmology",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-02d22726320b179f",
+        "url": "https://doi.org/10.1109/mmet.1998.709751"
+      },
+      {
+        "id": "scout:orfree-7eb49cd16b5d9ba7",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "The Dartmouth Summer Research Conference on Artificial Intelligence took place in 1956 and included Ray Solomonoff's \"An Inductive Inference Machine,\" linking the confessionals cor",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7eb49cd16b5d9ba7",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -216002,6 +217029,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-e706c17411fc6300",
         "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting"
+      },
+      {
+        "id": "scout:odm-33ea32cce0bf155c",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "‘So slide over here’: the aesthetics of masculinity in late twentieth-century Australian pop music",
+        "parent": "subject:sigil:australian",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-33ea32cce0bf155c",
+        "url": "https://doi.org/10.1017/s0261143004000145"
+      },
+      {
+        "id": "scout:orfree-bbde7f181eaab29b",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Kenneth Arnold's June 24, 1947 'flying saucer' sighting launched modern UAP pop culture and directly inspired 1950s science-fiction films and songs.",
+        "parent": "subject:sigil:cinema-tv-mythic-motifs",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bbde7f181eaab29b",
+        "url": "https://en.wikipedia.org/wiki/Unidentified_flying_object"
+      },
+      {
+        "id": "scout:orfree-a2d30c6c730efad4",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The flying saucer meme originated from Kenneth Arnold's June 24, 1947 Mount Rainier sighting and was codified in pop culture by the 1956 film 'Earth vs. the Flying Saucers', linkin",
+        "parent": "subject:sigil:cinema-tv-mythic-motifs",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a2d30c6c730efad4",
+        "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:odm-a675007b15c8d4b2",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Lo-fi music",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a675007b15c8d4b2",
+        "url": "https://en.wikipedia.org/wiki/Lo-fi_music"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -226925,6 +227996,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d559bf2a0dff1c50",
         "url": "https://en.wikipedia.org/wiki/Qlippoth"
+      },
+      {
+        "id": "scout:orfree-2a84154cc18cdb0e",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Brill Encyclopedia of Hermeticism entry on Qabalah (DOI:10.1163/2352-0272_emho_com_021799) documents the Hermetic Order of the Golden Dawn, a 19th-century occult society whose ",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2a84154cc18cdb0e",
+        "url": "https://doi.org/10.1163/2352-0272_emho_com_021799"
+      },
+      {
+        "id": "scout:orfree-b438f1c6339739f5",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Aleister Crowley's Thelema (founded 1904 after the reception of Liber AL vel Legis in Cairo) draws on the ancient Egyptian Book of the Dead and the Stele of Ankh-ef-en-Khonsu (26th",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b438f1c6339739f5",
+        "url": "https://en.wikipedia.org/wiki/Thelema"
+      },
+      {
+        "id": "scout:orfree-bc751ae292108a09",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The grimoire tradition includes the \"Key of Solomon,\" a medieval text on ceremonial magic whose sigils and seals are studied in occult corpus for their symbolic geometry and invoca",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-bc751ae292108a09",
+        "url": "https://en.wikipedia.org/wiki/Grimoire"
+      },
+      {
+        "id": "scout:orfree-8dc41c9005d6c1a2",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Anton LaVey founded the Church of Satan in San Francisco in 1966, linking the occult corpus to the religion corpus through the establishment of a formal religious organization.",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8dc41c9005d6c1a2",
+        "url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism"
+      },
+      {
+        "id": "scout:orfree-d58a2dc8c768ded2",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Anton LaVey published The Satanic Bible in 1969 as the central religious text of LaVeyan Satanism, linking the occult corpus to the religion corpus through a foundational scripture",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d58a2dc8c768ded2",
+        "url": "https://en.wikipedia.org/wiki/The_Satanic_Bible"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -238191,6 +239317,149 @@
         "url": "https://doi.org/10.1163/9789004537804_004"
       },
       {
+        "id": "scout:orfree-fa07a3ca47fd751c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Coligny calendar, a 2nd-century CE Gaulish bronze inscription discovered near Coligny, France, records a lunisolar year with months such as SAMONIOS and Giamonios, linking anci",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-fa07a3ca47fd751c",
+        "url": "https://en.wikipedia.org/wiki/Coligny_calendar"
+      },
+      {
+        "id": "scout:orfree-5d6932de1f411689",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The review of Qumran Cave 4 XVI discusses the Book of Jubilees' 364-day calendar, a text preserved in the Ethiopian Orthodox canon and central to apocryphal chronology.",
+        "parent": "subject:ancient-history:the-book",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5d6932de1f411689",
+        "url": "https://doi.org/10.1093/jss/49.2.346"
+      },
+      {
+        "id": "scout:orfree-1d7c9091baac1c2e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Dead Sea Scrolls are ancient Jewish biblical manuscripts from the Second Temple period found in the Qumran Caves, linking the ancient-history corpus to the apocrypha-myth corpu",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1d7c9091baac1c2e",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+      },
+      {
+        "id": "scout:orfree-d9b6e942f5f54472",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "A phylogenetic chronology of ancient Gaulish, Celtic, and Indo-European languages uses computational phylogenetics to date the divergence of Celtic languages, connecting ancient-hi",
+        "parent": "subject:ancient-history:gaulish",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d9b6e942f5f54472",
+        "url": "https://doi.org/10.3410/f.1014726.194519"
+      },
+      {
+        "id": "scout:orfree-0704b4359c47fb21",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Qumran Cave 4 XVI Calendrical Texts include the 364-day solar calendar used by the Qumran community, which is structurally comparable to the 360-day prophetic year and sacred-g",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0704b4359c47fb21",
+        "url": "https://doi.org/10.2307/3268056"
+      },
+      {
+        "id": "scout:orfree-1dc87ed7215ef002",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Gaulish is an ancient Celtic language attested in inscriptions from the 3rd century BCE to the 2nd century CE, linking linguistic analysis to the ancient-history corpus through epi",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1dc87ed7215ef002",
+        "url": "https://doi.org/10.16922/jcl.22.5"
+      },
+      {
+        "id": "scout:orfree-562ae0b227f2b3bc",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Qumran, excavated after the 1947 discovery of the Dead Sea Scrolls, yielded nearly 900 Second Temple-period manuscripts, linking the ancient-history site to the apocrypha-myth corp",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-562ae0b227f2b3bc",
+        "url": "https://en.wikipedia.org/wiki/Qumran"
+      },
+      {
+        "id": "scout:orfree-7bbbb540aca28e02",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Samhain is linked to the month name SAMON or SAMONIOS on the Gaulish Coligny calendar from the 2nd century CE, connecting the ancient Celtic festival to an inscribed archaeological",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-7bbbb540aca28e02",
+        "url": "https://en.wikipedia.org/wiki/Samhain"
+      },
+      {
+        "id": "scout:orfree-8168416f2539dda7",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "In Plato's Cratylus, the etymology of Athena's name is derived from Atheonóa meaning \"god's mind (nous),\" linking the ancient-history corpus to the religion corpus through Greek ph",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8168416f2539dda7",
+        "url": "https://en.wikipedia.org/wiki/Nous"
+      },
+      {
+        "id": "scout:orfree-96c99330d99b5e36",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Dead Sea Scrolls, discovered in the Qumran Caves between 1947 and 1956, include apocryphal works such as the Book of Enoch and Jubilees, creating a direct ancient-history to ap",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-96c99330d99b5e36",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+      },
+      {
+        "id": "scout:orfree-a1e0e6d0b9756ad9",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Qumran is the settlement nearest to the Qumran Caves where the Dead Sea Scrolls were hidden, linking the ancient-history corpus to the apocrypha-myth corpus through the archaeologi",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a1e0e6d0b9756ad9",
+        "url": "https://en.wikipedia.org/wiki/Qumran"
+      },
+      {
+        "id": "scout:orfree-a4a90ee9c794d123",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Plato evinces a belief in the theory of reincarnation in multiple dialogues such as the Phaedo and Timaeus, linking the ancient-history corpus to the religion corpus through classi",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a4a90ee9c794d123",
+        "url": "https://en.wikipedia.org/wiki/Plato"
+      },
+      {
+        "id": "scout:orfree-dfd4d41744e47d5f",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Hindu calendar's lunar-solar intercalation system, codified in texts like the Surya Siddhanta (4th-5th century CE), underpins the dating of ancient Indian religious festivals a",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dfd4d41744e47d5f",
+        "url": "https://en.wikipedia.org/wiki/Hindu_calendar"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -241678,6 +242947,17 @@
         "url": "https://doi.org/10.52547/kimiahonar.11.44.55"
       },
       {
+        "id": "scout:orfree-d5e34887009618d5",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "The article analyzes the Vastu Purusha Mandala and its effect on Iranian Fire Temples, connecting the religion corpus (Zoroastrianism) to the sacred-geometry corpus through mandala",
+        "parent": "subject:sacred-geometry:sacred-architecture-temples",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d5e34887009618d5",
+        "url": "https://doi.org/10.52547/kimiahonar.11.44.55"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -243326,6 +244606,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7c35904ca16b7c9b",
         "url": "https://doi.org/10.31235/osf.io/hpqd5"
+      },
+      {
+        "id": "scout:odm-04693c5327e943ff",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Spatial Navigation Game in EEG-integrated VR for Screening Cognitive Impairment: Protocol for Feasibility and Pilot Study (Preprint)",
+        "parent": "subject:history:protocol",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-04693c5327e943ff",
+        "url": "https://doi.org/10.2196/preprints.32779"
+      },
+      {
+        "id": "scout:odm-77c1363e49cddd57",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "List of video game genres",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-77c1363e49cddd57",
+        "url": "https://en.wikipedia.org/wiki/List_of_video_game_genres"
+      },
+      {
+        "id": "scout:odm-f2dbaceb1bdf57b9",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Artificial intelligence in video games",
+        "parent": "history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f2dbaceb1bdf57b9",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -246177,6 +247490,105 @@
         "url": "https://doi.org/10.3390/rel15101247"
       },
       {
+        "id": "scout:orfree-01ffb17833dbbadb",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "The Watergate scandal page documents the release of the \"Smoking Gun\" tape on August 5, 1974, in which Nixon ordered the CIA to halt the FBI's investigation, a recorded confession ",
+        "parent": "subject:high-strangeness:the-watergate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-01ffb17833dbbadb",
+        "url": "https://en.wikipedia.org/wiki/Watergate_scandal"
+      },
+      {
+        "id": "scout:odm-464c7e09716379d0",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Psychology of religion",
+        "parent": "subject:high-strangeness:the-candidate-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-464c7e09716379d0",
+        "url": "https://en.wikipedia.org/wiki/Psychology_of_religion"
+      },
+      {
+        "id": "scout:odm-399355cfb01a93ff",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Confession as an Instrument of Church Discipline: A Study of Catholic and Lutheran Confessional Manuals from the 16th and 17th Centuries",
+        "parent": "subject:high-strangeness:the-church-committee",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-399355cfb01a93ff",
+        "url": "https://doi.org/10.1163/9789004240773_013"
+      },
+      {
+        "id": "scout:odm-96688a5aea82860c",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Millennials",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-96688a5aea82860c",
+        "url": "https://en.wikipedia.org/wiki/Millennials"
+      },
+      {
+        "id": "scout:odm-9cdead453c872a36",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Relevancy, Confession, and Presumption under the Malaysian Evidence Act",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9cdead453c872a36",
+        "url": "https://doi.org/10.83842/0f35xa52"
+      },
+      {
+        "id": "scout:odm-cd8f40f9869440f2",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Relevance, Confession, and Witness Credit in Burmese Evidence Law",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-cd8f40f9869440f2",
+        "url": "https://doi.org/10.83842/e9fj1922"
+      },
+      {
+        "id": "scout:orfree-189fe61a34e14c09",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "The article analyzes the information structure of the Nixon White House tapes, including the \"Smoking Gun\" tape from June 23, 1972, linking recorded confessional speech to the Wate",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-189fe61a34e14c09",
+        "url": "https://doi.org/10.1515/text.1.1982.2.4.293"
+      },
+      {
+        "id": "scout:orfree-1c55778a898f0a62",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Dartmouth Down the Rabbit Hole is a confessionals corpus item tied to the Dartmouth Summer Research Conference on Artificial Intelligence (1956), linking confessionals to the consc",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-1c55778a898f0a62",
+        "url": "https://doi.org/10.1349/ddlp.1368"
+      },
+      {
+        "id": "scout:orfree-c0af72228bba30d7",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Richard Helms, as Director of Central Intelligence under Presidents Johnson and Nixon, oversaw the CIA's MKUltra program, which funded consciousness and mind-control studies at ins",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-c0af72228bba30d7",
+        "url": "https://en.wikipedia.org/wiki/Richard_Helms"
+      },
+      {
         "id": "scout:bcnd-06c450b3274f35a4",
         "corpus": "silas",
         "kind": "scout-fact",
@@ -246340,6 +247752,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-fc3c3a711eadb335",
         "url": "https://en.wikipedia.org/wiki/Havelock_Ellis"
+      },
+      {
+        "id": "scout:orfree-23a3ae8d8579b016",
+        "corpus": "silas",
+        "kind": "scout-fact",
+        "name": "Anton LaVey's The Satanic Bible (1969) includes the Enochian Keys, invocations written in Enochian, the angelic language recorded by John Dee and Edward Kelley in the late 16th cen",
+        "parent": "silas",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-23a3ae8d8579b016",
+        "url": "https://en.wikipedia.org/wiki/The_Satanic_Bible"
+      },
+      {
+        "id": "scout:orfree-72498c678d6d187a",
+        "corpus": "silas",
+        "kind": "scout-fact",
+        "name": "The Spanish-language article 'Las ideas de Anton Szandor LaVey y sus fundamentos en la psicología, el psicoanálisis y el darwinismo social' (DOI:10.36901/jq5xj329) analyzes LaVey's",
+        "parent": "silas",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-72498c678d6d187a",
+        "url": "https://doi.org/10.36901/jq5xj329"
       }
     ],
     "links": [
@@ -249317,7 +250751,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:502048a785b9a7cd",
           "corpus_web.db · web_scout_facts · orfree-7fce417bcccfed62",
@@ -249326,7 +250760,7 @@
           "corpus_web.db · web_scout_facts · orfree-cc858ba284dc3643",
           "corpus_web.db · web_scout_facts · orfree-78bb3256a69f5744"
         ],
-        "fact_count": 11
+        "fact_count": 12
       },
       {
         "id": "L200",
@@ -253711,7 +255145,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (uap-strangeness <-> high-strangeness) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> high-strangeness) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c2c5b59d8427ec03",
           "corpus_web.db · web_scout_facts · orfree-1fb3a1f26c8c4ea1",
@@ -253720,7 +255154,7 @@
           "corpus_web.db · web_scout_facts · orfree-1281a88b7366014e",
           "corpus_web.db · web_scout_facts · orfree-96de891e3cce9812"
         ],
-        "fact_count": 11
+        "fact_count": 12
       },
       {
         "id": "L484",
@@ -254390,7 +255824,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b751fa04e7ea482a",
           "corpus_web.db · web_scout_facts · orfree-bcbc31802328b7bb",
@@ -254399,7 +255833,7 @@
           "corpus_web.db · web_scout_facts · orfree-782136a8924cce0e",
           "corpus_web.db · web_scout_facts · orfree-6f396f8a866ec653"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L528",
@@ -264347,7 +265781,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sacred-geometry) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sacred-geometry) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a17fb6eccbc0fbfb",
           "corpus_web.db · web_scout_facts · orfree-5de6802dd9ba21d5",
@@ -264356,7 +265790,7 @@
           "corpus_web.db · web_scout_facts · orfree-cab6bb2e70082bc5",
           "corpus_web.db · web_scout_facts · orfree-d43bd2aa61c7a932"
         ],
-        "fact_count": 9
+        "fact_count": 10
       },
       {
         "id": "L1172",
@@ -273801,7 +275235,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a7ed0fa4e1bb2172",
           "corpus_web.db · web_scout_facts · orfree-ddf448ea7d9cc0de",
@@ -273810,7 +275244,7 @@
           "corpus_web.db · web_scout_facts · orfree-9b0d845ce76dad5d",
           "corpus_web.db · web_scout_facts · bcnd-2253640317d68278"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L1776",
@@ -280457,15 +281891,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5c03f69e741b673c",
           "corpus_web.db · web_scout_facts · orfree-877979454aa00f03",
           "corpus_web.db · web_scout_facts · orfree-4655084e39b83f90",
           "corpus_web.db · web_scout_facts · orfree-04b49e4f64e983f4",
-          "corpus_web.db · web_scout_facts · orfree-d41ee47f8b944a2c"
+          "corpus_web.db · web_scout_facts · orfree-d41ee47f8b944a2c",
+          "corpus_web.db · web_scout_facts · orfree-02d22726320b179f"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2205",
@@ -285201,7 +286636,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 20 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 21 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9a1edb6fb63b6351",
           "corpus_web.db · web_scout_facts · orfree-f4dd9e94e99eb864",
@@ -285210,7 +286645,7 @@
           "corpus_web.db · web_scout_facts · orfree-7696051a31814d4d",
           "corpus_web.db · web_scout_facts · orfree-54a6d051a47d9101"
         ],
-        "fact_count": 20
+        "fact_count": 21
       },
       {
         "id": "L2512",
@@ -288026,14 +289461,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:605b0f71878a6d33",
           "corpus_web.db · web_scout_facts · orfree-c25d8326b7970015",
           "corpus_web.db · web_scout_facts · orfree-382dbfba323546eb",
-          "corpus_web.db · web_scout_facts · orfree-3d3a2e418515321f"
+          "corpus_web.db · web_scout_facts · orfree-3d3a2e418515321f",
+          "corpus_web.db · web_scout_facts · orfree-1d7c9091baac1c2e"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L2695",
@@ -289854,7 +291290,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b1d8c4c0dff80256",
           "corpus_web.db · web_scout_facts · orfree-6d73fdc700bd7f6a",
@@ -289863,7 +291299,7 @@
           "corpus_web.db · web_scout_facts · orfree-635936bd25c3246e",
           "corpus_web.db · web_scout_facts · orfree-37aa1920cee259bf"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L2815",
@@ -290713,12 +292149,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> deep-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:736c92ebc34198c6",
-          "corpus_web.db · web_scout_facts · orfree-475667d7a65a899c"
+          "corpus_web.db · web_scout_facts · orfree-475667d7a65a899c",
+          "corpus_web.db · web_scout_facts · orfree-b438f1c6339739f5"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2871",
@@ -292084,12 +293521,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:29c80d8e29eb5a4c",
-          "corpus_web.db · web_scout_facts · orfree-a59e81c4e0550ee2"
+          "corpus_web.db · web_scout_facts · orfree-a59e81c4e0550ee2",
+          "corpus_web.db · web_scout_facts · odm-434f197d65c63bc3"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2961",
@@ -309996,6 +311434,201 @@
           "corpus_web.db · web_scout_facts · orfree-301ac62651a2c39b"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4197",
+        "a": "subject:deep-history:early-hominins-human-mig-neolithic",
+        "b": "subject:ancient-history:the-southeastern-ceremonial",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fc9fbf39bd70ef5d",
+          "corpus_web.db · web_scout_facts · orfree-31ba46bc2d30bd2c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4198",
+        "a": "subject:deep-history:early-hominins-human-mig-paleolithic",
+        "b": "subject:science:radiocarbon-dating",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:23065ae64c42a5f0",
+          "corpus_web.db · web_scout_facts · oalex-51488bbafa735fa6"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4199",
+        "a": "subject:deep-history:early-hominins-human-mig-neolithic",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:998f5b7d6e6f4ddc",
+          "corpus_web.db · web_scout_facts · oalex-c5223a788c632243"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4200",
+        "a": "subject:deep-history:early-hominins-human-mig-paleolithic",
+        "b": "subject:consciousness:altered-states-psychedel-consciousness",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:60512a023fb715c9",
+          "corpus_web.db · web_scout_facts · odm-066747b70b2f66e5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4201",
+        "a": "subject:religion:the-book-aleister-thelem-religion",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d0b383327838a0b6",
+          "corpus_web.db · web_scout_facts · orfree-211c7e1c26f6701d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4202",
+        "a": "subject:ancient-history:the-book",
+        "b": "subject:apocrypha-myth:the-jersey-devil",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0b2624cd70069813",
+          "corpus_web.db · web_scout_facts · orfree-5d6932de1f411689"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4203",
+        "a": "subject:uap-strangeness:the-wikipedia-flying-object",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:65e5d0955654a11d",
+          "corpus_web.db · web_scout_facts · orfree-b4411ebb6c19e121"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4204",
+        "a": "subject:sacred-geometry:sacred-architecture-temples",
+        "b": "subject:religion:the-book-aleister-thelem-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a4a9230561d5aa38",
+          "corpus_web.db · web_scout_facts · orfree-d5e34887009618d5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4205",
+        "a": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "b": "subject:history:the-alchemy",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:aca7cffaf2ccd995",
+          "corpus_web.db · web_scout_facts · orfree-fa07a3ca47fd751c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4206",
+        "a": "subject:high-strangeness:the-church-committee",
+        "b": "subject:religion:the-corpus-hermeticum-centuries",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:42432472dad0f1cb",
+          "corpus_web.db · web_scout_facts · odm-399355cfb01a93ff"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4207",
+        "a": "subject:science:computing-ai-information",
+        "b": "subject:consciousness:ray-kurzweil",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e61abe8698be5600",
+          "corpus_web.db · web_scout_facts · orfree-7eb49cd16b5d9ba7"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4209",
+        "a": "subject:consciousness:burroughs",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:803fde7d8e7c0c9e",
+          "corpus_web.db · web_scout_facts · orfree-bb7bfef0aa3cf3b9"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4210",
+        "a": "subject:ancient-history:gaulish",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:eafeb234895c97ee",
+          "corpus_web.db · web_scout_facts · orfree-d9b6e942f5f54472"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -310102,16 +311735,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6772,
-    "micro_corpora": 1203,
-    "sub_corpora": 324,
-    "micro_corpora_promoted": 1484,
-    "sub_corpora_spawned": 309,
-    "topic_splits": 723,
-    "cross_corpus_edges": 4131,
-    "cross_corpus_edges_candidate": 4123,
+    "subjects": 6773,
+    "micro_corpora": 1206,
+    "sub_corpora": 325,
+    "micro_corpora_promoted": 1488,
+    "sub_corpora_spawned": 310,
+    "topic_splits": 725,
+    "cross_corpus_edges": 4145,
+    "cross_corpus_edges_candidate": 4137,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T05:50:37Z"
+    "last_growth_at": "2026-12-26T06:20:38Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -310120,42 +311753,595 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8093,
-    "graded_scout_fact_nodes_added": 8536,
-    "graded_scout_fact_nodes_nested": 8520,
-    "living_collision_links_added": 4074,
+    "living_doctrine_nodes_added": 8098,
+    "graded_scout_fact_nodes_added": 8598,
+    "graded_scout_fact_nodes_nested": 8548,
+    "living_collision_links_added": 4088,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 1:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 12:30 AM ET",
-    "next_scheduled_et": "2026-12-26 1:30 AM ET",
+    "last_pulse_et": "2026-12-26 1:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 1:00 AM ET",
+    "next_scheduled_et": "2026-12-26 2:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_bridges": 13,
+      "new_sub_nodes": 67,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "total_changes": 80,
+      "new_subjects": 4,
+      "micro_corpora_promoted": 4,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 2,
+      "cross_corpus_edges": 14
     },
     "recent_mutations": [
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 25975,
-        "to": 26124
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:deep-history:early-hominins-human-mig-neolithic",
+        "label": "Early Hominins & Human Migrations: Neolithic",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:deep-history:early-hominins-human-mig-paleolithic",
+        "label": "Early Hominins & Human Migrations: Paleolithic",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:sigil:australian",
+        "label": "Australian",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:consciousness:burroughs",
+        "label": "Burroughs",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:ancient-history:gaulish",
+        "label": "Gaulish",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0c33af35b1504b10",
+        "label": "The Parapsychological Association was founded in 1957 and became an affiliated organization of the American Association for the Advancement of Science in 1969, linking parapsycholo",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-434f197d65c63bc3",
+        "label": "Advanced tractography results agree with communication between Global Workspace and Integrated Information consciousness areas",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bb7bfef0aa3cf3b9",
+        "label": "The cut-up city concept in Burroughs' work relates to David Bowie's use of cut-up techniques for songwriting in the 1970s, linking consciousness studies to the music corpus.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a199fff7132739cb",
+        "label": "Islam and magic",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1adfc011ac8d9255",
+        "label": "Rudolf Steiner founded Anthroposophy in the early 20th century and established the first Waldorf school in Stuttgart in 1919, linking his spiritual-scientific model of consciousnes",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7fdfceb4261ab978",
+        "label": "The Devil is linked to the apocrypha-myth corpus via the Book of Enoch (c. 3rd–1st century BCE), an apocryphal text describing the fall of the Watchers and the origin of evil spiri",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-96cab56662a0fdda",
+        "label": "Rudolf Steiner spoke to Theosophists on Nietzsche at the invitation of Count and Countess Brockdorff, and later developed anthroposophy as a spiritual science of consciousness, lin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-9f7a652022019ab0",
+        "label": "Mircea Eliade's 1959 book The Sacred and the Profane analyzes religious consciousness and the experience of the sacred, linking the history of religions to the consciousness corpus",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-92934a3bff9f38b3",
+        "label": "The Treatise on the Resurrection is an ancient Gnostic or quasi-Gnostic Christian text found at Nag Hammadi, Egypt, linking the apocrypha-myth corpus to the ancient-history corpus ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-ba850df6ada1ab6b",
+        "label": "The film They Will Kill You features a Satanic cult, connecting pop culture to apocryphal and occult themes of Satanism.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-066747b70b2f66e5",
+        "label": "The Mind in the Cave — the Cave in the Mind: Altered Consciousness in the Upper Paleolithic",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b4411ebb6c19e121",
+        "label": "The 'Flying Saucer Builder' dataset documents George Adamski's 1950s UFO contactee claims, which directly influenced 1950s pop culture flying saucer imagery and music.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-6b6426af30e7b3ce",
+        "label": "The 2017 New York Times story about AATIP and the Nimitz UFO case links government UFO study to public testimony, bridging confessionals and uap-strangeness corpora.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-e485554c376ff441",
+        "label": "Journalist George Knapp publicized Skinwalker Ranch in northeast Utah through his work with NIDS deputy administrator Colm Kelleher, linking the science corpus to uap-strangeness v",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-dd121fb86c6bde8b",
+        "label": "The Shilpa Shastras are ancient Sanskrit texts that codify temple arts and crafts, including iconography and architectural proportions tied to Hindu religious practice.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-189a0c5522ed28c4",
+        "label": "The Sacred Wisdom and Art of Mandala; Analysis of Plan the Vastu Purusha Mandala and Its effect on the Architectural Structure of Iranian Fire Temples",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-211c7e1c26f6701d",
+        "label": "The SSRN paper on LaVeyan Satanism and literalized self-deification in the Age of AI connects the religion corpus (Satanism) to the consciousness corpus through neurotheological an",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-039adccd22fd7b7f",
+        "label": "Vastu shastra is a traditional Hindu system of architecture described as the \"science of architecture,\" linking the religion corpus to the sacred-geometry corpus through its geomet",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-084b6dcc1a032981",
+        "label": "The Hindu temple page describes the Vastu-purusha-mandala as a yantra used to lay out temple architecture, linking religious architecture to sacred geometry diagrams.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-887ff90028746139",
+        "label": "The SSRN paper on critics of LaVeyan Satanism from a neurotheology perspective connects the religion corpus (Satanism) to the consciousness corpus through the study of religious ex",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1a02c3528500edc0",
+        "label": "Tool's album Lateralus (2001) uses the Fibonacci sequence in the syllable structure of its title track, connecting the music corpus to sacred-geometry concepts of mathematical prop",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-24cf0d1ed329246b",
+        "label": "The academic article 'An Analysis Types of Figurative Languages Found in Linkin Park “One More Light Album” Songs Lyrics' (DOI:10.21111/ijelal.v2i1.5724) links the pop corpus to th",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-69bcff04ce24373a",
+        "label": "Nothing Records released Nine Inch Nails' \"The Downward Spiral\" in 1994, an industrial rock album whose themes of psychological disintegration and self-annihilation parallel the st",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-02d22726320b179f",
+        "label": "The 1998 MMET paper on cross-mode modulation in Schumann resonances measures the Earth-ionosphere cavity at approximately 7.83 Hz, a frequency often mapped in sacred-geometry liter",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7eb49cd16b5d9ba7",
+        "label": "The Dartmouth Summer Research Conference on Artificial Intelligence took place in 1956 and included Ray Solomonoff's \"An Inductive Inference Machine,\" linking the confessionals cor",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-33ea32cce0bf155c",
+        "label": "‘So slide over here’: the aesthetics of masculinity in late twentieth-century Australian pop music",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bbde7f181eaab29b",
+        "label": "Kenneth Arnold's June 24, 1947 'flying saucer' sighting launched modern UAP pop culture and directly inspired 1950s science-fiction films and songs.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a2d30c6c730efad4",
+        "label": "The flying saucer meme originated from Kenneth Arnold's June 24, 1947 Mount Rainier sighting and was codified in pop culture by the 1956 film 'Earth vs. the Flying Saucers', linkin",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a675007b15c8d4b2",
+        "label": "Lo-fi music",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-2a84154cc18cdb0e",
+        "label": "The Brill Encyclopedia of Hermeticism entry on Qabalah (DOI:10.1163/2352-0272_emho_com_021799) documents the Hermetic Order of the Golden Dawn, a 19th-century occult society whose ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b438f1c6339739f5",
+        "label": "Aleister Crowley's Thelema (founded 1904 after the reception of Liber AL vel Legis in Cairo) draws on the ancient Egyptian Book of the Dead and the Stele of Ankh-ef-en-Khonsu (26th",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-bc751ae292108a09",
+        "label": "The grimoire tradition includes the \"Key of Solomon,\" a medieval text on ceremonial magic whose sigils and seals are studied in occult corpus for their symbolic geometry and invoca",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8dc41c9005d6c1a2",
+        "label": "Anton LaVey founded the Church of Satan in San Francisco in 1966, linking the occult corpus to the religion corpus through the establishment of a formal religious organization.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d58a2dc8c768ded2",
+        "label": "Anton LaVey published The Satanic Bible in 1969 as the central religious text of LaVeyan Satanism, linking the occult corpus to the religion corpus through a foundational scripture",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-fa07a3ca47fd751c",
+        "label": "The Coligny calendar, a 2nd-century CE Gaulish bronze inscription discovered near Coligny, France, records a lunisolar year with months such as SAMONIOS and Giamonios, linking anci",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-5d6932de1f411689",
+        "label": "The review of Qumran Cave 4 XVI discusses the Book of Jubilees' 364-day calendar, a text preserved in the Ethiopian Orthodox canon and central to apocryphal chronology.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1d7c9091baac1c2e",
+        "label": "The Dead Sea Scrolls are ancient Jewish biblical manuscripts from the Second Temple period found in the Qumran Caves, linking the ancient-history corpus to the apocrypha-myth corpu",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d9b6e942f5f54472",
+        "label": "A phylogenetic chronology of ancient Gaulish, Celtic, and Indo-European languages uses computational phylogenetics to date the divergence of Celtic languages, connecting ancient-hi",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0704b4359c47fb21",
+        "label": "The Qumran Cave 4 XVI Calendrical Texts include the 364-day solar calendar used by the Qumran community, which is structurally comparable to the 360-day prophetic year and sacred-g",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-1dc87ed7215ef002",
+        "label": "Gaulish is an ancient Celtic language attested in inscriptions from the 3rd century BCE to the 2nd century CE, linking linguistic analysis to the ancient-history corpus through epi",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-562ae0b227f2b3bc",
+        "label": "Qumran, excavated after the 1947 discovery of the Dead Sea Scrolls, yielded nearly 900 Second Temple-period manuscripts, linking the ancient-history site to the apocrypha-myth corp",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-7bbbb540aca28e02",
+        "label": "Samhain is linked to the month name SAMON or SAMONIOS on the Gaulish Coligny calendar from the 2nd century CE, connecting the ancient Celtic festival to an inscribed archaeological",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8168416f2539dda7",
+        "label": "In Plato's Cratylus, the etymology of Athena's name is derived from Atheonóa meaning \"god's mind (nous),\" linking the ancient-history corpus to the religion corpus through Greek ph",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-96c99330d99b5e36",
+        "label": "The Dead Sea Scrolls, discovered in the Qumran Caves between 1947 and 1956, include apocryphal works such as the Book of Enoch and Jubilees, creating a direct ancient-history to ap",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a1e0e6d0b9756ad9",
+        "label": "Qumran is the settlement nearest to the Qumran Caves where the Dead Sea Scrolls were hidden, linking the ancient-history corpus to the apocrypha-myth corpus through the archaeologi",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-a4a90ee9c794d123",
+        "label": "Plato evinces a belief in the theory of reincarnation in multiple dialogues such as the Phaedo and Timaeus, linking the ancient-history corpus to the religion corpus through classi",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-dfd4d41744e47d5f",
+        "label": "The Hindu calendar's lunar-solar intercalation system, codified in texts like the Surya Siddhanta (4th-5th century CE), underpins the dating of ancient Indian religious festivals a",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-d5e34887009618d5",
+        "label": "The article analyzes the Vastu Purusha Mandala and its effect on Iranian Fire Temples, connecting the religion corpus (Zoroastrianism) to the sacred-geometry corpus through mandala",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-04693c5327e943ff",
+        "label": "Spatial Navigation Game in EEG-integrated VR for Screening Cognitive Impairment: Protocol for Feasibility and Pilot Study (Preprint)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-77c1363e49cddd57",
+        "label": "List of video game genres",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f2dbaceb1bdf57b9",
+        "label": "Artificial intelligence in video games",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-01ffb17833dbbadb",
+        "label": "The Watergate scandal page documents the release of the \"Smoking Gun\" tape on August 5, 1974, in which Nixon ordered the CIA to halt the FBI's investigation, a recorded confession ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-464c7e09716379d0",
+        "label": "Psychology of religion",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-399355cfb01a93ff",
+        "label": "Confession as an Instrument of Church Discipline: A Study of Catholic and Lutheran Confessional Manuals from the 16th and 17th Centuries",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-96688a5aea82860c",
+        "label": "Millennials",
+        "tier": null,
+        "value": null
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:subject:deep-history:early-hominins-human-mig-neolithic",
+      "node:subject:deep-history:early-hominins-human-mig-paleolithic",
+      "node:subject:sigil:australian",
+      "node:subject:consciousness:burroughs",
+      "node:subject:ancient-history:gaulish",
+      "node:scout:orfree-0c33af35b1504b10",
+      "node:scout:odm-434f197d65c63bc3",
+      "node:scout:orfree-bb7bfef0aa3cf3b9",
+      "node:scout:odm-a199fff7132739cb",
+      "node:scout:orfree-1adfc011ac8d9255",
+      "node:scout:orfree-7fdfceb4261ab978",
+      "node:scout:orfree-96cab56662a0fdda",
+      "node:scout:orfree-9f7a652022019ab0",
+      "node:scout:orfree-92934a3bff9f38b3",
+      "node:scout:orfree-ba850df6ada1ab6b",
+      "node:scout:odm-066747b70b2f66e5",
+      "node:scout:orfree-b4411ebb6c19e121",
+      "node:scout:orfree-6b6426af30e7b3ce",
+      "node:scout:orfree-e485554c376ff441",
+      "node:scout:orfree-dd121fb86c6bde8b",
+      "node:scout:odm-189a0c5522ed28c4",
+      "node:scout:orfree-211c7e1c26f6701d",
+      "node:scout:orfree-039adccd22fd7b7f",
+      "node:scout:orfree-084b6dcc1a032981",
+      "node:scout:orfree-887ff90028746139",
+      "node:scout:orfree-1a02c3528500edc0",
+      "node:scout:orfree-24cf0d1ed329246b",
+      "node:scout:orfree-69bcff04ce24373a",
+      "node:scout:orfree-02d22726320b179f",
+      "node:scout:orfree-7eb49cd16b5d9ba7",
+      "node:scout:odm-33ea32cce0bf155c",
+      "node:scout:orfree-bbde7f181eaab29b",
+      "node:scout:orfree-a2d30c6c730efad4",
+      "node:scout:odm-a675007b15c8d4b2",
+      "node:scout:orfree-2a84154cc18cdb0e",
+      "node:scout:orfree-b438f1c6339739f5",
+      "node:scout:orfree-bc751ae292108a09",
+      "node:scout:orfree-8dc41c9005d6c1a2",
+      "node:scout:orfree-d58a2dc8c768ded2",
+      "node:scout:orfree-fa07a3ca47fd751c",
+      "node:scout:orfree-5d6932de1f411689",
+      "node:scout:orfree-1d7c9091baac1c2e",
+      "node:scout:orfree-d9b6e942f5f54472",
+      "node:scout:orfree-0704b4359c47fb21",
+      "node:scout:orfree-1dc87ed7215ef002",
+      "node:scout:orfree-562ae0b227f2b3bc",
+      "node:scout:orfree-7bbbb540aca28e02",
+      "node:scout:orfree-8168416f2539dda7",
+      "node:scout:orfree-96c99330d99b5e36",
+      "node:scout:orfree-a1e0e6d0b9756ad9",
+      "node:scout:orfree-a4a90ee9c794d123",
+      "node:scout:orfree-dfd4d41744e47d5f",
+      "node:scout:orfree-d5e34887009618d5",
+      "node:scout:odm-04693c5327e943ff",
+      "node:scout:odm-77c1363e49cddd57",
+      "node:scout:odm-f2dbaceb1bdf57b9",
+      "node:scout:orfree-01ffb17833dbbadb",
+      "node:scout:odm-464c7e09716379d0",
+      "node:scout:odm-399355cfb01a93ff",
+      "node:scout:odm-96688a5aea82860c",
+      "node:scout:odm-9cdead453c872a36",
+      "node:scout:odm-cd8f40f9869440f2",
+      "node:scout:orfree-189fe61a34e14c09",
+      "node:scout:orfree-1c55778a898f0a62",
+      "node:scout:orfree-c0af72228bba30d7",
+      "node:scout:orfree-23a3ae8d8579b016",
+      "node:scout:orfree-72498c678d6d187a",
+      "link:subject:deep-history:early-hominins-human-mig-neolithic|subject:ancient-history:the-southeastern-ceremonial|cross-corpus collision",
+      "link:subject:deep-history:early-hominins-human-mig-paleolithic|subject:science:radiocarbon-dating|cross-corpus collision",
+      "link:subject:deep-history:early-hominins-human-mig-neolithic|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:deep-history:early-hominins-human-mig-paleolithic|subject:consciousness:altered-states-psychedel-consciousness|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-religion|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+      "link:subject:ancient-history:the-book|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+      "link:subject:uap-strangeness:the-wikipedia-flying-object|sigil:event/2|cross-corpus collision",
+      "link:subject:sacred-geometry:sacred-architecture-temples|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
+      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:history:the-alchemy|cross-corpus collision",
+      "link:subject:high-strangeness:the-church-committee|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
+      "link:subject:science:computing-ai-information|subject:consciousness:ray-kurzweil|cross-corpus collision",
+      "link:subject:consciousness:burroughs|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:ancient-history:gaulish|subject:science:the-drake-equation|cross-corpus collision"
+    ],
+    "note": "80 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
