@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T09:00:12Z",
-  "generated_at_et": "2026-12-26 4:00 AM ET",
+  "generated_at_utc": "2026-12-26T09:30:04Z",
+  "generated_at_et": "2026-12-26 4:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ddb75377a63ccc21ad94578b0432eccf631da0dab31af28db9370e9cce30c9e0",
+    "corpus_web.db": "6cb188db4d28c25e80bc27be3d3e7217499c2e2520dca69f1955f97fe01f0ce2",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26131,
-    "web_candidates_ungraded": 8256,
+    "web_candidates_ungraded": 8249,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1614
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T08:32:47Z",
-    "web_scout_facts_total": 8627,
-    "web_scout_facts_graded": 8626,
+    "web_scout_facts_total": 8631,
+    "web_scout_facts_graded": 8630,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88396,6 +88396,46 @@
       "graded_at": "2026-12-26T08:20:34Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
+    },
+    {
+      "id": "bcnd-9ebeae0a28861fe4",
+      "title": "Hop-2 bridge 'Woody Guthrie' links to 'Robert Johnson' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T09:08:05Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Woody_Guthrie"
+    },
+    {
+      "id": "bcnd-15ca305b3c7ac08c",
+      "title": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T09:08:05Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+    },
+    {
+      "id": "bcnd-93765914d64542de",
+      "title": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T09:08:05Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+    },
+    {
+      "id": "bcnd-7d4aaca169b646ac",
+      "title": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T09:19:41Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour"
     }
   ],
   "recent_candidates": [
@@ -88741,7 +88781,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12825,
+      "nodes": 12829,
       "cells": 973,
       "links": 4170,
       "cross_links": 4076,
@@ -88756,7 +88796,7 @@
         "silas": 216,
         "science": 897,
         "history": 341,
-        "music": 1691,
+        "music": 1695,
         "sigil": 851,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -125236,7 +125276,10 @@
           "scout:orfree-24cf0d1ed329246b",
           "scout:orfree-69bcff04ce24373a",
           "scout:bcnd-736c09340c8efb2f",
-          "scout:bcnd-8ced1c89a21e26ca"
+          "scout:bcnd-8ced1c89a21e26ca",
+          "scout:bcnd-15ca305b3c7ac08c",
+          "scout:bcnd-93765914d64542de",
+          "scout:bcnd-7d4aaca169b646ac"
         ]
       },
       {
@@ -131166,7 +131209,8 @@
           "scout:bcnd-41a6ee635025945c",
           "scout:bcnd-881696ba83782174",
           "scout:bcnd-a347a0cc974c59bd",
-          "scout:bcnd-8c841df8fb95fcba"
+          "scout:bcnd-8c841df8fb95fcba",
+          "scout:bcnd-9ebeae0a28861fe4"
         ]
       },
       {
@@ -204567,6 +204611,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-8c841df8fb95fcba",
         "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-9ebeae0a28861fe4",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Woody Guthrie' links to 'Robert Johnson' on Wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-9ebeae0a28861fe4",
+        "url": "https://en.wikipedia.org/wiki/Woody_Guthrie"
+      },
+      {
+        "id": "scout:bcnd-15ca305b3c7ac08c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-15ca305b3c7ac08c",
+        "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+      },
+      {
+        "id": "scout:bcnd-93765914d64542de",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-93765914d64542de",
+        "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+      },
+      {
+        "id": "scout:bcnd-7d4aaca169b646ac",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-7d4aaca169b646ac",
+        "url": "https://en.wikipedia.org/wiki/Beautiful_Monsters_Tour"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -312777,7 +312865,7 @@
     "cross_corpus_edges": 4170,
     "cross_corpus_edges_candidate": 4162,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T08:50:55Z"
+    "last_growth_at": "2026-12-26T09:21:01Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -312787,23 +312875,23 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8109,
-    "graded_scout_fact_nodes_added": 8623,
-    "graded_scout_fact_nodes_nested": 8607,
+    "graded_scout_fact_nodes_added": 8627,
+    "graded_scout_fact_nodes_nested": 8611,
     "living_collision_links_added": 4112,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 4:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 3:30 AM ET",
-    "next_scheduled_et": "2026-12-26 4:30 AM ET",
+    "last_pulse_et": "2026-12-26 4:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 4:00 AM ET",
+    "next_scheduled_et": "2026-12-26 5:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 4,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
@@ -312812,16 +312900,45 @@
     },
     "recent_mutations": [
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 26124,
-        "to": 26131
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-9ebeae0a28861fe4",
+        "label": "Hop-2 bridge 'Woody Guthrie' links to 'Robert Johnson' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-15ca305b3c7ac08c",
+        "label": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-93765914d64542de",
+        "label": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-7d4aaca169b646ac",
+        "label": "Wikipedia 'Beautiful Monsters Tour' (linked from 'Marilyn Manson') lists/links 'Nine Inch Nails'",
+        "tier": null,
+        "value": null
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:scout:bcnd-9ebeae0a28861fe4",
+      "node:scout:bcnd-15ca305b3c7ac08c",
+      "node:scout:bcnd-93765914d64542de",
+      "node:scout:bcnd-7d4aaca169b646ac"
+    ],
+    "note": "4 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
