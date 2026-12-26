@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T12:00:20Z",
-  "generated_at_et": "2026-12-26 7:00 AM ET",
+  "generated_at_utc": "2026-12-26T12:30:07Z",
+  "generated_at_et": "2026-12-26 7:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "0dcb47317a20dd98031ed0258bff456c6b9f44646aa687bda434c08aa5917117",
+    "corpus_web.db": "1fd2ab976c280fe5f68ff064183051d69c4ff46c65decef9401cf08b4a985d77",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26206,
-    "web_candidates_ungraded": 8271,
+    "web_candidates_ungraded": 8175,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1620
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T09:48:32Z",
-    "web_scout_facts_total": 8652,
-    "web_scout_facts_graded": 8651,
+    "web_scout_facts_total": 8656,
+    "web_scout_facts_graded": 8655,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88649,6 +88649,46 @@
       "graded_at": "2026-12-26T11:51:14Z",
       "status": "graded",
       "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
+    },
+    {
+      "id": "bcnd-e9c401b2aaeec26f",
+      "title": "Hop-2 bridge 'Faith No More' links to 'Slipknot (band)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T12:10:38Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Faith_No_More"
+    },
+    {
+      "id": "bcnd-1d77878f13965ecf",
+      "title": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T12:10:38Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+    },
+    {
+      "id": "bcnd-ebc05df8a1f9aea8",
+      "title": "Hop-2 bridge 'Brian Yale' links to 'Yourself or Someone Like You' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T12:17:34Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Brian_Yale"
+    },
+    {
+      "id": "bcnd-142cd544c4f98303",
+      "title": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T12:24:17Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q42493"
     }
   ],
   "recent_candidates": [
@@ -88994,7 +89034,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12857,
+      "nodes": 12861,
       "cells": 980,
       "links": 4175,
       "cross_links": 4081,
@@ -89009,8 +89049,8 @@
         "silas": 216,
         "science": 898,
         "history": 350,
-        "music": 1698,
-        "sigil": 854,
+        "music": 1701,
+        "sigil": 855,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
@@ -89677,7 +89717,8 @@
           "subject:sigil:run-tour",
           "subject:sigil:australian",
           "subject:sigil:lo-fi-music",
-          "subject:sigil:music"
+          "subject:sigil:music",
+          "scout:bcnd-142cd544c4f98303"
         ]
       },
       {
@@ -125501,7 +125542,9 @@
           "scout:bcnd-15ca305b3c7ac08c",
           "scout:bcnd-93765914d64542de",
           "scout:bcnd-7d4aaca169b646ac",
-          "scout:bcnd-41ecb09cd9325aca"
+          "scout:bcnd-41ecb09cd9325aca",
+          "scout:bcnd-1d77878f13965ecf",
+          "scout:bcnd-ebc05df8a1f9aea8"
         ]
       },
       {
@@ -145739,7 +145782,8 @@
           "scout:bcnd-b9a6d8e5fd2889fa",
           "scout:bcnd-d3e5303d7d5d2cb8",
           "scout:bcnd-2f2264404fb9c48e",
-          "scout:bcnd-e5f02f558b90d65f"
+          "scout:bcnd-e5f02f558b90d65f",
+          "scout:bcnd-e9c401b2aaeec26f"
         ]
       },
       {
@@ -205063,6 +205107,39 @@
         "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da"
       },
       {
+        "id": "scout:bcnd-e9c401b2aaeec26f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Faith No More' links to 'Slipknot (band)' on Wikipedia",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e9c401b2aaeec26f",
+        "url": "https://en.wikipedia.org/wiki/Faith_No_More"
+      },
+      {
+        "id": "scout:bcnd-1d77878f13965ecf",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-1d77878f13965ecf",
+        "url": "https://en.wikipedia.org/wiki/Mechanical_Animals_Tour"
+      },
+      {
+        "id": "scout:bcnd-ebc05df8a1f9aea8",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Brian Yale' links to 'Yourself or Someone Like You' on Wikipedia",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ebc05df8a1f9aea8",
+        "url": "https://en.wikipedia.org/wiki/Brian_Yale"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -218239,6 +218316,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-a17aa6f3e947a22e",
         "url": "https://en.wikipedia.org/wiki/Background_music"
+      },
+      {
+        "id": "scout:bcnd-142cd544c4f98303",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-142cd544c4f98303",
+        "url": "https://www.wikidata.org/wiki/Q42493"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -313490,7 +313578,7 @@
     "cross_corpus_edges": 4175,
     "cross_corpus_edges_candidate": 4167,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T11:51:29Z"
+    "last_growth_at": "2026-12-26T12:21:30Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -313500,23 +313588,23 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8117,
-    "graded_scout_fact_nodes_added": 8647,
-    "graded_scout_fact_nodes_nested": 8632,
+    "graded_scout_fact_nodes_added": 8651,
+    "graded_scout_fact_nodes_nested": 8635,
     "living_collision_links_added": 4117,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 7:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 6:30 AM ET",
-    "next_scheduled_et": "2026-12-26 7:30 AM ET",
+    "last_pulse_et": "2026-12-26 7:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 7:00 AM ET",
+    "next_scheduled_et": "2026-12-26 8:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 1,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 4,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
@@ -313527,16 +313615,43 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-bd7d042cb5c66294",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Alessandro Cortini' (2005–2008-12)",
+        "id": "node:scout:bcnd-e9c401b2aaeec26f",
+        "label": "Hop-2 bridge 'Faith No More' links to 'Slipknot (band)' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-1d77878f13965ecf",
+        "label": "Wikipedia 'Mechanical Animals Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-ebc05df8a1f9aea8",
+        "label": "Hop-2 bridge 'Brian Yale' links to 'Yourself or Someone Like You' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-142cd544c4f98303",
+        "label": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
         "tier": null,
         "value": null
       }
     ],
     "changed_ids": [
-      "node:scout:bcnd-bd7d042cb5c66294"
+      "node:scout:bcnd-e9c401b2aaeec26f",
+      "node:scout:bcnd-1d77878f13965ecf",
+      "node:scout:bcnd-ebc05df8a1f9aea8",
+      "node:scout:bcnd-142cd544c4f98303"
     ],
-    "note": "1 real change(s) since the previous snapshot.",
+    "note": "4 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -314078,6 +314193,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-21T09:18:29Z"
+      },
+      {
+        "id": "cell-echo-bcnd-142cd544c4f98303",
+        "corpus": "pop",
+        "title": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://www.wikidata.org/wiki/Q42493",
+        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-14b01a0ef5858a9d",
@@ -314997,16 +315122,6 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=music | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-b9d3e40454e15895",
-        "corpus": "music",
-        "title": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various celebrities such as Beyoncé, Lea Michele, Jim Carrey, Jared Leto, and Kevin Spacey for the 25th Annual Elton John AIDS Foundation Academy Award Party, a fundraiser for HIV/AIDS healthcare.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
@@ -316120,6 +316235,16 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
+        "id": "cell-echo-orfree-4db1974062664184",
+        "corpus": "music",
+        "title": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a 2014 St. Louis Post-Dispatch analysis closely resembles the ostinato in the 2008 song 'Joyful Noise' by the Christian rap artist Flame.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://www.wikidata.org/wiki/Q42493",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=music | lead=bcnd-142cd544c4f98303 | snippet=Katy Perry is an American singer, songwriter, and television personality",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-5216c4911e7c35d5",
         "corpus": "religion",
         "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in December 1945, includes the Gospel of Philip and the Apocryphon of John, linking the religion corpus to apocrypha-myth.",
@@ -316928,16 +317053,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-e79cd748572c579c | snippet=In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others",
         "created_at": "2026-12-23T10:16:35Z"
-      },
-      {
-        "id": "cell-echo-orfree-e1ff341b7249d38f",
-        "corpus": "music",
-        "title": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=ancient-history | lead=bcnd-89a276ae608ef415 | snippet=\"Dark Horse\" combines the genres of trap, hip hop, pop-rap and electropop, replicating what has been described as a \"Southern rap-techno mashup\", and is heavily influenced by witch house: an underground electronic music genre that features occult themes, trap drums, and the heavy bass lines featured",
-        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-e5c180c37d7005fa",
@@ -317762,6 +317877,16 @@
         "matched_term": "samuel liddell"
       },
       {
+        "id": "bond-2d6f9efd903a",
+        "from_cell": "cell-echo-orfree-4db1974062664184",
+        "to_cell": "cell-echo-bcnd-142cd544c4f98303",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.5429,
+        "evidence_quote": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a",
+        "matched_term": "katy perry"
+      },
+      {
         "id": "bond-2d9ea4c0ba45",
         "from_cell": "cell-echo-orfree-0c707f22d51c453d",
         "to_cell": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
@@ -317942,13 +318067,13 @@
         "matched_term": "stanford research"
       },
       {
-        "id": "bond-38131760e825",
-        "from_cell": "cell-echo-bcnd-b9d3e40454e15895",
+        "id": "bond-37c736981e2f",
+        "from_cell": "cell-echo-bcnd-142cd544c4f98303",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
         "tier": "ASSERTED",
-        "score": 0.5395,
-        "evidence_quote": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various",
+        "score": 0.5476,
+        "evidence_quote": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
         "matched_term": "katy perry"
       },
       {
@@ -319360,16 +319485,6 @@
         "score": 0.6395,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded",
         "matched_term": "stargate project"
-      },
-      {
-        "id": "bond-9e0847795e14",
-        "from_cell": "cell-echo-orfree-e1ff341b7249d38f",
-        "to_cell": "cell-echo-bcnd-89a276ae608ef415",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.8295,
-        "evidence_quote": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
-        "matched_term": "katy perry"
       },
       {
         "id": "bond-9e418348cd26",
@@ -321508,24 +321623,24 @@
           "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a"
         ],
         "echo_cells": [
+          "cell-echo-bcnd-142cd544c4f98303",
           "cell-echo-bcnd-491788a91a5564dc",
           "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-8ed6a58aa158412b",
           "cell-echo-bcnd-b8355259732db5b6",
-          "cell-echo-bcnd-b9d3e40454e15895",
-          "cell-echo-orfree-e1ff341b7249d38f",
+          "cell-echo-orfree-4db1974062664184",
           "cell-echo-orfree-f752fbaea74b0da7"
         ],
         "rung_bond_ids": [
+          "bond-37c736981e2f",
           "bond-c2a37124497e",
           "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
           "bond-d2b7ece70bfc",
           "bond-b138c3312939",
-          "bond-38131760e825",
-          "bond-714d8e03fcda",
-          "bond-9e0847795e14"
+          "bond-2d6f9efd903a",
+          "bond-714d8e03fcda"
         ]
       },
       {
