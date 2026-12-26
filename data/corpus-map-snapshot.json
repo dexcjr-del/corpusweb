@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T08:00:33Z",
-  "generated_at_et": "2026-12-26 3:00 AM ET",
+  "generated_at_utc": "2026-12-26T08:30:21Z",
+  "generated_at_et": "2026-12-26 3:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "f08826d9f318696c31cd4aa7e3f08ceb23dca2e37bbedf6c935ecc7c86f13cfa",
+    "corpus_web.db": "9c9a66fe326dd7db526e6014d5818363550cef9b9c9156d11961c2731e321abf",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 1614
     },
     "web_candidates_latest_ingest_utc": "2026-12-26T05:47:24Z",
-    "web_scout_facts_total": 8624,
-    "web_scout_facts_graded": 8623,
+    "web_scout_facts_total": 8627,
+    "web_scout_facts_graded": 8626,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -88366,6 +88366,36 @@
       "graded_at": "2026-12-26T07:18:49Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/One_More_Light_World_Tour"
+    },
+    {
+      "id": "bcnd-e5f02f558b90d65f",
+      "title": "Hop-2 bridge 'Rage Against the Machine' links to 'Slipknot (band)' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T08:20:34Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+    },
+    {
+      "id": "bcnd-8ced1c89a21e26ca",
+      "title": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T08:20:34Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/One_Assassination_Under_God_Tour"
+    },
+    {
+      "id": "bcnd-8c841df8fb95fcba",
+      "title": "Hop-2 bridge 'Nirvana (band)' links to 'Eminem' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T08:20:34Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
     }
   ],
   "recent_candidates": [
@@ -88711,7 +88741,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12822,
+      "nodes": 12825,
       "cells": 973,
       "links": 4170,
       "cross_links": 4076,
@@ -88726,7 +88756,7 @@
         "silas": 216,
         "science": 897,
         "history": 341,
-        "music": 1688,
+        "music": 1691,
         "sigil": 851,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -125205,7 +125235,8 @@
           "scout:orfree-1a02c3528500edc0",
           "scout:orfree-24cf0d1ed329246b",
           "scout:orfree-69bcff04ce24373a",
-          "scout:bcnd-736c09340c8efb2f"
+          "scout:bcnd-736c09340c8efb2f",
+          "scout:bcnd-8ced1c89a21e26ca"
         ]
       },
       {
@@ -131134,7 +131165,8 @@
           "scout:bcnd-0d2dd497de8e7da3",
           "scout:bcnd-41a6ee635025945c",
           "scout:bcnd-881696ba83782174",
-          "scout:bcnd-a347a0cc974c59bd"
+          "scout:bcnd-a347a0cc974c59bd",
+          "scout:bcnd-8c841df8fb95fcba"
         ]
       },
       {
@@ -145418,7 +145450,8 @@
           "scout:bcnd-528daabe531785cc",
           "scout:bcnd-b9a6d8e5fd2889fa",
           "scout:bcnd-d3e5303d7d5d2cb8",
-          "scout:bcnd-2f2264404fb9c48e"
+          "scout:bcnd-2f2264404fb9c48e",
+          "scout:bcnd-e5f02f558b90d65f"
         ]
       },
       {
@@ -204501,6 +204534,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-86a688880f535381",
         "url": "https://en.wikipedia.org/wiki/One_More_Light_World_Tour"
+      },
+      {
+        "id": "scout:bcnd-e5f02f558b90d65f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Rage Against the Machine' links to 'Slipknot (band)' on Wikipedia",
+        "parent": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e5f02f558b90d65f",
+        "url": "https://en.wikipedia.org/wiki/Rage_Against_the_Machine"
+      },
+      {
+        "id": "scout:bcnd-8ced1c89a21e26ca",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8ced1c89a21e26ca",
+        "url": "https://en.wikipedia.org/wiki/One_Assassination_Under_God_Tour"
+      },
+      {
+        "id": "scout:bcnd-8c841df8fb95fcba",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Nirvana (band)' links to 'Eminem' on Wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-8c841df8fb95fcba",
+        "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -312711,7 +312777,7 @@
     "cross_corpus_edges": 4170,
     "cross_corpus_edges_candidate": 4162,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T07:50:49Z"
+    "last_growth_at": "2026-12-26T08:20:51Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -312721,32 +312787,61 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8109,
-    "graded_scout_fact_nodes_added": 8620,
-    "graded_scout_fact_nodes_nested": 8604,
+    "graded_scout_fact_nodes_added": 8623,
+    "graded_scout_fact_nodes_nested": 8607,
     "living_collision_links_added": 4112,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 3:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 2:30 AM ET",
-    "next_scheduled_et": "2026-12-26 3:30 AM ET",
+    "last_pulse_et": "2026-12-26 3:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 3:00 AM ET",
+    "next_scheduled_et": "2026-12-26 4:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 3,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0,
+      "total_changes": 3,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-e5f02f558b90d65f",
+        "label": "Hop-2 bridge 'Rage Against the Machine' links to 'Slipknot (band)' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-8ced1c89a21e26ca",
+        "label": "Wikipedia 'One Assassination Under God Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-8c841df8fb95fcba",
+        "label": "Hop-2 bridge 'Nirvana (band)' links to 'Eminem' on Wikipedia",
+        "tier": null,
+        "value": null
+      }
+    ],
+    "changed_ids": [
+      "node:scout:bcnd-e5f02f558b90d65f",
+      "node:scout:bcnd-8ced1c89a21e26ca",
+      "node:scout:bcnd-8c841df8fb95fcba"
+    ],
+    "note": "3 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
