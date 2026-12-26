@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T10:47:33Z",
-  "generated_at_et": "2026-12-26 5:47 AM ET",
+  "generated_at_utc": "2026-12-26T11:00:10Z",
+  "generated_at_et": "2026-12-26 6:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "6e69f6dd6093cad4f875f83e928a7358f18d44085f01671311185a388805558a",
+    "corpus_web.db": "c90110892c4c7d8a1712ea752f5b5ea21ff202ad16b489da47f4bf41cbe874da",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26206,
-    "web_candidates_ungraded": 8095,
+    "web_candidates_ungraded": 8299,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -313468,7 +313468,7 @@
     "cross_corpus_edges": 4175,
     "cross_corpus_edges_candidate": 4167,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T10:41:11Z"
+    "last_growth_at": "2026-12-26T10:51:15Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -313484,136 +313484,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 5:47 AM ET",
-    "previous_snapshot_et": "2026-12-26 5:30 AM ET",
-    "next_scheduled_et": "2026-12-26 6:00 AM ET",
+    "last_pulse_et": "2026-12-26 6:00 AM ET",
+    "previous_snapshot_et": "2026-12-26 5:47 AM ET",
+    "next_scheduled_et": "2026-12-26 6:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 5,
-      "new_sub_nodes": 7,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 12,
-      "new_subjects": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 5
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:the-inquisition",
-        "label": "The Inquisition",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-099c978c5c78c2fb",
-        "label": "The JSTOR book chapter \"Even More Trouble\" discusses apocryphal Acts of the Apostles traditions, linking the apocrypha-myth corpus to the religion corpus through early Christian no",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d6ede6517c0e0413",
-        "label": "William Phips established the Court of Oyer and Terminer in 1692 that conducted the Salem witch trials, linking colonial governance to religious persecution and apocryphal narrativ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-7919b23fdf0341bb",
-        "label": "Mircea Eliade's 1954 book The Myth of the Eternal Return analyzes archaic religious consciousness and the myth of eternal return, linking religious studies to the study of consciou",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f7fb9367e38b0931",
-        "label": "The Minnesota Study of Twins Reared Apart, initiated by Thomas J. Bouchard Jr. at the University of Minnesota in 1979, separated identical twins to study nature versus nurture, pro",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f250515075c74bd2",
-        "label": "Leonardo da Pisa (Fibonacci, c. 1170–c. 1250) popularized Arabic numerals and base-10 positional notation in 13th-century Europe; his Liber Abaci (1202) introduced the Fibonacci se",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-091490560f957482",
-        "label": "The Inquisition's use of torture to extract confessions from heretics, codified in Pope Innocent IV's 1252 papal bull Ad extirpanda, links institutional religious violence to the p",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:the-inquisition|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-mormon-william-cites|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:golden-ratio-fibonacci|music:motif/persona-death|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:nature|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:high-strangeness:the-inquisition",
-      "node:scout:orfree-099c978c5c78c2fb",
-      "node:scout:orfree-d6ede6517c0e0413",
-      "node:scout:orfree-7919b23fdf0341bb",
-      "node:scout:orfree-f7fb9367e38b0931",
-      "node:scout:orfree-f250515075c74bd2",
-      "node:scout:orfree-091490560f957482",
-      "link:subject:high-strangeness:the-inquisition|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-book-aleister-thelem-religion|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william-cites|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:sacred-geometry:golden-ratio-fibonacci|music:motif/persona-death|cross-corpus collision",
-      "link:subject:science:nature|subject:high-strangeness:the-dead-sea|cross-corpus collision"
-    ],
-    "note": "12 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -314155,6 +314045,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-21T09:18:29Z"
+      },
+      {
+        "id": "cell-echo-bcnd-142cd544c4f98303",
+        "corpus": "unassigned",
+        "title": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://www.wikidata.org/wiki/Q42493",
+        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-14b01a0ef5858a9d",
@@ -315074,16 +314974,6 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=music | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
-      },
-      {
-        "id": "cell-echo-bcnd-b9d3e40454e15895",
-        "corpus": "music",
-        "title": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various celebrities such as Beyoncé, Lea Michele, Jim Carrey, Jared Leto, and Kevin Spacey for the 25th Annual Elton John AIDS Foundation Academy Award Party, a fundraiser for HIV/AIDS healthcare.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
@@ -316197,6 +316087,16 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
+        "id": "cell-echo-orfree-4db1974062664184",
+        "corpus": "music",
+        "title": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a 2014 St. Louis Post-Dispatch analysis closely resembles the ostinato in the 2008 song 'Joyful Noise' by the Christian rap artist Flame.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://www.wikidata.org/wiki/Q42493",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=music | lead=bcnd-142cd544c4f98303 | snippet=Katy Perry is an American singer, songwriter, and television personality",
+        "created_at": "2026-12-22T10:14:43Z"
+      },
+      {
         "id": "cell-echo-orfree-5216c4911e7c35d5",
         "corpus": "religion",
         "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in December 1945, includes the Gospel of Philip and the Apocryphon of John, linking the religion corpus to apocrypha-myth.",
@@ -317005,16 +316905,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-e79cd748572c579c | snippet=In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others",
         "created_at": "2026-12-23T10:16:35Z"
-      },
-      {
-        "id": "cell-echo-orfree-e1ff341b7249d38f",
-        "corpus": "music",
-        "title": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=ancient-history | lead=bcnd-89a276ae608ef415 | snippet=\"Dark Horse\" combines the genres of trap, hip hop, pop-rap and electropop, replicating what has been described as a \"Southern rap-techno mashup\", and is heavily influenced by witch house: an underground electronic music genre that features occult themes, trap drums, and the heavy bass lines featured",
-        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-e5c180c37d7005fa",
@@ -317839,6 +317729,16 @@
         "matched_term": "samuel liddell"
       },
       {
+        "id": "bond-2d6f9efd903a",
+        "from_cell": "cell-echo-orfree-4db1974062664184",
+        "to_cell": "cell-echo-bcnd-142cd544c4f98303",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5286,
+        "evidence_quote": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a",
+        "matched_term": "katy perry"
+      },
+      {
         "id": "bond-2d9ea4c0ba45",
         "from_cell": "cell-echo-orfree-0c707f22d51c453d",
         "to_cell": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
@@ -318019,13 +317919,13 @@
         "matched_term": "stanford research"
       },
       {
-        "id": "bond-38131760e825",
-        "from_cell": "cell-echo-bcnd-b9d3e40454e15895",
+        "id": "bond-37c736981e2f",
+        "from_cell": "cell-echo-bcnd-142cd544c4f98303",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5395,
-        "evidence_quote": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various",
+        "tier": "CANDIDATE",
+        "score": 0.55,
+        "evidence_quote": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
         "matched_term": "katy perry"
       },
       {
@@ -319437,16 +319337,6 @@
         "score": 0.6395,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded",
         "matched_term": "stargate project"
-      },
-      {
-        "id": "bond-9e0847795e14",
-        "from_cell": "cell-echo-orfree-e1ff341b7249d38f",
-        "to_cell": "cell-echo-bcnd-89a276ae608ef415",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.8295,
-        "evidence_quote": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
-        "matched_term": "katy perry"
       },
       {
         "id": "bond-9e418348cd26",
@@ -321585,24 +321475,24 @@
           "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a"
         ],
         "echo_cells": [
+          "cell-echo-bcnd-142cd544c4f98303",
           "cell-echo-bcnd-491788a91a5564dc",
           "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-8ed6a58aa158412b",
           "cell-echo-bcnd-b8355259732db5b6",
-          "cell-echo-bcnd-b9d3e40454e15895",
-          "cell-echo-orfree-e1ff341b7249d38f",
+          "cell-echo-orfree-4db1974062664184",
           "cell-echo-orfree-f752fbaea74b0da7"
         ],
         "rung_bond_ids": [
+          "bond-37c736981e2f",
           "bond-c2a37124497e",
           "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
           "bond-d2b7ece70bfc",
           "bond-b138c3312939",
-          "bond-38131760e825",
-          "bond-714d8e03fcda",
-          "bond-9e0847795e14"
+          "bond-2d6f9efd903a",
+          "bond-714d8e03fcda"
         ]
       },
       {
