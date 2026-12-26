@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T15:30:03Z",
-  "generated_at_et": "2026-12-26 10:30 AM ET",
+  "generated_at_utc": "2026-12-26T16:00:04Z",
+  "generated_at_et": "2026-12-26 11:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "368f19248c340a24918a8da5d198ed7a56ce8d1bac061a0352e22553a46ea127",
+    "corpus_web.db": "468b28b157c26ddf032aa37ca8beca5d4a46e640c04df35cb461e358e097ef9f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1059
+          "value": 1060
         },
         {
           "label": "Drill-down nodes",
-          "value": 1290
+          "value": 1291
         }
       ],
-      "candidates_targeted": 3139
+      "candidates_targeted": 3166
     },
     {
       "id": "uap-strangeness",
@@ -1746,13 +1746,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 26384,
-    "web_candidates_ungraded": 8390,
+    "web_candidates_total": 26411,
+    "web_candidates_ungraded": 8441,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
-      "openalex_biblical_science": 721,
+      "openalex_biblical_science": 748,
       "openrouter_free_intake": 7029,
       "oracle_discovery_mission": 10089,
       "owner_research_intake": 10,
@@ -1769,7 +1769,7 @@
       "occult": 2550,
       "technology": 4,
       "consciousness": 2116,
-      "ancient-history": 3139,
+      "ancient-history": 3166,
       "sacred-geometry": 890,
       "apocrypha-myth": 2178,
       "deep-history": 1346,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 1636
     },
-    "web_candidates_latest_ingest_utc": "2026-12-26T15:10:16Z",
-    "web_scout_facts_total": 8699,
-    "web_scout_facts_graded": 8698,
+    "web_candidates_latest_ingest_utc": "2026-12-26T15:51:40Z",
+    "web_scout_facts_total": 8701,
+    "web_scout_facts_graded": 8700,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -89121,9 +89121,299 @@
       "graded_at": "2026-12-26T15:19:17Z",
       "status": "graded",
       "url": "https://doi.org/10.1016/j.jasrep.2022.103449"
+    },
+    {
+      "id": "odm-88d88d6c05dad1a0",
+      "title": "List of archaeoastronomical sites by country",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T15:25:24Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_archaeoastronomical_sites_by_country"
+    },
+    {
+      "id": "bcnd-d97c9e1e72564beb",
+      "title": "Wikipedia 'I Am... Tour (Beyoncé)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour) was the third concert tour by American singer-songwriter Beyoncé, in support of her third studio album, I Am...",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T15:45:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/I_Am..._Tour_%28Beyonc%C3%A9%29"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "oalex-988e33c7bee315eb",
+      "title": "Radiocarbon Dates from the O xford AMS S ystem: A rchaeometry Datelist 35",
+      "url": "https://doi.org/10.1111/arcm.12134",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-d5d03e2eaf8a3b2d",
+      "title": "Stone Axe Technology in Neolithic South India: New Evidence from the Sanganakallu-Kupgal Region, Mideastern Karnataka",
+      "url": "https://doi.org/10.1353/asi.2007.0004",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-9047f891066d05f8",
+      "title": "The Beginnings of Agriculture: The Ancient Near East and North Africa",
+      "url": "https://doi.org/10.1017/chol9780521402156.003",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-085ad8404e5018fa",
+      "title": "Seed morphometrics unravels the evolutionary history of grapevine in France",
+      "url": "https://doi.org/10.1038/s41598-024-72692-6",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-d016040ddcd66cb6",
+      "title": "Ancient mitogenomes from Pre-Pottery Neolithic Central Anatolia and the effects of a Late Neolithic bottleneck in sheep (Ovis aries)",
+      "url": "https://doi.org/10.1126/sciadv.adj0954",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-195d07cb1335c136",
+      "title": "Are civilizations destined to collapse? Lessons from the Mediterranean Bronze Age",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2023.102792",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-22d99c5306ccc537",
+      "title": "Threads of memory: Reviving the ornament of a dead child at the Neolithic village of Ba`ja (Jordan)",
+      "url": "https://doi.org/10.1371/journal.pone.0288075",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-149f93fc27399ac3",
+      "title": "Laser-Aided Profile Measurement and Cluster Analysis of Ceramic Shapes",
+      "url": "https://doi.org/10.1080/00934690.2022.2128549",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-bd05520f0a7cb0be",
+      "title": "Talkin’ About a Revolution. Changes and Continuities in Fruit Use in Southern France From Neolithic to Roman Times Using Archaeobotanical Data (ca. 5,800 BCE – 500 CE)",
+      "url": "https://doi.org/10.3389/fpls.2022.719406",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-cc94d8a0abd478e5",
+      "title": "The Phoenician diaspora in the westernmost Mediterranean: recent discoveries",
+      "url": "https://doi.org/10.15184/aqy.2021.105",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-5fff2dd0e3e9f557",
+      "title": "The New Swedish Cyprus Expedition 2019: Excavations at Hala Sultan Tekke (The Söderberg Expedition)",
+      "url": "https://doi.org/10.30549/opathrom-13-03",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-5197e1e213ddab9a",
+      "title": "Archaeometric studies on the petroglyphs and rock varnish at Kilwa and Sakaka, northern Saudi Arabia",
+      "url": "https://doi.org/10.1111/aae.12167",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-648a85eb274996f5",
+      "title": "Nuragic Pottery from Hala Sultan Tekke: The Cypriot-Sardinian Connection",
+      "url": "https://doi.org/10.1553/aeundl29s231",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-6c115fa0fc677783",
+      "title": "Urban Built Environments in Early 1st Millennium b.c.e. Syro-Anatolia: Results of the Tayinat Archaeological Project, 2004–2016",
+      "url": "https://doi.org/10.1086/705728",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-1c02654301c24c59",
+      "title": "Evolution of the lower Guadalquivir river floodplain during the middle-late Holocene. Geoarchaeology and palaeogeographic reconstruction of the Italica Roman site (SW Spain)",
+      "url": "https://doi.org/10.21701/bolgeomin.129.1.015",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-402611b84def8ea3",
+      "title": "Late Achaemenid and Early Hellenistic Pisidian Material Culture from Düzen Tepe (SW Anatolia)",
+      "url": "https://doi.org/10.11116/herom.6.1.1",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-545a93759ff44636",
+      "title": "West Pontic Diets: A Scientific Framework for Understanding the Durankulak and Varna I Cemeteries, Bulgaria",
+      "url": "https://doi.org/10.24916/iansa.2013.2.2",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-24938a8856193a76",
+      "title": "The New Swedish Cyprus Expedition 2012. Excavations at Hala Sultan Tekke: Preliminary results",
+      "url": "https://doi.org/10.30549/opathrom-06-04",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-d4c94c7540257c75",
+      "title": "From Safer to Balhaf: rescue excavations along the Yemen LNG pipeline route",
+      "url": "https://openalex.org/W2724099527",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-f1eeecd645bdde53",
+      "title": "Comer antes que viajar, pesca y barcas de base monóxila en la prehistoria occidental",
+      "url": "https://openalex.org/W1528436397",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-5f6c73bb625da5d4",
+      "title": "Environmental versus social parameters, landscape, and the origins of irrigation in Southwest Arabia (Yemen)",
+      "url": "https://openalex.org/W606469962",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-de06936e93d6a3d1",
+      "title": "The early bronze I-III ages.",
+      "url": "https://openalex.org/W598372347",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-b84715db7ffdd55f",
+      "title": "ISSUES CONCERNING TRIPOLYE METALLURGY AND THE VIRGIN COPPER OF VOLHYNIA",
+      "url": "https://openalex.org/W2588757826",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-727f6391383809e7",
+      "title": "Radiocarbon chronology of Iron Age Jerusalem reveals calibration offsets and architectural developments",
+      "url": "https://doi.org/10.1073/pnas.2321024121",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-7c9f80f048feccef",
+      "title": "Human-environment interaction systems between regional and continental scales in mid-latitude Eurasia during 6000–3000 years ago",
+      "url": "https://doi.org/10.59717/j.xinn-geo.2023.100038",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-fcde537a0c70b279",
+      "title": "The NERD Dataset: Near East Radiocarbon Dates between 15,000 and 1,500 cal. yr. BP",
+      "url": "https://doi.org/10.5334/joad.90",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
+    {
+      "id": "oalex-6ba2ebdf54bba66e",
+      "title": "The Early Iron Age collective tomb LCG-1 at Dibbā al-Bayah, Oman: long-distance exchange and cross-cultural interaction",
+      "url": "https://doi.org/10.15184/aqy.2020.224",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T15:51:40Z"
+    },
     {
       "id": "odm-88d88d6c05dad1a0",
       "title": "List of archaeoastronomical sites by country",
@@ -89153,276 +89443,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-26T15:10:16Z"
-    },
-    {
-      "id": "odm-8f7bcaf52e135ff5",
-      "title": "Grooved Ware in Orkney",
-      "url": "https://doi.org/10.2307/jj.7657700.6",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T15:10:16Z"
-    },
-    {
-      "id": "oalex-7c2cc3b5e7edcece",
-      "title": "Modelling land and water based movement corridors in the Western Mediterranean: a least cost path analysis from chalcolithic and early bronze age ivory records",
-      "url": "https://doi.org/10.1007/s12520-024-02029-x",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-4c111e3710c154e6",
-      "title": "Unprecedented yet gradual nature of first millennium CE intercontinental crop plant dispersal revealed in ancient Negev desert refuse",
-      "url": "https://doi.org/10.7554/elife.85118",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-c7bd18fa1f64cba2",
-      "title": "Parallel worlds and mixed economies: multi-proxy analysis reveals complex subsistence systems at the dawn of early farming in the northeast Baltic",
-      "url": "https://doi.org/10.1098/rsos.230880",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-61b5559a5e09a8b5",
-      "title": "The Emergence of Terrace Farming in the Arid Zone of the Levant—Past Perspectives and Future Implications",
-      "url": "https://doi.org/10.3390/land11101798",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-d296a9bceb91b3af",
-      "title": "Second Intermediate Period date for the Thera (Santorini) eruption and historical implications",
-      "url": "https://doi.org/10.1371/journal.pone.0274835",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-944ce7ec6958ea26",
-      "title": "Assessing anthropogenic influence on fire history during the Holocene in the Iberian Peninsula",
-      "url": "https://doi.org/10.1016/j.quascirev.2022.107562",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-f3be37c9d5c7d948",
-      "title": "Archaeobotanical and dung spherulite evidence for Ubaid and Late Chalcolithic fuel, farming, and feasting at Surezha, Iraqi Kurdistan",
-      "url": "https://doi.org/10.1016/j.jasrep.2022.103449",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-e694d2a5dd7cdfdd",
-      "title": "Archeomagnetic intensity variations during the era of geomagnetic spikes in the Levant",
-      "url": "https://doi.org/10.1016/j.pepi.2021.106657",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-82e56fd2015b7ca4",
-      "title": "The adoption of cattle pastoralism in the Arabian Peninsula: A reappraisal",
-      "url": "https://doi.org/10.1111/aae.12156",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-de5e4cb9542f51f2",
-      "title": "The Origin of Tel Dor Hacksilver and the Westward Expansion of the Phoenicians in the Early Iron Age: The Cypriot Connection",
-      "url": "https://doi.org/10.5325/jeasmedarcherstu.8.1.0001",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-6e54ffaff92b0030",
-      "title": "Stability and change at Çadır Höyük in central Anatolia: a case of Late Chalcolithic globalisation?",
-      "url": "https://doi.org/10.1017/s0066154619000036",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-7dad50b1cb0d71eb",
-      "title": "Geoarchaeological investigations at Akko, Israel: New insights into landscape changes and related anchorage locations since the Bronze Age",
-      "url": "https://doi.org/10.1002/gea.21683",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-0b59be056f7883d5",
-      "title": "The Pottery of Late Achaemenid Sagalassos: An Overview",
-      "url": "https://doi.org/10.11116/herom.6.1.2",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-83f453b3cf5415a8",
-      "title": "Continuity and change in subsistence at Tell Barri, NE Syria",
-      "url": "https://doi.org/10.1016/j.jasrep.2015.01.011",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-dba653df21f89a7e",
-      "title": "PREHISTORIC ATACAMEÑO CERAMIC STYLES AND CHRONOLOGY REASSESSED",
-      "url": "https://doi.org/10.4067/s0717-73562013000300002",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-dd4e4e6cc9212e7e",
-      "title": "The chronology of Gezer from the end of the late bronze age to iron age II: A meeting point for radiocarbon, archaeology egyptology and the Bible",
-      "url": "https://doi.org/10.1371/journal.pone.0293119",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-c992e88376b5fb01",
-      "title": "Paradise Found or Common Sense Lost? Göbekli Tepe’s Last Decade as a Pre-Farming Cult Centre",
-      "url": "https://doi.org/10.1515/opar-2022-0317",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-b877ca2c286012b4",
-      "title": "Multi-isotope evidence of population aggregation in the Natufian and scant migration during the early Neolithic of the Southern Levant",
-      "url": "https://doi.org/10.1038/s41598-021-90795-2",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-3a737865736fb565",
-      "title": "Synchronizing Geomagnetic Field Intensity Records in the Levant Between the 23rd and 15th Centuries BCE: Chronological and Methodological Implications",
-      "url": "https://doi.org/10.1029/2020gc009251",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-7a59cbc753957ed6",
-      "title": "Holocene soil erosion in Eastern Europe-land use and/or climate controlled? The example of a catchment at the Giant Chalcolithic settlement at Maidanetske, central Ukraine",
-      "url": "https://doi.org/10.1016/j.geomorph.2020.107302",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-e23f03e1919157c1",
-      "title": "New archaeomagnetic secular variation data from Central Europe, I: Directions",
-      "url": "https://doi.org/10.1093/gji/ggz492",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-a078c7df8a638196",
-      "title": "The Early Neolithic of Iraqi Kurdistan: Current research at Bestansur, Shahrizor Plain",
-      "url": "https://doi.org/10.4000/paleorient.644",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-6c04b216bd1ce59c",
-      "title": "Globalising Interactions in the Arabian Neolithic and the ‘Ubaid",
-      "url": "https://doi.org/10.1017/9781108573276.004",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-7773302dcfeb0436",
-      "title": "Sicily without Mycenae: A Cross-Cultural Consumption Analysis of Connectivity in the Bronze Age Central Mediterranean",
-      "url": "https://doi.org/10.1558/jmea.32914",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:37Z"
-    },
-    {
-      "id": "oalex-4a35f786b8b5e21b",
-      "title": "Theological Continuity and Canonical Legitimacy: An Empirical Assessment of Intertestamental Literature, Functional Canon Theory, and the Hermeneutical Gap in Protestant Biblical Theology",
-      "url": "https://doi.org/10.5281/zenodo.25597281",
-      "channel": "openalex_biblical_science",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T14:51:34Z"
-    },
-    {
-      "id": "odm-56427d8f94d657d7",
-      "title": "Prehistoric religion",
-      "url": "https://en.wikipedia.org/wiki/Prehistoric_religion",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T13:55:07Z"
     }
   ],
   "discovery_engine": {
@@ -89462,7 +89482,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12919,
+      "nodes": 12921,
       "cells": 993,
       "links": 4191,
       "cross_links": 4097,
@@ -89477,7 +89497,7 @@
         "silas": 218,
         "science": 898,
         "history": 354,
-        "music": 1701,
+        "music": 1702,
         "sigil": 856,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -89487,7 +89507,7 @@
         "religion": 1618,
         "occult": 1350,
         "consciousness": 712,
-        "ancient-history": 1290,
+        "ancient-history": 1291,
         "uap-strangeness": 505,
         "apocrypha-myth": 729,
         "sacred-geometry": 410,
@@ -125991,7 +126011,8 @@
           "scout:bcnd-7d4aaca169b646ac",
           "scout:bcnd-41ecb09cd9325aca",
           "scout:bcnd-1d77878f13965ecf",
-          "scout:bcnd-ebc05df8a1f9aea8"
+          "scout:bcnd-ebc05df8a1f9aea8",
+          "scout:bcnd-d97c9e1e72564beb"
         ]
       },
       {
@@ -127685,7 +127706,8 @@
           "scout:orfree-5d143752ca11bad7",
           "scout:orfree-6adc8f1cd903edb9",
           "scout:oalex-44c1271996d76926",
-          "scout:orfree-a4a90ee9c794d123"
+          "scout:orfree-a4a90ee9c794d123",
+          "scout:odm-88d88d6c05dad1a0"
         ]
       },
       {
@@ -205956,6 +205978,17 @@
         "url": "https://en.wikipedia.org/wiki/Brian_Yale"
       },
       {
+        "id": "scout:bcnd-d97c9e1e72564beb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'I Am... Tour (Beyoncé)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour) was the third concert tour by American singer-songwriter Beyoncé, in support of her thir",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-d97c9e1e72564beb",
+        "url": "https://en.wikipedia.org/wiki/I_Am..._Tour_%28Beyonc%C3%A9%29"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -241816,6 +241849,17 @@
         "url": "https://doi.org/10.1016/j.jasrep.2022.103449"
       },
       {
+        "id": "scout:odm-88d88d6c05dad1a0",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "List of archaeoastronomical sites by country",
+        "parent": "subject:ancient-history:mesoamerica-andes-americas",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-88d88d6c05dad1a0",
+        "url": "https://en.wikipedia.org/wiki/List_of_archaeoastronomical_sites_by_country"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -273444,15 +273488,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:22c434d480e279aa",
-          "corpus_web.db · web_scout_facts · orfree-000176dde657fee8",
-          "corpus_web.db · web_scout_facts · orfree-ec3e6e4db52b0eb9",
-          "corpus_web.db · web_scout_facts · orfree-437173b8718cafd8",
-          "corpus_web.db · web_scout_facts · orfree-508ccf8deac9219d"
+          "corpus_web.db · web_scout_facts · bcnd-d97c9e1e72564beb"
         ],
-        "fact_count": 4
+        "fact_count": 1
       },
       {
         "id": "L1499",
@@ -314948,7 +314989,7 @@
     "cross_corpus_edges": 4191,
     "cross_corpus_edges_candidate": 4183,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T15:21:35Z"
+    "last_growth_at": "2026-12-26T15:51:52Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -314958,276 +314999,44 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8132,
-    "graded_scout_fact_nodes_added": 8694,
-    "graded_scout_fact_nodes_nested": 8679,
+    "graded_scout_fact_nodes_added": 8696,
+    "graded_scout_fact_nodes_nested": 8681,
     "living_collision_links_added": 4133,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 10:30 AM ET",
-    "previous_snapshot_et": "2026-12-26 10:00 AM ET",
-    "next_scheduled_et": "2026-12-26 11:00 AM ET",
+    "last_pulse_et": "2026-12-26 11:00 AM ET",
+    "previous_snapshot_et": "2026-12-26 10:30 AM ET",
+    "next_scheduled_et": "2026-12-26 11:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 9,
-      "new_sub_nodes": 22,
+      "new_bridges": 0,
+      "new_sub_nodes": 2,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 32,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 1,
+      "total_changes": 3,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 9
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-pottery",
-        "label": "The Pottery",
+        "id": "node:scout:bcnd-d97c9e1e72564beb",
+        "label": "Wikipedia 'I Am... Tour (Beyoncé)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour) was the third concert tour by American singer-songwriter Beyoncé, in support of her thir",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:unprecedented",
-        "label": "Unprecedented",
+        "id": "node:scout:odm-88d88d6c05dad1a0",
+        "label": "List of archaeoastronomical sites by country",
         "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:arabian-peninsula",
-        "label": "Arabian Peninsula",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:continuity",
-        "label": "Continuity",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:parallel",
-        "label": "Parallel",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:archaeobotanical",
-        "label": "Archaeobotanical",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-0b59be056f7883d5",
-        "label": "The Pottery of Late Achaemenid Sagalassos: An Overview",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-3a737865736fb565",
-        "label": "Synchronizing Geomagnetic Field Intensity Records in the Levant Between the 23rd and 15th Centuries BCE: Chronological and Methodological Implications",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-4c111e3710c154e6",
-        "label": "Unprecedented yet gradual nature of first millennium CE intercontinental crop plant dispersal revealed in ancient Negev desert refuse",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-6e54ffaff92b0030",
-        "label": "Stability and change at Çadır Höyük in central Anatolia: a case of Late Chalcolithic globalisation?",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-7773302dcfeb0436",
-        "label": "Sicily without Mycenae: A Cross-Cultural Consumption Analysis of Connectivity in the Bronze Age Central Mediterranean",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-7a59cbc753957ed6",
-        "label": "Holocene soil erosion in Eastern Europe-land use and/or climate controlled? The example of a catchment at the Giant Chalcolithic settlement at Maidanetske, central Ukraine",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-7dad50b1cb0d71eb",
-        "label": "Geoarchaeological investigations at Akko, Israel: New insights into landscape changes and related anchorage locations since the Bronze Age",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-82e56fd2015b7ca4",
-        "label": "The adoption of cattle pastoralism in the Arabian Peninsula: A reappraisal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-83f453b3cf5415a8",
-        "label": "Continuity and change in subsistence at Tell Barri, NE Syria",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-944ce7ec6958ea26",
-        "label": "Assessing anthropogenic influence on fire history during the Holocene in the Iberian Peninsula",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-a078c7df8a638196",
-        "label": "The Early Neolithic of Iraqi Kurdistan: Current research at Bestansur, Shahrizor Plain",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-c7bd18fa1f64cba2",
-        "label": "Parallel worlds and mixed economies: multi-proxy analysis reveals complex subsistence systems at the dawn of early farming in the northeast Baltic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-dd4e4e6cc9212e7e",
-        "label": "The chronology of Gezer from the end of the late bronze age to iron age II: A meeting point for radiocarbon, archaeology egyptology and the Bible",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-de5e4cb9542f51f2",
-        "label": "The Origin of Tel Dor Hacksilver and the Westward Expansion of the Phoenicians in the Early Iron Age: The Cypriot Connection",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-e694d2a5dd7cdfdd",
-        "label": "Archeomagnetic intensity variations during the era of geomagnetic spikes in the Levant",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-f3be37c9d5c7d948",
-        "label": "Archaeobotanical and dung spherulite evidence for Ubaid and Late Chalcolithic fuel, farming, and feasting at Surezha, Iraqi Kurdistan",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:towards|subject:ancient-history:the-pottery|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:lead|subject:ancient-history:the-pottery|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-pottery|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:unprecedented|subject:science:nature|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:holocene|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:arabian-peninsula|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:continuity|subject:science:disease-continuity-index|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:parallel|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:archaeobotanical|subject:science:earth-science-climate-ge-late|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
         "value": null
       },
       {
@@ -315235,44 +315044,15 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 26380,
-        "to": 26384
+        "from": 26384,
+        "to": 26411
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:the-pottery",
-      "node:subject:ancient-history:unprecedented",
-      "node:subject:ancient-history:arabian-peninsula",
-      "node:subject:ancient-history:continuity",
-      "node:subject:ancient-history:parallel",
-      "node:subject:ancient-history:archaeobotanical",
-      "node:scout:oalex-0b59be056f7883d5",
-      "node:scout:oalex-3a737865736fb565",
-      "node:scout:oalex-4c111e3710c154e6",
-      "node:scout:oalex-6e54ffaff92b0030",
-      "node:scout:oalex-7773302dcfeb0436",
-      "node:scout:oalex-7a59cbc753957ed6",
-      "node:scout:oalex-7dad50b1cb0d71eb",
-      "node:scout:oalex-82e56fd2015b7ca4",
-      "node:scout:oalex-83f453b3cf5415a8",
-      "node:scout:oalex-944ce7ec6958ea26",
-      "node:scout:oalex-a078c7df8a638196",
-      "node:scout:oalex-c7bd18fa1f64cba2",
-      "node:scout:oalex-dd4e4e6cc9212e7e",
-      "node:scout:oalex-de5e4cb9542f51f2",
-      "node:scout:oalex-e694d2a5dd7cdfdd",
-      "node:scout:oalex-f3be37c9d5c7d948",
-      "link:subject:science:towards|subject:ancient-history:the-pottery|cross-corpus collision",
-      "link:subject:science:lead|subject:ancient-history:the-pottery|cross-corpus collision",
-      "link:subject:ancient-history:the-pottery|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:unprecedented|subject:science:nature|cross-corpus collision",
-      "link:subject:ancient-history:holocene|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:arabian-peninsula|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:continuity|subject:science:disease-continuity-index|cross-corpus collision",
-      "link:subject:ancient-history:parallel|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:archaeobotanical|subject:science:earth-science-climate-ge-late|cross-corpus collision"
+      "node:scout:bcnd-d97c9e1e72564beb",
+      "node:scout:odm-88d88d6c05dad1a0"
     ],
-    "note": "32 real change(s) since the previous snapshot.",
+    "note": "3 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
