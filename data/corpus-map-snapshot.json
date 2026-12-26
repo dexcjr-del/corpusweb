@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T04:00:11Z",
-  "generated_at_et": "2026-12-25 11:00 PM ET",
+  "generated_at_utc": "2026-12-26T04:30:18Z",
+  "generated_at_et": "2026-12-25 11:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "0c81ffab4a8e7ae8010fafa5240ac8d3a6d48f609cb81ed3f962a3e61427b0bb",
+    "corpus_web.db": "70283039048f111f724074c11b479359733bb542528876653b9529366f240604",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 668
+      "candidates_targeted": 672
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 2904
+      "candidates_targeted": 2907
     },
     {
       "id": "sigil",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 257
+          "value": 259
         },
         {
           "label": "Drill-down nodes",
-          "value": 601
+          "value": 603
         }
       ],
       "candidates_targeted": 0
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 991
+          "value": 993
         },
         {
           "label": "Drill-down nodes",
-          "value": 1338
+          "value": 1341
         }
       ],
       "candidates_targeted": 2528
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 560
+          "value": 561
         },
         {
           "label": "Drill-down nodes",
-          "value": 690
+          "value": 691
         }
       ],
       "candidates_targeted": 2082
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1021
+          "value": 1024
         },
         {
           "label": "Drill-down nodes",
-          "value": 1243
+          "value": 1247
         }
       ],
-      "candidates_targeted": 3050
+      "candidates_targeted": 3053
     },
     {
       "id": "uap-strangeness",
@@ -519,7 +519,7 @@
           "value": 722
         }
       ],
-      "candidates_targeted": 2154
+      "candidates_targeted": 2160
     },
     {
       "id": "sacred-geometry",
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 340
+          "value": 341
         },
         {
           "label": "Drill-down nodes",
-          "value": 473
+          "value": 474
         }
       ],
       "candidates_targeted": 1316
@@ -1746,32 +1746,32 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 25959,
-    "web_candidates_ungraded": 8336,
+    "web_candidates_total": 25975,
+    "web_candidates_ungraded": 8213,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 696,
       "openrouter_free_intake": 6888,
-      "oracle_discovery_mission": 9830,
+      "oracle_discovery_mission": 9846,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1147,
-      "music": 2904,
+      "music": 2907,
       "sigil": 1443,
       "science": 1346,
       "silas": 38,
-      "half-life": 668,
+      "half-life": 672,
       "religion": 3651,
       "occult": 2528,
       "technology": 4,
       "consciousness": 2082,
-      "ancient-history": 3050,
+      "ancient-history": 3053,
       "sacred-geometry": 859,
-      "apocrypha-myth": 2154,
+      "apocrypha-myth": 2160,
       "deep-history": 1316,
       "uap-strangeness": 634,
       "time": 38,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 1593
     },
-    "web_candidates_latest_ingest_utc": "2026-12-26T03:56:34Z",
-    "web_scout_facts_total": 8525,
-    "web_scout_facts_graded": 8524,
+    "web_candidates_latest_ingest_utc": "2026-12-26T04:01:46Z",
+    "web_scout_facts_total": 8540,
+    "web_scout_facts_graded": 8539,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -87362,9 +87362,262 @@
       "graded_at": "2026-12-26T03:54:57Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+    },
+    {
+      "id": "orfree-301ac62651a2c39b",
+      "title": "Tool's 1996 album Ænima explores themes of consciousness and psychological transformation, referencing Carl Jung's theories.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T04:02:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+    },
+    {
+      "id": "odm-02627f7f41dbfc09",
+      "title": "Middle Bronze Age migrations (ancient Near East)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:13:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Middle_Bronze_Age_migrations_%28ancient_Near_East%29"
+    },
+    {
+      "id": "odm-03c65afff3b9cb0b",
+      "title": "AN ANALYSIS OF CONNOTATIVE MEANING IN LINKIN PARK “A THOUSAND SUNS ALBUM”",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:13:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.57094/relation.v4i1.396",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-3e983fb1b53dad2b",
+      "title": "Ballyhornan",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:13:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ballyhornan"
+    },
+    {
+      "id": "odm-4c8876e871f1be66",
+      "title": "Seal of confession in the Catholic Church",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:13:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Seal_of_confession_in_the_Catholic_Church",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-82a57be7aeb3302d",
+      "title": "Draft Finding of No Significant Lowry Air Force Base Realignment. Environmental Assessment for Lowry Air Force Base Realignment",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.21236/ada271211"
+    },
+    {
+      "id": "odm-adcaf8aacdb7f3ac",
+      "title": "Finding of No Significant Impact: Integrated Natural Resources Management Plan at New Boston Air Force Station, New Hampshire",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.21236/ada630639"
+    },
+    {
+      "id": "odm-ba2e9c647eacbae2",
+      "title": "Textuality and the Dead Sea Scrolls: An Examination of Modern Approaches and Recent Trends",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/9789004537804_004"
+    },
+    {
+      "id": "odm-c865e5557d9b4e18",
+      "title": "Hermetic Qabalah",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+    },
+    {
+      "id": "odm-d559bf2a0dff1c50",
+      "title": "Qlippoth",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Qlippoth"
+    },
+    {
+      "id": "odm-da97aee219305598",
+      "title": "Tobias Churton",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Tobias_Churton"
+    },
+    {
+      "id": "odm-e4c7d6048f7555bc",
+      "title": "Confessional Cross-Pollination: Basel Humanists as Suppliers of Lutheran and Catholic Exempla",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3390/rel15101247",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-e726368e39261b09",
+      "title": "421st Fighter Squadron",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/421st_Fighter_Squadron"
+    },
+    {
+      "id": "odm-efbf7e69ee02d664",
+      "title": "328th Armament Systems Wing",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/328th_Armament_Systems_Wing"
+    },
+    {
+      "id": "odm-f97f8b8df608d8da",
+      "title": "Presidential finding",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-26T04:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Presidential_finding"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-5821954ef769db1e",
+      "title": "They Will Kill You",
+      "url": "https://en.wikipedia.org/wiki/They_Will_Kill_You",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-fa668ce765539625",
+      "title": "List of albums containing a hidden track",
+      "url": "https://en.wikipedia.org/wiki/List_of_albums_containing_a_hidden_track",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-67e507be619ac99d",
+      "title": "Lucien Greaves (The Satanic Temple), “Church of Satan vs. Satanic Temple” (2017)",
+      "url": "https://doi.org/10.1093/oso/9780199913534.003.0020",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-f88108f63759251d",
+      "title": "The Satanic Reformation",
+      "url": "https://doi.org/10.1093/oso/9780190948498.003.0004",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-0d9ce992955d777b",
+      "title": "Index of ancient Egypt–related articles",
+      "url": "https://en.wikipedia.org/wiki/Index_of_ancient_Egypt%E2%80%93related_articles",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-2d521e61a3de3b29",
+      "title": "The Throne of Solomon in the Christian West",
+      "url": "https://doi.org/10.1163/9789004305267_007",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-6c240c4ab0c3f2fe",
+      "title": "The Throne of Solomon in the Islamic World",
+      "url": "https://doi.org/10.1163/9789004305267_006",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-09718c9334bafa72",
+      "title": "Red Hot Chili Peppers",
+      "url": "https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-875949f0f3dc2434",
+      "title": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
+      "url": "https://doi.org/10.1080/19401159.2023.2234118",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
+    {
+      "id": "odm-5da30f427f2debf6",
+      "title": "Le nouveau départ de Linkin Park",
+      "url": "https://doi.org/10.3917/regli.113.0038",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T04:01:46Z"
+    },
     {
       "id": "odm-c865e5557d9b4e18",
       "title": "Hermetic Qabalah",
@@ -87474,169 +87727,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-661548f2cbce27c6",
-      "title": "Vastu-Purusha Mandala and Web Page Design: Comparison of Tradition and Modernity",
-      "url": "https://doi.org/10.1007/978-981-10-3521-0_52",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "religion",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-7ec3d6dccd14124c",
-      "title": "Pentagon UFO videos",
-      "url": "https://en.wikipedia.org/wiki/Pentagon_UFO_videos",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-e340194872aa1181",
-      "title": "Tic-tac, tic-tac, tic-tac…",
-      "url": "https://doi.org/10.3917/spi.056.0140",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-9c97a93713aed1ea",
-      "title": "Refueling and Complex Overhaul of the USS Nimitz (CVN 68): Lessons for the Future",
-      "url": "https://doi.org/10.7249/mr1632",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-cd5bf0f2e4dbc64d",
-      "title": "Über sphärische elektromagnetische Eigenschwingungen in Räumen, die Plasmen enthalten",
-      "url": "https://doi.org/10.1515/zna-1949-0702",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-8583ef65025e23ef",
-      "title": "Cross-mode modulation effect in Schumann resonances",
-      "url": "https://doi.org/10.1109/mmet.1998.709751",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "sacred-geometry",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-da97aee219305598",
-      "title": "Tobias Churton",
-      "url": "https://en.wikipedia.org/wiki/Tobias_Churton",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-a6111c3494704365",
-      "title": "Thelema",
-      "url": "https://en.wikipedia.org/wiki/Thelema",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-735e165f2efa174d",
-      "title": "Aleister Crowley—Freemason?!",
-      "url": "https://doi.org/10.1093/acprof:oso/9780199863075.003.0009",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-2de990f8d07755c5",
-      "title": "Aleister Crowley and the Yezidis",
-      "url": "https://doi.org/10.1093/acprof:oso/9780199863075.003.0007",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-f3c2ee02104a0d93",
-      "title": "Dead Sea Scrolls",
-      "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-fa784b9082cb6aac",
-      "title": "Qumran",
-      "url": "https://en.wikipedia.org/wiki/Qumran",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-ba2e9c647eacbae2",
-      "title": "Textuality and the Dead Sea Scrolls: An Examination of Modern Approaches and Recent Trends",
-      "url": "https://doi.org/10.1163/9789004537804_004",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-ae684a600f30a375",
-      "title": "Scribes, Scrolls, and Stars in the Aramaic Dead Sea Scrolls",
-      "url": "https://doi.org/10.1007/978-3-031-53177-4_7",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-8e02e8c5da566bdf",
-      "title": "Flying saucer",
-      "url": "https://en.wikipedia.org/wiki/Flying_saucer",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
-    },
-    {
-      "id": "odm-2a0f74e8ed9fabad",
-      "title": "Kenneth Arnold UFO sighting",
-      "url": "https://en.wikipedia.org/wiki/Kenneth_Arnold_UFO_sighting",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T03:56:34Z"
     }
   ],
   "discovery_engine": {
@@ -87676,36 +87766,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12702,
-      "cells": 961,
-      "links": 4133,
-      "cross_links": 4039,
+      "nodes": 12721,
+      "cells": 962,
+      "links": 4134,
+      "cross_links": 4040,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4035
+        "CANDIDATE": 4036
       },
       "by_corpus": {
         "silas": 213,
-        "science": 890,
-        "history": 336,
-        "music": 1679,
+        "science": 894,
+        "history": 338,
+        "music": 1681,
         "sigil": 844,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 601,
+        "high-strangeness": 603,
         "conspiracy": 85,
         "religion": 1596,
-        "occult": 1338,
-        "consciousness": 690,
-        "ancient-history": 1243,
+        "occult": 1341,
+        "consciousness": 691,
+        "ancient-history": 1247,
         "uap-strangeness": 500,
         "apocrypha-myth": 722,
         "sacred-geometry": 405,
-        "deep-history": 473
+        "deep-history": 474
       }
     },
     "nodes": [
@@ -87933,7 +88023,11 @@
           "subject:science:allens-ranch",
           "subject:science:bell-beaker",
           "subject:science:skinwalker-the",
-          "subject:science:lejeune"
+          "subject:science:lejeune",
+          "scout:odm-82a57be7aeb3302d",
+          "scout:odm-adcaf8aacdb7f3ac",
+          "scout:odm-e726368e39261b09",
+          "scout:odm-efbf7e69ee02d664"
         ]
       },
       {
@@ -88043,8 +88137,8 @@
           "mandela:tradition/memory-science",
           "mandela:tradition/mandela-community",
           "subject:history:caught",
-          "scout:odm-0b2bc8fcd85ce4e2",
-          "scout:odm-7c35904ca16b7c9b"
+          "subject:history:hiv-aids",
+          "subject:history:covid"
         ]
       },
       {
@@ -88145,6 +88239,7 @@
           "subject:music:list",
           "subject:music:charli",
           "subject:music:come",
+          "subject:music:australian",
           "music:motif/backmasking",
           "music:motif/persona-death",
           "music:motif/ritual-performance",
@@ -88193,11 +88288,7 @@
           "subject:music:die-antwoord",
           "subject:music:pino-palladino",
           "subject:music:nothing-personal",
-          "subject:music:fig-parameter",
-          "subject:music:australian",
-          "scout:odm-430b6d3b2ddee5a2",
-          "scout:odm-7b96a1ed1b0b560f",
-          "scout:odm-7ca3207a255249f0"
+          "subject:music:fig-parameter"
         ]
       },
       {
@@ -117531,7 +117622,8 @@
           "scout:odm-170f4e187cbf4556",
           "scout:orfree-e17ccf96740c9056",
           "scout:orfree-e2d26d17f4722738",
-          "scout:orfree-eafda980a1474e74"
+          "scout:orfree-eafda980a1474e74",
+          "scout:odm-e4c7d6048f7555bc"
         ]
       },
       {
@@ -117672,9 +117764,7 @@
           "subject:religion:tillbakablick",
           "subject:religion:hermeneutical",
           "subject:religion:ancient-iranian",
-          "subject:religion:ceres",
-          "scout:odm-b4e1fd1c8cc055aa",
-          "scout:odm-dce31c27e48df50d"
+          "subject:religion:ceres"
         ]
       },
       {
@@ -117746,8 +117836,9 @@
           "subject:occult:religion",
           "subject:occult:list",
           "subject:occult:child",
-          "scout:odm-28083811b34a747d",
-          "scout:odm-dfbd3e730bdfa006"
+          "subject:occult:buddhism",
+          "scout:odm-c865e5557d9b4e18",
+          "scout:odm-d559bf2a0dff1c50"
         ]
       },
       {
@@ -117846,8 +117937,7 @@
           "subject:consciousness:brian-weiss",
           "subject:consciousness:ferromagnetism",
           "subject:consciousness:demonic",
-          "scout:odm-ae16ad2a1cfe15f5",
-          "scout:odm-b3eb3429dc4560ae"
+          "scout:odm-f97f8b8df608d8da"
         ]
       },
       {
@@ -117944,6 +118034,7 @@
           "subject:ancient-history:architecture",
           "subject:ancient-history:pythagorean",
           "subject:ancient-history:faith",
+          "subject:ancient-history:abrahamic",
           "subject:ancient-history:nathaniel-hawthorne",
           "subject:ancient-history:atlantis",
           "subject:ancient-history:sirius",
@@ -118032,7 +118123,6 @@
           "subject:ancient-history:sacred-kingship",
           "subject:ancient-history:golden",
           "subject:ancient-history:nine",
-          "subject:ancient-history:abrahamic",
           "subject:ancient-history:review",
           "subject:ancient-history:the-hindu",
           "subject:ancient-history:xenolinguistics",
@@ -118040,11 +118130,8 @@
           "subject:ancient-history:william-phips",
           "subject:ancient-history:the-order",
           "subject:ancient-history:scotland",
-          "scout:odm-26812740a2944b5a",
-          "scout:odm-5a6d36282325d420",
-          "scout:odm-7b48647b1dbb4b33",
-          "scout:odm-e710fba09725fe83",
-          "scout:odm-ab18f6a15a1a01fb"
+          "subject:ancient-history:ballyhornan",
+          "scout:odm-ba2e9c647eacbae2"
         ]
       },
       {
@@ -118156,6 +118243,7 @@
           "subject:apocrypha-myth:the-european",
           "subject:apocrypha-myth:shaktism",
           "subject:apocrypha-myth:the-nibiru",
+          "subject:apocrypha-myth:list",
           "subject:apocrypha-myth:winged",
           "subject:apocrypha-myth:the-hero",
           "subject:apocrypha-myth:james-churchward",
@@ -118175,7 +118263,6 @@
           "subject:apocrypha-myth:slim-cessna",
           "subject:apocrypha-myth:roles",
           "subject:apocrypha-myth:buddy-holly",
-          "subject:apocrypha-myth:list",
           "subject:apocrypha-myth:kiddush",
           "subject:apocrypha-myth:aleister-crowley",
           "subject:apocrypha-myth:crossref",
@@ -118200,8 +118287,7 @@
           "subject:apocrypha-myth:tim-barrel",
           "subject:apocrypha-myth:cognitive",
           "subject:apocrypha-myth:rezension",
-          "subject:apocrypha-myth:transformations",
-          "scout:odm-a9646362ba33d770"
+          "subject:apocrypha-myth:transformations"
         ]
       },
       {
@@ -118381,7 +118467,8 @@
           "subject:deep-history:chronological-tables",
           "subject:deep-history:mastodon",
           "subject:deep-history:the-atlantic-ocean",
-          "subject:deep-history:decolonizing-aural-skills"
+          "subject:deep-history:decolonizing-aural-skills",
+          "scout:odm-da97aee219305598"
         ]
       },
       {
@@ -122372,7 +122459,8 @@
           "scout:orfree-eaff04a42ec499e2",
           "scout:orfree-b338f5a5955b7f40",
           "scout:orfree-35145ad4b6003d91",
-          "scout:bcnd-9fa84f8dc3917b04"
+          "scout:bcnd-9fa84f8dc3917b04",
+          "scout:odm-7ca3207a255249f0"
         ]
       },
       {
@@ -122561,7 +122649,8 @@
           "scout:orfree-adeeaa335c4f9420",
           "scout:bcnd-c6664625dea8ce57",
           "scout:orfree-2e3ac7e390674070",
-          "scout:orfree-f9652c2ed3751510"
+          "scout:orfree-f9652c2ed3751510",
+          "scout:odm-28083811b34a747d"
         ]
       },
       {
@@ -124126,7 +124215,9 @@
           "scout:orfree-8a27601aea31f7fb",
           "scout:orfree-922791c3f8272aa2",
           "scout:orfree-d9dddb90cecd4a9d",
-          "scout:orfree-ca6e96f910c7de6e"
+          "scout:orfree-ca6e96f910c7de6e",
+          "scout:orfree-301ac62651a2c39b",
+          "scout:odm-03c65afff3b9cb0b"
         ]
       },
       {
@@ -124346,7 +124437,8 @@
           "scout:bcnd-cde8acdaad5fb0f4",
           "scout:bcnd-6bf6f8678def0894",
           "scout:orfree-52238ed70ea7e37c",
-          "scout:orfree-24b0c3d2f8651a08"
+          "scout:orfree-24b0c3d2f8651a08",
+          "scout:odm-b3eb3429dc4560ae"
         ]
       },
       {
@@ -124950,7 +125042,8 @@
           "scout:odm-a031b9c144f23b83",
           "scout:odm-683bd4e4b451a424",
           "scout:odm-5efd0eaab80bbbeb",
-          "scout:odm-0b39811e81ce2720"
+          "scout:odm-0b39811e81ce2720",
+          "scout:odm-ae16ad2a1cfe15f5"
         ]
       },
       {
@@ -125154,7 +125247,8 @@
           "scout:orfree-a1fdd805803f5e8c",
           "scout:odm-4d3935e684b59df7",
           "scout:orfree-dbaeae197c41f1db",
-          "scout:odm-6a11dffb3b39863e"
+          "scout:odm-6a11dffb3b39863e",
+          "scout:odm-dce31c27e48df50d"
         ]
       },
       {
@@ -126549,7 +126643,9 @@
           "scout:odm-0b04569f32361618",
           "scout:odm-459e1a96943b2cb3",
           "scout:orfree-ee42dddcdcad07b2",
-          "scout:orfree-b67f7920c00040a3"
+          "scout:orfree-b67f7920c00040a3",
+          "scout:odm-26812740a2944b5a",
+          "scout:odm-02627f7f41dbfc09"
         ]
       },
       {
@@ -126618,7 +126714,8 @@
           "scout:bcnd-8d103ffc4963ef69",
           "scout:odm-6a109fc5bf143a14",
           "scout:orfree-be2ae2abeffc2e90",
-          "scout:odm-1b1d93bc6d85abd2"
+          "scout:odm-1b1d93bc6d85abd2",
+          "scout:odm-b4e1fd1c8cc055aa"
         ]
       },
       {
@@ -141892,6 +141989,19 @@
         ]
       },
       {
+        "id": "subject:apocrypha-myth:list",
+        "corpus": "apocrypha-myth",
+        "kind": "micro_corpus",
+        "name": "List",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:list",
+        "children": [
+          "scout:odm-55bd0ba452b9ee3c",
+          "scout:odm-a9646362ba33d770"
+        ]
+      },
+      {
         "id": "subject:history:the-beatles",
         "corpus": "history",
         "kind": "micro_corpus",
@@ -143488,7 +143598,8 @@
           "scout:bcnd-2fcffe46475a4fda",
           "scout:bcnd-f749ea7281761327",
           "scout:bcnd-03de97e0d839427b",
-          "scout:bcnd-7d73eef73527d092"
+          "scout:bcnd-7d73eef73527d092",
+          "scout:odm-7b96a1ed1b0b560f"
         ]
       },
       {
@@ -143545,7 +143656,8 @@
           "scout:odm-fa5a4565aee2afd4",
           "scout:odm-a46c0f830ed878db",
           "scout:odm-459cc62e1a6deae6",
-          "scout:odm-c5a3a9c45c41b6ee"
+          "scout:odm-c5a3a9c45c41b6ee",
+          "scout:odm-4c8876e871f1be66"
         ]
       },
       {
@@ -143771,7 +143883,8 @@
         "children": [
           "scout:orfree-c0f9ee08499e7e91",
           "scout:orfree-e08bfc3d3b44aa4d",
-          "scout:orfree-cb2a25d14fceec28"
+          "scout:orfree-cb2a25d14fceec28",
+          "scout:odm-ab18f6a15a1a01fb"
         ]
       },
       {
@@ -144164,7 +144277,9 @@
           "scout:odm-bd42e316d5c5ffe8",
           "scout:odm-0f15b35d789ad7aa",
           "scout:odm-40a2eb09221b3ee6",
-          "scout:odm-0e4da6172eae71ac"
+          "scout:odm-0e4da6172eae71ac",
+          "scout:odm-7b48647b1dbb4b33",
+          "scout:odm-e710fba09725fe83"
         ]
       },
       {
@@ -144333,6 +144448,19 @@
         ]
       },
       {
+        "id": "subject:ancient-history:abrahamic",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "Abrahamic",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:abrahamic",
+        "children": [
+          "scout:odm-e0bf169bb4369f52",
+          "scout:odm-5a6d36282325d420"
+        ]
+      },
+      {
         "id": "subject:ancient-history:nathaniel-hawthorne",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -144399,6 +144527,19 @@
         "children": [
           "scout:orfree-3180a625c721fd1a",
           "scout:orfree-bdda050537db445b"
+        ]
+      },
+      {
+        "id": "subject:music:australian",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Australian",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:australian",
+        "children": [
+          "scout:odm-fb7585387782fe74",
+          "scout:odm-430b6d3b2ddee5a2"
         ]
       },
       {
@@ -146973,18 +147114,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:history:joko-widodo",
         "children": [
           "scout:odm-5593be343c4b0866"
-        ]
-      },
-      {
-        "id": "subject:apocrypha-myth:list",
-        "corpus": "apocrypha-myth",
-        "kind": "topic",
-        "name": "List",
-        "parent": "apocrypha-myth",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:list",
-        "children": [
-          "scout:odm-55bd0ba452b9ee3c"
         ]
       },
       {
@@ -151380,18 +151509,6 @@
         ]
       },
       {
-        "id": "subject:ancient-history:abrahamic",
-        "corpus": "ancient-history",
-        "kind": "topic",
-        "name": "Abrahamic",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:abrahamic",
-        "children": [
-          "scout:odm-e0bf169bb4369f52"
-        ]
-      },
-      {
         "id": "subject:ancient-history:review",
         "corpus": "ancient-history",
         "kind": "topic",
@@ -152175,15 +152292,51 @@
         ]
       },
       {
-        "id": "subject:music:australian",
-        "corpus": "music",
+        "id": "subject:history:hiv-aids",
+        "corpus": "history",
         "kind": "topic",
-        "name": "Australian",
-        "parent": "music",
+        "name": "Hiv & Aids",
+        "parent": "history",
         "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:australian",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:hiv-aids",
         "children": [
-          "scout:odm-fb7585387782fe74"
+          "scout:odm-0b2bc8fcd85ce4e2"
+        ]
+      },
+      {
+        "id": "subject:history:covid",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Covid",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:covid",
+        "children": [
+          "scout:odm-7c35904ca16b7c9b"
+        ]
+      },
+      {
+        "id": "subject:occult:buddhism",
+        "corpus": "occult",
+        "kind": "topic",
+        "name": "Buddhism",
+        "parent": "occult",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:occult:buddhism",
+        "children": [
+          "scout:odm-dfbd3e730bdfa006"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:ballyhornan",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Ballyhornan",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:ballyhornan",
+        "children": [
+          "scout:odm-3e983fb1b53dad2b"
         ]
       },
       {
@@ -158329,7 +158482,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Extrasensory perception",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:neuroscience-perception-brain",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-ae16ad2a1cfe15f5",
@@ -158340,11 +158493,22 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "History of artificial intelligence",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:nde-psi-anomalous-cognition",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b3eb3429dc4560ae",
         "url": "https://en.wikipedia.org/wiki/History_of_artificial_intelligence"
+      },
+      {
+        "id": "scout:odm-f97f8b8df608d8da",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Presidential finding",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f97f8b8df608d8da",
+        "url": "https://en.wikipedia.org/wiki/Presidential_finding"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -165017,7 +165181,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "List of New York University alumni",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:list",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-a9646362ba33d770",
@@ -168762,6 +168926,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-bc5878601f6e2846",
         "url": "https://doi.org/10.22176/act25.4.115"
+      },
+      {
+        "id": "scout:odm-da97aee219305598",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Tobias Churton",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-da97aee219305598",
+        "url": "https://en.wikipedia.org/wiki/Tobias_Churton"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -187633,7 +187808,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "SUMERIAN GLOSSARY AND CONCORDANCE",
-        "parent": "religion",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b4e1fd1c8cc055aa",
@@ -187644,7 +187819,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Religions of the ancient Near East",
-        "parent": "religion",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-dce31c27e48df50d",
@@ -202615,7 +202790,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Mothers, Mountain Devils, and Pointing to Eternity: The \"Horns\" Handshape in Australian Indigenous Sign Languages",
-        "parent": "music",
+        "parent": "subject:music:australian",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-430b6d3b2ddee5a2",
@@ -202626,7 +202801,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Sign of the horns",
-        "parent": "music",
+        "parent": "subject:music:2017-the-old-taylor-is-d-korn",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7b96a1ed1b0b560f",
@@ -202637,11 +202812,33 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Nine Inch Nails",
-        "parent": "music",
+        "parent": "subject:music:classical-composers-math",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7ca3207a255249f0",
         "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails"
+      },
+      {
+        "id": "scout:orfree-301ac62651a2c39b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Tool's 1996 album Ænima explores themes of consciousness and psychological transformation, referencing Carl Jung's theories.",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-301ac62651a2c39b",
+        "url": "https://en.wikipedia.org/wiki/Tool_%28band%29"
+      },
+      {
+        "id": "scout:odm-03c65afff3b9cb0b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "AN ANALYSIS OF CONNOTATIVE MEANING IN LINKIN PARK “A THOUSAND SUNS ALBUM”",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-03c65afff3b9cb0b",
+        "url": "https://doi.org/10.57094/relation.v4i1.396"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -209583,6 +209780,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2a8efcea76892080",
         "url": "https://doi.org/10.3133/mf45"
+      },
+      {
+        "id": "scout:odm-82a57be7aeb3302d",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Draft Finding of No Significant Lowry Air Force Base Realignment. Environmental Assessment for Lowry Air Force Base Realignment",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-82a57be7aeb3302d",
+        "url": "https://doi.org/10.21236/ada271211"
+      },
+      {
+        "id": "scout:odm-adcaf8aacdb7f3ac",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Finding of No Significant Impact: Integrated Natural Resources Management Plan at New Boston Air Force Station, New Hampshire",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-adcaf8aacdb7f3ac",
+        "url": "https://doi.org/10.21236/ada630639"
+      },
+      {
+        "id": "scout:odm-e726368e39261b09",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "421st Fighter Squadron",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e726368e39261b09",
+        "url": "https://en.wikipedia.org/wiki/421st_Fighter_Squadron"
+      },
+      {
+        "id": "scout:odm-efbf7e69ee02d664",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "328th Armament Systems Wing",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-efbf7e69ee02d664",
+        "url": "https://en.wikipedia.org/wiki/328th_Armament_Systems_Wing"
       },
       {
         "id": "scout:orfree-f318df48fe8b0414",
@@ -226540,7 +226781,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Grand Grimoire",
-        "parent": "occult",
+        "parent": "subject:occult:ceremonial-magic-grimoires",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-28083811b34a747d",
@@ -226551,11 +226792,33 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Buddhism in the West",
-        "parent": "occult",
+        "parent": "subject:occult:buddhism",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-dfbd3e730bdfa006",
         "url": "https://en.wikipedia.org/wiki/Buddhism_in_the_West"
+      },
+      {
+        "id": "scout:odm-c865e5557d9b4e18",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hermetic Qabalah",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c865e5557d9b4e18",
+        "url": "https://en.wikipedia.org/wiki/Hermetic_Qabalah"
+      },
+      {
+        "id": "scout:odm-d559bf2a0dff1c50",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Qlippoth",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d559bf2a0dff1c50",
+        "url": "https://en.wikipedia.org/wiki/Qlippoth"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -237738,7 +238001,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "List of menhirs",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-26812740a2944b5a",
@@ -237749,7 +238012,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Table of prophets of Abrahamic religions",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:abrahamic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-5a6d36282325d420",
@@ -237760,7 +238023,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "List of television programmes broadcast by the BBC",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-historical-vedic-candidate",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7b48647b1dbb4b33",
@@ -237771,7 +238034,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "House of the Dragon",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-historical-vedic-candidate",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e710fba09725fe83",
@@ -237782,11 +238045,44 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Ancient Celtic religion",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-old-norse-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-ab18f6a15a1a01fb",
         "url": "https://en.wikipedia.org/wiki/Ancient_Celtic_religion"
+      },
+      {
+        "id": "scout:odm-02627f7f41dbfc09",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Middle Bronze Age migrations (ancient Near East)",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-02627f7f41dbfc09",
+        "url": "https://en.wikipedia.org/wiki/Middle_Bronze_Age_migrations_%28ancient_Near_East%29"
+      },
+      {
+        "id": "scout:odm-3e983fb1b53dad2b",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Ballyhornan",
+        "parent": "subject:ancient-history:ballyhornan",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-3e983fb1b53dad2b",
+        "url": "https://en.wikipedia.org/wiki/Ballyhornan"
+      },
+      {
+        "id": "scout:odm-ba2e9c647eacbae2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Textuality and the Dead Sea Scrolls: An Examination of Modern Approaches and Recent Trends",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-ba2e9c647eacbae2",
+        "url": "https://doi.org/10.1163/9789004537804_004"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -242908,7 +243204,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "HIV/AIDS denialism",
-        "parent": "history",
+        "parent": "subject:history:hiv-aids",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-0b2bc8fcd85ce4e2",
@@ -242919,7 +243215,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Covid-19’s Socio-Economic Impact on Low-Income Benefit Recipients: Early Evidence from Tracking Surveys",
-        "parent": "history",
+        "parent": "subject:history:covid",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7c35904ca16b7c9b",
@@ -245751,6 +246047,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c5a3a9c45c41b6ee",
         "url": "https://en.wikipedia.org/wiki/Methodist_Church_of_Great_Britain"
+      },
+      {
+        "id": "scout:odm-4c8876e871f1be66",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Seal of confession in the Catholic Church",
+        "parent": "subject:high-strangeness:the-church-committee",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-4c8876e871f1be66",
+        "url": "https://en.wikipedia.org/wiki/Seal_of_confession_in_the_Catholic_Church"
+      },
+      {
+        "id": "scout:odm-e4c7d6048f7555bc",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Confessional Cross-Pollination: Basel Humanists as Suppliers of Lutheran and Catholic Exempla",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e4c7d6048f7555bc",
+        "url": "https://doi.org/10.3390/rel15101247"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -309557,6 +309875,21 @@
           "corpus_web.db · web_scout_facts · orfree-ca6e96f910c7de6e"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4196",
+        "a": "subject:music:esoteric-symbolism-rock-metal",
+        "b": "subject:consciousness:quantum-consciousness-or-orchestrated",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5d945919bbdaa15c",
+          "corpus_web.db · web_scout_facts · orfree-301ac62651a2c39b"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -309663,16 +309996,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6770,
-    "micro_corpora": 1200,
+    "subjects": 6771,
+    "micro_corpora": 1203,
     "sub_corpora": 324,
-    "micro_corpora_promoted": 1481,
+    "micro_corpora_promoted": 1484,
     "sub_corpora_spawned": 309,
     "topic_splits": 723,
-    "cross_corpus_edges": 4130,
-    "cross_corpus_edges_candidate": 4122,
+    "cross_corpus_edges": 4131,
+    "cross_corpus_edges_candidate": 4123,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T03:50:16Z"
+    "last_growth_at": "2026-12-26T04:20:16Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -309681,205 +310014,189 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8088,
-    "graded_scout_fact_nodes_added": 8521,
-    "graded_scout_fact_nodes_nested": 8488,
-    "living_collision_links_added": 4073,
+    "living_doctrine_nodes_added": 8092,
+    "graded_scout_fact_nodes_added": 8536,
+    "graded_scout_fact_nodes_nested": 8510,
+    "living_collision_links_added": 4074,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 11:00 PM ET",
-    "previous_snapshot_et": "2026-12-25 10:30 PM ET",
-    "next_scheduled_et": "2026-12-25 11:30 PM ET",
+    "last_pulse_et": "2026-12-25 11:30 PM ET",
+    "previous_snapshot_et": "2026-12-25 11:00 PM ET",
+    "next_scheduled_et": "2026-12-26 12:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 22,
+      "new_bridges": 1,
+      "new_sub_nodes": 19,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 23,
-      "new_subjects": 2,
-      "micro_corpora_promoted": 0,
+      "total_changes": 21,
+      "new_subjects": 4,
+      "micro_corpora_promoted": 3,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:transformations",
-        "label": "Transformations",
+        "id": "node:subject:history:hiv-aids",
+        "label": "Hiv & Aids",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:australian",
-        "label": "Australian",
+        "id": "node:subject:history:covid",
+        "label": "Covid",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-ae16ad2a1cfe15f5",
-        "label": "Extrasensory perception",
+        "id": "node:subject:occult:buddhism",
+        "label": "Buddhism",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b3eb3429dc4560ae",
-        "label": "History of artificial intelligence",
+        "id": "node:subject:ancient-history:ballyhornan",
+        "label": "Ballyhornan",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-a9646362ba33d770",
-        "label": "List of New York University alumni",
+        "id": "node:scout:odm-f97f8b8df608d8da",
+        "label": "Presidential finding",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-8331fb43ef16cea2",
-        "label": "John Keel, author of The Mothman Prophecies (1975), investigated the 1966–1967 Point Pleasant Mothman sightings, linking uap-strangeness to the consciousness corpus through his the",
+        "id": "node:scout:odm-da97aee219305598",
+        "label": "Tobias Churton",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-0e7d096c12a55e27",
-        "label": "Kenneth Arnold UFO sighting",
+        "id": "node:scout:orfree-301ac62651a2c39b",
+        "label": "Tool's 1996 album Ænima explores themes of consciousness and psychological transformation, referencing Carl Jung's theories.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b4e1fd1c8cc055aa",
-        "label": "SUMERIAN GLOSSARY AND CONCORDANCE",
+        "id": "node:scout:odm-03c65afff3b9cb0b",
+        "label": "AN ANALYSIS OF CONNOTATIVE MEANING IN LINKIN PARK “A THOUSAND SUNS ALBUM”",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-dce31c27e48df50d",
-        "label": "Religions of the ancient Near East",
+        "id": "node:scout:odm-82a57be7aeb3302d",
+        "label": "Draft Finding of No Significant Lowry Air Force Base Realignment. Environmental Assessment for Lowry Air Force Base Realignment",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-1e4efc6710cdbaff",
-        "label": "Wikipedia 'On the Run Tour (Beyoncé and Jay-Z)' (linked from 'Super Bowl XLVII halftime show') lists/links 'Eminem': In the same article, Lawrence explained how with an average tic",
+        "id": "node:scout:odm-adcaf8aacdb7f3ac",
+        "label": "Finding of No Significant Impact: Integrated Natural Resources Management Plan at New Boston Air Force Station, New Hampshire",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-430b6d3b2ddee5a2",
-        "label": "Mothers, Mountain Devils, and Pointing to Eternity: The \"Horns\" Handshape in Australian Indigenous Sign Languages",
+        "id": "node:scout:odm-e726368e39261b09",
+        "label": "421st Fighter Squadron",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7b96a1ed1b0b560f",
-        "label": "Sign of the horns",
+        "id": "node:scout:odm-efbf7e69ee02d664",
+        "label": "328th Armament Systems Wing",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7ca3207a255249f0",
-        "label": "Nine Inch Nails",
+        "id": "node:scout:odm-c865e5557d9b4e18",
+        "label": "Hermetic Qabalah",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-28083811b34a747d",
-        "label": "Grand Grimoire",
+        "id": "node:scout:odm-d559bf2a0dff1c50",
+        "label": "Qlippoth",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-dfbd3e730bdfa006",
-        "label": "Buddhism in the West",
+        "id": "node:scout:odm-02627f7f41dbfc09",
+        "label": "Middle Bronze Age migrations (ancient Near East)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-26812740a2944b5a",
-        "label": "List of menhirs",
+        "id": "node:scout:odm-3e983fb1b53dad2b",
+        "label": "Ballyhornan",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5a6d36282325d420",
-        "label": "Table of prophets of Abrahamic religions",
+        "id": "node:scout:odm-ba2e9c647eacbae2",
+        "label": "Textuality and the Dead Sea Scrolls: An Examination of Modern Approaches and Recent Trends",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7b48647b1dbb4b33",
-        "label": "List of television programmes broadcast by the BBC",
+        "id": "node:scout:odm-4c8876e871f1be66",
+        "label": "Seal of confession in the Catholic Church",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e710fba09725fe83",
-        "label": "House of the Dragon",
+        "id": "node:scout:odm-e4c7d6048f7555bc",
+        "label": "Confessional Cross-Pollination: Basel Humanists as Suppliers of Lutheran and Catholic Exempla",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ab18f6a15a1a01fb",
-        "label": "Ancient Celtic religion",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-0b2bc8fcd85ce4e2",
-        "label": "HIV/AIDS denialism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7c35904ca16b7c9b",
-        "label": "Covid-19’s Socio-Economic Impact on Low-Income Benefit Recipients: Early Evidence from Tracking Surveys",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:consciousness:quantum-consciousness-or-orchestrated|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
@@ -309887,35 +310204,33 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 25851,
-        "to": 25959
+        "from": 25959,
+        "to": 25975
       }
     ],
     "changed_ids": [
-      "node:subject:apocrypha-myth:transformations",
-      "node:subject:music:australian",
-      "node:scout:odm-ae16ad2a1cfe15f5",
-      "node:scout:odm-b3eb3429dc4560ae",
-      "node:scout:odm-a9646362ba33d770",
-      "node:scout:orfree-8331fb43ef16cea2",
-      "node:scout:odm-0e7d096c12a55e27",
-      "node:scout:odm-b4e1fd1c8cc055aa",
-      "node:scout:odm-dce31c27e48df50d",
-      "node:scout:bcnd-1e4efc6710cdbaff",
-      "node:scout:odm-430b6d3b2ddee5a2",
-      "node:scout:odm-7b96a1ed1b0b560f",
-      "node:scout:odm-7ca3207a255249f0",
-      "node:scout:odm-28083811b34a747d",
-      "node:scout:odm-dfbd3e730bdfa006",
-      "node:scout:odm-26812740a2944b5a",
-      "node:scout:odm-5a6d36282325d420",
-      "node:scout:odm-7b48647b1dbb4b33",
-      "node:scout:odm-e710fba09725fe83",
-      "node:scout:odm-ab18f6a15a1a01fb",
-      "node:scout:odm-0b2bc8fcd85ce4e2",
-      "node:scout:odm-7c35904ca16b7c9b"
+      "node:subject:history:hiv-aids",
+      "node:subject:history:covid",
+      "node:subject:occult:buddhism",
+      "node:subject:ancient-history:ballyhornan",
+      "node:scout:odm-f97f8b8df608d8da",
+      "node:scout:odm-da97aee219305598",
+      "node:scout:orfree-301ac62651a2c39b",
+      "node:scout:odm-03c65afff3b9cb0b",
+      "node:scout:odm-82a57be7aeb3302d",
+      "node:scout:odm-adcaf8aacdb7f3ac",
+      "node:scout:odm-e726368e39261b09",
+      "node:scout:odm-efbf7e69ee02d664",
+      "node:scout:odm-c865e5557d9b4e18",
+      "node:scout:odm-d559bf2a0dff1c50",
+      "node:scout:odm-02627f7f41dbfc09",
+      "node:scout:odm-3e983fb1b53dad2b",
+      "node:scout:odm-ba2e9c647eacbae2",
+      "node:scout:odm-4c8876e871f1be66",
+      "node:scout:odm-e4c7d6048f7555bc",
+      "link:subject:music:esoteric-symbolism-rock-metal|subject:consciousness:quantum-consciousness-or-orchestrated|cross-corpus collision"
     ],
-    "note": "23 real change(s) since the previous snapshot.",
+    "note": "21 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -310457,16 +310772,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Leonard_Bernstein",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=2",
         "created_at": "2026-12-21T09:18:29Z"
-      },
-      {
-        "id": "cell-echo-bcnd-142cd544c4f98303",
-        "corpus": "unassigned",
-        "title": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
-        "rail": "ECHO",
-        "proof_tier": "CANDIDATE",
-        "source_url": "https://www.wikidata.org/wiki/Q42493",
-        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-14b01a0ef5858a9d",
@@ -311386,6 +311691,16 @@
         "proof_tier": "CANDIDATE",
         "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=weak | target_corpus=music | hop=1",
+        "created_at": "2026-12-20T05:04:17Z"
+      },
+      {
+        "id": "cell-echo-bcnd-b9d3e40454e15895",
+        "corpus": "music",
+        "title": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various celebrities such as Beyoncé, Lea Michele, Jim Carrey, Jared Leto, and Kevin Spacey for the 25th Annual Elton John AIDS Foundation Academy Award Party, a fundraiser for HIV/AIDS healthcare.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
+        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=music | hop=1",
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
@@ -312499,16 +312814,6 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
-        "id": "cell-echo-orfree-4db1974062664184",
-        "corpus": "music",
-        "title": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a 2014 St. Louis Post-Dispatch analysis closely resembles the ostinato in the 2008 song 'Joyful Noise' by the Christian rap artist Flame.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://www.wikidata.org/wiki/Q42493",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=music | lead=bcnd-142cd544c4f98303 | snippet=Katy Perry is an American singer, songwriter, and television personality",
-        "created_at": "2026-12-22T10:14:43Z"
-      },
-      {
         "id": "cell-echo-orfree-5216c4911e7c35d5",
         "corpus": "religion",
         "title": "The Nag Hammadi library, a collection of Gnostic texts discovered in Egypt in December 1945, includes the Gospel of Philip and the Apocryphon of John, linking the religion corpus to apocrypha-myth.",
@@ -313307,6 +313612,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Harold_E._Puthoff",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=consciousness | linked_corpus=science | lead=bcnd-e79cd748572c579c | snippet=In the 1970s and 1980s, Puthoff directed a program at the Stanford Research Institute (SRI) to investigate paranormal abilities, collaborating with Russell Targ in a study of the purported psychic abilities of Uri Geller, Ingo Swann, Pat Price, Joseph McMoneagle and others",
         "created_at": "2026-12-23T10:16:35Z"
+      },
+      {
+        "id": "cell-echo-orfree-e1ff341b7249d38f",
+        "corpus": "music",
+        "title": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Dark_Horse_%28Katy_Perry_song%29",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=ancient-history | lead=bcnd-89a276ae608ef415 | snippet=\"Dark Horse\" combines the genres of trap, hip hop, pop-rap and electropop, replicating what has been described as a \"Southern rap-techno mashup\", and is heavily influenced by witch house: an underground electronic music genre that features occult themes, trap drums, and the heavy bass lines featured",
+        "created_at": "2026-12-22T14:09:51Z"
       },
       {
         "id": "cell-echo-orfree-e5c180c37d7005fa",
@@ -314131,16 +314446,6 @@
         "matched_term": "samuel liddell"
       },
       {
-        "id": "bond-2d6f9efd903a",
-        "from_cell": "cell-echo-orfree-4db1974062664184",
-        "to_cell": "cell-echo-bcnd-142cd544c4f98303",
-        "bond_type": "DERIVES_FROM",
-        "tier": "CANDIDATE",
-        "score": 0.5286,
-        "evidence_quote": "Katy Perry's 2013 single 'Dark Horse' contains a musical ostinato that musicologist Kevin C. Johnson argued in a",
-        "matched_term": "katy perry"
-      },
-      {
         "id": "bond-2da2fcffb2d4",
         "from_cell": "cell-echo-bcnd-8ce82875a85c9b71",
         "to_cell": "cell-anchor-scout-fact-bcnd-8ce82875a85c9b71",
@@ -314321,13 +314626,13 @@
         "matched_term": "stanford research"
       },
       {
-        "id": "bond-37c736981e2f",
-        "from_cell": "cell-echo-bcnd-142cd544c4f98303",
+        "id": "bond-38131760e825",
+        "from_cell": "cell-echo-bcnd-b9d3e40454e15895",
         "to_cell": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
         "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.55,
-        "evidence_quote": "Wikidata Q42493 states 'Katy Perry' record label 'Island Records' (P264)",
+        "tier": "ASSERTED",
+        "score": 0.5395,
+        "evidence_quote": "Wikipedia article 'Katy Perry' links to 'Beyoncé'; context: On February 26, 2017, she served as a co-chair alongside various",
         "matched_term": "katy perry"
       },
       {
@@ -315739,6 +316044,16 @@
         "score": 0.6395,
         "evidence_quote": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded",
         "matched_term": "stargate project"
+      },
+      {
+        "id": "bond-9e0847795e14",
+        "from_cell": "cell-echo-orfree-e1ff341b7249d38f",
+        "to_cell": "cell-echo-bcnd-89a276ae608ef415",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.8295,
+        "evidence_quote": "Katy Perry's 'Dark Horse' music video (2013) references Egyptian iconography including the Eye of Horus and ankh symbols, linking pop music to ancient Egyptian religious symbols.",
+        "matched_term": "katy perry"
       },
       {
         "id": "bond-9e418348cd26",
@@ -317841,24 +318156,24 @@
           "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-142cd544c4f98303",
           "cell-echo-bcnd-491788a91a5564dc",
           "cell-echo-bcnd-85b70587fe4f1af3",
           "cell-echo-bcnd-89a276ae608ef415",
           "cell-echo-bcnd-8ed6a58aa158412b",
           "cell-echo-bcnd-b8355259732db5b6",
-          "cell-echo-orfree-4db1974062664184",
+          "cell-echo-bcnd-b9d3e40454e15895",
+          "cell-echo-orfree-e1ff341b7249d38f",
           "cell-echo-orfree-f752fbaea74b0da7"
         ],
         "rung_bond_ids": [
-          "bond-37c736981e2f",
           "bond-c2a37124497e",
           "bond-7dfa48eb6a3b",
           "bond-e0d114bb4579",
           "bond-d2b7ece70bfc",
           "bond-b138c3312939",
-          "bond-2d6f9efd903a",
-          "bond-714d8e03fcda"
+          "bond-38131760e825",
+          "bond-714d8e03fcda",
+          "bond-9e0847795e14"
         ]
       },
       {
