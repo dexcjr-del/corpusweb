@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T01:00:28Z",
-  "generated_at_et": "2026-12-25 8:00 PM ET",
+  "generated_at_utc": "2026-12-26T01:30:27Z",
+  "generated_at_et": "2026-12-25 8:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "ea05780e6ad24e9ae395a97bb59be8528c9c77bd708ccdd2d5a70316ccc729db",
+    "corpus_web.db": "2aeaa56b0c3da3ee7779979cd6b93d2d1482f5df5b653efc8a3f4a1727ca26d4",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 634
+      "candidates_targeted": 640
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 2844
+      "candidates_targeted": 2848
     },
     {
       "id": "sigil",
@@ -420,7 +420,7 @@
           "value": 1584
         }
       ],
-      "candidates_targeted": 3621
+      "candidates_targeted": 3625
     },
     {
       "id": "occult",
@@ -436,14 +436,14 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 986
+          "value": 987
         },
         {
           "label": "Drill-down nodes",
-          "value": 1333
+          "value": 1334
         }
       ],
-      "candidates_targeted": 2506
+      "candidates_targeted": 2509
     },
     {
       "id": "consciousness",
@@ -462,7 +462,7 @@
           "value": 672
         }
       ],
-      "candidates_targeted": 1989
+      "candidates_targeted": 1995
     },
     {
       "id": "ancient-history",
@@ -481,7 +481,7 @@
           "value": 1190
         }
       ],
-      "candidates_targeted": 2905
+      "candidates_targeted": 2927
     },
     {
       "id": "uap-strangeness",
@@ -519,7 +519,7 @@
           "value": 707
         }
       ],
-      "candidates_targeted": 2096
+      "candidates_targeted": 2102
     },
     {
       "id": "sacred-geometry",
@@ -557,7 +557,7 @@
           "value": 462
         }
       ],
-      "candidates_targeted": 1283
+      "candidates_targeted": 1293
     }
   ],
   "bridges": [
@@ -1746,33 +1746,33 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 25327,
-    "web_candidates_ungraded": 7816,
+    "web_candidates_total": 25390,
+    "web_candidates_ungraded": 7884,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 696,
       "openrouter_free_intake": 6791,
-      "oracle_discovery_mission": 9295,
+      "oracle_discovery_mission": 9358,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1147,
-      "music": 2844,
+      "music": 2848,
       "sigil": 1443,
       "science": 1328,
       "silas": 38,
-      "half-life": 634,
-      "religion": 3621,
-      "occult": 2506,
+      "half-life": 640,
+      "religion": 3625,
+      "occult": 2509,
       "technology": 4,
-      "consciousness": 1989,
-      "ancient-history": 2905,
+      "consciousness": 1995,
+      "ancient-history": 2927,
       "sacred-geometry": 844,
-      "apocrypha-myth": 2096,
-      "deep-history": 1283,
+      "apocrypha-myth": 2102,
+      "deep-history": 1293,
       "uap-strangeness": 626,
       "time": 34,
       "pop": 213,
@@ -1783,11 +1783,11 @@
       "archives": 19,
       "primary": 7,
       "peer-reviewed": 7,
-      "retired-source-archive (routed into topical corpora)": 1523
+      "retired-source-archive (routed into topical corpora)": 1525
     },
-    "web_candidates_latest_ingest_utc": "2026-12-26T00:28:25Z",
-    "web_scout_facts_total": 8362,
-    "web_scout_facts_graded": 8361,
+    "web_candidates_latest_ingest_utc": "2026-12-26T01:28:56Z",
+    "web_scout_facts_total": 8364,
+    "web_scout_facts_graded": 8363,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -85714,298 +85714,330 @@
       "graded_at": "2026-12-26T01:00:18Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+    },
+    {
+      "id": "cand:label/sugar-hill-records",
+      "title": "Sugar Hill Records (bluegrass label)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:14:11Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sugar_Hill_Records_%28bluegrass_label%29"
+    },
+    {
+      "id": "bcnd-e55d120a80c49b52",
+      "title": "Hop-2 bridge 'Masonic lodge' links to 'Eye of Providence' on Wikipedia",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-26T01:28:30Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Masonic_lodge"
     }
   ],
   "recent_candidates": [
     {
-      "id": "odm-b4f68e80e9767c7a",
-      "title": "Opus Dei",
-      "url": "https://en.wikipedia.org/wiki/Opus_Dei",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-535e3a8c7c89518d",
-      "title": "Pope Leo XIV",
-      "url": "https://en.wikipedia.org/wiki/Pope_Leo_XIV",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-cb11da765e229a17",
-      "title": "Pope John Paul II Speaks in Cuba",
-      "url": "https://doi.org/10.1215/9781478004561-116",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-64e70a155d087e64",
-      "title": "Pope John Paul II Speaks in Cuba",
-      "url": "https://doi.org/10.1215/9780822384915-123",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-a21fb7edfd29f948",
-      "title": "Ceres (dwarf planet)",
-      "url": "https://en.wikipedia.org/wiki/Ceres_%28dwarf_planet%29",
+      "id": "odm-3a4deee3dc96965a",
+      "title": "Christ myth theory",
+      "url": "https://en.wikipedia.org/wiki/Christ_myth_theory",
       "channel": "oracle_discovery_mission",
       "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-e277857afb898cd8",
-      "title": "Historical models of the Solar System",
-      "url": "https://en.wikipedia.org/wiki/Historical_models_of_the_Solar_System",
+      "id": "odm-74dd1e5e8dcff46a",
+      "title": "Ancient Iranian religion",
+      "url": "https://en.wikipedia.org/wiki/Ancient_Iranian_religion",
       "channel": "oracle_discovery_mission",
       "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-084df75c0b0599de",
-      "title": "The Titius-Bode Law of Planetary Distances",
-      "url": "https://doi.org/10.1016/c2013-0-02478-4",
+      "id": "odm-67c4badf5e4bbb2b",
+      "title": "Index of Ancient Sources",
+      "url": "https://doi.org/10.7312/dund14172-021",
       "channel": "oracle_discovery_mission",
       "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-67a0510dbd2ab5c9",
-      "title": "Copyright",
-      "url": "https://doi.org/10.1016/b978-0-08-016784-8.50002-9",
+      "id": "odm-ec1de5cb88250e97",
+      "title": "Beyond Gnosticism: Myth, Lifestyle, and Society in the School of Valentinus",
+      "url": "https://doi.org/10.1163/187489210x12597396698780",
       "channel": "oracle_discovery_mission",
       "target_corpus": "religion",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-afbb47caee5f19ee",
-      "title": "John Keel",
-      "url": "https://en.wikipedia.org/wiki/John_Keel",
+      "id": "odm-38351b1a8c929d8b",
+      "title": "1. The Hindu Tantric Field",
+      "url": "https://doi.org/10.7208/chicago/9780226424125.003.0001",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-89cc734db8f4dff8",
+      "title": "Tantric Civilisation",
+      "url": "https://doi.org/10.5040/9780755626304.ch-004",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-5490a0dfcc2a0cf1",
+      "title": "Parapsychology",
+      "url": "https://en.wikipedia.org/wiki/Parapsychology",
       "channel": "oracle_discovery_mission",
       "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-6820aed39710c5d1",
-      "title": "General, Applied, and Theoretical: The Mothman Prophecies. <i>John A. Keel</i>",
-      "url": "https://doi.org/10.1525/aa.1976.78.2.02a00790",
+      "id": "odm-4e776d63271a5dbe",
+      "title": "Eileen J. Garrett",
+      "url": "https://en.wikipedia.org/wiki/Eileen_J._Garrett",
       "channel": "oracle_discovery_mission",
       "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-bb0e0e7ae5f61916",
-      "title": "(The Mothman Gets Clean)",
-      "url": "https://doi.org/10.12987/9780300264975-046",
+      "id": "odm-a34b323e9d6c329a",
+      "title": "Ferromagnetism and Liquid Mixtures",
+      "url": "https://doi.org/10.1103/physrev.46.824",
       "channel": "oracle_discovery_mission",
       "target_corpus": "consciousness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-fa6936f582facf24",
-      "title": "WikidataR: Read-Write API Client Library for Wikidata",
-      "url": "https://doi.org/10.32614/cran.package.wikidatar",
+      "id": "odm-bf2e2e60e4acc1ec",
+      "title": "Review",
+      "url": "https://doi.org/10.3382/ps.0130128a",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-1a5107a0abb571b2",
+      "title": "AI winter",
+      "url": "https://en.wikipedia.org/wiki/AI_winter",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-fda58da78499e8e8",
+      "title": "YouTube",
+      "url": "https://en.wikipedia.org/wiki/YouTube",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-43ec37739f5f5805",
+      "title": "BROOKS'S COMET",
+      "url": "https://doi.org/10.1126/science.62.1605.0x-t",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-5230083d52158a5c",
+      "title": "The Geographical Distribution of Memberships in the National Academy of Sciences",
+      "url": "https://doi.org/10.1126/science.68.1763.342",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-facfbf5b9a3266e1",
+      "title": "Sound Recording of History",
+      "url": "https://doi.org/10.2307/1498036",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-26e104278ba38553",
+      "title": "High Water Recording Company",
+      "url": "https://doi.org/10.2307/1499436",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-17608684d209ab80",
+      "title": "Rezension von: Wagner, Illuminatus, Auf der Höhe der Macht",
+      "url": "https://doi.org/10.53458/wfr.v41i.14418",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-a141dea51549cde3",
-      "title": "Nine sorceresses",
-      "url": "https://en.wikipedia.org/wiki/Nine_sorceresses",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-2240f8976b9317a7",
-      "title": "Discworld",
-      "url": "https://en.wikipedia.org/wiki/Discworld",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-824b19c2106a2c1e",
-      "title": "Perspectives on the witch-hunt",
-      "url": "https://doi.org/10.4324/9781315560458-12",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-97de82d991455583",
-      "title": "ScotlancTs First Witch-Hunt: The Eastern Witch-Hunt of 1568–1569",
-      "url": "https://doi.org/10.1057/9781137355942_2",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-3bdcce5760bceb6d",
-      "title": "Plain of Jars",
-      "url": "https://doi.org/10.1007/978-3-030-58292-0_160640",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-0b04569f32361618",
-      "title": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
-      "url": "https://doi.org/10.15184/aqy.2019.102",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-686445070ce749ec",
-      "title": "The Silver Treaty:",
-      "url": "https://doi.org/10.2307/jj.890651.18",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-810c6d397d6c0504",
-      "title": "Ramesses, the Great God",
-      "url": "https://doi.org/10.2307/jj.890651.21",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-072a6dbc54c7389c",
-      "title": "Gender and Violence in the Four Branches of the Mabinogi",
-      "url": "https://doi.org/10.1515/9783110951646-008",
+      "id": "odm-07962ef490b0ce17",
+      "title": "Numerology",
+      "url": "https://doi.org/10.1093/oso/9780198827542.003.0011",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-b54d4b0f7703e943",
-      "title": "Clas Beuno and the Four Branches of the Mabinogi",
-      "url": "https://doi.org/10.1515/9783110951646-012",
+      "id": "odm-2fca6bef03eabe11",
+      "title": "William Phips",
+      "url": "https://en.wikipedia.org/wiki/William_Phips",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-a1bfac59828b1199",
+      "title": "Nathaniel Hawthorne",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Hawthorne",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-7c35414e3833758c",
+      "title": "RECORDS OF THE SALEM WITCH-HUNT",
+      "url": "https://doi.org/10.1017/9781107589766.007",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-bebe884a4691270b",
+      "title": "Prologue",
+      "url": "https://doi.org/10.1093/oso/9780195161298.003.0001",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-b23acbd7913fccdf",
+      "title": "Proto-Celtic religion",
+      "url": "https://en.wikipedia.org/wiki/Proto-Celtic_religion",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-56fb04ea4640e422",
+      "title": "Coligny calendar",
+      "url": "https://en.wikipedia.org/wiki/Coligny_calendar",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-484b9abed02d411a",
+      "title": "Religious individualisation in extremis:",
+      "url": "https://doi.org/10.2307/jj.1791896.15",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-ed86f8febb5957c7",
+      "title": "Gaul. Celtic inscriptions in greek letters.",
+      "url": "https://doi.org/10.1163/1874-6772_seg_a33_822",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-26T01:28:56Z"
+    },
+    {
+      "id": "odm-1230171dcf557750",
+      "title": "The Poetic Edda",
+      "url": "https://doi.org/10.1093/oseo/instance.00252705",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-72b3038b1dbfdd61",
-      "title": "2. Opening the Táin Bó Cúailnge",
-      "url": "https://doi.org/10.3138/9781442678538-004",
+      "id": "odm-69cd63f98a484cac",
+      "title": "Skírnismál",
+      "url": "https://doi.org/10.1093/oseo/instance.00252716",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "apocrypha-myth",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z"
     },
     {
-      "id": "odm-9df4120b1a944489",
-      "title": "Táin Bó Cúailnge and the dynamics of the matter of Ulster",
-      "url": "https://doi.org/10.3406/ecelt.1992.2000",
+      "id": "odm-f4f6ded98123e45f",
+      "title": "Knowing Who You Are",
+      "url": "https://doi.org/10.1002/9781394259946.ch26",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
+      "ingested_at": "2026-12-26T01:28:56Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-f20b63a8a5376fa8",
-      "title": "Ptolemy",
-      "url": "https://en.wikipedia.org/wiki/Ptolemy",
+      "id": "odm-8ad9269677aff6fc",
+      "title": "Pop Culture China",
+      "url": "https://doi.org/10.5790/hongkong/9789888139033.003.0003",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-1f139d905a88788b",
-      "title": "List of Greek inventions and discoveries",
-      "url": "https://en.wikipedia.org/wiki/List_of_Greek_inventions_and_discoveries",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-8114d78985ce5ede",
-      "title": "Pythagorean ratios in arithmetic progression, part i. three Pythagorean ratios",
-      "url": "https://doi.org/10.1017/s0017089500009988",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "odm-89a0f022ef15580c",
-      "title": "Pythagorean ratios in arithmetic progression, part II. Four Pythagorean ratios",
-      "url": "https://doi.org/10.1017/s0017089500030536",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:28:25Z"
-    },
-    {
-      "id": "bcnd-09fcfb995e65a831",
-      "title": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lee Mars' (1990–1991)",
-      "url": "https://musicbrainz.org/artist/b7ffd2af-418f-4be2-bdd1-22f8b48613da",
-      "channel": "node_breadcrumber",
-      "target_corpus": null,
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-26T00:16:15Z"
+      "ingested_at": "2026-12-26T01:28:56Z",
+      "routed_from_retired_corpus": true
     }
   ],
   "discovery_engine": {
@@ -86045,7 +86077,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 12450,
+      "nodes": 12452,
       "cells": 890,
       "links": 4085,
       "cross_links": 3991,
@@ -86060,7 +86092,7 @@
         "silas": 213,
         "science": 870,
         "history": 284,
-        "music": 1648,
+        "music": 1649,
         "sigil": 842,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -86068,7 +86100,7 @@
         "high-strangeness": 578,
         "conspiracy": 85,
         "religion": 1584,
-        "occult": 1333,
+        "occult": 1334,
         "consciousness": 672,
         "ancient-history": 1190,
         "uap-strangeness": 495,
@@ -86509,11 +86541,7 @@
           "subject:music:musique",
           "subject:music:diana",
           "subject:music:die-antwoord",
-          "subject:music:pino-palladino",
-          "scout:bcnd-62bd2a73eeb04370",
-          "scout:bcnd-1fa5ef5f679a12b1",
-          "scout:bcnd-881696ba83782174",
-          "scout:bcnd-a347a0cc974c59bd"
+          "subject:music:pino-palladino"
         ]
       },
       {
@@ -121141,7 +121169,8 @@
           "scout:bcnd-2ce7ac3bf7869f81",
           "scout:odm-8eb18275057efd2b",
           "scout:bcnd-afa3f5998dee6fe5",
-          "scout:orfree-de0a16f4b19f1c05"
+          "scout:orfree-de0a16f4b19f1c05",
+          "scout:bcnd-e55d120a80c49b52"
         ]
       },
       {
@@ -122361,7 +122390,9 @@
           "scout:bcnd-b705752c2dcbbc2e",
           "scout:bcnd-bc1c00bfd36c27cc",
           "scout:bcnd-16b36b768486ab91",
-          "scout:bcnd-7498dd6cd9044988"
+          "scout:bcnd-7498dd6cd9044988",
+          "scout:bcnd-62bd2a73eeb04370",
+          "scout:bcnd-1fa5ef5f679a12b1"
         ]
       },
       {
@@ -128184,6 +128215,27 @@
           "subject:music:2017-the-old-taylor-is-d-wikipedia",
           "subject:music:2017-the-old-taylor-is-d-member",
           "scout:bcnd-18b5ff2213db9615"
+        ]
+      },
+      {
+        "id": "subject:music:nine-inch-nails-wikipedi-hop-2",
+        "corpus": "music",
+        "kind": "sub_corpus",
+        "name": "Nine Inch Nails: Wikipedia: Bridge: Hop-2",
+        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedi-hop-2",
+        "children": [
+          "scout:bcnd-2207983737995cf4",
+          "scout:bcnd-595f4bc1385aefac",
+          "scout:bcnd-7af6de8af10a40c4",
+          "scout:bcnd-ac30a8176fb7fdd2",
+          "scout:bcnd-d65313fc2f6cee40",
+          "scout:bcnd-e766651ade31104a",
+          "scout:bcnd-0d2dd497de8e7da3",
+          "scout:bcnd-41a6ee635025945c",
+          "scout:bcnd-881696ba83782174",
+          "scout:bcnd-a347a0cc974c59bd"
         ]
       },
       {
@@ -141924,7 +141976,8 @@
           "scout:bcnd-79d7ad05feb4d6c5",
           "scout:bcnd-a61d719097e90932",
           "scout:bcnd-a8e020784d1dc776",
-          "scout:bcnd-0ee733cea8264ee3"
+          "scout:bcnd-0ee733cea8264ee3",
+          "scout:cand:label/sugar-hill-records"
         ]
       },
       {
@@ -142071,25 +142124,6 @@
           "scout:odm-fbe18d1fc72d6c44",
           "scout:odm-22c3cae3124cbbd1",
           "scout:odm-787ca85d15eca60d"
-        ]
-      },
-      {
-        "id": "subject:music:nine-inch-nails-wikipedi-hop-2",
-        "corpus": "music",
-        "kind": "micro_corpus",
-        "name": "Nine Inch Nails: Wikipedia: Bridge: Hop-2",
-        "parent": "subject:music:nine-inch-nails-wikipedi-bridge",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:nine-inch-nails-wikipedi-hop-2",
-        "children": [
-          "scout:bcnd-2207983737995cf4",
-          "scout:bcnd-595f4bc1385aefac",
-          "scout:bcnd-7af6de8af10a40c4",
-          "scout:bcnd-ac30a8176fb7fdd2",
-          "scout:bcnd-d65313fc2f6cee40",
-          "scout:bcnd-e766651ade31104a",
-          "scout:bcnd-0d2dd497de8e7da3",
-          "scout:bcnd-41a6ee635025945c"
         ]
       },
       {
@@ -199011,7 +199045,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour is the fourth live album and the fifth video by American singer Beyoncé.",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-62bd2a73eeb04370",
@@ -199022,7 +199056,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Wikipedia 'Epicenter (music festival)' (linked from 'Tool (band)') lists/links 'Rob Zombie'",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-1fa5ef5f679a12b1",
@@ -199033,7 +199067,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Suicidal Tendencies' links to 'White Zombie (band)' on Wikipedia",
-        "parent": "music",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-881696ba83782174",
@@ -199044,11 +199078,22 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Primus (band)' links to 'Dio (band)' on Wikipedia",
-        "parent": "music",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-a347a0cc974c59bd",
         "url": "https://en.wikipedia.org/wiki/Primus_%28band%29"
+      },
+      {
+        "id": "scout:cand:label/sugar-hill-records",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Sugar Hill Records (bluegrass label)",
+        "parent": "subject:music:lady-gaga-wikidata-label-records",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · cand:label/sugar-hill-records",
+        "url": "https://en.wikipedia.org/wiki/Sugar_Hill_Records_%28bluegrass_label%29"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -222776,6 +222821,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c14b177dc5c9d6d6",
         "url": "https://en.wikipedia.org/wiki/Doreen_Valiente"
+      },
+      {
+        "id": "scout:bcnd-e55d120a80c49b52",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Masonic lodge' links to 'Eye of Providence' on Wikipedia",
+        "parent": "subject:occult:rosicrucian-secret-orders",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-e55d120a80c49b52",
+        "url": "https://en.wikipedia.org/wiki/Masonic_lodge"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -290911,12 +290967,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:58fe35b789968270",
-          "corpus_web.db · web_scout_facts · orfree-4d14fea7cddfe566"
+          "corpus_web.db · web_scout_facts · orfree-4d14fea7cddfe566",
+          "corpus_web.db · web_scout_facts · bcnd-e55d120a80c49b52"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3211",
@@ -304361,15 +304418,15 @@
   },
   "living_doctrine": {
     "subjects": 613,
-    "micro_corpora": 1161,
-    "sub_corpora": 308,
+    "micro_corpora": 1160,
+    "sub_corpora": 309,
     "micro_corpora_promoted": 1468,
-    "sub_corpora_spawned": 307,
+    "sub_corpora_spawned": 308,
     "topic_splits": 721,
     "cross_corpus_edges": 4018,
     "cross_corpus_edges_candidate": 4010,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T01:00:11Z"
+    "last_growth_at": "2026-12-26T01:30:12Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -304379,584 +304436,60 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 1876,
-    "graded_scout_fact_nodes_added": 8358,
-    "graded_scout_fact_nodes_nested": 8338,
+    "graded_scout_fact_nodes_added": 8360,
+    "graded_scout_fact_nodes_nested": 8344,
     "living_collision_links_added": 3963,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-25 8:00 PM ET",
-    "previous_snapshot_et": "2026-12-25 7:30 PM ET",
-    "next_scheduled_et": "2026-12-25 8:30 PM ET",
+    "last_pulse_et": "2026-12-25 8:30 PM ET",
+    "previous_snapshot_et": "2026-12-25 8:00 PM ET",
+    "next_scheduled_et": "2026-12-25 9:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 8,
-      "new_sub_nodes": 62,
+      "new_bridges": 0,
+      "new_sub_nodes": 2,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 70,
-      "new_subjects": 8,
-      "micro_corpora_promoted": 7,
-      "sub_corpora_spawned": 3,
-      "topic_splits": 7,
-      "cross_corpus_edges": 8
+      "total_changes": 3,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata-musicbrainz",
-        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz",
+        "id": "node:scout:cand:label/sugar-hill-records",
+        "label": "Sugar Hill Records (bluegrass label)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata-record",
-        "label": "Nine Inch Nails: Wikidata: Label: Record",
+        "id": "node:scout:bcnd-e55d120a80c49b52",
+        "label": "Hop-2 bridge 'Masonic lodge' links to 'Eye of Providence' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:2017-the-old-taylor-is-d-wikipedia",
-        "label": "2017 — 'the old Taylor is dead': Band: Slipknot: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:2017-the-old-taylor-is-d-member",
-        "label": "2017 — 'the old Taylor is dead': Band: Slipknot: Member",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata-indicates",
-        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Indicates",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata-records",
-        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Records",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:nine-inch-nails-wikidata-year",
-        "label": "Nine Inch Nails: Wikidata: Label: Musicbrainz: Year",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:die-antwoord",
-        "label": "Die Antwoord",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:pino-palladino",
-        "label": "Pino Palladino",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:nine",
-        "label": "Nine",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:historical",
-        "label": "Historical",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e277857afb898cd8",
-        "label": "Historical models of the Solar System",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-09fcfb995e65a831",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lee Mars' (1990–1991)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-152b9bcbdc3cebbe",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Dave Ogilvie' (1997–1999)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-16801a3ac958eb2d",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Trent Reznor' (1988–present)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-2f2264404fb9c48e",
-        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Slipknot (band)' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-38d31c0d93f96565",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ilan Rubin' (2008–2009)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-390b069d2e877779",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Gary Talpas' (1989–1989)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-3fdfffa199f61af8",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Charlie Clouser' (1994–2001)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-40c95e4e4cd4b7bc",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Sharlotte Gibson' (2013–2013)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-41a6ee635025945c",
-        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Antichrist Superstar' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-41e721a2e9117c49",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Adrian Belew' (2013–2013)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-47e65f2c9004d81e",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'James Woolley' (1991–1994)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-5642610ad2f13308",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Ron Musarra' (1988–1988)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-5bf6e81409048a26",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Chris Vrenna' (1988-10–1990)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-5f7a09d902a6a473",
-        "label": "MusicBrainz lists a 'collaboration' relationship between 'Nine Inch Nails' and 'Nine Inch Noize'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-6c497b5b60d8d981",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Jeff Ward' (1990–1991)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5459ff53576b7a48",
-        "label": "Die Antwoord",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e1118b86c1af6315",
-        "label": "List of 2023 albums",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b5e498813f9d0909",
-        "label": "Hop-2 bridge 'Paul D'Amour' links to 'Lateralus' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b705752c2dcbbc2e",
-        "label": "Hop-2 bridge 'White Zombie (band)' links to 'Korn' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-bc1c00bfd36c27cc",
-        "label": "Hop-2 bridge 'Ozzy Osbourne' links to 'Korn' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-ef864349c1c83c78",
-        "label": "Wikipedia 'Fragility Tour' (linked from 'Nine Inch Nails') lists/links 'Korn': It's not like a Korn or Rob Zombie show where they just go into the prop cupboard and pull out as muc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-ef8b8c81b42d62e8",
-        "label": "Wikipedia 'Hellbilly Deluxe 2 World Tour' (linked from 'Rob Zombie') lists/links 'Limp Bizkit'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-16b36b768486ab91",
-        "label": "Wikipedia 'Grotesk Burlesk Tour' (linked from 'Marilyn Manson') lists/links 'Rob Zombie'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-3f911f60d9a1577c",
-        "label": "Wikipedia 'Jay-Z Fall Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-73b415a6a1f49d72",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Stu Brooks' (2026-02–present)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-7498dd6cd9044988",
-        "label": "Hop-2 bridge 'Chris Vrenna' links to 'Marilyn Manson' on Wikipedia: Vrenna played drums for the industrial rock band Nine Inch Nails from 1988 until 1996, and was the keyboardist a",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-7b89ade707e8d13e",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Danny Lohner' (1993–2003)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-7e13ef351da88435",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Martin Atkins' (1991–1991)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-8de1d55d10454fb8",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Nick Rushe' (1989–1989)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b3041b01b877d595",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Keith Hillebrandt' (1997–1999)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b3a778e906d44d50",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Josh Freese' (2005–2008-12)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-ba3e58d7402589b4",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Joshua Eustis' (2013–2013)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-c6ff221774d43ace",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Richard Patrick' (1989–1993)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-cdcfdfdc58ad9a28",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Lisa Fischer' (2013–2013)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-f694d9da212b6024",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Robin Finck' (1994–1996)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-fdeb4493f1828f4b",
-        "label": "MusicBrainz lists a 'member of band' relationship between 'Nine Inch Nails' and 'Atticus Ross' (2004–present)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:cand:band/nine-inch-noize",
-        "label": "Nine Inch Noize",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:cand:person/pino-palladino",
-        "label": "Pino Palladino",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-62bd2a73eeb04370",
-        "label": "Wikipedia 'I Am... World Tour (album)' (linked from 'Jay-Z') lists/links 'Beyoncé': World Tour is the fourth live album and the fifth video by American singer Beyoncé.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-1fa5ef5f679a12b1",
-        "label": "Wikipedia 'Epicenter (music festival)' (linked from 'Tool (band)') lists/links 'Rob Zombie'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-881696ba83782174",
-        "label": "Hop-2 bridge 'Suicidal Tendencies' links to 'White Zombie (band)' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-a347a0cc974c59bd",
-        "label": "Hop-2 bridge 'Primus (band)' links to 'Dio (band)' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-40a2eb09221b3ee6",
-        "label": "The Form of Soul in the Phaedo",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-749a3ef48d62474e",
-        "label": "Prophets and messengers in Islam",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-0b04569f32361618",
-        "label": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1f139d905a88788b",
-        "label": "List of Greek inventions and discoveries",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a141dea51549cde3",
-        "label": "Nine sorceresses",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-b400dc89b0ff4194",
-        "label": "History of Russia",
-        "tier": null,
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 25327,
+        "to": 25390
       }
     ],
     "changed_ids": [
-      "node:subject:music:nine-inch-nails-wikidata-musicbrainz",
-      "node:subject:music:nine-inch-nails-wikidata-record",
-      "node:subject:music:2017-the-old-taylor-is-d-wikipedia",
-      "node:subject:music:2017-the-old-taylor-is-d-member",
-      "node:subject:music:nine-inch-nails-wikidata-indicates",
-      "node:subject:music:nine-inch-nails-wikidata-records",
-      "node:subject:music:nine-inch-nails-wikidata-year",
-      "node:subject:music:die-antwoord",
-      "node:subject:music:pino-palladino",
-      "node:subject:ancient-history:nine",
-      "node:subject:religion:historical",
-      "node:scout:odm-e277857afb898cd8",
-      "node:scout:bcnd-09fcfb995e65a831",
-      "node:scout:bcnd-152b9bcbdc3cebbe",
-      "node:scout:bcnd-16801a3ac958eb2d",
-      "node:scout:bcnd-2f2264404fb9c48e",
-      "node:scout:bcnd-38d31c0d93f96565",
-      "node:scout:bcnd-390b069d2e877779",
-      "node:scout:bcnd-3fdfffa199f61af8",
-      "node:scout:bcnd-40c95e4e4cd4b7bc",
-      "node:scout:bcnd-41a6ee635025945c",
-      "node:scout:bcnd-41e721a2e9117c49",
-      "node:scout:bcnd-47e65f2c9004d81e",
-      "node:scout:bcnd-5642610ad2f13308",
-      "node:scout:bcnd-5bf6e81409048a26",
-      "node:scout:bcnd-5f7a09d902a6a473",
-      "node:scout:bcnd-6c497b5b60d8d981",
-      "node:scout:odm-5459ff53576b7a48",
-      "node:scout:odm-e1118b86c1af6315",
-      "node:scout:bcnd-b5e498813f9d0909",
-      "node:scout:bcnd-b705752c2dcbbc2e",
-      "node:scout:bcnd-bc1c00bfd36c27cc",
-      "node:scout:bcnd-ef864349c1c83c78",
-      "node:scout:bcnd-ef8b8c81b42d62e8",
-      "node:scout:bcnd-16b36b768486ab91",
-      "node:scout:bcnd-3f911f60d9a1577c",
-      "node:scout:bcnd-73b415a6a1f49d72",
-      "node:scout:bcnd-7498dd6cd9044988",
-      "node:scout:bcnd-7b89ade707e8d13e",
-      "node:scout:bcnd-7e13ef351da88435",
-      "node:scout:bcnd-8de1d55d10454fb8",
-      "node:scout:bcnd-b3041b01b877d595",
-      "node:scout:bcnd-b3a778e906d44d50",
-      "node:scout:bcnd-ba3e58d7402589b4",
-      "node:scout:bcnd-c6ff221774d43ace",
-      "node:scout:bcnd-cdcfdfdc58ad9a28",
-      "node:scout:bcnd-f694d9da212b6024",
-      "node:scout:bcnd-fdeb4493f1828f4b",
-      "node:scout:cand:band/nine-inch-noize",
-      "node:scout:cand:person/pino-palladino",
-      "node:scout:bcnd-62bd2a73eeb04370",
-      "node:scout:bcnd-1fa5ef5f679a12b1",
-      "node:scout:bcnd-881696ba83782174",
-      "node:scout:bcnd-a347a0cc974c59bd",
-      "node:scout:odm-40a2eb09221b3ee6",
-      "node:scout:odm-749a3ef48d62474e",
-      "node:scout:odm-0b04569f32361618",
-      "node:scout:odm-1f139d905a88788b",
-      "node:scout:odm-a141dea51549cde3",
-      "node:scout:odm-b400dc89b0ff4194",
-      "node:scout:odm-e755949604d26c2e",
-      "node:scout:odm-bea4e327d377500c",
-      "link:subject:consciousness:savant|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
-      "link:subject:sacred-geometry:ernst-chladni-sciences|subject:music:2017-the-old-taylor-is-d-member|cross-corpus collision",
-      "link:subject:science:ernst-chladni|subject:music:2017-the-old-taylor-is-d-member|cross-corpus collision",
-      "link:subject:science:ernst-chladni|subject:music:die-antwoord|cross-corpus collision",
-      "link:subject:sacred-geometry:ernst-chladni-sciences|subject:music:die-antwoord|cross-corpus collision",
-      "link:subject:sacred-geometry:wikipedia-mathematics|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
-      "link:subject:ancient-history:wikipedia|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
-      "link:subject:music:2017-the-old-taylor-is-d-member|subject:high-strangeness:the-dead-sea|cross-corpus collision"
+      "node:scout:cand:label/sugar-hill-records",
+      "node:scout:bcnd-e55d120a80c49b52"
     ],
-    "note": "70 real change(s) since the previous snapshot.",
+    "note": "3 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
