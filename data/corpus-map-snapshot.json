@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T07:30:26Z",
-  "generated_at_et": "2026-12-26 2:30 AM ET",
+  "generated_at_utc": "2026-12-26T08:00:33Z",
+  "generated_at_et": "2026-12-26 3:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "6f4c933d996033c8305a363b91c443906185ead422b98c6388b41f72a3dc703f",
+    "corpus_web.db": "f08826d9f318696c31cd4aa7e3f08ceb23dca2e37bbedf6c935ecc7c86f13cfa",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 26124,
-    "web_candidates_ungraded": 8128,
+    "web_candidates_ungraded": 8242,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -312711,7 +312711,7 @@
     "cross_corpus_edges": 4170,
     "cross_corpus_edges_candidate": 4162,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T07:20:47Z"
+    "last_growth_at": "2026-12-26T07:50:49Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -312727,73 +312727,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 2:30 AM ET",
-    "previous_snapshot_et": "2026-12-26 2:00 AM ET",
-    "next_scheduled_et": "2026-12-26 3:00 AM ET",
+    "last_pulse_et": "2026-12-26 3:00 AM ET",
+    "previous_snapshot_et": "2026-12-26 2:30 AM ET",
+    "next_scheduled_et": "2026-12-26 3:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 1,
-      "new_sub_nodes": 4,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 5,
-      "new_subjects": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 1
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-adversary",
-        "label": "The Adversary",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-111429f741a81505",
-        "label": "Hop-2 bridge 'Roy Acuff' links to 'Robert Johnson' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-736c09340c8efb2f",
-        "label": "Wikipedia 'Heaven Upside Down Tour' (linked from 'Marilyn Manson') lists/links 'Slipknot (band)'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-86a688880f535381",
-        "label": "Wikipedia 'One More Light World Tour' (linked from 'Hybrid Theory') lists/links 'Rob Zombie'",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-adversary|subject:occult:the-eye|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:religion:the-adversary",
-      "node:scout:bcnd-111429f741a81505",
-      "node:scout:bcnd-736c09340c8efb2f",
-      "node:scout:bcnd-86a688880f535381",
-      "link:subject:religion:the-adversary|subject:occult:the-eye|cross-corpus collision"
-    ],
-    "note": "5 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
