@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-26T05:00:20Z",
-  "generated_at_et": "2026-12-26 12:00 AM ET",
+  "generated_at_utc": "2026-12-26T05:30:13Z",
+  "generated_at_et": "2026-12-26 12:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "a225ec85e4e55c36bcf0c672d3753bd3bc40d7db81c7d4f0d58779d0c09ac9ee",
+    "corpus_web.db": "a61f1411166056339443006cd44cf1690415e20e8113806b0b82a3c2b677a49a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 25975,
-    "web_candidates_ungraded": 8221,
+    "web_candidates_ungraded": 8206,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 5,
       "legacy_frontier_28": 28,
@@ -310017,7 +310017,7 @@
     "cross_corpus_edges": 4131,
     "cross_corpus_edges_candidate": 4123,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-26T04:50:17Z"
+    "last_growth_at": "2026-12-26T05:20:35Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -310033,37 +310033,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-26 12:00 AM ET",
-    "previous_snapshot_et": "2026-12-25 11:30 PM ET",
-    "next_scheduled_et": "2026-12-26 12:30 AM ET",
+    "last_pulse_et": "2026-12-26 12:30 AM ET",
+    "previous_snapshot_et": "2026-12-26 12:00 AM ET",
+    "next_scheduled_et": "2026-12-26 1:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 1,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
-      "new_subjects": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:presidential",
-        "label": "Presidential",
-        "tier": null,
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:consciousness:presidential"
-    ],
-    "note": "1 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
