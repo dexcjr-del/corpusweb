@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-27T14:30:19Z",
-  "generated_at_et": "2026-12-27 9:30 AM ET",
+  "generated_at_utc": "2026-12-27T15:00:31Z",
+  "generated_at_et": "2026-12-27 10:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "3103c48dd7a0358e568772f26772d2bfbf8a74919b1bf7001046a4cbd4a054ac",
+    "corpus_web.db": "993f953514201a760fdc95de216fe6b96970adb2611071375d69e94b204b93a2",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 335
+          "value": 339
         },
         {
           "label": "Drill-down nodes",
-          "value": 714
+          "value": 721
         }
       ],
       "candidates_targeted": 0
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1350
+          "value": 1352
         },
         {
           "label": "Drill-down nodes",
-          "value": 1656
+          "value": 1658
         }
       ],
       "candidates_targeted": 3834
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1244
+          "value": 1246
         },
         {
           "label": "Drill-down nodes",
-          "value": 1497
+          "value": 1500
         }
       ],
-      "candidates_targeted": 3725
+      "candidates_targeted": 3754
     },
     {
       "id": "uap-strangeness",
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 434
+          "value": 438
         },
         {
           "label": "Drill-down nodes",
-          "value": 513
+          "value": 516
         }
       ],
       "candidates_targeted": 696
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 711
+          "value": 712
         },
         {
           "label": "Drill-down nodes",
-          "value": 860
+          "value": 861
         }
       ],
       "candidates_targeted": 2657
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 386
+          "value": 389
         },
         {
           "label": "Drill-down nodes",
-          "value": 553
+          "value": 557
         }
       ],
       "candidates_targeted": 1570
@@ -1746,13 +1746,13 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 29463,
-    "web_candidates_ungraded": 9886,
+    "web_candidates_total": 29492,
+    "web_candidates_ungraded": 9888,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
-      "openalex_biblical_science": 823,
+      "openalex_biblical_science": 852,
       "openrouter_free_intake": 7347,
       "oracle_discovery_mission": 12747,
       "owner_research_intake": 10,
@@ -1769,7 +1769,7 @@
       "occult": 2698,
       "technology": 4,
       "consciousness": 2405,
-      "ancient-history": 3725,
+      "ancient-history": 3754,
       "sacred-geometry": 955,
       "apocrypha-myth": 2657,
       "deep-history": 1570,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2052
     },
-    "web_candidates_latest_ingest_utc": "2026-12-27T14:01:27Z",
-    "web_scout_facts_total": 9364,
-    "web_scout_facts_graded": 9363,
+    "web_candidates_latest_ingest_utc": "2026-12-27T14:52:07Z",
+    "web_scout_facts_total": 9389,
+    "web_scout_facts_graded": 9388,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -95841,271 +95841,560 @@
       "graded_at": "2026-12-27T14:18:02Z",
       "status": "graded",
       "url": "https://doi.org/10.1126/science.aad1668"
+    },
+    {
+      "id": "odm-619853b34e5204b3",
+      "title": "Book Review: This House is Haunted: The Amazing Inside Story of the Enfield\n            Poltergeist by Guy Lyon Playfair",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.31275/2018/1372",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-72ebb0be450ca54a",
+      "title": "Fine-Tuning for Network Intrusion Detection",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2139/ssrn.7491038"
+    },
+    {
+      "id": "odm-fabbc1ce2360b47c",
+      "title": "Extinction event",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Extinction_event"
+    },
+    {
+      "id": "orfree-01f3206244f26adb",
+      "title": "Charles Virolleaud's 1935 article 'Les chasses de Baal' publishes the Ugaritic Baal Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in a Late Bronze Age cuneiform text discov",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3406/syria.1935.3839"
+    },
+    {
+      "id": "orfree-020ca448ccf2d9fd",
+      "title": "Jericho is examined in a 2019 Brill book chapter (DOI:10.1163/9789004325159_009) connecting the biblical city to apocryphal-mythic traditions surrounding its fall.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1163/9789004325159_009"
+    },
+    {
+      "id": "orfree-06c3a36a27249acf",
+      "title": "Frank Scully's 'Behind the Flying Saucers' (1950) and 'The Flying Saucer Conspiracy' (1952) popularized the Aztec, New Mexico UFO crash legend (1948), linking confessionals to uap-strangeness.",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/j.ctt1zxz1ft.33",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-10280bf2126a0b82",
+      "title": "The Spanish-language Grokipedia article discusses Elon Musk's AI alternative to Wikipedia, linking to the half-life corpus through the half-life of digital information and memory decay in online knowledge systems.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.64628/aao.fymxtgpjh"
+    },
+    {
+      "id": "orfree-216f80632dc2bee1",
+      "title": "Buddhist practice includes chanting or reciting sutras, mantras, and dharanis as orally transmitted teachings, linking Buddhism to the music corpus through vocal liturgical performance.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Buddhism"
+    },
+    {
+      "id": "orfree-27d9c79559751056",
+      "title": "The 1967 Shag Harbour incident in Nova Scotia, Canada, was investigated by the Royal Canadian Mounted Police and Canadian Navy as a possible crashed object, linking pop UFO reports to official military and naval inquiry.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings"
+    },
+    {
+      "id": "orfree-2935c01ccfdba448",
+      "title": "Raymond A. Palmer, editor of Amazing Stories, co-wrote The Coming of the Saucers (1952) with Kenneth Arnold, helping bridge pulp science fiction pop culture with the modern UFO/UAP phenomenon.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Raymond_A._Palmer"
+    },
+    {
+      "id": "orfree-2b8d1dd6120b13d6",
+      "title": "The 2005 Journal of Religion article 'The Doctrine of Satan: II. Satan in Extra-Biblical Apocalyptical Literature' traces Satan's development in Second Temple Jewish apocalyptic texts such as 1 Enoch and the Apocalypse o",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:30:17Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1086/474708"
+    },
+    {
+      "id": "odm-371339b5f7d68d3b",
+      "title": "Video game",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Video_game"
+    },
+    {
+      "id": "odm-7b0e8d331b8e4acb",
+      "title": "Bangladesh under pressure: a postdoctoral study of smart meter anomaly detection with fragmented governance",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/sy918q68"
+    },
+    {
+      "id": "odm-7fc03de32d48b51c",
+      "title": "Sleep",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sleep"
+    },
+    {
+      "id": "odm-abfe729af16f114d",
+      "title": "Tibetan ice core chronology",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5194/tc-2018-295-rc1"
+    },
+    {
+      "id": "odm-e98f923651161b16",
+      "title": "Idries Shah",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Idries_Shah",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f1d047dfb025825f",
+      "title": "Wegman Report",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Wegman_Report"
+    },
+    {
+      "id": "odm-f3638f23a8cd8dda",
+      "title": "Designing responses to smart meter anomaly detection during rapid growth in Mexico: a postdoctoral study",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:33:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/y5qgff69"
+    },
+    {
+      "id": "odm-145e012a0f8f2abd",
+      "title": "Academy of Television Arts & Sciences",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences"
+    },
+    {
+      "id": "orfree-d93f0e28db56309c",
+      "title": "The 2018 interview with Grand Master Pierre Bertinotti of the Grand Orient de France discusses Freemasonry, an organization whose modern institutional history traces to the formation of the Premier Grand Lodge of England",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3917/huma.349.0006"
+    },
+    {
+      "id": "orfree-da5f605a6026ea4c",
+      "title": "The Nicene Creed, formulated at the First Council of Nicaea in 325 CE, asserts Jesus will judge the living and the dead, linking confessional Christian doctrine to an early ecumenical council.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jesus",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-dc418cfc4d93651a",
+      "title": "A Cambridge chapter on \"A Master of Djinns\" examines spirit possession and confession in Islamic traditions, linking confessionals to occult beliefs about jinn.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/cbo9780511975479.020",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-ec6efff577423698",
+      "title": "The 1980 Rendlesham Forest incident in Suffolk, UK, involved U.S. Air Force personnel from RAF Bentwaters reporting lights and a landed craft near a NATO nuclear weapons base, connecting pop UFO lore to Cold War military",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings"
+    },
+    {
+      "id": "orfree-f3c31ac617795377",
+      "title": "AI alignment researcher Paul Christiano co-authored \"Deep reinforcement learning from human preferences\" (2017), a foundational paper for RLHF used to align large language models.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/AI_alignment"
+    },
+    {
+      "id": "orfree-f74e4613c93b6a60",
+      "title": "The Heart Sutra (T250) was translated by Kumarajiva in the 4th century CE and is chanted or recited as a mantra/dharani in Buddhist practice, linking the text to the music corpus through vocal liturgical performance.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T14:42:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Heart_Sutra"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "oalex-46494230257f03c6",
+      "title": "TRADITION AND INNOVATION IN AEGEAN IRON TECHNOLOGIES: A VIEW FROM EARLY IRON AGE IONIA",
+      "url": "https://doi.org/10.1017/s0068245421000162",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-9fd4c5ef76c73adf",
+      "title": "The View from the North: The Emergence and Spread of the Chaff-Faced Ware oikumenè as seen from the Caucasus (ca. 4600-3500 BCE)",
+      "url": "https://doi.org/10.4000/paleorient.1675",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-6f2a6c7988140ef0",
+      "title": "Sidon on the breadth of the wild sea: Movement and diet on the Mediterranean coast in the Middle Bronze Age",
+      "url": "https://doi.org/10.1002/ajpa.24423",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-f7e8e8908ef2fab6",
+      "title": "THE EVOLUTION OF ANTLER AND BONE CHEEKPIECES FROM THE BALKAN-CARPATHIAN REGION TO CENTRAL KAZAKHSTAN: CHRONOLOGY OF “CHARIOT” CULTURES AND MYCENAEAN GREECE",
+      "url": "https://doi.org/10.14795/j.v8i2.633",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-5becf41d8911f03b",
+      "title": "Transformative copper metallurgy in Chalcolithic Cyprus: a reappraisal",
+      "url": "https://doi.org/10.15184/aqy.2020.171",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-8638b721346ed59a",
+      "title": "Early pastoralism and natural resource management: recent research at Godedzor",
+      "url": "https://doi.org/10.4000/books.momeditions.12627",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-efd1b8fb69a494fe",
+      "title": "Amber imitation? Two unusual cases of Pinus resin-coated beads in Iberian Late Prehistory (3rd and 2nd millennia BC)",
+      "url": "https://doi.org/10.1371/journal.pone.0215469",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-f55c6a0206c45eb5",
+      "title": "Gadir, su estructura plural.Un modo de ver su fundación fenicia en el espacio y en el tiempo",
+      "url": "https://doi.org/10.33776/onoba.v0i6.3414",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-a8f67867fd04d3b5",
+      "title": "The Ebb and Flow of Copper and Iron Smelting in the South Caucasus",
+      "url": "https://doi.org/10.1017/rdc.2017.87",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-62e74d571235b95e",
+      "title": "Small carnivores from a Late Neolithic burial chamber at Çatalhöyük, Turkey: pelts, rituals, and rodents",
+      "url": "https://doi.org/10.1007/s12520-017-0526-1",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-3802fca2a4202c97",
+      "title": "Dairy Queen: Churns and milk products in the Aegean Bronze Age",
+      "url": "https://doi.org/10.30549/opathrom-07-12",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-4cc39e9006737a11",
+      "title": "An investigation into the archaeological application of carbon stable isotope analysis used to establish crop water availability: solutions and ways forward",
+      "url": "https://doi.org/10.1017/cbo9780511975219.022",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-0fcca56fcfd8c95a",
+      "title": "Tell el-cAjjul 2000: Second Season Preliminary Report with contributions by Anne Lykke, Rainer Feldbacher, Michael Weigl and Christa Mlinar",
+      "url": "https://doi.org/10.1553/aeundl12s109",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-ea2534382ac2d3d0",
+      "title": "Advancing archaeological sedimentary lipid biomarker analysis: A review of recent developments and methodological guidelines",
+      "url": "https://doi.org/10.1016/j.isci.2025.112064",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-d6466478dadca418",
+      "title": "Ḥorvat Tevet, the Jezreel Valley: a village and an Israelite royal estate",
+      "url": "https://doi.org/10.1080/00758914.2024.2311493",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-eccb06dcc7820bbb",
+      "title": "Vegetation and climate dynamics at the dawn of human settlement: multiproxy palaeoenvironmental evidence from the Hashilan Wetland, western Iran",
+      "url": "https://doi.org/10.1002/jqs.3557",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-3eb167f82c8a5732",
+      "title": "Traditions and innovations during the 12th-to-11th century BC: Transition in Cyprus: new data from Kition-Bamboula",
+      "url": "https://doi.org/10.4000/cchyp.1160",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-921b545f963c9eca",
+      "title": "The first otologic surgery in a skull from El Pendón site (Reinoso, Northern Spain)",
+      "url": "https://doi.org/10.1038/s41598-022-06223-6",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-64cfb2e941a82bfb",
+      "title": "The Etruscans: Setting New Agendas",
+      "url": "https://doi.org/10.1007/s10814-021-09169-x",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-243e57c9a4b40712",
+      "title": "Weapon injuries in the crusader mass graves from a 13th century attack on the port city of Sidon (Lebanon)",
+      "url": "https://doi.org/10.1371/journal.pone.0256517",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-6cee868420c2ab69",
+      "title": "Fishing, fish consumption, urbanism and migrants at Tel Bet Yerah, 3200–2700 BC",
+      "url": "https://doi.org/10.15184/aqy.2021.70",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-71f131d01c283e31",
+      "title": "Raw material choices and material characterization of the 3rd and 2nd millennium BC pottery from the Petit‐Chasseur necropolis: Insights into the megalith‐erecting society of the Upper Rhône Valley, S",
+      "url": "https://doi.org/10.1002/gea.21867",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-1de88f0a74787158",
+      "title": "THE MYCENAEAN CITADEL AND ENVIRONS OF DESFINA-KASTROULI: A TRANSDISCIPLINARY APPROACH TO SOUTHERN PHOKIS",
+      "url": "https://doi.org/10.5281/zenodo.3930419",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-0bed85e1283cdc0d",
+      "title": "State of the Art in Paleoenvironment Mapping for Modeling Applications in Archeology—Summary, Conclusions, and Future Directions from the PaleoMaps Workshop",
+      "url": "https://doi.org/10.3390/quat3020013",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-47565bf48e4b01c9",
+      "title": "Pastoralism and Emergent Complex Settlement in the Middle Bronze Age, Azerbaijan: isotopic analyses of mobility strategies in transformation",
+      "url": "https://doi.org/10.1002/ajpa.23956",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-c923e4197237e753",
+      "title": "Archaeology and rapid climate changes: from the collapse concept to a panarchy interpretative model",
+      "url": "https://doi.org/10.4312/dp.42.11",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-2bfcc01618847b40",
+      "title": "Wild carnivore and wild bird deposits in an agro-pastoral community during the Bronze Age: Can Roqueta II (northeast Iberian Peninsula)",
+      "url": "https://doi.org/10.21630/maa.2015.66.09",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-358629dbf4b57fcc",
+      "title": "An 8th-9th century AD iron smelting work- shop near Saphim village, Northwest Lao PDR",
+      "url": "https://openalex.org/W3046898599",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
+    {
+      "id": "oalex-5c58c86097f7c4ca",
+      "title": "Radiocarbon Dating of the Amphipolis Bridge in Northern Greece, Maintained and Functioned for 2500 Years",
+      "url": "https://doi.org/10.1017/s0033822200045021",
+      "channel": "openalex_biblical_science",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T14:52:07Z"
+    },
     {
       "id": "odm-35f276e1d6787d69",
       "title": "Academic Glossolalia? Pentecostal Scholarship, Multi-Disciplinarity, and the Science-Religion Conversation",
       "url": "https://doi.org/10.1177/0966736905056544",
       "channel": "oracle_discovery_mission",
       "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-8e9d09b27915b5b3",
-      "title": "Pentecostal Hermeneutics and Race in the Early Twentieth Century: Towards a Pentecostal Hermeneutics of Culture",
-      "url": "https://doi.org/10.1057/978-1-137-58561-5_14",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-6a4b4c54602893f4",
-      "title": "YouTube",
-      "url": "https://en.wikipedia.org/wiki/YouTube",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-ad5caad22ad67ace",
-      "title": "Innovation",
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-a956890f8f54d5c7",
-      "title": "KURZWEIL ON MODERN HEBREW LITERATURE:",
-      "url": "https://doi.org/10.2307/j.ctvzpv5bw.10",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-aa04b1f46de08fac",
-      "title": "Chapter 8: Literature and Criticism",
-      "url": "https://doi.org/10.4324/9781351303927-9",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-eb51f3ffbca4a4b2",
-      "title": "AMI demos UGV power pod on iRobot PackBot",
-      "url": "https://doi.org/10.1016/s1464-2859(09)70350-5",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-3bef8461212283c5",
-      "title": "Consider a Special Rate Tied to Your Milestone",
-      "url": "https://doi.org/10.1002/mmr.32130",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-6de72f5d15b20c32",
-      "title": "A Hermeneutical-Theological Analysis of the Nephilim in Genesis 6:4: A Pentecostal Systematic Theology Approach",
-      "url": "https://doi.org/10.53547/e1m70j56",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-a95b2070695e9b69",
-      "title": "The Nephilim: Genesis 6:4",
-      "url": "https://doi.org/10.1177/004057360305900410",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-145e012a0f8f2abd",
-      "title": "Academy of Television Arts & Sciences",
-      "url": "https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-fcf85018858155d2",
-      "title": "National Academy of Television Arts and Sciences",
-      "url": "https://en.wikipedia.org/wiki/National_Academy_of_Television_Arts_and_Sciences",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-f147482b8022faf3",
-      "title": "The Utah Academy of Sciences, Arts and Letters",
-      "url": "https://doi.org/10.1126/science.119.3082.3a",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-bbb6d0ca3f4c7a34",
-      "title": "American Academy of Arts and Sciences: Committee on School Science and the New England School Science Council 1947-1950",
-      "url": "https://doi.org/10.2307/3823559",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-039e79e353a62a51",
-      "title": "List of My Favorite Murder episodes",
-      "url": "https://en.wikipedia.org/wiki/List_of_My_Favorite_Murder_episodes",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-899b76604040aec1",
-      "title": "Parodies of Harry Potter",
-      "url": "https://en.wikipedia.org/wiki/Parodies_of_Harry_Potter",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-4a2ff48440e8e54a",
-      "title": "You’re the Inspiration",
-      "url": "https://doi.org/10.14325/mississippi/9781496832412.003.0001",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-64da9b09e8b5db85",
-      "title": "DOWNLOAD [PDF] {EPUB} Stranger Things: El vuelo de Ícaro / Stranger Things: Icarus's Flight by Caitlin Schneiderhan",
-      "url": "https://doi.org/10.55277/researchhub.qygnp8cy.1",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-c69344505da1df92",
-      "title": "Fine-tuning protein language models boosts predictions across diverse tasks",
-      "url": "https://doi.org/10.1101/2023.12.13.571462",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-72ebb0be450ca54a",
-      "title": "Fine-Tuning for Network Intrusion Detection",
-      "url": "https://doi.org/10.2139/ssrn.7491038",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-29fc42350872bdc2",
-      "title": "<b>The complete Enochian dictionary:</b>\n                    A dictionary of the Angelic language as revealed to Dr. John Dee and Edward Kelley. By Donald C. Laycock London: Askin, 1978. Pp. 272.",
-      "url": "https://doi.org/10.2307/413755",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-e69c60adc9b0f409",
-      "title": "Desiring Angels: The Angelic Body in &lt;i&gt;Paradise Lost&lt;/i&gt;",
-      "url": "https://doi.org/10.1353/crt.2012.0001",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-619853b34e5204b3",
-      "title": "Book Review: This House is Haunted: The Amazing Inside Story of the Enfield\n            Poltergeist by Guy Lyon Playfair",
-      "url": "https://doi.org/10.31275/2018/1372",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-6df5eaeeca2f4bc4",
-      "title": "Playfair, 1st Baron, (Lyon Playfair) (21 May 1818–29 May 1898)",
-      "url": "https://doi.org/10.1093/ww/9780199540884.013.u189949",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-a7425894897b2998",
-      "title": "Understanding some of the effects of shelter design on deterioration at the Mnajdra Megalithic Temples of Malta",
-      "url": "https://doi.org/10.5194/egusphere-egu25-18921",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T14:01:27Z"
-    },
-    {
-      "id": "odm-841507d25f66c9d6",
-      "title": "Structural investigation of Mnajdra megalithic monument in Malta",
-      "url": "https://doi.org/10.1016/j.culher.2019.07.004",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-27T14:01:27Z"
@@ -96148,36 +96437,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13775,
-      "cells": 1134,
-      "links": 4383,
-      "cross_links": 4289,
+      "nodes": 13806,
+      "cells": 1141,
+      "links": 4390,
+      "cross_links": 4296,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4285
+        "CANDIDATE": 4292
       },
       "by_corpus": {
         "silas": 222,
         "science": 933,
-        "history": 418,
-        "music": 1765,
-        "sigil": 876,
+        "history": 424,
+        "music": 1767,
+        "sigil": 879,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 714,
+        "high-strangeness": 721,
         "conspiracy": 85,
-        "religion": 1656,
+        "religion": 1658,
         "occult": 1385,
         "consciousness": 786,
-        "ancient-history": 1497,
-        "uap-strangeness": 513,
-        "apocrypha-myth": 860,
+        "ancient-history": 1500,
+        "uap-strangeness": 516,
+        "apocrypha-myth": 861,
         "sacred-geometry": 425,
-        "deep-history": 553
+        "deep-history": 557
       }
     },
     "nodes": [
@@ -96552,7 +96841,9 @@
           "subject:history:openai-employees",
           "subject:history:sam-altman",
           "subject:history:false",
-          "subject:history:dario-amodei-really"
+          "subject:history:dario-amodei-really",
+          "subject:history:video",
+          "subject:history:paul-christiano"
         ]
       },
       {
@@ -126070,6 +126361,9 @@
           "subject:high-strangeness:samuel-beckett",
           "subject:high-strangeness:emily-dickinson",
           "subject:high-strangeness:the-christianity",
+          "subject:high-strangeness:book-review",
+          "subject:high-strangeness:idries-shah",
+          "subject:high-strangeness:cambridge",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -126658,7 +126952,8 @@
           "subject:ancient-history:imperial",
           "subject:ancient-history:nature",
           "subject:ancient-history:the-date",
-          "subject:ancient-history:ugaritic-baal-cycle"
+          "subject:ancient-history:ugaritic-baal-cycle",
+          "subject:ancient-history:sleep"
         ]
       },
       {
@@ -126723,7 +127018,8 @@
           "subject:uap-strangeness:luxembourg",
           "subject:uap-strangeness:control",
           "subject:uap-strangeness:wearable",
-          "subject:uap-strangeness:valid-theories"
+          "subject:uap-strangeness:valid-theories",
+          "subject:uap-strangeness:bangladesh"
         ]
       },
       {
@@ -126988,6 +127284,7 @@
           "subject:deep-history:indigenous",
           "subject:deep-history:the-laguna-copperplate",
           "subject:deep-history:dead-sea",
+          "subject:deep-history:cooling",
           "subject:deep-history:ancient-near-eastern",
           "subject:deep-history:christian",
           "subject:deep-history:frank-church",
@@ -127026,7 +127323,6 @@
           "subject:deep-history:sardinian",
           "subject:deep-history:atlantic-ocean",
           "subject:deep-history:black-sea",
-          "subject:deep-history:cooling",
           "subject:deep-history:sikh",
           "subject:deep-history:thylacine",
           "subject:deep-history:straight",
@@ -127059,7 +127355,8 @@
           "subject:deep-history:germanic",
           "subject:deep-history:capitanian",
           "subject:deep-history:count",
-          "subject:deep-history:comment"
+          "subject:deep-history:comment",
+          "subject:deep-history:tibetan"
         ]
       },
       {
@@ -131865,7 +132162,8 @@
           "scout:odm-3bc98784da6dff83",
           "scout:orfree-8331fb43ef16cea2",
           "scout:orfree-a3e6999d031f89fe",
-          "scout:orfree-1324a6afd10a156f"
+          "scout:orfree-1324a6afd10a156f",
+          "scout:orfree-06c3a36a27249acf"
         ]
       },
       {
@@ -134446,7 +134744,8 @@
           "scout:orfree-642f9e09da4cbb8a",
           "scout:orfree-b93cf85532bdd620",
           "scout:orfree-c35dad38d48e3eda",
-          "scout:orfree-d2f5b667fddfe2bb"
+          "scout:orfree-d2f5b667fddfe2bb",
+          "scout:orfree-020ca448ccf2d9fd"
         ]
       },
       {
@@ -135001,7 +135300,8 @@
           "scout:odm-189a0c5522ed28c4",
           "scout:odm-11fa6694fbe205b0",
           "scout:orfree-7919b23fdf0341bb",
-          "scout:odm-61ceaf6788a5485e"
+          "scout:odm-61ceaf6788a5485e",
+          "scout:orfree-2b8d1dd6120b13d6"
         ]
       },
       {
@@ -135633,7 +135933,8 @@
           "scout:odm-1b1d93bc6d85abd2",
           "scout:odm-b4e1fd1c8cc055aa",
           "scout:orfree-2f792fa578891766",
-          "scout:orfree-0dc9dbb6d61af566"
+          "scout:orfree-0dc9dbb6d61af566",
+          "scout:orfree-01f3206244f26adb"
         ]
       },
       {
@@ -135847,7 +136148,8 @@
           "scout:orfree-c30e3fa0ba23d0fa",
           "scout:orfree-1dd3c0a8d68cbd9e",
           "scout:orfree-7334f5dc95f58d7f",
-          "scout:orfree-85ac8650fc7d2fd2"
+          "scout:orfree-85ac8650fc7d2fd2",
+          "scout:orfree-2935c01ccfdba448"
         ]
       },
       {
@@ -136578,7 +136880,9 @@
           "scout:orfree-c077d24db67660e5",
           "scout:orfree-241473dfa9897720",
           "scout:orfree-abcee633c18381f4",
-          "scout:orfree-6e137c816a971e48"
+          "scout:orfree-6e137c816a971e48",
+          "scout:orfree-216f80632dc2bee1",
+          "scout:orfree-f74e4613c93b6a60"
         ]
       },
       {
@@ -137573,7 +137877,8 @@
           "scout:odm-ef0bab2b605fc15e",
           "scout:odm-72cae77da2d6b63b",
           "scout:odm-127c3428605b93de",
-          "scout:orfree-6b13470b563e9f5b"
+          "scout:orfree-6b13470b563e9f5b",
+          "scout:orfree-10280bf2126a0b82"
         ]
       },
       {
@@ -139266,7 +139571,8 @@
           "scout:odm-ff64e8193cf22095",
           "scout:odm-9b64bf203493ed94",
           "scout:odm-a297835436c978d3",
-          "scout:odm-237de61aceb5a23a"
+          "scout:odm-237de61aceb5a23a",
+          "scout:orfree-da5f605a6026ea4c"
         ]
       },
       {
@@ -139592,7 +139898,9 @@
         "grade": "CANDIDATE",
         "cite": "corpus_web_doctrine.db · nodes · sigil:event/2",
         "children": [
-          "scout:odm-6963cc58068d4e38"
+          "scout:odm-6963cc58068d4e38",
+          "scout:orfree-27d9c79559751056",
+          "scout:orfree-ec6efff577423698"
         ]
       },
       {
@@ -152404,7 +152712,8 @@
         "children": [
           "scout:bcnd-187e6afd3698655f",
           "scout:orfree-4e803441fa0915a8",
-          "scout:odm-e2058a3dc7373121"
+          "scout:odm-e2058a3dc7373121",
+          "scout:orfree-d93f0e28db56309c"
         ]
       },
       {
@@ -153463,6 +153772,19 @@
         ]
       },
       {
+        "id": "subject:deep-history:cooling",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Cooling",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:cooling",
+        "children": [
+          "scout:odm-9f1a1baf8481fe14",
+          "scout:odm-fabbc1ce2360b47c"
+        ]
+      },
+      {
         "id": "subject:ancient-history:pythagorean",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -153671,7 +153993,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:history:the-national-academy",
         "children": [
           "scout:orfree-709414d4dd36b7b2",
-          "scout:orfree-f04ce0fd3716cbc2"
+          "scout:orfree-f04ce0fd3716cbc2",
+          "scout:odm-145e012a0f8f2abd"
         ]
       },
       {
@@ -154162,7 +154485,8 @@
           "scout:odm-3bd5e70f4f8dbf29",
           "scout:odm-8e6a8e23d9011e74",
           "scout:odm-d5ddb74744e22240",
-          "scout:odm-2e9de3646d2d8c20"
+          "scout:odm-2e9de3646d2d8c20",
+          "scout:odm-72ebb0be450ca54a"
         ]
       },
       {
@@ -160337,18 +160661,6 @@
         ]
       },
       {
-        "id": "subject:deep-history:cooling",
-        "corpus": "deep-history",
-        "kind": "topic",
-        "name": "Cooling",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:cooling",
-        "children": [
-          "scout:odm-9f1a1baf8481fe14"
-        ]
-      },
-      {
         "id": "subject:ancient-history:phyllotaxis",
         "corpus": "ancient-history",
         "kind": "topic",
@@ -164369,6 +164681,102 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:buttergate",
         "children": [
           "scout:orfree-51ceb2659b3fc7f2"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:book-review",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Book Review",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:book-review",
+        "children": [
+          "scout:odm-619853b34e5204b3"
+        ]
+      },
+      {
+        "id": "subject:history:video",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Video",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:video",
+        "children": [
+          "scout:odm-371339b5f7d68d3b"
+        ]
+      },
+      {
+        "id": "subject:uap-strangeness:bangladesh",
+        "corpus": "uap-strangeness",
+        "kind": "topic",
+        "name": "Bangladesh",
+        "parent": "uap-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:uap-strangeness:bangladesh",
+        "children": [
+          "scout:odm-7b0e8d331b8e4acb"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:sleep",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Sleep",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:sleep",
+        "children": [
+          "scout:odm-7fc03de32d48b51c"
+        ]
+      },
+      {
+        "id": "subject:deep-history:tibetan",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Tibetan",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:tibetan",
+        "children": [
+          "scout:odm-abfe729af16f114d"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:idries-shah",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Idries Shah",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:idries-shah",
+        "children": [
+          "scout:odm-e98f923651161b16"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:cambridge",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Cambridge",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:cambridge",
+        "children": [
+          "scout:orfree-dc418cfc4d93651a"
+        ]
+      },
+      {
+        "id": "subject:history:paul-christiano",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Paul Christiano",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:paul-christiano",
+        "children": [
+          "scout:orfree-f3c31ac617795377"
         ]
       },
       {
@@ -179167,6 +179575,17 @@
         "url": "https://doi.org/10.1126/science.aad1668"
       },
       {
+        "id": "scout:orfree-020ca448ccf2d9fd",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Jericho is examined in a 2019 Brill book chapter (DOI:10.1163/9789004325159_009) connecting the biblical city to apocryphal-mythic traditions surrounding its fall.",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-020ca448ccf2d9fd",
+        "url": "https://doi.org/10.1163/9789004325159_009"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -183411,6 +183830,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-aa03c887f8bb6a5e",
         "url": "https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple"
+      },
+      {
+        "id": "scout:odm-fabbc1ce2360b47c",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Extinction event",
+        "parent": "subject:deep-history:cooling",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fabbc1ce2360b47c",
+        "url": "https://en.wikipedia.org/wiki/Extinction_event"
+      },
+      {
+        "id": "scout:odm-abfe729af16f114d",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Tibetan ice core chronology",
+        "parent": "subject:deep-history:tibetan",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-abfe729af16f114d",
+        "url": "https://doi.org/10.5194/tc-2018-295-rc1"
+      },
+      {
+        "id": "scout:orfree-d93f0e28db56309c",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The 2018 interview with Grand Master Pierre Bertinotti of the Grand Orient de France discusses Freemasonry, an organization whose modern institutional history traces to the formati",
+        "parent": "subject:deep-history:the-grand-lodge-italy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-d93f0e28db56309c",
+        "url": "https://doi.org/10.3917/huma.349.0006"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -188119,6 +188571,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-ace874d0d763b112",
         "url": "https://en.wikipedia.org/wiki/Ancient_astronauts"
+      },
+      {
+        "id": "scout:orfree-06c3a36a27249acf",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Frank Scully's 'Behind the Flying Saucers' (1950) and 'The Flying Saucer Conspiracy' (1952) popularized the Aztec, New Mexico UFO crash legend (1948), linking confessionals to uap-",
+        "parent": "subject:uap-strangeness:uap-historical-sightings",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-06c3a36a27249acf",
+        "url": "https://doi.org/10.2307/j.ctt1zxz1ft.33"
+      },
+      {
+        "id": "scout:odm-7b0e8d331b8e4acb",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Bangladesh under pressure: a postdoctoral study of smart meter anomaly detection with fragmented governance",
+        "parent": "subject:uap-strangeness:bangladesh",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7b0e8d331b8e4acb",
+        "url": "https://doi.org/10.83842/sy918q68"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -202969,6 +203443,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-a10d4144e2a35b34",
         "url": "https://doi.org/10.2986/tren.059-0008"
+      },
+      {
+        "id": "scout:orfree-01f3206244f26adb",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Charles Virolleaud's 1935 article 'Les chasses de Baal' publishes the Ugaritic Baal Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in",
+        "parent": "subject:religion:mesopotamian-near-east-religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-01f3206244f26adb",
+        "url": "https://doi.org/10.3406/syria.1935.3839"
+      },
+      {
+        "id": "scout:orfree-2b8d1dd6120b13d6",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The 2005 Journal of Religion article 'The Doctrine of Satan: II. Satan in Extra-Biblical Apocalyptical Literature' traces Satan's development in Second Temple Jewish apocalyptic te",
+        "parent": "subject:religion:sacred-ritual-comparative",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2b8d1dd6120b13d6",
+        "url": "https://doi.org/10.1086/474708"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -218767,6 +219263,28 @@
         "url": "https://en.wikipedia.org/wiki/Buddhism"
       },
       {
+        "id": "scout:orfree-216f80632dc2bee1",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Buddhist practice includes chanting or reciting sutras, mantras, and dharanis as orally transmitted teachings, linking Buddhism to the music corpus through vocal liturgical perform",
+        "parent": "subject:music:sacred-chant-ritual-music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-216f80632dc2bee1",
+        "url": "https://en.wikipedia.org/wiki/Buddhism"
+      },
+      {
+        "id": "scout:orfree-f74e4613c93b6a60",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "The Heart Sutra (T250) was translated by Kumarajiva in the 4th century CE and is chanted or recited as a mantra/dharani in Buddhist practice, linking the text to the music corpus t",
+        "parent": "subject:music:sacred-chant-ritual-music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f74e4613c93b6a60",
+        "url": "https://en.wikipedia.org/wiki/Heart_Sutra"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -232427,6 +232945,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-85ac8650fc7d2fd2",
         "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:orfree-27d9c79559751056",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The 1967 Shag Harbour incident in Nova Scotia, Canada, was investigated by the Royal Canadian Mounted Police and Canadian Navy as a possible crashed object, linking pop UFO reports",
+        "parent": "sigil:event/2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-27d9c79559751056",
+        "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings"
+      },
+      {
+        "id": "scout:orfree-2935c01ccfdba448",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Raymond A. Palmer, editor of Amazing Stories, co-wrote The Coming of the Saucers (1952) with Kenneth Arnold, helping bridge pulp science fiction pop culture with the modern UFO/UAP",
+        "parent": "subject:sigil:internet-folklore-memetics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2935c01ccfdba448",
+        "url": "https://en.wikipedia.org/wiki/Raymond_A._Palmer"
+      },
+      {
+        "id": "scout:orfree-ec6efff577423698",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The 1980 Rendlesham Forest incident in Suffolk, UK, involved U.S. Air Force personnel from RAF Bentwaters reporting lights and a landed craft near a NATO nuclear weapons base, conn",
+        "parent": "sigil:event/2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-ec6efff577423698",
+        "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -257421,6 +257972,28 @@
         "url": "https://doi.org/10.3406/syria.1935.3839"
       },
       {
+        "id": "scout:odm-72ebb0be450ca54a",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Fine-Tuning for Network Intrusion Detection",
+        "parent": "subject:ancient-history:the-historical-vedic-can-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-72ebb0be450ca54a",
+        "url": "https://doi.org/10.2139/ssrn.7491038"
+      },
+      {
+        "id": "scout:odm-7fc03de32d48b51c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Sleep",
+        "parent": "subject:ancient-history:sleep",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7fc03de32d48b51c",
+        "url": "https://en.wikipedia.org/wiki/Sleep"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -263361,6 +263934,50 @@
         "url": "https://en.wikipedia.org/wiki/Neodymium"
       },
       {
+        "id": "scout:orfree-10280bf2126a0b82",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "The Spanish-language Grokipedia article discusses Elon Musk's AI alternative to Wikipedia, linking to the half-life corpus through the half-life of digital information and memory d",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-10280bf2126a0b82",
+        "url": "https://doi.org/10.64628/aao.fymxtgpjh"
+      },
+      {
+        "id": "scout:odm-371339b5f7d68d3b",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Video game",
+        "parent": "subject:history:video",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-371339b5f7d68d3b",
+        "url": "https://en.wikipedia.org/wiki/Video_game"
+      },
+      {
+        "id": "scout:odm-145e012a0f8f2abd",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Academy of Television Arts & Sciences",
+        "parent": "subject:history:the-national-academy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-145e012a0f8f2abd",
+        "url": "https://en.wikipedia.org/wiki/Academy_of_Television_Arts_%26_Sciences"
+      },
+      {
+        "id": "scout:orfree-f3c31ac617795377",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "AI alignment researcher Paul Christiano co-authored \"Deep reinforcement learning from human preferences\" (2017), a foundational paper for RLHF used to align large language models.",
+        "parent": "subject:history:paul-christiano",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f3c31ac617795377",
+        "url": "https://en.wikipedia.org/wiki/AI_alignment"
+      },
+      {
         "id": "scout:orfree-00b983f2b639e3e8",
         "corpus": "high-strangeness",
         "kind": "scout-fact",
@@ -267044,6 +267661,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-6bbbcee000d32180",
         "url": "https://en.wikipedia.org/wiki/Kabbalah"
+      },
+      {
+        "id": "scout:odm-619853b34e5204b3",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Book Review: This House is Haunted: The Amazing Inside Story of the Enfield\n            Poltergeist by Guy Lyon Playfair",
+        "parent": "subject:high-strangeness:book-review",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-619853b34e5204b3",
+        "url": "https://doi.org/10.31275/2018/1372"
+      },
+      {
+        "id": "scout:odm-e98f923651161b16",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Idries Shah",
+        "parent": "subject:high-strangeness:idries-shah",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e98f923651161b16",
+        "url": "https://en.wikipedia.org/wiki/Idries_Shah"
+      },
+      {
+        "id": "scout:orfree-da5f605a6026ea4c",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "The Nicene Creed, formulated at the First Council of Nicaea in 325 CE, asserts Jesus will judge the living and the dead, linking confessional Christian doctrine to an early ecumeni",
+        "parent": "subject:high-strangeness:the-candidate-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-da5f605a6026ea4c",
+        "url": "https://en.wikipedia.org/wiki/Jesus"
+      },
+      {
+        "id": "scout:orfree-dc418cfc4d93651a",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "A Cambridge chapter on \"A Master of Djinns\" examines spirit possession and confession in Islamic traditions, linking confessionals to occult beliefs about jinn.",
+        "parent": "subject:high-strangeness:cambridge",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-dc418cfc4d93651a",
+        "url": "https://doi.org/10.1017/cbo9780511975479.020"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -283167,15 +283828,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:cd9de93f36628892",
           "corpus_web.db · web_scout_facts · orfree-353f690d84c55df2",
           "corpus_web.db · web_scout_facts · orfree-973601f784137fb6",
           "corpus_web.db · web_scout_facts · orfree-c2c33fb7fe0d3e67",
-          "corpus_web.db · web_scout_facts · orfree-6e137c816a971e48"
+          "corpus_web.db · web_scout_facts · orfree-6e137c816a971e48",
+          "corpus_web.db · web_scout_facts · orfree-f74e4613c93b6a60"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L1038",
@@ -289240,7 +289902,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 16 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9a7bdd7dff3c6ac6",
           "corpus_web.db · web_scout_facts · oalex-66d47793187a7446",
@@ -289249,7 +289911,7 @@
           "corpus_web.db · web_scout_facts · orfree-65c8e6ca5ca5d36f",
           "corpus_web.db · web_scout_facts · orfree-6ade7d67e8cbcaea"
         ],
-        "fact_count": 15
+        "fact_count": 16
       },
       {
         "id": "L1425",
@@ -311421,13 +312083,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b97714e2155da2f3",
           "corpus_web.db · web_scout_facts · orfree-d967b1a6cb804c94",
-          "corpus_web.db · web_scout_facts · orfree-188ee240d9c72c22"
+          "corpus_web.db · web_scout_facts · orfree-188ee240d9c72c22",
+          "corpus_web.db · web_scout_facts · orfree-020ca448ccf2d9fd"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L2855",
@@ -334741,6 +335404,111 @@
           "corpus_web.db · web_scout_facts · orfree-b93cf85532bdd620"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4461",
+        "a": "subject:religion:mesopotamian-near-east-religion",
+        "b": "subject:ancient-history:ugaritic-baal-cycle",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6d973f500d4fa1b4",
+          "corpus_web.db · web_scout_facts · orfree-01f3206244f26adb"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4462",
+        "a": "subject:history:historical-anomalies-cycles",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:df6e8e4f4308a403",
+          "corpus_web.db · web_scout_facts · orfree-10280bf2126a0b82"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4463",
+        "a": "subject:music:sacred-chant-ritual-music",
+        "b": "subject:religion:buddhism-contemplative-d-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:93073fd97a571d9c",
+          "corpus_web.db · web_scout_facts · orfree-216f80632dc2bee1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4466",
+        "a": "subject:deep-history:the-grand-lodge-italy",
+        "b": "subject:occult:demonology-spiritual-war-demons",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:18c756245b27b07a",
+          "corpus_web.db · web_scout_facts · orfree-d93f0e28db56309c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4467",
+        "a": "subject:high-strangeness:the-candidate-asserts",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:2f986e132c544a10",
+          "corpus_web.db · web_scout_facts · orfree-da5f605a6026ea4c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4468",
+        "a": "subject:high-strangeness:cambridge",
+        "b": "subject:occult:ceremonial-magic-grimoir-occult",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:71bd7035e5f43d2f",
+          "corpus_web.db · web_scout_facts · orfree-dc418cfc4d93651a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4470",
+        "a": "subject:history:paul-christiano",
+        "b": "science",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c2fbe4e82fc5d0a5",
+          "corpus_web.db · web_scout_facts · orfree-f3c31ac617795377"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -334847,16 +335615,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6943,
-    "micro_corpora": 1257,
+    "subjects": 6950,
+    "micro_corpora": 1258,
     "sub_corpora": 334,
-    "micro_corpora_promoted": 1548,
+    "micro_corpora_promoted": 1549,
     "sub_corpora_spawned": 319,
     "topic_splits": 741,
-    "cross_corpus_edges": 4396,
-    "cross_corpus_edges_candidate": 4388,
+    "cross_corpus_edges": 4406,
+    "cross_corpus_edges_candidate": 4398,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-27T14:26:33Z"
+    "last_growth_at": "2026-12-27T14:56:37Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -334865,387 +335633,283 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8328,
-    "graded_scout_fact_nodes_added": 9354,
-    "graded_scout_fact_nodes_nested": 9343,
-    "living_collision_links_added": 4338,
+    "living_doctrine_nodes_added": 8336,
+    "graded_scout_fact_nodes_added": 9377,
+    "graded_scout_fact_nodes_nested": 9368,
+    "living_collision_links_added": 4348,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-27 9:30 AM ET",
-    "previous_snapshot_et": "2026-12-27 9:00 AM ET",
-    "next_scheduled_et": "2026-12-27 10:00 AM ET",
+    "last_pulse_et": "2026-12-27 10:00 AM ET",
+    "previous_snapshot_et": "2026-12-27 9:30 AM ET",
+    "next_scheduled_et": "2026-12-27 10:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 24,
-      "new_sub_nodes": 44,
+      "new_bridges": 7,
+      "new_sub_nodes": 31,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 69,
-      "new_subjects": 9,
-      "micro_corpora_promoted": 6,
-      "sub_corpora_spawned": 2,
-      "topic_splits": 5,
-      "cross_corpus_edges": 28
+      "total_changes": 39,
+      "new_subjects": 8,
+      "micro_corpora_promoted": 1,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 10
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:kenneth-arnold-mount",
-        "label": "Kenneth Arnold: Mount",
+        "id": "node:subject:high-strangeness:book-review",
+        "label": "Book Review",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:kenneth-arnold-raymond",
-        "label": "Kenneth Arnold: Raymond",
+        "id": "node:subject:history:video",
+        "label": "Video",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-wikipedia",
-        "label": "The Grand Lodge: Masonic: Wikipedia",
+        "id": "node:subject:uap-strangeness:bangladesh",
+        "label": "Bangladesh",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-deep-history",
-        "label": "The Grand Lodge: Masonic: Deep-History",
+        "id": "node:subject:ancient-history:sleep",
+        "label": "Sleep",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-licio",
-        "label": "The Grand Lodge: Masonic: Licio",
+        "id": "node:subject:deep-history:tibetan",
+        "label": "Tibetan",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:comment",
-        "label": "Comment",
+        "id": "node:subject:high-strangeness:idries-shah",
+        "label": "Idries Shah",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:ministry",
-        "label": "Ministry",
+        "id": "node:subject:high-strangeness:cambridge",
+        "label": "Cambridge",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:ugaritic-baal-cycle",
-        "label": "Ugaritic Baal Cycle",
+        "id": "node:subject:history:paul-christiano",
+        "label": "Paul Christiano",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:dario-amodei-really",
-        "label": "Dario Amodei Really",
+        "id": "node:scout:orfree-020ca448ccf2d9fd",
+        "label": "Jericho is examined in a 2019 Brill book chapter (DOI:10.1163/9789004325159_009) connecting the biblical city to apocryphal-mythic traditions surrounding its fall.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:the-christianity",
-        "label": "The Christianity",
+        "id": "node:scout:odm-fabbc1ce2360b47c",
+        "label": "Extinction event",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:buttergate",
-        "label": "Buttergate",
+        "id": "node:scout:odm-abfe729af16f114d",
+        "label": "Tibetan ice core chronology",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-42346ec27a83a543",
-        "label": "The Maya moon goddess Ixchel's myth of blood rebirth (from the 'Popol Vuh', c. 1550 CE) parallels the menstrual cycle's 28-day lunar correlation, a concept documented in the 1970s ",
+        "id": "node:scout:orfree-d93f0e28db56309c",
+        "label": "The 2018 interview with Grand Master Pierre Bertinotti of the Grand Orient de France discusses Freemasonry, an organization whose modern institutional history traces to the formati",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-465621ce0add2435",
-        "label": "Islamic spirit possession traditions identify jinn, shayatin, and ʻafarit as responsible entities, linking apocryphal-mythic beings to religious belief systems.",
+        "id": "node:scout:orfree-06c3a36a27249acf",
+        "label": "Frank Scully's 'Behind the Flying Saucers' (1950) and 'The Flying Saucer Conspiracy' (1952) popularized the Aztec, New Mexico UFO crash legend (1948), linking confessionals to uap-",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-4fda6600fbd781b3",
-        "label": "King Solomon appears in the New Testament and Jewish Tradition as a figure bridging canonical scripture and apocryphal-mythic lore, documented in a 2013 Brill book chapter (DOI:10.",
+        "id": "node:scout:odm-7b0e8d331b8e4acb",
+        "label": "Bangladesh under pressure: a postdoctoral study of smart meter anomaly detection with fragmented governance",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-5496ef2df7d91e76",
-        "label": "The Chimera Brigade comic features a Nazi sigil adorning robot chests, linking apocrypha-myth to occult through the use of esoteric symbols in a fictional WWII setting.",
+        "id": "node:scout:orfree-01f3206244f26adb",
+        "label": "Charles Virolleaud's 1935 article 'Les chasses de Baal' publishes the Ugaritic Baal Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-58341fd99473d173",
-        "label": "The journal article on Jericho in the apocrypha-myth corpus connects the biblical Jericho narrative to ancient Near Eastern history and archaeology at Tell es-Sultan.",
+        "id": "node:scout:orfree-2b8d1dd6120b13d6",
+        "label": "The 2005 Journal of Religion article 'The Doctrine of Satan: II. Satan in Extra-Biblical Apocalyptical Literature' traces Satan's development in Second Temple Jewish apocalyptic te",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-642f9e09da4cbb8a",
-        "label": "A 1978 review of Erich von Daniken's \"Miracles of the Gods\" in the Journal for the Scientific Study of Religion examined supernatural claims, linking apocryphal ancient-astronaut m",
+        "id": "node:scout:orfree-216f80632dc2bee1",
+        "label": "Buddhist practice includes chanting or reciting sutras, mantras, and dharanis as orally transmitted teachings, linking Buddhism to the music corpus through vocal liturgical perform",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-7afeb61761d94b5b",
-        "label": "The Dead Sea Scrolls, discovered at Qumran beginning in 1947, include the oldest known surviving copies of Old Testament books such as Isaiah, dated to the last centuries BCE.",
+        "id": "node:scout:orfree-f74e4613c93b6a60",
+        "label": "The Heart Sutra (T250) was translated by Kumarajiva in the 4th century CE and is chanted or recited as a mantra/dharani in Buddhist practice, linking the text to the music corpus t",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-b93cf85532bdd620",
-        "label": "In Supernatural, the archangel Gabriel's horn is a sigil enchanted by Gadreel that lures characters such as Bela Talbot and Castiel, connecting the show's apocryphal angelology to ",
+        "id": "node:scout:orfree-27d9c79559751056",
+        "label": "The 1967 Shag Harbour incident in Nova Scotia, Canada, was investigated by the Royal Canadian Mounted Police and Canadian Navy as a possible crashed object, linking pop UFO reports",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c35dad38d48e3eda",
-        "label": "The Blood Bowl Sutra, an apocryphal text, is cited as a basis for perceived impurity and menstrual prohibitions at certain sites, linking apocryphal myth to cultural ritual practic",
+        "id": "node:scout:orfree-2935c01ccfdba448",
+        "label": "Raymond A. Palmer, editor of Amazing Stories, co-wrote The Coming of the Saucers (1952) with Kenneth Arnold, helping bridge pulp science fiction pop culture with the modern UFO/UAP",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-d2f5b667fddfe2bb",
-        "label": "The 2015 Science paper 'Rock art in the Kimberley region of Australia' by Gleadow et al. used uranium-series dating to show that the 'winged monster' figures in Kimberley rock art ",
+        "id": "node:scout:orfree-ec6efff577423698",
+        "label": "The 1980 Rendlesham Forest incident in Suffolk, UK, involved U.S. Air Force personnel from RAF Bentwaters reporting lights and a landed craft near a NATO nuclear weapons base, conn",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-4791e1672d79a34d",
-        "label": "Comment on ice-core chronology, volcanic eruptions and solar proton events in 774 and 993",
+        "id": "node:scout:odm-72ebb0be450ca54a",
+        "label": "Fine-Tuning for Network Intrusion Detection",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-424bfe3ab5c7feb1",
-        "label": "Freemasonry's Grand Lodge of England was founded in 1717, linking deep-history to religion through its documented emergence from medieval stonemason guilds and religious fraternal ",
+        "id": "node:scout:odm-7fc03de32d48b51c",
+        "label": "Sleep",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-56264a0c208312fd",
-        "label": "Freemasonry's organized history begins with the formation of the Premier Grand Lodge of England in 1717, linking early modern fraternal organizations to esoteric and occult traditi",
+        "id": "node:scout:orfree-10280bf2126a0b82",
+        "label": "The Spanish-language Grokipedia article discusses Elon Musk's AI alternative to Wikipedia, linking to the half-life corpus through the half-life of digital information and memory d",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-73a744618b2fbbac",
-        "label": "The Freemasons' Lodge of Edinburgh (Mary's Chapel), No. 1, holds the oldest surviving Masonic minutes (1599), linking deep-history to the occult corpus through operative stonemason",
+        "id": "node:scout:odm-371339b5f7d68d3b",
+        "label": "Video game",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-aa03c887f8bb6a5e",
-        "label": "The Order of the Solar Temple, founded in 1984 by Joseph Di Mambro and Luc Jouret, carried out mass deaths in 1994 and 1997 in Switzerland, Canada, and France, and its belief in As",
+        "id": "node:scout:odm-145e012a0f8f2abd",
+        "label": "Academy of Television Arts & Sciences",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ace874d0d763b112",
-        "label": "Erich von Däniken's 1968 book Chariots of the Gods? popularized the ancient astronaut hypothesis, claiming that extraterrestrial visitors influenced ancient human civilizations and",
+        "id": "node:scout:orfree-f3c31ac617795377",
+        "label": "AI alignment researcher Paul Christiano co-authored \"Deep reinforcement learning from human preferences\" (2017), a foundational paper for RLHF used to align large language models.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a10d4144e2a35b34",
-        "label": "The dissertation 'Critical Questions Concerning The Traditional Doctrine of The Fall of Satan' examines the doctrine of Satan's fall, a topic developed in extra-biblical apocryphal",
+        "id": "node:scout:odm-619853b34e5204b3",
+        "label": "Book Review: This House is Haunted: The Amazing Inside Story of the Enfield\n            Poltergeist by Guy Lyon Playfair",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-2c4e51c5a190292e",
-        "label": "The review covers translations of the Lotus Sutra, a Mahayana Buddhist text whose chapters have been set to music in Japanese shomyo chant tradition since the Heian period (794–118",
+        "id": "node:scout:odm-e98f923651161b16",
+        "label": "Idries Shah",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-51ceb2659b3fc7f2",
-        "label": "The 'Buttergate' debunking article (DOI:10.64628/aam.d7ruwxdc4) addresses palm oil supplements in dairy, with no verifiable connection to the music corpus.",
+        "id": "node:scout:orfree-da5f605a6026ea4c",
+        "label": "The Nicene Creed, formulated at the First Council of Nicaea in 325 CE, asserts Jesus will judge the living and the dead, linking confessional Christian doctrine to an early ecumeni",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-6e137c816a971e48",
-        "label": "Buddhist practice includes chanting or reciting sutras, mantras, and dharanis, an oral tradition that directly intersects with the music corpus through sacred vocal music and memor",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-1c6da2cdfe6940e6",
-        "label": "The UK Ministry of Defence's UFO desk closed in 2009 after concluding no sighting posed a defence threat; its files were transferred to The National Archives and released under FOI",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-7ffd3508dab16a08",
-        "label": "Raymond A. Palmer edited Amazing Stories and co-wrote The Coming of the Saucers (1952) with Kenneth Arnold, linking pop to uap-strangeness through early flying saucer popularizatio",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-85ac8650fc7d2fd2",
-        "label": "The term \"flying saucer\" entered global pop culture after pilot Kenneth Arnold's June 24, 1947 sighting near Mount Rainier, Washington, which he described as saucer-like objects sk",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-500e37c95318e217",
-        "label": "The zombie figure originates in Haitian Vodou religion, where a zombi is a reanimated corpse created through supernatural means, linking Haitian folk religion to occult beliefs abo",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-331edba8a0835da2",
-        "label": "The 1935 publication of the Ugaritic Baal Cycle by Charles Virolleaud provides a dated ancient Near Eastern mythological text from Ras Shamra (Ugarit), showing the Canaanite storm ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-127c3428605b93de",
-        "label": "An Extensive Study on Knowledge, Attitude and Perception (KAP) on Depression and its Management in General Population",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-658e6fdea4bcb42a",
-        "label": "Peer review",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-36e9c17de8e9870f",
-        "label": "The SSRN paper 'Dario Amodei Really Needs to Watch South Park' references the animated television series South Park, connecting AI safety discourse to pop culture media.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6b13470b563e9f5b",
-        "label": "DeepMind co-founder Demis Hassabis cited the AI in Iain M. Banks's Culture novels as an inspiration for artificial general intelligence; Banks's Culture series began with Consider ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ceeb386168672934",
-        "label": "Neodymium is used in experimental setups to measure half-life of isotopes like 150Nd in the NEMO-3 Collaboration study (2016), linking half-life research to the half-life corpus th",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-237de61aceb5a23a",
-        "label": "The Impact of Social Media on the Mental Health of Adolescents in Kargil, Ladakh: A Qualitative Study",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-373a941688d94e26",
-        "label": "The Christianity-Theosophy Conference, documented in David Bland's 2000 publication 'The Imperative of Love' by the Theosophical Publishing Society, connects Theosophy to Christian",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-6bbbcee000d32180",
-        "label": "The Zohar, attributed to 2nd-century sage Shimon bar Yochai, is the foundational text of Kabbalah and contains sacred-geometry-like diagrams of the Tree of Life (10 Sephirot), link",
+        "id": "node:scout:orfree-dc418cfc4d93651a",
+        "label": "A Cambridge chapter on \"A Master of Djinns\" examines spirit possession and confession in Islamic traditions, linking confessionals to occult beliefs about jinn.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:pentagon-military-uap|subject:sigil:kenneth-arnold-mount|cross-corpus collision",
+        "id": "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335253,7 +335917,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:the-eye|subject:deep-history:the-grand-lodge-masonic-deep-history|cross-corpus collision",
+        "id": "link:subject:history:historical-anomalies-cycles|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335261,7 +335925,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:near-eastern-mesopotamia-canaanite|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
+        "id": "link:subject:music:sacred-chant-ritual-music|subject:religion:buddhism-contemplative-d-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335269,7 +335933,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:the-grand-lodge-masonic-licio|subject:occult:the-eye|cross-corpus collision",
+        "id": "link:subject:deep-history:the-grand-lodge-italy|subject:occult:demonology-spiritual-war-demons|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335277,7 +335941,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-historical-sightings|subject:sigil:kenneth-arnold-mount|cross-corpus collision",
+        "id": "link:subject:high-strangeness:the-candidate-asserts|subject:religion:the-ouroboros|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335285,7 +335949,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:the-grand-lodge-masonic-licio|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:high-strangeness:cambridge|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -335293,155 +335957,61 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:kenneth-arnold-mount|subject:uap-strangeness:historical-aerial-sighti-kenneth|cross-corpus collision",
+        "id": "link:subject:history:paul-christiano|science|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:kenneth-arnold-mount|subject:uap-strangeness:the-wikipedia-flying-object|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:the-ugaritic|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-grand-lodge-masonic-wikipedia|subject:religion:the-corpus-hermeticum-he-centuries|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:greece-rome-mediterranean|subject:deep-history:the-grand-lodge-masonic-deep-history|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:ugaritic-baal-cycle|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:history:dario-amodei-really|sigil:event/2|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:the-christianity|subject:religion:the-ouroboros|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-grand-lodge-masonic-deep-history|subject:religion:the-premier-grand|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:buttergate|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 29463,
+        "to": 29492
       }
     ],
     "changed_ids": [
-      "node:subject:sigil:kenneth-arnold-mount",
-      "node:subject:sigil:kenneth-arnold-raymond",
-      "node:subject:deep-history:the-grand-lodge-masonic-wikipedia",
-      "node:subject:deep-history:the-grand-lodge-masonic-deep-history",
-      "node:subject:deep-history:the-grand-lodge-masonic-licio",
-      "node:subject:deep-history:comment",
-      "node:subject:sigil:ministry",
-      "node:subject:ancient-history:ugaritic-baal-cycle",
-      "node:subject:history:dario-amodei-really",
-      "node:subject:high-strangeness:the-christianity",
-      "node:subject:music:buttergate",
-      "node:scout:orfree-42346ec27a83a543",
-      "node:scout:orfree-465621ce0add2435",
-      "node:scout:orfree-4fda6600fbd781b3",
-      "node:scout:orfree-5496ef2df7d91e76",
-      "node:scout:orfree-58341fd99473d173",
-      "node:scout:orfree-642f9e09da4cbb8a",
-      "node:scout:orfree-7afeb61761d94b5b",
-      "node:scout:orfree-b93cf85532bdd620",
-      "node:scout:orfree-c35dad38d48e3eda",
-      "node:scout:orfree-d2f5b667fddfe2bb",
-      "node:scout:odm-4791e1672d79a34d",
-      "node:scout:orfree-424bfe3ab5c7feb1",
-      "node:scout:orfree-56264a0c208312fd",
-      "node:scout:orfree-73a744618b2fbbac",
-      "node:scout:orfree-aa03c887f8bb6a5e",
-      "node:scout:orfree-ace874d0d763b112",
-      "node:scout:orfree-a10d4144e2a35b34",
-      "node:scout:orfree-2c4e51c5a190292e",
-      "node:scout:orfree-51ceb2659b3fc7f2",
-      "node:scout:orfree-6e137c816a971e48",
-      "node:scout:orfree-1c6da2cdfe6940e6",
-      "node:scout:orfree-7ffd3508dab16a08",
-      "node:scout:orfree-85ac8650fc7d2fd2",
-      "node:scout:orfree-500e37c95318e217",
-      "node:scout:orfree-331edba8a0835da2",
-      "node:scout:odm-127c3428605b93de",
-      "node:scout:odm-658e6fdea4bcb42a",
-      "node:scout:orfree-36e9c17de8e9870f",
-      "node:scout:orfree-6b13470b563e9f5b",
-      "node:scout:orfree-ceeb386168672934",
-      "node:scout:odm-237de61aceb5a23a",
-      "node:scout:orfree-373a941688d94e26",
-      "node:scout:orfree-6bbbcee000d32180",
-      "link:subject:uap-strangeness:pentagon-military-uap|subject:sigil:kenneth-arnold-mount|cross-corpus collision",
-      "link:subject:religion:the-eye|subject:deep-history:the-grand-lodge-masonic-deep-history|cross-corpus collision",
-      "link:subject:religion:near-eastern-mesopotamia-canaanite|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-licio|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-historical-sightings|subject:sigil:kenneth-arnold-mount|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-licio|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:sigil:kenneth-arnold-mount|subject:uap-strangeness:historical-aerial-sighti-kenneth|cross-corpus collision",
-      "link:subject:sigil:kenneth-arnold-mount|subject:uap-strangeness:the-wikipedia-flying-object|cross-corpus collision",
-      "link:subject:high-strangeness:the-ugaritic|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-wikipedia|subject:religion:the-corpus-hermeticum-he-centuries|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:deep-history:the-grand-lodge-masonic-deep-history|cross-corpus collision",
-      "link:subject:ancient-history:ugaritic-baal-cycle|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:history:dario-amodei-really|sigil:event/2|cross-corpus collision",
-      "link:subject:high-strangeness:the-christianity|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-deep-history|subject:religion:the-premier-grand|cross-corpus collision",
-      "link:subject:music:buttergate|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic|subject:occult:premier-grand-lodge|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-succession-narrative|cross-corpus collision",
-      "link:subject:history:historical-anomalies-cycles|subject:science:demis-hassabis|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-deep-history|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:religion:the-doctrine|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:deep-history:the-order|subject:occult:the-temple|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-astronomy-seti|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|sigil:symbol/sigil|cross-corpus collision"
+      "node:subject:high-strangeness:book-review",
+      "node:subject:history:video",
+      "node:subject:uap-strangeness:bangladesh",
+      "node:subject:ancient-history:sleep",
+      "node:subject:deep-history:tibetan",
+      "node:subject:high-strangeness:idries-shah",
+      "node:subject:high-strangeness:cambridge",
+      "node:subject:history:paul-christiano",
+      "node:scout:orfree-020ca448ccf2d9fd",
+      "node:scout:odm-fabbc1ce2360b47c",
+      "node:scout:odm-abfe729af16f114d",
+      "node:scout:orfree-d93f0e28db56309c",
+      "node:scout:orfree-06c3a36a27249acf",
+      "node:scout:odm-7b0e8d331b8e4acb",
+      "node:scout:orfree-01f3206244f26adb",
+      "node:scout:orfree-2b8d1dd6120b13d6",
+      "node:scout:orfree-216f80632dc2bee1",
+      "node:scout:orfree-f74e4613c93b6a60",
+      "node:scout:orfree-27d9c79559751056",
+      "node:scout:orfree-2935c01ccfdba448",
+      "node:scout:orfree-ec6efff577423698",
+      "node:scout:odm-72ebb0be450ca54a",
+      "node:scout:odm-7fc03de32d48b51c",
+      "node:scout:orfree-10280bf2126a0b82",
+      "node:scout:odm-371339b5f7d68d3b",
+      "node:scout:odm-145e012a0f8f2abd",
+      "node:scout:orfree-f3c31ac617795377",
+      "node:scout:odm-619853b34e5204b3",
+      "node:scout:odm-e98f923651161b16",
+      "node:scout:orfree-da5f605a6026ea4c",
+      "node:scout:orfree-dc418cfc4d93651a",
+      "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:ugaritic-baal-cycle|cross-corpus collision",
+      "link:subject:history:historical-anomalies-cycles|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+      "link:subject:music:sacred-chant-ritual-music|subject:religion:buddhism-contemplative-d-wikipedia|cross-corpus collision",
+      "link:subject:deep-history:the-grand-lodge-italy|subject:occult:demonology-spiritual-war-demons|cross-corpus collision",
+      "link:subject:high-strangeness:the-candidate-asserts|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:high-strangeness:cambridge|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
+      "link:subject:history:paul-christiano|science|cross-corpus collision"
     ],
-    "note": "69 real change(s) since the previous snapshot.",
+    "note": "39 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -337255,6 +337825,16 @@
         "created_at": "2026-12-22T02:10:10Z"
       },
       {
+        "id": "cell-echo-orfree-01f3206244f26adb",
+        "corpus": "religion",
+        "title": "Charles Virolleaud's 1935 article 'Les chasses de Baal' publishes the Ugaritic Baal Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in a Late Bronze Age cuneiform text discovered at Ugarit (modern Ras Shamra, Syria), dated to the 14th–13th century BCE.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://doi.org/10.3406/syria.1935.3839",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-98a58ce8767e75cc | snippet=Les chasses de Baal. Poème de Ras Shamra",
+        "created_at": "2026-12-27T13:45:49Z"
+      },
+      {
         "id": "cell-echo-orfree-023aa717800f8e83",
         "corpus": "occult",
         "title": "Aleister Crowley joined the Hermetic Order of the Golden Dawn in 1899 and later developed Thelema, whose central text Liber AL vel Legis (The Book of the Law) was dictated to him in Cairo in 1904 by the entity Aiwass; the system incorporates Enochian magic, Tarot symbolism, and Gnostic cosmology drawn from occult and apocryphal sources.",
@@ -337855,16 +338435,6 @@
         "created_at": "2026-12-22T18:01:06Z"
       },
       {
-        "id": "cell-echo-orfree-3c35a5f17e78c268",
-        "corpus": "ancient-history",
-        "title": "The submerged city of Dwarka, associated with Krishna in the Mahabharata, has underwater archaeological remains dated by the Archaeological Survey of India to roughly 1500 BCE, linking Puranic myth to a physical Bronze Age site off the Gujarat coast.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Dwarka",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=apocrypha-myth | lead=topicseed-ancient-history-bdmpomnojnia | snippet=Dwarka is a city and municipality of Devbhoomi Dwarka district in the state of Gujarat in northwestern India.",
-        "created_at": "2026-12-22T02:10:10Z"
-      },
-      {
         "id": "cell-echo-orfree-3e0543214fb6b313",
         "corpus": "music",
         "title": "The 2013 song 'Dark Horse' by Katy Perry was the subject of the 2019 copyright infringement lawsuit Gray v. Perry, in which plaintiffs alleged the beat copied the 2008 Christian rap song 'Joyful Noise' by Flame; the jury initially found for the plaintiffs but the verdict was overturned in 2020 by Judge Christina A. Snyder.",
@@ -338243,6 +338813,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Serbia_in_the_Middle_Ages",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=odm:odm-9648fd5ef41e3b4f | snippet=Stefan took advantage and obtained the royal crown from the Pope in 1217. In Byzantium, Sava managed to secure autocephaly (independence)",
         "created_at": "2026-12-25T05:45:49Z"
+      },
+      {
+        "id": "cell-echo-orfree-8264425ebe3f6ba7",
+        "corpus": "uap-strangeness",
+        "title": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights and a landed craft in Suffolk, England, linking UAP strangeness to Cold War military consciousness studies.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Rendlesham_Forest_incident",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=consciousness | lead=topicseed-uap-strangeness-mkpcpgihlfln | snippet=Public topic seed: Rendlesham Forest incident",
+        "created_at": "2026-12-22T01:03:37Z"
       },
       {
         "id": "cell-echo-orfree-82b684d5b391756c",
@@ -338805,6 +339385,16 @@
         "created_at": "2026-12-23T22:13:16Z"
       },
       {
+        "id": "cell-echo-orfree-ec6efff577423698",
+        "corpus": "pop",
+        "title": "The 1980 Rendlesham Forest incident in Suffolk, UK, involved U.S. Air Force personnel from RAF Bentwaters reporting lights and a landed craft near a NATO nuclear weapons base, connecting pop UFO lore to Cold War military history.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=pop | linked_corpus=uap-strangeness | lead=odm:odm-735756d7717e0519 | snippet=This is a list of notable reported sightings of unidentified flying objects (UFOs), some of which include related claims of close encounters of the second",
+        "created_at": "2026-12-27T13:45:49Z"
+      },
+      {
         "id": "cell-echo-orfree-ed815794c18c3f58",
         "corpus": "ancient-history",
         "title": "The Ahwar of Southern Iraq UNESCO World Heritage site includes the archaeological remains of Uruk, where the Eanna district precinct contains the Limestone Temple dating to c. 3200–3000 BCE, one of the earliest monumental stone buildings in Mesopotamia.",
@@ -338883,6 +339473,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Katy_Perry",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=occult | linked_corpus=pop | lead=bcnd-491788a91a5564dc | snippet=Growing up, Perry and her siblings were not allowed to eat the cereal Lucky Charms as the word \"luck\" reminded their mother of Lucifer",
         "created_at": "2026-12-23T22:13:16Z"
+      },
+      {
+        "id": "cell-echo-orfree-f8df5e6b55810f65",
+        "corpus": "religion",
+        "title": "Ugaritic religion, centered at the ancient city of Ugarit (modern Ras Shamra, Syria) in the Late Bronze Age (c. 14th–12th century BCE), featured the god Baal and the goddess Anat, whose mythic cycle shares structural parallels with later Canaanite and Levantine religious texts.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Ugaritic_religion",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=bcnd-a27312d7fe21d8a1 | snippet=Ugaritic religion refers to the religious beliefs and practices of the ancient city of Ugarit, in modern-day Syria.",
+        "created_at": "2026-12-22T06:13:26Z"
       },
       {
         "id": "cell-echo-orfree-fa2fec9989f264f4",
@@ -340427,6 +341027,16 @@
         "matched_term": "laveyan satanism"
       },
       {
+        "id": "bond-694b4fb9b1d8",
+        "from_cell": "cell-echo-orfree-8264425ebe3f6ba7",
+        "to_cell": "cell-echo-orfree-ec6efff577423698",
+        "bond_type": "CORROBORATES",
+        "tier": "ASSERTED",
+        "score": 0.6705,
+        "evidence_quote": "The Rendlesham Forest incident of December 1980 involved U.S. Air Force personnel from RAF Woodbridge and RAF Bentwaters reporting unexplained lights and a landed craft in",
+        "matched_term": "air force"
+      },
+      {
         "id": "bond-698eae5cb9b0",
         "from_cell": "cell-echo-orfree-13525fd6df60b601",
         "to_cell": "cell-echo-bcnd-9e7703b4bb888472",
@@ -340775,6 +341385,16 @@
         "score": 0.5405,
         "evidence_quote": "The Stargate Project (1978–1995), a U.S. Army and Defense Intelligence Agency program at Fort Meade, researched remote",
         "matched_term": "stargate project"
+      },
+      {
+        "id": "bond-81c60e971d57",
+        "from_cell": "cell-echo-orfree-01f3206244f26adb",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.54,
+        "evidence_quote": "Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in a Late Bronze Age cuneiform text discovered at Ugarit (modern Ras Shamra, Syria), dated to the 14th–13th century BCE.",
+        "matched_term": "bronze age"
       },
       {
         "id": "bond-82291c0c71db",
@@ -341667,16 +342287,6 @@
         "matched_term": "defense intelligence"
       },
       {
-        "id": "bond-c0244eff3141",
-        "from_cell": "cell-echo-orfree-3c35a5f17e78c268",
-        "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5172,
-        "evidence_quote": "dated by the Archaeological Survey of India to roughly 1500 BCE, linking Puranic myth to a physical Bronze Age site off the Gujarat coast.",
-        "matched_term": "bronze age"
-      },
-      {
         "id": "bond-c04770944c1c",
         "from_cell": "cell-echo-orfree-37e02b0e7f9e3b2b",
         "to_cell": "cell-echo-bcnd-c6bc6f9c0e17e4c0",
@@ -342327,6 +342937,16 @@
         "matched_term": "sea scrolls"
       },
       {
+        "id": "bond-e178c8f06cb3",
+        "from_cell": "cell-echo-orfree-01f3206244f26adb",
+        "to_cell": "cell-echo-orfree-f8df5e6b55810f65",
+        "bond_type": "CORROBORATES",
+        "tier": "ASSERTED",
+        "score": 0.6047,
+        "evidence_quote": "Cycle from Ras Shamra, identifying the storm god Baal's combat with Yam (Sea) and Mot (Death) in a Late Bronze Age cuneiform text discovered at Ugarit (modern Ras Shamra, Syria), dated to the 14th–13th century BCE.",
+        "matched_term": "bronze age"
+      },
+      {
         "id": "bond-e46ceb556d8f",
         "from_cell": "cell-echo-orfree-02dda24fe6607b28",
         "to_cell": "cell-echo-orfree-70f5604c99c09144",
@@ -342741,7 +343361,9 @@
           "cell-echo-orfree-070c3e41279cc7f4",
           "cell-echo-orfree-2b0d5db70d13203f",
           "cell-echo-orfree-320358a13fc8e9a3",
-          "cell-echo-orfree-33ca3da21f5ff242"
+          "cell-echo-orfree-33ca3da21f5ff242",
+          "cell-echo-orfree-8264425ebe3f6ba7",
+          "cell-echo-orfree-ec6efff577423698"
         ],
         "rung_bond_ids": [
           "bond-101196a5937f",
@@ -342750,7 +343372,8 @@
           "bond-b9fca636d57f",
           "bond-cc96c033959d",
           "bond-d27b3cb59f1c",
-          "bond-33b6ce75327e"
+          "bond-33b6ce75327e",
+          "bond-694b4fb9b1d8"
         ]
       },
       {
@@ -342842,16 +343465,18 @@
           "cell-echo-oalex-2e0226fe751933a6",
           "cell-echo-oalex-8b7eaa37b8bbf459",
           "cell-echo-oalex-ec932a230301a0d6",
+          "cell-echo-orfree-01f3206244f26adb",
           "cell-echo-orfree-2472d813bb622a71",
-          "cell-echo-orfree-3c35a5f17e78c268"
+          "cell-echo-orfree-f8df5e6b55810f65"
         ],
         "rung_bond_ids": [
           "bond-2f311a7daf27",
           "bond-d409fa6d0dba",
           "bond-f497bb5ff139",
           "bond-cdd7e50df5cc",
+          "bond-81c60e971d57",
           "bond-0048070dff1e",
-          "bond-c0244eff3141"
+          "bond-e178c8f06cb3"
         ]
       },
       {
