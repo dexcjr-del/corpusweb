@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-27T05:00:06Z",
-  "generated_at_et": "2026-12-27 12:00 AM ET",
+  "generated_at_utc": "2026-12-27T05:30:13Z",
+  "generated_at_et": "2026-12-27 12:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "940a81004bc67fd67499c5fc21c4f8fcb38e236daae2982d62e58967ca7709da",
+    "corpus_web.db": "42169ab0bf922d63dc6d153c4bd4a91fff6ace92c2117fb1d0cf11b0a470ab6c",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1393
+      "candidates_targeted": 1395
     },
     {
       "id": "history",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 838
+      "candidates_targeted": 847
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 3072
+      "candidates_targeted": 3078
     },
     {
       "id": "sigil",
@@ -371,7 +371,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 698
+          "value": 699
         }
       ],
       "candidates_targeted": 0
@@ -443,7 +443,7 @@
           "value": 1374
         }
       ],
-      "candidates_targeted": 2657
+      "candidates_targeted": 2659
     },
     {
       "id": "consciousness",
@@ -462,7 +462,7 @@
           "value": 754
         }
       ],
-      "candidates_targeted": 2300
+      "candidates_targeted": 2313
     },
     {
       "id": "ancient-history",
@@ -481,7 +481,7 @@
           "value": 1459
         }
       ],
-      "candidates_targeted": 3591
+      "candidates_targeted": 3608
     },
     {
       "id": "uap-strangeness",
@@ -519,7 +519,7 @@
           "value": 799
         }
       ],
-      "candidates_targeted": 2457
+      "candidates_targeted": 2477
     },
     {
       "id": "sacred-geometry",
@@ -538,7 +538,7 @@
           "value": 421
         }
       ],
-      "candidates_targeted": 927
+      "candidates_targeted": 929
     },
     {
       "id": "deep-history",
@@ -1746,32 +1746,32 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 28439,
-    "web_candidates_ungraded": 9329,
+    "web_candidates_total": 28522,
+    "web_candidates_ungraded": 9501,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 823,
       "openrouter_free_intake": 7153,
-      "oracle_discovery_mission": 11917,
+      "oracle_discovery_mission": 12000,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1148,
-      "music": 3072,
+      "music": 3078,
       "sigil": 1459,
-      "science": 1393,
+      "science": 1395,
       "silas": 38,
-      "half-life": 838,
+      "half-life": 847,
       "religion": 3795,
-      "occult": 2657,
+      "occult": 2659,
       "technology": 4,
-      "consciousness": 2300,
-      "ancient-history": 3591,
-      "sacred-geometry": 927,
-      "apocrypha-myth": 2457,
+      "consciousness": 2313,
+      "ancient-history": 3608,
+      "sacred-geometry": 929,
+      "apocrypha-myth": 2477,
       "deep-history": 1514,
       "uap-strangeness": 673,
       "time": 46,
@@ -1783,11 +1783,11 @@
       "archives": 31,
       "primary": 13,
       "peer-reviewed": 7,
-      "retired-source-archive (routed into topical corpora)": 1938
+      "retired-source-archive (routed into topical corpora)": 1950
     },
-    "web_candidates_latest_ingest_utc": "2026-12-27T04:35:11Z",
-    "web_scout_facts_total": 9135,
-    "web_scout_facts_graded": 9134,
+    "web_candidates_latest_ingest_utc": "2026-12-27T05:05:57Z",
+    "web_scout_facts_total": 9138,
+    "web_scout_facts_graded": 9137,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -93538,212 +93538,306 @@
       "graded_at": "2026-12-27T04:54:01Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Eye_of_Horus"
+    },
+    {
+      "id": "bcnd-28a003e89e8cd997",
+      "title": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Korn'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T05:01:34Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fuji_Rock_Festival"
+    },
+    {
+      "id": "odm-8f2232f07703c303",
+      "title": "Washington, D.C.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T05:18:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Washington%2C_D.C."
+    },
+    {
+      "id": "odm-b0400203a49c115b",
+      "title": "Manlike Monsters on Trial: Early Records and Modern Evidence",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T05:18:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/1499576"
     }
   ],
   "recent_candidates": [
     {
-      "id": "odm-2b17026e601cc5e2",
-      "title": "2024 in paleomammalogy",
-      "url": "https://en.wikipedia.org/wiki/2024_in_paleomammalogy",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-bd2bd7dd4fe35826",
-      "title": "Radiocarbon Dates from Iron Age Strata at Tel Beth Shean and Tel Rehov",
-      "url": "https://doi.org/10.1017/s0033822200038571",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-ef5ac6f4a72d5b1f",
-      "title": "Desert Settlement through the Iron Age: Radiocarbon dates from Sinai and the Negev Highlands",
-      "url": "https://doi.org/10.4324/9781315711294-32",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-0fae8d5fb2337106",
-      "title": "HMS Graph",
-      "url": "https://en.wikipedia.org/wiki/HMS_Graph",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-6d6beea41274f620",
-      "title": "German tanks in World War II",
-      "url": "https://en.wikipedia.org/wiki/German_tanks_in_World_War_II",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-526f78cb76980198",
-      "title": "History of fascism (1922–1945)",
-      "url": "https://en.wikipedia.org/wiki/History_of_fascism_%281922%E2%80%931945%29",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-54cf4d05f9d63cb9",
-      "title": "Neopopulism",
-      "url": "https://en.wikipedia.org/wiki/Neopopulism",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-8d53828acb8eaeb6",
-      "title": "What Was Operation Condor?",
-      "url": "https://doi.org/10.5040/9798216401636.ch-001",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-6727a4582e996290",
-      "title": "Digital Sigil Magick: The relevance of sigil magick in contemporary art and culture",
-      "url": "https://doi.org/10.1386/tear.11.3.297_1",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "occult",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-b00d7732b57fb568",
-      "title": "Flying saucer",
-      "url": "https://en.wikipedia.org/wiki/Flying_saucer",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-c9314553c582f7a2",
-      "title": "List of reported UFO sightings",
-      "url": "https://en.wikipedia.org/wiki/List_of_reported_UFO_sightings",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-7f7b3b80c1313d4d",
-      "title": "Flying Saucer Builder",
-      "url": "https://doi.org/10.3840/08002795",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-3287c182c0676900",
-      "title": "Flying Saucer Builder",
-      "url": "https://doi.org/10.3840/002795",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:35:11Z"
-    },
-    {
-      "id": "odm-100288de724d3b5d",
-      "title": "Hags on Film: Contemporary Echoes of the Early Modern Wicked Witch",
-      "url": "https://doi.org/10.4324/9780203876787-10",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
-    },
-    {
-      "id": "odm-83cad240da0ded10",
-      "title": "Those made mad by war",
-      "url": "https://doi.org/10.1017/cbo9781316145142.008",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
-    },
-    {
-      "id": "odm-4e59662880ba49bb",
-      "title": "Marjorie (song)",
-      "url": "https://en.wikipedia.org/wiki/Marjorie_%28song%29",
+      "id": "odm-8f2232f07703c303",
+      "title": "Washington, D.C.",
+      "url": "https://en.wikipedia.org/wiki/Washington%2C_D.C.",
       "channel": "oracle_discovery_mission",
       "target_corpus": "half-life",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
+      "ingested_at": "2026-12-27T05:05:57Z"
     },
     {
-      "id": "odm-083d031aae8d10a1",
-      "title": "Evermore",
-      "url": "https://en.wikipedia.org/wiki/Evermore",
+      "id": "odm-b0400203a49c115b",
+      "title": "Manlike Monsters on Trial: Early Records and Modern Evidence",
+      "url": "https://doi.org/10.2307/1499576",
       "channel": "oracle_discovery_mission",
       "target_corpus": "half-life",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
+      "ingested_at": "2026-12-27T05:05:57Z"
     },
     {
-      "id": "odm-530f61b51c9a1ea4",
+      "id": "odm-1e095f8119e52c1f",
       "title": "THE STUDIO ALBUMS",
       "url": "https://doi.org/10.2307/jj.18654646.4",
       "channel": "oracle_discovery_mission",
       "target_corpus": "half-life",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
+      "ingested_at": "2026-12-27T05:05:57Z"
     },
     {
-      "id": "odm-0296b2b5a7299df6",
-      "title": "Autograph Album Inscriptions from Los Angeles",
-      "url": "https://doi.org/10.2307/1498713",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z"
-    },
-    {
-      "id": "odm-a88edc7419f5a397",
-      "title": "“Horns Up!” The Horned Hand as the Emblematic Gesture of the Metal Subculture",
-      "url": "https://doi.org/10.7592/tertium2020.5.2.nowakowski",
+      "id": "odm-8c2fa5c41b56c552",
+      "title": "Gatsby’s Tattoo: Gesture, Tic, and Description",
+      "url": "https://doi.org/10.13110/criticism.56.4.0725",
       "channel": "oracle_discovery_mission",
       "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T04:29:55Z",
+      "ingested_at": "2026-12-27T05:05:57Z",
       "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-7ae2f0a4971437e2",
+      "title": "Modernism as Gesture: The Experience of Music, Samuel Beckett, and\n                    Performed Bewilderment",
+      "url": "https://doi.org/10.13110/criticism.61.1.0073",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-bcc952352082391e",
+      "title": "SpaceX Starbase",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Starbase",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z"
+    },
+    {
+      "id": "odm-4217cd79fbb106be",
+      "title": "List of The Daily Show episodes (2025)",
+      "url": "https://en.wikipedia.org/wiki/List_of_The_Daily_Show_episodes_%282025%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z"
+    },
+    {
+      "id": "odm-3f62c3657b80897f",
+      "title": "Qué es la Grokipedia de Elon Musk y en qué se diferencia de Wikipedia",
+      "url": "https://doi.org/10.64628/aao.fymxtgpjh",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z"
+    },
+    {
+      "id": "odm-8c6d69d6e2bcd1a0",
+      "title": "Grokipedia: Elon Musk is right that Wikipedia is biased, but his AI alternative will be the same at best",
+      "url": "https://doi.org/10.64628/ab.s75tmpjmh",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z"
+    },
+    {
+      "id": "odm-a768774bab8f2223",
+      "title": "Gatsby’s Tattoo: Gesture, Tic, and Description",
+      "url": "https://doi.org/10.13110/criticism.56.4.0725",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-50879fec03997e84",
+      "title": "Laws Concerning the Ninth of Ab that occurs on the Sabbath or on Sunday",
+      "url": "https://doi.org/10.31826/9781463213688-047",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:05:57Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-33e4426ea9f45f0f",
+      "title": "Prehistoric Cornwall",
+      "url": "https://en.wikipedia.org/wiki/Prehistoric_Cornwall",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-5eb566a6f12a5073",
+      "title": "Yoshinogari site",
+      "url": "https://en.wikipedia.org/wiki/Yoshinogari_site",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-be9bce64cf175d4a",
+      "title": "Animal Husbandry Regimes in Iron Age Britain: A comparative study of faunal assemblages from British Iron Age sites",
+      "url": "https://doi.org/10.30861/9781841710006",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-c8cce65db40f4db4",
+      "title": "Occupation Sites on a Chiltern Ridge: Excavations at Puddlehill and Sites Near Dunstable, Bedfordshire. Pt. I Neolithic Bronze Age and Early Iron Age",
+      "url": "https://doi.org/10.30861/9780904531329",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-49064a6047074b63",
+      "title": "Sabbath in Christianity",
+      "url": "https://en.wikipedia.org/wiki/Sabbath_in_Christianity",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-5ae5816bc21104d8",
+      "title": "Religion in ancient Rome",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_ancient_Rome",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-d6ecfe9507d4c486",
+      "title": "When spiritual and secular families overlap",
+      "url": "https://doi.org/10.7228/manchester/9781526110022.003.0003",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-57bc47dd66d445ca",
+      "title": "Contents",
+      "url": "https://doi.org/10.1515/9783110191134.toc",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-2eca33d4a644c34f",
+      "title": "Donald Keyhoe",
+      "url": "https://en.wikipedia.org/wiki/Donald_Keyhoe",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-54c921fc1774eaae",
+      "title": "UFO conspiracy theories",
+      "url": "https://en.wikipedia.org/wiki/UFO_conspiracy_theories",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "uap-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-0df3b974e7440018",
+      "title": "Against the Odds: Major Donald E. Keyhoe and His Battle to End UFO Secrecy",
+      "url": "https://doi.org/10.31275/20253673",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "uap-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f0b0338e910ff153",
+      "title": "Bermuda Triangle, n.",
+      "url": "https://doi.org/10.1093/oed/9495481701",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-453a2acdf189790c",
+      "title": "Philosophy of mind",
+      "url": "https://en.wikipedia.org/wiki/Philosophy_of_mind",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-6e3115059980c1bd",
+      "title": "Stoicism",
+      "url": "https://en.wikipedia.org/wiki/Stoicism",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
+    },
+    {
+      "id": "odm-2e2305c430782afc",
+      "title": "Phaedo",
+      "url": "https://doi.org/10.1093/oseo/instance.00254362",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "ancient-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T05:00:44Z"
     }
   ],
   "discovery_engine": {
@@ -93783,8 +93877,8 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13479,
-      "cells": 1082,
+      "nodes": 13486,
+      "cells": 1085,
       "links": 4309,
       "cross_links": 4215,
       "internal_links": 94,
@@ -93797,13 +93891,13 @@
       "by_corpus": {
         "silas": 218,
         "science": 926,
-        "history": 378,
-        "music": 1742,
+        "history": 383,
+        "music": 1743,
         "sigil": 863,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 698,
+        "high-strangeness": 699,
         "conspiracy": 85,
         "religion": 1644,
         "occult": 1374,
@@ -94174,8 +94268,9 @@
           "subject:history:transfers",
           "subject:history:construction",
           "subject:history:narrative-temporality",
-          "scout:odm-3d811eaa1859cd73",
-          "scout:odm-114d8f79f5d8463d"
+          "subject:history:path-homotopy-invariants",
+          "subject:history:washington",
+          "subject:history:manlike-monsters"
         ]
       },
       {
@@ -123585,6 +123680,7 @@
           "subject:high-strangeness:kirtland-air-force",
           "subject:high-strangeness:the-zohar",
           "subject:high-strangeness:religion",
+          "subject:high-strangeness:operation-condor",
           "subject:high-strangeness:trauma",
           "subject:high-strangeness:helena-blavatsky",
           "subject:high-strangeness:rudolf-steiner",
@@ -123639,7 +123735,6 @@
           "subject:high-strangeness:hermetic-qabalah",
           "subject:high-strangeness:buddhism",
           "subject:high-strangeness:eschatology",
-          "subject:high-strangeness:operation-condor",
           "subject:high-strangeness:niels-bohr",
           "subject:high-strangeness:the-grudge",
           "subject:high-strangeness:physicist-harold",
@@ -123683,6 +123778,7 @@
           "subject:high-strangeness:tigrayans",
           "subject:high-strangeness:worst",
           "subject:high-strangeness:gender",
+          "subject:high-strangeness:implement",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -123698,10 +123794,7 @@
           "scout:odm-170f4e187cbf4556",
           "scout:orfree-e17ccf96740c9056",
           "scout:orfree-e2d26d17f4722738",
-          "scout:orfree-eafda980a1474e74",
-          "scout:odm-54cf4d05f9d63cb9",
-          "scout:odm-c7b6d4e3c544e75d",
-          "scout:odm-f1f8bc642c9825f2"
+          "scout:orfree-eafda980a1474e74"
         ]
       },
       {
@@ -123930,8 +124023,7 @@
           "subject:occult:plotinus",
           "subject:occult:giovanni-pico",
           "subject:occult:historical",
-          "subject:occult:camellia",
-          "scout:odm-f7177be497f8082b"
+          "subject:occult:camellia"
         ]
       },
       {
@@ -124045,8 +124137,7 @@
           "subject:consciousness:review",
           "subject:consciousness:towards",
           "subject:consciousness:allen",
-          "subject:consciousness:miniaturized-highly",
-          "scout:odm-f3883dcb45c172cf"
+          "subject:consciousness:miniaturized-highly"
         ]
       },
       {
@@ -124259,8 +124350,7 @@
           "subject:ancient-history:marsilio-ficino",
           "subject:ancient-history:pisidia",
           "subject:ancient-history:pampered-pooches",
-          "subject:ancient-history:brownie",
-          "scout:odm-2b17026e601cc5e2"
+          "subject:ancient-history:brownie"
         ]
       },
       {
@@ -130493,7 +130583,8 @@
           "scout:orfree-cca1c5ce725a9c54",
           "scout:odm-1da335676b1644ee",
           "scout:odm-55e8bfaafca53764",
-          "scout:bcnd-17d7ba1d6ba49043"
+          "scout:bcnd-17d7ba1d6ba49043",
+          "scout:bcnd-28a003e89e8cd997"
         ]
       },
       {
@@ -130725,7 +130816,8 @@
           "scout:odm-81eba1f317d5aa98",
           "scout:odm-b91d9f12b5642389",
           "scout:orfree-f5dcc8282644eb0d",
-          "scout:odm-7bbff547fb91cf5c"
+          "scout:odm-7bbff547fb91cf5c",
+          "scout:odm-f3883dcb45c172cf"
         ]
       },
       {
@@ -133067,7 +133159,8 @@
           "scout:odm-3b74a490ccf53524",
           "scout:odm-b4ad4c1d19709071",
           "scout:odm-f2d25c3bd3992bdb",
-          "scout:odm-78286b400d39eb11"
+          "scout:odm-78286b400d39eb11",
+          "scout:odm-2b17026e601cc5e2"
         ]
       },
       {
@@ -135045,7 +135138,8 @@
           "scout:odm-b9a0c23282d6485d",
           "scout:odm-036ea9c3fa72b0f4",
           "scout:odm-1c83d4ae0bb937cb",
-          "scout:orfree-4e926868a96c0977"
+          "scout:orfree-4e926868a96c0977",
+          "scout:odm-3d811eaa1859cd73"
         ]
       },
       {
@@ -145196,7 +145290,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:occult:the-eye",
         "children": [
-          "scout:orfree-478ee5f6c97c4710"
+          "scout:orfree-478ee5f6c97c4710",
+          "scout:odm-f7177be497f8082b"
         ]
       },
       {
@@ -148911,7 +149006,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:american",
         "children": [
           "scout:odm-b66fe853b5a5de0b",
-          "scout:orfree-56b10e0e6b87f796"
+          "scout:orfree-56b10e0e6b87f796",
+          "scout:odm-c7b6d4e3c544e75d"
         ]
       },
       {
@@ -150339,6 +150435,19 @@
           "scout:odm-2707b6b8f80466df",
           "scout:odm-70179e732f9dc1e1",
           "scout:odm-c65e2243e8213efb"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:operation-condor",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "Operation Condor",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:operation-condor",
+        "children": [
+          "scout:orfree-65665617cb3e9c2e",
+          "scout:odm-54cf4d05f9d63cb9"
         ]
       },
       {
@@ -156933,18 +157042,6 @@
         ]
       },
       {
-        "id": "subject:high-strangeness:operation-condor",
-        "corpus": "high-strangeness",
-        "kind": "topic",
-        "name": "Operation Condor",
-        "parent": "high-strangeness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:operation-condor",
-        "children": [
-          "scout:orfree-65665617cb3e9c2e"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:niels-bohr",
         "corpus": "high-strangeness",
         "kind": "topic",
@@ -160938,6 +161035,54 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:occult:camellia",
         "children": [
           "scout:odm-f45786fe964a436f"
+        ]
+      },
+      {
+        "id": "subject:history:path-homotopy-invariants",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Path Homotopy Invariants",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:path-homotopy-invariants",
+        "children": [
+          "scout:odm-114d8f79f5d8463d"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:implement",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Implement",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:implement",
+        "children": [
+          "scout:odm-f1f8bc642c9825f2"
+        ]
+      },
+      {
+        "id": "subject:history:washington",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Washington",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:washington",
+        "children": [
+          "scout:odm-8f2232f07703c303"
+        ]
+      },
+      {
+        "id": "subject:history:manlike-monsters",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Manlike Monsters",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:manlike-monsters",
+        "children": [
+          "scout:odm-b0400203a49c115b"
         ]
       },
       {
@@ -167622,7 +167767,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Discounting mechanism underlies extinction illusion",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:nde-psi-anomalous-cognition",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f3883dcb45c172cf",
@@ -213939,6 +214084,17 @@
         "url": "https://en.wikipedia.org/wiki/Good_Things_%28music_festival%29"
       },
       {
+        "id": "scout:bcnd-28a003e89e8cd997",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Korn'",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-28a003e89e8cd997",
+        "url": "https://en.wikipedia.org/wiki/Fuji_Rock_Festival"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -238649,7 +238805,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Eye of Horus",
-        "parent": "occult",
+        "parent": "subject:occult:the-eye",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f7177be497f8082b",
@@ -251981,7 +252137,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "2024 in paleomammalogy",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:archaeology-inscriptions-artifacts",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2b17026e601cc5e2",
@@ -257558,7 +257714,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Online Minimum-Jerk Trajectory Generation",
-        "parent": "history",
+        "parent": "subject:history:historical-anomalies-cycles",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3d811eaa1859cd73",
@@ -257569,11 +257725,33 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "Path Homotopy Invariants and their Application to Optimal Trajectory Planning",
-        "parent": "history",
+        "parent": "subject:history:path-homotopy-invariants",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-114d8f79f5d8463d",
         "url": "https://doi.org/10.19124/ima.2015.001.02"
+      },
+      {
+        "id": "scout:odm-8f2232f07703c303",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Washington, D.C.",
+        "parent": "subject:history:washington",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8f2232f07703c303",
+        "url": "https://en.wikipedia.org/wiki/Washington%2C_D.C."
+      },
+      {
+        "id": "scout:odm-b0400203a49c115b",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Manlike Monsters on Trial: Early Records and Modern Evidence",
+        "parent": "subject:history:manlike-monsters",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b0400203a49c115b",
+        "url": "https://doi.org/10.2307/1499576"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -261122,7 +261300,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Neopopulism",
-        "parent": "high-strangeness",
+        "parent": "subject:high-strangeness:operation-condor",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-54cf4d05f9d63cb9",
@@ -261133,7 +261311,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "American rock",
-        "parent": "high-strangeness",
+        "parent": "subject:high-strangeness:american",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c7b6d4e3c544e75d",
@@ -261144,7 +261322,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Implement for ultrasonic cutting - has cutting blade fixed between vibrating end faces of pair of adjacent tubular spacer horns",
-        "parent": "high-strangeness",
+        "parent": "subject:high-strangeness:implement",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f1f8bc642c9825f2",
@@ -327792,16 +327970,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6891,
-    "micro_corpora": 1242,
+    "subjects": 6894,
+    "micro_corpora": 1243,
     "sub_corpora": 331,
-    "micro_corpora_promoted": 1530,
+    "micro_corpora_promoted": 1531,
     "sub_corpora_spawned": 316,
     "topic_splits": 734,
     "cross_corpus_edges": 4311,
     "cross_corpus_edges_candidate": 4303,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-27T04:54:10Z"
+    "last_growth_at": "2026-12-27T05:24:18Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -327810,26 +327988,26 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8258,
-    "graded_scout_fact_nodes_added": 9128,
-    "graded_scout_fact_nodes_nested": 9107,
+    "living_doctrine_nodes_added": 8262,
+    "graded_scout_fact_nodes_added": 9131,
+    "graded_scout_fact_nodes_nested": 9118,
     "living_collision_links_added": 4253,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-27 12:00 AM ET",
-    "previous_snapshot_et": "2026-12-26 11:30 PM ET",
-    "next_scheduled_et": "2026-12-27 12:30 AM ET",
+    "last_pulse_et": "2026-12-27 12:30 AM ET",
+    "previous_snapshot_et": "2026-12-27 12:00 AM ET",
+    "next_scheduled_et": "2026-12-27 1:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 9,
+      "new_sub_nodes": 7,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 10,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
+      "total_changes": 8,
+      "new_subjects": 4,
+      "micro_corpora_promoted": 1,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
@@ -327838,72 +328016,56 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f3883dcb45c172cf",
-        "label": "Discounting mechanism underlies extinction illusion",
+        "id": "node:subject:history:path-homotopy-invariants",
+        "label": "Path Homotopy Invariants",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:bcnd-17d7ba1d6ba49043",
-        "label": "Wikipedia 'Good Things (music festival)' (linked from 'Sign of the horns') lists/links 'Tool (band)'",
+        "id": "node:subject:high-strangeness:implement",
+        "label": "Implement",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f7177be497f8082b",
-        "label": "Eye of Horus",
+        "id": "node:subject:history:washington",
+        "label": "Washington",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2b17026e601cc5e2",
-        "label": "2024 in paleomammalogy",
+        "id": "node:subject:history:manlike-monsters",
+        "label": "Manlike Monsters",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-3d811eaa1859cd73",
-        "label": "Online Minimum-Jerk Trajectory Generation",
+        "id": "node:scout:bcnd-28a003e89e8cd997",
+        "label": "Wikipedia 'Fuji Rock Festival' (linked from 'Nine Inch Nails') lists/links 'Korn'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-114d8f79f5d8463d",
-        "label": "Path Homotopy Invariants and their Application to Optimal Trajectory Planning",
+        "id": "node:scout:odm-8f2232f07703c303",
+        "label": "Washington, D.C.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-54cf4d05f9d63cb9",
-        "label": "Neopopulism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c7b6d4e3c544e75d",
-        "label": "American rock",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f1f8bc642c9825f2",
-        "label": "Implement for ultrasonic cutting - has cutting blade fixed between vibrating end faces of pair of adjacent tubular spacer horns",
+        "id": "node:scout:odm-b0400203a49c115b",
+        "label": "Manlike Monsters on Trial: Early Records and Modern Evidence",
         "tier": null,
         "value": null
       },
@@ -327912,22 +328074,20 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 28416,
-        "to": 28439
+        "from": 28439,
+        "to": 28522
       }
     ],
     "changed_ids": [
-      "node:scout:odm-f3883dcb45c172cf",
-      "node:scout:bcnd-17d7ba1d6ba49043",
-      "node:scout:odm-f7177be497f8082b",
-      "node:scout:odm-2b17026e601cc5e2",
-      "node:scout:odm-3d811eaa1859cd73",
-      "node:scout:odm-114d8f79f5d8463d",
-      "node:scout:odm-54cf4d05f9d63cb9",
-      "node:scout:odm-c7b6d4e3c544e75d",
-      "node:scout:odm-f1f8bc642c9825f2"
+      "node:subject:history:path-homotopy-invariants",
+      "node:subject:high-strangeness:implement",
+      "node:subject:history:washington",
+      "node:subject:history:manlike-monsters",
+      "node:scout:bcnd-28a003e89e8cd997",
+      "node:scout:odm-8f2232f07703c303",
+      "node:scout:odm-b0400203a49c115b"
     ],
-    "note": "10 real change(s) since the previous snapshot.",
+    "note": "8 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
