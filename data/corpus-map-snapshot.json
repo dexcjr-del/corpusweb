@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-27T07:00:13Z",
-  "generated_at_et": "2026-12-27 2:00 AM ET",
+  "generated_at_utc": "2026-12-27T07:30:05Z",
+  "generated_at_et": "2026-12-27 2:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "e20ea6032e5a3dd9bf709fda4b4a161ee35ea29c0fd76a83d50305fae16d1921",
+    "corpus_web.db": "b0ff10f6bf9756eed2da77028099deab35e08a9814350f501f736cf731b07bab",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 3107
+      "candidates_targeted": 3111
     },
     {
       "id": "sigil",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 329
+          "value": 330
         },
         {
           "label": "Drill-down nodes",
-          "value": 704
+          "value": 705
         }
       ],
       "candidates_targeted": 0
@@ -443,7 +443,7 @@
           "value": 1381
         }
       ],
-      "candidates_targeted": 2679
+      "candidates_targeted": 2683
     },
     {
       "id": "consciousness",
@@ -455,14 +455,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 614
+          "value": 615
         },
         {
           "label": "Drill-down nodes",
-          "value": 761
+          "value": 762
         }
       ],
-      "candidates_targeted": 2369
+      "candidates_targeted": 2381
     },
     {
       "id": "ancient-history",
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1227
+          "value": 1228
         },
         {
           "label": "Drill-down nodes",
-          "value": 1475
+          "value": 1476
         }
       ],
       "candidates_targeted": 3676
@@ -512,14 +512,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 674
+          "value": 675
         },
         {
           "label": "Drill-down nodes",
-          "value": 814
+          "value": 815
         }
       ],
-      "candidates_targeted": 2551
+      "candidates_targeted": 2555
     },
     {
       "id": "sacred-geometry",
@@ -1746,32 +1746,32 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 28941,
-    "web_candidates_ungraded": 9578,
+    "web_candidates_total": 28965,
+    "web_candidates_ungraded": 9681,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 823,
       "openrouter_free_intake": 7212,
-      "oracle_discovery_mission": 12360,
+      "oracle_discovery_mission": 12384,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1148,
-      "music": 3107,
+      "music": 3111,
       "sigil": 1462,
       "science": 1400,
       "silas": 38,
       "half-life": 896,
       "religion": 3817,
-      "occult": 2679,
+      "occult": 2683,
       "technology": 4,
-      "consciousness": 2369,
+      "consciousness": 2381,
       "ancient-history": 3676,
       "sacred-geometry": 936,
-      "apocrypha-myth": 2551,
+      "apocrypha-myth": 2555,
       "deep-history": 1527,
       "uap-strangeness": 680,
       "time": 46,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 1991
     },
-    "web_candidates_latest_ingest_utc": "2026-12-27T06:58:32Z",
-    "web_scout_facts_total": 9212,
-    "web_scout_facts_graded": 9211,
+    "web_candidates_latest_ingest_utc": "2026-12-27T07:28:46Z",
+    "web_scout_facts_total": 9223,
+    "web_scout_facts_graded": 9222,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -94313,9 +94313,280 @@
       "graded_at": "2026-12-27T06:54:52Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Empiricism"
+    },
+    {
+      "id": "odm-deb4d1fca3d8d700",
+      "title": "'Winged monster' on ancient rock art debunked by scientists",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:10:05Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1126/science.aad1668"
+    },
+    {
+      "id": "odm-c606d649d9dcd485",
+      "title": "Micro-Intonation and the viola: a study of just intonation, the pythagorean scale and equal temperament in relation to the performance of unaccompanied viola repertoire.",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:10:05Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14264/158386"
+    },
+    {
+      "id": "odm-ea5da06f22af6e3c",
+      "title": "‘Extraordinary claims require extraordinary evidence’ − an astronomer explains how much evidence scientists need to claim discoveries like extraterrestrial life",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:10:05Z",
+      "status": "graded",
+      "url": "https://doi.org/10.64628/aai.g4ysfdmnm"
+    },
+    {
+      "id": "orfree-3be3e7378b351a86",
+      "title": "The Buddha's teachings on consciousness and meditation, as cited by Ñāṇamoli Bhikkhu (1992) and Strong (2001), form the basis for modern mindfulness-based consciousness studies.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:10:05Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Buddha"
+    },
+    {
+      "id": "odm-c7a1009bd0c706fb",
+      "title": "White House Accord on Super Intelligence",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:10:04Z",
+      "status": "graded",
+      "url": "https://doi.org/10.70777/si.v3i4.18908"
+    },
+    {
+      "id": "odm-3a2eb2c207c466aa",
+      "title": "Fads and Fallacies in the Name of Science",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Fads_and_Fallacies_in_the_Name_of_Science",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-43b55abb5761cb9b",
+      "title": "Cataldo Amodei",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cataldo_Amodei"
+    },
+    {
+      "id": "odm-548c45a08ecc4a60",
+      "title": "OpenAI",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+    },
+    {
+      "id": "odm-75921f127a528cbf",
+      "title": "University of California, Santa Cruz",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/University_of_California%2C_Santa_Cruz"
+    },
+    {
+      "id": "odm-94bbe6381d1f0129",
+      "title": "AI alignment",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/AI_alignment"
+    },
+    {
+      "id": "odm-9c3d77505e754faf",
+      "title": "Jinn",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:16:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jinn"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-c3e695bb048ecdc5",
+      "title": "Catholic Church in the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Catholic_Church_in_the_Netherlands",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-9dec3074f3ad9066",
+      "title": "Catholic Church and abortion",
+      "url": "https://en.wikipedia.org/wiki/Catholic_Church_and_abortion",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-7dacf69477f63bfc",
+      "title": "Roman Catholic and Protestant Perspectives on Business as a Calling",
+      "url": "https://doi.org/10.1057/9781137295125.0015",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-c7b7dc7b09597de7",
+      "title": "Sacrifice in Recent Roman Catholic Thought",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199659289.003.0009",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "music",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-d40108ab9b633a22",
+      "title": "Jonathan Pila",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Pila",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-a992e63b6d3ebcc2",
+      "title": "Owen Witte",
+      "url": "https://en.wikipedia.org/wiki/Owen_Witte",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-72d43f35ea86b988",
+      "title": "A New Approach for Finding a Solution to the Fuzzy Transportation Problem under Fuzzy Environments",
+      "url": "https://doi.org/10.1201/9781003642091-7",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-878410ab8b9efc5e",
+      "title": "The bearing of recent scientific development upon problems of education and inheritance.",
+      "url": "https://doi.org/10.1037/13383-004",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-41809cbb959985d6",
+      "title": "Eanswith",
+      "url": "https://en.wikipedia.org/wiki/Eanswith",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-fc8365e728f47b70",
+      "title": "Religion in the United States",
+      "url": "https://en.wikipedia.org/wiki/Religion_in_the_United_States",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-00f18afd49d1d203",
+      "title": "Recent Outstanding Orthodox Figures",
+      "url": "https://doi.org/10.2307/j.ctvxkn7k6.12",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-c1b0eb0e224da72b",
+      "title": "NINE. Recent Outstanding Orthodox Figures",
+      "url": "https://doi.org/10.12987/9780300252170-010",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-15b9bd152d7b38ad",
+      "title": "Helena Blavatsky",
+      "url": "https://en.wikipedia.org/wiki/Helena_Blavatsky",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-2bdb0e6e29e4e9ff",
+      "title": "Seven rays",
+      "url": "https://en.wikipedia.org/wiki/Seven_rays",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-18335cbced6cc226",
+      "title": "In Search of New Light: An Overview of the Toronto Theosophical Society, 1891–1945",
+      "url": "https://doi.org/10.1515/9780773586963-004",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
+    {
+      "id": "odm-8916b7ec87e6c2ff",
+      "title": "Selected Lectures at the Toronto Theosophical Society, 1928–45",
+      "url": "https://doi.org/10.1515/9780773586963-011",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:28:46Z"
+    },
     {
       "id": "odm-4172425ac48d2a91",
       "title": "Reincarnation",
@@ -94425,201 +94696,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-9c3d77505e754faf",
-      "title": "Jinn",
-      "url": "https://en.wikipedia.org/wiki/Jinn",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-7a5db4fb1772494a",
-      "title": "Solomon seal",
-      "url": "https://doi.org/10.31096/wua033-pls90d067",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-c4f1384f7ae23102",
-      "title": "False solomon seal",
-      "url": "https://doi.org/10.31096/wua033-pls90d074",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-3a2eb2c207c466aa",
-      "title": "Fads and Fallacies in the Name of Science",
-      "url": "https://en.wikipedia.org/wiki/Fads_and_Fallacies_in_the_Name_of_Science",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-29e03257535cca32",
-      "title": "The Flying Saucer Conspiracy",
-      "url": "https://doi.org/10.2307/j.ctt1zxz1ft.33",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-1e29e48bdfb0ffc0",
-      "title": "Flying Saucer Builder",
-      "url": "https://doi.org/10.3840/08002795",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-480b69c773167823",
-      "title": "Satan",
-      "url": "https://en.wikipedia.org/wiki/Satan",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-99087051f5771834",
-      "title": "THE DEMONOLOGY OF THE NEW TESTAMENT.",
-      "url": "https://doi.org/10.1016/s0140-6736(01)34081-3",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-34f43eda526601d6",
-      "title": "Demonology in the New Testament",
-      "url": "https://doi.org/10.1086/472912",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-f2480dc9e464f42a",
-      "title": "The Flying Saucer Conspiracy",
-      "url": "https://doi.org/10.2307/j.ctt1zxz1ft.33",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-35476a8cb423edec",
-      "title": "Against the Odds: Major Donald E. Keyhoe and His Battle to End UFO Secrecy",
-      "url": "https://doi.org/10.31275/20253673",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "uap-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-931fa2d179b1bd40",
-      "title": "OpenAI",
-      "url": "https://en.wikipedia.org/wiki/OpenAI",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-94bbe6381d1f0129",
-      "title": "AI alignment",
-      "url": "https://en.wikipedia.org/wiki/AI_alignment",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-7634fddfc78e5a2f",
-      "title": "Qué es la Grokipedia de Elon Musk y en qué se diferencia de Wikipedia",
-      "url": "https://doi.org/10.64628/aao.fymxtgpjh",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-18a49b3b26f00b0a",
-      "title": "Grokipedia: Elon Musk is right that Wikipedia is biased, but his AI alternative will be the same at best",
-      "url": "https://doi.org/10.64628/ab.s75tmpjmh",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-1ea30ce536b3359e",
-      "title": "Sam Altman",
-      "url": "https://en.wikipedia.org/wiki/Sam_Altman",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-a705d07f967000a2",
-      "title": "Google DeepMind",
-      "url": "https://en.wikipedia.org/wiki/Google_DeepMind",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-bc68ca9fea8f1713",
-      "title": "AI as the Ultimate Tool for Science: A Conversation with Demis Hassabis",
-      "url": "https://doi.org/10.1162/daed.a.971",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-26719db59feeda2c",
-      "title": "Artificial Intelligence: Chess match of the century",
-      "url": "https://doi.org/10.1038/544413a",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
     }
   ],
   "discovery_engine": {
@@ -94659,34 +94735,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13578,
+      "nodes": 13592,
       "cells": 1099,
-      "links": 4323,
-      "cross_links": 4229,
+      "links": 4326,
+      "cross_links": 4232,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4225
+        "CANDIDATE": 4228
       },
       "by_corpus": {
         "silas": 222,
-        "science": 927,
-        "history": 390,
-        "music": 1755,
+        "science": 928,
+        "history": 398,
+        "music": 1756,
         "sigil": 865,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 704,
+        "high-strangeness": 705,
         "conspiracy": 85,
         "religion": 1647,
         "occult": 1381,
-        "consciousness": 761,
-        "ancient-history": 1475,
+        "consciousness": 762,
+        "ancient-history": 1476,
         "uap-strangeness": 507,
-        "apocrypha-myth": 814,
+        "apocrypha-myth": 815,
         "sacred-geometry": 423,
         "deep-history": 535
       }
@@ -95056,7 +95132,10 @@
           "subject:history:path-homotopy-invariants",
           "subject:history:washington",
           "subject:history:manlike-monsters",
-          "subject:history:genuine-cross-corpus"
+          "subject:history:genuine-cross-corpus",
+          "subject:history:white-house-accord",
+          "subject:history:cataldo-amodei",
+          "subject:history:openai-employees"
         ]
       },
       {
@@ -95217,10 +95296,7 @@
           "subject:music:tempel-anneke",
           "subject:music:tomb",
           "subject:music:wuxing",
-          "subject:music:circle",
-          "scout:odm-478b4c0488f6d593",
-          "scout:odm-db8c9c8746ae4434",
-          "scout:orfree-ddd75cd60f8cfb2a"
+          "subject:music:circle"
         ]
       },
       {
@@ -95380,8 +95456,7 @@
           "subject:sigil:pop-culture-references",
           "subject:sigil:run-tour",
           "subject:sigil:australian",
-          "subject:sigil:lo-fi-music",
-          "scout:orfree-c6f937835dab8bf8"
+          "subject:sigil:lo-fi-music"
         ]
       },
       {
@@ -124587,7 +124662,8 @@
           "scout:odm-170f4e187cbf4556",
           "scout:orfree-e17ccf96740c9056",
           "scout:orfree-e2d26d17f4722738",
-          "scout:orfree-eafda980a1474e74"
+          "scout:orfree-eafda980a1474e74",
+          "scout:odm-3a2eb2c207c466aa"
         ]
       },
       {
@@ -124882,6 +124958,7 @@
           "subject:consciousness:presidential",
           "subject:consciousness:the-governed-heart",
           "subject:consciousness:research-graph",
+          "subject:consciousness:genuine-cross-corpus",
           "subject:consciousness:sigmund-freud",
           "subject:consciousness:motif",
           "subject:consciousness:hans-eysenck",
@@ -124933,10 +125010,7 @@
           "subject:consciousness:review",
           "subject:consciousness:towards",
           "subject:consciousness:allen",
-          "subject:consciousness:miniaturized-highly",
-          "subject:consciousness:genuine-cross-corpus",
-          "scout:odm-74bad3fd29fdf199",
-          "scout:orfree-cb0e69d70029d9a9"
+          "subject:consciousness:miniaturized-highly"
         ]
       },
       {
@@ -124981,6 +125055,7 @@
           "subject:ancient-history:the-canaanite",
           "subject:ancient-history:motif",
           "subject:ancient-history:jericho",
+          "subject:ancient-history:sirius",
           "subject:ancient-history:jewish",
           "subject:ancient-history:the-osireion",
           "subject:ancient-history:the-delphic-oracle",
@@ -125044,7 +125119,6 @@
           "subject:ancient-history:nathaniel-hawthorne",
           "subject:ancient-history:the-hellenistic",
           "subject:ancient-history:atlantis",
-          "subject:ancient-history:sirius",
           "subject:ancient-history:mesoamerica",
           "subject:ancient-history:assessment-protective",
           "subject:ancient-history:buttergate",
@@ -125150,10 +125224,7 @@
           "subject:ancient-history:pisidia",
           "subject:ancient-history:pampered-pooches",
           "subject:ancient-history:brownie",
-          "subject:ancient-history:natufian",
-          "scout:odm-2e9de3646d2d8c20",
-          "scout:odm-98a0c632967a9943",
-          "scout:orfree-fee1ffaff199b880"
+          "subject:ancient-history:natufian"
         ]
       },
       {
@@ -125274,6 +125345,7 @@
           "subject:apocrypha-myth:social",
           "subject:apocrypha-myth:mabinogion",
           "subject:apocrypha-myth:extraordinary",
+          "subject:apocrypha-myth:taylor-swift",
           "subject:apocrypha-myth:vedas",
           "subject:apocrypha-myth:hopi",
           "subject:apocrypha-myth:dirty-rotten-imbeciles",
@@ -125325,7 +125397,6 @@
           "subject:apocrypha-myth:mound-builders",
           "subject:apocrypha-myth:shocking-mistakes-americans",
           "subject:apocrypha-myth:schubert",
-          "subject:apocrypha-myth:taylor-swift",
           "subject:apocrypha-myth:mapping-job",
           "subject:apocrypha-myth:annwn",
           "subject:apocrypha-myth:the-raging-deity",
@@ -125334,10 +125405,7 @@
           "subject:apocrypha-myth:planet-caravan",
           "subject:apocrypha-myth:ray-charles",
           "subject:apocrypha-myth:computing-war-narratives",
-          "subject:apocrypha-myth:roswell",
-          "scout:odm-48fb14f4bfc0f89c",
-          "scout:odm-75212707a52cac67",
-          "scout:orfree-cb061716c1c31073"
+          "subject:apocrypha-myth:roswell"
         ]
       },
       {
@@ -129868,7 +129936,8 @@
           "scout:odm-efbf7e69ee02d664",
           "scout:orfree-7eb49cd16b5d9ba7",
           "scout:orfree-3139ed1788ea4287",
-          "scout:odm-d9869b8627928361"
+          "scout:odm-d9869b8627928361",
+          "scout:odm-ea5da06f22af6e3c"
         ]
       },
       {
@@ -130851,7 +130920,8 @@
           "scout:orfree-e1a5d3993c13cb59",
           "scout:orfree-bbde7f181eaab29b",
           "scout:orfree-a2d30c6c730efad4",
-          "scout:odm-44d614577ba47eae"
+          "scout:odm-44d614577ba47eae",
+          "scout:orfree-c6f937835dab8bf8"
         ]
       },
       {
@@ -131401,7 +131471,8 @@
           "scout:odm-55e8bfaafca53764",
           "scout:bcnd-17d7ba1d6ba49043",
           "scout:bcnd-28a003e89e8cd997",
-          "scout:orfree-7a36d80327e2c549"
+          "scout:orfree-7a36d80327e2c549",
+          "scout:odm-db8c9c8746ae4434"
         ]
       },
       {
@@ -132878,7 +132949,8 @@
           "scout:orfree-f94741dc27ce1078",
           "scout:odm-9c06a0c36edbb623",
           "scout:orfree-296fde86a9102529",
-          "scout:orfree-60007cce59bf776a"
+          "scout:orfree-60007cce59bf776a",
+          "scout:odm-9c3d77505e754faf"
         ]
       },
       {
@@ -134380,7 +134452,8 @@
           "scout:odm-d5e4604fe025365d",
           "scout:bcnd-33eef03358e95b1b",
           "scout:odm-4e776d63271a5dbe",
-          "scout:orfree-ea3b8cbb95c071dd"
+          "scout:orfree-ea3b8cbb95c071dd",
+          "scout:orfree-3be3e7378b351a86"
         ]
       },
       {
@@ -134491,7 +134564,10 @@
           "scout:orfree-a735044f6d6caae7",
           "scout:orfree-26b105a3f3cb01cf",
           "scout:orfree-4f80876dba86d5e8",
-          "scout:orfree-406fe4f53acab228"
+          "scout:orfree-406fe4f53acab228",
+          "scout:odm-478b4c0488f6d593",
+          "scout:orfree-ddd75cd60f8cfb2a",
+          "scout:odm-c606d649d9dcd485"
         ]
       },
       {
@@ -135973,7 +136049,9 @@
           "scout:orfree-4e926868a96c0977",
           "scout:odm-3d811eaa1859cd73",
           "scout:odm-143dd0d6c34c448e",
-          "scout:orfree-9fa3de2f5d95140b"
+          "scout:orfree-9fa3de2f5d95140b",
+          "scout:odm-75921f127a528cbf",
+          "scout:odm-94bbe6381d1f0129"
         ]
       },
       {
@@ -137104,7 +137182,8 @@
           "scout:bcnd-47628a6ba643cbfe",
           "scout:bcnd-622c3a52a801c8be",
           "scout:bcnd-ddd7d1f62fb87ffc",
-          "scout:odm-fce3fcb151a5baf0"
+          "scout:odm-fce3fcb151a5baf0",
+          "scout:odm-74bad3fd29fdf199"
         ]
       },
       {
@@ -142854,6 +142933,19 @@
         ]
       },
       {
+        "id": "subject:ancient-history:sirius",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "Sirius",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:sirius",
+        "children": [
+          "scout:bcnd-9610e427cbba52ce",
+          "scout:odm-98a0c632967a9943"
+        ]
+      },
+      {
         "id": "subject:music:2014-dark-horse-pendant-wikidata",
         "corpus": "music",
         "kind": "micro_corpus",
@@ -148046,7 +148138,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:aristotle",
         "children": [
           "scout:orfree-9099acfa329261a0",
-          "scout:odm-0206ce2d9f2d2624"
+          "scout:odm-0206ce2d9f2d2624",
+          "scout:orfree-fee1ffaff199b880"
         ]
       },
       {
@@ -149628,7 +149721,8 @@
           "scout:odm-c7c51ec937501587",
           "scout:odm-fb800df78ffe5252",
           "scout:odm-ac942538bd082cc6",
-          "scout:odm-f916e1c6b9449c88"
+          "scout:odm-f916e1c6b9449c88",
+          "scout:odm-deb4d1fca3d8d700"
         ]
       },
       {
@@ -150295,7 +150389,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:black-sabbath",
         "children": [
           "scout:orfree-7793b79e20906812",
-          "scout:odm-0f60829dd3ec5b6f"
+          "scout:odm-0f60829dd3ec5b6f",
+          "scout:odm-75212707a52cac67"
         ]
       },
       {
@@ -152506,7 +152601,8 @@
           "scout:odm-07c069bb838d96ba",
           "scout:odm-3bd5e70f4f8dbf29",
           "scout:odm-8e6a8e23d9011e74",
-          "scout:odm-d5ddb74744e22240"
+          "scout:odm-d5ddb74744e22240",
+          "scout:odm-2e9de3646d2d8c20"
         ]
       },
       {
@@ -152533,7 +152629,8 @@
         "children": [
           "scout:odm-f745e27b652d171b",
           "scout:odm-572958a8df1fbb70",
-          "scout:odm-b93540c561cb731b"
+          "scout:odm-b93540c561cb731b",
+          "scout:orfree-cb061716c1c31073"
         ]
       },
       {
@@ -152603,6 +152700,19 @@
           "scout:odm-26fffc34cd38b0b9",
           "scout:odm-8dc2e53cf18cf048",
           "scout:orfree-3dacebdf0e20ffc1"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:taylor-swift",
+        "corpus": "apocrypha-myth",
+        "kind": "micro_corpus",
+        "name": "Taylor Swift",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:taylor-swift",
+        "children": [
+          "scout:odm-c029e28515de9212",
+          "scout:odm-48fb14f4bfc0f89c"
         ]
       },
       {
@@ -152712,6 +152822,19 @@
         "children": [
           "scout:odm-de64b51f0ad06e43",
           "scout:orfree-3212a40123b5e5e3"
+        ]
+      },
+      {
+        "id": "subject:consciousness:genuine-cross-corpus",
+        "corpus": "consciousness",
+        "kind": "micro_corpus",
+        "name": "Genuine & Cross-Corpus",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:genuine-cross-corpus",
+        "children": [
+          "scout:orfree-52c95b348a7ceadc",
+          "scout:orfree-cb0e69d70029d9a9"
         ]
       },
       {
@@ -153667,18 +153790,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:hopi",
         "children": [
           "scout:bcnd-30e1e74a1b829d46"
-        ]
-      },
-      {
-        "id": "subject:ancient-history:sirius",
-        "corpus": "ancient-history",
-        "kind": "topic",
-        "name": "Sirius",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:sirius",
-        "children": [
-          "scout:bcnd-9610e427cbba52ce"
         ]
       },
       {
@@ -161353,18 +161464,6 @@
         ]
       },
       {
-        "id": "subject:apocrypha-myth:taylor-swift",
-        "corpus": "apocrypha-myth",
-        "kind": "topic",
-        "name": "Taylor Swift",
-        "parent": "apocrypha-myth",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:taylor-swift",
-        "children": [
-          "scout:odm-c029e28515de9212"
-        ]
-      },
-      {
         "id": "subject:ancient-history:magnon",
         "corpus": "ancient-history",
         "kind": "topic",
@@ -162097,18 +162196,6 @@
         ]
       },
       {
-        "id": "subject:consciousness:genuine-cross-corpus",
-        "corpus": "consciousness",
-        "kind": "topic",
-        "name": "Genuine & Cross-Corpus",
-        "parent": "consciousness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:genuine-cross-corpus",
-        "children": [
-          "scout:orfree-52c95b348a7ceadc"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:samuel-beckett",
         "corpus": "high-strangeness",
         "kind": "topic",
@@ -162166,6 +162253,42 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:music:circle",
         "children": [
           "scout:odm-d833a212886ae982"
+        ]
+      },
+      {
+        "id": "subject:history:white-house-accord",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "White House Accord",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:white-house-accord",
+        "children": [
+          "scout:odm-c7a1009bd0c706fb"
+        ]
+      },
+      {
+        "id": "subject:history:cataldo-amodei",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Cataldo Amodei",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:cataldo-amodei",
+        "children": [
+          "scout:odm-43b55abb5761cb9b"
+        ]
+      },
+      {
+        "id": "subject:history:openai-employees",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Openai & Employees",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:openai-employees",
+        "children": [
+          "scout:odm-548c45a08ecc4a60"
         ]
       },
       {
@@ -168905,7 +169028,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Neuro-symbolic AI",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-74bad3fd29fdf199",
@@ -168916,11 +169039,22 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "No genuine cross-corpus collision found.",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:genuine-cross-corpus",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cb0e69d70029d9a9",
         "url": "https://en.wikipedia.org/wiki/Machine_learning"
+      },
+      {
+        "id": "scout:orfree-3be3e7378b351a86",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The Buddha's teachings on consciousness and meditation, as cited by Ñāṇamoli Bhikkhu (1992) and Strong (2001), form the basis for modern mindfulness-based consciousness studies.",
+        "parent": "subject:consciousness:meditation-contemplative-mind",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-3be3e7378b351a86",
+        "url": "https://en.wikipedia.org/wiki/The_Buddha"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -176308,7 +176442,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "The Last Great American Dynasty",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:taylor-swift",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-48fb14f4bfc0f89c",
@@ -176319,7 +176453,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Seventh Star",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:black-sabbath",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-75212707a52cac67",
@@ -176330,11 +176464,22 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Carl Sagan popularized the dictum \"extraordinary claims require extraordinary evidence,\" known as the Sagan standard, which he applied to evaluating claims of extraterrestrial life",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:extraordinary",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cb061716c1c31073",
         "url": "https://en.wikipedia.org/wiki/Carl_Sagan"
+      },
+      {
+        "id": "scout:odm-9c3d77505e754faf",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Jinn",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9c3d77505e754faf",
+        "url": "https://en.wikipedia.org/wiki/Jinn"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -215567,7 +215712,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Just intonation",
-        "parent": "music",
+        "parent": "subject:music:acoustic-tuning-harmonics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-478b4c0488f6d593",
@@ -215578,7 +215723,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Forensic psychology",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-db8c9c8746ae4434",
@@ -215589,11 +215734,22 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "The frequency-ratio rule for consonance traces back to Pythagorean tuning (6th century BC), where simple integer ratios were considered sacred geometry expressed as sound.",
-        "parent": "music",
+        "parent": "subject:music:acoustic-tuning-harmonics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-ddd75cd60f8cfb2a",
         "url": "https://en.wikipedia.org/wiki/Consonance_and_dissonance"
+      },
+      {
+        "id": "scout:odm-c606d649d9dcd485",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Micro-Intonation and the viola: a study of just intonation, the pythagorean scale and equal temperament in relation to the performance of unaccompanied viola repertoire.",
+        "parent": "subject:music:acoustic-tuning-harmonics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c606d649d9dcd485",
+        "url": "https://doi.org/10.14264/158386"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -222856,6 +223012,17 @@
         "url": "https://doi.org/10.7494/mafe.2008.34.1.53"
       },
       {
+        "id": "scout:odm-ea5da06f22af6e3c",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "‘Extraordinary claims require extraordinary evidence’ − an astronomer explains how much evidence scientists need to claim discoveries like extraterrestrial life",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-ea5da06f22af6e3c",
+        "url": "https://doi.org/10.64628/aai.g4ysfdmnm"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -229119,7 +229286,7 @@
         "corpus": "sigil",
         "kind": "scout-fact",
         "name": "The modern flying saucer concept traces to Kenneth Arnold's June 24, 1947 UFO sighting near Mount Rainier, Washington, which generated widespread pop-culture coverage and inspired ",
-        "parent": "sigil",
+        "parent": "subject:sigil:cinema-tv-mythic-motifs",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c6f937835dab8bf8",
@@ -253858,7 +254025,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Jupiter (god)",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-historical-vedic-can-asserts",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2e9de3646d2d8c20",
@@ -253869,7 +254036,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Sirius",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:sirius",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-98a0c632967a9943",
@@ -253880,11 +254047,22 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Aristotle's emphasis on sense perception over innate ideas, developed in his Posterior Analytics (4th century BC), anticipates modern empirical psychology and consciousness researc",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:aristotle",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-fee1ffaff199b880",
         "url": "https://en.wikipedia.org/wiki/Empiricism"
+      },
+      {
+        "id": "scout:odm-deb4d1fca3d8d700",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "'Winged monster' on ancient rock art debunked by scientists",
+        "parent": "subject:ancient-history:winged",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-deb4d1fca3d8d700",
+        "url": "https://doi.org/10.1126/science.aad1668"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -259574,6 +259752,61 @@
         "url": "https://en.wikipedia.org/wiki/Deep_learning"
       },
       {
+        "id": "scout:odm-c7a1009bd0c706fb",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "White House Accord on Super Intelligence",
+        "parent": "subject:history:white-house-accord",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c7a1009bd0c706fb",
+        "url": "https://doi.org/10.70777/si.v3i4.18908"
+      },
+      {
+        "id": "scout:odm-43b55abb5761cb9b",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Cataldo Amodei",
+        "parent": "subject:history:cataldo-amodei",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-43b55abb5761cb9b",
+        "url": "https://en.wikipedia.org/wiki/Cataldo_Amodei"
+      },
+      {
+        "id": "scout:odm-548c45a08ecc4a60",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "OpenAI",
+        "parent": "subject:history:openai-employees",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-548c45a08ecc4a60",
+        "url": "https://en.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "id": "scout:odm-75921f127a528cbf",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "University of California, Santa Cruz",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-75921f127a528cbf",
+        "url": "https://en.wikipedia.org/wiki/University_of_California%2C_Santa_Cruz"
+      },
+      {
+        "id": "scout:odm-94bbe6381d1f0129",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "AI alignment",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-94bbe6381d1f0129",
+        "url": "https://en.wikipedia.org/wiki/AI_alignment"
+      },
+      {
         "id": "scout:orfree-00b983f2b639e3e8",
         "corpus": "high-strangeness",
         "kind": "scout-fact",
@@ -263191,6 +263424,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-62fcec6c0c72ccda",
         "url": "https://doi.org/10.18653/v1/2025.gebnlp-1.33"
+      },
+      {
+        "id": "scout:odm-3a2eb2c207c466aa",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Fads and Fallacies in the Name of Science",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-3a2eb2c207c466aa",
+        "url": "https://en.wikipedia.org/wiki/Fads_and_Fallacies_in_the_Name_of_Science"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -269240,7 +269484,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sacred-geometry) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sacred-geometry) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b119d989830d4190",
           "corpus_web.db · web_scout_facts · orfree-a91d2cddf18a69b6",
@@ -269249,7 +269493,7 @@
           "corpus_web.db · web_scout_facts · orfree-ca96610b5889b073",
           "corpus_web.db · web_scout_facts · orfree-d9bf46df0f5ef85c"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L385",
@@ -278407,7 +278651,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a221637fa9aa724e",
           "corpus_web.db · web_scout_facts · orfree-1adfad9d0090e1d3",
@@ -278416,7 +278660,7 @@
           "corpus_web.db · web_scout_facts · orfree-778a7df41406c162",
           "corpus_web.db · web_scout_facts · orfree-ea3b8cbb95c071dd"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L979",
@@ -329965,6 +330209,51 @@
           "corpus_web.db · web_scout_facts · orfree-abcee633c18381f4"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4394",
+        "a": "subject:ancient-history:aristotle",
+        "b": "subject:consciousness:neuroscience-brain-perce-brain-s",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:700d428f3cd04d9e",
+          "corpus_web.db · web_scout_facts · orfree-fee1ffaff199b880"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4395",
+        "a": "subject:high-strangeness:white-house-plumbers",
+        "b": "subject:history:white-house-accord",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:12491a4ffe773876",
+          "corpus_web.db · web_scout_facts · orfree-189fe61a34e14c09"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4396",
+        "a": "subject:ancient-history:winged",
+        "b": "subject:science:figure",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:857b43981c9a28ad",
+          "corpus_web.db · web_scout_facts · odm-deb4d1fca3d8d700"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -330072,15 +330361,15 @@
   },
   "living_doctrine": {
     "subjects": 6908,
-    "micro_corpora": 1248,
+    "micro_corpora": 1251,
     "sub_corpora": 331,
-    "micro_corpora_promoted": 1536,
+    "micro_corpora_promoted": 1539,
     "sub_corpora_spawned": 316,
     "topic_splits": 734,
-    "cross_corpus_edges": 4328,
-    "cross_corpus_edges_candidate": 4320,
+    "cross_corpus_edges": 4333,
+    "cross_corpus_edges_candidate": 4325,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-27T06:54:52Z"
+    "last_growth_at": "2026-12-27T07:24:59Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -330089,323 +330378,147 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8281,
-    "graded_scout_fact_nodes_added": 9204,
-    "graded_scout_fact_nodes_nested": 9180,
-    "living_collision_links_added": 4270,
+    "living_doctrine_nodes_added": 8284,
+    "graded_scout_fact_nodes_added": 9215,
+    "graded_scout_fact_nodes_nested": 9202,
+    "living_collision_links_added": 4275,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-27 2:00 AM ET",
-    "previous_snapshot_et": "2026-12-27 1:30 AM ET",
-    "next_scheduled_et": "2026-12-27 2:30 AM ET",
+    "last_pulse_et": "2026-12-27 2:30 AM ET",
+    "previous_snapshot_et": "2026-12-27 2:00 AM ET",
+    "next_scheduled_et": "2026-12-27 3:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 6,
-      "new_sub_nodes": 36,
+      "new_bridges": 3,
+      "new_sub_nodes": 14,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 43,
-      "new_subjects": 4,
-      "micro_corpora_promoted": 1,
+      "total_changes": 18,
+      "new_subjects": 3,
+      "micro_corpora_promoted": 3,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 6
+      "cross_corpus_edges": 5
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:the-candidate",
-        "label": "The & Candidate",
+        "id": "node:subject:history:white-house-accord",
+        "label": "White House Accord",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:natufian",
-        "label": "Natufian",
+        "id": "node:subject:history:cataldo-amodei",
+        "label": "Cataldo Amodei",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:genuine-cross-corpus",
-        "label": "Genuine & Cross-Corpus",
+        "id": "node:subject:history:openai-employees",
+        "label": "Openai & Employees",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:circle",
-        "label": "Circle",
+        "id": "node:scout:orfree-3be3e7378b351a86",
+        "label": "The Buddha's teachings on consciousness and meditation, as cited by Ñāṇamoli Bhikkhu (1992) and Strong (2001), form the basis for modern mindfulness-based consciousness studies.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c297d5ed4e35bf9c",
-        "label": "Pontifical Academy of Sciences and Social Sciences",
+        "id": "node:scout:odm-9c3d77505e754faf",
+        "label": "Jinn",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-74bad3fd29fdf199",
-        "label": "Neuro-symbolic AI",
+        "id": "node:scout:odm-c606d649d9dcd485",
+        "label": "Micro-Intonation and the viola: a study of just intonation, the pythagorean scale and equal temperament in relation to the performance of unaccompanied viola repertoire.",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-cb0e69d70029d9a9",
-        "label": "No genuine cross-corpus collision found.",
+        "id": "node:scout:odm-ea5da06f22af6e3c",
+        "label": "‘Extraordinary claims require extraordinary evidence’ − an astronomer explains how much evidence scientists need to claim discoveries like extraterrestrial life",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-48fb14f4bfc0f89c",
-        "label": "The Last Great American Dynasty",
+        "id": "node:scout:odm-deb4d1fca3d8d700",
+        "label": "'Winged monster' on ancient rock art debunked by scientists",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-75212707a52cac67",
-        "label": "Seventh Star",
+        "id": "node:scout:odm-c7a1009bd0c706fb",
+        "label": "White House Accord on Super Intelligence",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-cb061716c1c31073",
-        "label": "Carl Sagan popularized the dictum \"extraordinary claims require extraordinary evidence,\" known as the Sagan standard, which he applied to evaluating claims of extraterrestrial life",
+        "id": "node:scout:odm-43b55abb5761cb9b",
+        "label": "Cataldo Amodei",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2c67b91c76ff7486",
-        "label": "Speleothem growth phases in the central Eastern Desert of Egypt reveal enhanced humidity throughout MIS 5",
+        "id": "node:scout:odm-548c45a08ecc4a60",
+        "label": "OpenAI",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-8b3f6b81e9fd4087",
-        "label": "Speleothem growth phases in the central Eastern Desert of Egypt reveal enhanced humidity throughout MIS 5",
+        "id": "node:scout:odm-75921f127a528cbf",
+        "label": "University of California, Santa Cruz",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-9180a42599a4dfdd",
-        "label": "The Mesopotamian myth of Inanna's descent to the underworld, documented in cuneiform tablets from the Old Babylonian period (c. 1800 BCE), describes a journey through seven gates w",
+        "id": "node:scout:odm-94bbe6381d1f0129",
+        "label": "AI alignment",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-a882d0da2206a2ce",
-        "label": "The Hebrew description of Leviathan as a sea serpent with 'scales' and 'rows of shields' has been compared to the biological description of the extinct marine reptile *Mosasaurus* ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-abcee633c18381f4",
-        "label": "The Saint Martial school's 12th-century Aquitanian polyphony preserves one of the earliest sources for the 'do-' intonation formula, linking medieval liturgical music to the ancien",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d833a212886ae982",
-        "label": "Circle of fifths",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-478b4c0488f6d593",
-        "label": "Just intonation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-db8c9c8746ae4434",
-        "label": "Forensic psychology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-ddd75cd60f8cfb2a",
-        "label": "The frequency-ratio rule for consonance traces back to Pythagorean tuning (6th century BC), where simple integer ratios were considered sacred geometry expressed as sound.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c6f937835dab8bf8",
-        "label": "The modern flying saucer concept traces to Kenneth Arnold's June 24, 1947 UFO sighting near Mount Rainier, Washington, which generated widespread pop-culture coverage and inspired ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a0383774037be601",
-        "label": "Natufian culture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cf2394d95336acd6",
-        "label": "The Isis cult was established in the Roman Empire, with a temple dedicated to Isis at Pompeii before its destruction in 79 CE, linking Egyptian deity worship to Roman occult practi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8818b75c60a72ec1",
-        "label": "A Unity 3D script calculates solar alignment at the Neolithic Ggantija temple complex on Gozo, connecting ancient temple orientation to sacred-geometry modeling.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a2dc22a051be0dfc",
-        "label": "The Piacenza liver, a 1st or 2nd century CE bronze model of a sheep's liver divided into 40 cells inscribed with Etruscan god names such as Tinia, Uni, and Leinth, is used in Etrus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-b6436ef29fb51d41",
-        "label": "Sethlans, the Etruscan god of fire and the forge, is notably absent from the named deities inscribed on the bronze Piacenza liver (1st or 2nd century CE), despite his equivalence t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2e9de3646d2d8c20",
-        "label": "Jupiter (god)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-98a0c632967a9943",
-        "label": "Sirius",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fee1ffaff199b880",
-        "label": "Aristotle's emphasis on sense perception over innate ideas, developed in his Posterior Analytics (4th century BC), anticipates modern empirical psychology and consciousness researc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-faeed3ec0fe7ee1e",
-        "label": "The alignment of the Great Pyramid of Giza with true north, constructed c. 2560 BCE, demonstrates an architectural application of sacred geometry that predates and likely influence",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-143dd0d6c34c448e",
-        "label": "The 1",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7f166bff72e25e72",
-        "label": "1958",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ad55954721ee3821",
-        "label": "Pinkster: Afro-Dutch Syncretization in New York City and the Hudson Valley",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9fa3de2f5d95140b",
-        "label": "Deep learning models trained on spectral data from Mnajdra Megalithic Temples can detect micro-acoustic resonances linked to solar alignment events, corroborating ancient-history c",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-b26bdd159f8a6a65",
-        "label": "No genuine cross-corpus collision found.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-17d80c9e2e2037ac",
-        "label": "Francisco Franco",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-62fcec6c0c72ccda",
-        "label": "Disentangling Biased Representations: A Causal Intervention Framework for Fairer NLP Models",
+        "id": "node:scout:odm-3a2eb2c207c466aa",
+        "label": "Fads and Fallacies in the Name of Science",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:occult:the-temple|cross-corpus collision",
+        "id": "link:subject:ancient-history:aristotle|subject:consciousness:neuroscience-brain-perce-brain-s|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -330413,7 +330526,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:vedic-hindu-cosmology|subject:sacred-geometry:the-old-testament|cross-corpus collision",
+        "id": "link:subject:high-strangeness:white-house-plumbers|subject:history:white-house-accord|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -330421,31 +330534,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:history:historical-anomalies-cycles|subject:ancient-history:mnajdra|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-etruscan|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:deep-history:the-church-committee|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:sacred-chant-ritual-music|subject:ancient-history:the-earliest|cross-corpus collision",
+        "id": "link:subject:ancient-history:winged|subject:science:figure|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -330455,55 +330544,30 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 28886,
-        "to": 28941
+        "from": 28941,
+        "to": 28965
       }
     ],
     "changed_ids": [
-      "node:subject:history:the-candidate",
-      "node:subject:ancient-history:natufian",
-      "node:subject:history:genuine-cross-corpus",
-      "node:subject:music:circle",
-      "node:scout:odm-c297d5ed4e35bf9c",
-      "node:scout:odm-74bad3fd29fdf199",
-      "node:scout:orfree-cb0e69d70029d9a9",
-      "node:scout:odm-48fb14f4bfc0f89c",
-      "node:scout:odm-75212707a52cac67",
-      "node:scout:orfree-cb061716c1c31073",
-      "node:scout:odm-2c67b91c76ff7486",
-      "node:scout:odm-8b3f6b81e9fd4087",
-      "node:scout:orfree-9180a42599a4dfdd",
-      "node:scout:orfree-a882d0da2206a2ce",
-      "node:scout:orfree-abcee633c18381f4",
-      "node:scout:odm-d833a212886ae982",
-      "node:scout:odm-478b4c0488f6d593",
-      "node:scout:odm-db8c9c8746ae4434",
-      "node:scout:orfree-ddd75cd60f8cfb2a",
-      "node:scout:orfree-c6f937835dab8bf8",
-      "node:scout:odm-a0383774037be601",
-      "node:scout:orfree-cf2394d95336acd6",
-      "node:scout:orfree-8818b75c60a72ec1",
-      "node:scout:orfree-a2dc22a051be0dfc",
-      "node:scout:orfree-b6436ef29fb51d41",
-      "node:scout:odm-2e9de3646d2d8c20",
-      "node:scout:odm-98a0c632967a9943",
-      "node:scout:orfree-fee1ffaff199b880",
-      "node:scout:orfree-faeed3ec0fe7ee1e",
-      "node:scout:odm-143dd0d6c34c448e",
-      "node:scout:odm-7f166bff72e25e72",
-      "node:scout:odm-ad55954721ee3821",
-      "node:scout:orfree-9fa3de2f5d95140b",
-      "node:scout:orfree-b26bdd159f8a6a65",
-      "node:scout:odm-17d80c9e2e2037ac",
-      "node:scout:odm-62fcec6c0c72ccda",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:occult:the-temple|cross-corpus collision",
-      "link:subject:religion:vedic-hindu-cosmology|subject:sacred-geometry:the-old-testament|cross-corpus collision",
-      "link:subject:history:historical-anomalies-cycles|subject:ancient-history:mnajdra|cross-corpus collision",
-      "link:subject:ancient-history:the-etruscan|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:religion:kabbalah-jewish-mysticism|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|subject:ancient-history:the-earliest|cross-corpus collision"
+      "node:subject:history:white-house-accord",
+      "node:subject:history:cataldo-amodei",
+      "node:subject:history:openai-employees",
+      "node:scout:orfree-3be3e7378b351a86",
+      "node:scout:odm-9c3d77505e754faf",
+      "node:scout:odm-c606d649d9dcd485",
+      "node:scout:odm-ea5da06f22af6e3c",
+      "node:scout:odm-deb4d1fca3d8d700",
+      "node:scout:odm-c7a1009bd0c706fb",
+      "node:scout:odm-43b55abb5761cb9b",
+      "node:scout:odm-548c45a08ecc4a60",
+      "node:scout:odm-75921f127a528cbf",
+      "node:scout:odm-94bbe6381d1f0129",
+      "node:scout:odm-3a2eb2c207c466aa",
+      "link:subject:ancient-history:aristotle|subject:consciousness:neuroscience-brain-perce-brain-s|cross-corpus collision",
+      "link:subject:high-strangeness:white-house-plumbers|subject:history:white-house-accord|cross-corpus collision",
+      "link:subject:ancient-history:winged|subject:science:figure|cross-corpus collision"
     ],
-    "note": "43 real change(s) since the previous snapshot.",
+    "note": "18 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
