@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-27T07:30:05Z",
-  "generated_at_et": "2026-12-27 2:30 AM ET",
+  "generated_at_utc": "2026-12-27T08:00:30Z",
+  "generated_at_et": "2026-12-27 3:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b0ff10f6bf9756eed2da77028099deab35e08a9814350f501f736cf731b07bab",
+    "corpus_web.db": "8b113f243e93377347092d10dd1fafb0e161ee3cb1def1b7b125d74ccc075a71",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1400
+      "candidates_targeted": 1407
     },
     {
       "id": "history",
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 615
+          "value": 616
         },
         {
           "label": "Drill-down nodes",
-          "value": 762
+          "value": 764
         }
       ],
       "candidates_targeted": 2381
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 675
+          "value": 676
         },
         {
           "label": "Drill-down nodes",
-          "value": 815
+          "value": 817
         }
       ],
       "candidates_targeted": 2555
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 28965,
-    "web_candidates_ungraded": 9681,
+    "web_candidates_total": 28972,
+    "web_candidates_ungraded": 9561,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 823,
       "openrouter_free_intake": 7212,
-      "oracle_discovery_mission": 12384,
+      "oracle_discovery_mission": 12391,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1762,7 +1762,7 @@
       "unassigned": 1148,
       "music": 3111,
       "sigil": 1462,
-      "science": 1400,
+      "science": 1407,
       "silas": 38,
       "half-life": 896,
       "religion": 3817,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 1991
     },
-    "web_candidates_latest_ingest_utc": "2026-12-27T07:28:46Z",
-    "web_scout_facts_total": 9223,
-    "web_scout_facts_graded": 9222,
+    "web_candidates_latest_ingest_utc": "2026-12-27T07:53:52Z",
+    "web_scout_facts_total": 9228,
+    "web_scout_facts_graded": 9227,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -94424,9 +94424,109 @@
       "graded_at": "2026-12-27T07:16:07Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Jinn"
+    },
+    {
+      "id": "bcnd-f1b6aea0a3ebfabf",
+      "title": "Wikipedia '4:44 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:35:16Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/4%3A44_Tour"
+    },
+    {
+      "id": "odm-41809cbb959985d6",
+      "title": "Eanswith",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:46:38Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eanswith"
+    },
+    {
+      "id": "odm-c3e695bb048ecdc5",
+      "title": "Catholic Church in the Netherlands",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:46:38Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Catholic_Church_in_the_Netherlands"
+    },
+    {
+      "id": "odm-d40108ab9b633a22",
+      "title": "Jonathan Pila",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T07:46:38Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Pila"
+    },
+    {
+      "id": "bcnd-06f405da99b36cdc",
+      "title": "Hop-2 bridge 'Max Martin' links to 'Emergence' on Wikipedia: If Luke is the Skywalker of pop songcraft, Max is the Obi-Wan: the reclusive master. ...The vital spark in the musical emergence of Dr.",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T07:53:19Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Max_Martin"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-eb740701c88741cc",
+      "title": "Extraordinary claims require extraordinary evidence",
+      "url": "https://en.wikipedia.org/wiki/Extraordinary_claims_require_extraordinary_evidence",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:53:52Z"
+    },
+    {
+      "id": "odm-c060e999d10a7010",
+      "title": "APPENDIX B.",
+      "url": "https://doi.org/10.2307/jj.3385990.17",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:53:52Z"
+    },
+    {
+      "id": "odm-ffd3fe4ccf6575a0",
+      "title": "The Search for Extraterrestrial Life",
+      "url": "https://doi.org/10.1038/scientificamerican1094-92",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:53:52Z"
+    },
+    {
+      "id": "odm-9587479290b70bf7",
+      "title": "‘Extraordinary claims require extraordinary evidence’ − an astronomer explains how much evidence scientists need to claim discoveries like extraterrestrial life",
+      "url": "https://doi.org/10.64628/aai.g4ysfdmnm",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:53:52Z"
+    },
+    {
+      "id": "odm-40d681de4874543b",
+      "title": "The Evidentiary Threshold in Establishing Concerted Practices in South African Competition Law: Comparative and Normative Analysis with International Law Standards -Ofentse Ntsane",
+      "url": "https://doi.org/10.2139/ssrn.5073229",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T07:53:52Z"
+    },
     {
       "id": "odm-c3e695bb048ecdc5",
       "title": "Catholic Church in the Netherlands",
@@ -94626,76 +94726,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-2df0468d038e1e7d",
-      "title": "Incense offering in rabbinic literature",
-      "url": "https://en.wikipedia.org/wiki/Incense_offering_in_rabbinic_literature",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-9deaf51dc89859c9",
-      "title": "Foreword",
-      "url": "https://doi.org/10.2307/j.ctt1fzhdx8.4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-c922e7e29ef339d0",
-      "title": "References",
-      "url": "https://doi.org/10.2307/j.ctt1fzhdx8.17",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-6f25ea67361291c0",
-      "title": "Mass surveillance in the United States",
-      "url": "https://en.wikipedia.org/wiki/Mass_surveillance_in_the_United_States",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-75921f127a528cbf",
-      "title": "University of California, Santa Cruz",
-      "url": "https://en.wikipedia.org/wiki/University_of_California%2C_Santa_Cruz",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-c24d3c30dbc7af70",
-      "title": "Amodei, Cataldo",
-      "url": "https://doi.org/10.1093/gmo/9781561592630.article.00809",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
-    },
-    {
-      "id": "odm-47f7067fdc5f7d3b",
-      "title": "‘Buttergate’ debunked: No evidence butter is harder due to palm supplements for cows",
-      "url": "https://doi.org/10.64628/aam.d7ruwxdc4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T06:58:32Z"
     }
   ],
   "discovery_engine": {
@@ -94735,23 +94765,23 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13592,
-      "cells": 1099,
-      "links": 4326,
-      "cross_links": 4232,
+      "nodes": 13600,
+      "cells": 1102,
+      "links": 4327,
+      "cross_links": 4233,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4228
+        "CANDIDATE": 4229
       },
       "by_corpus": {
         "silas": 222,
         "science": 928,
         "history": 398,
-        "music": 1756,
-        "sigil": 865,
+        "music": 1759,
+        "sigil": 866,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
@@ -94759,10 +94789,10 @@
         "conspiracy": 85,
         "religion": 1647,
         "occult": 1381,
-        "consciousness": 762,
+        "consciousness": 764,
         "ancient-history": 1476,
         "uap-strangeness": 507,
-        "apocrypha-myth": 815,
+        "apocrypha-myth": 817,
         "sacred-geometry": 423,
         "deep-history": 535
       }
@@ -95296,7 +95326,8 @@
           "subject:music:tempel-anneke",
           "subject:music:tomb",
           "subject:music:wuxing",
-          "subject:music:circle"
+          "subject:music:circle",
+          "subject:music:catholic-church"
         ]
       },
       {
@@ -125010,7 +125041,8 @@
           "subject:consciousness:review",
           "subject:consciousness:towards",
           "subject:consciousness:allen",
-          "subject:consciousness:miniaturized-highly"
+          "subject:consciousness:miniaturized-highly",
+          "subject:consciousness:jonathan-pila"
         ]
       },
       {
@@ -125405,7 +125437,8 @@
           "subject:apocrypha-myth:planet-caravan",
           "subject:apocrypha-myth:ray-charles",
           "subject:apocrypha-myth:computing-war-narratives",
-          "subject:apocrypha-myth:roswell"
+          "subject:apocrypha-myth:roswell",
+          "subject:apocrypha-myth:eanswith"
         ]
       },
       {
@@ -130346,7 +130379,8 @@
           "scout:bcnd-0b1499e6969543ac",
           "scout:bcnd-1bbdcb3b83922cd0",
           "scout:bcnd-88bc961ffc2b6e67",
-          "scout:odm-d0e90c4cd3cedb71"
+          "scout:odm-d0e90c4cd3cedb71",
+          "scout:bcnd-f1b6aea0a3ebfabf"
         ]
       },
       {
@@ -144376,7 +144410,8 @@
           "scout:bcnd-b419f7fed8919aec",
           "scout:bcnd-e11e4c93bfdc9f8e",
           "scout:bcnd-f6599c0ffb3d2000",
-          "scout:bcnd-008db6f47a60ce56"
+          "scout:bcnd-008db6f47a60ce56",
+          "scout:bcnd-06f405da99b36cdc"
         ]
       },
       {
@@ -162292,6 +162327,42 @@
         ]
       },
       {
+        "id": "subject:apocrypha-myth:eanswith",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Eanswith",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:eanswith",
+        "children": [
+          "scout:odm-41809cbb959985d6"
+        ]
+      },
+      {
+        "id": "subject:music:catholic-church",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Catholic Church",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:catholic-church",
+        "children": [
+          "scout:odm-c3e695bb048ecdc5"
+        ]
+      },
+      {
+        "id": "subject:consciousness:jonathan-pila",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Jonathan Pila",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:jonathan-pila",
+        "children": [
+          "scout:odm-d40108ab9b633a22"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -169055,6 +169126,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-3be3e7378b351a86",
         "url": "https://en.wikipedia.org/wiki/The_Buddha"
+      },
+      {
+        "id": "scout:odm-d40108ab9b633a22",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Jonathan Pila",
+        "parent": "subject:consciousness:jonathan-pila",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d40108ab9b633a22",
+        "url": "https://en.wikipedia.org/wiki/Jonathan_Pila"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -176480,6 +176562,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-9c3d77505e754faf",
         "url": "https://en.wikipedia.org/wiki/Jinn"
+      },
+      {
+        "id": "scout:odm-41809cbb959985d6",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Eanswith",
+        "parent": "subject:apocrypha-myth:eanswith",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-41809cbb959985d6",
+        "url": "https://en.wikipedia.org/wiki/Eanswith"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -215752,6 +215845,28 @@
         "url": "https://doi.org/10.14264/158386"
       },
       {
+        "id": "scout:bcnd-f1b6aea0a3ebfabf",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia '4:44 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-f1b6aea0a3ebfabf",
+        "url": "https://en.wikipedia.org/wiki/4%3A44_Tour"
+      },
+      {
+        "id": "scout:odm-c3e695bb048ecdc5",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Catholic Church in the Netherlands",
+        "parent": "subject:music:catholic-church",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c3e695bb048ecdc5",
+        "url": "https://en.wikipedia.org/wiki/Catholic_Church_in_the_Netherlands"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -229291,6 +229406,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c6f937835dab8bf8",
         "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:bcnd-06f405da99b36cdc",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Max Martin' links to 'Emergence' on Wikipedia: If Luke is the Skywalker of pop songcraft, Max is the Obi-Wan: the reclusive master. ...The vital spark in the musical ",
+        "parent": "subject:sigil:the-wormhole-bridge-number",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-06f405da99b36cdc",
+        "url": "https://en.wikipedia.org/wiki/Max_Martin"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -323395,13 +323521,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:cd57c3e6c40abb28",
           "corpus_web.db · web_scout_facts · bcnd-9cecd6a4bff65dd7",
-          "corpus_web.db · web_scout_facts · bcnd-af3ee589b19dab02"
+          "corpus_web.db · web_scout_facts · bcnd-af3ee589b19dab02",
+          "corpus_web.db · web_scout_facts · bcnd-f1b6aea0a3ebfabf"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3878",
@@ -330254,6 +330381,21 @@
           "corpus_web.db · web_scout_facts · odm-deb4d1fca3d8d700"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4398",
+        "a": "subject:sigil:the-wormhole-bridge-number",
+        "b": "subject:science:wikipedia-bridge-emergence",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c34b7a0010c0d980",
+          "corpus_web.db · web_scout_facts · bcnd-06f405da99b36cdc"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -330360,16 +330502,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6908,
+    "subjects": 6911,
     "micro_corpora": 1251,
     "sub_corpora": 331,
     "micro_corpora_promoted": 1539,
     "sub_corpora_spawned": 316,
     "topic_splits": 734,
-    "cross_corpus_edges": 4333,
-    "cross_corpus_edges_candidate": 4325,
+    "cross_corpus_edges": 4334,
+    "cross_corpus_edges_candidate": 4326,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-27T07:24:59Z"
+    "last_growth_at": "2026-12-27T07:55:05Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -330378,163 +330520,99 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8284,
-    "graded_scout_fact_nodes_added": 9215,
-    "graded_scout_fact_nodes_nested": 9202,
-    "living_collision_links_added": 4275,
+    "living_doctrine_nodes_added": 8287,
+    "graded_scout_fact_nodes_added": 9220,
+    "graded_scout_fact_nodes_nested": 9207,
+    "living_collision_links_added": 4276,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-27 2:30 AM ET",
-    "previous_snapshot_et": "2026-12-27 2:00 AM ET",
-    "next_scheduled_et": "2026-12-27 3:00 AM ET",
+    "last_pulse_et": "2026-12-27 3:00 AM ET",
+    "previous_snapshot_et": "2026-12-27 2:30 AM ET",
+    "next_scheduled_et": "2026-12-27 3:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 14,
+      "new_bridges": 1,
+      "new_sub_nodes": 8,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 18,
+      "total_changes": 10,
       "new_subjects": 3,
-      "micro_corpora_promoted": 3,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 5
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:white-house-accord",
-        "label": "White House Accord",
+        "id": "node:subject:apocrypha-myth:eanswith",
+        "label": "Eanswith",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:cataldo-amodei",
-        "label": "Cataldo Amodei",
+        "id": "node:subject:music:catholic-church",
+        "label": "Catholic Church",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:openai-employees",
-        "label": "Openai & Employees",
+        "id": "node:subject:consciousness:jonathan-pila",
+        "label": "Jonathan Pila",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3be3e7378b351a86",
-        "label": "The Buddha's teachings on consciousness and meditation, as cited by Ñāṇamoli Bhikkhu (1992) and Strong (2001), form the basis for modern mindfulness-based consciousness studies.",
+        "id": "node:scout:odm-d40108ab9b633a22",
+        "label": "Jonathan Pila",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-9c3d77505e754faf",
-        "label": "Jinn",
+        "id": "node:scout:odm-41809cbb959985d6",
+        "label": "Eanswith",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c606d649d9dcd485",
-        "label": "Micro-Intonation and the viola: a study of just intonation, the pythagorean scale and equal temperament in relation to the performance of unaccompanied viola repertoire.",
+        "id": "node:scout:bcnd-f1b6aea0a3ebfabf",
+        "label": "Wikipedia '4:44 Tour' (linked from 'Jay-Z') lists/links 'Beyoncé'",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-ea5da06f22af6e3c",
-        "label": "‘Extraordinary claims require extraordinary evidence’ − an astronomer explains how much evidence scientists need to claim discoveries like extraterrestrial life",
+        "id": "node:scout:odm-c3e695bb048ecdc5",
+        "label": "Catholic Church in the Netherlands",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-deb4d1fca3d8d700",
-        "label": "'Winged monster' on ancient rock art debunked by scientists",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c7a1009bd0c706fb",
-        "label": "White House Accord on Super Intelligence",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-43b55abb5761cb9b",
-        "label": "Cataldo Amodei",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-548c45a08ecc4a60",
-        "label": "OpenAI",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-75921f127a528cbf",
-        "label": "University of California, Santa Cruz",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-94bbe6381d1f0129",
-        "label": "AI alignment",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-3a2eb2c207c466aa",
-        "label": "Fads and Fallacies in the Name of Science",
+        "id": "node:scout:bcnd-06f405da99b36cdc",
+        "label": "Hop-2 bridge 'Max Martin' links to 'Emergence' on Wikipedia: If Luke is the Skywalker of pop songcraft, Max is the Obi-Wan: the reclusive master. ...The vital spark in the musical ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:aristotle|subject:consciousness:neuroscience-brain-perce-brain-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:white-house-plumbers|subject:history:white-house-accord|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:winged|subject:science:figure|cross-corpus collision",
+        "id": "link:subject:sigil:the-wormhole-bridge-number|subject:science:wikipedia-bridge-emergence|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -330544,30 +330622,22 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 28941,
-        "to": 28965
+        "from": 28965,
+        "to": 28972
       }
     ],
     "changed_ids": [
-      "node:subject:history:white-house-accord",
-      "node:subject:history:cataldo-amodei",
-      "node:subject:history:openai-employees",
-      "node:scout:orfree-3be3e7378b351a86",
-      "node:scout:odm-9c3d77505e754faf",
-      "node:scout:odm-c606d649d9dcd485",
-      "node:scout:odm-ea5da06f22af6e3c",
-      "node:scout:odm-deb4d1fca3d8d700",
-      "node:scout:odm-c7a1009bd0c706fb",
-      "node:scout:odm-43b55abb5761cb9b",
-      "node:scout:odm-548c45a08ecc4a60",
-      "node:scout:odm-75921f127a528cbf",
-      "node:scout:odm-94bbe6381d1f0129",
-      "node:scout:odm-3a2eb2c207c466aa",
-      "link:subject:ancient-history:aristotle|subject:consciousness:neuroscience-brain-perce-brain-s|cross-corpus collision",
-      "link:subject:high-strangeness:white-house-plumbers|subject:history:white-house-accord|cross-corpus collision",
-      "link:subject:ancient-history:winged|subject:science:figure|cross-corpus collision"
+      "node:subject:apocrypha-myth:eanswith",
+      "node:subject:music:catholic-church",
+      "node:subject:consciousness:jonathan-pila",
+      "node:scout:odm-d40108ab9b633a22",
+      "node:scout:odm-41809cbb959985d6",
+      "node:scout:bcnd-f1b6aea0a3ebfabf",
+      "node:scout:odm-c3e695bb048ecdc5",
+      "node:scout:bcnd-06f405da99b36cdc",
+      "link:subject:sigil:the-wormhole-bridge-number|subject:science:wikipedia-bridge-emergence|cross-corpus collision"
     ],
-    "note": "18 real change(s) since the previous snapshot.",
+    "note": "10 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
