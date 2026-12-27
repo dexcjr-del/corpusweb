@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-27T11:00:16Z",
-  "generated_at_et": "2026-12-27 6:00 AM ET",
+  "generated_at_utc": "2026-12-27T11:30:25Z",
+  "generated_at_et": "2026-12-27 6:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "36321ddf13bc0b779084a05b0b75b79b7138e2aac79201b7c28b4478f415c3c6",
+    "corpus_web.db": "b2790ee060e684e109f27d963a38133ed989aa6227abe92d92e81bb6b72f6c72",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 933
+      "candidates_targeted": 941
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 3119
+      "candidates_targeted": 3123
     },
     {
       "id": "sigil",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 331
+          "value": 332
         },
         {
           "label": "Drill-down nodes",
-          "value": 707
+          "value": 710
         }
       ],
       "candidates_targeted": 0
@@ -493,7 +493,7 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 431
+          "value": 432
         },
         {
           "label": "Drill-down nodes",
@@ -512,14 +512,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 696
+          "value": 701
         },
         {
           "label": "Drill-down nodes",
-          "value": 842
+          "value": 850
         }
       ],
-      "candidates_targeted": 2611
+      "candidates_targeted": 2629
     },
     {
       "id": "sacred-geometry",
@@ -550,14 +550,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 380
+          "value": 381
         },
         {
           "label": "Drill-down nodes",
-          "value": 542
+          "value": 544
         }
       ],
-      "candidates_targeted": 1543
+      "candidates_targeted": 1547
     }
   ],
   "bridges": [
@@ -1746,33 +1746,33 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 29235,
-    "web_candidates_ungraded": 9723,
+    "web_candidates_total": 29273,
+    "web_candidates_ungraded": 9740,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 6,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 823,
       "openrouter_free_intake": 7285,
-      "oracle_discovery_mission": 12581,
+      "oracle_discovery_mission": 12619,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1148,
-      "music": 3119,
+      "music": 3123,
       "sigil": 1464,
       "science": 1414,
       "silas": 38,
-      "half-life": 933,
+      "half-life": 941,
       "religion": 3824,
       "occult": 2689,
       "technology": 4,
       "consciousness": 2402,
       "ancient-history": 3708,
       "sacred-geometry": 947,
-      "apocrypha-myth": 2611,
-      "deep-history": 1543,
+      "apocrypha-myth": 2629,
+      "deep-history": 1547,
       "uap-strangeness": 684,
       "time": 50,
       "pop": 324,
@@ -1783,11 +1783,11 @@
       "archives": 35,
       "primary": 13,
       "peer-reviewed": 7,
-      "retired-source-archive (routed into topical corpora)": 2021
+      "retired-source-archive (routed into topical corpora)": 2025
     },
-    "web_candidates_latest_ingest_utc": "2026-12-27T10:35:00Z",
-    "web_scout_facts_total": 9319,
-    "web_scout_facts_graded": 9318,
+    "web_candidates_latest_ingest_utc": "2026-12-27T11:00:15Z",
+    "web_scout_facts_total": 9328,
+    "web_scout_facts_graded": 9327,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -95387,9 +95387,320 @@
       "graded_at": "2026-12-27T10:59:14Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/History_of_Twitter"
+    },
+    {
+      "id": "odm-0f0cf3fa5cbda492",
+      "title": "UFO reports and atomic sites",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-27T11:09:18Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/UFO_reports_and_atomic_sites"
+    },
+    {
+      "id": "odm-fdadbe4913f606b7",
+      "title": "Coney Island (Taylor Swift song)",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:14:22Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Coney_Island_%28Taylor_Swift_song%29"
+    },
+    {
+      "id": "odm-0b35fb73da19fbce",
+      "title": "Chariots of the Gods?",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Chariots_of_the_Gods%3F"
+    },
+    {
+      "id": "odm-2202815faf58a573",
+      "title": "Herod the Great",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Herod_the_Great"
+    },
+    {
+      "id": "odm-29a47e3180f5d832",
+      "title": "Religious perspectives on Jesus",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Religious_perspectives_on_Jesus",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-72cae77da2d6b63b",
+      "title": "Taylor Swift: The Eras Tour (Taylor's Version) Directed by Sam Wrench. Taylor Swift Productions, 2023. Streaming on Disney+",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s1752196324000476"
+    },
+    {
+      "id": "odm-a613b34b6b486296",
+      "title": "Erich von Däniken",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Erich_von_D%C3%A4niken"
+    },
+    {
+      "id": "odm-bfc02ee1f71b0e10",
+      "title": "Long Story Short (Taylor Swift song)",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Long_Story_Short_%28Taylor_Swift_song%29"
+    },
+    {
+      "id": "odm-e2058a3dc7373121",
+      "title": "Arturo Reghini",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-27T11:23:28Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Arturo_Reghini"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-fdadbe4913f606b7",
+      "title": "Coney Island (Taylor Swift song)",
+      "url": "https://en.wikipedia.org/wiki/Coney_Island_%28Taylor_Swift_song%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-bfc02ee1f71b0e10",
+      "title": "Long Story Short (Taylor Swift song)",
+      "url": "https://en.wikipedia.org/wiki/Long_Story_Short_%28Taylor_Swift_song%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-83aa4c13c9836448",
+      "title": "Disney",
+      "url": "https://doi.org/10.1007/978-1-349-91844-7_20",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-1b2dce3622bda3c7",
+      "title": "RKO and Disney",
+      "url": "https://doi.org/10.1007/978-1-349-91844-7_12",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-66f043a2b7a39d63",
+      "title": "Folklore: The Long Pond Studio Sessions",
+      "url": "https://en.wikipedia.org/wiki/Folklore%3A_The_Long_Pond_Studio_Sessions",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-2b05d6a4457f7919",
+      "title": "Folklore (Taylor Swift album)",
+      "url": "https://en.wikipedia.org/wiki/Folklore_%28Taylor_Swift_album%29",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-72cae77da2d6b63b",
+      "title": "Taylor Swift: The Eras Tour (Taylor's Version) Directed by Sam Wrench. Taylor Swift Productions, 2023. Streaming on Disney+",
+      "url": "https://doi.org/10.1017/s1752196324000476",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-bc20da6429580104",
+      "title": "The Folklore in folklore: the Myth-Making and Legend of Taylor Swift",
+      "url": "https://doi.org/10.63562/3143-3170.1029",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-5dd45e79428d7cf1",
+      "title": "Remembering the future: obituaries of Erich von Däniken",
+      "url": "https://doi.org/10.1080/0048721x.2026.2701768",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-527820f544a10c28",
+      "title": "Deviant ancient histories: Dan Brown, Erich von Däniken and the sociology of historical polemic",
+      "url": "https://doi.org/10.1080/13642520802193247",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-cb06f48a55e3208f",
+      "title": "AI alignment",
+      "url": "https://en.wikipedia.org/wiki/AI_alignment",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-0df2714f0ff34726",
+      "title": "Google DeepMind",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-d52dd8b17bd91bd5",
+      "title": "Dario Amodei Really Needs to Watch South Park",
+      "url": "https://doi.org/10.2139/ssrn.7452961",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-322527bb599dc42a",
+      "title": "Register, Timbre, and Rhetoric in Two Duets by Taylor Swift",
+      "url": "https://doi.org/10.4324/9781003299646-12",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-d9bc4aee77f2e816",
+      "title": "Freemasonry",
+      "url": "https://en.wikipedia.org/wiki/Freemasonry",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-e2058a3dc7373121",
+      "title": "Arturo Reghini",
+      "url": "https://en.wikipedia.org/wiki/Arturo_Reghini",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-22160293267d0776",
+      "title": "« Le Grand Orient est un organisme vivant » Une interview du Grand Maître du Grand Orient Pierre Bertinotti",
+      "url": "https://doi.org/10.3917/huma.349.0006",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-9d1ff4b6dc5da8d5",
+      "title": "The rule of the grand master in Italy",
+      "url": "https://doi.org/10.4324/9781003243724-7",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-a613b34b6b486296",
+      "title": "Erich von Däniken",
+      "url": "https://en.wikipedia.org/wiki/Erich_von_D%C3%A4niken",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-0b35fb73da19fbce",
+      "title": "Chariots of the Gods?",
+      "url": "https://en.wikipedia.org/wiki/Chariots_of_the_Gods%3F",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-9a3bcfa05fce0340",
+      "title": "Remembering the future: obituaries of Erich von Däniken",
+      "url": "https://doi.org/10.1080/0048721x.2026.2701768",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
+    {
+      "id": "odm-407ab24991114b04",
+      "title": "Deviant ancient histories: Dan Brown, Erich von Däniken and the sociology of historical polemic",
+      "url": "https://doi.org/10.1080/13642520802193247",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "apocrypha-myth",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-27T11:00:15Z"
+    },
     {
       "id": "odm-a04320e03926f673",
       "title": "False or misleading statements by Donald Trump (between terms)",
@@ -95473,116 +95784,6 @@
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-27T10:35:00Z",
       "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-ba939a55b04ca17a",
-      "title": "Miracles of the Gods: A Hard Look at the Supernatural",
-      "url": "https://doi.org/10.2307/1573703",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-97df9ba4c4986e3c",
-      "title": "prefigure, v.",
-      "url": "https://doi.org/10.1093/oed/8226495233",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-86e4bf59f3545703",
-      "title": "Buddhism",
-      "url": "https://en.wikipedia.org/wiki/Buddhism",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-cb0e0387db5dacee",
-      "title": "Chapter One. Textual Criticism And Mnemonic Texts",
-      "url": "https://doi.org/10.1163/ej.9789004167773.i-320.15",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-52be0d13821dfac7",
-      "title": "‘Buttergate’ debunked: No evidence butter is harder due to palm supplements for cows",
-      "url": "https://doi.org/10.64628/aam.d7ruwxdc4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "music",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-833ed8dad0b3969d",
-      "title": "Jericho",
-      "url": "https://doi.org/10.1353/ect.2019.0071",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-3b3a3e6dda7c0567",
-      "title": "Jericho",
-      "url": "https://doi.org/10.1163/9789004325159_009",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-5bd8dee8f7c299fa",
-      "title": "Solomon in Islam",
-      "url": "https://en.wikipedia.org/wiki/Solomon_in_Islam",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-9cad3b6f4b544ba1",
-      "title": "Spirit possession",
-      "url": "https://en.wikipedia.org/wiki/Spirit_possession",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-9e0f1fbd6588a51f",
-      "title": "Solomon as a True Exorcist: The Testament of Solomon in Its Cultural Setting",
-      "url": "https://doi.org/10.1163/9789004242913_011",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
-    },
-    {
-      "id": "odm-7a812d21becebd67",
-      "title": "King Solomon in the New Testament and Jewish Tradition",
-      "url": "https://doi.org/10.1163/9789004242913_009",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-27T10:35:00Z"
     }
   ],
   "discovery_engine": {
@@ -95622,36 +95823,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 13711,
-      "cells": 1122,
-      "links": 4356,
-      "cross_links": 4262,
+      "nodes": 13726,
+      "cells": 1127,
+      "links": 4359,
+      "cross_links": 4265,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4258
+        "CANDIDATE": 4261
       },
       "by_corpus": {
         "silas": 222,
         "science": 933,
-        "history": 410,
+        "history": 412,
         "music": 1761,
         "sigil": 870,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 707,
+        "high-strangeness": 710,
         "conspiracy": 85,
         "religion": 1653,
         "occult": 1383,
         "consciousness": 786,
         "ancient-history": 1495,
         "uap-strangeness": 510,
-        "apocrypha-myth": 842,
+        "apocrypha-myth": 850,
         "sacred-geometry": 425,
-        "deep-history": 542
+        "deep-history": 544
       }
     },
     "nodes": [
@@ -96025,8 +96226,7 @@
           "subject:history:cataldo-amodei",
           "subject:history:openai-employees",
           "subject:history:sam-altman",
-          "scout:odm-a04320e03926f673",
-          "scout:odm-ef0bab2b605fc15e"
+          "subject:history:false"
         ]
       },
       {
@@ -125408,6 +125608,7 @@
           "subject:simulation-glitches",
           "high-strangeness:archive-places",
           "subject:high-strangeness:wikipedia",
+          "subject:high-strangeness:religious",
           "subject:high-strangeness:the-candidate",
           "subject:high-strangeness:the-church-committee",
           "subject:high-strangeness:doug-bower",
@@ -125423,7 +125624,6 @@
           "subject:high-strangeness:wikidata",
           "subject:high-strangeness:confessional-uses",
           "subject:high-strangeness:priest-who-appears",
-          "subject:high-strangeness:religious",
           "subject:high-strangeness:oscar-wilde",
           "subject:high-strangeness:technology",
           "subject:high-strangeness:american",
@@ -126315,9 +126515,9 @@
           "subject:apocrypha-myth:holocaust",
           "subject:apocrypha-myth:kurt-cobain",
           "subject:apocrypha-myth:the-beach-boys",
-          "scout:odm-5bd8dee8f7c299fa",
-          "scout:odm-9e0f1fbd6588a51f",
-          "scout:odm-aa60fc61e102c3e5"
+          "subject:apocrypha-myth:university",
+          "subject:apocrypha-myth:chariots",
+          "subject:apocrypha-myth:herod"
         ]
       },
       {
@@ -126526,7 +126726,7 @@
           "subject:deep-history:vikings",
           "subject:deep-history:germanic",
           "subject:deep-history:capitanian",
-          "scout:odm-c04e8fe9d719a838"
+          "subject:deep-history:count"
         ]
       },
       {
@@ -133901,7 +134101,9 @@
           "scout:orfree-c9a9abd2b59cfabb",
           "scout:orfree-d67b8eee9e6e1fb0",
           "scout:orfree-901bc251898da8c3",
-          "scout:orfree-463e0304575ea706"
+          "scout:orfree-463e0304575ea706",
+          "scout:odm-5bd8dee8f7c299fa",
+          "scout:odm-9e0f1fbd6588a51f"
         ]
       },
       {
@@ -135731,7 +135933,8 @@
           "scout:odm-9311e5168d8aed0e",
           "scout:odm-a69aa15c69d21d39",
           "scout:orfree-2c70f5bf3f8d7c71",
-          "scout:orfree-477de286189511c0"
+          "scout:orfree-477de286189511c0",
+          "scout:odm-a613b34b6b486296"
         ]
       },
       {
@@ -137019,7 +137222,9 @@
           "scout:odm-94bbe6381d1f0129",
           "scout:orfree-381170ab8745cb66",
           "scout:odm-c6f374201214ee7a",
-          "scout:odm-49497f717b0f488c"
+          "scout:odm-49497f717b0f488c",
+          "scout:odm-ef0bab2b605fc15e",
+          "scout:odm-72cae77da2d6b63b"
         ]
       },
       {
@@ -138453,6 +138658,21 @@
           "subject:ancient-history:the-old-norse-large-scale",
           "subject:ancient-history:the-old-norse-religion",
           "scout:oalex-a2a799be98586773"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:religious",
+        "corpus": "high-strangeness",
+        "kind": "sub_corpus",
+        "name": "Religious",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:religious",
+        "children": [
+          "subject:high-strangeness:religious-documented",
+          "subject:high-strangeness:religious-academic",
+          "scout:odm-2c75a1b072f0365f",
+          "scout:odm-29a47e3180f5d832"
         ]
       },
       {
@@ -150822,24 +151042,6 @@
         ]
       },
       {
-        "id": "subject:high-strangeness:religious",
-        "corpus": "high-strangeness",
-        "kind": "micro_corpus",
-        "name": "Religious",
-        "parent": "high-strangeness",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:religious",
-        "children": [
-          "scout:odm-5ae619844b8d2b35",
-          "scout:odm-2c75a1b072f0365f",
-          "scout:orfree-0f3645f7b2b374cc",
-          "scout:orfree-763239ef57a4a1db",
-          "scout:orfree-cda666f563a47dec",
-          "scout:odm-b1eabc659888fcf2",
-          "scout:odm-e4e9dcbfa96ef58f"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:oscar-wilde",
         "corpus": "high-strangeness",
         "kind": "micro_corpus",
@@ -151851,7 +152053,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-grand-lodge-italy",
         "children": [
           "scout:bcnd-187e6afd3698655f",
-          "scout:orfree-4e803441fa0915a8"
+          "scout:orfree-4e803441fa0915a8",
+          "scout:odm-e2058a3dc7373121"
         ]
       },
       {
@@ -153704,7 +153907,9 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:taylor-swift",
         "children": [
           "scout:odm-c029e28515de9212",
-          "scout:odm-48fb14f4bfc0f89c"
+          "scout:odm-48fb14f4bfc0f89c",
+          "scout:odm-fdadbe4913f606b7",
+          "scout:odm-bfc02ee1f71b0e10"
         ]
       },
       {
@@ -153842,6 +154047,34 @@
         "children": [
           "scout:odm-7f166bff72e25e72",
           "scout:odm-ad55954721ee3821"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:religious-documented",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "Religious: Documented",
+        "parent": "subject:high-strangeness:religious",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:religious-documented",
+        "children": [
+          "scout:orfree-0f3645f7b2b374cc",
+          "scout:orfree-763239ef57a4a1db",
+          "scout:orfree-cda666f563a47dec",
+          "scout:odm-e4e9dcbfa96ef58f"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:religious-academic",
+        "corpus": "high-strangeness",
+        "kind": "micro_corpus",
+        "name": "Religious: Academic",
+        "parent": "subject:high-strangeness:religious",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:religious-academic",
+        "children": [
+          "scout:odm-5ae619844b8d2b35",
+          "scout:odm-b1eabc659888fcf2"
         ]
       },
       {
@@ -163559,6 +163792,66 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:the-beach-boys",
         "children": [
           "scout:odm-a8eda96e59a36e78"
+        ]
+      },
+      {
+        "id": "subject:history:false",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "False",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:false",
+        "children": [
+          "scout:odm-a04320e03926f673"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:university",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "University",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:university",
+        "children": [
+          "scout:odm-aa60fc61e102c3e5"
+        ]
+      },
+      {
+        "id": "subject:deep-history:count",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Count",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:count",
+        "children": [
+          "scout:odm-c04e8fe9d719a838"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:chariots",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Chariots",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:chariots",
+        "children": [
+          "scout:odm-0b35fb73da19fbce"
+        ]
+      },
+      {
+        "id": "subject:apocrypha-myth:herod",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Herod",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:herod",
+        "children": [
+          "scout:odm-2202815faf58a573"
         ]
       },
       {
@@ -178163,7 +178456,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Solomon in Islam",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-5bd8dee8f7c299fa",
@@ -178174,7 +178467,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Solomon as a True Exorcist: The Testament of Solomon in Its Cultural Setting",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-9e0f1fbd6588a51f",
@@ -178185,11 +178478,66 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "University of Toronto",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:university",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-aa60fc61e102c3e5",
         "url": "https://en.wikipedia.org/wiki/University_of_Toronto"
+      },
+      {
+        "id": "scout:odm-fdadbe4913f606b7",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Coney Island (Taylor Swift song)",
+        "parent": "subject:apocrypha-myth:taylor-swift",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fdadbe4913f606b7",
+        "url": "https://en.wikipedia.org/wiki/Coney_Island_%28Taylor_Swift_song%29"
+      },
+      {
+        "id": "scout:odm-0b35fb73da19fbce",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Chariots of the Gods?",
+        "parent": "subject:apocrypha-myth:chariots",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-0b35fb73da19fbce",
+        "url": "https://en.wikipedia.org/wiki/Chariots_of_the_Gods%3F"
+      },
+      {
+        "id": "scout:odm-2202815faf58a573",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Herod the Great",
+        "parent": "subject:apocrypha-myth:herod",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2202815faf58a573",
+        "url": "https://en.wikipedia.org/wiki/Herod_the_Great"
+      },
+      {
+        "id": "scout:odm-a613b34b6b486296",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Erich von Däniken",
+        "parent": "subject:apocrypha-myth:classical-norse-celtic-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a613b34b6b486296",
+        "url": "https://en.wikipedia.org/wiki/Erich_von_D%C3%A4niken"
+      },
+      {
+        "id": "scout:odm-bfc02ee1f71b0e10",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Long Story Short (Taylor Swift song)",
+        "parent": "subject:apocrypha-myth:taylor-swift",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-bfc02ee1f71b0e10",
+        "url": "https://en.wikipedia.org/wiki/Long_Story_Short_%28Taylor_Swift_song%29"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -182365,11 +182713,22 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Count of St. Germain",
-        "parent": "deep-history",
+        "parent": "subject:deep-history:count",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c04e8fe9d719a838",
         "url": "https://en.wikipedia.org/wiki/Count_of_St._Germain"
+      },
+      {
+        "id": "scout:odm-e2058a3dc7373121",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Arturo Reghini",
+        "parent": "subject:deep-history:the-grand-lodge-italy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e2058a3dc7373121",
+        "url": "https://en.wikipedia.org/wiki/Arturo_Reghini"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -262093,7 +262452,7 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "False or misleading statements by Donald Trump (between terms)",
-        "parent": "history",
+        "parent": "subject:history:false",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-a04320e03926f673",
@@ -262104,11 +262463,22 @@
         "corpus": "history",
         "kind": "scout-fact",
         "name": "History of Twitter",
-        "parent": "history",
+        "parent": "subject:history:historical-anomalies-cycles",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-ef0bab2b605fc15e",
         "url": "https://en.wikipedia.org/wiki/History_of_Twitter"
+      },
+      {
+        "id": "scout:odm-72cae77da2d6b63b",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Taylor Swift: The Eras Tour (Taylor's Version) Directed by Sam Wrench. Taylor Swift Productions, 2023. Streaming on Disney+",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-72cae77da2d6b63b",
+        "url": "https://doi.org/10.1017/s1752196324000476"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -263149,7 +263519,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Religious education",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-academic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-5ae619844b8d2b35",
@@ -263743,7 +264113,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Haitian Vodou incorporates Catholic saints and rituals syncretized with West African Vodun, a religious fusion documented since the 18th century, linking confessionals to the relig",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-documented",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-0f3645f7b2b374cc",
@@ -264315,7 +264685,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Shia Islamic religious experience includes martyrdom rituals at Karbala (680 CE), linking confessionals to religion through documented spiritual testimony.",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-documented",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-763239ef57a4a1db",
@@ -264326,7 +264696,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Aztec religious practice centered on ritual human sacrifice to sustain the sun, a form of embodied religious experience documented in 16th-century Spanish chronicles such as Bernar",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-documented",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cda666f563a47dec",
@@ -264425,7 +264795,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "New religious movement",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-academic",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b1eabc659888fcf2",
@@ -265470,7 +265840,7 @@
         "corpus": "high-strangeness",
         "kind": "scout-fact",
         "name": "Catholic Church sexual abuse cases",
-        "parent": "subject:high-strangeness:religious",
+        "parent": "subject:high-strangeness:religious-documented",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e4e9dcbfa96ef58f",
@@ -265750,6 +266120,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-72d509f8cf24582d",
         "url": "https://en.wikipedia.org/wiki/Emily_Dickinson"
+      },
+      {
+        "id": "scout:odm-29a47e3180f5d832",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Religious perspectives on Jesus",
+        "parent": "subject:high-strangeness:religious",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-29a47e3180f5d832",
+        "url": "https://en.wikipedia.org/wiki/Religious_perspectives_on_Jesus"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -333031,6 +333412,51 @@
           "corpus_web.db · web_scout_facts · orfree-ed56b05b2bfbe855"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4430",
+        "a": "subject:high-strangeness:religious-documented",
+        "b": "subject:religion:west-african",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9671e7d9ce14a6c4",
+          "corpus_web.db · web_scout_facts · orfree-0f3645f7b2b374cc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4431",
+        "a": "subject:high-strangeness:religious-documented",
+        "b": "subject:religion:gnosticism-nag-hammadi-r-religious",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b4eabbc6068ce916",
+          "corpus_web.db · web_scout_facts · orfree-763239ef57a4a1db"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4432",
+        "a": "subject:high-strangeness:religious-documented",
+        "b": "subject:ancient-history:the-piri-reis",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:54a2322b2196f6cf",
+          "corpus_web.db · web_scout_facts · orfree-cda666f563a47dec"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -333137,16 +333563,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 6931,
-    "micro_corpora": 1252,
-    "sub_corpora": 331,
-    "micro_corpora_promoted": 1540,
-    "sub_corpora_spawned": 316,
-    "topic_splits": 734,
-    "cross_corpus_edges": 4364,
-    "cross_corpus_edges_candidate": 4356,
+    "subjects": 6936,
+    "micro_corpora": 1253,
+    "sub_corpora": 332,
+    "micro_corpora_promoted": 1542,
+    "sub_corpora_spawned": 317,
+    "topic_splits": 736,
+    "cross_corpus_edges": 4368,
+    "cross_corpus_edges_candidate": 4360,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-27T10:55:48Z"
+    "last_growth_at": "2026-12-27T11:25:55Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -333155,197 +333581,205 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8308,
-    "graded_scout_fact_nodes_added": 9310,
-    "graded_scout_fact_nodes_nested": 9292,
-    "living_collision_links_added": 4306,
+    "living_doctrine_nodes_added": 8315,
+    "graded_scout_fact_nodes_added": 9318,
+    "graded_scout_fact_nodes_nested": 9307,
+    "living_collision_links_added": 4310,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-27 6:00 AM ET",
-    "previous_snapshot_et": "2026-12-27 5:46 AM ET",
-    "next_scheduled_et": "2026-12-27 6:30 AM ET",
+    "last_pulse_et": "2026-12-27 6:30 AM ET",
+    "previous_snapshot_et": "2026-12-27 6:00 AM ET",
+    "next_scheduled_et": "2026-12-27 7:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 18,
+      "new_bridges": 3,
+      "new_sub_nodes": 15,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 18,
-      "new_subjects": 3,
-      "micro_corpora_promoted": 0,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "total_changes": 19,
+      "new_subjects": 6,
+      "micro_corpora_promoted": 2,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 2,
+      "cross_corpus_edges": 4
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:holocaust",
-        "label": "Holocaust",
+        "id": "node:subject:high-strangeness:religious-documented",
+        "label": "Religious: Documented",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:kurt-cobain",
-        "label": "Kurt Cobain",
+        "id": "node:subject:high-strangeness:religious-academic",
+        "label": "Religious: Academic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:the-beach-boys",
-        "label": "The Beach Boys",
+        "id": "node:subject:history:false",
+        "label": "False",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-032b2e5721ba323e",
-        "label": "Holocaust denial",
+        "id": "node:subject:apocrypha-myth:university",
+        "label": "University",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-9b553002f5e6b290",
-        "label": "Kurt Cobain",
+        "id": "node:subject:deep-history:count",
+        "label": "Count",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-a8eda96e59a36e78",
-        "label": "The Beach Boys",
+        "id": "node:subject:apocrypha-myth:chariots",
+        "label": "Chariots",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c1f59fe4e45259d4",
-        "label": "List of Supernatural and The Winchesters characters",
+        "id": "node:subject:apocrypha-myth:herod",
+        "label": "Herod",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-463e0304575ea706",
-        "label": "The article 'From Gods to God' documents how biblical texts suppressed or changed ancient Near Eastern myths, directly linking apocryphal myth to ancient-history textual transmissi",
+        "id": "node:scout:odm-fdadbe4913f606b7",
+        "label": "Coney Island (Taylor Swift song)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5bd8dee8f7c299fa",
-        "label": "Solomon in Islam",
+        "id": "node:scout:odm-0b35fb73da19fbce",
+        "label": "Chariots of the Gods?",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-9e0f1fbd6588a51f",
-        "label": "Solomon as a True Exorcist: The Testament of Solomon in Its Cultural Setting",
+        "id": "node:scout:odm-2202815faf58a573",
+        "label": "Herod the Great",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-aa60fc61e102c3e5",
-        "label": "University of Toronto",
+        "id": "node:scout:odm-a613b34b6b486296",
+        "label": "Erich von Däniken",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c04e8fe9d719a838",
-        "label": "Count of St. Germain",
+        "id": "node:scout:odm-bfc02ee1f71b0e10",
+        "label": "Long Story Short (Taylor Swift song)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7884453fbfb4f16e",
-        "label": "Interpretatio Christiana of Old Slavic Religion as a Problem in Scholarly Reflection",
+        "id": "node:scout:odm-e2058a3dc7373121",
+        "label": "Arturo Reghini",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-8cae6e1ab7a0e012",
-        "label": "Micro-Intonation and the viola: a study of just intonation, the pythagorean scale and equal temperament in relation to the performance of unaccompanied viola repertoire.",
+        "id": "node:scout:odm-72cae77da2d6b63b",
+        "label": "Taylor Swift: The Eras Tour (Taylor's Version) Directed by Sam Wrench. Taylor Swift Productions, 2023. Streaming on Disney+",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-ba878cef372eb291",
-        "label": "The Mnajdra Megalithic Temples of Malta (c. 3600–2500 BCE) feature solstice and equinox alignments, linking megalithic architecture to sacred-geometry principles of solar orientati",
+        "id": "node:scout:odm-29a47e3180f5d832",
+        "label": "Religious perspectives on Jesus",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-49497f717b0f488c",
-        "label": "Some Thoughts on Fashion and Race in the Classroom; or, TikTok, Cottagecore, and the Allure of Eighteenth-Century Empire Style Dress",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:religious-documented|subject:religion:west-african|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a04320e03926f673",
-        "label": "False or misleading statements by Donald Trump (between terms)",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:religious-documented|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ef0bab2b605fc15e",
-        "label": "History of Twitter",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:religious-documented|subject:ancient-history:the-piri-reis|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
+      },
+      {
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 29235,
+        "to": 29273
       }
     ],
     "changed_ids": [
-      "node:subject:apocrypha-myth:holocaust",
-      "node:subject:apocrypha-myth:kurt-cobain",
-      "node:subject:apocrypha-myth:the-beach-boys",
-      "node:scout:odm-032b2e5721ba323e",
-      "node:scout:odm-9b553002f5e6b290",
-      "node:scout:odm-a8eda96e59a36e78",
-      "node:scout:odm-c1f59fe4e45259d4",
-      "node:scout:orfree-463e0304575ea706",
-      "node:scout:odm-5bd8dee8f7c299fa",
-      "node:scout:odm-9e0f1fbd6588a51f",
-      "node:scout:odm-aa60fc61e102c3e5",
-      "node:scout:odm-c04e8fe9d719a838",
-      "node:scout:odm-7884453fbfb4f16e",
-      "node:scout:odm-8cae6e1ab7a0e012",
-      "node:scout:orfree-ba878cef372eb291",
-      "node:scout:odm-49497f717b0f488c",
-      "node:scout:odm-a04320e03926f673",
-      "node:scout:odm-ef0bab2b605fc15e"
+      "node:subject:high-strangeness:religious-documented",
+      "node:subject:high-strangeness:religious-academic",
+      "node:subject:history:false",
+      "node:subject:apocrypha-myth:university",
+      "node:subject:deep-history:count",
+      "node:subject:apocrypha-myth:chariots",
+      "node:subject:apocrypha-myth:herod",
+      "node:scout:odm-fdadbe4913f606b7",
+      "node:scout:odm-0b35fb73da19fbce",
+      "node:scout:odm-2202815faf58a573",
+      "node:scout:odm-a613b34b6b486296",
+      "node:scout:odm-bfc02ee1f71b0e10",
+      "node:scout:odm-e2058a3dc7373121",
+      "node:scout:odm-72cae77da2d6b63b",
+      "node:scout:odm-29a47e3180f5d832",
+      "link:subject:high-strangeness:religious-documented|subject:religion:west-african|cross-corpus collision",
+      "link:subject:high-strangeness:religious-documented|subject:religion:gnosticism-nag-hammadi-r-religious|cross-corpus collision",
+      "link:subject:high-strangeness:religious-documented|subject:ancient-history:the-piri-reis|cross-corpus collision"
     ],
-    "note": "18 real change(s) since the previous snapshot.",
+    "note": "19 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -333489,6 +333923,16 @@
         "created_at": "2026-12-23T06:00:30Z"
       },
       {
+        "id": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "corpus": "occult",
+        "title": "Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditional religions influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn",
+        "summary": "West African Vodún and Candomblé are traditional religions that influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
+        "created_at": "2026-12-23T06:00:30Z"
+      },
+      {
         "id": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
         "corpus": "apocrypha-myth",
         "title": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices Ketef Hinnom scrolls (7th/6th century BCE), oldest items c",
@@ -333607,16 +334051,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Satan",
         "summary": "Anton LaVey adapted de Guaita's drawing for The Satanic Bible in 1969, and this adaptation became the official emblem of LaVeyan Satanism known as the Sigil of Baphomet.",
         "created_at": "2026-12-23T16:57:08Z"
-      },
-      {
-        "id": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
-        "corpus": "deep-history",
-        "title": "Hop-2 bridge 'Organizational structure of the Central Intelligence Agency' links to 'Office of Strategic Services' on Wikipedia: Evaluation techniques for the CIA's World War II predecessor, the OSS, were published as th",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/Organizational_structure_of_the_Central_Intelligence_Agency",
-        "summary": "The OSS, CIA's WWII predecessor, had personnel evaluation techniques published in the book Assessment of Men.",
-        "created_at": "2026-12-24T18:31:23Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-3072b28dd7216072",
@@ -334749,6 +335183,16 @@
         "created_at": "2026-12-20T13:28:54Z"
       },
       {
+        "id": "cell-echo-bcnd-b571a6d8d86e1236",
+        "corpus": "occult",
+        "title": "'Lucifer' is named in the Wikipedia article 'Crossroads (folklore)': For example, Papa Legba is considered by Haitian Vodou practitioners to be closest to Saint Peter, although in Brazilian Quimbanda it is not uncommon to see Exu closely associated with demonic entities such as Lucifer, clad in Mephistophelean attire and bearing a trident.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Crossroads_%28folklore%29",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=occult | hop=1",
+        "created_at": "2026-12-23T08:17:24Z"
+      },
+      {
         "id": "cell-echo-bcnd-b70be104da051b1c",
         "corpus": "occult",
         "title": "Wikipedia article 'Wicca' links to 'Thelema'; context: Gardner's wording of the original \"Charge\" added extracts from Aleister Crowley's work, including The Book of the Law, (especially from Ch 1, spoken by Nuit, the Star Goddess) thus linking modern Wicca irrevocably to the principles of Thelema.",
@@ -335097,6 +335541,16 @@
         "source_url": "https://doi.org/10.1111/arcm.12322",
         "summary": "CANDIDATE — UNGRADED | openalex_biblical_science | source_tier=tier1_primary_science | tags=radiocarbon,source:openalex,tier:1-peer-reviewed,collision:science | track=radiocarbon | track_group=levantine_archaeology_material | target_corpus=ancient-history | linked_corpus=science | openalex_id=W2729792165 | doi=10.1111/arcm.12322 | year=2017 | cited_by=17 | venue=Archaeometry | is_oa=true | oa_url=https://escholarship.org/content/qt1br6k7c8/qt1br6k7c8.pdf?t=p2ngh5 | abstract=This study is focused on establishing age constraints for several copper slag deposits at the centre of the Timna Valley (Israel) via reconstruction of their ancient geomagnetic intensities as recorded by the individual slag samples at the time of their formation. The results show a correlation between the location of the slag deposits (labelled as individual ‘mounds’ in our survey) and their inferred ages, reflecting varying socio‐economic and political dynamics in the region. While the slag mounds found at the unprotected foothills represent a variety of dates (mostly Early Islamic), the slag mounds on the hilltops are chronologically constrained to the early Iron Age (late 11th to 10th centuries bce), supporting the idea for a need for protection during this period. Furthermore, in comparing the new data with previous archaeomagnetic studies from Timna, we can assert the existence of simultaneous copper production at the archaeological Sites 30, 30a and 34. This gives further support to the claim of intense smelting in the central Timna Valley during the early Iron Age. Finally, this project demonstrates the potential of archaeomagnetic experiments to provide chronological in...",
         "created_at": "2026-12-26T18:51:51Z"
+      },
+      {
+        "id": "cell-echo-odm-b4a002591ef28625",
+        "corpus": "occult",
+        "title": "List of religions and spiritual traditions",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions",
+        "summary": "CANDIDATE — UNGRADED | source_mission_id=dm-68b758cdb236 | trial_id=conjecture_falsification | target_corpus=occult | purpose=corroborate_conjecture | provider=wikipedia | Haitian Vodou Bizango Hoodoo Jamaican Maroon religion Jarê Kélé Kumina Louisiana Voodoo New Orleans Voodoo Montamentu Myal Obeah Palo Quimbanda Rada Sanctity",
+        "created_at": "2026-12-23T13:29:19Z"
       },
       {
         "id": "cell-echo-orfree-004d158a84ff534c",
@@ -336039,6 +336493,16 @@
         "created_at": "2026-12-23T22:13:16Z"
       },
       {
+        "id": "cell-echo-orfree-6df580dacc60c3b7",
+        "corpus": "occult",
+        "title": "The Wikipedia list entry for 'Hoodoo' links to the 'Mojo' article, which cites Harry M. Hyatt's 5-volume 'Hoodoo-Conjuration-Witchcraft-Rootwork' (1970–1978) — a 4,000-page ethnographic corpus of recorded oral spells that functions as a de facto 'grimoire dataset' for computational analysis in the sigil corpus.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3-ultra-550b-a55b:free | target_corpus=occult | linked_corpus=sigil | lead=odm:odm-b4a002591ef28625 | snippet=Haitian Vodou Bizango Hoodoo Jamaican Maroon religion... Louisiana Voodoo New Orleans Voodoo.",
+        "created_at": "2026-12-23T14:07:58Z"
+      },
+      {
         "id": "cell-echo-orfree-6e707925be2368c0",
         "corpus": "deep-history",
         "title": "Project Azorian was a 1974 CIA effort to recover the sunken Soviet submarine K-129 from the Pacific Ocean floor using the Hughes Glomar Explorer, linking deep-history to uap-strangeness through deep-sea anomalous object recovery.",
@@ -336399,16 +336863,6 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
-        "id": "cell-echo-orfree-b33390202e47464b",
-        "corpus": "uap-strangeness",
-        "title": "The Robertson Panel (January 1953), a CIA-sponsored scientific review of UFO reports, concluded that UFOs posed no direct threat but recommended debunking to reduce public interest, linking uap-strangeness to consciousness studies through its analysis of mass perception and wartime hysteria.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Robertson_Panel",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=uap-strangeness | linked_corpus=consciousness | lead=bcnd-e5508f1793d1bd63 | snippet=The Robertson Panel was a committee commissioned by the Central Intelligence Agency in 1953 to review the evidence for UFOs.",
-        "created_at": "2026-12-23T22:13:16Z"
-      },
-      {
         "id": "cell-echo-orfree-b375a15596c207bd",
         "corpus": "apocrypha-myth",
         "title": "Aleister Crowley's Thelema (Liber AL vel Legis, 1904) centers on the deity Hadit and the goddess Nuit, whose names and iconography parallel Egyptian mythic figures such as Horus and Nut, linking the apocryphal text to ancient Egyptian religion.",
@@ -336557,16 +337011,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Religions_of_the_ancient_Near_East",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3-ultra-550b-a55b:free | target_corpus=religion | linked_corpus=apocrypha-myth | lead=odm:odm-e6580e726479aa29 | snippet=religious traditions strongly influenced the later monotheistic religions of Christianity, Mandaeism, Druzism, Gnosticism, Islam, and Manicheanism, which inherited",
         "created_at": "2026-12-23T14:07:58Z"
-      },
-      {
-        "id": "cell-echo-orfree-cb3a497045767dfd",
-        "corpus": "deep-history",
-        "title": "The Office of Strategic Services (OSS), active from 1942 to 1945 under Director William J. Donovan, was the direct predecessor of the Central Intelligence Agency, established in 1947, linking deep-history intelligence structures to modern state secrecy around UAP.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Office_of_Strategic_Services",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=deep-history | linked_corpus=uap-strangeness | lead=bcnd-8c0162388d41930e | snippet=Intelligence tasks were soon resumed and carried over by its successors, the Strategic Services Unit (SSU), the Department of State's Bureau of Intelligence and Research (INR), the Central Intelligence Group (CIG), the intermediary precursor to the independent Central Intelligence Agency.",
-        "created_at": "2026-12-23T22:13:16Z"
       },
       {
         "id": "cell-echo-orfree-cc4c6a5a1d7cad99",
@@ -336941,6 +337385,16 @@
         "matched_term": "thelema"
       },
       {
+        "id": "bond-05e2191362f7",
+        "from_cell": "cell-echo-bcnd-08f9120da527330b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 1.0,
+        "evidence_quote": "Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditional religions influenced the development of new religions such as Haitian Vodou, Louisiana Voodoo, and Brazilian Candomblé Jejé.",
+        "matched_term": "haitian vodou"
+      },
+      {
         "id": "bond-073472ad00e1",
         "from_cell": "cell-echo-orfree-1587102a8080ac48",
         "to_cell": "cell-anchor-scout-fact-bcnd-0f113050d026f921",
@@ -337089,6 +337543,16 @@
         "score": 0.5333,
         "evidence_quote": "Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Stanford Research Institute, funded remote viewing research including the PEAR lab's ESP experiments at Princeton University.",
         "matched_term": "research institute"
+      },
+      {
+        "id": "bond-0e1bcf17ca32",
+        "from_cell": "cell-echo-odm-b4a002591ef28625",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5735,
+        "evidence_quote": "The candidate asserts that Haitian Vodou, Hoodoo, Jamaican Maroon religion, Jarê, Kélé, Kumina, Louisiana Voodoo, New Orleans Voodoo,",
+        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-0e1d0b383487",
@@ -337511,16 +337975,6 @@
         "matched_term": "katy perry"
       },
       {
-        "id": "bond-2d9ea4c0ba45",
-        "from_cell": "cell-echo-orfree-0c707f22d51c453d",
-        "to_cell": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5521,
-        "evidence_quote": "Project MKUltra ... was a illegal human experimentation program designed and undertaken by the U.S. Central Intelligence Agency (CIA)... intended to develop procedures and identify drugs that could be used in",
-        "matched_term": "central intelligence"
-      },
-      {
         "id": "bond-2da2fcffb2d4",
         "from_cell": "cell-echo-bcnd-8ce82875a85c9b71",
         "to_cell": "cell-anchor-scout-fact-bcnd-8ce82875a85c9b71",
@@ -337911,6 +338365,16 @@
         "matched_term": "differentiate"
       },
       {
+        "id": "bond-47205d9d6f1f",
+        "from_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5968,
+        "evidence_quote": "Wikipedia article 'Haitian Vodou' links to 'Candomblé'; context: The late 20th century saw growing links between Vodou and related",
+        "matched_term": "haitian vodou"
+      },
+      {
         "id": "bond-472cadd2ad46",
         "from_cell": "cell-echo-orfree-089d11bd2dd230b4",
         "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
@@ -338179,6 +338643,16 @@
         "score": 0.8333,
         "evidence_quote": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices",
         "matched_term": "nag hammadi"
+      },
+      {
+        "id": "bond-5ed40b4ee42c",
+        "from_cell": "cell-echo-orfree-6df580dacc60c3b7",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5488,
+        "evidence_quote": "Haitian Vodou Bizango Hoodoo Jamaican Maroon religion... Louisiana Voodoo New Orleans Voodoo.",
+        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-5ef344901e26",
@@ -338781,16 +339255,6 @@
         "matched_term": "research institute"
       },
       {
-        "id": "bond-8b7c5615c9f3",
-        "from_cell": "cell-echo-orfree-6e707925be2368c0",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5375,
-        "evidence_quote": "Project Azorian was a Central Intelligence Agency (CIA) project to recover the sunken Soviet submarine K-129... in 1974 using the purpose-built ship Hughes Glomar Explorer.",
-        "matched_term": "central intelligence"
-      },
-      {
         "id": "bond-8b899bdb36dd",
         "from_cell": "cell-echo-orfree-0df3dff48869893f",
         "to_cell": "cell-echo-bcnd-39d73aa01582be0c",
@@ -338839,6 +339303,16 @@
         "score": 0.6053,
         "evidence_quote": "such as entanglement and superposition play a role in brain function and consciousness; physicist Roger Penrose and anesthesiologist Stuart Hameroff developed the Orch-OR (orchestrated objective reduction) model",
         "matched_term": "roger penrose"
+      },
+      {
+        "id": "bond-8de49a7453e1",
+        "from_cell": "cell-echo-orfree-94f202c9be235109",
+        "to_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.7625,
+        "evidence_quote": "Haitian Vodou's syncretism with Roman Catholicism maps Vodou lwa onto Catholic saints, a concrete religious",
+        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-8e29f5cc96ba",
@@ -339331,16 +339805,6 @@
         "matched_term": "antichrist superstar"
       },
       {
-        "id": "bond-ad64f63dfc7e",
-        "from_cell": "cell-echo-orfree-341a6163bf9959db",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5465,
-        "evidence_quote": "National Security Act of 1947, signed by President Harry S. Truman on July 26, 1947, created the Central Intelligence Agency and the Department of Defense, linking the deep-history corpus to the uap-strangeness",
-        "matched_term": "central intelligence"
-      },
-      {
         "id": "bond-adacf3381a97",
         "from_cell": "cell-echo-orfree-00812d735563e110",
         "to_cell": "cell-anchor-scout-fact-bcnd-0044f8dc36463d6e",
@@ -339571,16 +340035,6 @@
         "matched_term": "aleister crowley"
       },
       {
-        "id": "bond-bf3a046a741a",
-        "from_cell": "cell-echo-orfree-cb3a497045767dfd",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5204,
-        "evidence_quote": "active from 1942 to 1945 under Director William J. Donovan, was the direct predecessor of the Central Intelligence Agency, established in 1947, linking deep-history intelligence structures to modern state secrecy",
-        "matched_term": "central intelligence"
-      },
-      {
         "id": "bond-c01fbcd3c819",
         "from_cell": "cell-echo-orfree-3e528efa90c858a7",
         "to_cell": "cell-anchor-scout-fact-bcnd-8ce82875a85c9b71",
@@ -339731,6 +340185,16 @@
         "matched_term": "york city"
       },
       {
+        "id": "bond-c52452c79530",
+        "from_cell": "cell-echo-orfree-87ac431681599a97",
+        "to_cell": "cell-echo-bcnd-08f9120da527330b",
+        "bond_type": "DERIVES_FROM",
+        "tier": "ASSERTED",
+        "score": 0.7414,
+        "evidence_quote": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19th centuries,",
+        "matched_term": "haitian vodou"
+      },
+      {
         "id": "bond-c54e033dd622",
         "from_cell": "cell-echo-orfree-56ce3a53546803b3",
         "to_cell": "cell-echo-bcnd-2ad85f1e73d4b7b3",
@@ -339811,16 +340275,6 @@
         "matched_term": "hermetic order"
       },
       {
-        "id": "bond-ca8c5424ef19",
-        "from_cell": "cell-echo-bcnd-8b48f2db79c68ad0",
-        "to_cell": "cell-anchor-scout-fact-bcnd-2fd622320da6b385",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5455,
-        "evidence_quote": "'Glomar Explorer' is named in the Wikipedia article 'Project Azorian': Central Intelligence Agency (CIA) project to recover the sunken Soviet submarine K-129 from the Pacific Ocean floor in",
-        "matched_term": "central intelligence"
-      },
-      {
         "id": "bond-cae3f546d855",
         "from_cell": "cell-echo-bcnd-abce76f70c9a60a8",
         "to_cell": "cell-anchor-scout-fact-bcnd-abce76f70c9a60a8",
@@ -339859,16 +340313,6 @@
         "score": 0.625,
         "evidence_quote": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, a declassified UFO investigation program later studied in",
         "matched_term": "air force"
-      },
-      {
-        "id": "bond-cd0a5c090dc6",
-        "from_cell": "cell-echo-orfree-b33390202e47464b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5213,
-        "evidence_quote": "The Robertson Panel was a committee commissioned by the Central Intelligence Agency in 1953 to review the evidence for UFOs.",
-        "matched_term": "central intelligence"
       },
       {
         "id": "bond-cdd7e50df5cc",
@@ -340131,6 +340575,16 @@
         "matched_term": "mutilation"
       },
       {
+        "id": "bond-dd0362daf42d",
+        "from_cell": "cell-echo-bcnd-0691d2893794b674",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5625,
+        "evidence_quote": "'Haitian Vodou' is linked in the Wikipedia article 'Thelema'",
+        "matched_term": "haitian vodou"
+      },
+      {
         "id": "bond-dd18a7855f26",
         "from_cell": "cell-echo-orfree-9d0e50ced33da69a",
         "to_cell": "cell-echo-bcnd-39a851f44574e950",
@@ -340169,6 +340623,16 @@
         "score": 0.5222,
         "evidence_quote": "Penrose tilings, discovered by mathematician Roger Penrose in 1974, exhibit fivefold rotational symmetry and local matching rules; this mathematical structure",
         "matched_term": "roger penrose"
+      },
+      {
+        "id": "bond-df0563872210",
+        "from_cell": "cell-echo-bcnd-b571a6d8d86e1236",
+        "to_cell": "cell-anchor-scout-fact-bcnd-08f9120da527330b",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5395,
+        "evidence_quote": "is named in the Wikipedia article 'Crossroads (folklore)': For example, Papa Legba is considered by Haitian Vodou practitioners to be closest to Saint Peter, although in Brazilian Quimbanda it is not uncommon to see",
+        "matched_term": "haitian vodou"
       },
       {
         "id": "bond-df67d2a2232f",
@@ -340451,16 +340915,6 @@
         "matched_term": "harold puthoff"
       },
       {
-        "id": "bond-f1a78da09f1b",
-        "from_cell": "cell-echo-orfree-94f202c9be235109",
-        "to_cell": "cell-echo-bcnd-19ab8ab21ec31e52",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.7625,
-        "evidence_quote": "late 20th century growth of links between Vodou and related traditions such as Cuban Santería and Brazilian Candomblé.",
-        "matched_term": "brazilian candomblé"
-      },
-      {
         "id": "bond-f235829f66a9",
         "from_cell": "cell-echo-orfree-0fd3163b6133d76b",
         "to_cell": "cell-echo-orfree-91a4042657c55878",
@@ -340631,16 +341085,6 @@
         "matched_term": "john dee"
       },
       {
-        "id": "bond-fd3a43d78f56",
-        "from_cell": "cell-echo-orfree-87ac431681599a97",
-        "to_cell": "cell-echo-bcnd-08f9120da527330b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.7414,
-        "evidence_quote": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19th centuries, connecting West",
-        "matched_term": "brazilian candomblé"
-      },
-      {
         "id": "bond-feaf240ab5c1",
         "from_cell": "cell-echo-orfree-00a9bfd13e6b504e",
         "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
@@ -340807,31 +341251,6 @@
         ]
       },
       {
-        "id": "strand-central-intelligence",
-        "title": "Motif: central intelligence",
-        "motif": "central intelligence",
-        "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-0406a83215361b6f",
-          "cell-anchor-scout-fact-bcnd-2fd622320da6b385"
-        ],
-        "echo_cells": [
-          "cell-echo-bcnd-8b48f2db79c68ad0",
-          "cell-echo-orfree-0c707f22d51c453d",
-          "cell-echo-orfree-341a6163bf9959db",
-          "cell-echo-orfree-6e707925be2368c0",
-          "cell-echo-orfree-b33390202e47464b",
-          "cell-echo-orfree-cb3a497045767dfd"
-        ],
-        "rung_bond_ids": [
-          "bond-ca8c5424ef19",
-          "bond-2d9ea4c0ba45",
-          "bond-ad64f63dfc7e",
-          "bond-8b7c5615c9f3",
-          "bond-cd0a5c090dc6",
-          "bond-bf3a046a741a"
-        ]
-      },
-      {
         "id": "strand-dead-sea",
         "title": "Motif: dead sea",
         "motif": "dead sea",
@@ -340912,6 +341331,34 @@
           "bond-70acd5bad8fa",
           "bond-78f17f468b02",
           "bond-653ea94e3c1a"
+        ]
+      },
+      {
+        "id": "strand-haitian-vodou",
+        "title": "Motif: haitian vodou",
+        "motif": "haitian vodou",
+        "anchor_cells": [
+          "cell-anchor-scout-fact-bcnd-08f9120da527330b"
+        ],
+        "echo_cells": [
+          "cell-echo-bcnd-0691d2893794b674",
+          "cell-echo-bcnd-08f9120da527330b",
+          "cell-echo-bcnd-19ab8ab21ec31e52",
+          "cell-echo-bcnd-b571a6d8d86e1236",
+          "cell-echo-odm-b4a002591ef28625",
+          "cell-echo-orfree-6df580dacc60c3b7",
+          "cell-echo-orfree-87ac431681599a97",
+          "cell-echo-orfree-94f202c9be235109"
+        ],
+        "rung_bond_ids": [
+          "bond-dd0362daf42d",
+          "bond-05e2191362f7",
+          "bond-47205d9d6f1f",
+          "bond-df0563872210",
+          "bond-0e1bcf17ca32",
+          "bond-5ed40b4ee42c",
+          "bond-c52452c79530",
+          "bond-8de49a7453e1"
         ]
       },
       {
@@ -341246,19 +341693,6 @@
         ]
       },
       {
-        "id": "strand-lineage-bcnd-08f9120da527330b",
-        "title": "Lineage: Hop-2 bridge 'West African Vodún' links to 'Candomblé' on Wikipedia: There, their traditio",
-        "motif": "lead=bcnd-08f9120da527330b",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-08f9120da527330b",
-          "cell-echo-orfree-87ac431681599a97"
-        ],
-        "rung_bond_ids": [
-          "bond-fd3a43d78f56"
-        ]
-      },
-      {
         "id": "strand-lineage-bcnd-0b1499e6969543ac",
         "title": "Lineage: Hop-2 bridge 'Tina Turner' links to 'Dolly Parton' on Wikipedia: Those artists included Be",
         "motif": "lead=bcnd-0b1499e6969543ac",
@@ -341386,6 +341820,19 @@
         ],
         "rung_bond_ids": [
           "bond-98cf71202fcc"
+        ]
+      },
+      {
+        "id": "strand-lineage-bcnd-198cc174fab048db",
+        "title": "Lineage: Motif/figure 'kabbalah' is referenced in the Wikipedia article 'Order of Nine Angles': Sen",
+        "motif": "lead=bcnd-198cc174fab048db",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-198cc174fab048db",
+          "cell-echo-orfree-2f7dd2031a8e2761"
+        ],
+        "rung_bond_ids": [
+          "bond-45cf9bbec2f1"
         ]
       },
       {
