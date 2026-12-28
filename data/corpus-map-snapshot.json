@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-28T07:00:25Z",
-  "generated_at_et": "2026-12-28 2:00 AM ET",
+  "generated_at_utc": "2026-12-28T07:30:10Z",
+  "generated_at_et": "2026-12-28 2:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "700d2e2dd3bf31908c2f6bf7be1046a7d0642dc5cd92e7749ba779df0b6c6c85",
+    "corpus_web.db": "416e2a9fee6911219b79f8536b9c72de1913c081102f9b63292fdf2e0f8f6e7f",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1056
+          "value": 1057
         },
         {
           "label": "Drill-down nodes",
-          "value": 1419
+          "value": 1420
         }
       ],
       "candidates_targeted": 2844
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 31938,
-    "web_candidates_ungraded": 10871,
+    "web_candidates_ungraded": 10912,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 9,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2380
     },
     "web_candidates_latest_ingest_utc": "2026-12-28T06:45:33Z",
-    "web_scout_facts_total": 10043,
-    "web_scout_facts_graded": 10042,
+    "web_scout_facts_total": 10044,
+    "web_scout_facts_graded": 10043,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -102689,6 +102689,16 @@
       "graded_at": "2026-12-28T06:51:51Z",
       "status": "graded",
       "url": "https://doi.org/10.5216/mh.v25.82367"
+    },
+    {
+      "id": "odm-9a152f69ccbf2672",
+      "title": "Genesis P-Orridge and Thee Temple ov Psychick Youth: Digital Innovation and Media Experiment in a Transgressive Esoteric Order",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T07:00:57Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1353/mrw.2025.a985972"
     }
   ],
   "recent_candidates": [
@@ -103030,7 +103040,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 14650,
+      "nodes": 14651,
       "cells": 1283,
       "links": 4699,
       "cross_links": 4605,
@@ -103053,7 +103063,7 @@
         "high-strangeness": 791,
         "conspiracy": 85,
         "religion": 1708,
-        "occult": 1419,
+        "occult": 1420,
         "consciousness": 871,
         "ancient-history": 1739,
         "uap-strangeness": 529,
@@ -142528,7 +142538,8 @@
           "scout:orfree-5166d0155fd73250",
           "scout:orfree-66a475fd0ce09507",
           "scout:orfree-ad1316fc8d12b2a9",
-          "scout:odm-888bde4612c04010"
+          "scout:odm-888bde4612c04010",
+          "scout:odm-9a152f69ccbf2672"
         ]
       },
       {
@@ -257993,6 +258004,17 @@
         "url": "https://en.wikipedia.org/wiki/Andrew_D._Chumbley"
       },
       {
+        "id": "scout:odm-9a152f69ccbf2672",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Genesis P-Orridge and Thee Temple ov Psychick Youth: Digital Innovation and Media Experiment in a Transgressive Esoteric Order",
+        "parent": "subject:occult:mysticism-astral-occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9a152f69ccbf2672",
+        "url": "https://doi.org/10.1353/mrw.2025.a985972"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -357081,7 +357103,7 @@
     "cross_corpus_edges": 4721,
     "cross_corpus_edges_candidate": 4713,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-28T06:59:48Z"
+    "last_growth_at": "2026-12-28T07:29:57Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -357091,593 +357113,43 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8531,
-    "graded_scout_fact_nodes_added": 10026,
-    "graded_scout_fact_nodes_nested": 10018,
+    "graded_scout_fact_nodes_added": 10027,
+    "graded_scout_fact_nodes_nested": 10019,
     "living_collision_links_added": 4661,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 2:00 AM ET",
-    "previous_snapshot_et": "2026-12-28 1:30 AM ET",
-    "next_scheduled_et": "2026-12-28 2:30 AM ET",
+    "last_pulse_et": "2026-12-28 2:30 AM ET",
+    "previous_snapshot_et": "2026-12-28 2:00 AM ET",
+    "next_scheduled_et": "2026-12-28 3:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 19,
-      "new_sub_nodes": 60,
+      "new_bridges": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 80,
-      "new_subjects": 12,
-      "micro_corpora_promoted": 3,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 19
+      "total_changes": 1,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-southeastern-ceremon-temple",
-        "label": "The Southeastern Ceremonial: Neolithic: Temple",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:the-southeastern-ceremon-tepe",
-        "label": "The Southeastern Ceremonial: Neolithic: Tepe",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:elon-musk",
-        "label": "Elon Musk",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:the-ambivalent-heart",
-        "label": "The Ambivalent Heart",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:some-kind",
-        "label": "Some Kind",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:royal-regiment",
-        "label": "Royal Regiment",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:miracles",
-        "label": "Miracles",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:chatbots",
-        "label": "Chatbots",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:occult:nondualism",
-        "label": "Nondualism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:alan-turing",
-        "label": "Alan Turing",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:methodological-enlightenment",
-        "label": "Methodological Enlightenment",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:language-models",
-        "label": "Language & Models",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:dark",
-        "label": "Dark",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-017a0951fcbf79a1",
-        "label": "William Crookes",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2efc3432fd03ae77",
-        "label": "Elon Musk",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5256d9c611998cbb",
-        "label": "Panpsychist interpretations of quantum mechanics, discussed by philosophers such as David Chalmers, link consciousness studies to quantum physics, a measurable scientific framework",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-0e805405790b38da",
-        "label": "Alan Turing's Epistemological Legacy: The Relevance of the Universal Turing Machine, an Evaluation of the Turing Test, and the Paradigm of Synthetic Consciousness in Modern Artific",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-939785ab1768cbea",
-        "label": "Large language models can consistently generate high-quality content for election disinformation operations",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fe676ddea5a4c41a",
-        "label": "The Spanish article describes Grokipedia, Elon Musk's AI-generated encyclopedia alternative to Wikipedia, launched in October 2025.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-017beea4fc3562e5",
-        "label": "The MIT Press chapter 'Where Is It? The Parietal Lobe Pathway' discusses the neural correlates of consciousness and self-location, linking consciousness studies to cognitive neuros",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8b92f1fed8826e17",
-        "label": "Ingo Swann, a remote viewer associated with the U.S. government's Stargate Project, was studied via EEG and MRI at the Menninger Foundation, linking consciousness research to UAP-s",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d9e2788d3d991aee",
-        "label": "The Treatise on the Resurrection, a Nag Hammadi apocryphal text, argues that the resurrection is not of the flesh but a revelation of what already exists, linking it to Gnostic myt",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9bda194e22a867bc",
-        "label": "Miracles of the Gods: A Hard Look at the Supernatural",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-fb0df64fe06fd5fd",
-        "label": "The JSTOR article 'Miracles of the Gods: A Hard Look at the Supernatural' critically examines supernatural claims, linking apocrypha-myth to science-based skepticism.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5c0872e5f8584965",
-        "label": "Treatise on the Resurrection",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-44d4740390fcbabf",
-        "label": "Coptic Apocalypse of Paul",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-edb14a4721db13de",
-        "label": "Squid3 is next-generation data processing software for the sensitive high-resolution ion microprobe (SHRIMP), developed at the Research School of Earth Sciences, Australian Nationa",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4acc64fad1f5428a",
-        "label": "George Knapp (television journalist)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4cc23e4959777a3c",
-        "label": "World tree",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-6c06c5bfcfded1ee",
-        "label": "Reflections on the Journal of the Malaysian Branch of the Royal Asiatic Society",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7672182b2c52ccfa",
-        "label": "Mandaeans",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5bec0b6feb4d29e5",
-        "label": "THE PONTIFICAL ACADEMY OF SCIENCES",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ad8a710beca75436",
-        "label": "Orchestral Etudes: Repertoire-Specific Exercises for Double Bass",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f9e976bac50d8bee",
-        "label": "The 2013 American Book Review article 'The Zombie Zone' examines how zombie narratives in popular music and culture reflect anxieties about consumerism and contagion, linking the h",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9a53c6b268a6a6a5",
-        "label": "“Horns Up!” The Horned Hand as the Emblematic Gesture of the Metal Subculture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4a13d2e69a4c1b01",
-        "label": "De XCX World a Brat: autoria de enquadramento e circulação na trajetória de Charli XCX",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-060610d6e9e4d6b3",
-        "label": "Hop-2 bridge 'Tool (band)' links to 'White Zombie (band)' on Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d2382692ce8b7b02",
-        "label": "Marketing musical postdigital en la era Brat de Charli XCX: identidad, narrativas transmedia y fenómeno cultural",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-ab0e315af6c541e5",
-        "label": "\"Some Kind of Power\": Navajo Children's Skinwalker Narratives",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c4ffa0ca0008e51b",
-        "label": "Chatbots’ Downward Spiral",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d81a3d1c436f773b",
-        "label": "Dark sky preserves draw amateur astronomers",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-96af153a7367ad85",
-        "label": "The article 'The resilience of sigil magic' examines sigil magic, a practice linking symbolic geometry to occult and religious ritual traditions.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-793f2d47ead9989e",
-        "label": "The Fox Sisters of Hydesville, New York, claimed to communicate with spirits through rappings in 1848, launching the Spiritualist movement and popularizing ghost séances in 19th-ce",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-041c663db3f5f479",
-        "label": "Nondualism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-888bde4612c04010",
-        "label": "Andrew D. Chumbley",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f23efcd3096e3de9",
-        "label": "Hajji Firuz Tepe",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f6c567ae7c08cfcc",
-        "label": "Bronze and Iron Age in Azerbaijan",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-544eddaa68418d41",
-        "label": "The Mnajdra Neolithic Temple in Malta (c. 3600–2500 BCE) is aligned with the equinox sunrise, a measurable archaeoastronomical property linking the ancient site to sacred-geometry ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8e03b004300846d4",
-        "label": "Understanding some of the effects of shelter design on deterioration at the Mnajdra Megalithic Temples of Malta",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-6b52d1411ac26856",
-        "label": "Memoria externalizada en la cultura Nazca, fase 3-4. Período monumental. Centro ceremonial Cahuachi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4b673077529b840f",
-        "label": "Magnus Maximus in British History",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-3213e15209622a5e",
-        "label": "A History of Fieldwork in the Nazca Region",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4a99abb49bfe7b8d",
-        "label": "Cahuachi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-56d91fbc0015496d",
-        "label": "Nazca culture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-31503825e7d9c555",
-        "label": "Cornicello",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7026bff4f440ee29",
-        "label": "Mythology of Italy",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-27e28cad585d6c8d",
-        "label": "The paper models the Flower of Life, a geometric pattern found in the Osirion temple at Abydos, Egypt, linking sacred geometry to ancient Egyptian archaeology.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f6c04786e8544f2c",
-        "label": "The Ambivalent Heart: Thomas More's Merry Tales",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cf196e16e67c9042",
-        "label": "Royal Regiment of Canadian Artillery",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2a918594056a33b2",
-        "label": "On the Methodological Enlightenment of Classical Criticism to Chinese Film Creation and Criticism",
+        "id": "node:scout:odm-9a152f69ccbf2672",
+        "label": "Genesis P-Orridge and Thee Temple ov Psychick Youth: Digital Innovation and Media Experiment in a Transgressive Esoteric Order",
         "tier": null,
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:the-southeastern-ceremon-temple",
-      "node:subject:ancient-history:the-southeastern-ceremon-tepe",
-      "node:subject:consciousness:elon-musk",
-      "node:subject:high-strangeness:the-ambivalent-heart",
-      "node:subject:science:some-kind",
-      "node:subject:high-strangeness:royal-regiment",
-      "node:subject:apocrypha-myth:miracles",
-      "node:subject:science:chatbots",
-      "node:subject:occult:nondualism",
-      "node:subject:consciousness:alan-turing",
-      "node:subject:high-strangeness:methodological-enlightenment",
-      "node:subject:consciousness:language-models",
-      "node:subject:science:dark",
-      "node:scout:odm-017a0951fcbf79a1",
-      "node:scout:odm-2efc3432fd03ae77",
-      "node:scout:orfree-5256d9c611998cbb",
-      "node:scout:odm-0e805405790b38da",
-      "node:scout:odm-939785ab1768cbea",
-      "node:scout:orfree-fe676ddea5a4c41a",
-      "node:scout:orfree-017beea4fc3562e5",
-      "node:scout:orfree-8b92f1fed8826e17",
-      "node:scout:orfree-d9e2788d3d991aee",
-      "node:scout:odm-9bda194e22a867bc",
-      "node:scout:orfree-fb0df64fe06fd5fd",
-      "node:scout:odm-5c0872e5f8584965",
-      "node:scout:odm-44d4740390fcbabf",
-      "node:scout:orfree-edb14a4721db13de",
-      "node:scout:odm-4acc64fad1f5428a",
-      "node:scout:odm-4cc23e4959777a3c",
-      "node:scout:odm-6c06c5bfcfded1ee",
-      "node:scout:odm-7672182b2c52ccfa",
-      "node:scout:odm-5bec0b6feb4d29e5",
-      "node:scout:odm-ad8a710beca75436",
-      "node:scout:orfree-f9e976bac50d8bee",
-      "node:scout:odm-9a53c6b268a6a6a5",
-      "node:scout:odm-4a13d2e69a4c1b01",
-      "node:scout:bcnd-060610d6e9e4d6b3",
-      "node:scout:odm-d2382692ce8b7b02",
-      "node:scout:odm-ab0e315af6c541e5",
-      "node:scout:odm-c4ffa0ca0008e51b",
-      "node:scout:odm-d81a3d1c436f773b",
-      "node:scout:orfree-96af153a7367ad85",
-      "node:scout:orfree-793f2d47ead9989e",
-      "node:scout:odm-041c663db3f5f479",
-      "node:scout:odm-888bde4612c04010",
-      "node:scout:odm-f23efcd3096e3de9",
-      "node:scout:odm-f6c567ae7c08cfcc",
-      "node:scout:orfree-544eddaa68418d41",
-      "node:scout:odm-8e03b004300846d4",
-      "node:scout:odm-6b52d1411ac26856",
-      "node:scout:odm-4b673077529b840f",
-      "node:scout:odm-3213e15209622a5e",
-      "node:scout:odm-4a99abb49bfe7b8d",
-      "node:scout:odm-56d91fbc0015496d",
-      "node:scout:odm-31503825e7d9c555",
-      "node:scout:odm-7026bff4f440ee29",
-      "node:scout:orfree-27e28cad585d6c8d",
-      "node:scout:odm-f6c04786e8544f2c",
-      "node:scout:odm-cf196e16e67c9042",
-      "node:scout:odm-2a918594056a33b2",
-      "link:subject:deep-history:early-hominins-human-mig-neolithic|subject:ancient-history:the-southeastern-ceremon-tepe|cross-corpus collision",
-      "link:subject:sacred-geometry:seed|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:sacred-geometry:silbury-hill|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:ancient-history:the-southeastern-ceremon-tepe|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:ancient-history:the-southeastern-ceremon-tepe|subject:deep-history:gobekli-tepe-megalithic-neolithic|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic|subject:religion:the-international-journal|cross-corpus collision",
-      "link:subject:music:acoustic-tuning-harmonics|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:music:journal|subject:religion:the-international-journal|cross-corpus collision",
-      "link:subject:ancient-history:the-southeastern-ceremon-temple|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:apocrypha-myth:the-talmud|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-folklore-high-strangeness|occult|cross-corpus collision",
-      "link:subject:apocrypha-myth:miracles|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:consciousness:language-models|cross-corpus collision",
-      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:sigil:the-first-ai-was-summone-wikipedia|cross-corpus collision",
-      "link:subject:music:charli|sigil:event/3|cross-corpus collision",
-      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:science:the-amplituhedron-arkani-candidate|cross-corpus collision",
-      "link:subject:sacred-geometry:cymatics-fractals-symmetry|subject:ancient-history:the-southeastern-ceremon-temple|cross-corpus collision",
-      "link:subject:consciousness:neuroscience-perception-brain|subject:uap-strangeness:stargate-project|cross-corpus collision"
+      "node:scout:odm-9a152f69ccbf2672"
     ],
-    "note": "80 real change(s) since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
