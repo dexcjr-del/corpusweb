@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-28T12:00:30Z",
-  "generated_at_et": "2026-12-28 7:00 AM ET",
+  "generated_at_utc": "2026-12-28T12:30:32Z",
+  "generated_at_et": "2026-12-28 7:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "5e7ccdaac432e1c12a2fe0526ccde5da8a609eed99502828ed609f06df31e0c2",
+    "corpus_web.db": "ecbea2baa0df7b11b05ed2c24881063f64a3fb6d6451fd959b94ac674c44f85b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 1058
+      "candidates_targeted": 1062
     },
     {
       "id": "music",
@@ -229,7 +229,7 @@
         "Backmasking claims"
       ],
       "bridge_count": 4,
-      "candidates_targeted": 3417
+      "candidates_targeted": 3427
     },
     {
       "id": "sigil",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 404
+          "value": 409
         },
         {
           "label": "Drill-down nodes",
-          "value": 811
+          "value": 816
         }
       ],
       "candidates_targeted": 0
@@ -420,7 +420,7 @@
           "value": 1715
         }
       ],
-      "candidates_targeted": 4034
+      "candidates_targeted": 4040
     },
     {
       "id": "occult",
@@ -455,14 +455,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 710
+          "value": 711
         },
         {
           "label": "Drill-down nodes",
-          "value": 886
+          "value": 887
         }
       ],
-      "candidates_targeted": 2796
+      "candidates_targeted": 2815
     },
     {
       "id": "ancient-history",
@@ -474,14 +474,14 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1481
+          "value": 1485
         },
         {
           "label": "Drill-down nodes",
-          "value": 1780
+          "value": 1784
         }
       ],
-      "candidates_targeted": 4460
+      "candidates_targeted": 4472
     },
     {
       "id": "uap-strangeness",
@@ -519,7 +519,7 @@
           "value": 956
         }
       ],
-      "candidates_targeted": 2991
+      "candidates_targeted": 2998
     },
     {
       "id": "sacred-geometry",
@@ -538,7 +538,7 @@
           "value": 448
         }
       ],
-      "candidates_targeted": 1025
+      "candidates_targeted": 1030
     },
     {
       "id": "deep-history",
@@ -1746,32 +1746,32 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 32629,
-    "web_candidates_ungraded": 11247,
+    "web_candidates_total": 32712,
+    "web_candidates_ungraded": 11241,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 9,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 946,
       "openrouter_free_intake": 7738,
-      "oracle_discovery_mission": 15396,
+      "oracle_discovery_mission": 15479,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
     "web_candidates_by_target_corpus": {
       "unassigned": 1151,
-      "music": 3417,
+      "music": 3427,
       "sigil": 1489,
       "science": 1497,
       "silas": 38,
-      "half-life": 1058,
-      "religion": 4034,
+      "half-life": 1062,
+      "religion": 4040,
       "occult": 2857,
       "technology": 4,
-      "consciousness": 2796,
-      "ancient-history": 4460,
-      "sacred-geometry": 1025,
-      "apocrypha-myth": 2991,
+      "consciousness": 2815,
+      "ancient-history": 4472,
+      "sacred-geometry": 1030,
+      "apocrypha-myth": 2998,
       "deep-history": 1751,
       "uap-strangeness": 729,
       "time": 73,
@@ -1783,11 +1783,11 @@
       "archives": 35,
       "primary": 13,
       "peer-reviewed": 7,
-      "retired-source-archive (routed into topical corpora)": 2508
+      "retired-source-archive (routed into topical corpora)": 2528
     },
-    "web_candidates_latest_ingest_utc": "2026-12-28T11:37:13Z",
-    "web_scout_facts_total": 10160,
-    "web_scout_facts_graded": 10159,
+    "web_candidates_latest_ingest_utc": "2026-12-28T12:08:14Z",
+    "web_scout_facts_total": 10170,
+    "web_scout_facts_graded": 10169,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -103873,254 +103873,287 @@
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Murder_of_Ahmaud_Arbery",
       "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-197a68609cdbf139",
+      "title": "William J. Seymour",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:20:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/William_J._Seymour",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-47df6c8a3b36e0c2",
+      "title": "Azusa Street Revival",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:20:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Azusa_Street_Revival",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-5c5ee0a2ef57b2cf",
+      "title": "Edward Witten",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:20:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Edward_Witten"
+    },
+    {
+      "id": "odm-7d2f0c5a2d483ae1",
+      "title": "Philistine Bichrome ware",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:20:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Philistine_Bichrome_ware"
+    },
+    {
+      "id": "odm-7f8d3f7979cbc91b",
+      "title": "Gender studies",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:20:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Gender_studies",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-8170d369c2267796",
+      "title": "Ottawa",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:26:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ottawa",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-c6f47d46f9f896cc",
+      "title": "Wind farms occupy fire-prone terrain but show no evidence of targeting burnt land: a multi-scale, time-ordered analysis for Greece",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:26:07Z",
+      "status": "graded",
+      "url": "https://doi.org/10.31223/x5vb8n"
+    },
+    {
+      "id": "odm-d5ceaae3abefeef0",
+      "title": "Ancient text corpora",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:26:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ancient_text_corpora"
+    },
+    {
+      "id": "odm-e71d321184715e81",
+      "title": "Levantine pottery",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:26:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Levantine_pottery"
+    },
+    {
+      "id": "odm-feed1467c5cdbfaa",
+      "title": "Royal Military College of Canada",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T12:26:07Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Royal_Military_College_of_Canada",
+      "routed_from_retired_corpus": true
     }
   ],
   "recent_candidates": [
     {
-      "id": "odm-926fc47304f02dc6",
-      "title": "Thrym’s Poem",
-      "url": "https://doi.org/10.1093/owc/9780199675340.003.0010",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-0be46770f48d8630",
-      "title": "Hymir’s Poem",
-      "url": "https://doi.org/10.1093/owc/9780199675340.003.0008",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-e4dcf77bd2ab9371",
-      "title": "The Whistleblower Hydraulic: When Internal Channels Fail, External Reporting Surges Evidence from SEC Whistleblower Program Data, FY 2012-2024",
-      "url": "https://doi.org/10.2139/ssrn.6366738",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-b8f48ba0b9838ba4",
-      "title": "‘Buttergate’ debunked: No evidence butter is harder due to palm supplements for cows",
-      "url": "https://doi.org/10.64628/aam.d7ruwxdc4",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-26ac31d107db0e79",
-      "title": "Sightings",
-      "url": "https://doi.org/10.5040/9780755624867.ch-001",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-7c99a6ce3067c395",
-      "title": "Bibliography",
-      "url": "https://doi.org/10.5040/9780755624867.0009",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-4d17c5410b7a33c4",
-      "title": "Murder of Ahmaud Arbery",
-      "url": "https://en.wikipedia.org/wiki/Murder_of_Ahmaud_Arbery",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-c55a66aa044b8b99",
-      "title": "Srebrenica massacre",
-      "url": "https://en.wikipedia.org/wiki/Srebrenica_massacre",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-2513b1a0c445cd9d",
-      "title": "Appendix B: Debunked TV Stars’ Records",
-      "url": "https://doi.org/10.5771/9781442242746-398",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-fa7c2960f41a8894",
-      "title": "Conclusions",
-      "url": "https://doi.org/10.7551/mitpress/1942.003.0013",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z",
-      "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-9d50cf68862d5916",
-      "title": "The Brexit dividend debunked: why Theresa May’s claims on NHS funding are misleading",
-      "url": "https://doi.org/10.1920/co.ifs.2024.0568",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-30d126173f6b99dd",
-      "title": "Rethinking the Literary Baroque",
-      "url": "https://doi.org/10.13110/criticism.62.1.0165",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "science",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-70695de3bb6ca8a9",
-      "title": "Evidence of absence?",
-      "url": "https://doi.org/10.2307/j.ctvh1dq1n.24",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-1a90ba9cfce8b47d",
-      "title": "Incest and group diversity",
-      "url": "https://doi.org/10.2307/jj.23338287.13",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:37:13Z"
-    },
-    {
-      "id": "odm-02bb093f61e488e5",
-      "title": "PRIVATE MEDIUMSHIP",
-      "url": "https://doi.org/10.1017/cbo9780511973338.004",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
-    },
-    {
-      "id": "odm-a2190fa83ffccc35",
-      "title": "PHYSICAL MEDIUMSHIP IN GENERAL",
-      "url": "https://doi.org/10.1017/cbo9780511973338.005",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "consciousness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
-    },
-    {
-      "id": "odm-a95709f47a017a09",
-      "title": "Intellectual Concepts of Skepticism in Industrial Product Design",
-      "url": "https://doi.org/10.35560/jcofarts99/403-426",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
-    },
-    {
-      "id": "odm-9155c34009c28889",
-      "title": "KURZWEIL ON MODERN HEBREW LITERATURE:",
-      "url": "https://doi.org/10.2307/j.ctvzpv5bw.10",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "half-life",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
-    },
-    {
-      "id": "odm-4e2cc0e813233d73",
-      "title": "Pottery in the Indian subcontinent",
-      "url": "https://en.wikipedia.org/wiki/Pottery_in_the_Indian_subcontinent",
+      "id": "odm-b074ab9c99677927",
+      "title": "WORKS BY LORD AVEBURY",
+      "url": "https://doi.org/10.1017/cbo9781107711211.027",
       "channel": "oracle_discovery_mission",
       "target_corpus": "ancient-history",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z"
     },
     {
-      "id": "odm-497f8aa6e54358b3",
-      "title": "Galilee",
-      "url": "https://en.wikipedia.org/wiki/Galilee",
+      "id": "odm-47df6c8a3b36e0c2",
+      "title": "Azusa Street Revival",
+      "url": "https://en.wikipedia.org/wiki/Azusa_Street_Revival",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-3868822ae2552585",
-      "title": "Figure 5: Identifier overlap between Wikidata (WD), OTT, and GloBI.",
-      "url": "https://doi.org/10.7717/peerjcs.164/fig-5",
+      "id": "odm-197a68609cdbf139",
+      "title": "William J. Seymour",
+      "url": "https://en.wikipedia.org/wiki/William_J._Seymour",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-08bb5e84272e30c1",
-      "title": "Plain of Jars",
-      "url": "https://doi.org/10.1007/978-3-030-58292-0_160640",
+      "id": "odm-862306e491461599",
+      "title": "Azusa Street Revival",
+      "url": "https://doi.org/10.1163/2589-3807_egpo_com_042752",
       "channel": "oracle_discovery_mission",
-      "target_corpus": "ancient-history",
+      "target_corpus": "high-strangeness",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z",
+      "routed_from_retired_corpus": true
     },
     {
-      "id": "odm-782292f94fc9acdd",
-      "title": "Formulation of Leuprolide at High Concentration for Delivery from a One-Year Duration Implant",
-      "url": "https://doi.org/10.3109/9780849379529-10",
+      "id": "odm-136634fe0688bd80",
+      "title": "They Were All Filled with the Holy Ghost!",
+      "url": "https://doi.org/10.5149/northcarolina/9781469629278.003.0005",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "high-strangeness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-b59d96bdecb28487",
+      "title": "Freddy Cachazo",
+      "url": "https://en.wikipedia.org/wiki/Freddy_Cachazo",
       "channel": "oracle_discovery_mission",
       "target_corpus": "sacred-geometry",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z"
     },
     {
-      "id": "odm-73d30612be205638",
-      "title": "Temporal Document Classification Based on Year-Level Timeline Extraction",
-      "url": "https://doi.org/10.21275/sr17310143947",
+      "id": "odm-74866ea1a4e2de49",
+      "title": "The Amplituhedron",
+      "url": "https://doi.org/10.1007/jhep10(2014)030",
       "channel": "oracle_discovery_mission",
       "target_corpus": "sacred-geometry",
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-28T11:31:46Z"
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-63c46f4cd7c55550",
+      "title": "Into the amplituhedron",
+      "url": "https://doi.org/10.1007/jhep12(2014)182",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "sacred-geometry",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-e99669b2f9fe26cc",
+      "title": "American Academy of Arts and Sciences",
+      "url": "https://en.wikipedia.org/wiki/American_Academy_of_Arts_and_Sciences",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-34fc68ee3ec85e44",
+      "title": "National academy",
+      "url": "https://en.wikipedia.org/wiki/National_academy",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-ba916144abac5f3e",
+      "title": "The National Humanities Center",
+      "url": "https://doi.org/10.2307/3823443",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-32d4b3203d35208c",
+      "title": "Toward A National Nutrition Policy",
+      "url": "https://doi.org/10.2307/3822828",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-ab33d954a5359612",
+      "title": "Art. II.—Note on the Sri Jantra and Khat Kon Chakra, (Six-Angled Wheel), or Double Equilateral Triangle",
+      "url": "https://doi.org/10.1017/s0035869x00165013",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-6d082d72c8a9e4f7",
+      "title": "Reflections on the Journal of the Malaysian Branch of the Royal Asiatic Society",
+      "url": "https://doi.org/10.1353/ras.2022.0010",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "religion",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:08:14Z"
+    },
+    {
+      "id": "odm-7e6b441ea52ec54f",
+      "title": "Textual Criticism of Sacred Texts",
+      "url": "https://doi.org/10.5771/9781666901610-49",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "sacred-geometry",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:02:55Z"
+    },
+    {
+      "id": "odm-96777989f6118e60",
+      "title": "Textual Criticism and Religion",
+      "url": "https://doi.org/10.5040/9781978729520.ch-5",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "sacred-geometry",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:02:55Z"
+    },
+    {
+      "id": "odm-8d5031b58a305c4f",
+      "title": "Applications of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "consciousness",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-28T12:02:55Z"
     }
   ],
   "discovery_engine": {
@@ -104160,7 +104193,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 14790,
+      "nodes": 14800,
       "cells": 1298,
       "links": 4718,
       "cross_links": 4624,
@@ -104180,12 +104213,12 @@
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 811,
+        "high-strangeness": 816,
         "conspiracy": 85,
         "religion": 1715,
         "occult": 1421,
-        "consciousness": 886,
-        "ancient-history": 1780,
+        "consciousness": 887,
+        "ancient-history": 1784,
         "uap-strangeness": 530,
         "apocrypha-myth": 956,
         "sacred-geometry": 448,
@@ -134175,7 +134208,12 @@
           "scout:odm-3a2eb2c207c466aa",
           "scout:odm-e0a03c3606f1325f",
           "scout:orfree-48d39223b6b30b23",
-          "scout:odm-ef2211ca1b858796"
+          "scout:odm-ef2211ca1b858796",
+          "scout:odm-197a68609cdbf139",
+          "scout:odm-47df6c8a3b36e0c2",
+          "scout:odm-7f8d3f7979cbc91b",
+          "scout:odm-8170d369c2267796",
+          "scout:odm-feed1467c5cdbfaa"
         ]
       },
       {
@@ -134566,7 +134604,8 @@
           "subject:consciousness:the-proceedings",
           "subject:consciousness:elon-musk",
           "subject:consciousness:alan-turing",
-          "subject:consciousness:language-models"
+          "subject:consciousness:language-models",
+          "scout:odm-5c5ee0a2ef57b2cf"
         ]
       },
       {
@@ -134823,7 +134862,11 @@
           "subject:ancient-history:science",
           "subject:ancient-history:classic-mesoamerican",
           "subject:ancient-history:origin",
-          "subject:ancient-history:accuracy-analysis"
+          "subject:ancient-history:accuracy-analysis",
+          "scout:odm-7d2f0c5a2d483ae1",
+          "scout:odm-c6f47d46f9f896cc",
+          "scout:odm-d5ceaae3abefeef0",
+          "scout:odm-e71d321184715e81"
         ]
       },
       {
@@ -183691,6 +183734,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c7fabbc7b2bbceb3",
         "url": "https://doi.org/10.37068/evu.17.3"
+      },
+      {
+        "id": "scout:odm-5c5ee0a2ef57b2cf",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Edward Witten",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5c5ee0a2ef57b2cf",
+        "url": "https://en.wikipedia.org/wiki/Edward_Witten"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -276489,6 +276543,50 @@
         "url": "https://doi.org/10.1179/lev.1978.10.1.99"
       },
       {
+        "id": "scout:odm-7d2f0c5a2d483ae1",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Philistine Bichrome ware",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7d2f0c5a2d483ae1",
+        "url": "https://en.wikipedia.org/wiki/Philistine_Bichrome_ware"
+      },
+      {
+        "id": "scout:odm-c6f47d46f9f896cc",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Wind farms occupy fire-prone terrain but show no evidence of targeting burnt land: a multi-scale, time-ordered analysis for Greece",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c6f47d46f9f896cc",
+        "url": "https://doi.org/10.31223/x5vb8n"
+      },
+      {
+        "id": "scout:odm-d5ceaae3abefeef0",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Ancient text corpora",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d5ceaae3abefeef0",
+        "url": "https://en.wikipedia.org/wiki/Ancient_text_corpora"
+      },
+      {
+        "id": "scout:odm-e71d321184715e81",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Levantine pottery",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e71d321184715e81",
+        "url": "https://en.wikipedia.org/wiki/Levantine_pottery"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -287234,6 +287332,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-4d17c5410b7a33c4",
         "url": "https://en.wikipedia.org/wiki/Murder_of_Ahmaud_Arbery"
+      },
+      {
+        "id": "scout:odm-197a68609cdbf139",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "William J. Seymour",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-197a68609cdbf139",
+        "url": "https://en.wikipedia.org/wiki/William_J._Seymour"
+      },
+      {
+        "id": "scout:odm-47df6c8a3b36e0c2",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Azusa Street Revival",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-47df6c8a3b36e0c2",
+        "url": "https://en.wikipedia.org/wiki/Azusa_Street_Revival"
+      },
+      {
+        "id": "scout:odm-7f8d3f7979cbc91b",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Gender studies",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7f8d3f7979cbc91b",
+        "url": "https://en.wikipedia.org/wiki/Gender_studies"
+      },
+      {
+        "id": "scout:odm-8170d369c2267796",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Ottawa",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8170d369c2267796",
+        "url": "https://en.wikipedia.org/wiki/Ottawa"
+      },
+      {
+        "id": "scout:odm-feed1467c5cdbfaa",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Royal Military College of Canada",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-feed1467c5cdbfaa",
+        "url": "https://en.wikipedia.org/wiki/Royal_Military_College_of_Canada"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -360189,7 +360342,7 @@
     "cross_corpus_edges": 4741,
     "cross_corpus_edges_candidate": 4733,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-28T11:50:19Z"
+    "last_growth_at": "2026-12-28T12:20:20Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -360199,24 +360352,24 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8554,
-    "graded_scout_fact_nodes_added": 10143,
+    "graded_scout_fact_nodes_added": 10153,
     "graded_scout_fact_nodes_nested": 10135,
     "living_collision_links_added": 4681,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 7:00 AM ET",
-    "previous_snapshot_et": "2026-12-28 6:30 AM ET",
-    "next_scheduled_et": "2026-12-28 7:30 AM ET",
+    "last_pulse_et": "2026-12-28 7:30 AM ET",
+    "previous_snapshot_et": "2026-12-28 7:00 AM ET",
+    "next_scheduled_et": "2026-12-28 8:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 3,
+      "new_sub_nodes": 10,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 4,
-      "new_subjects": 2,
+      "total_changes": 11,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
@@ -360226,24 +360379,80 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:bear-river-massacre",
-        "label": "Bear River Massacre",
+        "id": "node:scout:odm-5c5ee0a2ef57b2cf",
+        "label": "Edward Witten",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:murder",
-        "label": "Murder",
+        "id": "node:scout:odm-7d2f0c5a2d483ae1",
+        "label": "Philistine Bichrome ware",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-4d17c5410b7a33c4",
-        "label": "Murder of Ahmaud Arbery",
+        "id": "node:scout:odm-c6f47d46f9f896cc",
+        "label": "Wind farms occupy fire-prone terrain but show no evidence of targeting burnt land: a multi-scale, time-ordered analysis for Greece",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-d5ceaae3abefeef0",
+        "label": "Ancient text corpora",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e71d321184715e81",
+        "label": "Levantine pottery",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-197a68609cdbf139",
+        "label": "William J. Seymour",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-47df6c8a3b36e0c2",
+        "label": "Azusa Street Revival",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-7f8d3f7979cbc91b",
+        "label": "Gender studies",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-8170d369c2267796",
+        "label": "Ottawa",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-feed1467c5cdbfaa",
+        "label": "Royal Military College of Canada",
         "tier": null,
         "value": null
       },
@@ -360252,16 +360461,23 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 32552,
-        "to": 32629
+        "from": 32629,
+        "to": 32712
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:bear-river-massacre",
-      "node:subject:high-strangeness:murder",
-      "node:scout:odm-4d17c5410b7a33c4"
+      "node:scout:odm-5c5ee0a2ef57b2cf",
+      "node:scout:odm-7d2f0c5a2d483ae1",
+      "node:scout:odm-c6f47d46f9f896cc",
+      "node:scout:odm-d5ceaae3abefeef0",
+      "node:scout:odm-e71d321184715e81",
+      "node:scout:odm-197a68609cdbf139",
+      "node:scout:odm-47df6c8a3b36e0c2",
+      "node:scout:odm-7f8d3f7979cbc91b",
+      "node:scout:odm-8170d369c2267796",
+      "node:scout:odm-feed1467c5cdbfaa"
     ],
-    "note": "4 real change(s) since the previous snapshot.",
+    "note": "11 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
