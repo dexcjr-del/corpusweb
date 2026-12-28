@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-28T13:00:24Z",
-  "generated_at_et": "2026-12-28 8:00 AM ET",
+  "generated_at_utc": "2026-12-28T13:30:32Z",
+  "generated_at_et": "2026-12-28 8:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "92408b02700826b57066b767a9fd8b9f711cea794080584485c404498710b482",
+    "corpus_web.db": "9ff1ea16df231714456307b2652efa3f17021e17e62d318fef7ba838eda638f2",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -478,7 +478,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1786
+          "value": 1787
         }
       ],
       "candidates_targeted": 4482
@@ -104338,8 +104338,8 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 14806,
-      "cells": 1298,
+      "nodes": 14808,
+      "cells": 1299,
       "links": 4718,
       "cross_links": 4624,
       "internal_links": 94,
@@ -104353,7 +104353,7 @@
         "silas": 222,
         "science": 982,
         "history": 443,
-        "music": 1862,
+        "music": 1863,
         "sigil": 913,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -104363,7 +104363,7 @@
         "religion": 1715,
         "occult": 1421,
         "consciousness": 887,
-        "ancient-history": 1786,
+        "ancient-history": 1787,
         "uap-strangeness": 530,
         "apocrypha-myth": 956,
         "sacred-geometry": 448,
@@ -104944,7 +104944,7 @@
           "subject:music:sistema",
           "subject:music:les-enfants-terribles",
           "subject:music:cellulosic-ethanol-technology",
-          "scout:odm-f7b6beb9ce050423"
+          "subject:music:down"
         ]
       },
       {
@@ -135005,8 +135005,7 @@
           "subject:ancient-history:classic-mesoamerican",
           "subject:ancient-history:origin",
           "subject:ancient-history:accuracy-analysis",
-          "scout:odm-42541736af97d9e1",
-          "scout:odm-4ac36fb8a4098490"
+          "subject:ancient-history:magnus-maximus"
         ]
       },
       {
@@ -135381,6 +135380,7 @@
           "subject:deep-history:classical",
           "subject:deep-history:kalam",
           "subject:deep-history:shrimp-ion",
+          "subject:deep-history:morgan",
           "subject:deep-history:frank-church",
           "subject:deep-history:the-terrorist-surveillance",
           "subject:deep-history:communist-party",
@@ -135466,9 +135466,7 @@
           "subject:deep-history:ubaid",
           "subject:deep-history:constraints",
           "subject:deep-history:schools",
-          "subject:deep-history:morgan",
-          "subject:deep-history:thematic-qur",
-          "scout:odm-2d03586a9d407bc4"
+          "subject:deep-history:thematic-qur"
         ]
       },
       {
@@ -155625,7 +155623,8 @@
           "scout:orfree-a60ffe2bf181d9b9",
           "scout:orfree-1c336020a09b9d15",
           "scout:odm-dcc0d0c0d4f2144b",
-          "scout:odm-46cdbd2daa93c84d"
+          "scout:odm-46cdbd2daa93c84d",
+          "scout:odm-4ac36fb8a4098490"
         ]
       },
       {
@@ -164270,6 +164269,19 @@
         "children": [
           "scout:odm-5aea8f298cbc54f0",
           "scout:odm-837877d3b202fd68"
+        ]
+      },
+      {
+        "id": "subject:deep-history:morgan",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Morgan",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:morgan",
+        "children": [
+          "scout:odm-960726943c6bde91",
+          "scout:odm-2d03586a9d407bc4"
         ]
       },
       {
@@ -176015,18 +176027,6 @@
         ]
       },
       {
-        "id": "subject:deep-history:morgan",
-        "corpus": "deep-history",
-        "kind": "topic",
-        "name": "Morgan",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:morgan",
-        "children": [
-          "scout:odm-960726943c6bde91"
-        ]
-      },
-      {
         "id": "subject:sacred-geometry:temporal-document-classification",
         "corpus": "sacred-geometry",
         "kind": "topic",
@@ -176096,6 +176096,30 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:royal-military-college",
         "children": [
           "scout:odm-feed1467c5cdbfaa"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:magnus-maximus",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Magnus Maximus",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:magnus-maximus",
+        "children": [
+          "scout:odm-42541736af97d9e1"
+        ]
+      },
+      {
+        "id": "subject:music:down",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Down",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:down",
+        "children": [
+          "scout:odm-f7b6beb9ce050423"
         ]
       },
       {
@@ -197531,7 +197555,7 @@
         "corpus": "deep-history",
         "kind": "scout-fact",
         "name": "Anti-Masonic Party",
-        "parent": "deep-history",
+        "parent": "subject:deep-history:morgan",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2d03586a9d407bc4",
@@ -234436,7 +234460,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Down in It",
-        "parent": "music",
+        "parent": "subject:music:down",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f7b6beb9ce050423",
@@ -276786,7 +276810,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Magnus Maximus",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:magnus-maximus",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-42541736af97d9e1",
@@ -276797,7 +276821,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "THE BLAZING PENTAGRAM",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-delphic-oracle",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-4ac36fb8a4098490",
@@ -360550,16 +360574,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7107,
-    "micro_corpora": 1311,
+    "subjects": 7108,
+    "micro_corpora": 1312,
     "sub_corpora": 344,
-    "micro_corpora_promoted": 1612,
+    "micro_corpora_promoted": 1613,
     "sub_corpora_spawned": 329,
     "topic_splits": 757,
     "cross_corpus_edges": 4741,
     "cross_corpus_edges_candidate": 4733,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-28T12:50:22Z"
+    "last_growth_at": "2026-12-28T13:20:37Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -360568,26 +360592,26 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8556,
+    "living_doctrine_nodes_added": 8558,
     "graded_scout_fact_nodes_added": 10157,
-    "graded_scout_fact_nodes_nested": 10145,
+    "graded_scout_fact_nodes_nested": 10149,
     "living_collision_links_added": 4681,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 8:00 AM ET",
-    "previous_snapshot_et": "2026-12-28 7:30 AM ET",
-    "next_scheduled_et": "2026-12-28 8:30 AM ET",
+    "last_pulse_et": "2026-12-28 8:30 AM ET",
+    "previous_snapshot_et": "2026-12-28 8:00 AM ET",
+    "next_scheduled_et": "2026-12-28 9:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 6,
+      "new_sub_nodes": 2,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 7,
+      "total_changes": 2,
       "new_subjects": 2,
-      "micro_corpora_promoted": 2,
+      "micro_corpora_promoted": 1,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
@@ -360596,39 +360620,7 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:ottawa",
-        "label": "Ottawa",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:royal-military-college",
-        "label": "Royal Military College",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2d03586a9d407bc4",
-        "label": "Anti-Masonic Party",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f7b6beb9ce050423",
-        "label": "Down in It",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-42541736af97d9e1",
+        "id": "node:subject:ancient-history:magnus-maximus",
         "label": "Magnus Maximus",
         "tier": null,
         "value": null
@@ -360636,29 +360628,17 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-4ac36fb8a4098490",
-        "label": "THE BLAZING PENTAGRAM",
+        "id": "node:subject:music:down",
+        "label": "Down",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 32712,
-        "to": 32769
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:ottawa",
-      "node:subject:high-strangeness:royal-military-college",
-      "node:scout:odm-2d03586a9d407bc4",
-      "node:scout:odm-f7b6beb9ce050423",
-      "node:scout:odm-42541736af97d9e1",
-      "node:scout:odm-4ac36fb8a4098490"
+      "node:subject:ancient-history:magnus-maximus",
+      "node:subject:music:down"
     ],
-    "note": "7 real change(s) since the previous snapshot.",
+    "note": "2 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
