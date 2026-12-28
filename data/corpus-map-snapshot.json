@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-28T10:47:29Z",
-  "generated_at_et": "2026-12-28 5:47 AM ET",
+  "generated_at_utc": "2026-12-28T11:00:04Z",
+  "generated_at_et": "2026-12-28 6:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "b08dfc8e12e94a5ee0843112ce1a6872bfc93e571ad40845c46c3f627df009ba",
+    "corpus_web.db": "bdb4425ed1d4527db407745b89b4b8a6d215d967b69ed59b8435e842ad2392e6",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 398
+          "value": 399
         },
         {
           "label": "Drill-down nodes",
-          "value": 800
+          "value": 801
         }
       ],
       "candidates_targeted": 0
@@ -478,7 +478,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1778
+          "value": 1779
         }
       ],
       "candidates_targeted": 4431
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 780
+          "value": 781
         },
         {
           "label": "Drill-down nodes",
-          "value": 952
+          "value": 953
         }
       ],
       "candidates_targeted": 2967
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 451
+          "value": 453
         },
         {
           "label": "Drill-down nodes",
-          "value": 643
+          "value": 645
         }
       ],
       "candidates_targeted": 1745
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 32478,
-    "web_candidates_ungraded": 11040,
+    "web_candidates_ungraded": 11162,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 9,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2470
     },
     "web_candidates_latest_ingest_utc": "2026-12-28T10:39:53Z",
-    "web_scout_facts_total": 10144,
-    "web_scout_facts_graded": 10143,
+    "web_scout_facts_total": 10148,
+    "web_scout_facts_graded": 10147,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -103707,6 +103707,47 @@
       "graded_at": "2026-12-28T10:40:26Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion"
+    },
+    {
+      "id": "odm-37023ce0f37e1dfa",
+      "title": "Novel",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T10:49:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Novel",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-438e2c891a50d40d",
+      "title": "Cowboy like Me",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T10:49:43Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Cowboy_like_Me"
+    },
+    {
+      "id": "odm-0612352e84f088e4",
+      "title": "Islamic Golden Age",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T10:55:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Islamic_Golden_Age"
+    },
+    {
+      "id": "odm-77d0e909bf834fa2",
+      "title": "Schools of Islamic theology",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-28T10:55:44Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Schools_of_Islamic_theology"
     }
   ],
   "recent_candidates": [
@@ -103982,36 +104023,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 14760,
-      "cells": 1287,
-      "links": 4711,
-      "cross_links": 4617,
+      "nodes": 14767,
+      "cells": 1288,
+      "links": 4717,
+      "cross_links": 4623,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4613
+        "CANDIDATE": 4619
       },
       "by_corpus": {
         "silas": 222,
-        "science": 980,
+        "science": 982,
         "history": 443,
         "music": 1861,
         "sigil": 913,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 800,
+        "high-strangeness": 801,
         "conspiracy": 85,
         "religion": 1715,
         "occult": 1421,
         "consciousness": 884,
-        "ancient-history": 1778,
+        "ancient-history": 1779,
         "uap-strangeness": 530,
-        "apocrypha-myth": 952,
+        "apocrypha-myth": 953,
         "sacred-geometry": 446,
-        "deep-history": 643
+        "deep-history": 645
       }
     },
     "nodes": [
@@ -104149,6 +104190,7 @@
           "subject:science:the-emerald-tablet",
           "subject:science:doug-bower",
           "subject:science:harvard",
+          "subject:science:mental",
           "subject:science:grassmannian",
           "subject:science:sumerian",
           "subject:science:acoustic",
@@ -104197,7 +104239,6 @@
           "subject:science:anti",
           "subject:science:matching",
           "subject:science:disease-continuity-index",
-          "subject:science:mental",
           "subject:science:defining-emotionally-salient",
           "subject:science:mathematical",
           "subject:science:oregon-desert-sri",
@@ -104263,13 +104304,8 @@
           "subject:science:chatbots",
           "subject:science:dark",
           "subject:science:dating",
-          "scout:odm-f4e86dadb2dc8bbb",
-          "scout:odm-e9ded9829dfd996d",
-          "scout:orfree-48bf36d4f291cf10",
-          "scout:odm-e3f81bd31e93b48a",
-          "scout:odm-d2571a65554c4937",
-          "scout:odm-eca409c33914e7bd",
-          "scout:odm-d5561a0303a52252"
+          "subject:science:sensitive-high-resolution",
+          "subject:science:the-parietal-lobe"
         ]
       },
       {
@@ -104515,6 +104551,7 @@
           "subject:music:come",
           "subject:music:australian",
           "subject:music:criticism",
+          "subject:music:double",
           "music:motif/backmasking",
           "music:motif/persona-death",
           "music:motif/ritual-performance",
@@ -104588,14 +104625,10 @@
           "subject:music:star-wars",
           "subject:music:orchestral-etudes",
           "subject:music:riemann",
-          "subject:music:double",
           "subject:music:special",
           "subject:music:sistema",
           "subject:music:les-enfants-terribles",
-          "subject:music:cellulosic-ethanol-technology",
-          "scout:odm-e2c9183178d1d846",
-          "scout:odm-48249c9ec33052f5",
-          "scout:odm-d5ff21457a1a8885"
+          "subject:music:cellulosic-ethanol-technology"
         ]
       },
       {
@@ -134000,7 +134033,8 @@
           "scout:odm-3a2eb2c207c466aa",
           "scout:odm-e0a03c3606f1325f",
           "scout:orfree-48d39223b6b30b23",
-          "scout:odm-ef2211ca1b858796"
+          "scout:odm-ef2211ca1b858796",
+          "scout:odm-37023ce0f37e1dfa"
         ]
       },
       {
@@ -134160,8 +134194,7 @@
           "subject:religion:nicolaism",
           "subject:religion:list",
           "subject:religion:borromean",
-          "subject:religion:apotropaic",
-          "scout:odm-aeb0f2fc35ded8e1"
+          "subject:religion:apotropaic"
         ]
       },
       {
@@ -134248,8 +134281,7 @@
           "subject:occult:classroom-management",
           "subject:occult:magical",
           "subject:occult:index",
-          "subject:occult:nondualism",
-          "scout:odm-d76971a12c6b399d"
+          "subject:occult:nondualism"
         ]
       },
       {
@@ -134650,12 +134682,7 @@
           "subject:ancient-history:science",
           "subject:ancient-history:classic-mesoamerican",
           "subject:ancient-history:origin",
-          "scout:odm-7ef014538bb3d30a",
-          "scout:odm-3edc162ea12e5557",
-          "scout:odm-1d2df8674ef3943f",
-          "scout:odm-68edc9790218ac7e",
-          "scout:odm-9d43f52c70b35d23",
-          "scout:odm-6cb00bebb1442e2c"
+          "subject:ancient-history:accuracy-analysis"
         ]
       },
       {
@@ -134871,7 +134898,7 @@
           "subject:apocrypha-myth:miracles",
           "subject:apocrypha-myth:trade-centers",
           "subject:apocrypha-myth:from-gods",
-          "scout:orfree-f29afefe0e04fc36"
+          "scout:odm-438e2c891a50d40d"
         ]
       },
       {
@@ -134951,8 +134978,7 @@
           "subject:sacred-geometry:grassmannian",
           "subject:sacred-geometry:islamic-geometric",
           "subject:sacred-geometry:homoplasy",
-          "subject:sacred-geometry:civil",
-          "scout:odm-6125022ddf0e4b42"
+          "subject:sacred-geometry:civil"
         ]
       },
       {
@@ -135112,7 +135138,9 @@
           "subject:deep-history:jawzi",
           "subject:deep-history:timeline",
           "subject:deep-history:ubaid",
-          "subject:deep-history:constraints"
+          "subject:deep-history:constraints",
+          "scout:odm-0612352e84f088e4",
+          "scout:odm-77d0e909bf834fa2"
         ]
       },
       {
@@ -139114,7 +139142,8 @@
           "scout:orfree-79d1ccaadfe3902c",
           "scout:orfree-7a33f0d447e84df3",
           "scout:orfree-f522687b3a981295",
-          "scout:orfree-faf4cfa3d06de9be"
+          "scout:orfree-faf4cfa3d06de9be",
+          "scout:orfree-f29afefe0e04fc36"
         ]
       },
       {
@@ -139592,7 +139621,9 @@
           "scout:odm-a40a36b11826a9c2",
           "scout:orfree-2ec883e708f083dc",
           "scout:odm-2cf6853290c15dea",
-          "scout:odm-7dd2af135babba6c"
+          "scout:odm-7dd2af135babba6c",
+          "scout:orfree-48bf36d4f291cf10",
+          "scout:odm-d5561a0303a52252"
         ]
       },
       {
@@ -139702,7 +139733,8 @@
           "scout:odm-ad293c5663bb26b8",
           "scout:orfree-156fcb13408ea35c",
           "scout:odm-541869822a0c4bda",
-          "scout:bcnd-9380af6369fd692a"
+          "scout:bcnd-9380af6369fd692a",
+          "scout:odm-d76971a12c6b399d"
         ]
       },
       {
@@ -140345,7 +140377,8 @@
           "scout:odm-3b97595e92b50d93",
           "scout:odm-9df3bcad2332c39e",
           "scout:odm-87ebc2f8b614dbae",
-          "scout:odm-078feab21942506b"
+          "scout:odm-078feab21942506b",
+          "scout:odm-7ef014538bb3d30a"
         ]
       },
       {
@@ -141123,7 +141156,9 @@
           "scout:bcnd-060610d6e9e4d6b3",
           "scout:odm-d2382692ce8b7b02",
           "scout:orfree-320a8b5c95672ead",
-          "scout:orfree-877a69c979c9491c"
+          "scout:orfree-877a69c979c9491c",
+          "scout:odm-e2c9183178d1d846",
+          "scout:odm-48249c9ec33052f5"
         ]
       },
       {
@@ -142261,7 +142296,8 @@
           "scout:orfree-42601b5903c06979",
           "scout:orfree-973d7e6ce52e84dc",
           "scout:orfree-bcdf6007faf5c92f",
-          "scout:odm-63e461bf54a1074b"
+          "scout:odm-63e461bf54a1074b",
+          "scout:odm-aeb0f2fc35ded8e1"
         ]
       },
       {
@@ -142910,7 +142946,9 @@
           "scout:odm-03a257edb9f64547",
           "scout:odm-8ca2b37cf0e680ca",
           "scout:odm-aa0d4fcf1d76915d",
-          "scout:odm-63333abca84e0137"
+          "scout:odm-63333abca84e0137",
+          "scout:odm-3edc162ea12e5557",
+          "scout:odm-6cb00bebb1442e2c"
         ]
       },
       {
@@ -159995,6 +160033,19 @@
         ]
       },
       {
+        "id": "subject:science:mental",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Mental",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:mental",
+        "children": [
+          "scout:odm-46196bca7a7b0fc5",
+          "scout:odm-d2571a65554c4937"
+        ]
+      },
+      {
         "id": "subject:high-strangeness:priest-who-appears",
         "corpus": "high-strangeness",
         "kind": "micro_corpus",
@@ -161606,7 +161657,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:temperature",
         "children": [
           "scout:oalex-e2f6d12cf3493ce7",
-          "scout:odm-b4034a6267cbf409"
+          "scout:odm-b4034a6267cbf409",
+          "scout:odm-f4e86dadb2dc8bbb"
         ]
       },
       {
@@ -161874,7 +161926,8 @@
           "scout:orfree-5a935f8fc5ea403a",
           "scout:odm-af7581a87ce16bbd",
           "scout:odm-748506a3dae6d2c9",
-          "scout:odm-79d014780794ef65"
+          "scout:odm-79d014780794ef65",
+          "scout:odm-68edc9790218ac7e"
         ]
       },
       {
@@ -162659,7 +162712,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:peer-review-report",
         "children": [
           "scout:odm-656a81bdd2ea7ab9",
-          "scout:odm-7c4f2e35ce1c72db"
+          "scout:odm-7c4f2e35ce1c72db",
+          "scout:odm-e9ded9829dfd996d"
         ]
       },
       {
@@ -163111,7 +163165,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:note",
         "children": [
           "scout:odm-b9bd3a87105791fe",
-          "scout:odm-5338d0df59e53c08"
+          "scout:odm-5338d0df59e53c08",
+          "scout:odm-6125022ddf0e4b42"
         ]
       },
       {
@@ -163701,6 +163756,19 @@
         ]
       },
       {
+        "id": "subject:music:double",
+        "corpus": "music",
+        "kind": "micro_corpus",
+        "name": "Double",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:double",
+        "children": [
+          "scout:odm-ddf479bfc4efa8da",
+          "scout:odm-d5ff21457a1a8885"
+        ]
+      },
+      {
         "id": "subject:high-strangeness:surveillance",
         "corpus": "high-strangeness",
         "kind": "micro_corpus",
@@ -163810,7 +163878,8 @@
         "children": [
           "scout:orfree-8818b75c60a72ec1",
           "scout:odm-a4a655d126354d57",
-          "scout:orfree-544eddaa68418d41"
+          "scout:orfree-544eddaa68418d41",
+          "scout:odm-1d2df8674ef3943f"
         ]
       },
       {
@@ -166422,18 +166491,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:disease-continuity-index",
         "children": [
           "scout:odm-519c074b80ba9bd6"
-        ]
-      },
-      {
-        "id": "subject:science:mental",
-        "corpus": "science",
-        "kind": "topic",
-        "name": "Mental",
-        "parent": "science",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:science:mental",
-        "children": [
-          "scout:odm-46196bca7a7b0fc5"
         ]
       },
       {
@@ -174873,18 +174930,6 @@
         ]
       },
       {
-        "id": "subject:music:double",
-        "corpus": "music",
-        "kind": "topic",
-        "name": "Double",
-        "parent": "music",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:music:double",
-        "children": [
-          "scout:odm-ddf479bfc4efa8da"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:scratch",
         "corpus": "high-strangeness",
         "kind": "topic",
@@ -175518,6 +175563,42 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:civil",
         "children": [
           "scout:odm-6fb797e9da2caf3d"
+        ]
+      },
+      {
+        "id": "subject:ancient-history:accuracy-analysis",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Accuracy Analysis",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:accuracy-analysis",
+        "children": [
+          "scout:odm-9d43f52c70b35d23"
+        ]
+      },
+      {
+        "id": "subject:science:sensitive-high-resolution",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Sensitive High Resolution",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:sensitive-high-resolution",
+        "children": [
+          "scout:odm-e3f81bd31e93b48a"
+        ]
+      },
+      {
+        "id": "subject:science:the-parietal-lobe",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "The Parietal Lobe",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:the-parietal-lobe",
+        "children": [
+          "scout:odm-eca409c33914e7bd"
         ]
       },
       {
@@ -191882,11 +191963,22 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "The Gospel of Thomas, discovered in 1945 at Nag Hammadi, Egypt, contains Saying 113 where Jesus states the kingdom of God is spread upon the earth and men do not see it, a concept ",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-f29afefe0e04fc36",
         "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas"
+      },
+      {
+        "id": "scout:odm-438e2c891a50d40d",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Cowboy like Me",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-438e2c891a50d40d",
+        "url": "https://en.wikipedia.org/wiki/Cowboy_like_Me"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -196848,6 +196940,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-4f7e7c2c1880a129",
         "url": "https://doi.org/10.4312/dp.46.27"
+      },
+      {
+        "id": "scout:odm-0612352e84f088e4",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Islamic Golden Age",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-0612352e84f088e4",
+        "url": "https://en.wikipedia.org/wiki/Islamic_Golden_Age"
+      },
+      {
+        "id": "scout:odm-77d0e909bf834fa2",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Schools of Islamic theology",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-77d0e909bf834fa2",
+        "url": "https://en.wikipedia.org/wiki/Schools_of_Islamic_theology"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -217094,7 +217208,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Beyond Gnosticism: Myth, Lifestyle, and Society in the School of Valentinus",
-        "parent": "religion",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-aeb0f2fc35ded8e1",
@@ -233715,7 +233829,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Golden pagodas and platinum albums: Developing and decolonizing copyright in Myanmar",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e2c9183178d1d846",
@@ -233726,7 +233840,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Golden pagodas and platinum albums: Developing and decolonizing copyright in Myanmar",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-48249c9ec33052f5",
@@ -233737,7 +233851,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Francois Rabbath's A New Technique for Double Bass and its orchestral application",
-        "parent": "music",
+        "parent": "subject:music:double",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d5ff21457a1a8885",
@@ -241371,7 +241485,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Hunting for heat pulses: streamwater temperature responses to summer storms as tracer for urban water sources",
-        "parent": "science",
+        "parent": "subject:science:temperature",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f4e86dadb2dc8bbb",
@@ -241382,7 +241496,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Peer Review Report For: Do macrophages follow the beat of circadian rhythm in TIME (Tumor Immune Microenvironment)? [version 1; peer review: 2 approved]",
-        "parent": "science",
+        "parent": "subject:science:peer-review-report",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e9ded9829dfd996d",
@@ -241393,7 +241507,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "The dissertation on quantum contextuality and finite geometry applies Mermin–Peres square proofs to quantum computation, connecting finite projective planes to qubit measurement.",
-        "parent": "science",
+        "parent": "subject:science:quantum-physics-mechanics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-48bf36d4f291cf10",
@@ -241404,7 +241518,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "The GSC Sensitive High Resolution Ion Microprobe (SHRIMP): analytical techniques of zircon U-Th-Pb age determinations and performance evaluation",
-        "parent": "science",
+        "parent": "subject:science:sensitive-high-resolution",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e3f81bd31e93b48a",
@@ -241415,7 +241529,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Sex Differences in Parietal Lobe Activation Among Orienteering Athletes During a Mental Rotation Task: Evidence from fNIRS",
-        "parent": "science",
+        "parent": "subject:science:mental",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d2571a65554c4937",
@@ -241426,7 +241540,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Where Is It? The Parietal Lobe Pathway",
-        "parent": "science",
+        "parent": "subject:science:the-parietal-lobe",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-eca409c33914e7bd",
@@ -241437,7 +241551,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Orientations of BCFW charts on the Grassmannian",
-        "parent": "science",
+        "parent": "subject:science:quantum-physics-mechanics",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d5561a0303a52252",
@@ -259741,7 +259855,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Surrealism and the Thebah Masonic Lodge",
-        "parent": "occult",
+        "parent": "subject:occult:rosicrucian-secret-orders",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d76971a12c6b399d",
@@ -275966,7 +276080,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "I discovered a Roman fort in Wales – it may hold the key to the ancient Welsh legend of Macsen Wledig",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7ef014538bb3d30a",
@@ -275977,7 +276091,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "<i>The Story of Decipherment from Egyptian Hieroglyphs to Maya Script</i>. Maurice Pope.",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3edc162ea12e5557",
@@ -275988,7 +276102,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-southeastern-ceremon-temple",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-1d2df8674ef3943f",
@@ -275999,7 +276113,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The Myth of ‘Bengali Migration’ to Arakan Debunked",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-old-norse-large-scale",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-68edc9790218ac7e",
@@ -276010,7 +276124,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Accuracy Analysis of Photogrammetry Using UAV Low-Altitude Aerial Surveying:Focusing on Buried Heritage",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:accuracy-analysis",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-9d43f52c70b35d23",
@@ -276021,7 +276135,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Jean-François Champollion",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-6cb00bebb1442e2c",
@@ -279860,7 +279974,7 @@
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
         "name": "Art. II.—Note on the Sri Jantra and Khat Kon Chakra, (Six-Angled Wheel), or Double Equilateral Triangle",
-        "parent": "sacred-geometry",
+        "parent": "subject:sacred-geometry:note",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-6125022ddf0e4b42",
@@ -286696,6 +286810,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b2fb1e886d35b7bd",
         "url": "https://en.wikipedia.org/wiki/Scrupulosity"
+      },
+      {
+        "id": "scout:odm-37023ce0f37e1dfa",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Novel",
+        "parent": "high-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-37023ce0f37e1dfa",
+        "url": "https://en.wikipedia.org/wiki/Novel"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -310722,7 +310847,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 18 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3d849fc73e2e3dd7",
           "corpus_web.db · web_scout_facts · orfree-6892afb015d98fee",
@@ -310731,7 +310856,7 @@
           "corpus_web.db · web_scout_facts · orfree-aaebefe9f5c9c235",
           "corpus_web.db · web_scout_facts · odm-ccbeed29eb9d1e02"
         ],
-        "fact_count": 17
+        "fact_count": 18
       },
       {
         "id": "L1541",
@@ -325311,13 +325436,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d66912717b81e2b9",
-          "corpus_web.db · web_scout_facts · orfree-4256a786eaeb0fd3",
           "corpus_web.db · web_scout_facts · orfree-1addcaf907e95a95"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L2481",
@@ -337785,14 +337909,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2e9ea061fefee202",
           "corpus_web.db · web_scout_facts · orfree-443737dd8cf59050",
           "corpus_web.db · web_scout_facts · orfree-97e5e84336b47cea",
-          "corpus_web.db · web_scout_facts · odm-63e461bf54a1074b"
+          "corpus_web.db · web_scout_facts · odm-63e461bf54a1074b",
+          "corpus_web.db · web_scout_facts · odm-aeb0f2fc35ded8e1"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3293",
@@ -352590,13 +352715,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:07d4b66d0fa11599",
           "corpus_web.db · web_scout_facts · odm-b9bd3a87105791fe",
-          "corpus_web.db · web_scout_facts · odm-5338d0df59e53c08"
+          "corpus_web.db · web_scout_facts · odm-5338d0df59e53c08",
+          "corpus_web.db · web_scout_facts · odm-6125022ddf0e4b42"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4328",
@@ -359430,6 +359556,97 @@
           "corpus_web.db · web_scout_facts · orfree-4f7e7c2c1880a129"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4797",
+        "a": "subject:consciousness:ndes-psi-anomalous-cogni-consciousness",
+        "b": "subject:science:the-parietal-lobe",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:70e71252b1491439",
+          "corpus_web.db · web_scout_facts · orfree-4256a786eaeb0fd3"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4798",
+        "a": "subject:consciousness:nde-psi-anomalous-cognition",
+        "b": "subject:science:the-parietal-lobe",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c52cd11cf97df7f8",
+          "corpus_web.db · web_scout_facts · orfree-017beea4fc3562e5",
+          "corpus_web.db · web_scout_facts · orfree-034b1edafa6ab0cc"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L4799",
+        "a": "subject:ancient-history:accuracy-analysis",
+        "b": "subject:science:aerial",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c195512b975af10c",
+          "corpus_web.db · web_scout_facts · odm-9d43f52c70b35d23"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4800",
+        "a": "subject:science:sensitive-high-resolution",
+        "b": "subject:deep-history:sensitive-high-resolution",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:940d027beb0c53a5",
+          "corpus_web.db · web_scout_facts · odm-e3f81bd31e93b48a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4801",
+        "a": "subject:science:the-parietal-lobe",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d15f0c172e0f4c28",
+          "corpus_web.db · web_scout_facts · odm-eca409c33914e7bd"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L4802",
+        "a": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "b": "subject:sacred-geometry:the-kabbalah",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:153bc5e0b678c618",
+          "corpus_web.db · web_scout_facts · orfree-f29afefe0e04fc36"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -359536,16 +359753,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7096,
-    "micro_corpora": 1306,
+    "subjects": 7097,
+    "micro_corpora": 1308,
     "sub_corpora": 344,
-    "micro_corpora_promoted": 1607,
+    "micro_corpora_promoted": 1609,
     "sub_corpora_spawned": 329,
     "topic_splits": 757,
-    "cross_corpus_edges": 4734,
-    "cross_corpus_edges_candidate": 4726,
+    "cross_corpus_edges": 4740,
+    "cross_corpus_edges_candidate": 4732,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-28T10:40:12Z"
+    "last_growth_at": "2026-12-28T10:50:12Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -359554,223 +359771,152 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8540,
-    "graded_scout_fact_nodes_added": 10127,
-    "graded_scout_fact_nodes_nested": 10099,
-    "living_collision_links_added": 4674,
+    "living_doctrine_nodes_added": 8543,
+    "graded_scout_fact_nodes_added": 10131,
+    "graded_scout_fact_nodes_nested": 10119,
+    "living_collision_links_added": 4680,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 5:47 AM ET",
-    "previous_snapshot_et": "2026-12-28 5:30 AM ET",
-    "next_scheduled_et": "2026-12-28 6:00 AM ET",
+    "last_pulse_et": "2026-12-28 6:00 AM ET",
+    "previous_snapshot_et": "2026-12-28 5:47 AM ET",
+    "next_scheduled_et": "2026-12-28 6:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 20,
+      "new_bridges": 6,
+      "new_sub_nodes": 7,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 21,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
+      "total_changes": 13,
+      "new_subjects": 3,
+      "micro_corpora_promoted": 2,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 6
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f29afefe0e04fc36",
-        "label": "The Gospel of Thomas, discovered in 1945 at Nag Hammadi, Egypt, contains Saying 113 where Jesus states the kingdom of God is spread upon the earth and men do not see it, a concept ",
+        "id": "node:subject:ancient-history:accuracy-analysis",
+        "label": "Accuracy Analysis",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-aeb0f2fc35ded8e1",
-        "label": "Beyond Gnosticism: Myth, Lifestyle, and Society in the School of Valentinus",
+        "id": "node:subject:science:sensitive-high-resolution",
+        "label": "Sensitive High Resolution",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e2c9183178d1d846",
-        "label": "Golden pagodas and platinum albums: Developing and decolonizing copyright in Myanmar",
+        "id": "node:subject:science:the-parietal-lobe",
+        "label": "The Parietal Lobe",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-48249c9ec33052f5",
-        "label": "Golden pagodas and platinum albums: Developing and decolonizing copyright in Myanmar",
+        "id": "node:scout:odm-438e2c891a50d40d",
+        "label": "Cowboy like Me",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d5ff21457a1a8885",
-        "label": "Francois Rabbath's A New Technique for Double Bass and its orchestral application",
+        "id": "node:scout:odm-0612352e84f088e4",
+        "label": "Islamic Golden Age",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f4e86dadb2dc8bbb",
-        "label": "Hunting for heat pulses: streamwater temperature responses to summer storms as tracer for urban water sources",
+        "id": "node:scout:odm-77d0e909bf834fa2",
+        "label": "Schools of Islamic theology",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e9ded9829dfd996d",
-        "label": "Peer Review Report For: Do macrophages follow the beat of circadian rhythm in TIME (Tumor Immune Microenvironment)? [version 1; peer review: 2 approved]",
+        "id": "node:scout:odm-37023ce0f37e1dfa",
+        "label": "Novel",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-48bf36d4f291cf10",
-        "label": "The dissertation on quantum contextuality and finite geometry applies Mermin–Peres square proofs to quantum computation, connecting finite projective planes to qubit measurement.",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:ndes-psi-anomalous-cogni-consciousness|subject:science:the-parietal-lobe|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e3f81bd31e93b48a",
-        "label": "The GSC Sensitive High Resolution Ion Microprobe (SHRIMP): analytical techniques of zircon U-Th-Pb age determinations and performance evaluation",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:nde-psi-anomalous-cognition|subject:science:the-parietal-lobe|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d2571a65554c4937",
-        "label": "Sex Differences in Parietal Lobe Activation Among Orienteering Athletes During a Mental Rotation Task: Evidence from fNIRS",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:accuracy-analysis|subject:science:aerial|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-eca409c33914e7bd",
-        "label": "Where Is It? The Parietal Lobe Pathway",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:science:sensitive-high-resolution|subject:deep-history:sensitive-high-resolution|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d5561a0303a52252",
-        "label": "Orientations of BCFW charts on the Grassmannian",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:science:the-parietal-lobe|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d76971a12c6b399d",
-        "label": "Surrealism and the Thebah Masonic Lodge",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7ef014538bb3d30a",
-        "label": "I discovered a Roman fort in Wales – it may hold the key to the ancient Welsh legend of Macsen Wledig",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-3edc162ea12e5557",
-        "label": "<i>The Story of Decipherment from Egyptian Hieroglyphs to Maya Script</i>. Maurice Pope.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1d2df8674ef3943f",
-        "label": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-68edc9790218ac7e",
-        "label": "The Myth of ‘Bengali Migration’ to Arakan Debunked",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9d43f52c70b35d23",
-        "label": "Accuracy Analysis of Photogrammetry Using UAV Low-Altitude Aerial Surveying:Focusing on Buried Heritage",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-6cb00bebb1442e2c",
-        "label": "Jean-François Champollion",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-6125022ddf0e4b42",
-        "label": "Art. II.—Note on the Sri Jantra and Khat Kon Chakra, (Six-Angled Wheel), or Double Equilateral Triangle",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 32397,
-        "to": 32478
       }
     ],
     "changed_ids": [
-      "node:scout:orfree-f29afefe0e04fc36",
-      "node:scout:odm-aeb0f2fc35ded8e1",
-      "node:scout:odm-e2c9183178d1d846",
-      "node:scout:odm-48249c9ec33052f5",
-      "node:scout:odm-d5ff21457a1a8885",
-      "node:scout:odm-f4e86dadb2dc8bbb",
-      "node:scout:odm-e9ded9829dfd996d",
-      "node:scout:orfree-48bf36d4f291cf10",
-      "node:scout:odm-e3f81bd31e93b48a",
-      "node:scout:odm-d2571a65554c4937",
-      "node:scout:odm-eca409c33914e7bd",
-      "node:scout:odm-d5561a0303a52252",
-      "node:scout:odm-d76971a12c6b399d",
-      "node:scout:odm-7ef014538bb3d30a",
-      "node:scout:odm-3edc162ea12e5557",
-      "node:scout:odm-1d2df8674ef3943f",
-      "node:scout:odm-68edc9790218ac7e",
-      "node:scout:odm-9d43f52c70b35d23",
-      "node:scout:odm-6cb00bebb1442e2c",
-      "node:scout:odm-6125022ddf0e4b42"
+      "node:subject:ancient-history:accuracy-analysis",
+      "node:subject:science:sensitive-high-resolution",
+      "node:subject:science:the-parietal-lobe",
+      "node:scout:odm-438e2c891a50d40d",
+      "node:scout:odm-0612352e84f088e4",
+      "node:scout:odm-77d0e909bf834fa2",
+      "node:scout:odm-37023ce0f37e1dfa",
+      "link:subject:consciousness:ndes-psi-anomalous-cogni-consciousness|subject:science:the-parietal-lobe|cross-corpus collision",
+      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:science:the-parietal-lobe|cross-corpus collision",
+      "link:subject:ancient-history:accuracy-analysis|subject:science:aerial|cross-corpus collision",
+      "link:subject:science:sensitive-high-resolution|subject:deep-history:sensitive-high-resolution|cross-corpus collision",
+      "link:subject:science:the-parietal-lobe|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:sacred-geometry:the-kabbalah|cross-corpus collision"
     ],
-    "note": "21 real change(s) since the previous snapshot.",
+    "note": "13 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
