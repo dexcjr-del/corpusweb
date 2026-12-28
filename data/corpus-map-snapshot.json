@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-28T22:30:20Z",
-  "generated_at_et": "2026-12-28 5:30 PM ET",
+  "generated_at_utc": "2026-12-28T22:46:40Z",
+  "generated_at_et": "2026-12-28 5:46 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "777959103b2440c8f4ebc060ad29dd8c91f30e972683b64e25cc85b41a138bf7",
+    "corpus_web.db": "910258c3ce1ff2886dfa5f07f3fc2e739e8f336c54a1b5a8cf2dabb0b596eb87",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34400,
-    "web_candidates_ungraded": 12052,
+    "web_candidates_ungraded": 11861,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -108239,7 +108239,7 @@
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-28T10:47:25Z",
+    "generated_at": "2026-12-28T22:46:35Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -108275,14 +108275,14 @@
     "counts": {
       "nodes": 15295,
       "cells": 1374,
-      "links": 4853,
-      "cross_links": 4759,
+      "links": 4854,
+      "cross_links": 4760,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4755
+        "CANDIDATE": 4756
       },
       "by_corpus": {
         "silas": 222,
@@ -139227,8 +139227,7 @@
           "subject:apocrypha-myth:guantanamo-bay",
           "subject:apocrypha-myth:slavic",
           "subject:apocrypha-myth:consanguineous",
-          "subject:apocrypha-myth:the-role-played",
-          "scout:odm-7d19e55f40ab906f"
+          "subject:apocrypha-myth:the-role-played"
         ]
       },
       {
@@ -143505,7 +143504,8 @@
           "scout:orfree-d9fdd308f9c35da8",
           "scout:odm-085735576eea329e",
           "scout:odm-371dd539f817ee20",
-          "scout:orfree-548c22d194a76f3f"
+          "scout:orfree-548c22d194a76f3f",
+          "scout:odm-7d19e55f40ab906f"
         ]
       },
       {
@@ -198602,7 +198602,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "List of Philippine mythological figures",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7d19e55f40ab906f",
@@ -372318,6 +372318,21 @@
           "corpus_web.db · web_scout_facts · orfree-c8182b291732e8ac"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L4945",
+        "a": "subject:apocrypha-myth:gnostic-gospels-nag-hammadi",
+        "b": "subject:religion:satan-ministries",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6c72f666fd2317a6",
+          "corpus_web.db · web_scout_facts · odm-7d19e55f40ab906f"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -372432,10 +372447,10 @@
     "micro_corpora_promoted": 1637,
     "sub_corpora_spawned": 334,
     "topic_splits": 767,
-    "cross_corpus_edges": 4883,
-    "cross_corpus_edges_candidate": 4875,
+    "cross_corpus_edges": 4884,
+    "cross_corpus_edges_candidate": 4876,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-28T22:26:46Z"
+    "last_growth_at": "2026-12-28T22:36:47Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -372446,690 +372461,42 @@
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8655,
     "graded_scout_fact_nodes_added": 10547,
-    "graded_scout_fact_nodes_nested": 10541,
-    "living_collision_links_added": 4822,
+    "graded_scout_fact_nodes_nested": 10542,
+    "living_collision_links_added": 4823,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 5:30 PM ET",
-    "previous_snapshot_et": "2026-12-28 5:00 PM ET",
+    "last_pulse_et": "2026-12-28 5:46 PM ET",
+    "previous_snapshot_et": "2026-12-28 5:30 PM ET",
     "next_scheduled_et": "2026-12-28 6:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 41,
-      "new_sub_nodes": 136,
+      "new_bridges": 1,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 177,
-      "new_subjects": 25,
-      "micro_corpora_promoted": 9,
-      "sub_corpora_spawned": 2,
-      "topic_splits": 5,
-      "cross_corpus_edges": 44
+      "total_changes": 1,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:the-tavistock-clinic",
-        "label": "The Tavistock Clinic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:military-government-uap-investigation",
-        "label": "Military & Government UAP Reports: Project: Investigation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:military-government-uap-phenomena",
-        "label": "Military & Government UAP Reports: Project: Phenomena",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-religion",
-        "label": "The Grand Lodge: Masonic: Deep-History: Religion",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-data",
-        "label": "The Grand Lodge: Masonic: Deep-History: Data",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-grand-lodge-masonic-occult",
-        "label": "The Grand Lodge: Masonic: Deep-History: Occult",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:paenitentiale-theodori",
-        "label": "Paenitentiale Theodori",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:the-role-played",
-        "label": "The Role Played",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:islamic-law",
-        "label": "Islamic Law",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:quasi",
-        "label": "Quasi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:augustine",
-        "label": "Augustine",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:limitation",
-        "label": "Limitation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:occult:colorado-springs",
-        "label": "Colorado Springs",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:navigation",
-        "label": "Navigation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:psychological",
-        "label": "Psychological",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:christmas",
-        "label": "Christmas",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:super-bowl",
-        "label": "Super Bowl",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:petrographic",
-        "label": "Petrographic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:formation-world-tour",
-        "label": "Formation World Tour",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:occult:religious-practices",
-        "label": "Religious & Practices",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:microsoft",
-        "label": "Microsoft",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:scopes-trial",
-        "label": "Scopes Trial",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:malnutrition-shortens",
-        "label": "Malnutrition & Shortens",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:cognitive-stylistic-approach",
-        "label": "Cognitive Stylistic Approach",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:khajuraho-group",
-        "label": "Khajuraho Group",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:chronic-alcohol",
-        "label": "Chronic & Alcohol",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:music:the-minoan",
-        "label": "The Minoan",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-b028cf724fd1b83f",
-        "label": "Front Matter",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-04b8df311a91ce95",
-        "label": "The 2008 study 'Limitation of the Geometric Module: Evidence from Children's Reorientation Behavior in a Trapezoidal Room' tests spatial cognition in children, linking environmenta",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d9b4f26b90e9b578",
-        "label": "Orchestrated Reduction of Quantum Coherence in Brain Microtubules: A Model for Consciousness",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8f034c4c1083f703",
-        "label": "The supplemental material for 'Navigation and Spatial Learning in Hermann's Tortoises: Insights From Geometric Reorientation' documents animal spatial learning using geometric cues",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a652b5d99eed4cbb",
-        "label": "Bi-versus monohemispheric performance in split-brain and partially split-brain macaques",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-87a89409ffbf2aa9",
-        "label": "Spatial Navigation Game in EEG-integrated VR for Screening Cognitive Impairment: Protocol for Feasibility and Pilot Study (Preprint)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-92e8cef64009273e",
-        "label": "The 2007 Brain Research study on ERP evidence for the split fovea theory provides neurophysiological data relevant to consciousness research on visual awareness and divided visual ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-0b081d0c05d7989b",
-        "label": "The Role Played by Epigraphy in Archaeological Divulgation",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0af42e824294e92a",
-        "label": "The cryptoterrestrial UFO hypothesis, discussed by Harvard researchers in 2024, proposes that non-human intelligences may live concealed on Earth, echoing apocryphal traditions of ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-eeef83865de670b4",
-        "label": "The Gospel of Thomas, Coptic edition, is preserved in the Nag Hammadi library discovered in 1945, linking apocryphal text to a dated archaeological find.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-398cdef18f39efa6",
-        "label": "The Sumerian Descent of Inanna myth shares its underworld journey motif with the later Babylonian Descent of Ishtar, linking ancient Mesopotamian religion to the apocryphal and myt",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d3bb557c0dbe2be1",
-        "label": "The Nag Hammadi library, a collection of early Christian Gnostic texts including apocryphal gospels, was discovered near Nag Hammadi, Upper Egypt, in 1945.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d9fdd308f9c35da8",
-        "label": "The Gospel of Truth is a Gnostic text from the New Testament apocrypha found among the Nag Hammadi codices in Egypt in 1945, linking apocryphal myth to ancient history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-085735576eea329e",
-        "label": "Historiography of early Christianity",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-371dd539f817ee20",
-        "label": "The Gospel according to Thomas",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-37f5ed4ec5273f61",
-        "label": "Erich von Däniken's 1968 book Chariots of the Gods? claimed the Nazca Lines were an ancient alien airfield, directly linking the Peruvian geoglyphs to the ancient astronaut mythos.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-548c22d194a76f3f",
-        "label": "The Gospel of Thomas is an apocryphal sayings gospel dated to the 1st–2nd century CE, linking apocryphal myth to early Christian textual history.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-dff6978567aa5c4b",
-        "label": "The 2026 obituaries of Erich von Däniken document his career promoting the ancient astronaut hypothesis, which recasts apocryphal religious texts as records of extraterrestrial con",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a3be9c4e8ff904d9",
-        "label": "Chronology of Jesus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c6b96a9022ea3852",
-        "label": "Greece before Homer: Ancient Chronology and Mythology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7d19e55f40ab906f",
-        "label": "List of Philippine mythological figures",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3a191f39d8ec25c1",
-        "label": "The 2023 GEMS study attributes global surface temperature trends to carbon emissions, providing deep-history climate data relevant to the science corpus.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-700d3d9d162ed5c6",
-        "label": "The 2014 Marine Chemistry study on dissolved copper isotope biogeochemistry in the Tasman Sea provides deep-history ocean geochemistry data linking to the science corpus.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-91ff165acf7aa5ea",
-        "label": "David Attenborough's 1979 series Life on Earth popularized deep-history evolutionary narrative, connecting broadcast media to the deep-history corpus.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-19864bbe4e5a51ae",
-        "label": "Beyond Nuts and Bolts: High Strangeness, Absurdity, and Vallée’s Control-System Hypothesis in UAP Research",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4d60dbca4323785b",
-        "label": "What Canadians Think About Unidentified Anomalous Phenomena (UAP): Evidence from the 2025 Sky Canada Project",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d556c0a116d38234",
-        "label": "David Grusch's 2023 whistleblower claims about UAP retrieval programs reference the 1947 Roswell incident and the alleged 1948 Aztec, New Mexico UFO crash, connecting modern whistl",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3dbfc7726ca400d8",
-        "label": "Hindu temple architecture uses Vastu Shastra mandala plans, directly connecting religious architecture to sacred-geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4d7f85ccab3f1d54",
-        "label": "The 1903 Journal of the Royal Asiatic Society article \"Note on the Sri Jantra and Khat Kon Chakra\" describes the Sri Yantra as composed of nine interlocking triangles radiating fro",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-713ced508dcebe46",
-        "label": "Hindu temple design is governed by the Vāstu-puruṣa-mandala and Vastu Śāstras, linking religious architecture to sacred-geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-77e242bbe83c9765",
-        "label": "The Khajuraho temples, built between 950 and 1050 CE by the Chandela dynasty, use the vastu-purusha-mandala design plan, linking religion to sacred geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-803abbe10692a628",
-        "label": "Vastu shastra is a traditional Hindu system of architecture based on the vastu-purusha-mandala, linking religion to sacred geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8c45c8b321bdac82",
-        "label": "The Sumerian terms An (heaven/sky) and Ki (earth) name the paired deities An and Ki, whose union produces Enlil in Sumerian religion; this cosmological pair underlies the later rel",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:satan-ministries|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:the-tavistock-clinic",
-      "node:subject:uap-strangeness:military-government-uap-investigation",
-      "node:subject:uap-strangeness:military-government-uap-phenomena",
-      "node:subject:deep-history:the-grand-lodge-masonic-religion",
-      "node:subject:deep-history:the-grand-lodge-masonic-data",
-      "node:subject:deep-history:the-grand-lodge-masonic-occult",
-      "node:subject:high-strangeness:paenitentiale-theodori",
-      "node:subject:apocrypha-myth:the-role-played",
-      "node:subject:sacred-geometry:islamic-law",
-      "node:subject:sacred-geometry:quasi",
-      "node:subject:high-strangeness:augustine",
-      "node:subject:consciousness:limitation",
-      "node:subject:occult:colorado-springs",
-      "node:subject:consciousness:navigation",
-      "node:subject:history:psychological",
-      "node:subject:history:christmas",
-      "node:subject:history:super-bowl",
-      "node:subject:ancient-history:petrographic",
-      "node:subject:history:formation-world-tour",
-      "node:subject:occult:religious-practices",
-      "node:subject:religion:microsoft",
-      "node:subject:history:scopes-trial",
-      "node:subject:history:malnutrition-shortens",
-      "node:subject:ancient-history:cognitive-stylistic-approach",
-      "node:subject:religion:khajuraho-group",
-      "node:subject:history:chronic-alcohol",
-      "node:subject:music:the-minoan",
-      "node:scout:odm-b028cf724fd1b83f",
-      "node:scout:orfree-04b8df311a91ce95",
-      "node:scout:odm-d9b4f26b90e9b578",
-      "node:scout:orfree-8f034c4c1083f703",
-      "node:scout:odm-a652b5d99eed4cbb",
-      "node:scout:odm-87a89409ffbf2aa9",
-      "node:scout:orfree-92e8cef64009273e",
-      "node:scout:odm-0b081d0c05d7989b",
-      "node:scout:orfree-0af42e824294e92a",
-      "node:scout:orfree-eeef83865de670b4",
-      "node:scout:orfree-398cdef18f39efa6",
-      "node:scout:orfree-d3bb557c0dbe2be1",
-      "node:scout:orfree-d9fdd308f9c35da8",
-      "node:scout:odm-085735576eea329e",
-      "node:scout:odm-371dd539f817ee20",
-      "node:scout:orfree-37f5ed4ec5273f61",
-      "node:scout:orfree-548c22d194a76f3f",
-      "node:scout:orfree-dff6978567aa5c4b",
-      "node:scout:odm-a3be9c4e8ff904d9",
-      "node:scout:odm-c6b96a9022ea3852",
-      "node:scout:odm-7d19e55f40ab906f",
-      "node:scout:orfree-3a191f39d8ec25c1",
-      "node:scout:orfree-700d3d9d162ed5c6",
-      "node:scout:orfree-91ff165acf7aa5ea",
-      "node:scout:odm-19864bbe4e5a51ae",
-      "node:scout:odm-4d60dbca4323785b",
-      "node:scout:orfree-d556c0a116d38234",
-      "node:scout:orfree-3dbfc7726ca400d8",
-      "node:scout:orfree-4d7f85ccab3f1d54",
-      "node:scout:orfree-713ced508dcebe46",
-      "node:scout:orfree-77e242bbe83c9765",
-      "node:scout:orfree-803abbe10692a628",
-      "node:scout:orfree-8c45c8b321bdac82",
-      "node:scout:odm-993be731d5990fa0",
-      "node:scout:odm-935a43ed83f51728",
-      "node:scout:odm-aade2d48ad77ba88",
-      "node:scout:orfree-9b27b1c5c8ccbb05",
-      "node:scout:orfree-af78af92640058de",
-      "node:scout:orfree-d682b597d30b1e4c",
-      "node:scout:orfree-de022dc1f1b486b8",
-      "node:scout:orfree-9cb4be6a8bf85954",
-      "node:scout:orfree-417a6b075f15aba4",
-      "node:scout:orfree-50e91299a336cc71",
-      "node:scout:orfree-c8182b291732e8ac",
-      "node:scout:odm-705ebe93f9f151ef",
-      "node:scout:orfree-74574278bd399f26",
-      "node:scout:orfree-d370428cd1baabef",
-      "node:scout:odm-07dbf917b38da953",
-      "node:scout:odm-ce1a1a130196d1ed",
-      "node:scout:odm-d3aac2ef104df5e5",
-      "node:scout:odm-4dda6915b013c0d6",
-      "node:scout:odm-99394f0a59ddd911",
-      "node:scout:odm-1e7af81698eb49d3",
-      "node:scout:odm-bde84e5e80b95154",
-      "node:scout:odm-88738086f76a90cd",
-      "node:scout:odm-bbf555886d30d187",
-      "node:scout:odm-5cab6bdac1353d1d",
-      "node:scout:odm-aa91a73a02ea2285",
-      "node:scout:orfree-c379f0fbd2872d60",
-      "node:scout:orfree-0b727c6547bb29b0",
-      "node:scout:orfree-0c8b627806fd62e4",
-      "node:scout:orfree-cd79a0ab96ec1b5d",
-      "node:scout:orfree-a7b1ad5a581628cf",
-      "node:scout:orfree-4bc536d3086c28a4",
-      "node:scout:oalex-391d0e8baf5e53b4",
-      "node:scout:odm-e799c9031673df8a",
-      "node:scout:oalex-d24ddf54cd31f173",
-      "node:scout:orfree-8c33d5f49f208120",
-      "node:scout:orfree-f216b6fc2490a6b7",
-      "node:scout:odm-2f7d41ec137f1e5e",
-      "node:scout:odm-d6ee532678183b50",
-      "node:scout:oalex-a975e2da79c1100c",
-      "node:scout:oalex-12914a8cf901e9d3",
-      "node:scout:odm-825c5817b3b9a41d",
-      "node:scout:odm-fd083cec2954a1fb",
-      "node:scout:orfree-1cc61cc1c19098d6",
-      "node:scout:orfree-2b16dc5a4973a032",
-      "node:scout:orfree-2f0475519bd32afc",
-      "node:scout:oalex-5a4c394351a87dbb",
-      "node:scout:oalex-0275dd31fe2644dc",
-      "node:scout:oalex-ef6095a7f8b43b95",
-      "node:scout:odm-463dc597fa83a572",
-      "node:scout:oalex-54d466b739836e62",
-      "node:scout:oalex-d3274739dbe9507d",
-      "node:scout:oalex-3ec083a7e6d7e97c",
-      "node:scout:oalex-98bf10803e7177dd",
-      "node:scout:orfree-b2a37f24b6a680d5",
-      "node:scout:odm-60e15f1e2051e399",
-      "node:scout:odm-ee7f156cce97c923",
-      "node:scout:odm-1f5d45e2eb1002e2",
-      "node:scout:orfree-aff62e43e389595a",
-      "node:scout:orfree-c17475f5e9eb073c",
-      "node:scout:odm-2bc89c33c1153e23",
-      "node:scout:odm-35f4f2d27e03a242",
-      "node:scout:odm-da0217035f014582",
-      "node:scout:odm-153eb601fbbe4d0d",
-      "node:scout:odm-23bde06260b96301",
-      "node:scout:odm-dbfdfc3afaf0650e",
-      "node:scout:odm-ec65de67d8e37259",
-      "node:scout:orfree-0f7f5cca20fae990",
-      "node:scout:orfree-12e74f85b0cf0bd6",
-      "node:scout:orfree-6de16245dc6a431e",
-      "node:scout:odm-0840bf9cde755be6",
-      "node:scout:odm-b9c27da5373a233d",
-      "node:scout:orfree-e865e56d1d1093a5",
-      "node:scout:odm-0775f595d837bc7e",
-      "node:scout:odm-073ad7de129e9fc8",
-      "node:scout:orfree-35ce9d0220077187",
-      "node:scout:orfree-99b186e1be651cf7",
-      "link:subject:religion:the-eye|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:uap-strangeness:military-government-uap-investigation|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:religion:scythian|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:uap-strangeness:military-government-uap-investigation|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:science:biology-genetics-neuroscience|subject:deep-history:the-grand-lodge-masonic-data|cross-corpus collision",
-      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:uap-strangeness:military-government-uap-investigation|cross-corpus collision",
-      "link:subject:uap-strangeness:military-government-uap-phenomena|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-grand-lodge-masonic-occult|cross-corpus collision",
-      "link:subject:religion:islam-sufism|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:uap-strangeness:military-government-uap-investigation|subject:deep-history:the-lockheed-wikidata|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:deep-history:the-grand-lodge-masonic-data|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-religion|subject:religion:the-premier-grand|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-occult|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-religion|subject:religion:the-book-aleister-thelem-crowley-s|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-religion|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:religion:early-christianity-scripture|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:science:geochronology|subject:deep-history:the-grand-lodge-masonic-religion|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-occult|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
-      "link:subject:consciousness:limitation|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:occult:colorado-springs|religion|cross-corpus collision",
-      "link:subject:consciousness:navigation|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-deep-history|sigil:event/2|cross-corpus collision",
-      "link:subject:history:christmas|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:history:super-bowl|subject:sigil:wikidata-beyonc|cross-corpus collision",
-      "link:subject:ancient-history:petrographic|subject:science:earth-science-climate-ge-late|cross-corpus collision",
-      "link:subject:high-strangeness:the-tavistock-clinic|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:apocrypha-myth:chariots|subject:uap-strangeness:the-wikipedia-flying-obj-book|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-data|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:music:classical-composers-math|subject:sacred-geometry:golden-ratio-fibonacci-p-sacred|cross-corpus collision",
-      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:the-textual-significance|cross-corpus collision",
-      "link:subject:history:formation-world-tour|sigil:event/2|cross-corpus collision",
-      "link:subject:deep-history:the-grand-lodge-masonic-data|subject:science:the-calcium-isotope|cross-corpus collision",
-      "link:subject:occult:mysticism-astral-occult|subject:consciousness:ray-kurzweil|cross-corpus collision",
-      "link:subject:religion:microsoft|subject:consciousness:quantum-consciousness-or-orchestrated|cross-corpus collision",
-      "link:subject:history:scopes-trial|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:ancient-history:the-date|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:ancient-history:cognitive-stylistic-approach|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:religion:vedic-hindu-cosmology|subject:ancient-history:architecture|cross-corpus collision",
-      "link:subject:religion:khajuraho-group|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:music:the-minoan|subject:ancient-history:the-piri-reis|cross-corpus collision"
+      "link:subject:apocrypha-myth:gnostic-gospels-nag-hammadi|subject:religion:satan-ministries|cross-corpus collision"
     ],
-    "note": "177 real change(s) since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
