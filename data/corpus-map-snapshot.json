@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T03:30:07Z",
-  "generated_at_et": "2026-12-28 10:30 PM ET",
+  "generated_at_utc": "2026-12-29T04:00:06Z",
+  "generated_at_et": "2026-12-28 11:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "dd5473966a343a825a4118c570532fff8d43cf0ae71e17e885422f8e1f0520ef",
+    "corpus_web.db": "343e5d8c96b63caf77e5ce95b74ba23fbf34cb5822214186a31da27e1754878a",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1573
+      "candidates_targeted": 1580
     },
     {
       "id": "history",
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 34806,
-    "web_candidates_ungraded": 12222,
+    "web_candidates_total": 34813,
+    "web_candidates_ungraded": 12238,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 1090,
       "openrouter_free_intake": 7989,
-      "oracle_discovery_mission": 17176,
+      "oracle_discovery_mission": 17183,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1762,7 +1762,7 @@
       "unassigned": 1153,
       "music": 3592,
       "sigil": 1494,
-      "science": 1573,
+      "science": 1580,
       "silas": 38,
       "half-life": 1148,
       "religion": 4165,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2804
     },
-    "web_candidates_latest_ingest_utc": "2026-12-29T03:02:46Z",
-    "web_scout_facts_total": 10688,
-    "web_scout_facts_graded": 10687,
+    "web_candidates_latest_ingest_utc": "2026-12-29T03:32:55Z",
+    "web_scout_facts_total": 10691,
+    "web_scout_facts_graded": 10690,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109215,9 +109215,109 @@
       "graded_at": "2026-12-29T02:41:36Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Loretta_Lynn"
+    },
+    {
+      "id": "bcnd-7ac186ab7d7bfdbc",
+      "title": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' performer 'Juicy J' (P175)",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T03:30:27Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q14927695"
+    },
+    {
+      "id": "bcnd-0e06ec3a74faf2c0",
+      "title": "Wikidata Q62766 states 'Jay-Z' member of 'The Carters' (P463)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T03:30:27Z",
+      "status": "graded",
+      "url": "https://www.wikidata.org/wiki/Q62766"
+    },
+    {
+      "id": "bcnd-ecb3bf4b39741a82",
+      "title": "Hop-2 bridge 'Nirvana (band)' links to 'Robert Johnson' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T03:54:39Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-de4b6d32409c4965",
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-51517d43cc20fae9",
+      "title": "Human Superintelligence: How you can develop it using recursive self-improvement",
+      "url": "https://doi.org/10.2139/ssrn.5841962",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-83c53029f3265a53",
+      "title": "Is recursive self‑improvement the dawning of AI superintelligence?",
+      "url": "https://doi.org/10.64628/ab.4a5vufpfg",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-1768b48a9df75da8",
+      "title": "Ray Kurzweil",
+      "url": "https://en.wikipedia.org/wiki/Ray_Kurzweil",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-37cc86e97cf759fc",
+      "title": "Technological singularity",
+      "url": "https://en.wikipedia.org/wiki/Technological_singularity",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-c127623acc54c90b",
+      "title": "Superintelligence and Singularity",
+      "url": "https://doi.org/10.1002/9781118922590.ch15",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
+    {
+      "id": "odm-5b1f88cb2edc4206",
+      "title": "Superintelligence and Singularity",
+      "url": "https://doi.org/10.1002/9781119815075.ch48",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "science",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T03:32:55Z"
+    },
     {
       "id": "odm-e400357e60f762ac",
       "title": "Figure 6: Ribbon range-break tests indicating whether the distributions of two species are separated by an area unsuitable for one or both species.",
@@ -109447,76 +109547,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-3371368b9a916d74",
-      "title": "Jerome's translation of the Gospel of the Nazarenes into Greek was used by him in his commentary on Matthew, linking this apocryphal text to early Christian biblical scholarship.",
-      "url": "https://en.wikipedia.org/wiki/Gospel_of_the_Nazarenes",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-b404a9784d579790",
-      "title": "The 1945 discovery of the Nag Hammadi library in Egypt provided the primary source texts for modern study of Gnosticism.",
-      "url": "https://en.wikipedia.org/wiki/Gnosticism",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-7fae3d039e26f863",
-      "title": "The study of Chian letterforms in late 4th century B.C. inscriptions connects epigraphic analysis to the ancient history of the Greek island of Chios.",
-      "url": "https://doi.org/10.1163/1874-6772_seg_a30_1070",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-5642a8e5af996650",
-      "title": "The Phoenician alphabet, a modified form of which is studied in palaeography, was the ancestor of the modern Arabic and Hebrew scripts, linking ancient writing systems to religious scripts.",
-      "url": "https://en.wikipedia.org/wiki/Palaeography",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-e9be20818ceebdd5",
-      "title": "Maya ceramic vessels from Rio Azul, Guatemala, tested by the Hershey Company's Technical Center in 1984–1985 tested positive for theobromine and caffeine residues, confirming cacao use in Classic Maya",
-      "url": "https://en.wikipedia.org/wiki/Entheogenics_and_the_Maya",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-2dda33f2d5a35f92",
-      "title": "The medieval Key of Solomon grimoire (Clavicula Salomonis) prescribes the pentagram and hexagram as protective seals for conjuring spirits, symbols later adopted in Western occult and ceremonial magic",
-      "url": "https://doi.org/10.2307/j.ctvfrxqdf.20",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "apocrypha-myth",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-9e1ee5b01ce4a51a",
-      "title": "Roman fort discovery at Caerau, Wales, linked to the ancient Welsh legend of Macsen Wledig (Magnus Maximus), connecting archaeological excavation to apocryphal/mythic tradition.",
-      "url": "https://doi.org/10.64628/ab.9yyyg9shn",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "ancient-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
     }
   ],
   "discovery_engine": {
@@ -109556,7 +109586,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15453,
+      "nodes": 15456,
       "cells": 1398,
       "links": 4915,
       "cross_links": 4821,
@@ -109571,8 +109601,8 @@
         "silas": 222,
         "science": 1024,
         "history": 482,
-        "music": 1904,
-        "sigil": 929,
+        "music": 1906,
+        "sigil": 930,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
@@ -145634,7 +145664,8 @@
           "scout:bcnd-6cc1ca23bf0600bc",
           "scout:odm-d3fd3c0fd627f6f7",
           "scout:orfree-2fddc05fb56a8a64",
-          "scout:orfree-6481bada70e6b3d2"
+          "scout:orfree-6481bada70e6b3d2",
+          "scout:bcnd-0e06ec3a74faf2c0"
         ]
       },
       {
@@ -166421,7 +166452,8 @@
         "children": [
           "scout:orfree-522b838d9653a3bc",
           "scout:orfree-82afb5b1a16b0998",
-          "scout:bcnd-111429f741a81505"
+          "scout:bcnd-111429f741a81505",
+          "scout:bcnd-ecb3bf4b39741a82"
         ]
       },
       {
@@ -167979,7 +168011,8 @@
           "scout:orfree-71edbdbe70b4a763",
           "scout:orfree-4c77f86441697783",
           "scout:bcnd-9de733f0a27933a4",
-          "scout:bcnd-142cd544c4f98303"
+          "scout:bcnd-142cd544c4f98303",
+          "scout:bcnd-7ac186ab7d7bfdbc"
         ]
       },
       {
@@ -243852,6 +243885,28 @@
         "url": "https://en.wikipedia.org/wiki/Loretta_Lynn"
       },
       {
+        "id": "scout:bcnd-0e06ec3a74faf2c0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikidata Q62766 states 'Jay-Z' member of 'The Carters' (P463)",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-0e06ec3a74faf2c0",
+        "url": "https://www.wikidata.org/wiki/Q62766"
+      },
+      {
+        "id": "scout:bcnd-ecb3bf4b39741a82",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Nirvana (band)' links to 'Robert Johnson' on Wikipedia",
+        "parent": "subject:music:robert-johnson-crossroad-johnson-s",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-ecb3bf4b39741a82",
+        "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -258722,6 +258777,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-cf5bf6a5e6942c25",
         "url": "https://en.wikipedia.org/wiki/Flying_saucer"
+      },
+      {
+        "id": "scout:bcnd-7ac186ab7d7bfdbc",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' performer 'Juicy J' (P175)",
+        "parent": "subject:sigil:katy-perry-song",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-7ac186ab7d7bfdbc",
+        "url": "https://www.wikidata.org/wiki/Q14927695"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -332411,15 +332477,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9a8a0e9b512205e8",
-          "corpus_web.db · web_scout_facts · orfree-a68a6e4cc6b8a4f4",
-          "corpus_web.db · web_scout_facts · orfree-0ef1a081cd347031",
-          "corpus_web.db · web_scout_facts · orfree-451ea42bbe12b52e",
-          "corpus_web.db · web_scout_facts · orfree-2fddc05fb56a8a64"
+          "corpus_web.db · web_scout_facts · bcnd-0e06ec3a74faf2c0"
         ],
-        "fact_count": 4
+        "fact_count": 1
       },
       {
         "id": "L2039",
@@ -376562,7 +376625,7 @@
     "cross_corpus_edges": 4953,
     "cross_corpus_edges_candidate": 4945,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T03:28:04Z"
+    "last_growth_at": "2026-12-29T03:58:13Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -376572,23 +376635,23 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8692,
-    "graded_scout_fact_nodes_added": 10668,
-    "graded_scout_fact_nodes_nested": 10663,
+    "graded_scout_fact_nodes_added": 10671,
+    "graded_scout_fact_nodes_nested": 10666,
     "living_collision_links_added": 4891,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 10:30 PM ET",
-    "previous_snapshot_et": "2026-12-28 10:00 PM ET",
-    "next_scheduled_et": "2026-12-28 11:00 PM ET",
+    "last_pulse_et": "2026-12-28 11:00 PM ET",
+    "previous_snapshot_et": "2026-12-28 10:30 PM ET",
+    "next_scheduled_et": "2026-12-28 11:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 3,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 4,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
@@ -376597,16 +376660,44 @@
     },
     "recent_mutations": [
       {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-0e06ec3a74faf2c0",
+        "label": "Wikidata Q62766 states 'Jay-Z' member of 'The Carters' (P463)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-ecb3bf4b39741a82",
+        "label": "Hop-2 bridge 'Nirvana (band)' links to 'Robert Johnson' on Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-7ac186ab7d7bfdbc",
+        "label": "Wikidata Q14927695 states 'Dark Horse (Katy Perry song)' performer 'Juicy J' (P175)",
+        "tier": null,
+        "value": null
+      },
+      {
         "change": "COUNT",
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 34800,
-        "to": 34806
+        "from": 34806,
+        "to": 34813
       }
     ],
-    "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "changed_ids": [
+      "node:scout:bcnd-0e06ec3a74faf2c0",
+      "node:scout:bcnd-ecb3bf4b39741a82",
+      "node:scout:bcnd-7ac186ab7d7bfdbc"
+    ],
+    "note": "4 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
