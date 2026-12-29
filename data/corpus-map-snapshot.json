@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T07:30:29Z",
-  "generated_at_et": "2026-12-29 2:30 AM ET",
+  "generated_at_utc": "2026-12-29T08:00:32Z",
+  "generated_at_et": "2026-12-29 3:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "4b4b3145cd78f872e0664aec89a9930f57596f53114c008aeb62e712e5f0fbd7",
+    "corpus_web.db": "20b627c156eb79d2850979a0cc543a7fcb860dc504d315b3671af03a5ddf0a5c",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34914,
-    "web_candidates_ungraded": 12261,
+    "web_candidates_ungraded": 12309,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2815
     },
     "web_candidates_latest_ingest_utc": "2026-12-29T06:16:04Z",
-    "web_scout_facts_total": 10722,
-    "web_scout_facts_graded": 10721,
+    "web_scout_facts_total": 10723,
+    "web_scout_facts_graded": 10722,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109559,6 +109559,16 @@
       "graded_at": "2026-12-29T06:26:59Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+    },
+    {
+      "id": "bcnd-b7cf58c86da59d5c",
+      "title": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Beyoncé': What a novel idea for a live concert, and one that seemed especially refreshing",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T07:45:04Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Lady_Gaga_Presents_the_Monster_Ball_Tour%3A_At_Madison_Square_Garden"
     }
   ],
   "recent_candidates": [
@@ -109841,7 +109851,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15496,
+      "nodes": 15497,
       "cells": 1406,
       "links": 4923,
       "cross_links": 4829,
@@ -109856,7 +109866,7 @@
         "silas": 222,
         "science": 1029,
         "history": 487,
-        "music": 1906,
+        "music": 1907,
         "sigil": 932,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -145931,7 +145941,8 @@
           "scout:odm-d3fd3c0fd627f6f7",
           "scout:orfree-2fddc05fb56a8a64",
           "scout:orfree-6481bada70e6b3d2",
-          "scout:bcnd-0e06ec3a74faf2c0"
+          "scout:bcnd-0e06ec3a74faf2c0",
+          "scout:bcnd-b7cf58c86da59d5c"
         ]
       },
       {
@@ -244420,6 +244431,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-ecb3bf4b39741a82",
         "url": "https://en.wikipedia.org/wiki/Nirvana_%28band%29"
+      },
+      {
+        "id": "scout:bcnd-b7cf58c86da59d5c",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Beyoncé': What a novel idea for a live concert, a",
+        "parent": "subject:music:hiphop-pop-cultural-symbolism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-b7cf58c86da59d5c",
+        "url": "https://en.wikipedia.org/wiki/Lady_Gaga_Presents_the_Monster_Ball_Tour%3A_At_Madison_Square_Garden"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -361399,12 +361421,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:192ff736239490d2",
-          "corpus_web.db · web_scout_facts · bcnd-4108366ebb1ecaf4"
+          "corpus_web.db · web_scout_facts · bcnd-4108366ebb1ecaf4",
+          "corpus_web.db · web_scout_facts · bcnd-b7cf58c86da59d5c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3877",
@@ -377481,7 +377504,7 @@
     "cross_corpus_edges": 4961,
     "cross_corpus_edges_candidate": 4953,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T07:29:03Z"
+    "last_growth_at": "2026-12-29T07:59:09Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -377491,32 +377514,43 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8701,
-    "graded_scout_fact_nodes_added": 10702,
-    "graded_scout_fact_nodes_nested": 10697,
+    "graded_scout_fact_nodes_added": 10703,
+    "graded_scout_fact_nodes_nested": 10698,
     "living_collision_links_added": 4899,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 2:30 AM ET",
-    "previous_snapshot_et": "2026-12-29 2:00 AM ET",
-    "next_scheduled_et": "2026-12-29 3:00 AM ET",
+    "last_pulse_et": "2026-12-29 3:00 AM ET",
+    "previous_snapshot_et": "2026-12-29 2:30 AM ET",
+    "next_scheduled_et": "2026-12-29 3:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0,
+      "total_changes": 1,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-b7cf58c86da59d5c",
+        "label": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Beyoncé': What a novel idea for a live concert, a",
+        "tier": null,
+        "value": null
+      }
+    ],
+    "changed_ids": [
+      "node:scout:bcnd-b7cf58c86da59d5c"
+    ],
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -377753,16 +377787,6 @@
         "created_at": "2026-12-23T19:27:37Z"
       },
       {
-        "id": "cell-anchor-scout-fact-bcnd-26a2f9edb890fa6c",
-        "corpus": "apocrypha-myth",
-        "title": "Wikidata Q145780 states 'Dead Sea Scrolls' has part 'Habakkuk Commentary' (P527)",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://www.wikidata.org/wiki/Q145780",
-        "summary": "The Dead Sea Scrolls contain the Habakkuk Commentary as a specific part.",
-        "created_at": "2026-12-23T06:00:30Z"
-      },
-      {
         "id": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
         "corpus": "occult",
         "title": "'The Sigil' is named in the Wikipedia article 'Satan': Anton LaVey adapted de Guaita's drawing for The Satanic Bible (1969), and it became an official emblem of LaVeyan Satanism known as the Sigil of Baphomet.",
@@ -377931,16 +377955,6 @@
         "source_url": "https://en.wikipedia.org/wiki/West_African_Vod%C3%BAn",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=occult | hop=2",
         "created_at": "2026-12-22T09:17:20Z"
-      },
-      {
-        "id": "cell-echo-bcnd-0969bbb74ba3dc0b",
-        "corpus": "apocrypha-myth",
-        "title": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices Ketef Hinnom scrolls (7th/6th century BCE), oldest items containing biblical text (a variation of Numbers 6:24–26 etc.) Nag Hammadi library Oxyrhynchus Papyri Teacher of Righte",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
-        "summary": "CANDIDATE — UNGRADED | collaborated_with | strength=medium | target_corpus=apocrypha-myth | hop=1",
-        "created_at": "2026-12-22T00:53:22Z"
       },
       {
         "id": "cell-echo-bcnd-0ac0e9a37a403201",
@@ -379811,6 +379825,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Thelema",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=bcnd-a899a408a489a02b | snippet=Thelema is a Western esoteric and occult social or spiritual philosophy and new religious movement developed in the early 1900s by Aleister Crowley, an English writer, mystic, and ceremonial magician. The central text of Thelema is The Book of the Law, also known as Liber AL vel Legis, which Crowley",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-3933e890610961cf",
+        "corpus": "religion",
+        "title": "The Nag Hammadi library, discovered in Egypt in 1945, contains Gnostic texts such as the Gospel of Thomas that share cosmological themes with Zoroastrian dualism, linking Gnosticism to the religion corpus.",
+        "rail": "ECHO",
+        "proof_tier": "ASSERTED",
+        "source_url": "https://en.wikipedia.org/wiki/Gnosticism",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=religion | lead=bcnd-f01fcc86dd71af23 | snippet=Elaine Pagels has noted the influence of sources from Hellenistic Judaism, Zoroastrianism, and Middle Platonism on the Nag Hammadi texts.",
+        "created_at": "2026-12-22T02:10:10Z"
       },
       {
         "id": "cell-echo-orfree-39f50870d54be90b",
@@ -381915,16 +381939,6 @@
         "matched_term": "stargate project"
       },
       {
-        "id": "bond-3d82e46406ee",
-        "from_cell": "cell-echo-bcnd-0969bbb74ba3dc0b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5357,
-        "evidence_quote": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries",
-        "matched_term": "dead sea"
-      },
-      {
         "id": "bond-3db421f774b8",
         "from_cell": "cell-echo-oalex-2e0226fe751933a6",
         "to_cell": "cell-anchor-scout-fact-bcnd-0c8baef262e98d51",
@@ -382283,16 +382297,6 @@
         "score": 0.5366,
         "evidence_quote": "Marilyn Manson's Antichrist Superstar was recorded at Nothing Studios in New Orleans and co-produced by Trent Reznor of Nine Inch Nails,",
         "matched_term": "antichrist superstar"
-      },
-      {
-        "id": "bond-5e86fe346877",
-        "from_cell": "cell-echo-bcnd-0969bbb74ba3dc0b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.8333,
-        "evidence_quote": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo Geniza Jordan Lead Codices",
-        "matched_term": "nag hammadi"
       },
       {
         "id": "bond-5ed40b4ee42c",
@@ -383715,6 +383719,16 @@
         "matched_term": "mythology"
       },
       {
+        "id": "bond-c13e5c7763ae",
+        "from_cell": "cell-echo-orfree-3933e890610961cf",
+        "to_cell": "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5227,
+        "evidence_quote": "The Nag Hammadi library, discovered in Egypt in 1945, contains Gnostic texts such as the Gospel of Thomas that share cosmological themes with Zoroastrian dualism, linking Gnosticism to the religion corpus.",
+        "matched_term": "nag hammadi"
+      },
+      {
         "id": "bond-c2235e9a5afd",
         "from_cell": "cell-echo-bcnd-b70be104da051b1c",
         "to_cell": "cell-anchor-scout-fact-bcnd-02a8a1f22a3faad1",
@@ -384595,16 +384609,6 @@
         "matched_term": "aleister crowley"
       },
       {
-        "id": "bond-f4412eff8e1f",
-        "from_cell": "cell-echo-bcnd-0969bbb74ba3dc0b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26a2f9edb890fa6c",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5303,
-        "evidence_quote": "Wikipedia article 'Dead Sea Scrolls' links to 'Nag Hammadi library'; context: See also Ancient Hebrew writings Book of Mysteries Cairo",
-        "matched_term": "sea scrolls"
-      },
-      {
         "id": "bond-f497bb5ff139",
         "from_cell": "cell-echo-oalex-8b7eaa37b8bbf459",
         "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
@@ -384915,11 +384919,9 @@
         "title": "Motif: dead sea",
         "motif": "dead sea",
         "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b",
-          "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd"
+          "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-0969bbb74ba3dc0b",
           "cell-echo-bcnd-26a2f9edb890fa6c",
           "cell-echo-orfree-2eea85ae061c9a97",
           "cell-echo-orfree-36eda8a5448eca1b",
@@ -384927,7 +384929,6 @@
           "cell-echo-orfree-a8c54220f8c70f33"
         ],
         "rung_bond_ids": [
-          "bond-3d82e46406ee",
           "bond-d7ffed09eb06",
           "bond-09a2280c3ff4",
           "bond-2681dc417843",
@@ -385585,21 +385586,21 @@
           "cell-anchor-scout-fact-bcnd-0969bbb74ba3dc0b"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-0969bbb74ba3dc0b",
           "cell-echo-bcnd-0ac0e9a37a403201",
           "cell-echo-bcnd-85faf07cc330bc41",
           "cell-echo-bcnd-f01fcc86dd71af23",
           "cell-echo-orfree-00a9bfd13e6b504e",
           "cell-echo-orfree-26b22fdef7ed7849",
+          "cell-echo-orfree-3933e890610961cf",
           "cell-echo-orfree-c7e940c67696c24b"
         ],
         "rung_bond_ids": [
-          "bond-5e86fe346877",
           "bond-5383803cab7a",
           "bond-4ff82dc052e8",
           "bond-f638433362c3",
           "bond-feaf240ab5c1",
           "bond-75cfb12499e0",
+          "bond-c13e5c7763ae",
           "bond-f9be6928ee73",
           "bond-b688d12404da"
         ]
@@ -385810,11 +385811,9 @@
         "title": "Motif: sea scrolls",
         "motif": "sea scrolls",
         "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd",
-          "cell-anchor-scout-fact-bcnd-26a2f9edb890fa6c"
+          "cell-anchor-scout-fact-bcnd-13e1cc4be4616cfd"
         ],
         "echo_cells": [
-          "cell-echo-bcnd-0969bbb74ba3dc0b",
           "cell-echo-bcnd-26a2f9edb890fa6c",
           "cell-echo-orfree-2eea85ae061c9a97",
           "cell-echo-orfree-36eda8a5448eca1b",
@@ -385822,7 +385821,6 @@
           "cell-echo-orfree-a8c54220f8c70f33"
         ],
         "rung_bond_ids": [
-          "bond-f4412eff8e1f",
           "bond-0e1d0b383487",
           "bond-a62488444ba6",
           "bond-5a9a4c28f706",
