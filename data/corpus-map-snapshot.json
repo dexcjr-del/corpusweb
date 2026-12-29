@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T02:30:13Z",
-  "generated_at_et": "2026-12-28 9:30 PM ET",
+  "generated_at_utc": "2026-12-29T03:00:08Z",
+  "generated_at_et": "2026-12-28 10:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "92f55b2a77398e559e4217bd349e6d7dba932b5e9b8470a15dc8545865d81f2c",
+    "corpus_web.db": "e7fd2da021bdfef43fddaa22492d9cf6fe921cdd21ae9da496be4c7f1b827a54",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -443,7 +443,7 @@
           "value": 1439
         }
       ],
-      "candidates_targeted": 2934
+      "candidates_targeted": 2940
     },
     {
       "id": "consciousness",
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 34794,
-    "web_candidates_ungraded": 12244,
+    "web_candidates_total": 34800,
+    "web_candidates_ungraded": 12208,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8317,
       "openalex_biblical_science": 1090,
       "openrouter_free_intake": 7989,
-      "oracle_discovery_mission": 17164,
+      "oracle_discovery_mission": 17170,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1766,7 +1766,7 @@
       "silas": 38,
       "half-life": 1148,
       "religion": 4165,
-      "occult": 2934,
+      "occult": 2940,
       "technology": 4,
       "consciousness": 3026,
       "ancient-history": 5024,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2804
     },
-    "web_candidates_latest_ingest_utc": "2026-12-29T01:47:48Z",
-    "web_scout_facts_total": 10687,
-    "web_scout_facts_graded": 10686,
+    "web_candidates_latest_ingest_utc": "2026-12-29T02:32:35Z",
+    "web_scout_facts_total": 10688,
+    "web_scout_facts_graded": 10687,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109205,9 +109205,59 @@
       "graded_at": "2026-12-29T02:18:52Z",
       "status": "graded",
       "url": "https://doi.org/10.64628/ab.9yyyg9shn"
+    },
+    {
+      "id": "bcnd-bfb1aee0771beafb",
+      "title": "Hop-2 bridge 'Loretta Lynn' links to 'Taylor Swift' on Wikipedia",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T02:41:36Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Loretta_Lynn"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-fc6397446bd5bb2d",
+      "title": "Back Matter",
+      "url": "https://doi.org/10.2307/j.ctvh1dnfj.15",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T02:32:35Z"
+    },
+    {
+      "id": "odm-cac1af12162570b0",
+      "title": "Front Matter",
+      "url": "https://doi.org/10.2307/j.ctvh1dnfj.1",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T02:32:35Z"
+    },
+    {
+      "id": "odm-7b7f4d3c4e93443d",
+      "title": "Discordian Magic",
+      "url": "https://doi.org/10.1558/ijsnr.v2i1.125",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T02:32:35Z"
+    },
+    {
+      "id": "odm-d6a9b9cd26329208",
+      "title": "Satanism, by Joseph P. Laycock",
+      "url": "https://doi.org/10.1558/ijsnr.28775",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "occult",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T02:32:35Z"
+    },
     {
       "id": "orfree-5d87cbfd3f4ac94b",
       "title": "Roger Penrose's 1989 book The Emperor's New Mind proposed that human consciousness involves quantum gravity effects in microtubules, linking the physics of quantum mechanics to the study of consciousn",
@@ -109467,47 +109517,6 @@
       "tier": "CANDIDATE",
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-284a0e351abfa1f4",
-      "title": "The term 'flying saucer' was coined in 1947 after Kenneth Arnold's sighting near Mount Rainier, and the resulting disc-shaped UFO imagery became a staple of mid-century pop culture and science-fiction",
-      "url": "https://en.wikipedia.org/wiki/Flying_saucer",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "pop",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-155aae1963409d55",
-      "title": "The Abbasid Caliphate, founded in 750 CE, established the House of Wisdom in Baghdad, which became a center for translating Greek, Persian, and Indian scientific texts into Arabic during the Islamic G",
-      "url": "https://en.wikipedia.org/wiki/Islam",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-50230cfdb2dc0f79",
-      "title": "Ibn al-Haytham (Alhazen), working in Cairo in the 11th century, authored the Book of Optics (c. 1011–1021), establishing principles of optics and the scientific method based on experimentation.",
-      "url": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "deep-history",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z"
-    },
-    {
-      "id": "orfree-43667731bf62da72",
-      "title": "The Peer Reviewed Journal of Open Science Online publishes open peer review reports, making the normally confidential evaluation process publicly accessible as part of open science practices.",
-      "url": "https://doi.org/10.59350/b478a-65f73",
-      "channel": "openrouter_free_intake",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T01:47:48Z",
-      "routed_from_retired_corpus": true
     }
   ],
   "discovery_engine": {
@@ -109547,7 +109556,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15452,
+      "nodes": 15453,
       "cells": 1398,
       "links": 4915,
       "cross_links": 4821,
@@ -109562,7 +109571,7 @@
         "silas": 222,
         "science": 1024,
         "history": 482,
-        "music": 1903,
+        "music": 1904,
         "sigil": 929,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -153795,7 +153804,8 @@
           "scout:bcnd-0ee04dfdd5cfd908",
           "scout:bcnd-5e688dfc0fdb58ee",
           "scout:bcnd-9f406f661279ff4a",
-          "scout:bcnd-9f5535a3d54f7e0a"
+          "scout:bcnd-9f5535a3d54f7e0a",
+          "scout:bcnd-bfb1aee0771beafb"
         ]
       },
       {
@@ -243829,6 +243839,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-ad13793924df757a",
         "url": "https://en.wikipedia.org/wiki/The_Shadow"
+      },
+      {
+        "id": "scout:bcnd-bfb1aee0771beafb",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Hop-2 bridge 'Loretta Lynn' links to 'Taylor Swift' on Wikipedia",
+        "parent": "subject:music:nine-inch-nails-wikipedi-hop-2",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-bfb1aee0771beafb",
+        "url": "https://en.wikipedia.org/wiki/Loretta_Lynn"
       },
       {
         "id": "scout:orfree-b3e1bf9c188d10b5",
@@ -376541,7 +376562,7 @@
     "cross_corpus_edges": 4953,
     "cross_corpus_edges_candidate": 4945,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T02:27:53Z"
+    "last_growth_at": "2026-12-29T02:58:00Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -376551,651 +376572,51 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8692,
-    "graded_scout_fact_nodes_added": 10667,
-    "graded_scout_fact_nodes_nested": 10662,
+    "graded_scout_fact_nodes_added": 10668,
+    "graded_scout_fact_nodes_nested": 10663,
     "living_collision_links_added": 4891,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 9:30 PM ET",
-    "previous_snapshot_et": "2026-12-28 9:00 PM ET",
-    "next_scheduled_et": "2026-12-28 10:00 PM ET",
+    "last_pulse_et": "2026-12-28 10:00 PM ET",
+    "previous_snapshot_et": "2026-12-28 9:30 PM ET",
+    "next_scheduled_et": "2026-12-28 10:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 44,
-      "new_sub_nodes": 93,
+      "new_bridges": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 137,
-      "new_subjects": 17,
-      "micro_corpora_promoted": 6,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 52
+      "total_changes": 2,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:the-late-pleistocene",
-        "label": "The Late Pleistocene",
+        "id": "node:scout:bcnd-bfb1aee0771beafb",
+        "label": "Hop-2 bridge 'Loretta Lynn' links to 'Taylor Swift' on Wikipedia",
         "tier": null,
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:kenneth-arnold-mount-june",
-        "label": "Kenneth Arnold: Mount: June",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:kenneth-arnold-mount-objects",
-        "label": "Kenneth Arnold: Mount: Objects",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:historiography",
-        "label": "Historiography",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:criticism",
-        "label": "Criticism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:legal",
-        "label": "Legal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:prehistoric",
-        "label": "Prehistoric",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:generative",
-        "label": "Generative",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:flying-saucer-builder",
-        "label": "Flying Saucer Builder",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:aesthetic-megalithic",
-        "label": "Aesthetic & Megalithic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:codex-alexandrinus",
-        "label": "Codex Alexandrinus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:islam",
-        "label": "Islam",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:censure",
-        "label": "Censure",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:buttergate",
-        "label": "Buttergate",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:trans",
-        "label": "Trans",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-abbasid-caliphate",
-        "label": "The Abbasid Caliphate",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:discordian-magic",
-        "label": "Discordian Magic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:wrangel-island",
-        "label": "Wrangel Island",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d9dc1c3bde44c019",
-        "label": "Tubulin-Bound GTP Can not Pump Microtubule Coherence in Stable Microtubules: Towards a Revision of Microtubule Based Quantum Models of Mind",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-e6c8630ab1e86228",
-        "label": "Orchestrated objective reduction (Orch-OR), developed by Roger Penrose and Stuart Hameroff, posits quantum coherence in brain microtubules as the basis of consciousness, connecting",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5d87cbfd3f4ac94b",
-        "label": "Roger Penrose's 1989 book The Emperor's New Mind proposed that human consciousness involves quantum gravity effects in microtubules, linking the physics of quantum mechanics to the",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-c9a7502861292de8",
-        "label": "Penrose-Hameroff Orch-OR theory proposes consciousness arises from quantum objective reduction in microtubules, linking consciousness studies to quantum physics.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a2c77b3408e96a89",
-        "label": "Codex Alexandrinus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3371368b9a916d74",
-        "label": "Jerome's translation of the Gospel of the Nazarenes into Greek was used by him in his commentary on Matthew, linking this apocryphal text to early Christian biblical scholarship.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-3562782639d14284",
-        "label": "The chapter \"Breaking the Boundaries of Time and Space in Kabbalistic Apocalypticism\" examines Hekhalot and Merkavah texts describing celestial ascent, linking apocrypha-myth to co",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-63b001be38d2aa6f",
-        "label": "The Nart saga, preserved in Ossetian, shares plot elements and characters with the Greek myth of Prometheus, linking Caucasian oral tradition to Greco-Roman myth.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-26d381ec0a7a8484",
-        "label": "The 1945 discovery of the Nag Hammadi library in Egypt uncovered Gnostic texts such as the Gospel of Thomas, linking early Christian apocrypha to archaeological find.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-97ce3b7d5a03f5ec",
-        "label": "The book chapter on Job the Righteous analyzes the biblical figure as a paradigm of suffering, linking apocryphal myth to religious theology.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9f11e7e7b6abcfe9",
-        "label": "The chapter on King Solomon treats the biblical king as a figure of wisdom and magic, linking apocryphal tradition to occult symbolism.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2dda33f2d5a35f92",
-        "label": "The medieval Key of Solomon grimoire (Clavicula Salomonis) prescribes the pentagram and hexagram as protective seals for conjuring spirits, symbols later adopted in Western occult ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-b404a9784d579790",
-        "label": "The 1945 discovery of the Nag Hammadi library in Egypt provided the primary source texts for modern study of Gnosticism.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-346840ab19c97e01",
-        "label": "Arabian Sea",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-921367559afa19c9",
-        "label": "Prehistoric whaling and tool industry evidenced by advanced proteomic methods",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-59d7acfef7e37fbf",
-        "label": "Generative AI and Historical Source Criticism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e05ae41027915f76",
-        "label": "Islam in India",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-941d93ec4f213ea8",
-        "label": "Trans-arabian routes of the pre-islamic period",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-155aae1963409d55",
-        "label": "The Abbasid Caliphate, founded in 750 CE, established the House of Wisdom in Baghdad, which became a center for translating Greek, Persian, and Indian scientific texts into Arabic ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a4250ae69611ba86",
-        "label": "George Adamski's 1953 book 'Flying Saucers Have Landed' describes contact with the Venusian Orthon near Desert Center, California, on November 20, 1952, a foundational contactee na",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-47f72c375bfe6b22",
-        "label": "Dismantling Demonology’s Confessional",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8ec80f4b69ec7809",
-        "label": "The journal article on the resilience of sigil magic examines the persistence of symbolic ritual practice, linking occult symbolism to religious studies.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-42e7d5a1f90488da",
-        "label": "The dataset entry on Gnosticism catalogs early Christian sects and texts, linking religious classification to apocryphal literature.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-97e5302ac5012aa1",
-        "label": "The Brill Encyclopedia of Buddhism Online entry on Tantric Buddhist Deities in Southeast Asia documents the Vajrayana deity Hevajra and associated mandala rituals, which employ sac",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a407fdacb0794d57",
-        "label": "Early Christian apologists circulated exaggerated stories about pagan immorality and cruelty, while the anti-Christian writer Porphyry invented similar stories about Christians in ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-1f3b17f6f855cce0",
-        "label": "The article \"Discordian Magic\" examines the Principia Discordia, a 1963 text by Greg Hill and Kerry Thornley that frames chaos and the goddess Eris as central religious principles.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-3fca2470a10f54f4",
-        "label": "Climatology of radar anomalous propagation over West Africa",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-50230cfdb2dc0f79",
-        "label": "Ibn al-Haytham (Alhazen), working in Cairo in the 11th century, authored the Book of Optics (c. 1011–1021), establishing principles of optics and the scientific method based on exp",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-150adf97a38d2cb3",
-        "label": "Dwarf woolly mammoths on Wrangel Island in Siberia persisted until approximately 2000 BC, well after mainland extinction, based on radiocarbon dating of island remains.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a15d4cc064e1c815",
-        "label": "The Royal Society of London adopted formal peer review procedures for its Philosophical Transactions in the 18th century, institutionalizing expert evaluation of scientific researc",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9f14d59c8f821eb7",
-        "label": "In 2024, genomic analysis of Wrangel Island mammoths revealed they recovered quickly from a population bottleneck before their extinction around 4,000 years ago, challenging assump",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f00a236f80da1ffd",
-        "label": "Late Pleistocene extinctions",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d7b14e691288cbac",
-        "label": "The Late Pleistocene extinctions, occurring roughly 129,000 to 11,700 years ago, saw the disappearance of the majority of the world's megafauna, including mammoths, mastodons, and ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-d86f1189de20dd67",
-        "label": "Woolly mammoths survived on Wrangel Island until approximately 2000 BC, roughly 6,000 years after mainland populations vanished, as documented in radiocarbon-dated remains from the",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-4f4f54b83a0e6a70",
-        "label": "Kenneth Arnold's June 24, 1947 sighting near Mount Rainier triggered a wave of flying saucer reports and directly inspired 1950s films depicting flying saucers as alien spacecraft,",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-284a0e351abfa1f4",
-        "label": "The term 'flying saucer' was coined in 1947 after Kenneth Arnold's sighting near Mount Rainier, and the resulting disc-shaped UFO imagery became a staple of mid-century pop culture",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-9f5a19452e7b4cc1",
-        "label": "The dataset \"Flying Saucer Builder\" documents a mid-20th-century amateur UFO construction subculture tied to pop-culture flying-saucer imagery, linking pop to uap-strangeness.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9a270fb372d78bad",
-        "label": "Pop-culture references in peer-reviewed scientific articles",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-844e72daed7502b3",
-        "label": "The 1947 Kenneth Arnold sighting near Mount Rainier, Washington, popularized the term \"flying saucer\" and is catalogued in lists of reported UFO sightings, connecting pop culture t",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cf5bf6a5e6942c25",
-        "label": "The term \"flying saucer\" was coined in 1947 after Kenneth Arnold's report of nine disc-shaped objects near Mount Rainier, linking pop terminology to uap-strangeness.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-05a883fe3bc122cc",
-        "label": "The Principia Discordia, the founding text of Discordianism written by Greg Hill (Malaclypse the Younger) and Kerry Wendell Thornley, emerged from the 1960s counterculture and infl",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5d9980574abbdacb",
-        "label": "The dataset entry on Tantric Buddhist Deities in Southeast Asia documents iconography and ritual practice, linking occult symbolism to religious history.",
-        "tier": null,
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 34794,
+        "to": 34800
       }
     ],
     "changed_ids": [
-      "node:subject:science:the-late-pleistocene",
-      "node:subject:sigil:kenneth-arnold-mount-june",
-      "node:subject:sigil:kenneth-arnold-mount-objects",
-      "node:subject:high-strangeness:historiography",
-      "node:subject:history:criticism",
-      "node:subject:high-strangeness:legal",
-      "node:subject:deep-history:prehistoric",
-      "node:subject:deep-history:generative",
-      "node:subject:sigil:flying-saucer-builder",
-      "node:subject:sacred-geometry:aesthetic-megalithic",
-      "node:subject:apocrypha-myth:codex-alexandrinus",
-      "node:subject:deep-history:islam",
-      "node:subject:high-strangeness:censure",
-      "node:subject:history:buttergate",
-      "node:subject:deep-history:trans",
-      "node:subject:deep-history:the-abbasid-caliphate",
-      "node:subject:religion:discordian-magic",
-      "node:subject:science:wrangel-island",
-      "node:scout:odm-d9dc1c3bde44c019",
-      "node:scout:orfree-e6c8630ab1e86228",
-      "node:scout:orfree-5d87cbfd3f4ac94b",
-      "node:scout:orfree-c9a7502861292de8",
-      "node:scout:odm-a2c77b3408e96a89",
-      "node:scout:orfree-3371368b9a916d74",
-      "node:scout:orfree-3562782639d14284",
-      "node:scout:orfree-63b001be38d2aa6f",
-      "node:scout:orfree-26d381ec0a7a8484",
-      "node:scout:orfree-97ce3b7d5a03f5ec",
-      "node:scout:orfree-9f11e7e7b6abcfe9",
-      "node:scout:orfree-2dda33f2d5a35f92",
-      "node:scout:orfree-b404a9784d579790",
-      "node:scout:odm-346840ab19c97e01",
-      "node:scout:odm-921367559afa19c9",
-      "node:scout:odm-59d7acfef7e37fbf",
-      "node:scout:odm-e05ae41027915f76",
-      "node:scout:odm-941d93ec4f213ea8",
-      "node:scout:orfree-155aae1963409d55",
-      "node:scout:orfree-a4250ae69611ba86",
-      "node:scout:odm-47f72c375bfe6b22",
-      "node:scout:orfree-8ec80f4b69ec7809",
-      "node:scout:orfree-42e7d5a1f90488da",
-      "node:scout:orfree-97e5302ac5012aa1",
-      "node:scout:orfree-a407fdacb0794d57",
-      "node:scout:orfree-1f3b17f6f855cce0",
-      "node:scout:odm-3fca2470a10f54f4",
-      "node:scout:orfree-50230cfdb2dc0f79",
-      "node:scout:orfree-150adf97a38d2cb3",
-      "node:scout:orfree-a15d4cc064e1c815",
-      "node:scout:orfree-9f14d59c8f821eb7",
-      "node:scout:odm-f00a236f80da1ffd",
-      "node:scout:orfree-d7b14e691288cbac",
-      "node:scout:orfree-d86f1189de20dd67",
-      "node:scout:orfree-4f4f54b83a0e6a70",
-      "node:scout:orfree-284a0e351abfa1f4",
-      "node:scout:orfree-9f5a19452e7b4cc1",
-      "node:scout:odm-9a270fb372d78bad",
-      "node:scout:orfree-844e72daed7502b3",
-      "node:scout:orfree-cf5bf6a5e6942c25",
-      "node:scout:orfree-05a883fe3bc122cc",
-      "node:scout:orfree-5d9980574abbdacb",
-      "node:scout:orfree-8617d494dd0d2f03",
-      "node:scout:orfree-86f3a87c5bbb5284",
-      "node:scout:orfree-e91e0cb3bbee0b9a",
-      "node:scout:orfree-080a6adc1583d0f0",
-      "node:scout:orfree-bc0c9b479286dbd1",
-      "node:scout:orfree-3f2883a0b66e1311",
-      "node:scout:orfree-c4e47b65d5e93c2e",
-      "node:scout:odm-cf617c3f15437c13",
-      "node:scout:orfree-10a50f9e219d8a8e",
-      "node:scout:orfree-52a71445ce3fc622",
-      "node:scout:orfree-5642a8e5af996650",
-      "node:scout:orfree-57ee51fceec7db6d",
-      "node:scout:orfree-64981256e16c6b3e",
-      "node:scout:orfree-765297df0d5c8755",
-      "node:scout:orfree-7f72aa3b9f2efa6c",
-      "node:scout:orfree-7fae3d039e26f863",
-      "node:scout:orfree-9e1ee5b01ce4a51a",
-      "node:scout:orfree-e9be20818ceebdd5",
-      "node:scout:orfree-54582d82758ef328",
-      "node:scout:orfree-f7cd00c039adeff4",
-      "node:scout:orfree-e4892352a01bfe56",
-      "node:scout:orfree-edca584fd9e42b3a",
-      "node:scout:odm-e9a493e25679f03a",
-      "node:scout:odm-0ffa343765281ae0",
-      "node:scout:odm-0ac0d9e7779936bb",
-      "node:scout:odm-3332a28067188f96",
-      "node:scout:odm-4bc97bf06e6bba96",
-      "node:scout:orfree-71dff5582963f6fd",
-      "node:scout:orfree-8a917fa99a4f409d",
-      "node:scout:odm-39d38f32ca32940a",
-      "node:scout:odm-60ca82aba2a7e0e9",
-      "node:scout:odm-f35be6fb2fe439f0",
-      "node:scout:orfree-43667731bf62da72",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:sacred-geometry:aesthetic-megalithic|cross-corpus collision",
-      "link:subject:uap-strangeness:the-wikipedia-flying-object|subject:sigil:flying-saucer-builder|cross-corpus collision",
-      "link:subject:uap-strangeness:the-wikipedia-flying-obj-book|subject:sigil:flying-saucer-builder|cross-corpus collision",
-      "link:subject:religion:the-book-aleister-claiming|subject:high-strangeness:the-confessional|cross-corpus collision",
-      "link:subject:deep-history:generative|science|cross-corpus collision",
-      "link:subject:sigil:pop-culture-references|science|cross-corpus collision",
-      "link:subject:sacred-geometry:journal|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:jar-burials|cross-corpus collision",
-      "link:subject:sigil:flying-saucer-builder|subject:uap-strangeness:the-wikipedia-flying-fairy|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:consciousness:chapter-fourteen-the|cross-corpus collision",
-      "link:subject:high-strangeness:the-international-journal|subject:science:peer-review-report|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:apocrypha-myth:pseudepigrapha-extracano-apocryphal|cross-corpus collision",
-      "link:subject:history:buttergate|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:apocrypha-myth:the-hero|cross-corpus collision",
-      "link:subject:uap-strangeness:pentagon-military-uap|subject:sigil:kenneth-arnold-mount-june|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-late|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:mediterranean|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-historical-sightings|subject:sigil:kenneth-arnold-mount-june|cross-corpus collision",
-      "link:subject:sigil:kenneth-arnold-mount-june|subject:uap-strangeness:historical-aerial-sighti-kenneth|cross-corpus collision",
-      "link:subject:sigil:kenneth-arnold-mount-objects|subject:uap-strangeness:the-wikipedia-flying-fairy|cross-corpus collision",
-      "link:subject:uap-strangeness:pentagon-military-uap|subject:sigil:kenneth-arnold-mount-objects|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-historical-sightings|subject:sigil:kenneth-arnold-raymond|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:deep-history:early-hominins-human-mig-neolithic|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:deep-history:the-late-natufian|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:neolithic|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:tibetan-plateau|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:the-pottery|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:mesopotamia-sumer-babylon|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:arabian-peninsula|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:the-material-turn|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:holocene|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:mesolithic|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:pots|subject:science:the-late-pleistocene|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:deep-history:the-late-natufian|cross-corpus collision",
-      "link:subject:history:isotope|subject:science:the-calcium-isotope|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
-      "link:subject:deep-history:the-abbasid-caliphate|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:discordian-magic|subject:occult:the-principia-discordia|cross-corpus collision",
-      "link:subject:science:wrangel-island|deep-history|cross-corpus collision",
-      "link:subject:ancient-history:mesoamerica-andes-americas|subject:science:the-maya|cross-corpus collision",
-      "link:subject:science:the-late-pleistocene|subject:deep-history:american-indian-movement|cross-corpus collision",
-      "link:subject:ancient-history:the-historical-vedic-events|subject:religion:the-ouroboros|cross-corpus collision"
+      "node:scout:bcnd-bfb1aee0771beafb"
     ],
-    "note": "137 real change(s) since the previous snapshot.",
+    "note": "2 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
