@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T05:00:08Z",
-  "generated_at_et": "2026-12-29 12:00 AM ET",
+  "generated_at_utc": "2026-12-29T05:30:08Z",
+  "generated_at_et": "2026-12-29 12:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "787cbc9cfa4ed6b11a0b29b9e284fc6a84c27a5e73c6f64eac998c96e0f07c61",
+    "corpus_web.db": "8ee6a96b24e7d44ae2ab08ca2c0062a486353beb7e1fa8407ab800ba85e8f4c8",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34827,
-    "web_candidates_ungraded": 12233,
+    "web_candidates_ungraded": 12234,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -376625,7 +376625,7 @@
     "cross_corpus_edges": 4953,
     "cross_corpus_edges_candidate": 4945,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T04:58:36Z"
+    "last_growth_at": "2026-12-29T05:28:39Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -376641,9 +376641,9 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 12:00 AM ET",
-    "previous_snapshot_et": "2026-12-28 11:30 PM ET",
-    "next_scheduled_et": "2026-12-29 12:30 AM ET",
+    "last_pulse_et": "2026-12-29 12:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 12:00 AM ET",
+    "next_scheduled_et": "2026-12-29 1:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
@@ -376651,25 +376651,16 @@
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 0,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 34819,
-        "to": 34827
-      }
-    ],
+    "recent_mutations": [],
     "changed_ids": [],
-    "note": "1 real change(s) since the previous snapshot.",
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
