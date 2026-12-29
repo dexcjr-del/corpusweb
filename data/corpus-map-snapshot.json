@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T10:30:22Z",
-  "generated_at_et": "2026-12-29 5:30 AM ET",
+  "generated_at_utc": "2026-12-29T10:47:42Z",
+  "generated_at_et": "2026-12-29 5:47 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "a1ebc26ec4f96150cea7e6a5513a6c302084765cf1dc53f2da8964e9cf2d511e",
+    "corpus_web.db": "7331c3188045daa7e236f606f6cf41e1eb515fafeaff15388ddcc965afd36617",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 35010,
-    "web_candidates_ungraded": 12420,
+    "web_candidates_ungraded": 12097,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -110129,7 +110129,7 @@
   "discovery_engine": {
     "present": true,
     "where": "present",
-    "generated_at": "2026-12-28T23:26:38Z",
+    "generated_at": "2026-12-29T10:47:38Z",
     "engine": "discovery-engine-v1",
     "grade_policy": "CANDIDATE — UNGRADED until Local House Nemo grades (requires_nemo_grade=true)",
     "silas_open_thematic_leads": 6,
@@ -378456,7 +378456,7 @@
     "cross_corpus_edges": 4973,
     "cross_corpus_edges_candidate": 4965,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T10:29:58Z"
+    "last_growth_at": "2026-12-29T10:39:59Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -378472,289 +378472,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 5:30 AM ET",
-    "previous_snapshot_et": "2026-12-29 5:00 AM ET",
+    "last_pulse_et": "2026-12-29 5:47 AM ET",
+    "previous_snapshot_et": "2026-12-29 5:30 AM ET",
     "next_scheduled_et": "2026-12-29 6:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 6,
-      "new_sub_nodes": 23,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 29,
-      "new_subjects": 6,
-      "micro_corpora_promoted": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 6
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:blombos-cave",
-        "label": "Blombos Cave",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:paleomammalogy-the",
-        "label": "Paleomammalogy & The",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:paleontology-morocco",
-        "label": "Paleontology & Morocco",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:big-five",
-        "label": "Big Five",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:outline",
-        "label": "Outline",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:catholic",
-        "label": "Catholic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a806ca2135c81694",
-        "label": "Theravada Buddhism in Myanmar during the Bagan period (11th–13th centuries CE) emphasized vipassana meditation as a path to altered states of consciousness, linking religious histo",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-9b55ad3ef6d404c0",
-        "label": "Big Five personality traits",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-fc60522b96d0973e",
-        "label": "List of Fables characters",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-2cdc017d051f4aca",
-        "label": "The Quran (7th century CE) references the biblical figure of Solomon and the Queen of Sheba in Surah An-Naml (27), linking Islamic scripture to Judeo-Christian apocrypha-myth tradi",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-a20f63957f344e8f",
-        "label": "Pre-Islamic Arabian Christianity included the Himyarite Kingdom's conversion to Judaism and Christianity in the 4th–6th centuries CE, with the martyrdom of the Christians of Najran",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-e968fb3d613f8349",
-        "label": "Smilodon fatalis fossils from the La Brea Tar Pits, dated to the late Pleistocene extinction approximately 10,000 years ago, provide deep-time evidence for megafaunal collapse stud",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4c39e335d3cd67b7",
-        "label": "2026 in paleomammalogy",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-87ffebbae298d04a",
-        "label": "2025 in paleontology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d82ad2a627696336",
-        "label": "Outline of physical science",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8a63cc6222dfc036",
-        "label": "The Greek letter Sigma (Σ) was used as a sigil in the Greek Magical Papyri (PGM), a collection of magical texts from Roman Egypt dated roughly 2nd century BCE to 5th century CE, wh",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-289c9d7304200499",
-        "label": "The Hermetic Order of the Golden Dawn, founded by Westcott and Mathers (both Freemasons), used sacred-geometry temple designs in its rituals, linking occult to sacred-geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8a07faabdcbb5c44",
-        "label": "Hermetic Order of the Golden Dawn members Westcott and Mathers were Freemasons, and their rituals used sacred-geometry temple layouts, linking occult to sacred-geometry.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-de699b99f37ca189",
-        "label": "Macedonia (ancient kingdom)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-b4932ee488e57b6b",
-        "label": "Blombos Cave contains engraved ochre pieces dated to c. 73,000 years ago featuring cross-hatched geometric patterns, providing early evidence of abstract symbolic marking relevant ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-f9733ca4a3d2db68",
-        "label": "Willard Libby developed radiocarbon dating at the University of Chicago in 1946, using the known half-life of carbon-14 (5,730 years) to date organic material.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-8de529b13d880114",
-        "label": "Rodney Brooks co-founded Robust.AI in 2019 with Gary Marcus, linking robotics research to artificial intelligence and cognitive science.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-0cb90d3591d35ffa",
-        "label": "A 16th-century Catholic confessional manual in Mexico included a model testament in Spanish and Nahuatl, used by indigenous scribes and notaries, linking sacramental confession to ",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:blombos-cave|subject:deep-history:saint-anthony-cave|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:history:radiocarbon|subject:science:radiocarbon-dating|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:science:paleontology-morocco|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:catholic|subject:religion:early-christianity-scrip-catholic|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:history:wikipedia-hop-2-artifici-intelligence|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:sacred-geometry:blombos-cave",
-      "node:subject:science:paleomammalogy-the",
-      "node:subject:science:paleontology-morocco",
-      "node:subject:consciousness:big-five",
-      "node:subject:science:outline",
-      "node:subject:high-strangeness:catholic",
-      "node:scout:orfree-a806ca2135c81694",
-      "node:scout:odm-9b55ad3ef6d404c0",
-      "node:scout:odm-fc60522b96d0973e",
-      "node:scout:orfree-2cdc017d051f4aca",
-      "node:scout:orfree-a20f63957f344e8f",
-      "node:scout:orfree-e968fb3d613f8349",
-      "node:scout:odm-4c39e335d3cd67b7",
-      "node:scout:odm-87ffebbae298d04a",
-      "node:scout:odm-d82ad2a627696336",
-      "node:scout:orfree-8a63cc6222dfc036",
-      "node:scout:orfree-289c9d7304200499",
-      "node:scout:orfree-8a07faabdcbb5c44",
-      "node:scout:odm-de699b99f37ca189",
-      "node:scout:orfree-b4932ee488e57b6b",
-      "node:scout:orfree-f9733ca4a3d2db68",
-      "node:scout:orfree-8de529b13d880114",
-      "node:scout:orfree-0cb90d3591d35ffa",
-      "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
-      "link:subject:sacred-geometry:blombos-cave|subject:deep-history:saint-anthony-cave|cross-corpus collision",
-      "link:subject:history:radiocarbon|subject:science:radiocarbon-dating|cross-corpus collision",
-      "link:subject:ancient-history:ancient-egypt-monuments|subject:science:paleontology-morocco|cross-corpus collision",
-      "link:subject:high-strangeness:catholic|subject:religion:early-christianity-scrip-catholic|cross-corpus collision",
-      "link:subject:history:wikipedia-hop-2-artifici-intelligence|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision"
-    ],
-    "note": "29 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
