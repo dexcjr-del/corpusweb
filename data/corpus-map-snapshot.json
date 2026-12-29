@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T07:00:06Z",
-  "generated_at_et": "2026-12-29 2:00 AM ET",
+  "generated_at_utc": "2026-12-29T07:30:29Z",
+  "generated_at_et": "2026-12-29 2:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "174eda93545358f9a3fa4bdc4385abaf875f1d1bbd8faabd51803e1ccaef8b79",
+    "corpus_web.db": "4b4b3145cd78f872e0664aec89a9930f57596f53114c008aeb62e712e5f0fbd7",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34914,
-    "web_candidates_ungraded": 12268,
+    "web_candidates_ungraded": 12261,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -377481,7 +377481,7 @@
     "cross_corpus_edges": 4961,
     "cross_corpus_edges_candidate": 4953,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T06:58:57Z"
+    "last_growth_at": "2026-12-29T07:29:03Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -377497,37 +377497,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 2:00 AM ET",
-    "previous_snapshot_et": "2026-12-29 1:30 AM ET",
-    "next_scheduled_et": "2026-12-29 2:30 AM ET",
+    "last_pulse_et": "2026-12-29 2:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 2:00 AM ET",
+    "next_scheduled_et": "2026-12-29 3:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 1,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 0,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-4f10e725360e7a80",
-        "label": "Wikipedia article 'Rodney Brooks' links to 'Gary Marcus'; context: Robust.AI Brooks started Robust.AI in 2019 with colleagues including Anthony Jules, Gary Marcus and Henrik Christ",
-        "tier": null,
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:scout:bcnd-4f10e725360e7a80"
-    ],
-    "note": "1 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
