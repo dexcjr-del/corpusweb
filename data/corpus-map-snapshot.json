@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T06:30:16Z",
-  "generated_at_et": "2026-12-29 1:30 AM ET",
+  "generated_at_utc": "2026-12-29T07:00:06Z",
+  "generated_at_et": "2026-12-29 2:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "0e8a64a52b9e0d5ae913b9603a4bb7a3f1dde0adaecba7353015cb80bab420e8",
+    "corpus_web.db": "174eda93545358f9a3fa4bdc4385abaf875f1d1bbd8faabd51803e1ccaef8b79",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34914,
-    "web_candidates_ungraded": 12285,
+    "web_candidates_ungraded": 12268,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2815
     },
     "web_candidates_latest_ingest_utc": "2026-12-29T06:16:04Z",
-    "web_scout_facts_total": 10721,
-    "web_scout_facts_graded": 10720,
+    "web_scout_facts_total": 10722,
+    "web_scout_facts_graded": 10721,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109549,6 +109549,16 @@
       "graded_at": "2026-12-29T06:14:54Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Medieval_Warm_Period"
+    },
+    {
+      "id": "bcnd-4f10e725360e7a80",
+      "title": "Wikipedia article 'Rodney Brooks' links to 'Gary Marcus'; context: Robust.AI Brooks started Robust.AI in 2019 with colleagues including Anthony Jules, Gary Marcus and Henrik Christensen.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:26:59Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
     }
   ],
   "recent_candidates": [
@@ -109831,7 +109841,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15495,
+      "nodes": 15496,
       "cells": 1406,
       "links": 4923,
       "cross_links": 4829,
@@ -109845,7 +109855,7 @@
       "by_corpus": {
         "silas": 222,
         "science": 1029,
-        "history": 486,
+        "history": 487,
         "music": 1906,
         "sigil": 932,
         "cryptids": 554,
@@ -160607,7 +160617,8 @@
           "scout:bcnd-767797bcf985def0",
           "scout:bcnd-8c35967fcca84268",
           "scout:bcnd-cf117f446c2ec89a",
-          "scout:bcnd-f109893d709ad4ca"
+          "scout:bcnd-f109893d709ad4ca",
+          "scout:bcnd-4f10e725360e7a80"
         ]
       },
       {
@@ -296287,6 +296298,17 @@
         "url": "https://en.wikipedia.org/wiki/Violence_and_video_games"
       },
       {
+        "id": "scout:bcnd-4f10e725360e7a80",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Wikipedia article 'Rodney Brooks' links to 'Gary Marcus'; context: Robust.AI Brooks started Robust.AI in 2019 with colleagues including Anthony Jules, Gary Marcus and Henrik Christ",
+        "parent": "subject:history:wikipedia-context-recognition",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-4f10e725360e7a80",
+        "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+      },
+      {
         "id": "scout:orfree-00b983f2b639e3e8",
         "corpus": "high-strangeness",
         "kind": "scout-fact",
@@ -377459,7 +377481,7 @@
     "cross_corpus_edges": 4961,
     "cross_corpus_edges_candidate": 4953,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T06:28:51Z"
+    "last_growth_at": "2026-12-29T06:58:57Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -377469,348 +377491,43 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8701,
-    "graded_scout_fact_nodes_added": 10701,
-    "graded_scout_fact_nodes_nested": 10696,
+    "graded_scout_fact_nodes_added": 10702,
+    "graded_scout_fact_nodes_nested": 10697,
     "living_collision_links_added": 4899,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 1:30 AM ET",
-    "previous_snapshot_et": "2026-12-29 1:00 AM ET",
-    "next_scheduled_et": "2026-12-29 2:00 AM ET",
+    "last_pulse_et": "2026-12-29 2:00 AM ET",
+    "previous_snapshot_et": "2026-12-29 1:30 AM ET",
+    "next_scheduled_et": "2026-12-29 2:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 5,
-      "new_sub_nodes": 29,
+      "new_bridges": 0,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 35,
-      "new_subjects": 7,
+      "total_changes": 1,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 5
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:first-council",
-        "label": "First Council",
+        "id": "node:scout:bcnd-4f10e725360e7a80",
+        "label": "Wikipedia article 'Rodney Brooks' links to 'Gary Marcus'; context: Robust.AI Brooks started Robust.AI in 2019 with colleagues including Anthony Jules, Gary Marcus and Henrik Christ",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-archaeology",
-        "label": "The Archaeology",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:tacitus",
-        "label": "Tacitus",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:johannes-valentinus-andreae",
-        "label": "Johannes Valentinus Andreae",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sacred-geometry:behavioral",
-        "label": "Behavioral",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:history:three-mile-island",
-        "label": "Three Mile Island",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:uap-strangeness:theravada-buddhism",
-        "label": "Theravada Buddhism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c360d4c46316fc12",
-        "label": "Critical consciousness",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c7ef0c8b475078b7",
-        "label": "Do Life Forces Construct Consciousness?: Rethinking Karl Marx’s Theory in Knowledge Economy of Creative Literature",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-a0223cf152132f3b",
-        "label": "Journal of Consciousness Studies",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e206c4384a64aff2",
-        "label": "Holocene proxy-climate data from the Canadian Arctic",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f4ec67b0042f6a00",
-        "label": "The Archaeology of Hindu Ritual",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-5763a989ca24a021",
-        "label": "Johannes Valentinus Andreae authored 'Chymische Hochzeit Christiani Rosencreutz anno 1459' (published 1616), a text whose title and alchemical themes were reused for Bruce Dickinso",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-411de052213c5464",
-        "label": "Medieval Warm Period",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-33d17005ae80165c",
-        "label": "Project Blue Book was the United States Air Force's systematic study of unidentified flying objects from March 1952 to December 1969, linking uap-strangeness to consciousness throu",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8040d7ca99c3427f",
-        "label": "History of Theravada Buddhism in Myanmar: A Study of the Bagan Period",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-b3324c0d81390880",
-        "label": "Dire wolf",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-2b536d40b31432e4",
-        "label": "Montgomery's Pair Correlation and Random Matrix Statistics",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-6d81cfabfdf6814f",
-        "label": "A Review of the Evidence for Extinction Chronologies for Five Species of Upper Pleistocene Megafauna in Siberia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-30fe78aab1634699",
-        "label": "Eleusinian Mysteries",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-44649d42cea36372",
-        "label": "Behavioral modernity",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8b713ed7b2798515",
-        "label": "Truls Hoj – A Passage Grave and Related Monuments",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5aaeec7d9ae77d39",
-        "label": "Three Mile Island accident",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-5c263bec35b7438b",
-        "label": "Housing affordability in mining communities and Bangladesh",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-cc72f38042c0bc18",
-        "label": "Half-Life (1998), developed by Valve, is cited in academic literature on violent video games, such as the 2001 study by Anderson and Dill, which examined the effects of violent vid",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e9942103593d8921",
-        "label": "First Council of Nicaea",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:orfree-167edb60649feec4",
-        "label": "Tacitus's Germania (c. 98 CE) is a primary source on Germanic divination, alongside Christian early medieval texts such as penitentials and Frankish capitularies.",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-68534bf69305d126",
-        "label": "Jesuits",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-74d97f5306ad62d7",
-        "label": "An Ethnography of a Digital Archive: A Usability Study of the Archive of the Indigenous Languages of Latin America (AILLA)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:consanguineous|subject:deep-history:the-archaeology|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:johannes-valentinus-andreae|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:tacitus|subject:ancient-history:primary-chronicle|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:johannes-valentinus-andreae|music:motif/persona-death|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:history:historical-anomalies-cycles|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 34913,
-        "to": 34914
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:first-council",
-      "node:subject:deep-history:the-archaeology",
-      "node:subject:high-strangeness:tacitus",
-      "node:subject:deep-history:johannes-valentinus-andreae",
-      "node:subject:sacred-geometry:behavioral",
-      "node:subject:history:three-mile-island",
-      "node:subject:uap-strangeness:theravada-buddhism",
-      "node:scout:odm-c360d4c46316fc12",
-      "node:scout:odm-c7ef0c8b475078b7",
-      "node:scout:odm-a0223cf152132f3b",
-      "node:scout:odm-e206c4384a64aff2",
-      "node:scout:odm-f4ec67b0042f6a00",
-      "node:scout:orfree-5763a989ca24a021",
-      "node:scout:odm-411de052213c5464",
-      "node:scout:orfree-33d17005ae80165c",
-      "node:scout:odm-8040d7ca99c3427f",
-      "node:scout:odm-b3324c0d81390880",
-      "node:scout:odm-2b536d40b31432e4",
-      "node:scout:odm-6d81cfabfdf6814f",
-      "node:scout:odm-30fe78aab1634699",
-      "node:scout:odm-44649d42cea36372",
-      "node:scout:odm-8b713ed7b2798515",
-      "node:scout:odm-5aaeec7d9ae77d39",
-      "node:scout:odm-5c263bec35b7438b",
-      "node:scout:orfree-cc72f38042c0bc18",
-      "node:scout:odm-e9942103593d8921",
-      "node:scout:orfree-167edb60649feec4",
-      "node:scout:odm-68534bf69305d126",
-      "node:scout:odm-74d97f5306ad62d7",
-      "link:subject:apocrypha-myth:consanguineous|subject:deep-history:the-archaeology|cross-corpus collision",
-      "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:johannes-valentinus-andreae|cross-corpus collision",
-      "link:subject:high-strangeness:tacitus|subject:ancient-history:primary-chronicle|cross-corpus collision",
-      "link:subject:deep-history:johannes-valentinus-andreae|music:motif/persona-death|cross-corpus collision",
-      "link:subject:history:historical-anomalies-cycles|subject:science:the-drake-equation|cross-corpus collision"
+      "node:scout:bcnd-4f10e725360e7a80"
     ],
-    "note": "35 real change(s) since the previous snapshot.",
+    "note": "1 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
