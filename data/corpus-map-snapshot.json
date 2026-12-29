@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T00:30:24Z",
-  "generated_at_et": "2026-12-28 7:30 PM ET",
+  "generated_at_utc": "2026-12-29T01:00:25Z",
+  "generated_at_et": "2026-12-28 8:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "da2d8324ab9ba8ce5c06eb3ef804566814da22ea3b384a164426ea6f5861f133",
+    "corpus_web.db": "f541d4ee8672fcc40cff66f80c7e085b4c028918471b7bb37e205c9c07a8862b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34661,
-    "web_candidates_ungraded": 12241,
+    "web_candidates_ungraded": 12255,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -373864,7 +373864,7 @@
     "cross_corpus_edges": 4901,
     "cross_corpus_edges_candidate": 4893,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T00:27:03Z"
+    "last_growth_at": "2026-12-29T00:57:19Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -373880,127 +373880,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-28 7:30 PM ET",
-    "previous_snapshot_et": "2026-12-28 7:00 PM ET",
-    "next_scheduled_et": "2026-12-28 8:00 PM ET",
+    "last_pulse_et": "2026-12-28 8:00 PM ET",
+    "previous_snapshot_et": "2026-12-28 7:30 PM ET",
+    "next_scheduled_et": "2026-12-28 8:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 1,
-      "new_sub_nodes": 10,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 11,
-      "new_subjects": 3,
-      "micro_corpora_promoted": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 1
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:ask-alice",
-        "label": "Ask Alice",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:drill-team",
-        "label": "Drill Team",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:ideology-critique",
-        "label": "Ideology Critique",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-63b73cd0c42e0e0e",
-        "label": "Go Ask Alice",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7cc8b249667b577f",
-        "label": "Applied behavior analysis",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f3abbafe20c15ffc",
-        "label": "On Drill Team and the musicality of videographic criticism",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-13653be3f31f1f4e",
-        "label": "South African criminal law",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e6c5eab02ab11115",
-        "label": "NEW EVIDENCE ON PHOENICIAN AMPHORA TYPES AND AMPHORIC INSCRIPTIONS (DIPINTI, STAMPS)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e93b2f84e0246e1a",
-        "label": "THE INFLECTED TEXT: HINDLE WAKES AND ITS FILM ADAPTATIONS",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-612c2f5b932978d8",
-        "label": "Ideology Critique, Representational Pluralism, and the Abolition of Peer Review. A Marxist Addendum to McKeown’s Criticism of Analytic Philosophy",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:mysticism-astral-occult|subject:deep-history:the-african-humid|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:consciousness:ask-alice",
-      "node:subject:apocrypha-myth:drill-team",
-      "node:subject:high-strangeness:ideology-critique",
-      "node:scout:odm-63b73cd0c42e0e0e",
-      "node:scout:odm-7cc8b249667b577f",
-      "node:scout:odm-f3abbafe20c15ffc",
-      "node:scout:odm-13653be3f31f1f4e",
-      "node:scout:odm-e6c5eab02ab11115",
-      "node:scout:odm-e93b2f84e0246e1a",
-      "node:scout:odm-612c2f5b932978d8",
-      "link:subject:occult:mysticism-astral-occult|subject:deep-history:the-african-humid|cross-corpus collision"
-    ],
-    "note": "11 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
