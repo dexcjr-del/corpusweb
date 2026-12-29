@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T10:00:14Z",
-  "generated_at_et": "2026-12-29 5:00 AM ET",
+  "generated_at_utc": "2026-12-29T10:30:22Z",
+  "generated_at_et": "2026-12-29 5:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "2af2c7bc10ec97f15e165dcee8103ec8451d76c3c14bfe78e747d79e0cfdb049",
+    "corpus_web.db": "a1ebc26ec4f96150cea7e6a5513a6c302084765cf1dc53f2da8964e9cf2d511e",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 464
+          "value": 465
         },
         {
           "label": "Drill-down nodes",
-          "value": 903
+          "value": 905
         }
       ],
       "candidates_targeted": 0
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1077
+          "value": 1079
         },
         {
           "label": "Drill-down nodes",
-          "value": 1444
+          "value": 1446
         }
       ],
       "candidates_targeted": 2959
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 752
+          "value": 754
         },
         {
           "label": "Drill-down nodes",
-          "value": 937
+          "value": 940
         }
       ],
       "candidates_targeted": 3038
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1665
+          "value": 1666
         },
         {
           "label": "Drill-down nodes",
-          "value": 1980
+          "value": 1981
         }
       ],
       "candidates_targeted": 5044
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 822
+          "value": 825
         },
         {
           "label": "Drill-down nodes",
-          "value": 1005
+          "value": 1008
         }
       ],
       "candidates_targeted": 3225
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 366
+          "value": 367
         },
         {
           "label": "Drill-down nodes",
-          "value": 470
+          "value": 472
         }
       ],
       "candidates_targeted": 1106
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 35010,
-    "web_candidates_ungraded": 12445,
+    "web_candidates_ungraded": 12420,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2825
     },
     "web_candidates_latest_ingest_utc": "2026-12-29T09:49:57Z",
-    "web_scout_facts_total": 10737,
-    "web_scout_facts_graded": 10736,
+    "web_scout_facts_total": 10754,
+    "web_scout_facts_graded": 10753,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109711,6 +109711,177 @@
       "graded_at": "2026-12-29T09:58:27Z",
       "status": "graded",
       "url": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple%2C_Srirangam"
+    },
+    {
+      "id": "orfree-289c9d7304200499",
+      "title": "The Hermetic Order of the Golden Dawn, founded by Westcott and Mathers (both Freemasons), used sacred-geometry temple designs in its rituals, linking occult to sacred-geometry.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T10:06:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_magic"
+    },
+    {
+      "id": "orfree-8a07faabdcbb5c44",
+      "title": "Hermetic Order of the Golden Dawn members Westcott and Mathers were Freemasons, and their rituals used sacred-geometry temple layouts, linking occult to sacred-geometry.",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T10:06:17Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
+    },
+    {
+      "id": "orfree-8a63cc6222dfc036",
+      "title": "The Greek letter Sigma (Σ) was used as a sigil in the Greek Magical Papyri (PGM), a collection of magical texts from Roman Egypt dated roughly 2nd century BCE to 5th century CE, where letters functioned as magical symbol",
+      "target_corpus": "sigil",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:04:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Sigma"
+    },
+    {
+      "id": "orfree-a806ca2135c81694",
+      "title": "Theravada Buddhism in Myanmar during the Bagan period (11th–13th centuries CE) emphasized vipassana meditation as a path to altered states of consciousness, linking religious history to the study of consciousness.",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:04:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.36344/ccijhss.2026.v12i07.001"
+    },
+    {
+      "id": "orfree-b4932ee488e57b6b",
+      "title": "Blombos Cave contains engraved ochre pieces dated to c. 73,000 years ago featuring cross-hatched geometric patterns, providing early evidence of abstract symbolic marking relevant to sacred-geometry.",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:04:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Blombos_Cave"
+    },
+    {
+      "id": "orfree-e968fb3d613f8349",
+      "title": "Smilodon fatalis fossils from the La Brea Tar Pits, dated to the late Pleistocene extinction approximately 10,000 years ago, provide deep-time evidence for megafaunal collapse studied in paleontology.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:04:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Smilodon"
+    },
+    {
+      "id": "orfree-f9733ca4a3d2db68",
+      "title": "Willard Libby developed radiocarbon dating at the University of Chicago in 1946, using the known half-life of carbon-14 (5,730 years) to date organic material.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:04:23Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating"
+    },
+    {
+      "id": "odm-4c39e335d3cd67b7",
+      "title": "2026 in paleomammalogy",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/2026_in_paleomammalogy"
+    },
+    {
+      "id": "odm-87ffebbae298d04a",
+      "title": "2025 in paleontology",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/2025_in_paleontology"
+    },
+    {
+      "id": "odm-9b55ad3ef6d404c0",
+      "title": "Big Five personality traits",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits"
+    },
+    {
+      "id": "odm-d82ad2a627696336",
+      "title": "Outline of physical science",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Outline_of_physical_science"
+    },
+    {
+      "id": "odm-de699b99f37ca189",
+      "title": "Macedonia (ancient kingdom)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Macedonia_%28ancient_kingdom%29"
+    },
+    {
+      "id": "odm-fc60522b96d0973e",
+      "title": "List of Fables characters",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/List_of_Fables_characters"
+    },
+    {
+      "id": "orfree-0cb90d3591d35ffa",
+      "title": "A 16th-century Catholic confessional manual in Mexico included a model testament in Spanish and Nahuatl, used by indigenous scribes and notaries, linking sacramental confession to colonial indigenous writing practices.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Catholic_Church_in_Mexico",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-2cdc017d051f4aca",
+      "title": "The Quran (7th century CE) references the biblical figure of Solomon and the Queen of Sheba in Surah An-Naml (27), linking Islamic scripture to Judeo-Christian apocrypha-myth traditions.",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Quran"
+    },
+    {
+      "id": "orfree-8de529b13d880114",
+      "title": "Rodney Brooks co-founded Robust.AI in 2019 with Gary Marcus, linking robotics research to artificial intelligence and cognitive science.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+    },
+    {
+      "id": "orfree-a20f63957f344e8f",
+      "title": "Pre-Islamic Arabian Christianity included the Himyarite Kingdom's conversion to Judaism and Christianity in the 4th–6th centuries CE, with the martyrdom of the Christians of Najran in c. 523 CE recorded in apocryphal and",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T10:10:27Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Christianity_in_pre-Islamic_Arabia"
     }
   ],
   "recent_candidates": [
@@ -109992,35 +110163,35 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15512,
-      "cells": 1407,
-      "links": 4929,
-      "cross_links": 4835,
+      "nodes": 15535,
+      "cells": 1412,
+      "links": 4935,
+      "cross_links": 4841,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4831
+        "CANDIDATE": 4837
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1031,
-        "history": 488,
+        "science": 1038,
+        "history": 490,
         "music": 1907,
-        "sigil": 932,
+        "sigil": 933,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 903,
+        "high-strangeness": 905,
         "conspiracy": 85,
         "religion": 1757,
-        "occult": 1444,
-        "consciousness": 937,
-        "ancient-history": 1980,
+        "occult": 1446,
+        "consciousness": 940,
+        "ancient-history": 1981,
         "uap-strangeness": 552,
-        "apocrypha-myth": 1005,
-        "sacred-geometry": 470,
+        "apocrypha-myth": 1008,
+        "sacred-geometry": 472,
         "deep-history": 712
       }
     },
@@ -110280,7 +110451,10 @@
           "subject:science:long",
           "subject:science:excess",
           "subject:science:timeline",
-          "subject:science:wrangel-island"
+          "subject:science:wrangel-island",
+          "subject:science:paleomammalogy-the",
+          "subject:science:paleontology-morocco",
+          "subject:science:outline"
         ]
       },
       {
@@ -110308,6 +110482,7 @@
           "subject:history:peer-reviewed",
           "subject:history:rodney-brooks",
           "subject:history:calendars-chronology-timekeeping",
+          "subject:history:radiocarbon",
           "subject:history:chloroquine",
           "subject:history:geoffrey-hinton",
           "subject:history:protocol",
@@ -110335,7 +110510,6 @@
           "subject:history:list",
           "subject:history:waldspurger",
           "subject:history:depleted",
-          "subject:history:radiocarbon",
           "subject:history:ballymun-flats",
           "subject:history:ros2-for",
           "subject:history:open",
@@ -140050,6 +140224,7 @@
           "subject:high-strangeness:first-council",
           "subject:high-strangeness:tacitus",
           "subject:high-strangeness:penitential-practices",
+          "subject:high-strangeness:catholic",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -140479,7 +140654,8 @@
           "subject:consciousness:building",
           "subject:consciousness:spider",
           "subject:consciousness:watergate-impeachment",
-          "subject:consciousness:ask-alice"
+          "subject:consciousness:ask-alice",
+          "subject:consciousness:big-five"
         ]
       },
       {
@@ -141064,7 +141240,8 @@
           "subject:sacred-geometry:islamic-law",
           "subject:sacred-geometry:quasi",
           "subject:sacred-geometry:aesthetic-megalithic",
-          "subject:sacred-geometry:behavioral"
+          "subject:sacred-geometry:behavioral",
+          "subject:sacred-geometry:blombos-cave"
         ]
       },
       {
@@ -146317,7 +146494,9 @@
           "scout:orfree-c9b12ab4f00c7506",
           "scout:orfree-0c2cdabd7f4cea1b",
           "scout:orfree-c999657d4f3f71d5",
-          "scout:orfree-a4ba08258e5cf6e6"
+          "scout:orfree-a4ba08258e5cf6e6",
+          "scout:orfree-289c9d7304200499",
+          "scout:orfree-8a07faabdcbb5c44"
         ]
       },
       {
@@ -146570,7 +146749,8 @@
           "scout:orfree-9e1ee5b01ce4a51a",
           "scout:orfree-edca584fd9e42b3a",
           "scout:odm-6a751d20ecc43c2d",
-          "scout:odm-5d3a3ac88b635852"
+          "scout:odm-5d3a3ac88b635852",
+          "scout:odm-de699b99f37ca189"
         ]
       },
       {
@@ -147909,7 +148089,8 @@
           "scout:orfree-29b00d83523b97af",
           "scout:orfree-96af153a7367ad85",
           "scout:odm-1e7af81698eb49d3",
-          "scout:odm-88738086f76a90cd"
+          "scout:odm-88738086f76a90cd",
+          "scout:orfree-8a63cc6222dfc036"
         ]
       },
       {
@@ -149006,7 +149187,10 @@
           "scout:orfree-3562782639d14284",
           "scout:orfree-97ce3b7d5a03f5ec",
           "scout:orfree-9f11e7e7b6abcfe9",
-          "scout:orfree-2dda33f2d5a35f92"
+          "scout:orfree-2dda33f2d5a35f92",
+          "scout:odm-fc60522b96d0973e",
+          "scout:orfree-2cdc017d051f4aca",
+          "scout:orfree-a20f63957f344e8f"
         ]
       },
       {
@@ -150770,7 +150954,8 @@
           "scout:orfree-ea3b8cbb95c071dd",
           "scout:orfree-3be3e7378b351a86",
           "scout:odm-866cf572093ed751",
-          "scout:odm-3c9c27635acdc7a4"
+          "scout:odm-3c9c27635acdc7a4",
+          "scout:orfree-a806ca2135c81694"
         ]
       },
       {
@@ -161135,7 +161320,8 @@
           "scout:bcnd-4c940dd79ccc5585",
           "scout:bcnd-5ed14bb0362e9c0e",
           "scout:bcnd-f69c9f2f1c5526cb",
-          "scout:odm-cd425e41361a873d"
+          "scout:odm-cd425e41361a873d",
+          "scout:orfree-8de529b13d880114"
         ]
       },
       {
@@ -164390,6 +164576,19 @@
           "scout:odm-49a4eed00fd5fb52",
           "scout:odm-b668100596c773f6",
           "scout:orfree-ac270590e0289267"
+        ]
+      },
+      {
+        "id": "subject:history:radiocarbon",
+        "corpus": "history",
+        "kind": "micro_corpus",
+        "name": "Radiocarbon",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:radiocarbon",
+        "children": [
+          "scout:odm-586914c2c4b1836e",
+          "scout:orfree-f9733ca4a3d2db68"
         ]
       },
       {
@@ -170896,7 +171095,8 @@
         "children": [
           "scout:odm-f00a236f80da1ffd",
           "scout:orfree-d7b14e691288cbac",
-          "scout:odm-b3324c0d81390880"
+          "scout:odm-b3324c0d81390880",
+          "scout:orfree-e968fb3d613f8349"
         ]
       },
       {
@@ -172892,18 +173092,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:history:depleted",
         "children": [
           "scout:odm-27bf6df9635b52a8"
-        ]
-      },
-      {
-        "id": "subject:history:radiocarbon",
-        "corpus": "history",
-        "kind": "topic",
-        "name": "Radiocarbon",
-        "parent": "history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:history:radiocarbon",
-        "children": [
-          "scout:odm-586914c2c4b1836e"
         ]
       },
       {
@@ -184067,6 +184255,78 @@
         ]
       },
       {
+        "id": "subject:sacred-geometry:blombos-cave",
+        "corpus": "sacred-geometry",
+        "kind": "topic",
+        "name": "Blombos Cave",
+        "parent": "sacred-geometry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:blombos-cave",
+        "children": [
+          "scout:orfree-b4932ee488e57b6b"
+        ]
+      },
+      {
+        "id": "subject:science:paleomammalogy-the",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Paleomammalogy & The",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:paleomammalogy-the",
+        "children": [
+          "scout:odm-4c39e335d3cd67b7"
+        ]
+      },
+      {
+        "id": "subject:science:paleontology-morocco",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Paleontology & Morocco",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:paleontology-morocco",
+        "children": [
+          "scout:odm-87ffebbae298d04a"
+        ]
+      },
+      {
+        "id": "subject:consciousness:big-five",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Big Five",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:big-five",
+        "children": [
+          "scout:odm-9b55ad3ef6d404c0"
+        ]
+      },
+      {
+        "id": "subject:science:outline",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Outline",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:outline",
+        "children": [
+          "scout:odm-d82ad2a627696336"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:catholic",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Catholic",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:catholic",
+        "children": [
+          "scout:orfree-0cb90d3591d35ffa"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -192337,6 +192597,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-0d5e0cc77d7b7393",
         "url": "https://doi.org/10.14264/c00ae1f"
+      },
+      {
+        "id": "scout:orfree-a806ca2135c81694",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Theravada Buddhism in Myanmar during the Bagan period (11th–13th centuries CE) emphasized vipassana meditation as a path to altered states of consciousness, linking religious histo",
+        "parent": "subject:consciousness:meditation-contemplative-mind",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a806ca2135c81694",
+        "url": "https://doi.org/10.36344/ccijhss.2026.v12i07.001"
+      },
+      {
+        "id": "scout:odm-9b55ad3ef6d404c0",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Big Five personality traits",
+        "parent": "subject:consciousness:big-five",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9b55ad3ef6d404c0",
+        "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -201379,6 +201661,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-6694650b2feca6f1",
         "url": "https://doi.org/10.64628/ab.9yyyg9shn"
+      },
+      {
+        "id": "scout:odm-fc60522b96d0973e",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "List of Fables characters",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fc60522b96d0973e",
+        "url": "https://en.wikipedia.org/wiki/List_of_Fables_characters"
+      },
+      {
+        "id": "scout:orfree-2cdc017d051f4aca",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "The Quran (7th century CE) references the biblical figure of Solomon and the Queen of Sheba in Surah An-Naml (27), linking Islamic scripture to Judeo-Christian apocrypha-myth tradi",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-2cdc017d051f4aca",
+        "url": "https://en.wikipedia.org/wiki/Quran"
+      },
+      {
+        "id": "scout:orfree-a20f63957f344e8f",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Pre-Islamic Arabian Christianity included the Himyarite Kingdom's conversion to Judaism and Christianity in the 4th–6th centuries CE, with the martyrdom of the Christians of Najran",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-a20f63957f344e8f",
+        "url": "https://en.wikipedia.org/wiki/Christianity_in_pre-Islamic_Arabia"
       },
       {
         "id": "scout:orfree-31ba46bc2d30bd2c",
@@ -252828,6 +253143,50 @@
         "url": "https://en.wikipedia.org/wiki/Kardashev_scale"
       },
       {
+        "id": "scout:orfree-e968fb3d613f8349",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Smilodon fatalis fossils from the La Brea Tar Pits, dated to the late Pleistocene extinction approximately 10,000 years ago, provide deep-time evidence for megafaunal collapse stud",
+        "parent": "subject:science:the-late-pleistocene",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-e968fb3d613f8349",
+        "url": "https://en.wikipedia.org/wiki/Smilodon"
+      },
+      {
+        "id": "scout:odm-4c39e335d3cd67b7",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "2026 in paleomammalogy",
+        "parent": "subject:science:paleomammalogy-the",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-4c39e335d3cd67b7",
+        "url": "https://en.wikipedia.org/wiki/2026_in_paleomammalogy"
+      },
+      {
+        "id": "scout:odm-87ffebbae298d04a",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "2025 in paleontology",
+        "parent": "subject:science:paleontology-morocco",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-87ffebbae298d04a",
+        "url": "https://en.wikipedia.org/wiki/2025_in_paleontology"
+      },
+      {
+        "id": "scout:odm-d82ad2a627696336",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Outline of physical science",
+        "parent": "subject:science:outline",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d82ad2a627696336",
+        "url": "https://en.wikipedia.org/wiki/Outline_of_physical_science"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -259646,6 +260005,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3cdbcfdfb49bf617",
         "url": "https://doi.org/10.7146/aprja.v6i1.116009"
+      },
+      {
+        "id": "scout:orfree-8a63cc6222dfc036",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "The Greek letter Sigma (Σ) was used as a sigil in the Greek Magical Papyri (PGM), a collection of magical texts from Roman Egypt dated roughly 2nd century BCE to 5th century CE, wh",
+        "parent": "subject:sigil:symbols-heraldry-semiotics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8a63cc6222dfc036",
+        "url": "https://en.wikipedia.org/wiki/Sigma"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -271493,6 +271863,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-eeb2efd4e93ef047",
         "url": "https://en.wikipedia.org/wiki/Solomon"
+      },
+      {
+        "id": "scout:orfree-289c9d7304200499",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Order of the Golden Dawn, founded by Westcott and Mathers (both Freemasons), used sacred-geometry temple designs in its rituals, linking occult to sacred-geometry.",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-289c9d7304200499",
+        "url": "https://en.wikipedia.org/wiki/History_of_magic"
+      },
+      {
+        "id": "scout:orfree-8a07faabdcbb5c44",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Hermetic Order of the Golden Dawn members Westcott and Mathers were Freemasons, and their rituals used sacred-geometry temple layouts, linking occult to sacred-geometry.",
+        "parent": "subject:occult:hermeticism-alchemy",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8a07faabdcbb5c44",
+        "url": "https://en.wikipedia.org/wiki/Ceremonial_magic"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -289810,6 +290202,17 @@
         "url": "https://doi.org/10.1163/1874-6772_seg_a64_12"
       },
       {
+        "id": "scout:odm-de699b99f37ca189",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Macedonia (ancient kingdom)",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-de699b99f37ca189",
+        "url": "https://en.wikipedia.org/wiki/Macedonia_%28ancient_kingdom%29"
+      },
+      {
         "id": "scout:orfree-da7c714e34ee999c",
         "corpus": "sacred-geometry",
         "kind": "scout-fact",
@@ -293836,6 +294239,17 @@
         "url": "https://doi.org/10.12766/jna.2017.2"
       },
       {
+        "id": "scout:orfree-b4932ee488e57b6b",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Blombos Cave contains engraved ochre pieces dated to c. 73,000 years ago featuring cross-hatched geometric patterns, providing early evidence of abstract symbolic marking relevant ",
+        "parent": "subject:sacred-geometry:blombos-cave",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-b4932ee488e57b6b",
+        "url": "https://en.wikipedia.org/wiki/Blombos_Cave"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -296628,6 +297042,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-26b1aeb66f6f9c47",
         "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_nuclear_power"
+      },
+      {
+        "id": "scout:orfree-f9733ca4a3d2db68",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Willard Libby developed radiocarbon dating at the University of Chicago in 1946, using the known half-life of carbon-14 (5,730 years) to date organic material.",
+        "parent": "subject:history:radiocarbon",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-f9733ca4a3d2db68",
+        "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating"
+      },
+      {
+        "id": "scout:orfree-8de529b13d880114",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Rodney Brooks co-founded Robust.AI in 2019 with Gary Marcus, linking robotics research to artificial intelligence and cognitive science.",
+        "parent": "subject:history:wikipedia-hop-2-artifici-intelligence",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-8de529b13d880114",
+        "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -301731,6 +302167,17 @@
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-6ec0cf20ea70a8b4",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_Catholic_Church_in_Mexico"
+      },
+      {
+        "id": "scout:orfree-0cb90d3591d35ffa",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "A 16th-century Catholic confessional manual in Mexico included a model testament in Spanish and Nahuatl, used by indigenous scribes and notaries, linking sacramental confession to ",
+        "parent": "subject:high-strangeness:catholic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-0cb90d3591d35ffa",
         "url": "https://en.wikipedia.org/wiki/History_of_the_Catholic_Church_in_Mexico"
       },
       {
@@ -324479,7 +324926,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> apocrypha-myth) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> apocrypha-myth) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:eb37b96ce47333a8",
           "corpus_web.db · web_scout_facts · orfree-1583f4440960072e",
@@ -324488,7 +324935,7 @@
           "corpus_web.db · web_scout_facts · orfree-26a6c0e9010216ef",
           "corpus_web.db · web_scout_facts · orfree-0509eae034e59587"
         ],
-        "fact_count": 13
+        "fact_count": 14
       },
       {
         "id": "L1459",
@@ -325800,7 +326247,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 16 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d04091862b538d3f",
           "corpus_web.db · web_scout_facts · orfree-cfddb9dc3f889d08",
@@ -325809,7 +326256,7 @@
           "corpus_web.db · web_scout_facts · orfree-f7e43e9906ee41e7",
           "corpus_web.db · web_scout_facts · orfree-00812d735563e110"
         ],
-        "fact_count": 15
+        "fact_count": 16
       },
       {
         "id": "L1543",
@@ -330090,7 +330537,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:44c6eaa35f300a6e",
           "corpus_web.db · web_scout_facts · orfree-a852a7ae03e02257",
@@ -330099,7 +330546,7 @@
           "corpus_web.db · web_scout_facts · orfree-907700895f563b67",
           "corpus_web.db · web_scout_facts · orfree-b1504ac67a10c630"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L1817",
@@ -339783,13 +340230,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4ae3d90901ae7523",
           "corpus_web.db · web_scout_facts · orfree-e7d725ac2ff2ec73",
-          "corpus_web.db · web_scout_facts · orfree-f227937fa77719bf"
+          "corpus_web.db · web_scout_facts · orfree-f227937fa77719bf",
+          "corpus_web.db · web_scout_facts · orfree-289c9d7304200499",
+          "corpus_web.db · web_scout_facts · orfree-8a07faabdcbb5c44"
         ],
-        "fact_count": 2
+        "fact_count": 4
       },
       {
         "id": "L2444",
@@ -377799,6 +378248,96 @@
           "corpus_web.db · web_scout_facts · orfree-fa5e2648f5862223"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5028",
+        "a": "subject:consciousness:meditation-contemplative-mind",
+        "b": "subject:religion:the-corpus-hermeticum-centuries",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:14a30127ebc95c37",
+          "corpus_web.db · web_scout_facts · orfree-a806ca2135c81694"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5029",
+        "a": "subject:sacred-geometry:blombos-cave",
+        "b": "subject:deep-history:saint-anthony-cave",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:28dc3275964dbae8",
+          "corpus_web.db · web_scout_facts · orfree-b4932ee488e57b6b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5030",
+        "a": "subject:history:radiocarbon",
+        "b": "subject:science:radiocarbon-dating",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:162b50ee94479617",
+          "corpus_web.db · web_scout_facts · orfree-f9733ca4a3d2db68"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5031",
+        "a": "subject:ancient-history:ancient-egypt-monuments",
+        "b": "subject:science:paleontology-morocco",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1b34980d94cc7ef9",
+          "corpus_web.db · web_scout_facts · oalex-c06daa03f596241f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5032",
+        "a": "subject:high-strangeness:catholic",
+        "b": "subject:religion:early-christianity-scrip-catholic",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:33ef2562574b6c44",
+          "corpus_web.db · web_scout_facts · orfree-0cb90d3591d35ffa"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5033",
+        "a": "subject:history:wikipedia-hop-2-artifici-intelligence",
+        "b": "subject:consciousness:neuroscience-brain-perce-science",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:68f0f1bd06853df8",
+          "corpus_web.db · web_scout_facts · orfree-8de529b13d880114"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -377908,16 +378447,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7214,
-    "micro_corpora": 1342,
+    "subjects": 7219,
+    "micro_corpora": 1343,
     "sub_corpora": 352,
-    "micro_corpora_promoted": 1651,
+    "micro_corpora_promoted": 1652,
     "sub_corpora_spawned": 337,
     "topic_splits": 773,
-    "cross_corpus_edges": 4967,
-    "cross_corpus_edges_candidate": 4959,
+    "cross_corpus_edges": 4973,
+    "cross_corpus_edges_candidate": 4965,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T09:59:52Z"
+    "last_growth_at": "2026-12-29T10:29:58Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -377926,26 +378465,26 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8702,
-    "graded_scout_fact_nodes_added": 10717,
-    "graded_scout_fact_nodes_nested": 10712,
-    "living_collision_links_added": 4905,
+    "living_doctrine_nodes_added": 8708,
+    "graded_scout_fact_nodes_added": 10734,
+    "graded_scout_fact_nodes_nested": 10729,
+    "living_collision_links_added": 4911,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 5:00 AM ET",
-    "previous_snapshot_et": "2026-12-29 4:30 AM ET",
-    "next_scheduled_et": "2026-12-29 5:30 AM ET",
+    "last_pulse_et": "2026-12-29 5:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 5:00 AM ET",
+    "next_scheduled_et": "2026-12-29 6:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 6,
-      "new_sub_nodes": 15,
+      "new_sub_nodes": 23,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 22,
-      "new_subjects": 1,
-      "micro_corpora_promoted": 0,
+      "total_changes": 29,
+      "new_subjects": 6,
+      "micro_corpora_promoted": 1,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 6
@@ -377954,127 +378493,191 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:penitential-practices",
-        "label": "Penitential Practices",
+        "id": "node:subject:sacred-geometry:blombos-cave",
+        "label": "Blombos Cave",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-0d5e0cc77d7b7393",
-        "label": "Altered states of consciousness : a study of visual perception and cognition incorporating psychophysics, neuropharmacology and meditation",
+        "id": "node:subject:science:paleomammalogy-the",
+        "label": "Paleomammalogy & The",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3cce9bb92435b16c",
-        "label": "The Rosicrucian manifestos (Fama Fraternitatis 1614, Confessio Fraternitatis 1615) promoted sacred-geometry and alchemical symbolism that influenced later esoteric diagrams, linkin",
+        "id": "node:subject:science:paleontology-morocco",
+        "label": "Paleontology & Morocco",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-170b26d21e741c91",
-        "label": "The African Humid Period (c. 14,500–5,500 years ago) transformed the Sahara into a savanna, enabling the rise of pastoralist cultures and megalithic sites such as Nabta Playa in so",
+        "id": "node:subject:consciousness:big-five",
+        "label": "Big Five",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-e0543a4a1580cc00",
-        "label": "Jacques Vallée's 'control system' hypothesis, discussed in UAP research, posits that UFO phenomena manipulate human consciousness and belief systems over time, linking UAP strangen",
+        "id": "node:subject:science:outline",
+        "label": "Outline",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-e83152c9c8252fc4",
-        "label": "Beyond Nuts and Bolts: High Strangeness, Absurdity, and Vallée’s Control-System Hypothesis in UAP Research",
+        "id": "node:subject:high-strangeness:catholic",
+        "label": "Catholic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5462e52de5c9c981",
-        "label": "Ranganathaswamy Temple, Srirangam",
+        "id": "node:scout:orfree-a806ca2135c81694",
+        "label": "Theravada Buddhism in Myanmar during the Bagan period (11th–13th centuries CE) emphasized vipassana meditation as a path to altered states of consciousness, linking religious histo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-3a94804a74493680",
-        "label": "Ray Kurzweil's 2005 book 'The Singularity Is Near' predicts machine consciousness by 2045, directly engaging consciousness studies and linking science to consciousness.",
+        "id": "node:scout:odm-9b55ad3ef6d404c0",
+        "label": "Big Five personality traits",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-c728104d8891dc97",
-        "label": "Nikolai Kardashev proposed the Kardashev scale in 1964 at the Byurakan Conference in the Armenian SSR, classifying hypothetical extraterrestrial civilizations by energy usage, link",
+        "id": "node:scout:odm-fc60522b96d0973e",
+        "label": "List of Fables characters",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-f39513ff2893ab8f",
-        "label": "Samuel Liddell MacGregor Mathers translated 'The Key of Solomon' (1888), whose magical seals and pentacles are organized according to sacred-geometry principles, linking occult to ",
+        "id": "node:scout:orfree-2cdc017d051f4aca",
+        "label": "The Quran (7th century CE) references the biblical figure of Solomon and the Queen of Sheba in Surah An-Naml (27), linking Islamic scripture to Judeo-Christian apocrypha-myth tradi",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-eeb2efd4e93ef047",
-        "label": "Solomon is central to the Lesser Key of Solomon (Lemegeton), a 17th-century grimoire compiled c. 1640s–1670s that attributes the conjuration of 72 demons to King Solomon via the Go",
+        "id": "node:scout:orfree-a20f63957f344e8f",
+        "label": "Pre-Islamic Arabian Christianity included the Himyarite Kingdom's conversion to Judaism and Christianity in the 4th–6th centuries CE, with the martyrdom of the Christians of Najran",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-5d3a3ac88b635852",
-        "label": "SEG 64-12. Athens. Inscriptions: epigraphic evidence on the outer Kerameikos.",
+        "id": "node:scout:orfree-e968fb3d613f8349",
+        "label": "Smilodon fatalis fossils from the La Brea Tar Pits, dated to the late Pleistocene extinction approximately 10,000 years ago, provide deep-time evidence for megafaunal collapse stud",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-26b1aeb66f6f9c47",
-        "label": "Environmental impact of nuclear power",
+        "id": "node:scout:odm-4c39e335d3cd67b7",
+        "label": "2026 in paleomammalogy",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:orfree-fa5e2648f5862223",
-        "label": "Penitential Practices in early medieval Christianity involved confession to a priest and prescribed penances, codified in penitentials such as the Penitential of Theodore (7th cent",
+        "id": "node:scout:odm-87ffebbae298d04a",
+        "label": "2025 in paleontology",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-6ec0cf20ea70a8b4",
-        "label": "History of the Catholic Church in Mexico",
+        "id": "node:scout:odm-d82ad2a627696336",
+        "label": "Outline of physical science",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8a63cc6222dfc036",
+        "label": "The Greek letter Sigma (Σ) was used as a sigil in the Greek Magical Papyri (PGM), a collection of magical texts from Roman Egypt dated roughly 2nd century BCE to 5th century CE, wh",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-289c9d7304200499",
+        "label": "The Hermetic Order of the Golden Dawn, founded by Westcott and Mathers (both Freemasons), used sacred-geometry temple designs in its rituals, linking occult to sacred-geometry.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8a07faabdcbb5c44",
+        "label": "Hermetic Order of the Golden Dawn members Westcott and Mathers were Freemasons, and their rituals used sacred-geometry temple layouts, linking occult to sacred-geometry.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-de699b99f37ca189",
+        "label": "Macedonia (ancient kingdom)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-b4932ee488e57b6b",
+        "label": "Blombos Cave contains engraved ochre pieces dated to c. 73,000 years ago featuring cross-hatched geometric patterns, providing early evidence of abstract symbolic marking relevant ",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-f9733ca4a3d2db68",
+        "label": "Willard Libby developed radiocarbon dating at the University of Chicago in 1946, using the known half-life of carbon-14 (5,730 years) to date organic material.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-8de529b13d880114",
+        "label": "Rodney Brooks co-founded Robust.AI in 2019 with Gary Marcus, linking robotics research to artificial intelligence and cognitive science.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-0cb90d3591d35ffa",
+        "label": "A 16th-century Catholic confessional manual in Mexico included a model testament in Spanish and Nahuatl, used by indigenous scribes and notaries, linking sacramental confession to ",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:the-confessional|subject:religion:the-old-testament|cross-corpus collision",
+        "id": "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -378082,7 +378685,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:gobekli-tepe-megaliths|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+        "id": "link:subject:sacred-geometry:blombos-cave|subject:deep-history:saint-anthony-cave|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -378090,7 +378693,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:ray-kurzweil|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision",
+        "id": "link:subject:history:radiocarbon|subject:science:radiocarbon-dating|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -378098,7 +378701,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-w-rosicrucians|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:science:paleontology-morocco|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -378106,7 +378709,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:computing-ai-information|subject:uap-strangeness:the-beast|cross-corpus collision",
+        "id": "link:subject:high-strangeness:catholic|subject:religion:early-christianity-scrip-catholic|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -378114,44 +378717,44 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:penitential-practices|subject:religion:early-christianity-scrip-catholic|cross-corpus collision",
+        "id": "link:subject:history:wikipedia-hop-2-artifici-intelligence|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 34914,
-        "to": 35010
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:penitential-practices",
-      "node:scout:odm-0d5e0cc77d7b7393",
-      "node:scout:orfree-3cce9bb92435b16c",
-      "node:scout:orfree-170b26d21e741c91",
-      "node:scout:orfree-e0543a4a1580cc00",
-      "node:scout:odm-e83152c9c8252fc4",
-      "node:scout:odm-5462e52de5c9c981",
-      "node:scout:orfree-3a94804a74493680",
-      "node:scout:orfree-c728104d8891dc97",
-      "node:scout:orfree-f39513ff2893ab8f",
-      "node:scout:orfree-eeb2efd4e93ef047",
-      "node:scout:odm-5d3a3ac88b635852",
-      "node:scout:odm-26b1aeb66f6f9c47",
-      "node:scout:orfree-fa5e2648f5862223",
-      "node:scout:odm-6ec0cf20ea70a8b4",
-      "link:subject:high-strangeness:the-confessional|subject:religion:the-old-testament|cross-corpus collision",
-      "link:subject:deep-history:gobekli-tepe-megaliths|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:science:ray-kurzweil|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-w-rosicrucians|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:uap-strangeness:the-beast|cross-corpus collision",
-      "link:subject:high-strangeness:penitential-practices|subject:religion:early-christianity-scrip-catholic|cross-corpus collision"
+      "node:subject:sacred-geometry:blombos-cave",
+      "node:subject:science:paleomammalogy-the",
+      "node:subject:science:paleontology-morocco",
+      "node:subject:consciousness:big-five",
+      "node:subject:science:outline",
+      "node:subject:high-strangeness:catholic",
+      "node:scout:orfree-a806ca2135c81694",
+      "node:scout:odm-9b55ad3ef6d404c0",
+      "node:scout:odm-fc60522b96d0973e",
+      "node:scout:orfree-2cdc017d051f4aca",
+      "node:scout:orfree-a20f63957f344e8f",
+      "node:scout:orfree-e968fb3d613f8349",
+      "node:scout:odm-4c39e335d3cd67b7",
+      "node:scout:odm-87ffebbae298d04a",
+      "node:scout:odm-d82ad2a627696336",
+      "node:scout:orfree-8a63cc6222dfc036",
+      "node:scout:orfree-289c9d7304200499",
+      "node:scout:orfree-8a07faabdcbb5c44",
+      "node:scout:odm-de699b99f37ca189",
+      "node:scout:orfree-b4932ee488e57b6b",
+      "node:scout:orfree-f9733ca4a3d2db68",
+      "node:scout:orfree-8de529b13d880114",
+      "node:scout:orfree-0cb90d3591d35ffa",
+      "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
+      "link:subject:sacred-geometry:blombos-cave|subject:deep-history:saint-anthony-cave|cross-corpus collision",
+      "link:subject:history:radiocarbon|subject:science:radiocarbon-dating|cross-corpus collision",
+      "link:subject:ancient-history:ancient-egypt-monuments|subject:science:paleontology-morocco|cross-corpus collision",
+      "link:subject:high-strangeness:catholic|subject:religion:early-christianity-scrip-catholic|cross-corpus collision",
+      "link:subject:history:wikipedia-hop-2-artifici-intelligence|subject:consciousness:neuroscience-brain-perce-science|cross-corpus collision"
     ],
-    "note": "22 real change(s) since the previous snapshot.",
+    "note": "29 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
@@ -379186,16 +379789,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Western_esotericism",
         "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=sigil | hop=2",
         "created_at": "2026-12-20T13:08:58Z"
-      },
-      {
-        "id": "cell-echo-bcnd-70c16955f2c644de",
-        "corpus": "ancient-history",
-        "title": "Hop-2 bridge 'Megalithic Temples of Malta' links to 'Ħaġar Qim' on Wikipedia: These are Ħaġar Qim (in Qrendi), Mnajdra (in Qrendi), Ta' Ħaġrat Temples (in Mġarr), Skorba Temples (in Żebbiegħ) and Tarxien Temples (in Tarxien).",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta",
-        "summary": "CANDIDATE — UNGRADED | related_entity | strength=medium | target_corpus=ancient-history | hop=2",
-        "created_at": "2026-12-22T15:20:11Z"
       },
       {
         "id": "cell-echo-bcnd-7192e7483e334f20",
@@ -381548,16 +382141,6 @@
         "created_at": "2026-12-22T06:13:26Z"
       },
       {
-        "id": "cell-echo-orfree-fa2fec9989f264f4",
-        "corpus": "ancient-history",
-        "title": "The Mnajdra temple complex in Malta (c. 3600–2500 BCE) features a solstice alignment where sunlight enters the main chamber at dawn on the equinoxes and solstices, a measurable archaeoastronomical property linking ancient-history to sacred-geometry.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=ancient-history | linked_corpus=sacred-geometry | lead=bcnd-70c16955f2c644de | snippet=These are Ħaġar Qim (in Qrendi), Mnajdra (in Qrendi), Ta' Ħaġrat Temples (in Mġarr), Skorba Temples (in Żebbiegħ) and Tarxien Temples (in Tarxien).",
-        "created_at": "2026-12-23T01:57:25Z"
-      },
-      {
         "id": "cell-echo-orfree-fd83dc8396b5a675",
         "corpus": "sigil",
         "title": "The U.S. government's Stargate Project (1970s–1995), run by the CIA and Defense Intelligence Agency at Fort Meade, employed remote viewers such as Ingo Swann and Pat Price to gather intelligence; the project was declassified and reviewed by the American Institutes for Research in 1995, linking a consciousness study to a declassified program.",
@@ -381998,16 +382581,6 @@
         "score": 0.881,
         "evidence_quote": "the Wikipedia article 'Pre-Pottery Neolithic': It succeeds the Natufian culture of the Epipalaeolithic Near East (also called Mesolithic), as the domestication of plants and animals was in its formative stages,",
         "matched_term": "near east"
-      },
-      {
-        "id": "bond-1b78fb2d880c",
-        "from_cell": "cell-echo-orfree-fa2fec9989f264f4",
-        "to_cell": "cell-echo-bcnd-70c16955f2c644de",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.6429,
-        "evidence_quote": "These are Ħaġar Qim (in Qrendi), Mnajdra (in Qrendi), Ta' Ħaġrat Temples (in Mġarr), Skorba Temples (in Żebbiegħ) and Tarxien Temples (in Tarxien).",
-        "matched_term": "tarxien temples"
       },
       {
         "id": "bond-1c66c0ad836f",
