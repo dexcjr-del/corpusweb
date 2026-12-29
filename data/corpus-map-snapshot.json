@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T08:00:32Z",
-  "generated_at_et": "2026-12-29 3:00 AM ET",
+  "generated_at_utc": "2026-12-29T08:30:29Z",
+  "generated_at_et": "2026-12-29 3:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "20b627c156eb79d2850979a0cc543a7fcb860dc504d315b3671af03a5ddf0a5c",
+    "corpus_web.db": "84c4dc35a3c8a9c31927a373d06824231e19cb010527113ccde7755400be54f0",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 34914,
-    "web_candidates_ungraded": 12309,
+    "web_candidates_ungraded": 12268,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -377504,7 +377504,7 @@
     "cross_corpus_edges": 4961,
     "cross_corpus_edges_candidate": 4953,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T07:59:09Z"
+    "last_growth_at": "2026-12-29T08:29:23Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -377520,37 +377520,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 3:00 AM ET",
-    "previous_snapshot_et": "2026-12-29 2:30 AM ET",
-    "next_scheduled_et": "2026-12-29 3:30 AM ET",
+    "last_pulse_et": "2026-12-29 3:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 3:00 AM ET",
+    "next_scheduled_et": "2026-12-29 4:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 0,
-      "new_sub_nodes": 1,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 0,
       "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
       "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:bcnd-b7cf58c86da59d5c",
-        "label": "Wikipedia 'Lady Gaga Presents the Monster Ball Tour: At Madison Square Garden' (linked from 'Judas (Lady Gaga song)') lists/links 'Beyoncé': What a novel idea for a live concert, a",
-        "tier": null,
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:scout:bcnd-b7cf58c86da59d5c"
-    ],
-    "note": "1 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
