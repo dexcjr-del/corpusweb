@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T06:00:08Z",
-  "generated_at_et": "2026-12-29 1:00 AM ET",
+  "generated_at_utc": "2026-12-29T06:30:16Z",
+  "generated_at_et": "2026-12-29 1:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "f8070861b07e48aa26fbd92818ab79c3ffe132e2493f04ffbff9018d06ff14c5",
+    "corpus_web.db": "0e8a64a52b9e0d5ae913b9603a4bb7a3f1dde0adaecba7353015cb80bab420e8",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 1154
+      "candidates_targeted": 1155
     },
     {
       "id": "music",
@@ -367,11 +367,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 458
+          "value": 462
         },
         {
           "label": "Drill-down nodes",
-          "value": 894
+          "value": 900
         }
       ],
       "candidates_targeted": 0
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1074
+          "value": 1075
         },
         {
           "label": "Drill-down nodes",
-          "value": 1441
+          "value": 1442
         }
       ],
       "candidates_targeted": 2954
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 748
+          "value": 751
         },
         {
           "label": "Drill-down nodes",
-          "value": 933
+          "value": 936
         }
       ],
       "candidates_targeted": 3030
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 470
+          "value": 472
         },
         {
           "label": "Drill-down nodes",
-          "value": 547
+          "value": 550
         }
       ],
       "candidates_targeted": 771
@@ -531,11 +531,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 364
+          "value": 366
         },
         {
           "label": "Drill-down nodes",
-          "value": 467
+          "value": 470
         }
       ],
       "candidates_targeted": 1097
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 484
+          "value": 488
         },
         {
           "label": "Drill-down nodes",
-          "value": 704
+          "value": 710
         }
       ],
       "candidates_targeted": 1914
@@ -1746,12 +1746,12 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 34913,
-    "web_candidates_ungraded": 12316,
+    "web_candidates_total": 34914,
+    "web_candidates_ungraded": 12285,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
-      "node_breadcrumber": 8317,
+      "node_breadcrumber": 8318,
       "openalex_biblical_science": 1090,
       "openrouter_free_intake": 8004,
       "oracle_discovery_mission": 17268,
@@ -1764,7 +1764,7 @@
       "sigil": 1500,
       "science": 1587,
       "silas": 38,
-      "half-life": 1154,
+      "half-life": 1155,
       "religion": 4165,
       "occult": 2954,
       "technology": 4,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2815
     },
-    "web_candidates_latest_ingest_utc": "2026-12-29T05:48:49Z",
-    "web_scout_facts_total": 10699,
-    "web_scout_facts_graded": 10698,
+    "web_candidates_latest_ingest_utc": "2026-12-29T06:16:04Z",
+    "web_scout_facts_total": 10721,
+    "web_scout_facts_graded": 10720,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -109325,9 +109325,243 @@
       "graded_at": "2026-12-29T05:50:49Z",
       "status": "graded",
       "url": "https://doi.org/10.7146/aprja.v6i1.116009"
+    },
+    {
+      "id": "odm-b3324c0d81390880",
+      "title": "Dire wolf",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Dire_wolf"
+    },
+    {
+      "id": "odm-c360d4c46316fc12",
+      "title": "Critical consciousness",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Critical_consciousness"
+    },
+    {
+      "id": "odm-c7ef0c8b475078b7",
+      "title": "Do Life Forces Construct Consciousness?: Rethinking Karl Marx’s Theory in Knowledge Economy of Creative Literature",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://doi.org/10.36344/ccijhss.2020.v06i11.004"
+    },
+    {
+      "id": "odm-e206c4384a64aff2",
+      "title": "Holocene proxy-climate data from the Canadian Arctic",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4095/126542"
+    },
+    {
+      "id": "odm-e9942103593d8921",
+      "title": "First Council of Nicaea",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-f4ec67b0042f6a00",
+      "title": "The Archaeology of Hindu Ritual",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/The_Archaeology_of_Hindu_Ritual"
+    },
+    {
+      "id": "orfree-167edb60649feec4",
+      "title": "Tacitus's Germania (c. 98 CE) is a primary source on Germanic divination, alongside Christian early medieval texts such as penitentials and Frankish capitularies.",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Germanic_paganism",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "orfree-33d17005ae80165c",
+      "title": "Project Blue Book was the United States Air Force's systematic study of unidentified flying objects from March 1952 to December 1969, linking uap-strangeness to consciousness through its psychological and perceptual asse",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Project_Blue_Book"
+    },
+    {
+      "id": "orfree-5763a989ca24a021",
+      "title": "Johannes Valentinus Andreae authored 'Chymische Hochzeit Christiani Rosencreutz anno 1459' (published 1616), a text whose title and alchemical themes were reused for Bruce Dickinson's 1993 album 'The Chemical Wedding', l",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:02:52Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Johannes_Valentinus_Andreae"
+    },
+    {
+      "id": "odm-2b536d40b31432e4",
+      "title": "Montgomery's Pair Correlation and Random Matrix Statistics",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/algebranumthe.a000259"
+    },
+    {
+      "id": "odm-30fe78aab1634699",
+      "title": "Eleusinian Mysteries",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:05:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries"
+    },
+    {
+      "id": "odm-44649d42cea36372",
+      "title": "Behavioral modernity",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Behavioral_modernity"
+    },
+    {
+      "id": "odm-5aaeec7d9ae77d39",
+      "title": "Three Mile Island accident",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident"
+    },
+    {
+      "id": "odm-5c263bec35b7438b",
+      "title": "Housing affordability in mining communities and Bangladesh",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.83842/0qajgr65"
+    },
+    {
+      "id": "odm-68534bf69305d126",
+      "title": "Jesuits",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Jesuits",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-6d81cfabfdf6814f",
+      "title": "A Review of the Evidence for Extinction Chronologies for Five Species of Upper Pleistocene Megafauna in Siberia",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1017/s0033822200039618"
+    },
+    {
+      "id": "odm-74d97f5306ad62d7",
+      "title": "An Ethnography of a Digital Archive: A Usability Study of the Archive of the Indigenous Languages of Latin America (AILLA)",
+      "target_corpus": "high-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.12794/metadc1873698",
+      "routed_from_retired_corpus": true
+    },
+    {
+      "id": "odm-8040d7ca99c3427f",
+      "title": "History of Theravada Buddhism in Myanmar: A Study of the Bagan Period",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.36344/ccijhss.2026.v12i07.001"
+    },
+    {
+      "id": "odm-8b713ed7b2798515",
+      "title": "Truls Hoj – A Passage Grave and Related Monuments",
+      "target_corpus": "sacred-geometry",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://doi.org/10.12766/jna.2017.2"
+    },
+    {
+      "id": "odm-a0223cf152132f3b",
+      "title": "Journal of Consciousness Studies",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Journal_of_Consciousness_Studies"
+    },
+    {
+      "id": "orfree-cc72f38042c0bc18",
+      "title": "Half-Life (1998), developed by Valve, is cited in academic literature on violent video games, such as the 2001 study by Anderson and Dill, which examined the effects of violent video game exposure on aggressive behavior.",
+      "target_corpus": "half-life",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:08:53Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Violence_and_video_games"
+    },
+    {
+      "id": "odm-411de052213c5464",
+      "title": "Medieval Warm Period",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T06:14:54Z",
+      "status": "graded",
+      "url": "https://en.wikipedia.org/wiki/Medieval_Warm_Period"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "bcnd-4f10e725360e7a80",
+      "title": "Wikipedia article 'Rodney Brooks' links to 'Gary Marcus'; context: Robust.AI Brooks started Robust.AI in 2019 with colleagues including Anthony Jules, Gary Marcus and Henrik Christensen.",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Brooks",
+      "channel": "node_breadcrumber",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-29T06:16:04Z"
+    },
     {
       "id": "odm-30fe78aab1634699",
       "title": "Eleusinian Mysteries",
@@ -109558,17 +109792,6 @@
       "tier_label": "CANDIDATE — UNGRADED",
       "ingested_at": "2026-12-29T05:43:41Z",
       "routed_from_retired_corpus": true
-    },
-    {
-      "id": "odm-65be3acbf019c783",
-      "title": "Chapter Three: Waste in Sermons and Penitential Manuals",
-      "url": "https://doi.org/10.7208/chicago/9780226830186.003.0004",
-      "channel": "oracle_discovery_mission",
-      "target_corpus": "high-strangeness",
-      "tier": "CANDIDATE",
-      "tier_label": "CANDIDATE — UNGRADED",
-      "ingested_at": "2026-12-29T05:43:41Z",
-      "routed_from_retired_corpus": true
     }
   ],
   "discovery_engine": {
@@ -109608,36 +109831,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15466,
-      "cells": 1399,
-      "links": 4918,
-      "cross_links": 4824,
+      "nodes": 15495,
+      "cells": 1406,
+      "links": 4923,
+      "cross_links": 4829,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4820
+        "CANDIDATE": 4825
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1026,
-        "history": 482,
+        "science": 1029,
+        "history": 486,
         "music": 1906,
         "sigil": 932,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 894,
+        "high-strangeness": 900,
         "conspiracy": 85,
         "religion": 1756,
-        "occult": 1441,
-        "consciousness": 933,
+        "occult": 1442,
+        "consciousness": 936,
         "ancient-history": 1979,
-        "uap-strangeness": 547,
+        "uap-strangeness": 550,
         "apocrypha-myth": 1005,
-        "sacred-geometry": 467,
-        "deep-history": 704
+        "sacred-geometry": 470,
+        "deep-history": 710
       }
     },
     "nodes": [
@@ -110052,7 +110275,8 @@
           "subject:history:malnutrition-shortens",
           "subject:history:chronic-alcohol",
           "subject:history:criticism",
-          "subject:history:buttergate"
+          "subject:history:buttergate",
+          "subject:history:three-mile-island"
         ]
       },
       {
@@ -139662,6 +139886,8 @@
           "subject:high-strangeness:historiography",
           "subject:high-strangeness:legal",
           "subject:high-strangeness:censure",
+          "subject:high-strangeness:first-council",
+          "subject:high-strangeness:tacitus",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -140428,7 +140654,8 @@
           "subject:uap-strangeness:control",
           "subject:uap-strangeness:wearable",
           "subject:uap-strangeness:valid-theories",
-          "subject:uap-strangeness:bangladesh"
+          "subject:uap-strangeness:bangladesh",
+          "subject:uap-strangeness:theravada-buddhism"
         ]
       },
       {
@@ -140674,7 +140901,8 @@
           "subject:sacred-geometry:list",
           "subject:sacred-geometry:islamic-law",
           "subject:sacred-geometry:quasi",
-          "subject:sacred-geometry:aesthetic-megalithic"
+          "subject:sacred-geometry:aesthetic-megalithic",
+          "subject:sacred-geometry:behavioral"
         ]
       },
       {
@@ -140856,7 +141084,9 @@
           "subject:deep-history:generative",
           "subject:deep-history:islam",
           "subject:deep-history:trans",
-          "subject:deep-history:the-abbasid-caliphate"
+          "subject:deep-history:the-abbasid-caliphate",
+          "subject:deep-history:the-archaeology",
+          "subject:deep-history:johannes-valentinus-andreae"
         ]
       },
       {
@@ -145257,7 +145487,8 @@
           "scout:orfree-50230cfdb2dc0f79",
           "scout:orfree-150adf97a38d2cb3",
           "scout:orfree-d86f1189de20dd67",
-          "scout:odm-83c53029f3265a53"
+          "scout:odm-83c53029f3265a53",
+          "scout:odm-2b536d40b31432e4"
         ]
       },
       {
@@ -148670,7 +148901,8 @@
           "scout:odm-f4ae77ca50b46f8a",
           "scout:orfree-2ccfd821e001bd5f",
           "scout:odm-bed83cae7770b2f5",
-          "scout:odm-99394f0a59ddd911"
+          "scout:odm-99394f0a59ddd911",
+          "scout:odm-6d81cfabfdf6814f"
         ]
       },
       {
@@ -149027,7 +149259,8 @@
           "scout:orfree-151d3851e212e485",
           "scout:odm-b4fe6a7c408febe6",
           "scout:orfree-38dc5155d9ab2c10",
-          "scout:orfree-60b9be111886fa50"
+          "scout:orfree-60b9be111886fa50",
+          "scout:orfree-33d17005ae80165c"
         ]
       },
       {
@@ -149482,7 +149715,8 @@
           "scout:orfree-c379f0fbd2872d60",
           "scout:orfree-05a883fe3bc122cc",
           "scout:orfree-5d9980574abbdacb",
-          "scout:orfree-8617d494dd0d2f03"
+          "scout:orfree-8617d494dd0d2f03",
+          "scout:odm-30fe78aab1634699"
         ]
       },
       {
@@ -150970,7 +151204,9 @@
           "scout:odm-23e6f882ecc87afb",
           "scout:odm-214c02a6f2089154",
           "scout:odm-feb72815b637eeb4",
-          "scout:orfree-8d3ca67cefa699ec"
+          "scout:orfree-8d3ca67cefa699ec",
+          "scout:odm-e206c4384a64aff2",
+          "scout:odm-411de052213c5464"
         ]
       },
       {
@@ -152081,7 +152317,8 @@
           "scout:odm-8814f4199f0e6f7c",
           "scout:odm-378c68a0687147d7",
           "scout:odm-73b8a1dfd7e2a1c5",
-          "scout:odm-3332a28067188f96"
+          "scout:odm-3332a28067188f96",
+          "scout:orfree-cc72f38042c0bc18"
         ]
       },
       {
@@ -152106,7 +152343,10 @@
           "scout:orfree-31f48abeaa6e7853",
           "scout:orfree-bdbd63988594a6fd",
           "scout:orfree-d7235ed23ce05e69",
-          "scout:odm-6664eb802c924cd7"
+          "scout:odm-6664eb802c924cd7",
+          "scout:odm-c360d4c46316fc12",
+          "scout:odm-c7ef0c8b475078b7",
+          "scout:odm-a0223cf152132f3b"
         ]
       },
       {
@@ -153923,7 +154163,8 @@
           "scout:odm-dfcfa32c6b99b087",
           "scout:odm-eeadc47690ef51cc",
           "scout:odm-619136981b019269",
-          "scout:odm-43ac88e960044b62"
+          "scout:odm-43ac88e960044b62",
+          "scout:odm-68534bf69305d126"
         ]
       },
       {
@@ -153956,7 +154197,8 @@
           "scout:odm-9dc3f50ac2abe303",
           "scout:odm-39a1d98bcdb69614",
           "scout:odm-a70ddb44ab3f6881",
-          "scout:odm-e93b2f84e0246e1a"
+          "scout:odm-e93b2f84e0246e1a",
+          "scout:odm-74d97f5306ad62d7"
         ]
       },
       {
@@ -164003,7 +164245,8 @@
           "scout:orfree-66f2a698206cf232",
           "scout:orfree-6f7e5934279d2d81",
           "scout:orfree-f4fecf3ad2cb956d",
-          "scout:orfree-4d4727c3cff84cda"
+          "scout:orfree-4d4727c3cff84cda",
+          "scout:odm-8b713ed7b2798515"
         ]
       },
       {
@@ -169532,7 +169775,8 @@
           "scout:odm-d6ab29ebe1de21b5",
           "scout:odm-fffb51462c00a46d",
           "scout:odm-351bdad8ac92211c",
-          "scout:odm-0ac0d9e7779936bb"
+          "scout:odm-0ac0d9e7779936bb",
+          "scout:odm-5c263bec35b7438b"
         ]
       },
       {
@@ -170474,7 +170718,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:the-late-pleistocene",
         "children": [
           "scout:odm-f00a236f80da1ffd",
-          "scout:orfree-d7b14e691288cbac"
+          "scout:orfree-d7b14e691288cbac",
+          "scout:odm-b3324c0d81390880"
         ]
       },
       {
@@ -183549,6 +183794,90 @@
         ]
       },
       {
+        "id": "subject:high-strangeness:first-council",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "First Council",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:first-council",
+        "children": [
+          "scout:odm-e9942103593d8921"
+        ]
+      },
+      {
+        "id": "subject:deep-history:the-archaeology",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "The Archaeology",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-archaeology",
+        "children": [
+          "scout:odm-f4ec67b0042f6a00"
+        ]
+      },
+      {
+        "id": "subject:high-strangeness:tacitus",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Tacitus",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:tacitus",
+        "children": [
+          "scout:orfree-167edb60649feec4"
+        ]
+      },
+      {
+        "id": "subject:deep-history:johannes-valentinus-andreae",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Johannes Valentinus Andreae",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:johannes-valentinus-andreae",
+        "children": [
+          "scout:orfree-5763a989ca24a021"
+        ]
+      },
+      {
+        "id": "subject:sacred-geometry:behavioral",
+        "corpus": "sacred-geometry",
+        "kind": "topic",
+        "name": "Behavioral",
+        "parent": "sacred-geometry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:behavioral",
+        "children": [
+          "scout:odm-44649d42cea36372"
+        ]
+      },
+      {
+        "id": "subject:history:three-mile-island",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Three Mile Island",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:three-mile-island",
+        "children": [
+          "scout:odm-5aaeec7d9ae77d39"
+        ]
+      },
+      {
+        "id": "subject:uap-strangeness:theravada-buddhism",
+        "corpus": "uap-strangeness",
+        "kind": "topic",
+        "name": "Theravada Buddhism",
+        "parent": "uap-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:uap-strangeness:theravada-buddhism",
+        "children": [
+          "scout:odm-8040d7ca99c3427f"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -191775,6 +192104,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c9a7502861292de8",
         "url": "https://en.wikipedia.org/wiki/Consciousness"
+      },
+      {
+        "id": "scout:odm-c360d4c46316fc12",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Critical consciousness",
+        "parent": "subject:consciousness:consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c360d4c46316fc12",
+        "url": "https://en.wikipedia.org/wiki/Critical_consciousness"
+      },
+      {
+        "id": "scout:odm-c7ef0c8b475078b7",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Do Life Forces Construct Consciousness?: Rethinking Karl Marx’s Theory in Knowledge Economy of Creative Literature",
+        "parent": "subject:consciousness:consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c7ef0c8b475078b7",
+        "url": "https://doi.org/10.36344/ccijhss.2020.v06i11.004"
+      },
+      {
+        "id": "scout:odm-a0223cf152132f3b",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Journal of Consciousness Studies",
+        "parent": "subject:consciousness:consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a0223cf152132f3b",
+        "url": "https://en.wikipedia.org/wiki/Journal_of_Consciousness_Studies"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -206143,6 +206505,50 @@
         "url": "https://en.wikipedia.org/wiki/Islam"
       },
       {
+        "id": "scout:odm-e206c4384a64aff2",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Holocene proxy-climate data from the Canadian Arctic",
+        "parent": "subject:deep-history:younger-dryas-paleoclimate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e206c4384a64aff2",
+        "url": "https://doi.org/10.4095/126542"
+      },
+      {
+        "id": "scout:odm-f4ec67b0042f6a00",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The Archaeology of Hindu Ritual",
+        "parent": "subject:deep-history:the-archaeology",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f4ec67b0042f6a00",
+        "url": "https://en.wikipedia.org/wiki/The_Archaeology_of_Hindu_Ritual"
+      },
+      {
+        "id": "scout:orfree-5763a989ca24a021",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Johannes Valentinus Andreae authored 'Chymische Hochzeit Christiani Rosencreutz anno 1459' (published 1616), a text whose title and alchemical themes were reused for Bruce Dickinso",
+        "parent": "subject:deep-history:johannes-valentinus-andreae",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-5763a989ca24a021",
+        "url": "https://en.wikipedia.org/wiki/Johannes_Valentinus_Andreae"
+      },
+      {
+        "id": "scout:odm-411de052213c5464",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Medieval Warm Period",
+        "parent": "subject:deep-history:younger-dryas-paleoclimate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-411de052213c5464",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Warm_Period"
+      },
+      {
         "id": "scout:orfree-de6a1e96e312ef8b",
         "corpus": "uap-strangeness",
         "kind": "scout-fact",
@@ -211146,6 +211552,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-736a885eec5dbbf7",
         "url": "https://doi.org/10.59661/001c.164487"
+      },
+      {
+        "id": "scout:orfree-33d17005ae80165c",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Project Blue Book was the United States Air Force's systematic study of unidentified flying objects from March 1952 to December 1969, linking uap-strangeness to consciousness throu",
+        "parent": "subject:uap-strangeness:pentagon-military-uap",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-33d17005ae80165c",
+        "url": "https://en.wikipedia.org/wiki/Project_Blue_Book"
+      },
+      {
+        "id": "scout:odm-8040d7ca99c3427f",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "History of Theravada Buddhism in Myanmar: A Study of the Bagan Period",
+        "parent": "subject:uap-strangeness:theravada-buddhism",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8040d7ca99c3427f",
+        "url": "https://doi.org/10.36344/ccijhss.2026.v12i07.001"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -252079,6 +252507,39 @@
         "url": "https://doi.org/10.1111/ecog.05939/v2/review1"
       },
       {
+        "id": "scout:odm-b3324c0d81390880",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Dire wolf",
+        "parent": "subject:science:the-late-pleistocene",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b3324c0d81390880",
+        "url": "https://en.wikipedia.org/wiki/Dire_wolf"
+      },
+      {
+        "id": "scout:odm-2b536d40b31432e4",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Montgomery's Pair Correlation and Random Matrix Statistics",
+        "parent": "subject:science:computing-ai-information",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2b536d40b31432e4",
+        "url": "https://doi.org/10.83842/algebranumthe.a000259"
+      },
+      {
+        "id": "scout:odm-6d81cfabfdf6814f",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "A Review of the Evidence for Extinction Chronologies for Five Species of Upper Pleistocene Megafauna in Siberia",
+        "parent": "subject:science:biology-genetics-neuroscience",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-6d81cfabfdf6814f",
+        "url": "https://doi.org/10.1017/s0033822200039618"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -270711,6 +271172,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b6496893cc5b78cc",
         "url": "https://en.wikipedia.org/wiki/Johannes_Valentinus_Andreae"
+      },
+      {
+        "id": "scout:odm-30fe78aab1634699",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Eleusinian Mysteries",
+        "parent": "subject:occult:mysticism-astral-occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-30fe78aab1634699",
+        "url": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -293021,6 +293493,28 @@
         "url": "https://doi.org/10.2307/j.ctv13gvgn9.7"
       },
       {
+        "id": "scout:odm-44649d42cea36372",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Behavioral modernity",
+        "parent": "subject:sacred-geometry:behavioral",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-44649d42cea36372",
+        "url": "https://en.wikipedia.org/wiki/Behavioral_modernity"
+      },
+      {
+        "id": "scout:odm-8b713ed7b2798515",
+        "corpus": "sacred-geometry",
+        "kind": "scout-fact",
+        "name": "Truls Hoj – A Passage Grave and Related Monuments",
+        "parent": "subject:sacred-geometry:sacred",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8b713ed7b2798515",
+        "url": "https://doi.org/10.12766/jna.2017.2"
+      },
+      {
         "id": "scout:orfree-eee6f34cb38a0dda",
         "corpus": "history",
         "kind": "scout-fact",
@@ -295758,6 +296252,39 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-8a917fa99a4f409d",
         "url": "https://en.wikipedia.org/wiki/Positron_emission_tomography"
+      },
+      {
+        "id": "scout:odm-5aaeec7d9ae77d39",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Three Mile Island accident",
+        "parent": "subject:history:three-mile-island",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5aaeec7d9ae77d39",
+        "url": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident"
+      },
+      {
+        "id": "scout:odm-5c263bec35b7438b",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Housing affordability in mining communities and Bangladesh",
+        "parent": "subject:history:the-candidate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-5c263bec35b7438b",
+        "url": "https://doi.org/10.83842/0qajgr65"
+      },
+      {
+        "id": "scout:orfree-cc72f38042c0bc18",
+        "corpus": "history",
+        "kind": "scout-fact",
+        "name": "Half-Life (1998), developed by Valve, is cited in academic literature on violent video games, such as the 2001 study by Anderson and Dill, which examined the effects of violent vid",
+        "parent": "subject:history:historical-anomalies-cycles",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-cc72f38042c0bc18",
+        "url": "https://en.wikipedia.org/wiki/Violence_and_video_games"
       },
       {
         "id": "scout:orfree-00b983f2b639e3e8",
@@ -300796,6 +301323,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-43667731bf62da72",
         "url": "https://doi.org/10.59350/b478a-65f73"
+      },
+      {
+        "id": "scout:odm-e9942103593d8921",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "First Council of Nicaea",
+        "parent": "subject:high-strangeness:first-council",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e9942103593d8921",
+        "url": "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+      },
+      {
+        "id": "scout:orfree-167edb60649feec4",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Tacitus's Germania (c. 98 CE) is a primary source on Germanic divination, alongside Christian early medieval texts such as penitentials and Frankish capitularies.",
+        "parent": "subject:high-strangeness:tacitus",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · orfree-167edb60649feec4",
+        "url": "https://en.wikipedia.org/wiki/Germanic_paganism"
+      },
+      {
+        "id": "scout:odm-68534bf69305d126",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "Jesuits",
+        "parent": "subject:high-strangeness:the-candidate-asserts",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-68534bf69305d126",
+        "url": "https://en.wikipedia.org/wiki/Jesuits"
+      },
+      {
+        "id": "scout:odm-74d97f5306ad62d7",
+        "corpus": "high-strangeness",
+        "kind": "scout-fact",
+        "name": "An Ethnography of a Digital Archive: A Usability Study of the Archive of the Indigenous Languages of Latin America (AILLA)",
+        "parent": "subject:high-strangeness:the-candidate-discusses",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-74d97f5306ad62d7",
+        "url": "https://doi.org/10.12794/metadc1873698"
       },
       {
         "id": "scout:bcnd-06c450b3274f35a4",
@@ -332528,13 +333099,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (uap-strangeness <-> consciousness) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> consciousness) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:72d084444a27fad8",
           "corpus_web.db · web_scout_facts · orfree-5b5e349d4adc069d",
-          "corpus_web.db · web_scout_facts · orfree-c46fb1ca98d707ef"
+          "corpus_web.db · web_scout_facts · orfree-c46fb1ca98d707ef",
+          "corpus_web.db · web_scout_facts · orfree-33d17005ae80165c"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L2033",
@@ -376694,6 +377266,81 @@
           "corpus_web.db · web_scout_facts · odm-b6496893cc5b78cc"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5017",
+        "a": "subject:apocrypha-myth:consanguineous",
+        "b": "subject:deep-history:the-archaeology",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5739becc186900a6",
+          "corpus_web.db · web_scout_facts · odm-9250d4ce67e5acea"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5018",
+        "a": "subject:occult:johannes-valentinus-andreae",
+        "b": "subject:deep-history:johannes-valentinus-andreae",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:404c02611eda3d1d",
+          "corpus_web.db · web_scout_facts · odm-b6496893cc5b78cc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5019",
+        "a": "subject:high-strangeness:tacitus",
+        "b": "subject:ancient-history:primary-chronicle",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d46e1e56b70f358d",
+          "corpus_web.db · web_scout_facts · orfree-167edb60649feec4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5020",
+        "a": "subject:deep-history:johannes-valentinus-andreae",
+        "b": "music:motif/persona-death",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:112944318e5f1b00",
+          "corpus_web.db · web_scout_facts · orfree-5763a989ca24a021"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5021",
+        "a": "subject:history:historical-anomalies-cycles",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:eddb06f91187ca93",
+          "corpus_web.db · web_scout_facts · orfree-cc72f38042c0bc18"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -376803,16 +377450,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7206,
+    "subjects": 7213,
     "micro_corpora": 1342,
     "sub_corpora": 352,
     "micro_corpora_promoted": 1651,
     "sub_corpora_spawned": 337,
     "topic_splits": 773,
-    "cross_corpus_edges": 4956,
-    "cross_corpus_edges_candidate": 4948,
+    "cross_corpus_edges": 4961,
+    "cross_corpus_edges_candidate": 4953,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T05:58:44Z"
+    "last_growth_at": "2026-12-29T06:28:51Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -376821,43 +377468,59 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8694,
-    "graded_scout_fact_nodes_added": 10679,
-    "graded_scout_fact_nodes_nested": 10674,
-    "living_collision_links_added": 4894,
+    "living_doctrine_nodes_added": 8701,
+    "graded_scout_fact_nodes_added": 10701,
+    "graded_scout_fact_nodes_nested": 10696,
+    "living_collision_links_added": 4899,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 1:00 AM ET",
-    "previous_snapshot_et": "2026-12-29 12:30 AM ET",
-    "next_scheduled_et": "2026-12-29 1:30 AM ET",
+    "last_pulse_et": "2026-12-29 1:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 1:00 AM ET",
+    "next_scheduled_et": "2026-12-29 2:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 10,
+      "new_bridges": 5,
+      "new_sub_nodes": 29,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 14,
-      "new_subjects": 2,
-      "micro_corpora_promoted": 1,
+      "total_changes": 35,
+      "new_subjects": 7,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 3
+      "cross_corpus_edges": 5
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:absorbing-text",
-        "label": "Absorbing Text",
+        "id": "node:subject:high-strangeness:first-council",
+        "label": "First Council",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:occult:johannes-valentinus-andreae",
+        "id": "node:subject:deep-history:the-archaeology",
+        "label": "The Archaeology",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:high-strangeness:tacitus",
+        "label": "Tacitus",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:deep-history:johannes-valentinus-andreae",
         "label": "Johannes Valentinus Andreae",
         "tier": null,
         "value": null
@@ -376865,71 +377528,207 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-6694650b2feca6f1",
-        "label": "I discovered a Roman fort in Wales – it may hold the key to the ancient Welsh legend of Macsen Wledig",
+        "id": "node:subject:sacred-geometry:behavioral",
+        "label": "Behavioral",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-736a885eec5dbbf7",
-        "label": "Magnetoplasmadynamic Unidentified Aerial Phenomena: Basic Physics, Diagnostics and Research Methodology",
+        "id": "node:subject:history:three-mile-island",
+        "label": "Three Mile Island",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-83c53029f3265a53",
-        "label": "Is recursive self‑improvement the dawning of AI superintelligence?",
+        "id": "node:subject:uap-strangeness:theravada-buddhism",
+        "label": "Theravada Buddhism",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-0fa00cccdb0f8459",
-        "label": "Review for \"The role of habitat fragmentation in Pleistocene megafauna extinction in Eurasia\"",
+        "id": "node:scout:odm-c360d4c46316fc12",
+        "label": "Critical consciousness",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-3cdbcfdfb49bf617",
-        "label": "Absorbing Text",
+        "id": "node:scout:odm-c7ef0c8b475078b7",
+        "label": "Do Life Forces Construct Consciousness?: Rethinking Karl Marx’s Theory in Knowledge Economy of Creative Literature",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b6496893cc5b78cc",
-        "label": "Johannes Valentinus Andreae",
+        "id": "node:scout:odm-a0223cf152132f3b",
+        "label": "Journal of Consciousness Studies",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:oalex-b0d7c47e9ffd4c07",
-        "label": "Dissemination and price of cotton in Mesopotamia during the 1st millennium BCE",
+        "id": "node:scout:odm-e206c4384a64aff2",
+        "label": "Holocene proxy-climate data from the Canadian Arctic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-6a751d20ecc43c2d",
-        "label": "I discovered a Roman fort in Wales – it may hold the key to the ancient Welsh legend of Macsen Wledig",
+        "id": "node:scout:odm-f4ec67b0042f6a00",
+        "label": "The Archaeology of Hindu Ritual",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-5763a989ca24a021",
+        "label": "Johannes Valentinus Andreae authored 'Chymische Hochzeit Christiani Rosencreutz anno 1459' (published 1616), a text whose title and alchemical themes were reused for Bruce Dickinso",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-411de052213c5464",
+        "label": "Medieval Warm Period",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-33d17005ae80165c",
+        "label": "Project Blue Book was the United States Air Force's systematic study of unidentified flying objects from March 1952 to December 1969, linking uap-strangeness to consciousness throu",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-8040d7ca99c3427f",
+        "label": "History of Theravada Buddhism in Myanmar: A Study of the Bagan Period",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-b3324c0d81390880",
+        "label": "Dire wolf",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-2b536d40b31432e4",
+        "label": "Montgomery's Pair Correlation and Random Matrix Statistics",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-6d81cfabfdf6814f",
+        "label": "A Review of the Evidence for Extinction Chronologies for Five Species of Upper Pleistocene Megafauna in Siberia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-30fe78aab1634699",
+        "label": "Eleusinian Mysteries",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-44649d42cea36372",
+        "label": "Behavioral modernity",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-8b713ed7b2798515",
+        "label": "Truls Hoj – A Passage Grave and Related Monuments",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-5aaeec7d9ae77d39",
+        "label": "Three Mile Island accident",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-5c263bec35b7438b",
+        "label": "Housing affordability in mining communities and Bangladesh",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-cc72f38042c0bc18",
+        "label": "Half-Life (1998), developed by Valve, is cited in academic literature on violent video games, such as the 2001 study by Anderson and Dill, which examined the effects of violent vid",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e9942103593d8921",
+        "label": "First Council of Nicaea",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:orfree-167edb60649feec4",
+        "label": "Tacitus's Germania (c. 98 CE) is a primary source on Germanic divination, alongside Christian early medieval texts such as penitentials and Frankish capitularies.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-68534bf69305d126",
+        "label": "Jesuits",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-74d97f5306ad62d7",
+        "label": "An Ethnography of a Digital Archive: A Usability Study of the Archive of the Indigenous Languages of Latin America (AILLA)",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:roman|subject:ancient-history:the-discovery|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:consanguineous|subject:deep-history:the-archaeology|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -376937,7 +377736,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-propulsion-physics|subject:science:quantum-mechanics-fundam-roger|cross-corpus collision",
+        "id": "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:johannes-valentinus-andreae|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -376945,7 +377744,23 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:the-fama-fraternitatis-christian|cross-corpus collision",
+        "id": "link:subject:high-strangeness:tacitus|subject:ancient-history:primary-chronicle|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:johannes-valentinus-andreae|music:motif/persona-death|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:history:historical-anomalies-cycles|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -376955,26 +377770,47 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 34827,
-        "to": 34913
+        "from": 34913,
+        "to": 34914
       }
     ],
     "changed_ids": [
-      "node:subject:sigil:absorbing-text",
-      "node:subject:occult:johannes-valentinus-andreae",
-      "node:scout:odm-6694650b2feca6f1",
-      "node:scout:odm-736a885eec5dbbf7",
-      "node:scout:odm-83c53029f3265a53",
-      "node:scout:odm-0fa00cccdb0f8459",
-      "node:scout:odm-3cdbcfdfb49bf617",
-      "node:scout:odm-b6496893cc5b78cc",
-      "node:scout:oalex-b0d7c47e9ffd4c07",
-      "node:scout:odm-6a751d20ecc43c2d",
-      "link:subject:apocrypha-myth:roman|subject:ancient-history:the-discovery|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-propulsion-physics|subject:science:quantum-mechanics-fundam-roger|cross-corpus collision",
-      "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:the-fama-fraternitatis-christian|cross-corpus collision"
+      "node:subject:high-strangeness:first-council",
+      "node:subject:deep-history:the-archaeology",
+      "node:subject:high-strangeness:tacitus",
+      "node:subject:deep-history:johannes-valentinus-andreae",
+      "node:subject:sacred-geometry:behavioral",
+      "node:subject:history:three-mile-island",
+      "node:subject:uap-strangeness:theravada-buddhism",
+      "node:scout:odm-c360d4c46316fc12",
+      "node:scout:odm-c7ef0c8b475078b7",
+      "node:scout:odm-a0223cf152132f3b",
+      "node:scout:odm-e206c4384a64aff2",
+      "node:scout:odm-f4ec67b0042f6a00",
+      "node:scout:orfree-5763a989ca24a021",
+      "node:scout:odm-411de052213c5464",
+      "node:scout:orfree-33d17005ae80165c",
+      "node:scout:odm-8040d7ca99c3427f",
+      "node:scout:odm-b3324c0d81390880",
+      "node:scout:odm-2b536d40b31432e4",
+      "node:scout:odm-6d81cfabfdf6814f",
+      "node:scout:odm-30fe78aab1634699",
+      "node:scout:odm-44649d42cea36372",
+      "node:scout:odm-8b713ed7b2798515",
+      "node:scout:odm-5aaeec7d9ae77d39",
+      "node:scout:odm-5c263bec35b7438b",
+      "node:scout:orfree-cc72f38042c0bc18",
+      "node:scout:odm-e9942103593d8921",
+      "node:scout:orfree-167edb60649feec4",
+      "node:scout:odm-68534bf69305d126",
+      "node:scout:odm-74d97f5306ad62d7",
+      "link:subject:apocrypha-myth:consanguineous|subject:deep-history:the-archaeology|cross-corpus collision",
+      "link:subject:occult:johannes-valentinus-andreae|subject:deep-history:johannes-valentinus-andreae|cross-corpus collision",
+      "link:subject:high-strangeness:tacitus|subject:ancient-history:primary-chronicle|cross-corpus collision",
+      "link:subject:deep-history:johannes-valentinus-andreae|music:motif/persona-death|cross-corpus collision",
+      "link:subject:history:historical-anomalies-cycles|subject:science:the-drake-equation|cross-corpus collision"
     ],
-    "note": "14 real change(s) since the previous snapshot.",
+    "note": "35 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-engine-corpus-silas/verdict.json",
