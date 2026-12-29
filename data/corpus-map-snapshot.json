@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T16:00:26Z",
-  "generated_at_et": "2026-12-29 11:00 AM ET",
+  "generated_at_utc": "2026-12-29T16:30:10Z",
+  "generated_at_et": "2026-12-29 11:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "7958f76148daa88cea38c7808bfb80a98aeefd6d843480cb61f911d851efd077",
+    "corpus_web.db": "cc359ec1c080596a01742d4415614fc26129b358a215e5cbc41172fce35e683c",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1439
+          "value": 1447
         },
         {
           "label": "Drill-down nodes",
-          "value": 1763
+          "value": 1771
         }
       ],
       "candidates_targeted": 4173
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1084
+          "value": 1088
         },
         {
           "label": "Drill-down nodes",
-          "value": 1452
+          "value": 1456
         }
       ],
       "candidates_targeted": 2978
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 761
+          "value": 762
         },
         {
           "label": "Drill-down nodes",
-          "value": 949
+          "value": 950
         }
       ],
       "candidates_targeted": 3092
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1694
+          "value": 1711
         },
         {
           "label": "Drill-down nodes",
-          "value": 2016
+          "value": 2034
         }
       ],
       "candidates_targeted": 5137
@@ -493,11 +493,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 474
+          "value": 475
         },
         {
           "label": "Drill-down nodes",
-          "value": 552
+          "value": 553
         }
       ],
       "candidates_targeted": 788
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 832
+          "value": 833
         },
         {
           "label": "Drill-down nodes",
-          "value": 1016
+          "value": 1017
         }
       ],
       "candidates_targeted": 3254
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 495
+          "value": 497
         },
         {
           "label": "Drill-down nodes",
-          "value": 718
+          "value": 721
         }
       ],
       "candidates_targeted": 1943
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 35364,
-    "web_candidates_ungraded": 12180,
+    "web_candidates_ungraded": 11943,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2849
     },
     "web_candidates_latest_ingest_utc": "2026-12-29T15:57:19Z",
-    "web_scout_facts_total": 10828,
-    "web_scout_facts_graded": 10827,
+    "web_scout_facts_total": 10877,
+    "web_scout_facts_graded": 10876,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -110623,6 +110623,496 @@
       "graded_at": "2026-12-29T15:39:23Z",
       "status": "graded",
       "url": "https://doi.org/10.1017/s0033822200014739"
+    },
+    {
+      "id": "odm-a63e0d66bb486cf7",
+      "title": "Radiometric Dating and Heavy Metal Content of A Recent Sediment Core from Lake Trenntsee in Northeastern Germany",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/10256019708234049"
+    },
+    {
+      "id": "odm-da6f4e73e930b8d0",
+      "title": "The Neural Correlates of Consciousness Project and its historical bias: Elements of critique",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/b978-0-443-29258-3.00076-8"
+    },
+    {
+      "id": "odm-e3fb96ce76e62ae3",
+      "title": "Going against the archival grain: case studies of pop culture archives of a music scene, regional zines, and local beer",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/23257962.2020.1810005"
+    },
+    {
+      "id": "odm-037b7d84da7b3a86",
+      "title": "The Commandment of John Chrysostom on Church Law in East Slavic Tradition (on the issue of new texts in the monastic libraries)",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.24249/2309-9917-2022-54-4-73-83"
+    },
+    {
+      "id": "odm-f3190b3d1e1dd803",
+      "title": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0191453719839455"
+    },
+    {
+      "id": "odm-9465b8c0c8607cfe",
+      "title": "Lyrical song in the creative activity of Muslim Magomaev in the context of domestic pop music of the 1960s-1970s",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.7256/2454-0625.2026.6.79113"
+    },
+    {
+      "id": "odm-9518e58c0c0fd900",
+      "title": "Transformation of Russian Apocryphal Literature in the 19th century",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.24249/2309-9917-2024-64-2-125-129"
+    },
+    {
+      "id": "odm-38b47e9d7aa1528e",
+      "title": "Heinrich Kramer: Malleus maleficarum, 1486",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9780203455548-22"
+    },
+    {
+      "id": "oalex-638292210af52e31",
+      "title": "Impact of Anthropogenic Activities on Woodland in Northern Syria (4th–2nd Mill. BC): Evidence from Charcoal Assemblages and Oak Measurements",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/14614103.2021.1989977"
+    },
+    {
+      "id": "odm-91c5f897d064a518",
+      "title": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.29038/2304-9383.2025-40.shc"
+    },
+    {
+      "id": "odm-b733834500dc3b29",
+      "title": "Heinrich Kramer: Malleus Maleficarum, 1486",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9781315715292-17"
+    },
+    {
+      "id": "odm-bcd1da7acce841f7",
+      "title": "The Assyrian–Egyptian–Babylonian transition in the southern Levant as seen from Megiddo: a response to recent suggestions",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/00758914.2026.2693383"
+    },
+    {
+      "id": "odm-cc13eeb46a9ec309",
+      "title": "Deuterium isotope effects and fractionation factors of hydrogen-bonded A:T base pairs of DNA",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1023/a:1022211927051"
+    },
+    {
+      "id": "odm-292d27229f618016",
+      "title": "Academic Glossolalia? Pentecostal Scholarship, Multi-Disciplinarity, and the Science-Religion Conversation",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0966736905056544"
+    },
+    {
+      "id": "odm-f38881162d9a2028",
+      "title": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0191453719839455"
+    },
+    {
+      "id": "odm-c3bdd1ff8475fe99",
+      "title": "Culture from Arnold to Schwarzenegger: Imperial Literacy to Pop Culture (Destination Democracy?)",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4135/9781446216934.n3"
+    },
+    {
+      "id": "bcnd-2088169281d6c961",
+      "title": "MusicBrainz lists a 'recording contract' relationship between 'Taylor Swift' and label 'Sony/ATV Music Publishing LLC'",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://musicbrainz.org/artist/20244d07-534f-4eff-b4d4-930878889970"
+    },
+    {
+      "id": "odm-d5a1017a1fd86c39",
+      "title": "Принципы формообразования одночастной музыкальной композиции (на примере пьесы Ф. Шумана  «Порыв»)",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.31723/2524-0447-2015-21-459-467"
+    },
+    {
+      "id": "odm-7015358827f97fcc",
+      "title": "Integrating Aerial and Satellite Imagery: Discovering Roman Imperial Landscapes in Southern Dobrogea (Romania)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1007/978-1-4614-4505-0_18"
+    },
+    {
+      "id": "odm-9147760599eafd24",
+      "title": "Marine Isotope Stage 3 (MIS 3) Versus Marine Isotope Stage 5 (MIS 5) Fossiliferous Marine Deposits from Uruguay",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1007/978-3-319-40000-6_14"
+    },
+    {
+      "id": "odm-00fa912a97615ec4",
+      "title": "Holocene Tree Ring Series from Southern Central Europe for Archaeologic Dating, Radiocarbon Calibration, and Stable Isotope Analysis",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/jj.13083389.53"
+    },
+    {
+      "id": "odm-87068444b69286fa",
+      "title": "The dynastic history and archaeology of Pusilha, Belize",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9781315798288-22"
+    },
+    {
+      "id": "odm-79cb9736b1062e54",
+      "title": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:08:23Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0191453719839455"
+    },
+    {
+      "id": "oalex-919670ba40a33fb4",
+      "title": "Preliminary remarks on the Iron Age Cypriot imports in Tell Keisan, a Phoenician city in Lower Galilee (Israel)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.12797/saac.24.2020.24.02"
+    },
+    {
+      "id": "odm-e49abbfd25bd918d",
+      "title": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0191453719839455"
+    },
+    {
+      "id": "oalex-11a125dee8ecb14d",
+      "title": "Material culture of the Sicilian Epigravettian: ornaments and tools from Trench M, San Teodoro Cave (Acquedolci, Messina)",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5852/cr-palevol2025v24a30"
+    },
+    {
+      "id": "oalex-5194998f6d4d28b2",
+      "title": "Origins, endings and temporal pluralities: Bayesian perspectives on the Kura-Araxes phenomenon",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.15184/aqy.2025.10258"
+    },
+    {
+      "id": "odm-80ae15d803220bc8",
+      "title": "A Play About Ritual: The 'Rites of Transmission of Office' of the Taoist Masters of Guizhou (South West China)",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9780203039168-77"
+    },
+    {
+      "id": "odm-a63cc05208e71e6c",
+      "title": "A new theoretical treatment of sediment compactionA reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes.",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/b978-008044648-6/50094-x"
+    },
+    {
+      "id": "odm-7c82c6e4ca3c47b0",
+      "title": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.29038/2304-9383.2025-40.shc"
+    },
+    {
+      "id": "odm-c4ce204eb9715b17",
+      "title": "A new theoretical treatment of sediment compaction: a reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/b978-008044648-6.50094-x"
+    },
+    {
+      "id": "odm-554cd3b33805a2b6",
+      "title": "Is\n                    <i>kawaii</i>\n                    Metal? Exploring\n                    <i>aidoru</i>\n                    /Metal Fusion Through the Lyrics of Babymetal",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1108/978-1-83909-948-920200018"
+    },
+    {
+      "id": "odm-382f65440eb1a5e5",
+      "title": "Platonic‐Solid Geometry Molecules and Crystallographic Constraints upon Molecular Geometry, Symmetry Distortions from Ideality",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1002/9783527684199.ch11"
+    },
+    {
+      "id": "oalex-52fe7ebbff608f6b",
+      "title": "The urbanisation of the Iranian Plateau and adjacent areas during the Bronze Age: Concluding thoughts",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4000/books.momeditions.8211"
+    },
+    {
+      "id": "odm-e12df62e8d177c02",
+      "title": "3. Ficino as Hermes Trismegistus: The Corpus Hermeticum or Pimander",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.3138/9781442624078-008"
+    },
+    {
+      "id": "odm-545789b35e51b860",
+      "title": "Deviant ancient histories: Dan Brown, Erich von Däniken and the sociology of historical polemic",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/13642520802193247"
+    },
+    {
+      "id": "odm-ce69a25be60e8eef",
+      "title": "CONCERNING THE MYSTERY OF THE SANCTUM REGNUM, OR THE GOVERNMENT OF EVIL SPIRITS; BEING THE RITE OF CONJURATION ACCORDING TO THE GRIMORIUM VERUM",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9780203040898-18"
+    },
+    {
+      "id": "oalex-f65f34d58ee07297",
+      "title": "The Sea Peoples and the Conquest of Canaan: Aspects of Early Iron Age Mediterranean Migration",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.13173/9783447118781.067"
+    },
+    {
+      "id": "odm-767285d296877aa8",
+      "title": "Mothman, the Silver Bridge Collapse, and the Folklorization and Commemoration of Actual Events",
+      "target_corpus": "uap-strangeness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.31275/20232599"
+    },
+    {
+      "id": "odm-fc9ab74d345b6156",
+      "title": "Enslaved Women in the Colonial Era",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5040/9798881826864.0006"
+    },
+    {
+      "id": "odm-ba5fdc8918e4cbad",
+      "title": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1177/0191453719839455"
+    },
+    {
+      "id": "odm-b4c70e0f512faa2d",
+      "title": "Th e Imagination of Pop-Rock Criticism",
+      "target_corpus": "pop",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-29T16:23:58Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9780203940044-13"
+    },
+    {
+      "id": "oalex-161024fa4ef36381",
+      "title": "Ion Beam Analytical Methods",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://openalex.org/W2583939400"
+    },
+    {
+      "id": "oalex-3470623fc7448f6e",
+      "title": "The Iron Age Sequence in the Amuq",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://openalex.org/W3015655303"
+    },
+    {
+      "id": "oalex-350aa3e7d2062a05",
+      "title": "Asiatics and Levantine(-infuenced) Products in Nubia: Evidence from the Middle Kingdom to the Early Second Intermediate Period",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1553/aeundl27s381"
+    },
+    {
+      "id": "oalex-40057ecd79107aa3",
+      "title": "Chronologiczne i przestrzenne trendy użytkowania ceramiki w świetle analiz pozostałości tłuszczów w naczyniach KCWR / Chronological and spatial trends in pottery use revealed through lipid residue analyses of LBK pottery",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://doi.org/10.33547/oda-sah.08.lud.09"
+    },
+    {
+      "id": "oalex-aa37f5beb2bba34f",
+      "title": "Environmental factors contribute to the decline of Indus valley civilization",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://openalex.org/W3092793423"
+    },
+    {
+      "id": "oalex-aa3f94314327259e",
+      "title": "Identifying the Lachish of Papyrus Hermitage 1116A Verso and the Amarna Letters:Implications of New Radiocarbon Dating",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://openalex.org/W2947002416"
+    },
+    {
+      "id": "oalex-ad1c6b0a8b25aa57",
+      "title": "'...where they pass their unenterprising existence...': change over time in the Mesolithic of Ireland as shown in radiocarbon-dated activity",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "house-nemo-fdc-120b:eve-house:nvidia/nemotron-3-ultra-550b-a55b",
+      "graded_at": "2026-12-29T16:24:37Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1353/ria.2022.0011"
     }
   ],
   "recent_candidates": [
@@ -110966,36 +111456,36 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15628,
-      "cells": 1426,
-      "links": 4961,
-      "cross_links": 4867,
+      "nodes": 15680,
+      "cells": 1429,
+      "links": 4969,
+      "cross_links": 4875,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4863
+        "CANDIDATE": 4871
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1042,
+        "science": 1048,
         "history": 495,
-        "music": 1914,
-        "sigil": 937,
+        "music": 1919,
+        "sigil": 942,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
         "high-strangeness": 906,
         "conspiracy": 85,
-        "religion": 1763,
-        "occult": 1452,
-        "consciousness": 949,
-        "ancient-history": 2016,
-        "uap-strangeness": 552,
-        "apocrypha-myth": 1016,
+        "religion": 1771,
+        "occult": 1456,
+        "consciousness": 950,
+        "ancient-history": 2034,
+        "uap-strangeness": 553,
+        "apocrypha-myth": 1017,
         "sacred-geometry": 474,
-        "deep-history": 718
+        "deep-history": 721
       }
     },
     "nodes": [
@@ -111258,7 +111748,10 @@
           "subject:science:paleomammalogy-the",
           "subject:science:paleontology-morocco",
           "subject:science:outline",
-          "subject:science:chernobyl"
+          "subject:science:chernobyl",
+          "scout:odm-a63cc05208e71e6c",
+          "scout:odm-c4ce204eb9715b17",
+          "scout:odm-382f65440eb1a5e5"
         ]
       },
       {
@@ -111605,7 +112098,10 @@
           "subject:music:the-minoan",
           "subject:music:dans",
           "subject:music:abraxas-foundation",
-          "subject:music:keplerian"
+          "subject:music:keplerian",
+          "subject:music:crossref-indexed-russian",
+          "scout:odm-7c82c6e4ca3c47b0",
+          "scout:odm-554cd3b33805a2b6"
         ]
       },
       {
@@ -111779,7 +112275,8 @@
           "subject:sigil:otto",
           "subject:sigil:flying-saucer-builder",
           "subject:sigil:absorbing-text",
-          "subject:sigil:nancy-lieder"
+          "subject:sigil:nancy-lieder",
+          "scout:odm-b4c70e0f512faa2d"
         ]
       },
       {
@@ -141220,7 +141717,9 @@
           "subject:religion:khajuraho-group",
           "subject:religion:discordian-magic",
           "subject:religion:religious",
-          "subject:religion:indra-nooyi"
+          "subject:religion:indra-nooyi",
+          "scout:odm-e49abbfd25bd918d",
+          "scout:odm-ba5fdc8918e4cbad"
         ]
       },
       {
@@ -141312,7 +141811,10 @@
           "subject:occult:colorado-springs",
           "subject:occult:religious-practices",
           "subject:occult:johannes-valentinus-andreae",
-          "subject:occult:outside"
+          "subject:occult:outside",
+          "scout:odm-80ae15d803220bc8",
+          "scout:odm-e12df62e8d177c02",
+          "scout:odm-ce69a25be60e8eef"
         ]
       },
       {
@@ -141744,7 +142246,21 @@
           "subject:ancient-history:archaeoseismology",
           "subject:ancient-history:ceramic-production",
           "subject:ancient-history:chalcolithic-south-caucasus",
-          "subject:ancient-history:argaric-tomb"
+          "subject:ancient-history:argaric-tomb",
+          "subject:ancient-history:impact",
+          "scout:oalex-919670ba40a33fb4",
+          "scout:oalex-11a125dee8ecb14d",
+          "scout:oalex-5194998f6d4d28b2",
+          "scout:oalex-52fe7ebbff608f6b",
+          "scout:odm-545789b35e51b860",
+          "scout:oalex-f65f34d58ee07297",
+          "scout:oalex-161024fa4ef36381",
+          "scout:oalex-3470623fc7448f6e",
+          "scout:oalex-350aa3e7d2062a05",
+          "scout:oalex-40057ecd79107aa3",
+          "scout:oalex-aa37f5beb2bba34f",
+          "scout:oalex-aa3f94314327259e",
+          "scout:oalex-ad1c6b0a8b25aa57"
         ]
       },
       {
@@ -141811,7 +142327,8 @@
           "subject:uap-strangeness:wearable",
           "subject:uap-strangeness:valid-theories",
           "subject:uap-strangeness:bangladesh",
-          "subject:uap-strangeness:theravada-buddhism"
+          "subject:uap-strangeness:theravada-buddhism",
+          "scout:odm-767285d296877aa8"
         ]
       },
       {
@@ -142245,7 +142762,9 @@
           "subject:deep-history:the-abbasid-caliphate",
           "subject:deep-history:the-archaeology",
           "subject:deep-history:johannes-valentinus-andreae",
-          "subject:deep-history:mammoth-extinction"
+          "subject:deep-history:mammoth-extinction",
+          "subject:deep-history:marine-isotope-stage",
+          "scout:odm-fc9ab74d345b6156"
         ]
       },
       {
@@ -147582,7 +148101,8 @@
           "scout:orfree-757e5ed1a3b8ade3",
           "scout:orfree-cc1f514deff3975f",
           "scout:oalex-31ab1d051c68159a",
-          "scout:odm-f1b869f96ed692cc"
+          "scout:odm-f1b869f96ed692cc",
+          "scout:odm-7015358827f97fcc"
         ]
       },
       {
@@ -148379,7 +148899,8 @@
           "scout:orfree-9cb4be6a8bf85954",
           "scout:orfree-50e91299a336cc71",
           "scout:odm-705ebe93f9f151ef",
-          "scout:bcnd-0ccdf985b78ed796"
+          "scout:bcnd-0ccdf985b78ed796",
+          "scout:odm-91c5f897d064a518"
         ]
       },
       {
@@ -149165,7 +149686,8 @@
           "scout:orfree-ddc3ef6981d862f8",
           "scout:orfree-fa00f5467cae9102",
           "scout:orfree-2c39132b3b39ffa8",
-          "scout:orfree-a407fdacb0794d57"
+          "scout:orfree-a407fdacb0794d57",
+          "scout:odm-037b7d84da7b3a86"
         ]
       },
       {
@@ -149556,7 +150078,10 @@
           "scout:odm-63e461bf54a1074b",
           "scout:odm-aeb0f2fc35ded8e1",
           "scout:orfree-70db51b7c6e32a41",
-          "scout:orfree-42e7d5a1f90488da"
+          "scout:orfree-42e7d5a1f90488da",
+          "scout:odm-f3190b3d1e1dd803",
+          "scout:odm-f38881162d9a2028",
+          "scout:odm-79cb9736b1062e54"
         ]
       },
       {
@@ -149883,7 +150408,8 @@
           "scout:odm-b714b28bc7bb9f43",
           "scout:odm-7ae327369b115440",
           "scout:odm-9588a7a4d8f4a0f1",
-          "scout:odm-26d07c51dd64a03a"
+          "scout:odm-26d07c51dd64a03a",
+          "scout:odm-38b47e9d7aa1528e"
         ]
       },
       {
@@ -150034,7 +150560,8 @@
           "scout:odm-fc60522b96d0973e",
           "scout:orfree-2cdc017d051f4aca",
           "scout:orfree-a20f63957f344e8f",
-          "scout:orfree-1e63271c99871dcd"
+          "scout:orfree-1e63271c99871dcd",
+          "scout:odm-9518e58c0c0fd900"
         ]
       },
       {
@@ -150101,7 +150628,8 @@
           "scout:orfree-2ccfd821e001bd5f",
           "scout:odm-bed83cae7770b2f5",
           "scout:odm-99394f0a59ddd911",
-          "scout:odm-6d81cfabfdf6814f"
+          "scout:odm-6d81cfabfdf6814f",
+          "scout:odm-cc13eeb46a9ec309"
         ]
       },
       {
@@ -150247,7 +150775,8 @@
           "scout:orfree-e4892352a01bfe56",
           "scout:oalex-a0141e7150892cae",
           "scout:oalex-932c4cce57d1fb7f",
-          "scout:oalex-37a55ae701d196bd"
+          "scout:oalex-37a55ae701d196bd",
+          "scout:odm-bcd1da7acce841f7"
         ]
       },
       {
@@ -150350,7 +150879,8 @@
           "scout:odm-9fcdb79c7c4de917",
           "scout:orfree-3f2883a0b66e1311",
           "scout:orfree-57ee51fceec7db6d",
-          "scout:orfree-e9be20818ceebdd5"
+          "scout:orfree-e9be20818ceebdd5",
+          "scout:odm-87068444b69286fa"
         ]
       },
       {
@@ -151688,7 +152218,9 @@
           "scout:orfree-62c2162efeab1b6f",
           "scout:orfree-21648b8f0d0d08b7",
           "scout:orfree-2f9608e73a7233fa",
-          "scout:orfree-844e72daed7502b3"
+          "scout:orfree-844e72daed7502b3",
+          "scout:odm-e3fb96ce76e62ae3",
+          "scout:odm-c3bdd1ff8475fe99"
         ]
       },
       {
@@ -153566,7 +154098,8 @@
           "scout:odm-6664eb802c924cd7",
           "scout:odm-c360d4c46316fc12",
           "scout:odm-c7ef0c8b475078b7",
-          "scout:odm-a0223cf152132f3b"
+          "scout:odm-a0223cf152132f3b",
+          "scout:odm-da6f4e73e930b8d0"
         ]
       },
       {
@@ -156816,7 +157349,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sigil:taylor-swift",
         "children": [
           "scout:orfree-a47af538c397a34e",
-          "scout:bcnd-1f3f4f7b4dba2de1"
+          "scout:bcnd-1f3f4f7b4dba2de1",
+          "scout:bcnd-2088169281d6c961"
         ]
       },
       {
@@ -160335,7 +160869,8 @@
         "children": [
           "scout:orfree-57ea1c488fef9963",
           "scout:orfree-d01fb024773e382d",
-          "scout:orfree-edd5985c0ce259a7"
+          "scout:orfree-edd5985c0ce259a7",
+          "scout:odm-b733834500dc3b29"
         ]
       },
       {
@@ -170065,7 +170600,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:radiocarbon-dating",
         "children": [
           "scout:odm-3db83acc47cf5e08",
-          "scout:odm-6cb175379052bee5"
+          "scout:odm-6cb175379052bee5",
+          "scout:odm-00fa912a97615ec4"
         ]
       },
       {
@@ -170624,7 +171160,8 @@
           "scout:odm-3ff5c67bbd399757",
           "scout:odm-5f121990dc20638b",
           "scout:orfree-6d231bade5e0f70c",
-          "scout:odm-cecf261459877df8"
+          "scout:odm-cecf261459877df8",
+          "scout:odm-9465b8c0c8607cfe"
         ]
       },
       {
@@ -171352,7 +171889,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-science",
         "children": [
           "scout:odm-2cea1e540a46af03",
-          "scout:odm-2773371a2c4f77fe"
+          "scout:odm-2773371a2c4f77fe",
+          "scout:odm-292d27229f618016"
         ]
       },
       {
@@ -171706,7 +172244,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:dating",
         "children": [
           "scout:odm-f9eea95ac021170d",
-          "scout:oalex-da06cf4b1e2da361"
+          "scout:oalex-da06cf4b1e2da361",
+          "scout:odm-a63e0d66bb486cf7"
         ]
       },
       {
@@ -185432,6 +185971,42 @@
         ]
       },
       {
+        "id": "subject:ancient-history:impact",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Impact",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:impact",
+        "children": [
+          "scout:oalex-638292210af52e31"
+        ]
+      },
+      {
+        "id": "subject:deep-history:marine-isotope-stage",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "Marine Isotope Stage",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:marine-isotope-stage",
+        "children": [
+          "scout:odm-9147760599eafd24"
+        ]
+      },
+      {
+        "id": "subject:music:crossref-indexed-russian",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Crossref-Indexed & Russian",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:crossref-indexed-russian",
+        "children": [
+          "scout:odm-d5a1017a1fd86c39"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -193801,6 +194376,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-8b21911629e154ec",
         "url": "https://en.wikipedia.org/wiki/Salt_Lake_Temple"
+      },
+      {
+        "id": "scout:odm-da6f4e73e930b8d0",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "The Neural Correlates of Consciousness Project and its historical bias: Elements of critique",
+        "parent": "subject:consciousness:consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-da6f4e73e930b8d0",
+        "url": "https://doi.org/10.1016/b978-0-443-29258-3.00076-8"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -202955,6 +203541,17 @@
         "url": "https://doi.org/10.1484/j.apocra.2.300951"
       },
       {
+        "id": "scout:odm-9518e58c0c0fd900",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Transformation of Russian Apocryphal Literature in the 19th century",
+        "parent": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9518e58c0c0fd900",
+        "url": "https://doi.org/10.24249/2309-9917-2024-64-2-125-129"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -208400,6 +208997,28 @@
         "url": "https://doi.org/10.1017/s0033822200014739"
       },
       {
+        "id": "scout:odm-9147760599eafd24",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Marine Isotope Stage 3 (MIS 3) Versus Marine Isotope Stage 5 (MIS 5) Fossiliferous Marine Deposits from Uruguay",
+        "parent": "subject:deep-history:marine-isotope-stage",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9147760599eafd24",
+        "url": "https://doi.org/10.1007/978-3-319-40000-6_14"
+      },
+      {
+        "id": "scout:odm-fc9ab74d345b6156",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "Enslaved Women in the Colonial Era",
+        "parent": "deep-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fc9ab74d345b6156",
+        "url": "https://doi.org/10.5040/9798881826864.0006"
+      },
+      {
         "id": "scout:orfree-de6a1e96e312ef8b",
         "corpus": "uap-strangeness",
         "kind": "scout-fact",
@@ -213447,6 +214066,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-e83152c9c8252fc4",
         "url": "https://doi.org/10.59661/001c.164489"
+      },
+      {
+        "id": "scout:odm-767285d296877aa8",
+        "corpus": "uap-strangeness",
+        "kind": "scout-fact",
+        "name": "Mothman, the Silver Bridge Collapse, and the Folklorization and Commemoration of Actual Events",
+        "parent": "uap-strangeness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-767285d296877aa8",
+        "url": "https://doi.org/10.31275/20232599"
       },
       {
         "id": "scout:orfree-6d2bf9da1814041e",
@@ -229276,6 +229906,94 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f432c82f9024b058",
         "url": "https://en.wikipedia.org/wiki/Indra_Nooyi"
+      },
+      {
+        "id": "scout:odm-037b7d84da7b3a86",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Commandment of John Chrysostom on Church Law in East Slavic Tradition (on the issue of new texts in the monastic libraries)",
+        "parent": "subject:religion:early-christianity-scripture",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-037b7d84da7b3a86",
+        "url": "https://doi.org/10.24249/2309-9917-2022-54-4-73-83"
+      },
+      {
+        "id": "scout:odm-f3190b3d1e1dd803",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f3190b3d1e1dd803",
+        "url": "https://doi.org/10.1177/0191453719839455"
+      },
+      {
+        "id": "scout:odm-b733834500dc3b29",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Heinrich Kramer: Malleus Maleficarum, 1486",
+        "parent": "subject:religion:the-malleus-maleficarum",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b733834500dc3b29",
+        "url": "https://doi.org/10.4324/9781315715292-17"
+      },
+      {
+        "id": "scout:odm-292d27229f618016",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Academic Glossolalia? Pentecostal Scholarship, Multi-Disciplinarity, and the Science-Religion Conversation",
+        "parent": "subject:religion:the-book-aleister-thelem-science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-292d27229f618016",
+        "url": "https://doi.org/10.1177/0966736905056544"
+      },
+      {
+        "id": "scout:odm-f38881162d9a2028",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f38881162d9a2028",
+        "url": "https://doi.org/10.1177/0191453719839455"
+      },
+      {
+        "id": "scout:odm-79cb9736b1062e54",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "parent": "subject:religion:gnosticism-nag-hammadi",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-79cb9736b1062e54",
+        "url": "https://doi.org/10.1177/0191453719839455"
+      },
+      {
+        "id": "scout:odm-e49abbfd25bd918d",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e49abbfd25bd918d",
+        "url": "https://doi.org/10.1177/0191453719839455"
+      },
+      {
+        "id": "scout:odm-ba5fdc8918e4cbad",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "parent": "religion",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-ba5fdc8918e4cbad",
+        "url": "https://doi.org/10.1177/0191453719839455"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -246405,6 +247123,50 @@
         "url": "https://doi.org/10.15385/jmo.2012.3.1.3"
       },
       {
+        "id": "scout:odm-91c5f897d064a518",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-91c5f897d064a518",
+        "url": "https://doi.org/10.29038/2304-9383.2025-40.shc"
+      },
+      {
+        "id": "scout:odm-d5a1017a1fd86c39",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Принципы формообразования одночастной музыкальной композиции (на примере пьесы Ф. Шумана  «Порыв»)",
+        "parent": "subject:music:crossref-indexed-russian",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d5a1017a1fd86c39",
+        "url": "https://doi.org/10.31723/2524-0447-2015-21-459-467"
+      },
+      {
+        "id": "scout:odm-7c82c6e4ca3c47b0",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7c82c6e4ca3c47b0",
+        "url": "https://doi.org/10.29038/2304-9383.2025-40.shc"
+      },
+      {
+        "id": "scout:odm-554cd3b33805a2b6",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Is\n                    <i>kawaii</i>\n                    Metal? Exploring\n                    <i>aidoru</i>\n                    /Metal Fusion Through the Lyrics of Babymetal",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-554cd3b33805a2b6",
+        "url": "https://doi.org/10.1108/978-1-83909-948-920200018"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -254633,6 +255395,72 @@
         "url": "https://en.wikipedia.org/wiki/Hydrogen_isotope_biogeochemistry"
       },
       {
+        "id": "scout:odm-a63e0d66bb486cf7",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Radiometric Dating and Heavy Metal Content of A Recent Sediment Core from Lake Trenntsee in Northeastern Germany",
+        "parent": "subject:science:dating",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a63e0d66bb486cf7",
+        "url": "https://doi.org/10.1080/10256019708234049"
+      },
+      {
+        "id": "scout:odm-cc13eeb46a9ec309",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Deuterium isotope effects and fractionation factors of hydrogen-bonded A:T base pairs of DNA",
+        "parent": "subject:science:biology-genetics-neuroscience",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-cc13eeb46a9ec309",
+        "url": "https://doi.org/10.1023/a:1022211927051"
+      },
+      {
+        "id": "scout:odm-00fa912a97615ec4",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Holocene Tree Ring Series from Southern Central Europe for Archaeologic Dating, Radiocarbon Calibration, and Stable Isotope Analysis",
+        "parent": "subject:science:radiocarbon-dating",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-00fa912a97615ec4",
+        "url": "https://doi.org/10.2307/jj.13083389.53"
+      },
+      {
+        "id": "scout:odm-a63cc05208e71e6c",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "A new theoretical treatment of sediment compactionA reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes.",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-a63cc05208e71e6c",
+        "url": "https://doi.org/10.1016/b978-008044648-6/50094-x"
+      },
+      {
+        "id": "scout:odm-c4ce204eb9715b17",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "A new theoretical treatment of sediment compaction: a reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c4ce204eb9715b17",
+        "url": "https://doi.org/10.1016/b978-008044648-6.50094-x"
+      },
+      {
+        "id": "scout:odm-382f65440eb1a5e5",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Platonic‐Solid Geometry Molecules and Crystallographic Constraints upon Molecular Geometry, Symmetry Distortions from Ideality",
+        "parent": "science",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-382f65440eb1a5e5",
+        "url": "https://doi.org/10.1002/9783527684199.ch11"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -261495,6 +262323,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-7511837c888e38b2",
         "url": "https://en.wikipedia.org/wiki/Nibiru_cataclysm"
+      },
+      {
+        "id": "scout:odm-e3fb96ce76e62ae3",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Going against the archival grain: case studies of pop culture archives of a music scene, regional zines, and local beer",
+        "parent": "subject:sigil:internet-folklore-memetics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e3fb96ce76e62ae3",
+        "url": "https://doi.org/10.1080/23257962.2020.1810005"
+      },
+      {
+        "id": "scout:odm-9465b8c0c8607cfe",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Lyrical song in the creative activity of Muslim Magomaev in the context of domestic pop music of the 1960s-1970s",
+        "parent": "subject:sigil:music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-9465b8c0c8607cfe",
+        "url": "https://doi.org/10.7256/2454-0625.2026.6.79113"
+      },
+      {
+        "id": "scout:odm-c3bdd1ff8475fe99",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Culture from Arnold to Schwarzenegger: Imperial Literacy to Pop Culture (Destination Democracy?)",
+        "parent": "subject:sigil:internet-folklore-memetics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c3bdd1ff8475fe99",
+        "url": "https://doi.org/10.4135/9781446216934.n3"
+      },
+      {
+        "id": "scout:bcnd-2088169281d6c961",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "MusicBrainz lists a 'recording contract' relationship between 'Taylor Swift' and label 'Sony/ATV Music Publishing LLC'",
+        "parent": "subject:sigil:taylor-swift",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · bcnd-2088169281d6c961",
+        "url": "https://musicbrainz.org/artist/20244d07-534f-4eff-b4d4-930878889970"
+      },
+      {
+        "id": "scout:odm-b4c70e0f512faa2d",
+        "corpus": "sigil",
+        "kind": "scout-fact",
+        "name": "Th e Imagination of Pop-Rock Criticism",
+        "parent": "sigil",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-b4c70e0f512faa2d",
+        "url": "https://doi.org/10.4324/9780203940044-13"
       },
       {
         "id": "scout:orfree-1cd3a09f67e98ceb",
@@ -273419,6 +274302,50 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-26d07c51dd64a03a",
         "url": "https://doi.org/10.1558/pome.v13.i10.14595"
+      },
+      {
+        "id": "scout:odm-38b47e9d7aa1528e",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Heinrich Kramer: Malleus maleficarum, 1486",
+        "parent": "subject:occult:witchcraft-folk-magic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-38b47e9d7aa1528e",
+        "url": "https://doi.org/10.4324/9780203455548-22"
+      },
+      {
+        "id": "scout:odm-80ae15d803220bc8",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "A Play About Ritual: The 'Rites of Transmission of Office' of the Taoist Masters of Guizhou (South West China)",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-80ae15d803220bc8",
+        "url": "https://doi.org/10.4324/9780203039168-77"
+      },
+      {
+        "id": "scout:odm-e12df62e8d177c02",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "3. Ficino as Hermes Trismegistus: The Corpus Hermeticum or Pimander",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e12df62e8d177c02",
+        "url": "https://doi.org/10.3138/9781442624078-008"
+      },
+      {
+        "id": "scout:odm-ce69a25be60e8eef",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "CONCERNING THE MYSTERY OF THE SANCTUM REGNUM, OR THE GOVERNMENT OF EVIL SPIRITS; BEING THE RITE OF CONJURATION ACCORDING TO THE GRIMORIUM VERUM",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-ce69a25be60e8eef",
+        "url": "https://doi.org/10.4324/9780203040898-18"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -292053,6 +292980,193 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3381dbf78932cc4d",
         "url": "https://doi.org/10.1126/science.aad1668"
+      },
+      {
+        "id": "scout:oalex-638292210af52e31",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Impact of Anthropogenic Activities on Woodland in Northern Syria (4th–2nd Mill. BC): Evidence from Charcoal Assemblages and Oak Measurements",
+        "parent": "subject:ancient-history:impact",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-638292210af52e31",
+        "url": "https://doi.org/10.1080/14614103.2021.1989977"
+      },
+      {
+        "id": "scout:odm-bcd1da7acce841f7",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Assyrian–Egyptian–Babylonian transition in the southern Levant as seen from Megiddo: a response to recent suggestions",
+        "parent": "subject:ancient-history:ancient-egypt-monuments",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-bcd1da7acce841f7",
+        "url": "https://doi.org/10.1080/00758914.2026.2693383"
+      },
+      {
+        "id": "scout:odm-7015358827f97fcc",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Integrating Aerial and Satellite Imagery: Discovering Roman Imperial Landscapes in Southern Dobrogea (Romania)",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7015358827f97fcc",
+        "url": "https://doi.org/10.1007/978-1-4614-4505-0_18"
+      },
+      {
+        "id": "scout:odm-87068444b69286fa",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The dynastic history and archaeology of Pusilha, Belize",
+        "parent": "subject:ancient-history:mesoamerica-andes-americas",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-87068444b69286fa",
+        "url": "https://doi.org/10.4324/9781315798288-22"
+      },
+      {
+        "id": "scout:oalex-919670ba40a33fb4",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Preliminary remarks on the Iron Age Cypriot imports in Tell Keisan, a Phoenician city in Lower Galilee (Israel)",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-919670ba40a33fb4",
+        "url": "https://doi.org/10.12797/saac.24.2020.24.02"
+      },
+      {
+        "id": "scout:oalex-11a125dee8ecb14d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Material culture of the Sicilian Epigravettian: ornaments and tools from Trench M, San Teodoro Cave (Acquedolci, Messina)",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-11a125dee8ecb14d",
+        "url": "https://doi.org/10.5852/cr-palevol2025v24a30"
+      },
+      {
+        "id": "scout:oalex-5194998f6d4d28b2",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Origins, endings and temporal pluralities: Bayesian perspectives on the Kura-Araxes phenomenon",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-5194998f6d4d28b2",
+        "url": "https://doi.org/10.15184/aqy.2025.10258"
+      },
+      {
+        "id": "scout:oalex-52fe7ebbff608f6b",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The urbanisation of the Iranian Plateau and adjacent areas during the Bronze Age: Concluding thoughts",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-52fe7ebbff608f6b",
+        "url": "https://doi.org/10.4000/books.momeditions.8211"
+      },
+      {
+        "id": "scout:odm-545789b35e51b860",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Deviant ancient histories: Dan Brown, Erich von Däniken and the sociology of historical polemic",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-545789b35e51b860",
+        "url": "https://doi.org/10.1080/13642520802193247"
+      },
+      {
+        "id": "scout:oalex-f65f34d58ee07297",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Sea Peoples and the Conquest of Canaan: Aspects of Early Iron Age Mediterranean Migration",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-f65f34d58ee07297",
+        "url": "https://doi.org/10.13173/9783447118781.067"
+      },
+      {
+        "id": "scout:oalex-161024fa4ef36381",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Ion Beam Analytical Methods",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-161024fa4ef36381",
+        "url": "https://openalex.org/W2583939400"
+      },
+      {
+        "id": "scout:oalex-3470623fc7448f6e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The Iron Age Sequence in the Amuq",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-3470623fc7448f6e",
+        "url": "https://openalex.org/W3015655303"
+      },
+      {
+        "id": "scout:oalex-350aa3e7d2062a05",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Asiatics and Levantine(-infuenced) Products in Nubia: Evidence from the Middle Kingdom to the Early Second Intermediate Period",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-350aa3e7d2062a05",
+        "url": "https://doi.org/10.1553/aeundl27s381"
+      },
+      {
+        "id": "scout:oalex-40057ecd79107aa3",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Chronologiczne i przestrzenne trendy użytkowania ceramiki w świetle analiz pozostałości tłuszczów w naczyniach KCWR / Chronological and spatial trends in pottery use revealed throu",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-40057ecd79107aa3",
+        "url": "https://doi.org/10.33547/oda-sah.08.lud.09"
+      },
+      {
+        "id": "scout:oalex-aa37f5beb2bba34f",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Environmental factors contribute to the decline of Indus valley civilization",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-aa37f5beb2bba34f",
+        "url": "https://openalex.org/W3092793423"
+      },
+      {
+        "id": "scout:oalex-aa3f94314327259e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Identifying the Lachish of Papyrus Hermitage 1116A Verso and the Amarna Letters:Implications of New Radiocarbon Dating",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-aa3f94314327259e",
+        "url": "https://openalex.org/W2947002416"
+      },
+      {
+        "id": "scout:oalex-ad1c6b0a8b25aa57",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "'...where they pass their unenterprising existence...': change over time in the Mesolithic of Ireland as shown in radiocarbon-dated activity",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-ad1c6b0a8b25aa57",
+        "url": "https://doi.org/10.1353/ria.2022.0011"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -324712,7 +325826,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:96be27d5bf066edb",
           "corpus_web.db · web_scout_facts · orfree-a2be7678c6f82a48",
@@ -324721,7 +325835,7 @@
           "corpus_web.db · web_scout_facts · orfree-73425020e89f6a4a",
           "corpus_web.db · web_scout_facts · orfree-f3a2c939abf423fe"
         ],
-        "fact_count": 8
+        "fact_count": 9
       },
       {
         "id": "L1325",
@@ -327557,7 +328671,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 18 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:65419b8f5212276f",
           "corpus_web.db · web_scout_facts · oalex-4cf7888cf48b851a",
@@ -327566,7 +328680,7 @@
           "corpus_web.db · web_scout_facts · orfree-451fcc1f5b2ff153",
           "corpus_web.db · web_scout_facts · orfree-fdde068b1a6189d8"
         ],
-        "fact_count": 17
+        "fact_count": 18
       },
       {
         "id": "L1504",
@@ -328169,7 +329283,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 16 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d04091862b538d3f",
           "corpus_web.db · web_scout_facts · orfree-cfddb9dc3f889d08",
@@ -328178,7 +329292,7 @@
           "corpus_web.db · web_scout_facts · orfree-f7e43e9906ee41e7",
           "corpus_web.db · web_scout_facts · orfree-00812d735563e110"
         ],
-        "fact_count": 16
+        "fact_count": 17
       },
       {
         "id": "L1543",
@@ -373798,13 +374912,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f44932d8c9bb64a8",
           "corpus_web.db · web_scout_facts · odm-2cea1e540a46af03",
-          "corpus_web.db · web_scout_facts · odm-2773371a2c4f77fe"
+          "corpus_web.db · web_scout_facts · odm-2773371a2c4f77fe",
+          "corpus_web.db · web_scout_facts · odm-292d27229f618016"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4590",
@@ -380655,6 +381770,126 @@
           "corpus_web.db · web_scout_facts · orfree-9f14d59c8f821eb7"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5060",
+        "a": "subject:ancient-history:impact",
+        "b": "subject:science:northern-hemisphere-radiocarbon",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bd276ae2fc8d0f34",
+          "corpus_web.db · web_scout_facts · oalex-638292210af52e31"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5061",
+        "a": "subject:science:radiocarbon-dating",
+        "b": "subject:ancient-history:european-holocene",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d8c78b0b4326f4c4",
+          "corpus_web.db · web_scout_facts · odm-00fa912a97615ec4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5062",
+        "a": "subject:ancient-history:greece-rome-mediterranean",
+        "b": "subject:science:aerial",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:251a2f52759399e9",
+          "corpus_web.db · web_scout_facts · odm-7015358827f97fcc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5063",
+        "a": "subject:religion:gnosticism-nag-hammadi",
+        "b": "subject:apocrypha-myth:the-role-played",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:7c102ae2cfd2e22c",
+          "corpus_web.db · web_scout_facts · odm-79cb9736b1062e54"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5064",
+        "a": "subject:deep-history:marine-isotope-stage",
+        "b": "subject:science:the-calcium-isotope",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1bae4b9bd46b4d2f",
+          "corpus_web.db · web_scout_facts · odm-9147760599eafd24"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5065",
+        "a": "subject:religion:the-malleus-maleficarum",
+        "b": "subject:occult:witchcraft-rituals-secre-preview",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b64b1ac3754ca4e1",
+          "corpus_web.db · web_scout_facts · odm-b733834500dc3b29"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5066",
+        "a": "subject:consciousness:consciousness",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:99de425f616fab8d",
+          "corpus_web.db · web_scout_facts · odm-da6f4e73e930b8d0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5067",
+        "a": "subject:sigil:internet-folklore-memetics",
+        "b": "subject:music:pop-hip-hop-cultural-mot-music",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c3c4a637e1ed357c",
+          "corpus_web.db · web_scout_facts · odm-e3fb96ce76e62ae3"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -380769,16 +382004,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7233,
+    "subjects": 7236,
     "micro_corpora": 1347,
     "sub_corpora": 353,
     "micro_corpora_promoted": 1657,
     "sub_corpora_spawned": 338,
     "topic_splits": 775,
-    "cross_corpus_edges": 5000,
-    "cross_corpus_edges_candidate": 4992,
+    "cross_corpus_edges": 5008,
+    "cross_corpus_edges_candidate": 5000,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T15:51:01Z"
+    "last_growth_at": "2026-12-29T16:21:04Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -380787,91 +382022,451 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8727,
-    "graded_scout_fact_nodes_added": 10808,
-    "graded_scout_fact_nodes_nested": 10803,
-    "living_collision_links_added": 4937,
+    "living_doctrine_nodes_added": 8730,
+    "graded_scout_fact_nodes_added": 10857,
+    "graded_scout_fact_nodes_nested": 10826,
+    "living_collision_links_added": 4945,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 11:00 AM ET",
-    "previous_snapshot_et": "2026-12-29 10:30 AM ET",
-    "next_scheduled_et": "2026-12-29 11:30 AM ET",
+    "last_pulse_et": "2026-12-29 11:30 AM ET",
+    "previous_snapshot_et": "2026-12-29 11:00 AM ET",
+    "next_scheduled_et": "2026-12-29 12:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 6,
-      "new_sub_nodes": 7,
+      "new_bridges": 8,
+      "new_sub_nodes": 52,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 14,
-      "new_subjects": 2,
-      "micro_corpora_promoted": 2,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 7
+      "total_changes": 60,
+      "new_subjects": 3,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 8
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:winged-interpretation-science",
-        "label": "Winged: Interpretation: Science",
+        "id": "node:subject:ancient-history:impact",
+        "label": "Impact",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:winged-interpretation-winged-monster",
-        "label": "Winged: Interpretation: Winged-Monster",
+        "id": "node:subject:deep-history:marine-isotope-stage",
+        "label": "Marine Isotope Stage",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:deep-history:mammoth-extinction",
-        "label": "Mammoth Extinction",
+        "id": "node:subject:music:crossref-indexed-russian",
+        "label": "Crossref-Indexed & Russian",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-98c28b9dc5e07479",
-        "label": "Myth and History in the Gospel of Thomas",
+        "id": "node:scout:odm-da6f4e73e930b8d0",
+        "label": "The Neural Correlates of Consciousness Project and its historical bias: Elements of critique",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-54fc8835a0a2aafa",
-        "label": "Vice President of the United States",
+        "id": "node:scout:odm-9518e58c0c0fd900",
+        "label": "Transformation of Russian Apocryphal Literature in the 19th century",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-40a829d0a66da501",
-        "label": "Mammoth Extinction: Two Continents and Wrangel Island",
+        "id": "node:scout:odm-9147760599eafd24",
+        "label": "Marine Isotope Stage 3 (MIS 3) Versus Marine Isotope Stage 5 (MIS 5) Fossiliferous Marine Deposits from Uruguay",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-3381dbf78932cc4d",
-        "label": "'Winged monster' on ancient rock art debunked by scientists",
+        "id": "node:scout:odm-fc9ab74d345b6156",
+        "label": "Enslaved Women in the Colonial Era",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-767285d296877aa8",
+        "label": "Mothman, the Silver Bridge Collapse, and the Folklorization and Commemoration of Actual Events",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-037b7d84da7b3a86",
+        "label": "The Commandment of John Chrysostom on Church Law in East Slavic Tradition (on the issue of new texts in the monastic libraries)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f3190b3d1e1dd803",
+        "label": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-b733834500dc3b29",
+        "label": "Heinrich Kramer: Malleus Maleficarum, 1486",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-292d27229f618016",
+        "label": "Academic Glossolalia? Pentecostal Scholarship, Multi-Disciplinarity, and the Science-Religion Conversation",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f38881162d9a2028",
+        "label": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-79cb9736b1062e54",
+        "label": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e49abbfd25bd918d",
+        "label": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-ba5fdc8918e4cbad",
+        "label": "Nihilism, Existentialism, –\n                    <i>and</i>\n                    Gnosticism? Reassessing the role of the gnostic religion in Hans Jonas’s thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-91c5f897d064a518",
+        "label": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-d5a1017a1fd86c39",
+        "label": "Принципы формообразования одночастной музыкальной композиции (на примере пьесы Ф. Шумана  «Порыв»)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-7c82c6e4ca3c47b0",
+        "label": "Феномен смерті в сучасній американській рок-ліриці: аналіз тексту пісні &lt;i&gt;One More Light &lt;/i&gt;групи Linkin Park",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-554cd3b33805a2b6",
+        "label": "Is\n                    <i>kawaii</i>\n                    Metal? Exploring\n                    <i>aidoru</i>\n                    /Metal Fusion Through the Lyrics of Babymetal",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a63e0d66bb486cf7",
+        "label": "Radiometric Dating and Heavy Metal Content of A Recent Sediment Core from Lake Trenntsee in Northeastern Germany",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-cc13eeb46a9ec309",
+        "label": "Deuterium isotope effects and fractionation factors of hydrogen-bonded A:T base pairs of DNA",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-00fa912a97615ec4",
+        "label": "Holocene Tree Ring Series from Southern Central Europe for Archaeologic Dating, Radiocarbon Calibration, and Stable Isotope Analysis",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-a63cc05208e71e6c",
+        "label": "A new theoretical treatment of sediment compactionA reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes.",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-c4ce204eb9715b17",
+        "label": "A new theoretical treatment of sediment compaction: a reviewed basis for the radiometric dating of recent sediments with compaction and time-dependent fluxes",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-382f65440eb1a5e5",
+        "label": "Platonic‐Solid Geometry Molecules and Crystallographic Constraints upon Molecular Geometry, Symmetry Distortions from Ideality",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e3fb96ce76e62ae3",
+        "label": "Going against the archival grain: case studies of pop culture archives of a music scene, regional zines, and local beer",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-9465b8c0c8607cfe",
+        "label": "Lyrical song in the creative activity of Muslim Magomaev in the context of domestic pop music of the 1960s-1970s",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-c3bdd1ff8475fe99",
+        "label": "Culture from Arnold to Schwarzenegger: Imperial Literacy to Pop Culture (Destination Democracy?)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:bcnd-2088169281d6c961",
+        "label": "MusicBrainz lists a 'recording contract' relationship between 'Taylor Swift' and label 'Sony/ATV Music Publishing LLC'",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-b4c70e0f512faa2d",
+        "label": "Th e Imagination of Pop-Rock Criticism",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-38b47e9d7aa1528e",
+        "label": "Heinrich Kramer: Malleus maleficarum, 1486",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-80ae15d803220bc8",
+        "label": "A Play About Ritual: The 'Rites of Transmission of Office' of the Taoist Masters of Guizhou (South West China)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e12df62e8d177c02",
+        "label": "3. Ficino as Hermes Trismegistus: The Corpus Hermeticum or Pimander",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-ce69a25be60e8eef",
+        "label": "CONCERNING THE MYSTERY OF THE SANCTUM REGNUM, OR THE GOVERNMENT OF EVIL SPIRITS; BEING THE RITE OF CONJURATION ACCORDING TO THE GRIMORIUM VERUM",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-638292210af52e31",
+        "label": "Impact of Anthropogenic Activities on Woodland in Northern Syria (4th–2nd Mill. BC): Evidence from Charcoal Assemblages and Oak Measurements",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-bcd1da7acce841f7",
+        "label": "The Assyrian–Egyptian–Babylonian transition in the southern Levant as seen from Megiddo: a response to recent suggestions",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-7015358827f97fcc",
+        "label": "Integrating Aerial and Satellite Imagery: Discovering Roman Imperial Landscapes in Southern Dobrogea (Romania)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-87068444b69286fa",
+        "label": "The dynastic history and archaeology of Pusilha, Belize",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-919670ba40a33fb4",
+        "label": "Preliminary remarks on the Iron Age Cypriot imports in Tell Keisan, a Phoenician city in Lower Galilee (Israel)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-11a125dee8ecb14d",
+        "label": "Material culture of the Sicilian Epigravettian: ornaments and tools from Trench M, San Teodoro Cave (Acquedolci, Messina)",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-5194998f6d4d28b2",
+        "label": "Origins, endings and temporal pluralities: Bayesian perspectives on the Kura-Araxes phenomenon",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-52fe7ebbff608f6b",
+        "label": "The urbanisation of the Iranian Plateau and adjacent areas during the Bronze Age: Concluding thoughts",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-545789b35e51b860",
+        "label": "Deviant ancient histories: Dan Brown, Erich von Däniken and the sociology of historical polemic",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-f65f34d58ee07297",
+        "label": "The Sea Peoples and the Conquest of Canaan: Aspects of Early Iron Age Mediterranean Migration",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-161024fa4ef36381",
+        "label": "Ion Beam Analytical Methods",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-3470623fc7448f6e",
+        "label": "The Iron Age Sequence in the Amuq",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-350aa3e7d2062a05",
+        "label": "Asiatics and Levantine(-infuenced) Products in Nubia: Evidence from the Middle Kingdom to the Early Second Intermediate Period",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-40057ecd79107aa3",
+        "label": "Chronologiczne i przestrzenne trendy użytkowania ceramiki w świetle analiz pozostałości tłuszczów w naczyniach KCWR / Chronological and spatial trends in pottery use revealed throu",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-aa37f5beb2bba34f",
+        "label": "Environmental factors contribute to the decline of Indus valley civilization",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-aa3f94314327259e",
+        "label": "Identifying the Lachish of Papyrus Hermitage 1116A Verso and the Amarna Letters:Implications of New Radiocarbon Dating",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:oalex-ad1c6b0a8b25aa57",
+        "label": "'...where they pass their unenterprising existence...': change over time in the Mesolithic of Ireland as shown in radiocarbon-dated activity",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:winged|subject:ancient-history:winged-interpretation-science|cross-corpus collision",
+        "id": "link:subject:ancient-history:impact|subject:science:northern-hemisphere-radiocarbon|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -380879,7 +382474,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:winged-interpretation-science|subject:science:astrophysics-exoplanets-science|cross-corpus collision",
+        "id": "link:subject:science:radiocarbon-dating|subject:ancient-history:european-holocene|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -380887,7 +382482,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:winged-interpretation-winged-monster|science|cross-corpus collision",
+        "id": "link:subject:ancient-history:greece-rome-mediterranean|subject:science:aerial|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -380895,7 +382490,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:winged-interpretation-science|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:religion:gnosticism-nag-hammadi|subject:apocrypha-myth:the-role-played|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -380903,7 +382498,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:computing-ai-information|subject:deep-history:mammoth-extinction|cross-corpus collision",
+        "id": "link:subject:deep-history:marine-isotope-stage|subject:science:the-calcium-isotope|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -380911,36 +382506,91 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:wrangel-island|subject:deep-history:mammoth-extinction|cross-corpus collision",
+        "id": "link:subject:religion:the-malleus-maleficarum|subject:occult:witchcraft-rituals-secre-preview|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       },
       {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 35344,
-        "to": 35364
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:consciousness|subject:science:the-drake-equation|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:internet-folklore-memetics|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:winged-interpretation-science",
-      "node:subject:ancient-history:winged-interpretation-winged-monster",
-      "node:subject:deep-history:mammoth-extinction",
-      "node:scout:odm-98c28b9dc5e07479",
-      "node:scout:odm-54fc8835a0a2aafa",
-      "node:scout:odm-40a829d0a66da501",
-      "node:scout:odm-3381dbf78932cc4d",
-      "link:subject:apocrypha-myth:winged|subject:ancient-history:winged-interpretation-science|cross-corpus collision",
-      "link:subject:ancient-history:winged-interpretation-science|subject:science:astrophysics-exoplanets-science|cross-corpus collision",
-      "link:subject:ancient-history:winged-interpretation-winged-monster|science|cross-corpus collision",
-      "link:subject:ancient-history:winged-interpretation-science|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:deep-history:mammoth-extinction|cross-corpus collision",
-      "link:subject:science:wrangel-island|subject:deep-history:mammoth-extinction|cross-corpus collision"
+      "node:subject:ancient-history:impact",
+      "node:subject:deep-history:marine-isotope-stage",
+      "node:subject:music:crossref-indexed-russian",
+      "node:scout:odm-da6f4e73e930b8d0",
+      "node:scout:odm-9518e58c0c0fd900",
+      "node:scout:odm-9147760599eafd24",
+      "node:scout:odm-fc9ab74d345b6156",
+      "node:scout:odm-767285d296877aa8",
+      "node:scout:odm-037b7d84da7b3a86",
+      "node:scout:odm-f3190b3d1e1dd803",
+      "node:scout:odm-b733834500dc3b29",
+      "node:scout:odm-292d27229f618016",
+      "node:scout:odm-f38881162d9a2028",
+      "node:scout:odm-79cb9736b1062e54",
+      "node:scout:odm-e49abbfd25bd918d",
+      "node:scout:odm-ba5fdc8918e4cbad",
+      "node:scout:odm-91c5f897d064a518",
+      "node:scout:odm-d5a1017a1fd86c39",
+      "node:scout:odm-7c82c6e4ca3c47b0",
+      "node:scout:odm-554cd3b33805a2b6",
+      "node:scout:odm-a63e0d66bb486cf7",
+      "node:scout:odm-cc13eeb46a9ec309",
+      "node:scout:odm-00fa912a97615ec4",
+      "node:scout:odm-a63cc05208e71e6c",
+      "node:scout:odm-c4ce204eb9715b17",
+      "node:scout:odm-382f65440eb1a5e5",
+      "node:scout:odm-e3fb96ce76e62ae3",
+      "node:scout:odm-9465b8c0c8607cfe",
+      "node:scout:odm-c3bdd1ff8475fe99",
+      "node:scout:bcnd-2088169281d6c961",
+      "node:scout:odm-b4c70e0f512faa2d",
+      "node:scout:odm-38b47e9d7aa1528e",
+      "node:scout:odm-80ae15d803220bc8",
+      "node:scout:odm-e12df62e8d177c02",
+      "node:scout:odm-ce69a25be60e8eef",
+      "node:scout:oalex-638292210af52e31",
+      "node:scout:odm-bcd1da7acce841f7",
+      "node:scout:odm-7015358827f97fcc",
+      "node:scout:odm-87068444b69286fa",
+      "node:scout:oalex-919670ba40a33fb4",
+      "node:scout:oalex-11a125dee8ecb14d",
+      "node:scout:oalex-5194998f6d4d28b2",
+      "node:scout:oalex-52fe7ebbff608f6b",
+      "node:scout:odm-545789b35e51b860",
+      "node:scout:oalex-f65f34d58ee07297",
+      "node:scout:oalex-161024fa4ef36381",
+      "node:scout:oalex-3470623fc7448f6e",
+      "node:scout:oalex-350aa3e7d2062a05",
+      "node:scout:oalex-40057ecd79107aa3",
+      "node:scout:oalex-aa37f5beb2bba34f",
+      "node:scout:oalex-aa3f94314327259e",
+      "node:scout:oalex-ad1c6b0a8b25aa57",
+      "link:subject:ancient-history:impact|subject:science:northern-hemisphere-radiocarbon|cross-corpus collision",
+      "link:subject:science:radiocarbon-dating|subject:ancient-history:european-holocene|cross-corpus collision",
+      "link:subject:ancient-history:greece-rome-mediterranean|subject:science:aerial|cross-corpus collision",
+      "link:subject:religion:gnosticism-nag-hammadi|subject:apocrypha-myth:the-role-played|cross-corpus collision",
+      "link:subject:deep-history:marine-isotope-stage|subject:science:the-calcium-isotope|cross-corpus collision",
+      "link:subject:religion:the-malleus-maleficarum|subject:occult:witchcraft-rituals-secre-preview|cross-corpus collision",
+      "link:subject:consciousness:consciousness|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:sigil:internet-folklore-memetics|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision"
     ],
-    "note": "14 real change(s) since the previous snapshot.",
+    "note": "60 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
