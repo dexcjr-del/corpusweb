@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T15:30:12Z",
-  "generated_at_et": "2026-12-30 10:30 AM ET",
+  "generated_at_utc": "2026-12-30T16:00:18Z",
+  "generated_at_et": "2026-12-30 11:00 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "18a87c4f6048dc92e2130807fb95ea34358a99d939aaf6abb84a3223eb5fd6f6",
+    "corpus_web.db": "29168d08d0081c4326da30bc229b79ae00361bde5207756e9b60a0556580b123",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1102
+          "value": 1104
         },
         {
           "label": "Drill-down nodes",
-          "value": 1472
+          "value": 1474
         }
       ],
       "candidates_targeted": 3004
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1763
+          "value": 1767
         },
         {
           "label": "Drill-down nodes",
-          "value": 2095
+          "value": 2099
         }
       ],
       "candidates_targeted": 5323
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 36012,
-    "web_candidates_ungraded": 11262,
+    "web_candidates_ungraded": 11009,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2892
     },
     "web_candidates_latest_ingest_utc": "2026-12-30T14:49:17Z",
-    "web_scout_facts_total": 11078,
-    "web_scout_facts_graded": 11077,
+    "web_scout_facts_total": 11085,
+    "web_scout_facts_graded": 11084,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -113157,6 +113157,76 @@
       "graded_at": "2026-12-30T15:24:43Z",
       "status": "graded",
       "url": "https://doi.org/10.2307/4390720"
+    },
+    {
+      "id": "odm-fb6865fe2f3e71a2",
+      "title": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/00026980.2017.1353247"
+    },
+    {
+      "id": "odm-c2cd4dabbfb755b4",
+      "title": "Secondary burial practice at megalithic jar site 1, Plain of Jars Laos",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1007/s41826-023-00067-3"
+    },
+    {
+      "id": "odm-f2fb8d565a066527",
+      "title": "Judicial Procedure as Countermagic in Malleus Maleficarum",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
+    },
+    {
+      "id": "odm-7d0bc056df68ae9e",
+      "title": "Evidence of Sectarian Redaction in the Samaritan Pentateuch and the Masoretic Text",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1093/oso/9780190946968.003.0006"
+    },
+    {
+      "id": "odm-6b204db5fe25b95a",
+      "title": "New evidence of the Old Beneventan chant",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9781003420699-10"
+    },
+    {
+      "id": "odm-7fb04376ff306653",
+      "title": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.15184/aqy.2019.102"
+    },
+    {
+      "id": "oalex-4c97841e6c9b823c",
+      "title": "Earliest economic exploitation of chicken outside East Asia: Evidence from the Hellenistic Southern Levant",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T15:51:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1073/pnas.1504236112"
     }
   ],
   "recent_candidates": [
@@ -113380,22 +113450,22 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15919,
-      "cells": 1452,
-      "links": 5057,
-      "cross_links": 4963,
+      "nodes": 15928,
+      "cells": 1454,
+      "links": 5059,
+      "cross_links": 4965,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4959
+        "CANDIDATE": 4961
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1083,
+        "science": 1085,
         "history": 500,
-        "music": 1941,
+        "music": 1942,
         "sigil": 946,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -113403,9 +113473,9 @@
         "high-strangeness": 939,
         "conspiracy": 85,
         "religion": 1791,
-        "occult": 1472,
+        "occult": 1474,
         "consciousness": 956,
-        "ancient-history": 2095,
+        "ancient-history": 2099,
         "uap-strangeness": 556,
         "apocrypha-myth": 1028,
         "sacred-geometry": 477,
@@ -113680,9 +113750,8 @@
           "subject:science:essay-review",
           "subject:science:hla-genotype",
           "subject:science:comparing",
-          "scout:odm-f1ecc902ea193a1b",
-          "scout:odm-f5097d0456edacd2",
-          "scout:odm-cfe50f56e083f06b"
+          "subject:science:smart",
+          "subject:science:autonomic-arousal"
         ]
       },
       {
@@ -114034,7 +114103,8 @@
           "subject:music:crossref-indexed-russian",
           "subject:music:marketing",
           "subject:music:the-roots",
-          "scout:bcnd-2f323a81b001b76c"
+          "scout:bcnd-2f323a81b001b76c",
+          "scout:odm-6b204db5fe25b95a"
         ]
       },
       {
@@ -143751,7 +143821,8 @@
           "subject:occult:outside",
           "subject:occult:play-about-ritual",
           "subject:occult:concerning-the",
-          "scout:odm-af0a96fab2e984b7"
+          "scout:odm-fb6865fe2f3e71a2",
+          "scout:odm-f2fb8d565a066527"
         ]
       },
       {
@@ -144197,7 +144268,10 @@
           "scout:odm-264488694f312a70",
           "scout:odm-2fd7f30ea7ccf072",
           "scout:odm-a235b0c9cdae2d22",
-          "scout:odm-c773f43e235a901b"
+          "scout:odm-c2cd4dabbfb755b4",
+          "scout:odm-7d0bc056df68ae9e",
+          "scout:odm-7fb04376ff306653",
+          "scout:oalex-4c97841e6c9b823c"
         ]
       },
       {
@@ -150073,7 +150147,8 @@
           "scout:oalex-919670ba40a33fb4",
           "scout:oalex-5ac8c4d15c3539cc",
           "scout:odm-5b0d32bd9c38ed1c",
-          "scout:odm-d4561960ef606d1c"
+          "scout:odm-d4561960ef606d1c",
+          "scout:odm-c773f43e235a901b"
         ]
       },
       {
@@ -151726,7 +151801,8 @@
           "scout:orfree-6ad723b3ea3b801f",
           "scout:orfree-02d22726320b179f",
           "scout:odm-0c8455867ad4aed1",
-          "scout:odm-07dbf917b38da953"
+          "scout:odm-07dbf917b38da953",
+          "scout:odm-f1ecc902ea193a1b"
         ]
       },
       {
@@ -153461,7 +153537,8 @@
           "scout:odm-30fe78aab1634699",
           "scout:bcnd-00c43593f504625f",
           "scout:odm-215231eed6a75829",
-          "scout:odm-980ee454eba7de25"
+          "scout:odm-980ee454eba7de25",
+          "scout:odm-af0a96fab2e984b7"
         ]
       },
       {
@@ -188640,6 +188717,30 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:comparing",
         "children": [
           "scout:odm-cbfe0a49a714b681"
+        ]
+      },
+      {
+        "id": "subject:science:smart",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Smart",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:smart",
+        "children": [
+          "scout:odm-cfe50f56e083f06b"
+        ]
+      },
+      {
+        "id": "subject:science:autonomic-arousal",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Autonomic Arousal",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:autonomic-arousal",
+        "children": [
+          "scout:odm-f5097d0456edacd2"
         ]
       },
       {
@@ -250518,6 +250619,17 @@
         "url": "https://doi.org/10.1080/19401159.2023.2234118"
       },
       {
+        "id": "scout:odm-6b204db5fe25b95a",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "New evidence of the Old Beneventan chant",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-6b204db5fe25b95a",
+        "url": "https://doi.org/10.4324/9781003420699-10"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -259091,7 +259203,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Mysterium Cosmographicum 1596 (IX. Kapitel",
-        "parent": "science",
+        "parent": "subject:science:astrophysics-exoplanets-cosmology",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f1ecc902ea193a1b",
@@ -259102,7 +259214,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Autonomic Arousal and Emotional Feeling",
-        "parent": "science",
+        "parent": "subject:science:autonomic-arousal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f5097d0456edacd2",
@@ -259113,7 +259225,7 @@
         "corpus": "science",
         "kind": "scout-fact",
         "name": "Gas meters. Smart gas meters",
-        "parent": "science",
+        "parent": "subject:science:smart",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-cfe50f56e083f06b",
@@ -278165,11 +278277,33 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "Spare, Austin Osman (1886–1956)",
-        "parent": "occult",
+        "parent": "subject:occult:mysticism-astral-occult",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-af0a96fab2e984b7",
         "url": "https://doi.org/10.1093/odnb/9780192683120.013.36204"
+      },
+      {
+        "id": "scout:odm-fb6865fe2f3e71a2",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-fb6865fe2f3e71a2",
+        "url": "https://doi.org/10.1080/00026980.2017.1353247"
+      },
+      {
+        "id": "scout:odm-f2fb8d565a066527",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Judicial Procedure as Countermagic in Malleus Maleficarum",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f2fb8d565a066527",
+        "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
       },
       {
         "id": "scout:orfree-73c6b94ff912ef6d",
@@ -297558,11 +297692,55 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Eighth-Century Corinthian Pottery: Evidence for the Dates of Greek Settlement in the West",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-c773f43e235a901b",
         "url": "https://doi.org/10.2307/4390720"
+      },
+      {
+        "id": "scout:odm-c2cd4dabbfb755b4",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Secondary burial practice at megalithic jar site 1, Plain of Jars Laos",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c2cd4dabbfb755b4",
+        "url": "https://doi.org/10.1007/s41826-023-00067-3"
+      },
+      {
+        "id": "scout:odm-7d0bc056df68ae9e",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Evidence of Sectarian Redaction in the Samaritan Pentateuch and the Masoretic Text",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7d0bc056df68ae9e",
+        "url": "https://doi.org/10.1093/oso/9780190946968.003.0006"
+      },
+      {
+        "id": "scout:odm-7fb04376ff306653",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7fb04376ff306653",
+        "url": "https://doi.org/10.15184/aqy.2019.102"
+      },
+      {
+        "id": "scout:oalex-4c97841e6c9b823c",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Earliest economic exploitation of chicken outside East Asia: Evidence from the Hellenistic Southern Levant",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · oalex-4c97841e6c9b823c",
+        "url": "https://doi.org/10.1073/pnas.1504236112"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -338229,7 +338407,7 @@
         "why": "Corpus-on-corpus collision (ancient-history <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5f4a1b3826bdc882",
-          "corpus_web.db · web_scout_facts · orfree-93ed0aa86accc174"
+          "corpus_web.db · web_scout_facts · odm-c773f43e235a901b"
         ],
         "fact_count": 1
       },
@@ -388032,6 +388210,36 @@
           "corpus_web.db · web_scout_facts · odm-65461f39b2f4a535"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5161",
+        "a": "subject:science:astrophysics-exoplanets-cosmology",
+        "b": "subject:sacred-geometry:platonic-solids-polyhedr-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:aceee81b1e4ed3fe",
+          "corpus_web.db · web_scout_facts · odm-f1ecc902ea193a1b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5162",
+        "a": "subject:science:autonomic-arousal",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0b24067078e00f8b",
+          "corpus_web.db · web_scout_facts · odm-f5097d0456edacd2"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -388146,16 +388354,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7258,
+    "subjects": 7260,
     "micro_corpora": 1363,
     "sub_corpora": 358,
     "micro_corpora_promoted": 1678,
     "sub_corpora_spawned": 343,
     "topic_splits": 785,
-    "cross_corpus_edges": 5103,
-    "cross_corpus_edges_candidate": 5095,
+    "cross_corpus_edges": 5105,
+    "cross_corpus_edges_candidate": 5097,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T15:20:21Z"
+    "last_growth_at": "2026-12-30T15:50:22Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -388164,179 +388372,107 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8773,
-    "graded_scout_fact_nodes_added": 11053,
-    "graded_scout_fact_nodes_nested": 11041,
-    "living_collision_links_added": 5038,
+    "living_doctrine_nodes_added": 8775,
+    "graded_scout_fact_nodes_added": 11060,
+    "graded_scout_fact_nodes_nested": 11046,
+    "living_collision_links_added": 5040,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 10:30 AM ET",
-    "previous_snapshot_et": "2026-12-30 10:00 AM ET",
-    "next_scheduled_et": "2026-12-30 11:00 AM ET",
+    "last_pulse_et": "2026-12-30 11:00 AM ET",
+    "previous_snapshot_et": "2026-12-30 10:30 AM ET",
+    "next_scheduled_et": "2026-12-30 11:30 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 18,
+      "new_bridges": 2,
+      "new_sub_nodes": 9,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 21,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 1,
+      "total_changes": 11,
+      "new_subjects": 2,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 3
+      "cross_corpus_edges": 2
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-b7ff2f5a04576b5c",
-        "label": "Pre-Stimulus Spontaneous Brain Activity Predicts the Subjective Assessment of Subject's-Own-Name",
+        "id": "node:subject:science:smart",
+        "label": "Smart",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-65461f39b2f4a535",
-        "label": "Functional architecture of deleterious genetic variants in the Wrangel Island mammoth genome",
+        "id": "node:subject:science:autonomic-arousal",
+        "label": "Autonomic Arousal",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-24c7d6ff414d6d4a",
-        "label": "Sea-Level Changes in the Netherlands During the Last 6500 Years: Basal Peat vs. Coastal Barrier Data",
+        "id": "node:scout:odm-6b204db5fe25b95a",
+        "label": "New evidence of the Old Beneventan chant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-36423b6b9dcc16d3",
-        "label": "Bioapatite 87Sr/86Sr of the last woolly mammoths—Implications for the isolation of Wrangel Island",
+        "id": "node:scout:odm-fb6865fe2f3e71a2",
+        "label": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d32afc33025cfd38",
-        "label": "Flying Saucers over Mount Rainier",
+        "id": "node:scout:odm-f2fb8d565a066527",
+        "label": "Judicial Procedure as Countermagic in Malleus Maleficarum",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-cff9772b7836b6b8",
-        "label": "Kenneth Arnold UFO sighting",
+        "id": "node:scout:odm-c2cd4dabbfb755b4",
+        "label": "Secondary burial practice at megalithic jar site 1, Plain of Jars Laos",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d029e46e6184fddd",
-        "label": "“Discordians stick apart”: the institutional turn within contemporary Discordianism",
+        "id": "node:scout:odm-7d0bc056df68ae9e",
+        "label": "Evidence of Sectarian Redaction in the Samaritan Pentateuch and the Masoretic Text",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2a16822a562da983",
-        "label": "Serious parody: Discordianism as liquid religion",
+        "id": "node:scout:odm-7fb04376ff306653",
+        "label": "Excavating among the megaliths: recent research at the ‘Plain of Jars’ site 1 in Laos",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-7728333f7874793a",
-        "label": "Whatever Should We Do with Cartesian Method?—Reclaiming Descartes for the History of Science",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f1ecc902ea193a1b",
-        "label": "Mysterium Cosmographicum 1596 (IX. Kapitel",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f5097d0456edacd2",
-        "label": "Autonomic Arousal and Emotional Feeling",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-cfe50f56e083f06b",
-        "label": "Gas meters. Smart gas meters",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-af0a96fab2e984b7",
-        "label": "Spare, Austin Osman (1886–1956)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:oalex-68e827e861056cb5",
-        "label": "The development of integrated regional economies in the Early Bronze Age Levant: new evidence from ‘Combed Ware’ jars",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-1f1db492998ac515",
-        "label": "Can Archaeoastronomy Inform Archaeology on the Building Chronology of the Mnajdra Neolithic Temple in Malta?",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-d4561960ef606d1c",
-        "label": "FT-Raman and FT-Infrared investigations of archaeological artefacts from Foeni Neolithic site (Banat, Romania)",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c773f43e235a901b",
-        "label": "Eighth-Century Corinthian Pottery: Evidence for the Dates of Greek Settlement in the West",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-fd0176229af78c47",
-        "label": "Patterns in nested Platonic solids",
+        "id": "node:scout:oalex-4c97841e6c9b823c",
+        "label": "Earliest economic exploitation of chicken outside East Asia: Evidence from the Hellenistic Southern Levant",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:the-grand-lodge-masonic-data|subject:ancient-history:the-piri-reis|cross-corpus collision",
+        "id": "link:subject:science:astrophysics-exoplanets-cosmology|subject:sacred-geometry:platonic-solids-polyhedr-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -388344,44 +388480,26 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:sacred-ritual-comparative|subject:sigil:symbols-semiotics-visual-religion|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:early-hominins-migrations|subject:science:wrangel-island|cross-corpus collision",
+        "id": "link:subject:science:autonomic-arousal|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:scout:odm-b7ff2f5a04576b5c",
-      "node:scout:odm-65461f39b2f4a535",
-      "node:scout:odm-24c7d6ff414d6d4a",
-      "node:scout:odm-36423b6b9dcc16d3",
-      "node:scout:odm-d32afc33025cfd38",
-      "node:scout:odm-cff9772b7836b6b8",
-      "node:scout:odm-d029e46e6184fddd",
-      "node:scout:odm-2a16822a562da983",
-      "node:scout:odm-7728333f7874793a",
-      "node:scout:odm-f1ecc902ea193a1b",
-      "node:scout:odm-f5097d0456edacd2",
-      "node:scout:odm-cfe50f56e083f06b",
-      "node:scout:odm-af0a96fab2e984b7",
-      "node:scout:oalex-68e827e861056cb5",
-      "node:scout:odm-1f1db492998ac515",
-      "node:scout:odm-d4561960ef606d1c",
-      "node:scout:odm-c773f43e235a901b",
-      "node:scout:odm-fd0176229af78c47",
-      "link:subject:deep-history:the-grand-lodge-masonic-data|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|subject:sigil:symbols-semiotics-visual-religion|cross-corpus collision",
-      "link:subject:deep-history:early-hominins-migrations|subject:science:wrangel-island|cross-corpus collision"
+      "node:subject:science:smart",
+      "node:subject:science:autonomic-arousal",
+      "node:scout:odm-6b204db5fe25b95a",
+      "node:scout:odm-fb6865fe2f3e71a2",
+      "node:scout:odm-f2fb8d565a066527",
+      "node:scout:odm-c2cd4dabbfb755b4",
+      "node:scout:odm-7d0bc056df68ae9e",
+      "node:scout:odm-7fb04376ff306653",
+      "node:scout:oalex-4c97841e6c9b823c",
+      "link:subject:science:astrophysics-exoplanets-cosmology|subject:sacred-geometry:platonic-solids-polyhedr-wikipedia|cross-corpus collision",
+      "link:subject:science:autonomic-arousal|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision"
     ],
-    "note": "21 real change(s) since the previous snapshot.",
+    "note": "11 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
