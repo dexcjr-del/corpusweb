@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T20:00:17Z",
-  "generated_at_et": "2026-12-30 3:00 PM ET",
+  "generated_at_utc": "2026-12-30T20:30:24Z",
+  "generated_at_et": "2026-12-30 3:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -417,7 +417,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1794
+          "value": 1795
         }
       ],
       "candidates_targeted": 4207
@@ -478,7 +478,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 2103
+          "value": 2105
         }
       ],
       "candidates_targeted": 5323
@@ -516,7 +516,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1030
+          "value": 1031
         }
       ],
       "candidates_targeted": 3309
@@ -113648,16 +113648,16 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15955,
-      "cells": 1462,
-      "links": 5109,
-      "cross_links": 5015,
+      "nodes": 15959,
+      "cells": 1466,
+      "links": 5117,
+      "cross_links": 5023,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5011
+        "CANDIDATE": 5019
       },
       "by_corpus": {
         "silas": 222,
@@ -113670,12 +113670,12 @@
         "paranormal": 249,
         "high-strangeness": 941,
         "conspiracy": 85,
-        "religion": 1794,
+        "religion": 1795,
         "occult": 1476,
         "consciousness": 963,
-        "ancient-history": 2103,
+        "ancient-history": 2105,
         "uap-strangeness": 556,
-        "apocrypha-myth": 1030,
+        "apocrypha-myth": 1031,
         "sacred-geometry": 477,
         "deep-history": 743
       }
@@ -143929,7 +143929,8 @@
           "subject:religion:pentecostal-hermeneutics",
           "subject:religion:prophetic-power",
           "subject:religion:the-samaritan-targum",
-          "subject:religion:renan"
+          "subject:religion:renan",
+          "subject:religion:sartre"
         ]
       },
       {
@@ -144465,6 +144466,8 @@
           "subject:ancient-history:templars",
           "subject:ancient-history:phases",
           "subject:ancient-history:president-andrew-johnson",
+          "subject:ancient-history:comparison",
+          "subject:ancient-history:seed",
           "scout:oalex-ac5e4b29bda173a8",
           "scout:oalex-f33638ec802e101e",
           "scout:odm-264488694f312a70",
@@ -144701,7 +144704,8 @@
           "subject:apocrypha-myth:codex-alexandrinus",
           "subject:apocrypha-myth:eddic",
           "subject:apocrypha-myth:snorri-sturluson",
-          "subject:apocrypha-myth:the-lost-tale"
+          "subject:apocrypha-myth:the-lost-tale",
+          "subject:apocrypha-myth:ficino"
         ]
       },
       {
@@ -189074,6 +189078,42 @@
         "parent": "music",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:music:warner-bros"
+      },
+      {
+        "id": "subject:ancient-history:comparison",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Comparison",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:comparison"
+      },
+      {
+        "id": "subject:apocrypha-myth:ficino",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Ficino",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:ficino"
+      },
+      {
+        "id": "subject:ancient-history:seed",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Seed",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:seed"
+      },
+      {
+        "id": "subject:religion:sartre",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "Sartre",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:sartre"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -342980,12 +343020,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:62877919b5be167c",
-          "corpus_web.db · web_scout_facts · odm-78cc9915db6e362a"
+          "corpus_web.db · web_scout_facts · odm-78cc9915db6e362a",
+          "corpus_web.db · web_scout_facts · odm-ebc55c48c54994ae"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2069",
@@ -372738,13 +372779,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6158bab3a25715e1",
           "corpus_web.db · web_scout_facts · oalex-2b21bceb8273fc15",
-          "corpus_web.db · web_scout_facts · oalex-aa3f94314327259e"
+          "corpus_web.db · web_scout_facts · oalex-aa3f94314327259e",
+          "corpus_web.db · web_scout_facts · odm-2fe884389fb452b7"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4006",
@@ -387886,12 +387928,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5dfe3dfb5f9a91a6",
-          "corpus_web.db · web_scout_facts · orfree-b289f7d69841334c"
+          "corpus_web.db · web_scout_facts · orfree-b289f7d69841334c",
+          "corpus_web.db · web_scout_facts · odm-19ca181ea3c12131",
+          "corpus_web.db · web_scout_facts · odm-a335d2a306882b9c"
         ],
-        "fact_count": 1
+        "fact_count": 3
       },
       {
         "id": "L5106",
@@ -389517,6 +389561,126 @@
           "corpus_web.db · web_scout_facts · odm-4bcb9494c2310fe8"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5213",
+        "a": "subject:ancient-history:comparison",
+        "b": "subject:deep-history:peer-reviewed-peer-reproduced",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f24e789ebdd1c010",
+          "corpus_web.db · web_scout_facts · odm-697a6abf47a513c3"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5214",
+        "a": "subject:apocrypha-myth:ficino",
+        "b": "subject:occult:wikidata-p527-includes-nephi",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d203231bae506473",
+          "corpus_web.db · web_scout_facts · odm-b887b3385e9ba0b1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5215",
+        "a": "subject:consciousness:neuroscience-perception-brain",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:79a59f5df138e77c",
+          "corpus_web.db · web_scout_facts · odm-c04eea614fd264ef"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5216",
+        "a": "subject:ancient-history:the-copper-scroll",
+        "b": "subject:religion:dead-sea-scrolls-qumran",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:42a9ced35b67d6ee",
+          "corpus_web.db · web_scout_facts · odm-db96f160f038b43d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5217",
+        "a": "subject:apocrypha-myth:classical-norse-celtic-myth",
+        "b": "subject:religion:the-corpus-hermeticum-centuries",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3dfb3f4573728df9",
+          "corpus_web.db · web_scout_facts · odm-eef77490bf0a91c1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5218",
+        "a": "subject:ancient-history:seed",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:538f95c6e441a3df",
+          "corpus_web.db · web_scout_facts · oalex-085ad8404e5018fa"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5219",
+        "a": "subject:religion:sartre",
+        "b": "history",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:867e7568e0bddf19",
+          "corpus_web.db · web_scout_facts · odm-146488f44b977a05"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5220",
+        "a": "subject:apocrypha-myth:flood-creation-myths",
+        "b": "subject:ancient-history:the-old-norse-large-scale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8131bcda9472fe90",
+          "corpus_web.db · web_scout_facts · odm-5c3638521ec0d4df"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -389631,16 +389795,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7268,
+    "subjects": 7272,
     "micro_corpora": 1365,
     "sub_corpora": 359,
     "micro_corpora_promoted": 1681,
     "sub_corpora_spawned": 344,
     "topic_splits": 787,
-    "cross_corpus_edges": 5155,
-    "cross_corpus_edges_candidate": 5147,
+    "cross_corpus_edges": 5163,
+    "cross_corpus_edges_candidate": 5155,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T19:50:41Z"
+    "last_growth_at": "2026-12-30T20:20:41Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389649,59 +389813,67 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8786,
+    "living_doctrine_nodes_added": 8790,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5090,
+    "living_collision_links_added": 5098,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 3:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 2:30 PM ET",
-    "next_scheduled_et": "2026-12-30 3:30 PM ET",
+    "last_pulse_et": "2026-12-30 3:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 3:00 PM ET",
+    "next_scheduled_et": "2026-12-30 4:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 10,
-      "new_sub_nodes": 3,
+      "new_bridges": 8,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 13,
-      "new_subjects": 3,
+      "total_changes": 12,
+      "new_subjects": 4,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 10
+      "cross_corpus_edges": 8
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:the-lost-tale",
-        "label": "The Lost Tale",
+        "id": "node:subject:ancient-history:comparison",
+        "label": "Comparison",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:high-strangeness:heresy",
-        "label": "Heresy",
+        "id": "node:subject:apocrypha-myth:ficino",
+        "label": "Ficino",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:music:warner-bros",
-        "label": "Warner Bros",
+        "id": "node:subject:ancient-history:seed",
+        "label": "Seed",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:sartre",
+        "label": "Sartre",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:cinema-tv-mythic-storyte-film|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:ancient-history:comparison|subject:deep-history:peer-reviewed-peer-reproduced|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389709,7 +389881,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:sundaland|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:ficino|subject:occult:wikidata-p527-includes-nephi|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389717,7 +389889,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:consciousness:neuroscience-perception-brain|subject:religion:the-ouroboros|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389725,7 +389897,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:helena-blavatsky|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:ancient-history:the-copper-scroll|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389733,7 +389905,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:island|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389741,7 +389913,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-lost-continent|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "id": "link:subject:ancient-history:seed|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389749,7 +389921,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:high-strangeness:the-confessional|cross-corpus collision",
+        "id": "link:subject:religion:sartre|history|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389757,44 +389929,27 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:heresy|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:gobekli-tepe-megaliths|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:warner-bros|subject:sigil:music-candidate|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:flood-creation-myths|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:apocrypha-myth:the-lost-tale",
-      "node:subject:high-strangeness:heresy",
-      "node:subject:music:warner-bros",
-      "link:subject:sigil:cinema-tv-mythic-storyte-film|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:ancient-history:sundaland|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:ancient-history:helena-blavatsky|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:high-strangeness:island|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:ancient-history:the-lost-continent|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:high-strangeness:the-confessional|cross-corpus collision",
-      "link:subject:high-strangeness:heresy|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-      "link:subject:deep-history:gobekli-tepe-megaliths|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-      "link:subject:music:warner-bros|subject:sigil:music-candidate|cross-corpus collision"
+      "node:subject:ancient-history:comparison",
+      "node:subject:apocrypha-myth:ficino",
+      "node:subject:ancient-history:seed",
+      "node:subject:religion:sartre",
+      "link:subject:ancient-history:comparison|subject:deep-history:peer-reviewed-peer-reproduced|cross-corpus collision",
+      "link:subject:apocrypha-myth:ficino|subject:occult:wikidata-p527-includes-nephi|cross-corpus collision",
+      "link:subject:consciousness:neuroscience-perception-brain|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:ancient-history:the-copper-scroll|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision",
+      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
+      "link:subject:ancient-history:seed|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:religion:sartre|history|cross-corpus collision",
+      "link:subject:apocrypha-myth:flood-creation-myths|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision"
     ],
-    "note": "13 real change(s) since the previous snapshot.",
+    "note": "12 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
