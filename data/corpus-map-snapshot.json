@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T16:30:31Z",
-  "generated_at_et": "2026-12-30 11:30 AM ET",
+  "generated_at_utc": "2026-12-30T17:00:22Z",
+  "generated_at_et": "2026-12-30 12:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "a8ec84992718bfa2a073f8176f134c890ff58ba8eb39dbb42d191a0a513e8224",
+    "corpus_web.db": "6dbe170b405dfc310fb35ec57d0d49780e9a2600ec08a5bd2797d470f3949aaf",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -178,7 +178,7 @@
         "reported": 12
       },
       "bridge_count": 4,
-      "candidates_targeted": 1252
+      "candidates_targeted": 1256
     },
     {
       "id": "music",
@@ -413,11 +413,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1463
+          "value": 1464
         },
         {
           "label": "Drill-down nodes",
-          "value": 1791
+          "value": 1793
         }
       ],
       "candidates_targeted": 4207
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1104
+          "value": 1105
         },
         {
           "label": "Drill-down nodes",
-          "value": 1474
+          "value": 1475
         }
       ],
       "candidates_targeted": 3022
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 768
+          "value": 773
         },
         {
           "label": "Drill-down nodes",
-          "value": 956
+          "value": 961
         }
       ],
       "candidates_targeted": 3192
@@ -512,11 +512,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 841
+          "value": 842
         },
         {
           "label": "Drill-down nodes",
-          "value": 1028
+          "value": 1029
         }
       ],
       "candidates_targeted": 3309
@@ -550,11 +550,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 510
+          "value": 511
         },
         {
           "label": "Drill-down nodes",
-          "value": 741
+          "value": 742
         }
       ],
       "candidates_targeted": 2010
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 36104,
-    "web_candidates_ungraded": 10776,
+    "web_candidates_total": 36108,
+    "web_candidates_ungraded": 10476,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8318,
       "openalex_biblical_science": 1165,
       "openrouter_free_intake": 8039,
-      "oracle_discovery_mission": 18348,
+      "oracle_discovery_mission": 18352,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1764,7 +1764,7 @@
       "sigil": 1515,
       "science": 1619,
       "silas": 38,
-      "half-life": 1252,
+      "half-life": 1256,
       "religion": 4207,
       "occult": 3022,
       "technology": 4,
@@ -1785,9 +1785,9 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2912
     },
-    "web_candidates_latest_ingest_utc": "2026-12-30T16:20:00Z",
-    "web_scout_facts_total": 11085,
-    "web_scout_facts_graded": 11084,
+    "web_candidates_latest_ingest_utc": "2026-12-30T16:45:11Z",
+    "web_scout_facts_total": 11095,
+    "web_scout_facts_graded": 11094,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -113227,9 +113227,149 @@
       "graded_at": "2026-12-30T15:51:48Z",
       "status": "graded",
       "url": "https://doi.org/10.1073/pnas.1504236112"
+    },
+    {
+      "id": "odm-d2bebad9d91a481f",
+      "title": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+    },
+    {
+      "id": "odm-e4b304d74f3f3492",
+      "title": "Judicial Procedure as Countermagic in Malleus Maleficarum",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
+    },
+    {
+      "id": "odm-c52f4a4bbb5a7fcb",
+      "title": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+    },
+    {
+      "id": "odm-86dadd080f411df5",
+      "title": "Self-Organized Criticality and Quantum Coherence in Tubulin Networks Under the Orch-OR Theory",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.20944/preprints202504.2176.v1"
+    },
+    {
+      "id": "odm-f479691af664ebc6",
+      "title": "The Samaritan Targum of the Pentateuch: A Critical Edition. Part I, Genesis, Exodus",
+      "target_corpus": "religion",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.2307/3261046"
+    },
+    {
+      "id": "odm-8af4f01ef3648dbe",
+      "title": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
+      "target_corpus": "deep-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199541140.003.0002"
+    },
+    {
+      "id": "odm-c3c64f62c740851a",
+      "title": "Quantum coherence and decoherence in a superconducting single-electron transistor",
+      "target_corpus": "science",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:31:48Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1016/b978-044450091-5/50047-6"
+    },
+    {
+      "id": "odm-0e05c74c7f485744",
+      "title": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:52:04Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1038/npre.2009.3860.1"
+    },
+    {
+      "id": "odm-3a430bf10ef4f298",
+      "title": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:52:04Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1038/npre.2009.3860.1"
+    },
+    {
+      "id": "odm-7350bbf98432e52f",
+      "title": "Inanna's Descent to the Underworld",
+      "target_corpus": "apocrypha-myth",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T16:52:04Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9781315700618-598"
     }
   ],
   "recent_candidates": [
+    {
+      "id": "odm-ab62832b55815232",
+      "title": "NgAgo",
+      "url": "https://en.wikipedia.org/wiki/NgAgo",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T16:45:11Z"
+    },
+    {
+      "id": "odm-a78ec7e8575a46af",
+      "title": "Angelika Brandt",
+      "url": "https://en.wikipedia.org/wiki/Angelika_Brandt",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T16:45:11Z"
+    },
+    {
+      "id": "odm-64d88f18a768522a",
+      "title": "[PEER REVIEWED] Hot alkaline lysis gDNA extraction from formalin-fixed archival tissues v2",
+      "url": "https://doi.org/10.17504/protocols.io.yxmvm32p6l3p/v3",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T16:45:11Z"
+    },
+    {
+      "id": "odm-eb940cc3b07a9b90",
+      "title": "Proposal: Betting Reviewed vs. Peer Reviewed",
+      "url": "https://doi.org/10.55277/researchhub.9xz0hbiw",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "half-life",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T16:45:11Z"
+    },
     {
       "id": "odm-d9a56ad8716e8854",
       "title": "Science and the Catholic Church",
@@ -113408,20 +113548,20 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15930,
-      "cells": 1454,
-      "links": 5087,
-      "cross_links": 4993,
+      "nodes": 15941,
+      "cells": 1455,
+      "links": 5090,
+      "cross_links": 4996,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4989
+        "CANDIDATE": 4992
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1085,
+        "science": 1086,
         "history": 500,
         "music": 1942,
         "sigil": 946,
@@ -113430,14 +113570,14 @@
         "paranormal": 249,
         "high-strangeness": 939,
         "conspiracy": 85,
-        "religion": 1791,
-        "occult": 1474,
-        "consciousness": 956,
+        "religion": 1793,
+        "occult": 1475,
+        "consciousness": 961,
         "ancient-history": 2101,
         "uap-strangeness": 556,
-        "apocrypha-myth": 1028,
+        "apocrypha-myth": 1029,
         "sacred-geometry": 477,
-        "deep-history": 741
+        "deep-history": 742
       }
     },
     "nodes": [
@@ -143683,7 +143823,8 @@
           "subject:religion:religious",
           "subject:religion:indra-nooyi",
           "subject:religion:pentecostal-hermeneutics",
-          "subject:religion:prophetic-power"
+          "subject:religion:prophetic-power",
+          "subject:religion:the-samaritan-targum"
         ]
       },
       {
@@ -143933,7 +144074,9 @@
           "subject:consciousness:ask-alice",
           "subject:consciousness:big-five",
           "subject:consciousness:donald-trump",
-          "subject:consciousness:salt-lake-temple"
+          "subject:consciousness:salt-lake-temple",
+          "scout:odm-0e05c74c7f485744",
+          "scout:odm-3a430bf10ef4f298"
         ]
       },
       {
@@ -144453,7 +144596,8 @@
           "subject:apocrypha-myth:codex-alexandrinus",
           "subject:apocrypha-myth:eddic",
           "subject:apocrypha-myth:chapter",
-          "subject:apocrypha-myth:snorri-sturluson"
+          "subject:apocrypha-myth:snorri-sturluson",
+          "scout:odm-7350bbf98432e52f"
         ]
       },
       {
@@ -148566,7 +148710,10 @@
           "scout:orfree-5d87cbfd3f4ac94b",
           "scout:orfree-c9a7502861292de8",
           "scout:orfree-9281d6983ab0e68a",
-          "scout:odm-64a9aa494f6a870e"
+          "scout:odm-64a9aa494f6a870e",
+          "scout:odm-d2bebad9d91a481f",
+          "scout:odm-c52f4a4bbb5a7fcb",
+          "scout:odm-86dadd080f411df5"
         ]
       },
       {
@@ -149275,7 +149422,8 @@
           "scout:orfree-714da06f4388e0cc",
           "scout:odm-de2a19ed748fbb91",
           "scout:odm-c9b3f1464c58e55f",
-          "scout:odm-3737e479bf37c3dd"
+          "scout:odm-3737e479bf37c3dd",
+          "scout:odm-c3c64f62c740851a"
         ]
       },
       {
@@ -152433,7 +152581,8 @@
           "scout:odm-26d07c51dd64a03a",
           "scout:odm-38b47e9d7aa1528e",
           "scout:odm-992545155f985ec7",
-          "scout:odm-f2fb8d565a066527"
+          "scout:odm-f2fb8d565a066527",
+          "scout:odm-e4b304d74f3f3492"
         ]
       },
       {
@@ -155032,7 +155181,8 @@
           "scout:odm-411de052213c5464",
           "scout:odm-0b2f88ea883b2fc0",
           "scout:odm-b887d630724c32af",
-          "scout:odm-889b0b483f60a388"
+          "scout:odm-889b0b483f60a388",
+          "scout:odm-8af4f01ef3648dbe"
         ]
       },
       {
@@ -188726,6 +188876,18 @@
         ]
       },
       {
+        "id": "subject:religion:the-samaritan-targum",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "The Samaritan Targum",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-samaritan-targum",
+        "children": [
+          "scout:odm-f479691af664ebc6"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -197172,6 +197334,61 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-b7ff2f5a04576b5c",
         "url": "https://doi.org/10.22215/etd/2014-10410"
+      },
+      {
+        "id": "scout:odm-d2bebad9d91a481f",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-d2bebad9d91a481f",
+        "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+      },
+      {
+        "id": "scout:odm-c52f4a4bbb5a7fcb",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c52f4a4bbb5a7fcb",
+        "url": "https://doi.org/10.14704/nq.2009.7.4.261"
+      },
+      {
+        "id": "scout:odm-86dadd080f411df5",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Self-Organized Criticality and Quantum Coherence in Tubulin Networks Under the Orch-OR Theory",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-86dadd080f411df5",
+        "url": "https://doi.org/10.20944/preprints202504.2176.v1"
+      },
+      {
+        "id": "scout:odm-0e05c74c7f485744",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-0e05c74c7f485744",
+        "url": "https://doi.org/10.1038/npre.2009.3860.1"
+      },
+      {
+        "id": "scout:odm-3a430bf10ef4f298",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-3a430bf10ef4f298",
+        "url": "https://doi.org/10.1038/npre.2009.3860.1"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -206425,6 +206642,17 @@
         "url": "https://doi.org/10.1111/j.1748-0922.2008.00244_6.x"
       },
       {
+        "id": "scout:odm-7350bbf98432e52f",
+        "corpus": "apocrypha-myth",
+        "kind": "scout-fact",
+        "name": "Inanna's Descent to the Underworld",
+        "parent": "apocrypha-myth",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-7350bbf98432e52f",
+        "url": "https://doi.org/10.4324/9781315700618-598"
+      },
+      {
         "id": "scout:orfree-31ba46bc2d30bd2c",
         "corpus": "deep-history",
         "kind": "scout-fact",
@@ -212033,6 +212261,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-36423b6b9dcc16d3",
         "url": "https://doi.org/10.1130/g25467a.1"
+      },
+      {
+        "id": "scout:odm-8af4f01ef3648dbe",
+        "corpus": "deep-history",
+        "kind": "scout-fact",
+        "name": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
+        "parent": "subject:deep-history:younger-dryas-paleoclimate",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-8af4f01ef3648dbe",
+        "url": "https://doi.org/10.1093/acprof:oso/9780199541140.003.0002"
       },
       {
         "id": "scout:orfree-de6a1e96e312ef8b",
@@ -233219,6 +233458,17 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2a16822a562da983",
         "url": "https://doi.org/10.1080/14755610.2013.841269"
+      },
+      {
+        "id": "scout:odm-f479691af664ebc6",
+        "corpus": "religion",
+        "kind": "scout-fact",
+        "name": "The Samaritan Targum of the Pentateuch: A Critical Edition. Part I, Genesis, Exodus",
+        "parent": "subject:religion:the-samaritan-targum",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f479691af664ebc6",
+        "url": "https://doi.org/10.2307/3261046"
       },
       {
         "id": "scout:orfree-5074431e744f83ae",
@@ -259214,6 +259464,17 @@
         "url": "https://doi.org/10.3403/30213999u"
       },
       {
+        "id": "scout:odm-c3c64f62c740851a",
+        "corpus": "science",
+        "kind": "scout-fact",
+        "name": "Quantum coherence and decoherence in a superconducting single-electron transistor",
+        "parent": "subject:science:quantum-physics-mechanics",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-c3c64f62c740851a",
+        "url": "https://doi.org/10.1016/b978-044450091-5/50047-6"
+      },
+      {
         "id": "scout:orfree-f318df48fe8b0414",
         "corpus": "sigil",
         "kind": "scout-fact",
@@ -278285,6 +278546,17 @@
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f2fb8d565a066527",
+        "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
+      },
+      {
+        "id": "scout:odm-e4b304d74f3f3492",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "Judicial Procedure as Countermagic in Malleus Maleficarum",
+        "parent": "subject:occult:witchcraft-folk-magic",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-e4b304d74f3f3492",
         "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
       },
       {
@@ -330778,7 +331050,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:96be27d5bf066edb",
           "corpus_web.db · web_scout_facts · orfree-a2be7678c6f82a48",
@@ -330787,7 +331059,7 @@
           "corpus_web.db · web_scout_facts · orfree-73425020e89f6a4a",
           "corpus_web.db · web_scout_facts · orfree-f3a2c939abf423fe"
         ],
-        "fact_count": 10
+        "fact_count": 11
       },
       {
         "id": "L1325",
@@ -349764,7 +350036,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 24 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:903f9a1e83551f02",
           "corpus_web.db · web_scout_facts · odm-93e336bdf74d02fd",
@@ -349773,7 +350045,7 @@
           "corpus_web.db · web_scout_facts · orfree-24e08d24835d08a9",
           "corpus_web.db · web_scout_facts · orfree-8c3670a83cf9eef9"
         ],
-        "fact_count": 24
+        "fact_count": 25
       },
       {
         "id": "L2542",
@@ -388655,6 +388927,51 @@
           "corpus_web.db · web_scout_facts · odm-7d0bc056df68ae9e"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5191",
+        "a": "subject:ancient-history:the-book-chapter-documents",
+        "b": "subject:religion:the-samaritan-targum",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:18768e88c0b1f506",
+          "corpus_web.db · web_scout_facts · odm-7d0bc056df68ae9e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5192",
+        "a": "subject:deep-history:younger-dryas-paleoclimate",
+        "b": "subject:ancient-history:iberian-peninsula",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a3f8a1a8ca1b08a7",
+          "corpus_web.db · web_scout_facts · odm-8af4f01ef3648dbe"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5193",
+        "a": "subject:religion:the-samaritan-targum",
+        "b": "subject:ancient-history:the-piri-reis",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:dcb539c7808b466d",
+          "corpus_web.db · web_scout_facts · odm-f479691af664ebc6"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -388769,16 +389086,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7260,
+    "subjects": 7261,
     "micro_corpora": 1364,
     "sub_corpora": 359,
     "micro_corpora_promoted": 1680,
     "sub_corpora_spawned": 344,
     "topic_splits": 787,
-    "cross_corpus_edges": 5133,
-    "cross_corpus_edges_candidate": 5125,
+    "cross_corpus_edges": 5136,
+    "cross_corpus_edges_candidate": 5128,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T16:30:28Z"
+    "last_growth_at": "2026-12-30T16:50:33Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -388787,51 +389104,123 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8777,
-    "graded_scout_fact_nodes_added": 11060,
-    "graded_scout_fact_nodes_nested": 11053,
-    "living_collision_links_added": 5068,
+    "living_doctrine_nodes_added": 8778,
+    "graded_scout_fact_nodes_added": 11070,
+    "graded_scout_fact_nodes_nested": 11060,
+    "living_collision_links_added": 5071,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 11:30 AM ET",
-    "previous_snapshot_et": "2026-12-30 11:00 AM ET",
-    "next_scheduled_et": "2026-12-30 12:00 PM ET",
+    "last_pulse_et": "2026-12-30 12:00 PM ET",
+    "previous_snapshot_et": "2026-12-30 11:30 AM ET",
+    "next_scheduled_et": "2026-12-30 12:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 28,
-      "new_sub_nodes": 2,
+      "new_bridges": 3,
+      "new_sub_nodes": 11,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 31,
+      "total_changes": 15,
       "new_subjects": 1,
-      "micro_corpora_promoted": 2,
-      "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 28
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 3
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-book-chapter-candidate",
-        "label": "The Book: Chapter: Candidate",
+        "id": "node:subject:religion:the-samaritan-targum",
+        "label": "The Samaritan Targum",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-book-chapter-documents",
-        "label": "The Book: Chapter: Documents",
+        "id": "node:scout:odm-d2bebad9d91a481f",
+        "label": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-c52f4a4bbb5a7fcb",
+        "label": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-86dadd080f411df5",
+        "label": "Self-Organized Criticality and Quantum Coherence in Tubulin Networks Under the Orch-OR Theory",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-0e05c74c7f485744",
+        "label": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-3a430bf10ef4f298",
+        "label": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-7350bbf98432e52f",
+        "label": "Inanna's Descent to the Underworld",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-8af4f01ef3648dbe",
+        "label": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-f479691af664ebc6",
+        "label": "The Samaritan Targum of the Pentateuch: A Critical Edition. Part I, Genesis, Exodus",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-c3c64f62c740851a",
+        "label": "Quantum coherence and decoherence in a superconducting single-electron transistor",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:scout:odm-e4b304d74f3f3492",
+        "label": "Judicial Procedure as Countermagic in Malleus Maleficarum",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:occult:ceremonial-magic-grimoir-book|subject:ancient-history:the-book-enoch|cross-corpus collision",
+        "id": "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-samaritan-targum|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -388839,7 +389228,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|subject:ancient-history:the-book-enoch|cross-corpus collision",
+        "id": "link:subject:deep-history:younger-dryas-paleoclimate|subject:ancient-history:iberian-peninsula|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -388847,207 +389236,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:egyptian-religion-afterl-aleister|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:pseudepigrapha-extracano-book|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:ceremonial-magic-grimoir-thelema|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:flood-creation-cosmogeni-epic|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:wikipedia-bridge-joseph-smith|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:egyptian-religion-afterlife|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:witchcraft-folk-magic|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:john-michell|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:chariots|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:the-ouroboros|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-historical-vedic-can-discusses|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-doctrine|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:the-confessional|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:sacred-ritual-comparative|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:haytham|subject:ancient-history:the-book-enoch|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:ascensiones|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:high-strangeness:deum|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:sacred-chant-ritual-music|subject:religion:the-old-testament|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:religion:the-samaritan-targum|subject:ancient-history:the-piri-reis|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389057,43 +389246,27 @@
         "kind": "counter",
         "id": "counter:web_candidates",
         "label": "web_candidates",
-        "from": 36012,
-        "to": 36104
+        "from": 36104,
+        "to": 36108
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:the-book-chapter-candidate",
-      "node:subject:ancient-history:the-book-chapter-documents",
-      "link:subject:occult:ceremonial-magic-grimoir-book|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:apocrypha-myth:book-of-enoch-watchers-a-apocryphal|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:religion:egyptian-religion-afterl-aleister|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:apocrypha-myth:pseudepigrapha-extracano-book|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoir-thelema|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:apocrypha-myth:flood-creation-cosmogeni-epic|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:occult:wikipedia-bridge-joseph-smith|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:religion:egyptian-religion-afterlife|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:occult:ceremonial-magic-grimoires|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:sacred-geometry:john-michell|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:sigil:chariots|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:apocrypha-myth:the-ouroboros|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-historical-vedic-can-discusses|cross-corpus collision",
-      "link:subject:religion:the-doctrine|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:religion:mesopotamian-near-east-religion|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-book-aleister-claiming|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:high-strangeness:the-confessional|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-      "link:subject:science:haytham|subject:ancient-history:the-book-enoch|cross-corpus collision",
-      "link:subject:high-strangeness:ascensiones|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:high-strangeness:deum|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|subject:religion:the-old-testament|cross-corpus collision",
-      "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-ouroboros|cross-corpus collision"
+      "node:subject:religion:the-samaritan-targum",
+      "node:scout:odm-d2bebad9d91a481f",
+      "node:scout:odm-c52f4a4bbb5a7fcb",
+      "node:scout:odm-86dadd080f411df5",
+      "node:scout:odm-0e05c74c7f485744",
+      "node:scout:odm-3a430bf10ef4f298",
+      "node:scout:odm-7350bbf98432e52f",
+      "node:scout:odm-8af4f01ef3648dbe",
+      "node:scout:odm-f479691af664ebc6",
+      "node:scout:odm-c3c64f62c740851a",
+      "node:scout:odm-e4b304d74f3f3492",
+      "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-samaritan-targum|cross-corpus collision",
+      "link:subject:deep-history:younger-dryas-paleoclimate|subject:ancient-history:iberian-peninsula|cross-corpus collision",
+      "link:subject:religion:the-samaritan-targum|subject:ancient-history:the-piri-reis|cross-corpus collision"
     ],
-    "note": "31 real change(s) since the previous snapshot.",
+    "note": "15 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
