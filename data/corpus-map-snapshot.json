@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-29T17:30:28Z",
-  "generated_at_et": "2026-12-29 12:30 PM ET",
+  "generated_at_utc": "2026-12-30T00:00:13Z",
+  "generated_at_et": "2026-12-29 7:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "516670f3243aa7000ae956dd6296b2494f7046c34f08715cb8d10e44b29be207",
@@ -385648,7 +385648,7 @@
     "cross_corpus_edges": 5059,
     "cross_corpus_edges_candidate": 5051,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-29T17:21:07Z"
+    "last_growth_at": "2026-12-29T23:59:24Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -385664,199 +385664,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-29 12:30 PM ET",
-    "previous_snapshot_et": "2026-12-29 12:00 PM ET",
-    "next_scheduled_et": "2026-12-29 1:00 PM ET",
+    "last_pulse_et": "2026-12-29 7:00 PM ET",
+    "previous_snapshot_et": "2026-12-29 12:30 PM ET",
+    "next_scheduled_et": "2026-12-29 7:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 15,
-      "new_sub_nodes": 4,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 19,
-      "new_subjects": 2,
-      "micro_corpora_promoted": 5,
-      "sub_corpora_spawned": 2,
-      "topic_splits": 4,
-      "cross_corpus_edges": 15
+      "total_changes": 0,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-fama-fraternitatis-c-rosicrucian",
-        "label": "The Fama Fraternitatis: Christian: Rosicrucian",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:the-fama-fraternitatis-c-monas",
-        "label": "The Fama Fraternitatis: Christian: Monas",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:music-candidate",
-        "label": "Music: Candidate",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:music-examines",
-        "label": "Music: Examines",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-in-ro-track|subject:sigil:music-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:music-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|subject:occult:the-eye|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-c-monas|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:music-examines|subject:ancient-history:the-piri-reis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:music-candidate|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:music-examines|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|subject:music:the-samaveda|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-old-testament|apocrypha-myth|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|occult|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:high-strangeness:one-america-news|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-c-rosicrucian|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:music-examines|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:mesoamerica-andes-americas|subject:science:radiocarbon-dating|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "node:subject:deep-history:the-fama-fraternitatis-c-rosicrucian",
-      "node:subject:deep-history:the-fama-fraternitatis-c-monas",
-      "node:subject:sigil:music-candidate",
-      "node:subject:sigil:music-examines",
-      "link:subject:music:esoteric-symbolism-in-ro-track|subject:sigil:music-candidate|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:music-candidate|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:deep-history:the-fama-fraternitatis-w-christian|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-c-monas|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
-      "link:subject:sigil:music-examines|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:music-candidate|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:music-examines|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:religion:the-old-testament|apocrypha-myth|cross-corpus collision",
-      "link:subject:deep-history:the-fama-fraternitatis-c-rosicrucian|occult|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:high-strangeness:one-america-news|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:deep-history:the-fama-fraternitatis-c-rosicrucian|cross-corpus collision",
-      "link:subject:sigil:music-examines|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
-      "link:subject:ancient-history:mesoamerica-andes-americas|subject:science:radiocarbon-dating|cross-corpus collision"
-    ],
-    "note": "19 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
