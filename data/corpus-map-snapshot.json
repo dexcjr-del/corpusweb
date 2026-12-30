@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T18:00:23Z",
-  "generated_at_et": "2026-12-30 1:00 PM ET",
+  "generated_at_utc": "2026-12-30T18:30:09Z",
+  "generated_at_et": "2026-12-30 1:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -349540,7 +349540,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 107 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 108 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5a5652b913e9f59b",
           "corpus_web.db · web_scout_facts · orfree-30161b8c01ea1649",
@@ -349549,7 +349549,7 @@
           "corpus_web.db · web_scout_facts · orfree-240d3fb827911dc0",
           "corpus_web.db · web_scout_facts · orfree-6be831f3082f771e"
         ],
-        "fact_count": 107
+        "fact_count": 108
       },
       {
         "id": "L2499",
@@ -356919,7 +356919,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:589a111e552b36ad",
           "corpus_web.db · web_scout_facts · oalex-ec932a230301a0d6",
@@ -356928,7 +356928,7 @@
           "corpus_web.db · web_scout_facts · oalex-57987a8019b22f9f",
           "corpus_web.db · web_scout_facts · oalex-6a9a60a23d33548f"
         ],
-        "fact_count": 12
+        "fact_count": 13
       },
       {
         "id": "L2978",
@@ -389309,7 +389309,7 @@
     "cross_corpus_edges": 5138,
     "cross_corpus_edges_candidate": 5130,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T17:50:36Z"
+    "last_growth_at": "2026-12-30T18:20:36Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389325,63 +389325,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 1:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 12:30 PM ET",
-    "next_scheduled_et": "2026-12-30 1:30 PM ET",
+    "last_pulse_et": "2026-12-30 1:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 1:00 PM ET",
+    "next_scheduled_et": "2026-12-30 2:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 2,
-      "new_sub_nodes": 1,
+      "new_bridges": 0,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 4,
-      "new_subjects": 1,
+      "total_changes": 0,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 2
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:consciousness:indicators",
-        "label": "Indicators",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:indicators|subject:science:computing-ai-information-book|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-book-chapter-candidate|subject:apocrypha-myth:the-norse-battle|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 36108,
-        "to": 36115
-      }
-    ],
-    "changed_ids": [
-      "node:subject:consciousness:indicators",
-      "link:subject:consciousness:indicators|subject:science:computing-ai-information-book|cross-corpus collision",
-      "link:subject:ancient-history:the-book-chapter-candidate|subject:apocrypha-myth:the-norse-battle|cross-corpus collision"
-    ],
-    "note": "4 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
