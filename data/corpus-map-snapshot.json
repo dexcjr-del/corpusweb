@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T20:30:24Z",
-  "generated_at_et": "2026-12-30 3:30 PM ET",
+  "generated_at_utc": "2026-12-30T21:00:13Z",
+  "generated_at_et": "2026-12-30 4:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -459,7 +459,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 963
+          "value": 965
         }
       ],
       "candidates_targeted": 3192
@@ -478,7 +478,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 2105
+          "value": 2106
         }
       ],
       "candidates_targeted": 5323
@@ -113648,16 +113648,16 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15959,
-      "cells": 1466,
-      "links": 5117,
-      "cross_links": 5023,
+      "nodes": 15962,
+      "cells": 1467,
+      "links": 5125,
+      "cross_links": 5031,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5019
+        "CANDIDATE": 5027
       },
       "by_corpus": {
         "silas": 222,
@@ -113672,8 +113672,8 @@
         "conspiracy": 85,
         "religion": 1795,
         "occult": 1476,
-        "consciousness": 963,
-        "ancient-history": 2105,
+        "consciousness": 965,
+        "ancient-history": 2106,
         "uap-strangeness": 556,
         "apocrypha-myth": 1031,
         "sacred-geometry": 477,
@@ -144468,6 +144468,7 @@
           "subject:ancient-history:president-andrew-johnson",
           "subject:ancient-history:comparison",
           "subject:ancient-history:seed",
+          "subject:ancient-history:boudica",
           "scout:oalex-ac5e4b29bda173a8",
           "scout:oalex-f33638ec802e101e",
           "scout:odm-264488694f312a70",
@@ -157554,6 +157555,21 @@
         ]
       },
       {
+        "id": "subject:consciousness:meditation-contemplative-consciousness",
+        "corpus": "consciousness",
+        "kind": "sub_corpus",
+        "name": "Meditation & Contemplative Mind: Consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-mind",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:meditation-contemplative-consciousness",
+        "children": [
+          "subject:consciousness:meditation-contemplative-philosophy",
+          "subject:consciousness:meditation-contemplative-emergence",
+          "scout:orfree-c34cfb099b6305ae",
+          "scout:bcnd-29dd7f9c2e6fded3"
+        ]
+      },
+      {
         "id": "subject:religion:the-corpus-hermeticum",
         "corpus": "religion",
         "kind": "sub_corpus",
@@ -165312,24 +165328,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:ferdinand",
         "children": [
           "scout:orfree-e29beea621d322ee"
-        ]
-      },
-      {
-        "id": "subject:consciousness:meditation-contemplative-consciousness",
-        "corpus": "consciousness",
-        "kind": "micro_corpus",
-        "name": "Meditation & Contemplative Mind: Consciousness",
-        "parent": "subject:consciousness:meditation-contemplative-mind",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:meditation-contemplative-consciousness",
-        "children": [
-          "scout:orfree-c34cfb099b6305ae",
-          "scout:orfree-2cc3d268d3f1f9cb",
-          "scout:bcnd-29dd7f9c2e6fded3",
-          "scout:bcnd-d59d0df5fe2f35b8",
-          "scout:odm-d0de4f4f417814b4",
-          "scout:orfree-6dca52370f6c2825",
-          "scout:orfree-b42c39a4e4ee23b9"
         ]
       },
       {
@@ -175301,6 +175299,33 @@
         "children": [
           "scout:odm-202fc57390a8c8a6",
           "scout:odm-7d0bc056df68ae9e"
+        ]
+      },
+      {
+        "id": "subject:consciousness:meditation-contemplative-philosophy",
+        "corpus": "consciousness",
+        "kind": "micro_corpus",
+        "name": "Meditation & Contemplative Mind: Consciousness: Philosophy",
+        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:meditation-contemplative-philosophy",
+        "children": [
+          "scout:orfree-2cc3d268d3f1f9cb",
+          "scout:bcnd-d59d0df5fe2f35b8",
+          "scout:odm-d0de4f4f417814b4"
+        ]
+      },
+      {
+        "id": "subject:consciousness:meditation-contemplative-emergence",
+        "corpus": "consciousness",
+        "kind": "micro_corpus",
+        "name": "Meditation & Contemplative Mind: Consciousness: Emergence",
+        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:meditation-contemplative-emergence",
+        "children": [
+          "scout:orfree-6dca52370f6c2825",
+          "scout:orfree-b42c39a4e4ee23b9"
         ]
       },
       {
@@ -189116,6 +189141,15 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:sartre"
       },
       {
+        "id": "subject:ancient-history:boudica",
+        "corpus": "ancient-history",
+        "kind": "topic",
+        "name": "Boudica",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:boudica"
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -190209,7 +190243,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "René Descartes' 'Meditations on First Philosophy' (1641) established mind-body dualism, a foundational concept in consciousness studies that separates mental substance from physica",
-        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-philosophy",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-2cc3d268d3f1f9cb",
@@ -191331,7 +191365,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Electromagnetic theories of consciousness' links to 'Philosophy of mind'",
-        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-philosophy",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-d59d0df5fe2f35b8",
@@ -191936,7 +191970,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Mind in Eastern philosophy",
-        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-philosophy",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-d0de4f4f417814b4",
@@ -193014,7 +193048,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "The paper on morphomes, models, emergence and the mind connects linguistic morphology to theories of consciousness and emergence, linking consciousness studies to structural lingui",
-        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-emergence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-6dca52370f6c2825",
@@ -193223,7 +193257,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "The article \"The Emergence of the Modern Mind: An Evolutionary Perspective on Aesthetic Experience\" links consciousness to music by examining aesthetic experience as an evolved cog",
-        "parent": "subject:consciousness:meditation-contemplative-consciousness",
+        "parent": "subject:consciousness:meditation-contemplative-emergence",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-b42c39a4e4ee23b9",
@@ -328711,7 +328745,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 44 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 45 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ad17448c402ce0ec",
           "corpus_web.db · web_scout_facts · orfree-d9355933f5e0fde9",
@@ -328720,7 +328754,7 @@
           "corpus_web.db · web_scout_facts · orfree-7af95673f0e3aa4d",
           "corpus_web.db · web_scout_facts · orfree-1afb4f7a3a6500ef"
         ],
-        "fact_count": 44
+        "fact_count": 45
       },
       {
         "id": "L1156",
@@ -334674,12 +334708,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:544f92a451e190f1",
-          "corpus_web.db · web_scout_facts · oalex-2ed750ce8e473a1f"
+          "corpus_web.db · web_scout_facts · oalex-2ed750ce8e473a1f",
+          "corpus_web.db · web_scout_facts · odm-35af0a2537c13b8c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L1535",
@@ -339542,15 +339577,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b914576aeb6d044f",
           "corpus_web.db · web_scout_facts · orfree-134bdcb2b701d340",
           "corpus_web.db · web_scout_facts · orfree-b3b3f8664cba457c",
           "corpus_web.db · web_scout_facts · orfree-b723d54182e1414b",
-          "corpus_web.db · web_scout_facts · orfree-2f792fa578891766"
+          "corpus_web.db · web_scout_facts · orfree-2f792fa578891766",
+          "corpus_web.db · web_scout_facts · odm-29e1e220ae3f1c2f"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L1845",
@@ -340745,7 +340781,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:009a116e46fab212",
           "corpus_web.db · web_scout_facts · orfree-7442d0af9f6d4465",
@@ -340754,7 +340790,7 @@
           "corpus_web.db · web_scout_facts · orfree-d18a230ab132193a",
           "corpus_web.db · web_scout_facts · odm-7dbe155ca955b10e"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L1922",
@@ -349314,7 +349350,7 @@
         "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:0e1dff10362d458e",
-          "corpus_web.db · web_scout_facts · orfree-c34cfb099b6305ae"
+          "corpus_web.db · web_scout_facts · odm-2c01c5b20d0f79ef"
         ],
         "fact_count": 1
       },
@@ -372132,12 +372168,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f5d3a2314aae7bbf",
-          "corpus_web.db · web_scout_facts · oalex-40e5a388a6a0fb29"
+          "corpus_web.db · web_scout_facts · oalex-40e5a388a6a0fb29",
+          "corpus_web.db · web_scout_facts · oalex-13e0becd3abf2ae6"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3964",
@@ -373054,7 +373091,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 24 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:53c95ffd92c4473e",
           "corpus_web.db · web_scout_facts · oalex-a84207b967a48fc4",
@@ -373063,7 +373100,7 @@
           "corpus_web.db · web_scout_facts · oalex-f4d9d96ba1216948",
           "corpus_web.db · web_scout_facts · oalex-31628b3c41f757ce"
         ],
-        "fact_count": 24
+        "fact_count": 25
       },
       {
         "id": "L4024",
@@ -374958,14 +374995,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> consciousness) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> consciousness) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f058f66b4fff303e",
           "corpus_web.db · web_scout_facts · orfree-eec37e4d853c0020",
-          "corpus_web.db · web_scout_facts · orfree-d1cc8f758f5b608a",
           "corpus_web.db · web_scout_facts · orfree-e3fb85d06b55b5e6"
         ],
-        "fact_count": 3
+        "fact_count": 2
       },
       {
         "id": "L4212",
@@ -377091,13 +377127,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:dda8e0501ae45000",
           "corpus_web.db · web_scout_facts · odm-30a39a31e85ac46d",
-          "corpus_web.db · web_scout_facts · odm-c0f59b5a0569bb53"
+          "corpus_web.db · web_scout_facts · odm-c0f59b5a0569bb53",
+          "corpus_web.db · web_scout_facts · odm-a5dedb7381e649f9"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4355",
@@ -389681,6 +389718,126 @@
           "corpus_web.db · web_scout_facts · odm-5c3638521ec0d4df"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5221",
+        "a": "subject:apocrypha-myth:flood-creation-cosmogeni-narrative",
+        "b": "subject:consciousness:meditation-contemplative-emergence",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:70020205e8c746d1",
+          "corpus_web.db · web_scout_facts · orfree-91f2977e8925b9cc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5222",
+        "a": "subject:science:biology-genetics-neuroscience",
+        "b": "subject:consciousness:meditation-contemplative-wikidata",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d9bf1238855be7da",
+          "corpus_web.db · web_scout_facts · orfree-8207d05617dfffa5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5223",
+        "a": "subject:consciousness:meditation-contemplative-emergence",
+        "b": "science:motif/emergence",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:29e41a1084615dce",
+          "corpus_web.db · web_scout_facts · orfree-6dca52370f6c2825"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5224",
+        "a": "subject:consciousness:meditation-contemplative-emergence",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:aa15a6a8e7479a7c",
+          "corpus_web.db · web_scout_facts · orfree-b42c39a4e4ee23b9"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5225",
+        "a": "subject:high-strangeness:project",
+        "b": "subject:consciousness:meditation-contemplative-wikidata",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b7acfd7d00561e89",
+          "corpus_web.db · web_scout_facts · orfree-cf6b18364e0cd5ca"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5226",
+        "a": "subject:occult:rosicrucian-secret-orders",
+        "b": "subject:consciousness:meditation-contemplative-philosophy",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0e49d02fee15cad4",
+          "corpus_web.db · web_scout_facts · orfree-d1cc8f758f5b608a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5227",
+        "a": "subject:ancient-history:mind",
+        "b": "subject:consciousness:meditation-contemplative-philosophy",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8e9fb862848d4be2",
+          "corpus_web.db · web_scout_facts · orfree-0e5575d6221df81c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5228",
+        "a": "subject:apocrypha-myth:messianic-pseudepigrapha",
+        "b": "subject:religion:the-irish-wren",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9d5794ed9a603fde",
+          "corpus_web.db · web_scout_facts · odm-264984388313d507"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -389795,16 +389952,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7272,
-    "micro_corpora": 1365,
-    "sub_corpora": 359,
-    "micro_corpora_promoted": 1681,
-    "sub_corpora_spawned": 344,
-    "topic_splits": 787,
-    "cross_corpus_edges": 5163,
-    "cross_corpus_edges_candidate": 5155,
+    "subjects": 7273,
+    "micro_corpora": 1366,
+    "sub_corpora": 360,
+    "micro_corpora_promoted": 1683,
+    "sub_corpora_spawned": 345,
+    "topic_splits": 789,
+    "cross_corpus_edges": 5171,
+    "cross_corpus_edges_candidate": 5163,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T20:20:41Z"
+    "last_growth_at": "2026-12-30T20:50:42Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389813,67 +389970,59 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8790,
+    "living_doctrine_nodes_added": 8793,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5098,
+    "living_collision_links_added": 5106,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 3:30 PM ET",
-    "previous_snapshot_et": "2026-12-30 3:00 PM ET",
-    "next_scheduled_et": "2026-12-30 4:00 PM ET",
+    "last_pulse_et": "2026-12-30 4:00 PM ET",
+    "previous_snapshot_et": "2026-12-30 3:30 PM ET",
+    "next_scheduled_et": "2026-12-30 4:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
       "new_bridges": 8,
-      "new_sub_nodes": 4,
+      "new_sub_nodes": 3,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 12,
-      "new_subjects": 4,
-      "micro_corpora_promoted": 0,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
+      "total_changes": 11,
+      "new_subjects": 2,
+      "micro_corpora_promoted": 2,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 2,
       "cross_corpus_edges": 8
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:comparison",
-        "label": "Comparison",
+        "id": "node:subject:consciousness:meditation-contemplative-philosophy",
+        "label": "Meditation & Contemplative Mind: Consciousness: Philosophy",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:ficino",
-        "label": "Ficino",
+        "id": "node:subject:consciousness:meditation-contemplative-emergence",
+        "label": "Meditation & Contemplative Mind: Consciousness: Emergence",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:seed",
-        "label": "Seed",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:sartre",
-        "label": "Sartre",
+        "id": "node:subject:ancient-history:boudica",
+        "label": "Boudica",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:comparison|subject:deep-history:peer-reviewed-peer-reproduced|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:flood-creation-cosmogeni-narrative|subject:consciousness:meditation-contemplative-emergence|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389881,7 +390030,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:ficino|subject:occult:wikidata-p527-includes-nephi|cross-corpus collision",
+        "id": "link:subject:science:biology-genetics-neuroscience|subject:consciousness:meditation-contemplative-wikidata|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389889,7 +390038,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:neuroscience-perception-brain|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:consciousness:meditation-contemplative-emergence|science:motif/emergence|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389897,7 +390046,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-copper-scroll|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision",
+        "id": "link:subject:consciousness:meditation-contemplative-emergence|subject:music:the-samaveda|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389905,7 +390054,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
+        "id": "link:subject:high-strangeness:project|subject:consciousness:meditation-contemplative-wikidata|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389913,7 +390062,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:seed|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:occult:rosicrucian-secret-orders|subject:consciousness:meditation-contemplative-philosophy|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389921,7 +390070,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:sartre|history|cross-corpus collision",
+        "id": "link:subject:ancient-history:mind|subject:consciousness:meditation-contemplative-philosophy|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389929,27 +390078,26 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:flood-creation-myths|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-irish-wren|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:comparison",
-      "node:subject:apocrypha-myth:ficino",
-      "node:subject:ancient-history:seed",
-      "node:subject:religion:sartre",
-      "link:subject:ancient-history:comparison|subject:deep-history:peer-reviewed-peer-reproduced|cross-corpus collision",
-      "link:subject:apocrypha-myth:ficino|subject:occult:wikidata-p527-includes-nephi|cross-corpus collision",
-      "link:subject:consciousness:neuroscience-perception-brain|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:ancient-history:the-copper-scroll|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-corpus-hermeticum-centuries|cross-corpus collision",
-      "link:subject:ancient-history:seed|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:sartre|history|cross-corpus collision",
-      "link:subject:apocrypha-myth:flood-creation-myths|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision"
+      "node:subject:consciousness:meditation-contemplative-philosophy",
+      "node:subject:consciousness:meditation-contemplative-emergence",
+      "node:subject:ancient-history:boudica",
+      "link:subject:apocrypha-myth:flood-creation-cosmogeni-narrative|subject:consciousness:meditation-contemplative-emergence|cross-corpus collision",
+      "link:subject:science:biology-genetics-neuroscience|subject:consciousness:meditation-contemplative-wikidata|cross-corpus collision",
+      "link:subject:consciousness:meditation-contemplative-emergence|science:motif/emergence|cross-corpus collision",
+      "link:subject:consciousness:meditation-contemplative-emergence|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:high-strangeness:project|subject:consciousness:meditation-contemplative-wikidata|cross-corpus collision",
+      "link:subject:occult:rosicrucian-secret-orders|subject:consciousness:meditation-contemplative-philosophy|cross-corpus collision",
+      "link:subject:ancient-history:mind|subject:consciousness:meditation-contemplative-philosophy|cross-corpus collision",
+      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:the-irish-wren|cross-corpus collision"
     ],
-    "note": "12 real change(s) since the previous snapshot.",
+    "note": "11 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
