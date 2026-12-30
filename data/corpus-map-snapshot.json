@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T19:30:09Z",
-  "generated_at_et": "2026-12-30 2:30 PM ET",
+  "generated_at_utc": "2026-12-30T20:00:17Z",
+  "generated_at_et": "2026-12-30 3:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -371,7 +371,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 940
+          "value": 941
         }
       ],
       "candidates_targeted": 0
@@ -516,7 +516,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1029
+          "value": 1030
         }
       ],
       "candidates_targeted": 3309
@@ -113648,34 +113648,34 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15952,
-      "cells": 1459,
-      "links": 5099,
-      "cross_links": 5005,
+      "nodes": 15955,
+      "cells": 1462,
+      "links": 5109,
+      "cross_links": 5015,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5001
+        "CANDIDATE": 5011
       },
       "by_corpus": {
         "silas": 222,
         "science": 1087,
         "history": 500,
-        "music": 1944,
+        "music": 1945,
         "sigil": 946,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 940,
+        "high-strangeness": 941,
         "conspiracy": 85,
         "religion": 1794,
         "occult": 1476,
         "consciousness": 963,
         "ancient-history": 2103,
         "uap-strangeness": 556,
-        "apocrypha-myth": 1029,
+        "apocrypha-myth": 1030,
         "sacred-geometry": 477,
         "deep-history": 743
       }
@@ -114302,6 +114302,7 @@
           "subject:music:crossref-indexed-russian",
           "subject:music:marketing",
           "subject:music:the-roots",
+          "subject:music:warner-bros",
           "scout:bcnd-2f323a81b001b76c"
         ]
       },
@@ -143735,6 +143736,7 @@
           "subject:high-strangeness:adrianus",
           "subject:high-strangeness:figure",
           "subject:high-strangeness:boston-college",
+          "subject:high-strangeness:heresy",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -144698,7 +144700,8 @@
           "subject:apocrypha-myth:drill-team",
           "subject:apocrypha-myth:codex-alexandrinus",
           "subject:apocrypha-myth:eddic",
-          "subject:apocrypha-myth:snorri-sturluson"
+          "subject:apocrypha-myth:snorri-sturluson",
+          "subject:apocrypha-myth:the-lost-tale"
         ]
       },
       {
@@ -189044,6 +189047,33 @@
         "parent": "deep-history",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:famed-pacific"
+      },
+      {
+        "id": "subject:apocrypha-myth:the-lost-tale",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "The Lost Tale",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:the-lost-tale"
+      },
+      {
+        "id": "subject:high-strangeness:heresy",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Heresy",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:heresy"
+      },
+      {
+        "id": "subject:music:warner-bros",
+        "corpus": "music",
+        "kind": "topic",
+        "name": "Warner Bros",
+        "parent": "music",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:music:warner-bros"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -328641,7 +328671,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 43 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 44 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ad17448c402ce0ec",
           "corpus_web.db · web_scout_facts · orfree-d9355933f5e0fde9",
@@ -328650,7 +328680,7 @@
           "corpus_web.db · web_scout_facts · orfree-7af95673f0e3aa4d",
           "corpus_web.db · web_scout_facts · orfree-1afb4f7a3a6500ef"
         ],
-        "fact_count": 43
+        "fact_count": 44
       },
       {
         "id": "L1156",
@@ -357924,14 +357954,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3b64a80e39224e8d",
           "corpus_web.db · web_scout_facts · orfree-ff2acc4bf8a03f4e",
           "corpus_web.db · web_scout_facts · orfree-cd4fb7fd3803f6b2",
-          "corpus_web.db · web_scout_facts · orfree-97ce3b7d5a03f5ec"
+          "corpus_web.db · web_scout_facts · orfree-97ce3b7d5a03f5ec",
+          "corpus_web.db · web_scout_facts · odm-fa016b5fd0d4caa2"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3040",
@@ -372041,7 +372072,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:acdcfdbf7c0cb03f",
           "corpus_web.db · web_scout_facts · oalex-010b56d351bf5127",
@@ -372050,7 +372081,7 @@
           "corpus_web.db · web_scout_facts · oalex-fecbff61362517e1",
           "corpus_web.db · web_scout_facts · oalex-bd6e0ed1d47e2195"
         ],
-        "fact_count": 11
+        "fact_count": 12
       },
       {
         "id": "L3963",
@@ -381724,12 +381755,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:49128356d8f6b5a8",
-          "corpus_web.db · web_scout_facts · orfree-f2348be4646709af"
+          "corpus_web.db · web_scout_facts · orfree-f2348be4646709af",
+          "corpus_web.db · web_scout_facts · odm-fc6bd5c3d0eb11da"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L4680",
@@ -389335,6 +389367,156 @@
           "corpus_web.db · web_scout_facts · odm-ca1076a8c0c8c68a"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5203",
+        "a": "subject:sigil:cinema-tv-mythic-storyte-film",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e46fbf299517fca9",
+          "corpus_web.db · web_scout_facts · orfree-4430c07392d6f42b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5204",
+        "a": "subject:ancient-history:sundaland",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:194b5f5c767ed71b",
+          "corpus_web.db · web_scout_facts · orfree-0af69b31569c9372"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5205",
+        "a": "subject:ancient-history:indus-asia-silk-road",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0d9be01b31aad122",
+          "corpus_web.db · web_scout_facts · orfree-8e3d95a497290b7c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5206",
+        "a": "subject:ancient-history:helena-blavatsky",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ac6b480d4e9a6a7a",
+          "corpus_web.db · web_scout_facts · orfree-ade04ce0a094b67c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5207",
+        "a": "subject:high-strangeness:island",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d2eefdd844d357ce",
+          "corpus_web.db · web_scout_facts · orfree-19a262f643fa6197"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5208",
+        "a": "subject:ancient-history:the-lost-continent",
+        "b": "subject:apocrypha-myth:the-lost-tale",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a3037fd74fd98ede",
+          "corpus_web.db · web_scout_facts · orfree-916bd73b091b2666"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5209",
+        "a": "subject:music:hiphop-pop-cultural-symbolism",
+        "b": "subject:high-strangeness:the-confessional",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:339ff1f1d992f895",
+          "corpus_web.db · web_scout_facts · odm-f006aad72116b1d1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5210",
+        "a": "subject:high-strangeness:heresy",
+        "b": "subject:religion:the-book-aleister-claiming",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a185a7498cafde38",
+          "corpus_web.db · web_scout_facts · odm-9ed701518468d2e2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5211",
+        "a": "subject:deep-history:gobekli-tepe-megaliths",
+        "b": "subject:religion:the-book-aleister-claiming",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1695ff9b6769440d",
+          "corpus_web.db · web_scout_facts · odm-462c263aa9972c7c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5212",
+        "a": "subject:music:warner-bros",
+        "b": "subject:sigil:music-candidate",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1f6ac95ce8e2bd94",
+          "corpus_web.db · web_scout_facts · odm-4bcb9494c2310fe8"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -389449,16 +389631,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7265,
+    "subjects": 7268,
     "micro_corpora": 1365,
     "sub_corpora": 359,
     "micro_corpora_promoted": 1681,
     "sub_corpora_spawned": 344,
     "topic_splits": 787,
-    "cross_corpus_edges": 5145,
-    "cross_corpus_edges_candidate": 5137,
+    "cross_corpus_edges": 5155,
+    "cross_corpus_edges_candidate": 5147,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T19:20:39Z"
+    "last_growth_at": "2026-12-30T19:50:41Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389467,35 +389649,59 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8783,
+    "living_doctrine_nodes_added": 8786,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5080,
+    "living_collision_links_added": 5090,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 2:30 PM ET",
-    "previous_snapshot_et": "2026-12-30 2:00 PM ET",
-    "next_scheduled_et": "2026-12-30 3:00 PM ET",
+    "last_pulse_et": "2026-12-30 3:00 PM ET",
+    "previous_snapshot_et": "2026-12-30 2:30 PM ET",
+    "next_scheduled_et": "2026-12-30 3:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 2,
-      "new_sub_nodes": 0,
+      "new_bridges": 10,
+      "new_sub_nodes": 3,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 2,
-      "new_subjects": 0,
+      "total_changes": 13,
+      "new_subjects": 3,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 2
+      "cross_corpus_edges": 10
     },
     "recent_mutations": [
       {
         "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:apocrypha-myth:the-lost-tale",
+        "label": "The Lost Tale",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:high-strangeness:heresy",
+        "label": "Heresy",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:music:warner-bros",
+        "label": "Warner Bros",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:ceremonial-magic-grimoir-book|cross-corpus collision",
+        "id": "link:subject:sigil:cinema-tv-mythic-storyte-film|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389503,17 +389709,92 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:taylor-swift|subject:apocrypha-myth:taylor-swift|cross-corpus collision",
+        "id": "link:subject:ancient-history:sundaland|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:helena-blavatsky|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:island|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:the-lost-continent|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:high-strangeness:the-confessional|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:heresy|subject:religion:the-book-aleister-claiming|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:deep-history:gobekli-tepe-megaliths|subject:religion:the-book-aleister-claiming|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:warner-bros|subject:sigil:music-candidate|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:ceremonial-magic-grimoir-book|cross-corpus collision",
-      "link:subject:sigil:taylor-swift|subject:apocrypha-myth:taylor-swift|cross-corpus collision"
+      "node:subject:apocrypha-myth:the-lost-tale",
+      "node:subject:high-strangeness:heresy",
+      "node:subject:music:warner-bros",
+      "link:subject:sigil:cinema-tv-mythic-storyte-film|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:ancient-history:sundaland|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:ancient-history:helena-blavatsky|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:high-strangeness:island|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:ancient-history:the-lost-continent|subject:apocrypha-myth:the-lost-tale|cross-corpus collision",
+      "link:subject:music:hiphop-pop-cultural-symbolism|subject:high-strangeness:the-confessional|cross-corpus collision",
+      "link:subject:high-strangeness:heresy|subject:religion:the-book-aleister-claiming|cross-corpus collision",
+      "link:subject:deep-history:gobekli-tepe-megaliths|subject:religion:the-book-aleister-claiming|cross-corpus collision",
+      "link:subject:music:warner-bros|subject:sigil:music-candidate|cross-corpus collision"
     ],
-    "note": "2 real change(s) since the previous snapshot.",
+    "note": "13 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
