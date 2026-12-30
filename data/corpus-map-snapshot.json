@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T17:00:22Z",
-  "generated_at_et": "2026-12-30 12:00 PM ET",
+  "generated_at_utc": "2026-12-30T17:30:04Z",
+  "generated_at_et": "2026-12-30 12:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "6dbe170b405dfc310fb35ec57d0d49780e9a2600ec08a5bd2797d470f3949aaf",
+    "corpus_web.db": "f4df35018b872931496d772afc439083088c5e4a8599b5bfc0223d00235da37b",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -436,11 +436,11 @@
         },
         {
           "label": "Graded scout facts",
-          "value": 1105
+          "value": 1106
         },
         {
           "label": "Drill-down nodes",
-          "value": 1475
+          "value": 1476
         }
       ],
       "candidates_targeted": 3022
@@ -455,11 +455,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 773
+          "value": 774
         },
         {
           "label": "Drill-down nodes",
-          "value": 961
+          "value": 962
         }
       ],
       "candidates_targeted": 3192
@@ -474,11 +474,11 @@
       "stats": [
         {
           "label": "Graded scout facts",
-          "value": 1767
+          "value": 1769
         },
         {
           "label": "Drill-down nodes",
-          "value": 2101
+          "value": 2103
         }
       ],
       "candidates_targeted": 5323
@@ -1747,7 +1747,7 @@
   },
   "counters": {
     "web_candidates_total": 36108,
-    "web_candidates_ungraded": 10476,
+    "web_candidates_ungraded": 10357,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
@@ -1786,8 +1786,8 @@
       "retired-source-archive (routed into topical corpora)": 2912
     },
     "web_candidates_latest_ingest_utc": "2026-12-30T16:45:11Z",
-    "web_scout_facts_total": 11095,
-    "web_scout_facts_graded": 11094,
+    "web_scout_facts_total": 11101,
+    "web_scout_facts_graded": 11100,
     "cross_corpus_bridges": 21,
     "bridges_touching_silas": 13,
     "silas_candidate_leads": 38,
@@ -113327,6 +113327,66 @@
       "graded_at": "2026-12-30T16:52:04Z",
       "status": "graded",
       "url": "https://doi.org/10.4324/9781315700618-598"
+    },
+    {
+      "id": "odm-4383bd76f64ffa1f",
+      "title": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/19401159.2023.2234118"
+    },
+    {
+      "id": "odm-085cf5e6470284e2",
+      "title": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
+      "target_corpus": "occult",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/00026980.2017.1353247"
+    },
+    {
+      "id": "odm-23c0952ef9e4fbb6",
+      "title": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1093/acprof:oso/9780199541140.003.0002"
+    },
+    {
+      "id": "odm-f0b9856bab04f75b",
+      "title": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
+      "target_corpus": "music",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.1080/19401159.2023.2234118"
+    },
+    {
+      "id": "odm-56a6ae6df7ec121d",
+      "title": "Marduk and the battle with the sea: On the dating of  Enuma Elish",
+      "target_corpus": "ancient-history",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.5040/9781350297425.ch-1"
+    },
+    {
+      "id": "odm-2859fa5c8c51d9b4",
+      "title": "Evidence and Indicators of Collective Cognition across Countries",
+      "target_corpus": "consciousness",
+      "graded_outcome": "CORPUS_FACT",
+      "graded_by": "woz-nemo-teacher:nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "graded_at": "2026-12-30T17:29:32Z",
+      "status": "graded",
+      "url": "https://doi.org/10.4324/9781003253280-13"
     }
   ],
   "recent_candidates": [
@@ -113548,7 +113608,7 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15941,
+      "nodes": 15947,
       "cells": 1455,
       "links": 5090,
       "cross_links": 4996,
@@ -113563,7 +113623,7 @@
         "silas": 222,
         "science": 1086,
         "history": 500,
-        "music": 1942,
+        "music": 1944,
         "sigil": 946,
         "cryptids": 554,
         "extraterrestrial-life": 284,
@@ -113571,9 +113631,9 @@
         "high-strangeness": 939,
         "conspiracy": 85,
         "religion": 1793,
-        "occult": 1475,
-        "consciousness": 961,
-        "ancient-history": 2101,
+        "occult": 1476,
+        "consciousness": 962,
+        "ancient-history": 2103,
         "uap-strangeness": 556,
         "apocrypha-myth": 1029,
         "sacred-geometry": 477,
@@ -114201,7 +114261,9 @@
           "subject:music:crossref-indexed-russian",
           "subject:music:marketing",
           "subject:music:the-roots",
-          "scout:bcnd-2f323a81b001b76c"
+          "scout:bcnd-2f323a81b001b76c",
+          "scout:odm-4383bd76f64ffa1f",
+          "scout:odm-f0b9856bab04f75b"
         ]
       },
       {
@@ -143918,7 +143980,8 @@
           "subject:occult:johannes-valentinus-andreae",
           "subject:occult:outside",
           "subject:occult:play-about-ritual",
-          "subject:occult:concerning-the"
+          "subject:occult:concerning-the",
+          "scout:odm-085cf5e6470284e2"
         ]
       },
       {
@@ -144075,8 +144138,7 @@
           "subject:consciousness:big-five",
           "subject:consciousness:donald-trump",
           "subject:consciousness:salt-lake-temple",
-          "scout:odm-0e05c74c7f485744",
-          "scout:odm-3a430bf10ef4f298"
+          "scout:odm-2859fa5c8c51d9b4"
         ]
       },
       {
@@ -144365,7 +144427,9 @@
           "scout:oalex-f33638ec802e101e",
           "scout:odm-264488694f312a70",
           "scout:odm-2fd7f30ea7ccf072",
-          "scout:odm-a235b0c9cdae2d22"
+          "scout:odm-a235b0c9cdae2d22",
+          "scout:odm-23c0952ef9e4fbb6",
+          "scout:odm-56a6ae6df7ec121d"
         ]
       },
       {
@@ -144596,8 +144660,7 @@
           "subject:apocrypha-myth:codex-alexandrinus",
           "subject:apocrypha-myth:eddic",
           "subject:apocrypha-myth:chapter",
-          "subject:apocrypha-myth:snorri-sturluson",
-          "scout:odm-7350bbf98432e52f"
+          "subject:apocrypha-myth:snorri-sturluson"
         ]
       },
       {
@@ -148713,7 +148776,9 @@
           "scout:odm-64a9aa494f6a870e",
           "scout:odm-d2bebad9d91a481f",
           "scout:odm-c52f4a4bbb5a7fcb",
-          "scout:odm-86dadd080f411df5"
+          "scout:odm-86dadd080f411df5",
+          "scout:odm-0e05c74c7f485744",
+          "scout:odm-3a430bf10ef4f298"
         ]
       },
       {
@@ -160273,7 +160338,8 @@
           "scout:orfree-6d636fdd10768311",
           "scout:bcnd-d7a388e89fbe42cc",
           "scout:bcnd-6eba91f288d4520d",
-          "scout:bcnd-a2d1f977917a8af6"
+          "scout:bcnd-a2d1f977917a8af6",
+          "scout:odm-7350bbf98432e52f"
         ]
       },
       {
@@ -197373,7 +197439,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-0e05c74c7f485744",
@@ -197384,11 +197450,22 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:quantum-consciousness-orch-or",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-3a430bf10ef4f298",
         "url": "https://doi.org/10.1038/npre.2009.3860.1"
+      },
+      {
+        "id": "scout:odm-2859fa5c8c51d9b4",
+        "corpus": "consciousness",
+        "kind": "scout-fact",
+        "name": "Evidence and Indicators of Collective Cognition across Countries",
+        "parent": "consciousness",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-2859fa5c8c51d9b4",
+        "url": "https://doi.org/10.4324/9781003253280-13"
       },
       {
         "id": "scout:orfree-30f1861e349c1acd",
@@ -206646,7 +206723,7 @@
         "corpus": "apocrypha-myth",
         "kind": "scout-fact",
         "name": "Inanna's Descent to the Underworld",
-        "parent": "apocrypha-myth",
+        "parent": "subject:apocrypha-myth:inanna",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-7350bbf98432e52f",
@@ -250862,6 +250939,28 @@
         "url": "https://doi.org/10.4324/9781003420699-10"
       },
       {
+        "id": "scout:odm-4383bd76f64ffa1f",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-4383bd76f64ffa1f",
+        "url": "https://doi.org/10.1080/19401159.2023.2234118"
+      },
+      {
+        "id": "scout:odm-f0b9856bab04f75b",
+        "corpus": "music",
+        "kind": "scout-fact",
+        "name": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
+        "parent": "music",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-f0b9856bab04f75b",
+        "url": "https://doi.org/10.1080/19401159.2023.2234118"
+      },
+      {
         "id": "scout:orfree-b3e1bf9c188d10b5",
         "corpus": "science",
         "kind": "scout-fact",
@@ -278560,6 +278659,17 @@
         "url": "https://doi.org/10.7591/cornell/9781501772085.003.0002"
       },
       {
+        "id": "scout:odm-085cf5e6470284e2",
+        "corpus": "occult",
+        "kind": "scout-fact",
+        "name": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
+        "parent": "occult",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-085cf5e6470284e2",
+        "url": "https://doi.org/10.1080/00026980.2017.1353247"
+      },
+      {
         "id": "scout:orfree-73c6b94ff912ef6d",
         "corpus": "ancient-history",
         "kind": "scout-fact",
@@ -297995,6 +298105,28 @@
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · oalex-4c97841e6c9b823c",
         "url": "https://doi.org/10.1073/pnas.1504236112"
+      },
+      {
+        "id": "scout:odm-23c0952ef9e4fbb6",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-23c0952ef9e4fbb6",
+        "url": "https://doi.org/10.1093/acprof:oso/9780199541140.003.0002"
+      },
+      {
+        "id": "scout:odm-56a6ae6df7ec121d",
+        "corpus": "ancient-history",
+        "kind": "scout-fact",
+        "name": "Marduk and the battle with the sea: On the dating of  Enuma Elish",
+        "parent": "ancient-history",
+        "graded_outcome": "CORPUS_FACT",
+        "status": "graded",
+        "cite": "corpus_web.db · web_scout_facts · odm-56a6ae6df7ec121d",
+        "url": "https://doi.org/10.5040/9781350297425.ch-1"
       },
       {
         "id": "scout:orfree-da7c714e34ee999c",
@@ -337068,7 +337200,7 @@
         "why": "Corpus-on-corpus collision (apocrypha-myth <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c12650ef3642a947",
-          "corpus_web.db · web_scout_facts · orfree-6d636fdd10768311"
+          "corpus_web.db · web_scout_facts · odm-7350bbf98432e52f"
         ],
         "fact_count": 1
       },
@@ -350036,7 +350168,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 27 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:903f9a1e83551f02",
           "corpus_web.db · web_scout_facts · odm-93e336bdf74d02fd",
@@ -350045,7 +350177,7 @@
           "corpus_web.db · web_scout_facts · orfree-24e08d24835d08a9",
           "corpus_web.db · web_scout_facts · orfree-8c3670a83cf9eef9"
         ],
-        "fact_count": 25
+        "fact_count": 27
       },
       {
         "id": "L2542",
@@ -389095,7 +389227,7 @@
     "cross_corpus_edges": 5136,
     "cross_corpus_edges_candidate": 5128,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T16:50:33Z"
+    "last_growth_at": "2026-12-30T17:20:34Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389105,90 +389237,66 @@
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
     "living_doctrine_nodes_added": 8778,
-    "graded_scout_fact_nodes_added": 11070,
-    "graded_scout_fact_nodes_nested": 11060,
+    "graded_scout_fact_nodes_added": 11076,
+    "graded_scout_fact_nodes_nested": 11063,
     "living_collision_links_added": 5071,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 12:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 11:30 AM ET",
-    "next_scheduled_et": "2026-12-30 12:30 PM ET",
+    "last_pulse_et": "2026-12-30 12:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 12:00 PM ET",
+    "next_scheduled_et": "2026-12-30 1:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 3,
-      "new_sub_nodes": 11,
+      "new_bridges": 0,
+      "new_sub_nodes": 6,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 15,
-      "new_subjects": 1,
+      "total_changes": 6,
+      "new_subjects": 0,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 3
+      "cross_corpus_edges": 0
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:religion:the-samaritan-targum",
-        "label": "The Samaritan Targum",
+        "id": "node:scout:odm-2859fa5c8c51d9b4",
+        "label": "Evidence and Indicators of Collective Cognition across Countries",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-d2bebad9d91a481f",
-        "label": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "id": "node:scout:odm-4383bd76f64ffa1f",
+        "label": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-c52f4a4bbb5a7fcb",
-        "label": "Remarks on the Number of Tubulin Dimers Per Neuron and Implications for Hameroff-Penrose Orch OR",
+        "id": "node:scout:odm-f0b9856bab04f75b",
+        "label": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-86dadd080f411df5",
-        "label": "Self-Organized Criticality and Quantum Coherence in Tubulin Networks Under the Orch-OR Theory",
+        "id": "node:scout:odm-085cf5e6470284e2",
+        "label": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-0e05c74c7f485744",
-        "label": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-3a430bf10ef4f298",
-        "label": "Remarks on the number of tubulin dimers per neuron and implications for Hameroff-Penrose Orch OR",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-7350bbf98432e52f",
-        "label": "Inanna's Descent to the Underworld",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-8af4f01ef3648dbe",
+        "id": "node:scout:odm-23c0952ef9e4fbb6",
         "label": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
         "tier": null,
         "value": null
@@ -389196,77 +389304,21 @@
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-f479691af664ebc6",
-        "label": "The Samaritan Targum of the Pentateuch: A Critical Edition. Part I, Genesis, Exodus",
+        "id": "node:scout:odm-56a6ae6df7ec121d",
+        "label": "Marduk and the battle with the sea: On the dating of  Enuma Elish",
         "tier": null,
         "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-c3c64f62c740851a",
-        "label": "Quantum coherence and decoherence in a superconducting single-electron transistor",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-e4b304d74f3f3492",
-        "label": "Judicial Procedure as Countermagic in Malleus Maleficarum",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-samaritan-targum|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:younger-dryas-paleoclimate|subject:ancient-history:iberian-peninsula|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-samaritan-targum|subject:ancient-history:the-piri-reis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "COUNT",
-        "kind": "counter",
-        "id": "counter:web_candidates",
-        "label": "web_candidates",
-        "from": 36104,
-        "to": 36108
       }
     ],
     "changed_ids": [
-      "node:subject:religion:the-samaritan-targum",
-      "node:scout:odm-d2bebad9d91a481f",
-      "node:scout:odm-c52f4a4bbb5a7fcb",
-      "node:scout:odm-86dadd080f411df5",
-      "node:scout:odm-0e05c74c7f485744",
-      "node:scout:odm-3a430bf10ef4f298",
-      "node:scout:odm-7350bbf98432e52f",
-      "node:scout:odm-8af4f01ef3648dbe",
-      "node:scout:odm-f479691af664ebc6",
-      "node:scout:odm-c3c64f62c740851a",
-      "node:scout:odm-e4b304d74f3f3492",
-      "link:subject:ancient-history:the-book-chapter-documents|subject:religion:the-samaritan-targum|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclimate|subject:ancient-history:iberian-peninsula|cross-corpus collision",
-      "link:subject:religion:the-samaritan-targum|subject:ancient-history:the-piri-reis|cross-corpus collision"
+      "node:scout:odm-2859fa5c8c51d9b4",
+      "node:scout:odm-4383bd76f64ffa1f",
+      "node:scout:odm-f0b9856bab04f75b",
+      "node:scout:odm-085cf5e6470284e2",
+      "node:scout:odm-23c0952ef9e4fbb6",
+      "node:scout:odm-56a6ae6df7ec121d"
     ],
-    "note": "15 real change(s) since the previous snapshot.",
+    "note": "6 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
