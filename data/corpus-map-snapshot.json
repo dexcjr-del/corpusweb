@@ -1,10 +1,10 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T17:30:04Z",
-  "generated_at_et": "2026-12-30 12:30 PM ET",
+  "generated_at_utc": "2026-12-30T18:00:23Z",
+  "generated_at_et": "2026-12-30 1:00 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
-    "corpus_web.db": "f4df35018b872931496d772afc439083088c5e4a8599b5bfc0223d00235da37b",
+    "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
     "conf.db": "f8faf67901a92f42c35a75d305417fed659c601727ba098d8945db41be1ef487",
     "music.db": "c78c208713888e3693d8e2b8633c6b98612264b5116e83ca45744b22bd34a197",
     "pop.db": "057df7eadf88c58a175000ea22a2d67176a188fb00fa38842e0c44ded421a649",
@@ -150,7 +150,7 @@
         "Ocean glint (specular reflection)"
       ],
       "bridge_count": 0,
-      "candidates_targeted": 1619
+      "candidates_targeted": 1622
     },
     {
       "id": "history",
@@ -459,7 +459,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 962
+          "value": 963
         }
       ],
       "candidates_targeted": 3192
@@ -557,7 +557,7 @@
           "value": 742
         }
       ],
-      "candidates_targeted": 2010
+      "candidates_targeted": 2014
     }
   ],
   "bridges": [
@@ -1746,15 +1746,15 @@
     ]
   },
   "counters": {
-    "web_candidates_total": 36108,
-    "web_candidates_ungraded": 10357,
+    "web_candidates_total": 36115,
+    "web_candidates_ungraded": 10325,
     "web_candidates_by_channel": {
       "ios_shortcut_intake": 11,
       "legacy_frontier_28": 28,
       "node_breadcrumber": 8318,
       "openalex_biblical_science": 1165,
       "openrouter_free_intake": 8039,
-      "oracle_discovery_mission": 18352,
+      "oracle_discovery_mission": 18359,
       "owner_research_intake": 10,
       "wikipedia_corpus_seed": 185
     },
@@ -1762,7 +1762,7 @@
       "unassigned": 1153,
       "music": 3694,
       "sigil": 1515,
-      "science": 1619,
+      "science": 1622,
       "silas": 38,
       "half-life": 1256,
       "religion": 4207,
@@ -1772,7 +1772,7 @@
       "ancient-history": 5323,
       "sacred-geometry": 1117,
       "apocrypha-myth": 3309,
-      "deep-history": 2010,
+      "deep-history": 2014,
       "uap-strangeness": 788,
       "time": 97,
       "pop": 540,
@@ -1785,7 +1785,7 @@
       "peer-reviewed": 7,
       "retired-source-archive (routed into topical corpora)": 2912
     },
-    "web_candidates_latest_ingest_utc": "2026-12-30T16:45:11Z",
+    "web_candidates_latest_ingest_utc": "2026-12-30T17:35:18Z",
     "web_scout_facts_total": 11101,
     "web_scout_facts_graded": 11100,
     "cross_corpus_bridges": 21,
@@ -113391,6 +113391,46 @@
   ],
   "recent_candidates": [
     {
+      "id": "odm-3df4522d16cf0dc7",
+      "title": "Body Size of Insular Lizards: A Pattern of Holocene Dwarfism",
+      "url": "https://doi.org/10.2307/2408758",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T17:35:18Z"
+    },
+    {
+      "id": "odm-11bc3c8622bd6ed4",
+      "title": "Mammoth Extinction: Two Continents and Wrangel Island",
+      "url": "https://doi.org/10.1017/s0033822200014739",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T17:35:18Z"
+    },
+    {
+      "id": "odm-420b86027b04f2fe",
+      "title": "AMS Dating Mammoth Bones: Comparison with Conventional Dating",
+      "url": "https://doi.org/10.1017/s0033822200059087",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T17:35:18Z"
+    },
+    {
+      "id": "odm-d1322afac686719f",
+      "title": "Consensus Dating of Mammoth Remains from Wrangel Island",
+      "url": "https://doi.org/10.1017/s0033822200018166",
+      "channel": "oracle_discovery_mission",
+      "target_corpus": "deep-history",
+      "tier": "CANDIDATE",
+      "tier_label": "CANDIDATE — UNGRADED",
+      "ingested_at": "2026-12-30T17:35:18Z"
+    },
+    {
       "id": "odm-ab62832b55815232",
       "title": "NgAgo",
       "url": "https://en.wikipedia.org/wiki/NgAgo",
@@ -113608,16 +113648,16 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15947,
-      "cells": 1455,
-      "links": 5090,
-      "cross_links": 4996,
+      "nodes": 15948,
+      "cells": 1456,
+      "links": 5092,
+      "cross_links": 4998,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4992
+        "CANDIDATE": 4994
       },
       "by_corpus": {
         "silas": 222,
@@ -113632,7 +113672,7 @@
         "conspiracy": 85,
         "religion": 1793,
         "occult": 1476,
-        "consciousness": 962,
+        "consciousness": 963,
         "ancient-history": 2103,
         "uap-strangeness": 556,
         "apocrypha-myth": 1029,
@@ -114261,9 +114301,7 @@
           "subject:music:crossref-indexed-russian",
           "subject:music:marketing",
           "subject:music:the-roots",
-          "scout:bcnd-2f323a81b001b76c",
-          "scout:odm-4383bd76f64ffa1f",
-          "scout:odm-f0b9856bab04f75b"
+          "scout:bcnd-2f323a81b001b76c"
         ]
       },
       {
@@ -143980,8 +144018,7 @@
           "subject:occult:johannes-valentinus-andreae",
           "subject:occult:outside",
           "subject:occult:play-about-ritual",
-          "subject:occult:concerning-the",
-          "scout:odm-085cf5e6470284e2"
+          "subject:occult:concerning-the"
         ]
       },
       {
@@ -144138,7 +144175,7 @@
           "subject:consciousness:big-five",
           "subject:consciousness:donald-trump",
           "subject:consciousness:salt-lake-temple",
-          "scout:odm-2859fa5c8c51d9b4"
+          "subject:consciousness:indicators"
         ]
       },
       {
@@ -144427,9 +144464,7 @@
           "scout:oalex-f33638ec802e101e",
           "scout:odm-264488694f312a70",
           "scout:odm-2fd7f30ea7ccf072",
-          "scout:odm-a235b0c9cdae2d22",
-          "scout:odm-23c0952ef9e4fbb6",
-          "scout:odm-56a6ae6df7ec121d"
+          "scout:odm-a235b0c9cdae2d22"
         ]
       },
       {
@@ -150048,7 +150083,8 @@
           "scout:odm-e12df62e8d177c02",
           "scout:odm-a71b1a7be149a6c3",
           "scout:odm-76a5480226cc004d",
-          "scout:odm-fb6865fe2f3e71a2"
+          "scout:odm-fb6865fe2f3e71a2",
+          "scout:odm-085cf5e6470284e2"
         ]
       },
       {
@@ -150313,7 +150349,8 @@
           "scout:oalex-5ac8c4d15c3539cc",
           "scout:odm-5b0d32bd9c38ed1c",
           "scout:odm-d4561960ef606d1c",
-          "scout:odm-c773f43e235a901b"
+          "scout:odm-c773f43e235a901b",
+          "scout:odm-23c0952ef9e4fbb6"
         ]
       },
       {
@@ -151123,7 +151160,9 @@
           "scout:odm-f7df30b342419975",
           "scout:odm-4e968833741e6196",
           "scout:odm-8272b3092eb0ee3d",
-          "scout:odm-93f1be1ac4605ee1"
+          "scout:odm-93f1be1ac4605ee1",
+          "scout:odm-4383bd76f64ffa1f",
+          "scout:odm-f0b9856bab04f75b"
         ]
       },
       {
@@ -175224,7 +175263,8 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-book-chapter-candidate",
         "children": [
           "scout:odm-1bdc8ec99a4961f1",
-          "scout:odm-fa1e639511f706ee"
+          "scout:odm-fa1e639511f706ee",
+          "scout:odm-56a6ae6df7ec121d"
         ]
       },
       {
@@ -188954,6 +188994,18 @@
         ]
       },
       {
+        "id": "subject:consciousness:indicators",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Indicators",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:indicators",
+        "children": [
+          "scout:odm-2859fa5c8c51d9b4"
+        ]
+      },
+      {
         "id": "scout:orfree-1310d832911b3c1a",
         "corpus": "consciousness",
         "kind": "scout-fact",
@@ -197461,7 +197513,7 @@
         "corpus": "consciousness",
         "kind": "scout-fact",
         "name": "Evidence and Indicators of Collective Cognition across Countries",
-        "parent": "consciousness",
+        "parent": "subject:consciousness:indicators",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-2859fa5c8c51d9b4",
@@ -250943,7 +250995,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-4383bd76f64ffa1f",
@@ -250954,7 +251006,7 @@
         "corpus": "music",
         "kind": "scout-fact",
         "name": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
-        "parent": "music",
+        "parent": "subject:music:esoteric-symbolism-rock-metal",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-f0b9856bab04f75b",
@@ -278663,7 +278715,7 @@
         "corpus": "occult",
         "kind": "scout-fact",
         "name": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
-        "parent": "occult",
+        "parent": "subject:occult:hermeticism-alchemy",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-085cf5e6470284e2",
@@ -298111,7 +298163,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:greece-rome-mediterranean",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-23c0952ef9e4fbb6",
@@ -298122,7 +298174,7 @@
         "corpus": "ancient-history",
         "kind": "scout-fact",
         "name": "Marduk and the battle with the sea: On the dating of  Enuma Elish",
-        "parent": "ancient-history",
+        "parent": "subject:ancient-history:the-book-chapter-candidate",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · odm-56a6ae6df7ec121d",
@@ -344181,7 +344233,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sacred-geometry) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3522227bf7fad70e",
           "corpus_web.db · web_scout_facts · orfree-7d8c599675e0d93f",
@@ -344190,7 +344242,7 @@
           "corpus_web.db · web_scout_facts · orfree-af4c256719d31141",
           "corpus_web.db · web_scout_facts · bcnd-bc56bfb577a5d60d"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L2155",
@@ -389104,6 +389156,36 @@
           "corpus_web.db · web_scout_facts · odm-f479691af664ebc6"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5194",
+        "a": "subject:consciousness:indicators",
+        "b": "subject:science:computing-ai-information-book",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0025f35c9b3de306",
+          "corpus_web.db · web_scout_facts · odm-2859fa5c8c51d9b4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5195",
+        "a": "subject:ancient-history:the-book-chapter-candidate",
+        "b": "subject:apocrypha-myth:the-norse-battle",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e9426309df394354",
+          "corpus_web.db · web_scout_facts · odm-56a6ae6df7ec121d"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -389218,16 +389300,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7261,
+    "subjects": 7262,
     "micro_corpora": 1364,
     "sub_corpora": 359,
     "micro_corpora_promoted": 1680,
     "sub_corpora_spawned": 344,
     "topic_splits": 787,
-    "cross_corpus_edges": 5136,
-    "cross_corpus_edges_candidate": 5128,
+    "cross_corpus_edges": 5138,
+    "cross_corpus_edges_candidate": 5130,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T17:20:34Z"
+    "last_growth_at": "2026-12-30T17:50:36Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389236,89 +389318,70 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8778,
+    "living_doctrine_nodes_added": 8779,
     "graded_scout_fact_nodes_added": 11076,
-    "graded_scout_fact_nodes_nested": 11063,
-    "living_collision_links_added": 5071,
+    "graded_scout_fact_nodes_nested": 11069,
+    "living_collision_links_added": 5073,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 12:30 PM ET",
-    "previous_snapshot_et": "2026-12-30 12:00 PM ET",
-    "next_scheduled_et": "2026-12-30 1:00 PM ET",
+    "last_pulse_et": "2026-12-30 1:00 PM ET",
+    "previous_snapshot_et": "2026-12-30 12:30 PM ET",
+    "next_scheduled_et": "2026-12-30 1:30 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 6,
+      "new_bridges": 2,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 6,
-      "new_subjects": 0,
+      "total_changes": 4,
+      "new_subjects": 1,
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 2
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:scout:odm-2859fa5c8c51d9b4",
-        "label": "Evidence and Indicators of Collective Cognition across Countries",
+        "id": "node:subject:consciousness:indicators",
+        "label": "Indicators",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-4383bd76f64ffa1f",
-        "label": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:indicators|subject:science:computing-ai-information-book|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-f0b9856bab04f75b",
-        "label": "Significantly Othered: Limp Bizkit and the Politics of Nu Metal “Otherness”",
-        "tier": null,
+        "kind": "cross-link",
+        "id": "link:subject:ancient-history:the-book-chapter-candidate|subject:apocrypha-myth:the-norse-battle|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
         "value": null
       },
       {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-085cf5e6470284e2",
-        "label": "The Hermetic Frontispiece: Contextualising John Dee's Hieroglyphic Monad",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-23c0952ef9e4fbb6",
-        "label": "The lexical impact of the pre-Roman languages of the Iberian Peninsula",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:scout:odm-56a6ae6df7ec121d",
-        "label": "Marduk and the battle with the sea: On the dating of  Enuma Elish",
-        "tier": null,
-        "value": null
+        "change": "COUNT",
+        "kind": "counter",
+        "id": "counter:web_candidates",
+        "label": "web_candidates",
+        "from": 36108,
+        "to": 36115
       }
     ],
     "changed_ids": [
-      "node:scout:odm-2859fa5c8c51d9b4",
-      "node:scout:odm-4383bd76f64ffa1f",
-      "node:scout:odm-f0b9856bab04f75b",
-      "node:scout:odm-085cf5e6470284e2",
-      "node:scout:odm-23c0952ef9e4fbb6",
-      "node:scout:odm-56a6ae6df7ec121d"
+      "node:subject:consciousness:indicators",
+      "link:subject:consciousness:indicators|subject:science:computing-ai-information-book|cross-corpus collision",
+      "link:subject:ancient-history:the-book-chapter-candidate|subject:apocrypha-myth:the-norse-battle|cross-corpus collision"
     ],
-    "note": "6 real change(s) since the previous snapshot.",
+    "note": "4 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
