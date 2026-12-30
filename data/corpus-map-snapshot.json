@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-30T19:00:30Z",
-  "generated_at_et": "2026-12-30 2:00 PM ET",
+  "generated_at_utc": "2026-12-30T19:30:09Z",
+  "generated_at_et": "2026-12-30 2:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -113650,14 +113650,14 @@
     "counts": {
       "nodes": 15952,
       "cells": 1459,
-      "links": 5097,
-      "cross_links": 5003,
+      "links": 5099,
+      "cross_links": 5005,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 4999
+        "CANDIDATE": 5001
       },
       "by_corpus": {
         "silas": 222,
@@ -362496,12 +362496,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4775cc157bf0b5b7",
-          "corpus_web.db · web_scout_facts · odm-992c0a2bbdc4a60f"
+          "corpus_web.db · web_scout_facts · odm-992c0a2bbdc4a60f",
+          "corpus_web.db · web_scout_facts · odm-ba7185cc4bd1c8fa"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3340",
@@ -371546,7 +371547,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:651a4f0f321a678f",
           "corpus_web.db · web_scout_facts · oalex-31d2faf07740d6d2",
@@ -371555,7 +371556,7 @@
           "corpus_web.db · web_scout_facts · oalex-d0f2ce8bea00c506",
           "corpus_web.db · web_scout_facts · oalex-358629dbf4b57fcc"
         ],
-        "fact_count": 9
+        "fact_count": 10
       },
       {
         "id": "L3931",
@@ -389304,6 +389305,36 @@
           "corpus_web.db · web_scout_facts · odm-c5e278303572e7e6"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5201",
+        "a": "subject:religion:kabbalah-jewish-mysticism",
+        "b": "subject:occult:ceremonial-magic-grimoir-book",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:dbabf565df119a44",
+          "corpus_web.db · web_scout_facts · odm-026410912ea2f1b1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5202",
+        "a": "subject:sigil:taylor-swift",
+        "b": "subject:apocrypha-myth:taylor-swift",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:dec10a6ba7762b1c",
+          "corpus_web.db · web_scout_facts · odm-ca1076a8c0c8c68a"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -389424,10 +389455,10 @@
     "micro_corpora_promoted": 1681,
     "sub_corpora_spawned": 344,
     "topic_splits": 787,
-    "cross_corpus_edges": 5143,
-    "cross_corpus_edges_candidate": 5135,
+    "cross_corpus_edges": 5145,
+    "cross_corpus_edges_candidate": 5137,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T18:50:38Z"
+    "last_growth_at": "2026-12-30T19:20:39Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -389439,64 +389470,32 @@
     "living_doctrine_nodes_added": 8783,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5078,
+    "living_collision_links_added": 5080,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 2:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 1:30 PM ET",
-    "next_scheduled_et": "2026-12-30 2:30 PM ET",
+    "last_pulse_et": "2026-12-30 2:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 2:00 PM ET",
+    "next_scheduled_et": "2026-12-30 3:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 5,
-      "new_sub_nodes": 4,
+      "new_bridges": 2,
+      "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 9,
-      "new_subjects": 4,
-      "micro_corpora_promoted": 1,
+      "total_changes": 2,
+      "new_subjects": 0,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 5
+      "cross_corpus_edges": 2
     },
     "recent_mutations": [
       {
         "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:high-strangeness:boston-college",
-        "label": "Boston College",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:flow",
-        "label": "Flow",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:renan",
-        "label": "Renan",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:deep-history:famed-pacific",
-        "label": "Famed Pacific",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:chapter|religion|cross-corpus collision",
+        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:ceremonial-magic-grimoir-book|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -389504,48 +389503,17 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:lady-gaga-gaga-s|subject:sigil:lady-gaga-q19848|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:deep-history:famed-pacific|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:cinema-tv-mythic-motifs|subject:ancient-history:the-dogon-mali-star|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:gnosticism-nag-hammadi|subject:occult:the-eye|cross-corpus collision",
+        "id": "link:subject:sigil:taylor-swift|subject:apocrypha-myth:taylor-swift|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:high-strangeness:boston-college",
-      "node:subject:science:flow",
-      "node:subject:religion:renan",
-      "node:subject:deep-history:famed-pacific",
-      "link:subject:apocrypha-myth:chapter|religion|cross-corpus collision",
-      "link:subject:music:lady-gaga-gaga-s|subject:sigil:lady-gaga-q19848|cross-corpus collision",
-      "link:subject:deep-history:famed-pacific|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:sigil:cinema-tv-mythic-motifs|subject:ancient-history:the-dogon-mali-star|cross-corpus collision",
-      "link:subject:religion:gnosticism-nag-hammadi|subject:occult:the-eye|cross-corpus collision"
+      "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:ceremonial-magic-grimoir-book|cross-corpus collision",
+      "link:subject:sigil:taylor-swift|subject:apocrypha-myth:taylor-swift|cross-corpus collision"
     ],
-    "note": "9 real change(s) since the previous snapshot.",
+    "note": "2 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
