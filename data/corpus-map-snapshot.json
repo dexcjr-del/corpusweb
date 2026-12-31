@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-31T00:00:24Z",
-  "generated_at_et": "2026-12-30 7:00 PM ET",
+  "generated_at_utc": "2026-12-31T00:30:27Z",
+  "generated_at_et": "2026-12-30 7:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -417,7 +417,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1795
+          "value": 1799
         }
       ],
       "candidates_targeted": 4207
@@ -516,7 +516,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1033
+          "value": 1035
         }
       ],
       "candidates_targeted": 3309
@@ -113648,21 +113648,21 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15970,
-      "cells": 1470,
-      "links": 5175,
-      "cross_links": 5081,
+      "nodes": 15982,
+      "cells": 1476,
+      "links": 5243,
+      "cross_links": 5149,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5077
+        "CANDIDATE": 5145
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1089,
-        "history": 501,
+        "science": 1094,
+        "history": 502,
         "music": 1945,
         "sigil": 946,
         "cryptids": 554,
@@ -113670,12 +113670,12 @@
         "paranormal": 249,
         "high-strangeness": 941,
         "conspiracy": 85,
-        "religion": 1795,
+        "religion": 1799,
         "occult": 1476,
         "consciousness": 966,
         "ancient-history": 2108,
         "uap-strangeness": 556,
-        "apocrypha-myth": 1033,
+        "apocrypha-myth": 1035,
         "sacred-geometry": 477,
         "deep-history": 743
       }
@@ -113837,6 +113837,7 @@
           "subject:science:buttergate",
           "subject:science:dating",
           "subject:science:the-late-pleistocene",
+          "subject:science:chronic-alcohol",
           "science:event/2",
           "science:motif/structure-across-scales",
           "science:person/agrawal",
@@ -113952,7 +113953,11 @@
           "subject:science:autonomic-arousal",
           "subject:science:flow",
           "subject:science:tree",
-          "subject:science:turing-award"
+          "subject:science:turing-award",
+          "subject:science:supplemental-information",
+          "subject:science:pseudo",
+          "subject:science:piperacillin-has",
+          "subject:science:albert-hofmann"
         ]
       },
       {
@@ -114111,7 +114116,8 @@
           "subject:history:buttergate",
           "subject:history:three-mile-island",
           "subject:history:the-chernobyl",
-          "subject:history:matching"
+          "subject:history:matching",
+          "subject:history:permian"
         ]
       },
       {
@@ -143870,6 +143876,7 @@
           "subject:religion:the-orphic-hymn",
           "subject:religion:historical",
           "subject:religion:the-international-journal",
+          "subject:religion:religious",
           "subject:religion:sidney-rigdon",
           "subject:religion:methodism",
           "subject:religion:revelation",
@@ -143927,13 +143934,13 @@
           "subject:religion:microsoft",
           "subject:religion:khajuraho-group",
           "subject:religion:discordian-magic",
-          "subject:religion:religious",
           "subject:religion:indra-nooyi",
           "subject:religion:pentecostal-hermeneutics",
           "subject:religion:prophetic-power",
           "subject:religion:the-samaritan-targum",
           "subject:religion:renan",
-          "subject:religion:sartre"
+          "subject:religion:sartre",
+          "subject:religion:father-confessors"
         ]
       },
       {
@@ -144311,6 +144318,7 @@
           "subject:ancient-history:the-mano",
           "subject:ancient-history:hellenistic",
           "subject:ancient-history:science",
+          "subject:ancient-history:mortuary",
           "subject:ancient-history:dura",
           "subject:ancient-history:mesoamerica",
           "subject:ancient-history:assessment-protective",
@@ -144446,7 +144454,6 @@
           "subject:ancient-history:accuracy-analysis",
           "subject:ancient-history:magnus-maximus",
           "subject:ancient-history:salem",
-          "subject:ancient-history:mortuary",
           "subject:ancient-history:photometry",
           "subject:ancient-history:bede",
           "subject:ancient-history:graph-query-language",
@@ -144712,7 +144719,9 @@
           "subject:apocrypha-myth:the-lost-tale",
           "subject:apocrypha-myth:ficino",
           "subject:apocrypha-myth:the-gremlin",
-          "subject:apocrypha-myth:culture"
+          "subject:apocrypha-myth:culture",
+          "subject:apocrypha-myth:some-kind",
+          "subject:apocrypha-myth:new-copy"
         ]
       },
       {
@@ -157917,8 +157926,8 @@
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelema",
         "children": [
-          "subject:religion:the-book-aleister-thelem-religion",
           "subject:religion:the-book-aleister-thelem-crowley",
+          "subject:religion:the-book-aleister-thelem-religion",
           "scout:orfree-ccb0c4a3eb0412ef"
         ]
       },
@@ -158060,6 +158069,20 @@
           "subject:religion:the-book-mormon-william-cites",
           "scout:orfree-c5cea6f70687cf4b",
           "scout:orfree-d246ee5331ca9b52"
+        ]
+      },
+      {
+        "id": "subject:religion:the-book-aleister-thelem-crowley",
+        "corpus": "religion",
+        "kind": "sub_corpus",
+        "name": "The Book: Aleister: Thelema: Crowley",
+        "parent": "subject:religion:the-book-aleister-thelema",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-crowley",
+        "children": [
+          "subject:religion:the-book-aleister-thelem-founded",
+          "subject:religion:the-book-aleister-thelem-wikipedia",
+          "subject:religion:the-book-aleister-thelem-dictated"
         ]
       },
       {
@@ -171152,24 +171175,6 @@
         ]
       },
       {
-        "id": "subject:religion:the-book-aleister-thelem-crowley",
-        "corpus": "religion",
-        "kind": "micro_corpus",
-        "name": "The Book: Aleister: Thelema: Crowley",
-        "parent": "subject:religion:the-book-aleister-thelema",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-crowley",
-        "children": [
-          "scout:orfree-489575d87b18a400",
-          "scout:orfree-607fefcb2f15e63b",
-          "scout:orfree-fa51ab67ffc4b269",
-          "scout:orfree-ad5f32430f803d39",
-          "scout:orfree-5614ad254d867b23",
-          "scout:orfree-bdecdaa8f0218f11",
-          "scout:bcnd-b171df77cc293925"
-        ]
-      },
-      {
         "id": "subject:high-strangeness:list",
         "corpus": "high-strangeness",
         "kind": "micro_corpus",
@@ -174773,6 +174778,18 @@
         ]
       },
       {
+        "id": "subject:ancient-history:mortuary",
+        "corpus": "ancient-history",
+        "kind": "micro_corpus",
+        "name": "Mortuary",
+        "parent": "ancient-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mortuary",
+        "children": [
+          "scout:odm-2eb3975cf84a6d5c"
+        ]
+      },
+      {
         "id": "subject:uap-strangeness:uap-folklore-high-strang-hill",
         "corpus": "uap-strangeness",
         "kind": "micro_corpus",
@@ -175093,6 +175110,18 @@
         ]
       },
       {
+        "id": "subject:religion:religious",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "Religious",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:religious",
+        "children": [
+          "scout:odm-833c7a2f0620d27b"
+        ]
+      },
+      {
         "id": "subject:ancient-history:winged-interpretation-science",
         "corpus": "ancient-history",
         "kind": "micro_corpus",
@@ -175391,6 +175420,55 @@
         "parent": "subject:ancient-history:the-southeastern-ceremon-winter",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:the-southeastern-ceremon-passage"
+      },
+      {
+        "id": "subject:science:chronic-alcohol",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Chronic & Alcohol",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:chronic-alcohol"
+      },
+      {
+        "id": "subject:religion:the-book-aleister-thelem-founded",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "The Book: Aleister: Thelema: Crowley: Founded",
+        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-founded",
+        "children": [
+          "scout:orfree-489575d87b18a400",
+          "scout:orfree-fa51ab67ffc4b269",
+          "scout:orfree-ad5f32430f803d39",
+          "scout:orfree-5614ad254d867b23"
+        ]
+      },
+      {
+        "id": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "The Book: Aleister: Thelema: Crowley: Wikipedia",
+        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-wikipedia",
+        "children": [
+          "scout:bcnd-b171df77cc293925"
+        ]
+      },
+      {
+        "id": "subject:religion:the-book-aleister-thelem-dictated",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "The Book: Aleister: Thelema: Crowley: Dictated",
+        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:the-book-aleister-thelem-dictated",
+        "children": [
+          "scout:orfree-607fefcb2f15e63b",
+          "scout:orfree-bdecdaa8f0218f11"
+        ]
       },
       {
         "id": "halflife:phenomenon/missing-time",
@@ -187066,18 +187144,6 @@
         ]
       },
       {
-        "id": "subject:ancient-history:mortuary",
-        "corpus": "ancient-history",
-        "kind": "topic",
-        "name": "Mortuary",
-        "parent": "ancient-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:ancient-history:mortuary",
-        "children": [
-          "scout:odm-2eb3975cf84a6d5c"
-        ]
-      },
-      {
         "id": "subject:deep-history:bergson",
         "corpus": "deep-history",
         "kind": "topic",
@@ -188470,18 +188536,6 @@
         ]
       },
       {
-        "id": "subject:religion:religious",
-        "corpus": "religion",
-        "kind": "topic",
-        "name": "Religious",
-        "parent": "religion",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:religion:religious",
-        "children": [
-          "scout:odm-833c7a2f0620d27b"
-        ]
-      },
-      {
         "id": "subject:sigil:nancy-lieder",
         "corpus": "sigil",
         "kind": "topic",
@@ -189230,6 +189284,78 @@
         "parent": "science",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:science:turing-award"
+      },
+      {
+        "id": "subject:science:supplemental-information",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Supplemental Information",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:supplemental-information"
+      },
+      {
+        "id": "subject:science:pseudo",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Pseudo",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:pseudo"
+      },
+      {
+        "id": "subject:science:piperacillin-has",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Piperacillin & Has",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:piperacillin-has"
+      },
+      {
+        "id": "subject:history:permian",
+        "corpus": "history",
+        "kind": "topic",
+        "name": "Permian",
+        "parent": "history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:history:permian"
+      },
+      {
+        "id": "subject:apocrypha-myth:some-kind",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "Some Kind",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:some-kind"
+      },
+      {
+        "id": "subject:apocrypha-myth:new-copy",
+        "corpus": "apocrypha-myth",
+        "kind": "topic",
+        "name": "New Copy",
+        "parent": "apocrypha-myth",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:apocrypha-myth:new-copy"
+      },
+      {
+        "id": "subject:science:albert-hofmann",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Albert Hofmann",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:albert-hofmann"
+      },
+      {
+        "id": "subject:religion:father-confessors",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "Father Confessors",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:father-confessors"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -224293,7 +224419,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law, links Western esoteric religion to the practice of ceremonial magic and sigil creation.",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-founded",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-489575d87b18a400",
@@ -224909,7 +225035,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Aleister Crowley wrote The Book of the Law in 1904 in Cairo, claiming it was dictated by a non-physical entity named Aiwass, linking Thelema to occult channeling.",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-dictated",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-607fefcb2f15e63b",
@@ -225503,7 +225629,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Thelema, founded by Aleister Crowley in 1904 with The Book of the Law, is a religious philosophy that influenced modern occult and religious movements.",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-founded",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-fa51ab67ffc4b269",
@@ -225690,7 +225816,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Thelema, founded by Aleister Crowley in 1904 with \"The Book of the Law,\" incorporates religious and mystical elements that parallel ancient mystery religions and apocryphal traditi",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-founded",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-ad5f32430f803d39",
@@ -226746,7 +226872,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Thelema, founded by Aleister Crowley in 1904 with the publication of The Book of the Law (Liber AL vel Legis), links religion to occult through its central doctrine 'Do what thou w",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-founded",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-5614ad254d867b23",
@@ -228946,7 +229072,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Aleister Crowley's Thelema is centered on Liber AL vel Legis (The Book of the Law), which he dictated in Cairo in April 1904 after claiming contact with a non-human intelligence na",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-dictated",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-bdecdaa8f0218f11",
@@ -229672,7 +229798,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Hop-2 bridge 'Austin Osman Spare' links to 'Thelema' on Wikipedia: One of those attracted to Spare's work was Aleister Crowley (1875–1947), an occultist who had founded the religio",
-        "parent": "subject:religion:the-book-aleister-thelem-crowley",
+        "parent": "subject:religion:the-book-aleister-thelem-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-b171df77cc293925",
@@ -315425,15 +315551,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9715018e8e895a7a",
           "corpus_web.db · web_scout_facts · orfree-74093ec202d47a28",
           "corpus_web.db · web_scout_facts · orfree-1e16fd316178920d",
           "corpus_web.db · web_scout_facts · orfree-72288a45b97a4a85",
-          "corpus_web.db · web_scout_facts · orfree-7919b23fdf0341bb"
+          "corpus_web.db · web_scout_facts · orfree-7919b23fdf0341bb",
+          "corpus_web.db · web_scout_facts · bcnd-b951816eb863e447"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L289",
@@ -317601,7 +317728,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:594ff0dc0b6107a7",
           "corpus_web.db · web_scout_facts · orfree-a68a6e4cc6b8a4f4",
@@ -317610,7 +317737,7 @@
           "corpus_web.db · web_scout_facts · orfree-2fddc05fb56a8a64",
           "corpus_web.db · web_scout_facts · orfree-361a3c7e272ff4fd"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L430",
@@ -319699,15 +319826,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:12afe759b622decc",
-          "corpus_web.db · web_scout_facts · orfree-688bf20ba65d557b",
           "corpus_web.db · web_scout_facts · orfree-2d009ccfb1cc9e3a",
           "corpus_web.db · web_scout_facts · orfree-5e2895901caafea1",
           "corpus_web.db · web_scout_facts · odm-26d07c51dd64a03a"
         ],
-        "fact_count": 4
+        "fact_count": 3
       },
       {
         "id": "L565",
@@ -323784,7 +323910,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2e7f2da537a88bb7",
           "corpus_web.db · web_scout_facts · orfree-d5e5098a8f405a88",
@@ -323793,7 +323919,7 @@
           "corpus_web.db · web_scout_facts · orfree-80bbbc26927ea09b",
           "corpus_web.db · web_scout_facts · orfree-9c4c9e22682277a1"
         ],
-        "fact_count": 14
+        "fact_count": 12
       },
       {
         "id": "L832",
@@ -325427,13 +325553,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6e7d3eabf200c85b",
-          "corpus_web.db · web_scout_facts · orfree-86b087e6929d4a94",
           "corpus_web.db · web_scout_facts · orfree-3c79ce9a07a55457"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L938",
@@ -325629,16 +325754,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 18 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 17 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:047cdecde9f9bbe8",
-          "corpus_web.db · web_scout_facts · orfree-5b3de4205f629374",
           "corpus_web.db · web_scout_facts · orfree-294c2a75e28683ec",
           "corpus_web.db · web_scout_facts · orfree-1d23fc5ade3f6894",
           "corpus_web.db · web_scout_facts · orfree-2f74d85cecb303e1",
-          "corpus_web.db · web_scout_facts · orfree-47eb7e57ec3a0f66"
+          "corpus_web.db · web_scout_facts · orfree-47eb7e57ec3a0f66",
+          "corpus_web.db · web_scout_facts · oalex-2135f858887228ad"
         ],
-        "fact_count": 18
+        "fact_count": 17
       },
       {
         "id": "L951",
@@ -325885,7 +326010,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:57c9a785dbf6322a",
           "corpus_web.db · web_scout_facts · orfree-85c10b590705fefd",
@@ -325894,7 +326019,7 @@
           "corpus_web.db · web_scout_facts · orfree-3d25d14d8baee6c1",
           "corpus_web.db · web_scout_facts · odm-48ad871dab5cb8af"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L967",
@@ -326209,7 +326334,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 24 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 23 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:dd75fb09b18a9d1d",
           "corpus_web.db · web_scout_facts · orfree-fc7d5adb6e4c790d",
@@ -326218,7 +326343,7 @@
           "corpus_web.db · web_scout_facts · oalex-c3e6e0e47549a399",
           "corpus_web.db · web_scout_facts · orfree-696f4a1b238625db"
         ],
-        "fact_count": 24
+        "fact_count": 23
       },
       {
         "id": "L988",
@@ -328828,7 +328953,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 45 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 46 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ad17448c402ce0ec",
           "corpus_web.db · web_scout_facts · orfree-d9355933f5e0fde9",
@@ -328837,7 +328962,7 @@
           "corpus_web.db · web_scout_facts · orfree-7af95673f0e3aa4d",
           "corpus_web.db · web_scout_facts · orfree-1afb4f7a3a6500ef"
         ],
-        "fact_count": 45
+        "fact_count": 46
       },
       {
         "id": "L1156",
@@ -329111,16 +329236,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a06113be4796f6d3",
-          "corpus_web.db · web_scout_facts · orfree-bba2bf08ef6366d1",
           "corpus_web.db · web_scout_facts · orfree-61e921ab33c182dd",
-          "corpus_web.db · web_scout_facts · orfree-868c021f226fa70a",
           "corpus_web.db · web_scout_facts · orfree-dc9ce75d557f7281",
-          "corpus_web.db · web_scout_facts · orfree-22d389c782ba196a"
+          "corpus_web.db · web_scout_facts · orfree-22d389c782ba196a",
+          "corpus_web.db · web_scout_facts · orfree-9a1e3a426caa58db",
+          "corpus_web.db · web_scout_facts · orfree-1da1080b4908891f"
         ],
-        "fact_count": 10
+        "fact_count": 5
       },
       {
         "id": "L1173",
@@ -329550,7 +329675,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 18 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9181f4008c2a604f",
           "corpus_web.db · web_scout_facts · orfree-aa069c27ff4a4ec6",
@@ -329559,7 +329684,7 @@
           "corpus_web.db · web_scout_facts · orfree-01ccf57202714976",
           "corpus_web.db · web_scout_facts · orfree-1ee5c132757d6c24"
         ],
-        "fact_count": 18
+        "fact_count": 15
       },
       {
         "id": "L1201",
@@ -331427,7 +331552,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 26 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 27 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ce1641007ebf01bd",
           "corpus_web.db · web_scout_facts · orfree-0643e71f64756cf0",
@@ -331436,7 +331561,7 @@
           "corpus_web.db · web_scout_facts · orfree-22a1b99a019d8224",
           "corpus_web.db · web_scout_facts · odm-49eb6a001b4f2547"
         ],
-        "fact_count": 26
+        "fact_count": 27
       },
       {
         "id": "L1323",
@@ -331461,7 +331586,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:96be27d5bf066edb",
           "corpus_web.db · web_scout_facts · orfree-a2be7678c6f82a48",
@@ -331470,7 +331595,7 @@
           "corpus_web.db · web_scout_facts · orfree-73425020e89f6a4a",
           "corpus_web.db · web_scout_facts · orfree-f3a2c939abf423fe"
         ],
-        "fact_count": 11
+        "fact_count": 12
       },
       {
         "id": "L1325",
@@ -331854,12 +331979,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5092fcde9338859f",
-          "corpus_web.db · web_scout_facts · orfree-5f69b3c8487c2480"
+          "corpus_web.db · web_scout_facts · orfree-5f69b3c8487c2480",
+          "corpus_web.db · web_scout_facts · orfree-afea2747e5edc8c1"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L1349",
@@ -332190,7 +332316,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 8 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:862ec0960270601a",
           "corpus_web.db · web_scout_facts · orfree-9c4d8b27b5d0752c",
@@ -332199,7 +332325,7 @@
           "corpus_web.db · web_scout_facts · orfree-2ba8bce3cc772176",
           "corpus_web.db · web_scout_facts · orfree-507aa9ded9bb0e32"
         ],
-        "fact_count": 7
+        "fact_count": 8
       },
       {
         "id": "L1370",
@@ -332284,7 +332410,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 14 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d1a3a9cdb1100a31",
           "corpus_web.db · web_scout_facts · orfree-000176dde657fee8",
@@ -332293,7 +332419,7 @@
           "corpus_web.db · web_scout_facts · orfree-508ccf8deac9219d",
           "corpus_web.db · web_scout_facts · orfree-9981b0ac30364d94"
         ],
-        "fact_count": 13
+        "fact_count": 14
       },
       {
         "id": "L1376",
@@ -335592,7 +335718,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 23 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 25 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:e5728ff2e6deee07",
           "corpus_web.db · web_scout_facts · orfree-6b194b2c2ad01e2f",
@@ -335601,7 +335727,7 @@
           "corpus_web.db · web_scout_facts · orfree-435345f768c45bf2",
           "corpus_web.db · web_scout_facts · orfree-7081dc5f8968345e"
         ],
-        "fact_count": 23
+        "fact_count": 25
       },
       {
         "id": "L1586",
@@ -336204,16 +336330,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:25b456c6c402ddfa",
           "corpus_web.db · web_scout_facts · orfree-fbe9686d957d0efa",
-          "corpus_web.db · web_scout_facts · orfree-c8a12bcb2df0a82d",
           "corpus_web.db · web_scout_facts · orfree-6881511892fa4dee",
           "corpus_web.db · web_scout_facts · orfree-b7848461cfadaf1a",
-          "corpus_web.db · web_scout_facts · orfree-96dd14d1218e0859"
+          "corpus_web.db · web_scout_facts · orfree-96dd14d1218e0859",
+          "corpus_web.db · web_scout_facts · orfree-206a064750527a00"
         ],
-        "fact_count": 15
+        "fact_count": 12
       },
       {
         "id": "L1625",
@@ -337430,7 +337556,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 21 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 22 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d2f700058d67b7e3",
           "corpus_web.db · web_scout_facts · orfree-9cf1608402e45b67",
@@ -337439,7 +337565,7 @@
           "corpus_web.db · web_scout_facts · orfree-fcfb5d8f67fb7f00",
           "corpus_web.db · web_scout_facts · orfree-3c07f2bf5cd24029"
         ],
-        "fact_count": 21
+        "fact_count": 22
       },
       {
         "id": "L1703",
@@ -340851,14 +340977,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1b8e00f04f1dfd6d",
           "corpus_web.db · web_scout_facts · orfree-543437dfb53e0625",
-          "corpus_web.db · web_scout_facts · orfree-8066e76b9d9ca524",
           "corpus_web.db · web_scout_facts · odm-3bc98784da6dff83"
         ],
-        "fact_count": 3
+        "fact_count": 2
       },
       {
         "id": "L1921",
@@ -342539,7 +342664,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> apocrypha-myth) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> apocrypha-myth) supported by 11 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8e89b04b50cad1a0",
           "corpus_web.db · web_scout_facts · orfree-5aa08c1c5b27e722",
@@ -342548,7 +342673,7 @@
           "corpus_web.db · web_scout_facts · orfree-dcca2042ac508c48",
           "corpus_web.db · web_scout_facts · orfree-be4640fd93690dea"
         ],
-        "fact_count": 10
+        "fact_count": 11
       },
       {
         "id": "L2030",
@@ -342975,14 +343100,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> sacred-geometry) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:6bda736d8d3d091e",
           "corpus_web.db · web_scout_facts · orfree-5fe1e006be8211d0",
           "corpus_web.db · web_scout_facts · orfree-a8bb90e37768113f",
-          "corpus_web.db · web_scout_facts · orfree-6ca44aec2598be8f"
+          "corpus_web.db · web_scout_facts · orfree-6ca44aec2598be8f",
+          "corpus_web.db · web_scout_facts · orfree-43ca5045437b4557"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L2058",
@@ -345676,15 +345802,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:331873bc77268f6c",
           "corpus_web.db · web_scout_facts · orfree-925942e61a8c227f",
-          "corpus_web.db · web_scout_facts · orfree-0fda844c8f97ad2f",
           "corpus_web.db · web_scout_facts · orfree-25b6217978231dea",
           "corpus_web.db · web_scout_facts · orfree-bfd9bd4e211cf9e7"
         ],
-        "fact_count": 4
+        "fact_count": 3
       },
       {
         "id": "L2233",
@@ -348745,12 +348870,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1ab31b0dc8f3be5d",
-          "corpus_web.db · web_scout_facts · orfree-4020737296591d25"
+          "corpus_web.db · web_scout_facts · orfree-4020737296591d25",
+          "corpus_web.db · web_scout_facts · orfree-398862d3d1559c93"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2433",
@@ -349021,15 +349147,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2449d59086f81e2c",
           "corpus_web.db · web_scout_facts · orfree-0e5f6233fe3f6a65",
           "corpus_web.db · web_scout_facts · orfree-18f1dbd16d33125e",
           "corpus_web.db · web_scout_facts · orfree-527f5d92ea7daf15",
-          "corpus_web.db · web_scout_facts · orfree-f2fac7fa7a5ab8f8"
+          "corpus_web.db · web_scout_facts · orfree-f2fac7fa7a5ab8f8",
+          "corpus_web.db · web_scout_facts · orfree-1af41b0b2ee9524d"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L2451",
@@ -349631,14 +349758,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> science) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:25833bfc1afe17a5",
           "corpus_web.db · web_scout_facts · orfree-45ae784c80111a14",
           "corpus_web.db · web_scout_facts · orfree-d46a43be1803030f",
-          "corpus_web.db · web_scout_facts · orfree-7a36d80327e2c549"
+          "corpus_web.db · web_scout_facts · orfree-7a36d80327e2c549",
+          "corpus_web.db · web_scout_facts · orfree-d6dac36b7c787a17"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L2490",
@@ -350844,7 +350972,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> science) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> science) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:14ae4af27d52f544",
           "corpus_web.db · web_scout_facts · orfree-3b01a764184aa4b5",
@@ -350853,7 +350981,7 @@
           "corpus_web.db · web_scout_facts · orfree-d2f5b667fddfe2bb",
           "corpus_web.db · web_scout_facts · orfree-fb0df64fe06fd5fd"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L2566",
@@ -351733,13 +351861,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ce056d5bbc408036",
-          "corpus_web.db · web_scout_facts · orfree-f266fa7fd1e1ed9e",
-          "corpus_web.db · web_scout_facts · orfree-24b0c3d2f8651a08"
+          "corpus_web.db · web_scout_facts · orfree-f266fa7fd1e1ed9e"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L2624",
@@ -351764,14 +351891,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:daa7ab8ce6ca30ad",
           "corpus_web.db · web_scout_facts · orfree-f357aa7d27cc7039",
-          "corpus_web.db · web_scout_facts · odm-381527fec0250055",
-          "corpus_web.db · web_scout_facts · orfree-523594884d081f42"
+          "corpus_web.db · web_scout_facts · odm-381527fec0250055"
         ],
-        "fact_count": 3
+        "fact_count": 2
       },
       {
         "id": "L2626",
@@ -353682,12 +353808,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:7078fd5aff64d634",
-          "corpus_web.db · web_scout_facts · orfree-b1d5e3127496c537"
+          "corpus_web.db · web_scout_facts · orfree-b1d5e3127496c537",
+          "corpus_web.db · web_scout_facts · bcnd-97733012f1451c4d"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2751",
@@ -354522,14 +354649,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:918015063a3bb244",
           "corpus_web.db · web_scout_facts · orfree-65350b35553fdf8e",
           "corpus_web.db · web_scout_facts · orfree-22a3666e31b6b3e9",
-          "corpus_web.db · web_scout_facts · orfree-17b64abf5e056e2a"
+          "corpus_web.db · web_scout_facts · orfree-17b64abf5e056e2a",
+          "corpus_web.db · web_scout_facts · orfree-1365ed73ec6da538"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L2806",
@@ -357659,13 +357787,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3d6cd7e70058dcfb",
-          "corpus_web.db · web_scout_facts · orfree-0a15fa9ceeae0741",
           "corpus_web.db · web_scout_facts · orfree-dbdca18a9134be25"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L3010",
@@ -360756,13 +360883,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f6f57ea92633c712",
           "corpus_web.db · web_scout_facts · orfree-73ee75a6a5486ce9",
-          "corpus_web.db · web_scout_facts · orfree-b596fd543a954016"
+          "corpus_web.db · web_scout_facts · orfree-b596fd543a954016",
+          "corpus_web.db · web_scout_facts · bcnd-a49d97916e60898d"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3212",
@@ -365590,13 +365718,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c64c45817012e6ef",
-          "corpus_web.db · web_scout_facts · bcnd-4c5ddf6878a6ba2f",
           "corpus_web.db · web_scout_facts · bcnd-ff5bc5f679bed916"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L3530",
@@ -365636,12 +365763,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (uap-strangeness <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> apocrypha-myth) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b33e5521fdb63076",
-          "corpus_web.db · web_scout_facts · bcnd-86cf7fb3efb0aecb"
+          "corpus_web.db · web_scout_facts · bcnd-86cf7fb3efb0aecb",
+          "corpus_web.db · web_scout_facts · bcnd-ecaaa2a6427bf127"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3533",
@@ -366976,12 +367104,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3ba90e1428fbdd1c",
-          "corpus_web.db · web_scout_facts · bcnd-9e558abe6835e605"
+          "corpus_web.db · web_scout_facts · bcnd-9e558abe6835e605",
+          "corpus_web.db · web_scout_facts · bcnd-c7fc586bbaf49f9c"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3621",
@@ -368928,13 +369057,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:fff4055398d20247",
           "corpus_web.db · web_scout_facts · orfree-8c3627df050b1480",
-          "corpus_web.db · web_scout_facts · odm-7da0a5aaef08e0d8"
+          "corpus_web.db · web_scout_facts · odm-7da0a5aaef08e0d8",
+          "corpus_web.db · web_scout_facts · odm-7e67b47a95e955fe"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3748",
@@ -370968,7 +371098,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8ec891b44f281bc0",
           "corpus_web.db · web_scout_facts · orfree-96419cb1db807b04",
@@ -370977,7 +371107,7 @@
           "corpus_web.db · web_scout_facts · bcnd-e6d492651a422ffb",
           "corpus_web.db · web_scout_facts · orfree-ead8933211c03bf0"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L3882",
@@ -372677,14 +372807,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5f1da72362090a2b",
           "corpus_web.db · web_scout_facts · orfree-313c46008c508429",
           "corpus_web.db · web_scout_facts · bcnd-26c49f9a33f7024b",
-          "corpus_web.db · web_scout_facts · bcnd-4b375b6e88ec0f40"
+          "corpus_web.db · web_scout_facts · bcnd-4b375b6e88ec0f40",
+          "corpus_web.db · web_scout_facts · bcnd-989375f47c8b6233",
+          "corpus_web.db · web_scout_facts · bcnd-d580a66e8ca10639"
         ],
-        "fact_count": 3
+        "fact_count": 5
       },
       {
         "id": "L3991",
@@ -372756,14 +372888,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:2b7d6f5f1ba5c4b5",
           "corpus_web.db · web_scout_facts · bcnd-751bb1377fd736e4",
           "corpus_web.db · web_scout_facts · bcnd-fc2e80331c9aa743",
-          "corpus_web.db · web_scout_facts · bcnd-16c1bd937d6f0929"
+          "corpus_web.db · web_scout_facts · bcnd-16c1bd937d6f0929",
+          "corpus_web.db · web_scout_facts · bcnd-b4670a5578d90577"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L3996",
@@ -373252,13 +373385,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:79573c8bb1e4a62d",
-          "corpus_web.db · web_scout_facts · orfree-08599604a5f3228f",
           "corpus_web.db · web_scout_facts · orfree-19389b7596619c82"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L4028",
@@ -376749,12 +376881,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:19f546a1d73034ca",
-          "corpus_web.db · web_scout_facts · orfree-cca1c5ce725a9c54"
+          "corpus_web.db · web_scout_facts · orfree-cca1c5ce725a9c54",
+          "corpus_web.db · web_scout_facts · orfree-8c62e108c980115d"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L4323",
@@ -377362,14 +377495,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:491232b3e97ee8b4",
-          "corpus_web.db · web_scout_facts · orfree-bb947583a90b00c7",
           "corpus_web.db · web_scout_facts · orfree-bd3e08dde72946ba",
           "corpus_web.db · web_scout_facts · orfree-09be3dc681c7647c"
         ],
-        "fact_count": 3
+        "fact_count": 2
       },
       {
         "id": "L4364",
@@ -380243,16 +380375,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:dd44cb6ac30268ae",
+          "corpus_web.db · web_scout_facts · orfree-e103dcb4350155db",
           "corpus_web.db · web_scout_facts · orfree-d626f389de2a2adb",
           "corpus_web.db · web_scout_facts · orfree-02d5aac16b8514c5",
           "corpus_web.db · web_scout_facts · orfree-01fa930a7952bc27",
-          "corpus_web.db · web_scout_facts · orfree-83ca8cd3634b86f2",
-          "corpus_web.db · web_scout_facts · orfree-fcd7ee8e128b78df"
+          "corpus_web.db · web_scout_facts · orfree-83ca8cd3634b86f2"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L4568",
@@ -380386,12 +380518,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:1ebbe4ccc6f56d1f",
-          "corpus_web.db · web_scout_facts · orfree-4e5c33c668c09247"
+          "corpus_web.db · web_scout_facts · orfree-4e5c33c668c09247",
+          "corpus_web.db · web_scout_facts · orfree-e302f811036b1fb0"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L4577",
@@ -380536,12 +380669,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:9127f54e385c8fe4",
-          "corpus_web.db · web_scout_facts · orfree-ca4a8b530817f316"
+          "corpus_web.db · web_scout_facts · orfree-ca4a8b530817f316",
+          "corpus_web.db · web_scout_facts · orfree-4722f680c86e6b53"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L4587",
@@ -382009,14 +382143,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> uap-strangeness) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> uap-strangeness) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b259326db040685e",
           "corpus_web.db · web_scout_facts · orfree-753c935c5fac7903",
           "corpus_web.db · web_scout_facts · orfree-62c2162efeab1b6f",
-          "corpus_web.db · web_scout_facts · orfree-21648b8f0d0d08b7"
+          "corpus_web.db · web_scout_facts · orfree-21648b8f0d0d08b7",
+          "corpus_web.db · web_scout_facts · orfree-c17054492d7d74fa"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L4685",
@@ -384281,13 +384416,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4bac602b405ab301",
           "corpus_web.db · web_scout_facts · bcnd-492c7ab4f276273d",
-          "corpus_web.db · web_scout_facts · bcnd-c7287a92b226ed03"
+          "corpus_web.db · web_scout_facts · bcnd-c7287a92b226ed03",
+          "corpus_web.db · web_scout_facts · odm-3a080003cabfb2d3"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L4840",
@@ -390298,12 +390434,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (music <-> sigil) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:4b8c1b79bd867ba1",
-          "corpus_web.db · web_scout_facts · orfree-7292241b6f0cdd76"
+          "corpus_web.db · web_scout_facts · orfree-7292241b6f0cdd76",
+          "corpus_web.db · web_scout_facts · orfree-b12f0f2c62cbc53b"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L5254",
@@ -390694,6 +390831,1055 @@
           "corpus_web.db · web_scout_facts · orfree-fd86d61d1bee22cb"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5281",
+        "a": "subject:occult:ceremonial-magic-grimoir-thelema",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:de037b25160209a6",
+          "corpus_web.db · web_scout_facts · orfree-64817aa60bb22b2d",
+          "corpus_web.db · web_scout_facts · orfree-69679f64f09a5ed2",
+          "corpus_web.db · web_scout_facts · orfree-34bcfd83f7d19bdb",
+          "corpus_web.db · web_scout_facts · orfree-18a8a60777243a8d"
+        ],
+        "fact_count": 4
+      },
+      {
+        "id": "L5282",
+        "a": "subject:occult:hermeticism-alchemy-herm-samuel",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5f3730629ee840c9",
+          "corpus_web.db · web_scout_facts · orfree-a58708929d6754f8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5283",
+        "a": "subject:occult:rosicrucianism-secret-or-founded",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f7c9ee69715b8c66",
+          "corpus_web.db · web_scout_facts · orfree-b2bc7bcb749d5c62"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5284",
+        "a": "subject:occult:witchcraft-folk-magic-neopagan",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f85624cc5b47ffe2",
+          "corpus_web.db · web_scout_facts · orfree-86b087e6929d4a94"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5285",
+        "a": "subject:ancient-history:ancient-egypt-monuments",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:924c9a847215b0ac",
+          "corpus_web.db · web_scout_facts · orfree-5b3de4205f629374",
+          "corpus_web.db · web_scout_facts · orfree-eafda980a1474e74"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L5286",
+        "a": "subject:deep-history:the-knights-templar-suppressed",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:b11d65e28b4210b5",
+          "corpus_web.db · web_scout_facts · orfree-e7692bb87668d9e1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5287",
+        "a": "subject:occult:ceremonial-magic-grimoir-crowley",
+        "b": "subject:religion:the-book-aleister-thelem-dictated",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:dfa3ee033f051694",
+          "corpus_web.db · web_scout_facts · orfree-574d8aa74ecc3512"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5288",
+        "a": "subject:occult:ceremonial-magic-grimoir-founded",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ef8b844f23a0996f",
+          "corpus_web.db · web_scout_facts · orfree-113c532e786fb3af",
+          "corpus_web.db · web_scout_facts · orfree-9d6fdc2f299eaa4e"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L5289",
+        "a": "subject:occult:witchcraft-folk-magic",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ffe2e30a40c7ef27",
+          "corpus_web.db · web_scout_facts · orfree-688bf20ba65d557b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5290",
+        "a": "subject:occult:ceremonial-magic-grimoir-occult",
+        "b": "subject:religion:the-book-aleister-thelem-crowley-s",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bc1f024ac5aab3f9",
+          "corpus_web.db · web_scout_facts · orfree-ab9e8b5cd3935dd5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5291",
+        "a": "subject:occult:hermeticism-alchemy",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:70648696cb7df380",
+          "corpus_web.db · web_scout_facts · orfree-bba2bf08ef6366d1",
+          "corpus_web.db · web_scout_facts · orfree-868c021f226fa70a",
+          "corpus_web.db · web_scout_facts · orfree-f089d70084a80188",
+          "corpus_web.db · web_scout_facts · orfree-40f991a49c717f19",
+          "corpus_web.db · web_scout_facts · orfree-3624ac5f44ba8fc1"
+        ],
+        "fact_count": 6
+      },
+      {
+        "id": "L5292",
+        "a": "subject:occult:mysticism-astral-occult",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8cddf41455bef8f5",
+          "corpus_web.db · web_scout_facts · orfree-576505b6db7f10d4",
+          "corpus_web.db · web_scout_facts · orfree-f98dd9ad4cf8b545",
+          "corpus_web.db · web_scout_facts · orfree-242023b430de90fb",
+          "corpus_web.db · web_scout_facts · orfree-47e0e92c50bae10d",
+          "corpus_web.db · web_scout_facts · orfree-fb492b4ab227ae39"
+        ],
+        "fact_count": 5
+      },
+      {
+        "id": "L5293",
+        "a": "subject:sigil:symbols-heraldry-semiotics",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ef4b8ef5873d5f54",
+          "corpus_web.db · web_scout_facts · orfree-3951ccc041e974de",
+          "corpus_web.db · web_scout_facts · orfree-6291b655e1064b5a",
+          "corpus_web.db · web_scout_facts · orfree-d26757b2c4bc5a80"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L5294",
+        "a": "subject:occult:ceremonial-magic-grimoires",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c44d612ca7d4f0e0",
+          "corpus_web.db · web_scout_facts · orfree-3d237cd638bb68d4",
+          "corpus_web.db · web_scout_facts · orfree-a521866e0030df3c",
+          "corpus_web.db · web_scout_facts · orfree-c7a18a8e37570d89",
+          "corpus_web.db · web_scout_facts · orfree-bb2d774e9558b6a7",
+          "corpus_web.db · web_scout_facts · orfree-c7ac7159a71be356"
+        ],
+        "fact_count": 15
+      },
+      {
+        "id": "L5295",
+        "a": "subject:occult:spiritualism",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:025d35152fe3d199",
+          "corpus_web.db · web_scout_facts · odm-241b1d7795d3d7a0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5296",
+        "a": "subject:religion:the-book-aleister-thelem-founded",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:79aa8af3ea564b19",
+          "corpus_web.db · web_scout_facts · orfree-489575d87b18a400"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5297",
+        "a": "subject:religion:the-book-aleister-thelem-dictated",
+        "b": "subject:occult:ceremonial-magic-grimoir-whose",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c357172db968f4c7",
+          "corpus_web.db · web_scout_facts · orfree-607fefcb2f15e63b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5298",
+        "a": "subject:deep-history:opus-dei",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:077145166f90295f",
+          "corpus_web.db · web_scout_facts · orfree-9a954be16f4a111d",
+          "corpus_web.db · web_scout_facts · orfree-bb947583a90b00c7"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L5299",
+        "a": "subject:religion:the-book-aleister-thelem-founded",
+        "b": "subject:occult:ceremonial-magic-grimoir-whose",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c66a9768feda3cae",
+          "corpus_web.db · web_scout_facts · orfree-fa51ab67ffc4b269",
+          "corpus_web.db · web_scout_facts · orfree-5614ad254d867b23"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L5300",
+        "a": "subject:religion:the-book-aleister-thelem-founded",
+        "b": "subject:apocrypha-myth:aleister-crowley",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fe0d0c872b8d6510",
+          "corpus_web.db · web_scout_facts · orfree-ad5f32430f803d39"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5301",
+        "a": "subject:occult:the-temple",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e9cc511ae9ac4374",
+          "corpus_web.db · web_scout_facts · orfree-b02dfef3edc36216"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5302",
+        "a": "subject:occult:rosicrucian-secret-orders",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:843cad415aa41ace",
+          "corpus_web.db · web_scout_facts · orfree-c8a12bcb2df0a82d",
+          "corpus_web.db · web_scout_facts · orfree-9924460dae809d66",
+          "corpus_web.db · web_scout_facts · orfree-41c1a2a10a41d5a2"
+        ],
+        "fact_count": 3
+      },
+      {
+        "id": "L5303",
+        "a": "subject:consciousness:meditation-contemplative-mind",
+        "b": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:50935d8b1a91f86a",
+          "corpus_web.db · web_scout_facts · orfree-f645ad679def355e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5304",
+        "a": "subject:occult:kabbalah-esoteric-correspondence",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:41a0a3743727efbf",
+          "corpus_web.db · web_scout_facts · orfree-0fda844c8f97ad2f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5305",
+        "a": "subject:uap-strangeness:uap-historical-sightings",
+        "b": "subject:science:piperacillin-has",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8cfb2e61f311e38e",
+          "corpus_web.db · web_scout_facts · orfree-8066e76b9d9ca524"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5306",
+        "a": "subject:occult:ceremonial-magic-grimoires",
+        "b": "subject:religion:the-book-aleister-thelem-dictated",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fc88bcf37ee6a7a3",
+          "corpus_web.db · web_scout_facts · orfree-0a15fa9ceeae0741"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5307",
+        "a": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "b": "subject:occult:wikipedia-bridge-joseph-book",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8da684a65a0a5021",
+          "corpus_web.db · web_scout_facts · bcnd-b171df77cc293925"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5308",
+        "a": "subject:occult:hermeticism-alchemy",
+        "b": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c0384f068f4271d0",
+          "corpus_web.db · web_scout_facts · bcnd-0b37e39c92d1ef93",
+          "corpus_web.db · web_scout_facts · bcnd-8075a2e435a6b453",
+          "corpus_web.db · web_scout_facts · bcnd-4c5ddf6878a6ba2f",
+          "corpus_web.db · web_scout_facts · bcnd-1ccdaa82d3a17548"
+        ],
+        "fact_count": 4
+      },
+      {
+        "id": "L5309",
+        "a": "subject:occult:ceremonial-magic-grimoires",
+        "b": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8d7f88c6ba3794bc",
+          "corpus_web.db · web_scout_facts · bcnd-b70be104da051b1c",
+          "corpus_web.db · web_scout_facts · bcnd-14b01a0ef5858a9d",
+          "corpus_web.db · web_scout_facts · bcnd-3072ca0710e64eaa",
+          "corpus_web.db · web_scout_facts · bcnd-29c8493aa60c18d1"
+        ],
+        "fact_count": 4
+      },
+      {
+        "id": "L5310",
+        "a": "subject:high-strangeness:buddhism",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:802737e34b6d2e57",
+          "corpus_web.db · web_scout_facts · orfree-5e0eb33586b646c0"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5311",
+        "a": "subject:ancient-history:faith",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4264e581db5f3d72",
+          "corpus_web.db · web_scout_facts · orfree-08599604a5f3228f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5312",
+        "a": "subject:consciousness:nde-psi-anomalous-cognition",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fd9902107fd9980e",
+          "corpus_web.db · web_scout_facts · orfree-24b0c3d2f8651a08"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5313",
+        "a": "subject:ancient-history:greece-rome-mediterranean",
+        "b": "subject:religion:the-book-aleister-thelem-founded",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:637724f08b521a3b",
+          "corpus_web.db · web_scout_facts · orfree-d393e8b9548ae3fb"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5314",
+        "a": "subject:uap-strangeness:the-wikipedia-figure",
+        "b": "subject:occult:ceremonial-magic-grimoir-occult",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:06287eab08997d9c",
+          "corpus_web.db · web_scout_facts · bcnd-8e03c428d579ac17"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5315",
+        "a": "subject:science:biology-genetics-neuroscience",
+        "b": "subject:sacred-geometry:the-kabbalah",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:26faffa2099030e9",
+          "corpus_web.db · web_scout_facts · orfree-42a79d0b53d6d4a4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5316",
+        "a": "subject:sigil:internet-folklore-memetics",
+        "b": "subject:occult:ceremonial-magic-grimoir-occult",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f67f892af903b21f",
+          "corpus_web.db · web_scout_facts · orfree-b0111df1b5a74d24"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5317",
+        "a": "sigil:work/dartmouth-summoning-reel-2026",
+        "b": "subject:music:the-normal-concert",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:3547704ddadfb183",
+          "corpus_web.db · web_scout_facts · cand:tour/mrs-carter-show-world-tour"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5318",
+        "a": "subject:religion:religious",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:34c7cc7d8b94e9c3",
+          "corpus_web.db · web_scout_facts · odm-a0ce3c3e59631599"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5319",
+        "a": "subject:history:permian",
+        "b": "subject:science:radiocarbon-dating",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8b892ebcf19d5891",
+          "corpus_web.db · web_scout_facts · odm-a5ffbf00efe13d37"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5320",
+        "a": "subject:religion:the-book-aleister-thelem-wikipedia",
+        "b": "subject:occult:ceremonial-magic-grimoir-whose",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:31a596761b02207a",
+          "corpus_web.db · web_scout_facts · bcnd-037c8b8cbddf3013"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5321",
+        "a": "subject:uap-strangeness:uap-propulsion-physics",
+        "b": "science:motif/resonance",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:539f7e3f5c6b466b",
+          "corpus_web.db · web_scout_facts · bcnd-2379072dc93f7125"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5322",
+        "a": "subject:occult:the-temple",
+        "b": "subject:religion:the-book-mormon-william-james-s",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:64d959a8f996ae59",
+          "corpus_web.db · web_scout_facts · bcnd-409b0a931e509d36"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5323",
+        "a": "subject:uap-strangeness:pentagon-military-uap",
+        "b": "sigil:event/2",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:774b8a2c8f8484b1",
+          "corpus_web.db · web_scout_facts · orfree-9e644635ca33e8b1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5324",
+        "a": "subject:ancient-history:mesoamerica-andes-americas",
+        "b": "subject:religion:sacred-ritual-comparativ-centered",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a55070735be670d0",
+          "corpus_web.db · web_scout_facts · orfree-ad3fa9b606b8b562"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5325",
+        "a": "subject:science:astrophysics-exoplanets-cosmology",
+        "b": "subject:sacred-geometry:wikipedia-mathematics",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e8d87fc4168f0881",
+          "corpus_web.db · web_scout_facts · bcnd-e9eea7b4af6ae4ca"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5326",
+        "a": "subject:apocrypha-myth:some-kind",
+        "b": "subject:religion:navajo",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8503c3649e6f985e",
+          "corpus_web.db · web_scout_facts · odm-eaac78f39b418e5e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5327",
+        "a": "subject:sigil:cinema-tv-mythic-motifs",
+        "b": "subject:music:2017-the-old-taylor-is-d-wikipedia",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f3bd82e71f98a1d5",
+          "corpus_web.db · web_scout_facts · orfree-191295558d3d470a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5328",
+        "a": "subject:religion:islam-sufism",
+        "b": "subject:sigil:the-black-sabbath",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:532d273845c54ada",
+          "corpus_web.db · web_scout_facts · orfree-60887ec30a6f0db6"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5329",
+        "a": "subject:occult:rosicrucian-secret-orders",
+        "b": "subject:music:the-samaveda",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:44ddcb05025d4abc",
+          "corpus_web.db · web_scout_facts · orfree-6bb2e5a1a018a451"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5330",
+        "a": "subject:sigil:cinema-tv-mythic-motifs",
+        "b": "music:work/sb2013-halftime",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5f36a828b18aa07d",
+          "corpus_web.db · web_scout_facts · orfree-c06ecb597bdb983c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5331",
+        "a": "subject:uap-strangeness:pentagon-military-uap",
+        "b": "science",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:4012d8fde4ed5880",
+          "corpus_web.db · web_scout_facts · odm-5abc4797c2b91def"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5332",
+        "a": "subject:sacred-geometry:platonic-solids-polyhedra",
+        "b": "subject:occult:witchcraft-rituals-secre-preview",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a8394f3724347dd3",
+          "corpus_web.db · web_scout_facts · orfree-ac548f9b8d300771"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5333",
+        "a": "subject:consciousness:nde-psi-anomalous-cognition",
+        "b": "subject:religion:father-confessors",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:fa36f2bebbbfdc33",
+          "corpus_web.db · web_scout_facts · orfree-07ec27119dbd71e2"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5334",
+        "a": "subject:consciousness:altered-states-psychedelics",
+        "b": "subject:science:albert-hofmann",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:900d4726eb57332d",
+          "corpus_web.db · web_scout_facts · orfree-523594884d081f42"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5335",
+        "a": "subject:sacred-geometry:golden-ratio-fibonacci",
+        "b": "subject:occult:ceremonial-magic-grimoir-occult",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:09b0c8b965cbd2f1",
+          "corpus_web.db · web_scout_facts · bcnd-3947c49bd2f40bd8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5336",
+        "a": "subject:consciousness:altered-states-psychedelics",
+        "b": "science:symbol/double-helix",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d48723f768a1010f",
+          "corpus_web.db · web_scout_facts · bcnd-68c691e339845a32"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5337",
+        "a": "subject:religion:the-book-mormon-william-james-s",
+        "b": "subject:ancient-history:the-book-enoch",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:44423ec7d98e2639",
+          "corpus_web.db · web_scout_facts · bcnd-a002c3152df71a95"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5338",
+        "a": "subject:consciousness:altered-states-psychedelics",
+        "b": "subject:uap-strangeness:the-wikipedia-figure",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> uap-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e55aafc07131f1c1",
+          "corpus_web.db · web_scout_facts · bcnd-a1425c8c77eef33b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5339",
+        "a": "subject:sacred-geometry:the-kabbalah",
+        "b": "subject:religion:the-book-mormon-william-james-s",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:03b6bce2aa9c662f",
+          "corpus_web.db · web_scout_facts · bcnd-ac885554f91f3505"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5340",
+        "a": "subject:apocrypha-myth:new-copy",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0576ef9ebb00f7b7",
+          "corpus_web.db · web_scout_facts · odm-2ad5a8c87bc99dff"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5341",
+        "a": "subject:science:albert-hofmann",
+        "b": "consciousness",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d37faf09ab433a8e",
+          "corpus_web.db · web_scout_facts · orfree-1952a6a33aa9988e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5342",
+        "a": "subject:sacred-geometry:platonic-solids-polyhedra",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:8d498f3842908e93",
+          "corpus_web.db · web_scout_facts · orfree-1a592f61e7fdc3bd"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5343",
+        "a": "subject:occult:rosicrucian-secret-orders",
+        "b": "subject:religion:the-eye",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5e5c574572bbb98b",
+          "corpus_web.db · web_scout_facts · orfree-1acd449f542944bd"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5344",
+        "a": "subject:sigil:literature-comics-worldbuilding",
+        "b": "subject:consciousness:william-burroughs",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9053dc5687c9dada",
+          "corpus_web.db · web_scout_facts · orfree-85117ac4cc28a5ff"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5345",
+        "a": "subject:religion:egyptian-religion-afterl-trismegistus",
+        "b": "subject:occult:hermeticism-alchemy-influenced",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:40a6565b50347094",
+          "corpus_web.db · web_scout_facts · orfree-a9a3477352b5aa85"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5346",
+        "a": "subject:ancient-history:mortuary",
+        "b": "subject:science:earth-science-climate-ge-late",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e5490b68e086bf5e",
+          "corpus_web.db · web_scout_facts · oalex-5f63ea9e939e89e1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5347",
+        "a": "subject:ancient-history:the-southeastern-ceremon-tepe",
+        "b": "subject:science:the-calcium-isotope",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:24f6d66a1cf1492a",
+          "corpus_web.db · web_scout_facts · oalex-d5243b8222f05a95"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5348",
+        "a": "subject:religion:father-confessors",
+        "b": "subject:occult:the-eye",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:23d87a6561581b8f",
+          "corpus_web.db · web_scout_facts · odm-707352f3a8686070"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -390808,16 +391994,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7275,
-    "micro_corpora": 1371,
-    "sub_corpora": 361,
-    "micro_corpora_promoted": 1689,
-    "sub_corpora_spawned": 346,
-    "topic_splits": 791,
-    "cross_corpus_edges": 5224,
-    "cross_corpus_edges_candidate": 5216,
+    "subjects": 7281,
+    "micro_corpora": 1376,
+    "sub_corpora": 362,
+    "micro_corpora_promoted": 1695,
+    "sub_corpora_spawned": 347,
+    "topic_splits": 794,
+    "cross_corpus_edges": 5293,
+    "cross_corpus_edges_candidate": 5285,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-30T23:50:48Z"
+    "last_growth_at": "2026-12-31T00:20:49Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -390826,99 +392012,131 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8801,
+    "living_doctrine_nodes_added": 8813,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5158,
+    "living_collision_links_added": 5226,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 7:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 6:30 PM ET",
-    "next_scheduled_et": "2026-12-30 7:30 PM ET",
+    "last_pulse_et": "2026-12-30 7:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 7:00 PM ET",
+    "next_scheduled_et": "2026-12-30 8:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 50,
-      "new_sub_nodes": 8,
+      "new_bridges": 68,
+      "new_sub_nodes": 12,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 58,
-      "new_subjects": 7,
+      "total_changes": 80,
+      "new_subjects": 11,
       "micro_corpora_promoted": 6,
       "sub_corpora_spawned": 1,
-      "topic_splits": 2,
-      "cross_corpus_edges": 53
+      "topic_splits": 3,
+      "cross_corpus_edges": 69
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-southeastern-ceremon-culture",
-        "label": "The Southeastern Ceremonial: Winter: Culture",
+        "id": "node:subject:science:chronic-alcohol",
+        "label": "Chronic & Alcohol",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:ancient-history:the-southeastern-ceremon-passage",
-        "label": "The Southeastern Ceremonial: Winter: Passage",
+        "id": "node:subject:religion:the-book-aleister-thelem-founded",
+        "label": "The Book: Aleister: Thelema: Crowley: Founded",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:history:matching",
-        "label": "Matching",
+        "id": "node:subject:religion:the-book-aleister-thelem-wikipedia",
+        "label": "The Book: Aleister: Thelema: Crowley: Wikipedia",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:consciousness:joseph-rodes-buchanan",
-        "label": "Joseph Rodes Buchanan",
+        "id": "node:subject:religion:the-book-aleister-thelem-dictated",
+        "label": "The Book: Aleister: Thelema: Crowley: Dictated",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:tree",
-        "label": "Tree",
+        "id": "node:subject:science:supplemental-information",
+        "label": "Supplemental Information",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:the-gremlin",
-        "label": "The Gremlin",
+        "id": "node:subject:science:pseudo",
+        "label": "Pseudo",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:apocrypha-myth:culture",
-        "label": "Culture",
+        "id": "node:subject:science:piperacillin-has",
+        "label": "Piperacillin & Has",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:turing-award",
-        "label": "Turing Award",
+        "id": "node:subject:history:permian",
+        "label": "Permian",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:apocrypha-myth:some-kind",
+        "label": "Some Kind",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:apocrypha-myth:new-copy",
+        "label": "New Copy",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:science:albert-hofmann",
+        "label": "Albert Hofmann",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:father-confessors",
+        "label": "Father Confessors",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-southeastern-ceremon-culture|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoir-thelema|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390926,7 +392144,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:newgrange|subject:ancient-history:the-southeastern-ceremon-culture|cross-corpus collision",
+        "id": "link:subject:occult:hermeticism-alchemy-herm-samuel|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390934,7 +392152,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:computing-ai-information|subject:consciousness:joseph-rodes-buchanan|cross-corpus collision",
+        "id": "link:subject:occult:rosicrucianism-secret-or-founded|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390942,7 +392160,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:newgrange|subject:ancient-history:the-southeastern-ceremon-passage|cross-corpus collision",
+        "id": "link:subject:occult:witchcraft-folk-magic-neopagan|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390950,7 +392168,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sacred-geometry:stonehenge|subject:ancient-history:the-southeastern-ceremon-culture|cross-corpus collision",
+        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390958,7 +392176,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-southeastern-ceremon-passage|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+        "id": "link:subject:deep-history:the-knights-templar-suppressed|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390966,7 +392184,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-hittite|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoir-crowley|subject:religion:the-book-aleister-thelem-dictated|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390974,7 +392192,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:giovanni-pico|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoir-founded|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390982,7 +392200,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:2017-the-old-taylor-is-d-includes|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:occult:witchcraft-folk-magic|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390990,7 +392208,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:chapter|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoir-occult|subject:religion:the-book-aleister-thelem-crowley-s|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -390998,7 +392216,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391006,7 +392224,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
+        "id": "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391014,7 +392232,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:joseph-rodes-buchanan|subject:occult:wikipedia-bridge-joseph-price|cross-corpus collision",
+        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391022,7 +392240,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:religion:sacred-ritual-comparativ-centered|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391030,7 +392248,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:tree|subject:ancient-history:the-piri-reis|cross-corpus collision",
+        "id": "link:subject:occult:spiritualism|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391038,7 +392256,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:the-gremlin|sigil:event/2|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-founded|sigil:event/2|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391046,7 +392264,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:allen-dulles|subject:science:allen-dulles|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-dictated|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391054,7 +392272,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:wikipedia-contains-religion|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
+        "id": "link:subject:deep-history:opus-dei|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391062,7 +392280,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:younger-dryas-paleoclimate|subject:science:the-new-swedish|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-founded|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391070,7 +392288,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-copper-scroll|subject:religion:the-ouroboros|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-founded|subject:apocrypha-myth:aleister-crowley|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391078,7 +392296,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:buddhism-dharma|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
+        "id": "link:subject:occult:the-temple|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391086,7 +392304,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:inquisition|subject:occult:the-eye|cross-corpus collision",
+        "id": "link:subject:occult:rosicrucian-secret-orders|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391094,7 +392312,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:music|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
+        "id": "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391102,7 +392320,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:nothing-records|cross-corpus collision",
+        "id": "link:subject:occult:kabbalah-esoteric-correspondence|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391110,7 +392328,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:computing-ai-information|subject:music:the-samaveda|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:uap-historical-sightings|subject:science:piperacillin-has|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391118,7 +392336,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:uap-folklore-high-strangeness|sigil:event/3|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-dictated|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391126,7 +392344,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:sacred-ritual-comparative|sigil:motif/ritual_repeated|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-wikipedia|subject:occult:wikipedia-bridge-joseph-book|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391134,7 +392352,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:astrophysics-exoplanets-cosmology|subject:sigil:pop-culture-references|cross-corpus collision",
+        "id": "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391142,7 +392360,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:the-book-aleister-thelem-crowley-s|subject:sigil:the-new-thought|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391150,7 +392368,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:lady-gaga-song|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+        "id": "link:subject:high-strangeness:buddhism|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391158,7 +392376,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:near-eastern-mesopotamia-canaanite|cross-corpus collision",
+        "id": "link:subject:ancient-history:faith|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391166,7 +392384,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:wikipedia|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
+        "id": "link:subject:consciousness:nde-psi-anomalous-cognition|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391174,7 +392392,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:culture|sigil:work/dartmouth-summoning-reel-2026|cross-corpus collision",
+        "id": "link:subject:ancient-history:greece-rome-mediterranean|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391182,7 +392400,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:the-new-thought|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:the-wikipedia-figure|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391190,7 +392408,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:introduction|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+        "id": "link:subject:science:biology-genetics-neuroscience|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391198,7 +392416,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+        "id": "link:subject:sigil:internet-folklore-memetics|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391206,7 +392424,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|sigil:tradition/norse_myth|cross-corpus collision",
+        "id": "link:sigil:work/dartmouth-summoning-reel-2026|subject:music:the-normal-concert|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391214,7 +392432,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:music:person/korn|subject:ancient-history:the-piri-reis|cross-corpus collision",
+        "id": "link:subject:religion:religious|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391222,7 +392440,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:2017-the-old-taylor-is-d-wikipedia|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+        "id": "link:subject:history:permian|subject:science:radiocarbon-dating|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391230,7 +392448,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:performance|subject:science:turing-award|cross-corpus collision",
+        "id": "link:subject:religion:the-book-aleister-thelem-wikipedia|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391238,7 +392456,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:deep-history:the-thule-society|subject:occult:tarot-divination-astrolo-laveyan|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:uap-propulsion-physics|science:motif/resonance|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391246,7 +392464,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:history:malnutrition-shortens|subject:science:the-drake-equation|cross-corpus collision",
+        "id": "link:subject:occult:the-temple|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391254,7 +392472,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:wikipedia-context|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:pentagon-military-uap|sigil:event/2|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391262,7 +392480,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:turing-award|subject:consciousness:alan-turing|cross-corpus collision",
+        "id": "link:subject:ancient-history:mesoamerica-andes-americas|subject:religion:sacred-ritual-comparativ-centered|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391270,7 +392488,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:religion:egyptian-religion-afterl-wikipedia|subject:occult:wikipedia-context-religious|cross-corpus collision",
+        "id": "link:subject:science:astrophysics-exoplanets-cosmology|subject:sacred-geometry:wikipedia-mathematics|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391278,7 +392496,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:high-strangeness:wikipedia|subject:religion:the-book-mormon-william-cites|cross-corpus collision",
+        "id": "link:subject:apocrypha-myth:some-kind|subject:religion:navajo|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391286,7 +392504,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:internet-folklore-memetics|subject:consciousness:scholasticism-was|cross-corpus collision",
+        "id": "link:subject:sigil:cinema-tv-mythic-motifs|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -391294,89 +392512,95 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:cinema-tv-mythic-motifs|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:sigil:work/black_mirror|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-old-testament|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision",
+        "id": "link:subject:religion:islam-sufism|subject:sigil:the-black-sabbath|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:ancient-history:the-southeastern-ceremon-culture",
-      "node:subject:ancient-history:the-southeastern-ceremon-passage",
-      "node:subject:history:matching",
-      "node:subject:consciousness:joseph-rodes-buchanan",
-      "node:subject:science:tree",
-      "node:subject:apocrypha-myth:the-gremlin",
-      "node:subject:apocrypha-myth:culture",
-      "node:subject:science:turing-award",
-      "link:subject:ancient-history:the-southeastern-ceremon-culture|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:sacred-geometry:newgrange|subject:ancient-history:the-southeastern-ceremon-culture|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:consciousness:joseph-rodes-buchanan|cross-corpus collision",
-      "link:subject:sacred-geometry:newgrange|subject:ancient-history:the-southeastern-ceremon-passage|cross-corpus collision",
-      "link:subject:sacred-geometry:stonehenge|subject:ancient-history:the-southeastern-ceremon-culture|cross-corpus collision",
-      "link:subject:ancient-history:the-southeastern-ceremon-passage|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
-      "link:subject:ancient-history:the-hittite|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:giovanni-pico|cross-corpus collision",
-      "link:subject:music:2017-the-old-taylor-is-d-includes|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:apocrypha-myth:chapter|subject:ancient-history:the-book-chapter-candidate|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:kabbalah-jewish-mysticism|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
-      "link:subject:consciousness:joseph-rodes-buchanan|subject:occult:wikipedia-bridge-joseph-price|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:religion:sacred-ritual-comparativ-centered|cross-corpus collision",
-      "link:subject:science:tree|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:apocrypha-myth:the-gremlin|sigil:event/2|cross-corpus collision",
-      "link:subject:deep-history:allen-dulles|subject:science:allen-dulles|cross-corpus collision",
-      "link:subject:religion:wikipedia-contains-religion|subject:ancient-history:the-old-norse-religion|cross-corpus collision",
-      "link:subject:deep-history:younger-dryas-paleoclimate|subject:science:the-new-swedish|cross-corpus collision",
-      "link:subject:ancient-history:the-copper-scroll|subject:religion:the-ouroboros|cross-corpus collision",
-      "link:subject:religion:buddhism-dharma|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-      "link:subject:religion:inquisition|subject:occult:the-eye|cross-corpus collision",
-      "link:subject:sigil:music|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:nothing-records|cross-corpus collision",
-      "link:subject:science:computing-ai-information|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:uap-strangeness:uap-folklore-high-strangeness|sigil:event/3|cross-corpus collision",
-      "link:subject:religion:sacred-ritual-comparative|sigil:motif/ritual_repeated|cross-corpus collision",
-      "link:subject:science:astrophysics-exoplanets-cosmology|subject:sigil:pop-culture-references|cross-corpus collision",
-      "link:subject:religion:the-book-aleister-thelem-crowley-s|subject:sigil:the-new-thought|cross-corpus collision",
-      "link:subject:sigil:lady-gaga-song|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:religion:near-eastern-mesopotamia-canaanite|cross-corpus collision",
-      "link:subject:apocrypha-myth:wikipedia|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-      "link:subject:apocrypha-myth:culture|sigil:work/dartmouth-summoning-reel-2026|cross-corpus collision",
-      "link:subject:sigil:the-new-thought|subject:music:pop-hip-hop-cultural-mot-music|cross-corpus collision",
-      "link:subject:consciousness:introduction|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|sigil:tradition/norse_myth|cross-corpus collision",
-      "link:music:person/korn|subject:ancient-history:the-piri-reis|cross-corpus collision",
-      "link:subject:music:2017-the-old-taylor-is-d-wikipedia|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:subject:music:performance|subject:science:turing-award|cross-corpus collision",
-      "link:subject:deep-history:the-thule-society|subject:occult:tarot-divination-astrolo-laveyan|cross-corpus collision",
-      "link:subject:history:malnutrition-shortens|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:ancient-history:indus-asia-silk-road|subject:apocrypha-myth:wikipedia-context|cross-corpus collision",
-      "link:subject:science:turing-award|subject:consciousness:alan-turing|cross-corpus collision",
-      "link:subject:religion:egyptian-religion-afterl-wikipedia|subject:occult:wikipedia-context-religious|cross-corpus collision",
-      "link:subject:high-strangeness:wikipedia|subject:religion:the-book-mormon-william-cites|cross-corpus collision",
-      "link:subject:sigil:internet-folklore-memetics|subject:consciousness:scholasticism-was|cross-corpus collision",
-      "link:subject:sigil:cinema-tv-mythic-motifs|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
-      "link:sigil:work/black_mirror|subject:high-strangeness:the-dead-sea|cross-corpus collision",
-      "link:subject:religion:the-old-testament|subject:ancient-history:the-old-norse-large-scale|cross-corpus collision"
+      "node:subject:science:chronic-alcohol",
+      "node:subject:religion:the-book-aleister-thelem-founded",
+      "node:subject:religion:the-book-aleister-thelem-wikipedia",
+      "node:subject:religion:the-book-aleister-thelem-dictated",
+      "node:subject:science:supplemental-information",
+      "node:subject:science:pseudo",
+      "node:subject:science:piperacillin-has",
+      "node:subject:history:permian",
+      "node:subject:apocrypha-myth:some-kind",
+      "node:subject:apocrypha-myth:new-copy",
+      "node:subject:science:albert-hofmann",
+      "node:subject:religion:father-confessors",
+      "link:subject:occult:ceremonial-magic-grimoir-thelema|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:hermeticism-alchemy-herm-samuel|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:rosicrucianism-secret-or-founded|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:witchcraft-folk-magic-neopagan|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:ancient-history:ancient-egypt-monuments|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:deep-history:the-knights-templar-suppressed|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoir-crowley|subject:religion:the-book-aleister-thelem-dictated|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoir-founded|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:witchcraft-folk-magic|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoir-occult|subject:religion:the-book-aleister-thelem-crowley-s|cross-corpus collision",
+      "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:mysticism-astral-occult|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:spiritualism|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-founded|sigil:event/2|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-dictated|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
+      "link:subject:deep-history:opus-dei|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-founded|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-founded|subject:apocrypha-myth:aleister-crowley|cross-corpus collision",
+      "link:subject:occult:the-temple|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:occult:rosicrucian-secret-orders|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:consciousness:meditation-contemplative-mind|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
+      "link:subject:occult:kabbalah-esoteric-correspondence|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:uap-strangeness:uap-historical-sightings|subject:science:piperacillin-has|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-dictated|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-wikipedia|subject:occult:wikipedia-bridge-joseph-book|cross-corpus collision",
+      "link:subject:occult:hermeticism-alchemy|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-aleister-thelem-wikipedia|cross-corpus collision",
+      "link:subject:high-strangeness:buddhism|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:ancient-history:faith|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:ancient-history:greece-rome-mediterranean|subject:religion:the-book-aleister-thelem-founded|cross-corpus collision",
+      "link:subject:uap-strangeness:the-wikipedia-figure|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
+      "link:subject:science:biology-genetics-neuroscience|subject:sacred-geometry:the-kabbalah|cross-corpus collision",
+      "link:subject:sigil:internet-folklore-memetics|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
+      "link:sigil:work/dartmouth-summoning-reel-2026|subject:music:the-normal-concert|cross-corpus collision",
+      "link:subject:religion:religious|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:history:permian|subject:science:radiocarbon-dating|cross-corpus collision",
+      "link:subject:religion:the-book-aleister-thelem-wikipedia|subject:occult:ceremonial-magic-grimoir-whose|cross-corpus collision",
+      "link:subject:uap-strangeness:uap-propulsion-physics|science:motif/resonance|cross-corpus collision",
+      "link:subject:occult:the-temple|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
+      "link:subject:uap-strangeness:pentagon-military-uap|sigil:event/2|cross-corpus collision",
+      "link:subject:ancient-history:mesoamerica-andes-americas|subject:religion:sacred-ritual-comparativ-centered|cross-corpus collision",
+      "link:subject:science:astrophysics-exoplanets-cosmology|subject:sacred-geometry:wikipedia-mathematics|cross-corpus collision",
+      "link:subject:apocrypha-myth:some-kind|subject:religion:navajo|cross-corpus collision",
+      "link:subject:sigil:cinema-tv-mythic-motifs|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
+      "link:subject:religion:islam-sufism|subject:sigil:the-black-sabbath|cross-corpus collision",
+      "link:subject:occult:rosicrucian-secret-orders|subject:music:the-samaveda|cross-corpus collision",
+      "link:subject:sigil:cinema-tv-mythic-motifs|music:work/sb2013-halftime|cross-corpus collision",
+      "link:subject:uap-strangeness:pentagon-military-uap|science|cross-corpus collision",
+      "link:subject:sacred-geometry:platonic-solids-polyhedra|subject:occult:witchcraft-rituals-secre-preview|cross-corpus collision",
+      "link:subject:consciousness:nde-psi-anomalous-cognition|subject:religion:father-confessors|cross-corpus collision",
+      "link:subject:consciousness:altered-states-psychedelics|subject:science:albert-hofmann|cross-corpus collision",
+      "link:subject:sacred-geometry:golden-ratio-fibonacci|subject:occult:ceremonial-magic-grimoir-occult|cross-corpus collision",
+      "link:subject:consciousness:altered-states-psychedelics|science:symbol/double-helix|cross-corpus collision",
+      "link:subject:religion:the-book-mormon-william-james-s|subject:ancient-history:the-book-enoch|cross-corpus collision",
+      "link:subject:consciousness:altered-states-psychedelics|subject:uap-strangeness:the-wikipedia-figure|cross-corpus collision",
+      "link:subject:sacred-geometry:the-kabbalah|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
+      "link:subject:apocrypha-myth:new-copy|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:science:albert-hofmann|consciousness|cross-corpus collision",
+      "link:subject:sacred-geometry:platonic-solids-polyhedra|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:occult:rosicrucian-secret-orders|subject:religion:the-eye|cross-corpus collision",
+      "link:subject:sigil:literature-comics-worldbuilding|subject:consciousness:william-burroughs|cross-corpus collision",
+      "link:subject:religion:egyptian-religion-afterl-trismegistus|subject:occult:hermeticism-alchemy-influenced|cross-corpus collision",
+      "link:subject:ancient-history:mortuary|subject:science:earth-science-climate-ge-late|cross-corpus collision",
+      "link:subject:ancient-history:the-southeastern-ceremon-tepe|subject:science:the-calcium-isotope|cross-corpus collision",
+      "link:subject:religion:father-confessors|subject:occult:the-eye|cross-corpus collision"
     ],
-    "note": "58 real change(s) since the previous snapshot.",
+    "note": "80 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
@@ -391466,6 +392690,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Kabbalah",
         "summary": "Aleister Crowley is linked within the Wikipedia article on Kabbalah.",
         "created_at": "2026-12-23T15:21:50Z"
+      },
+      {
+        "id": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "corpus": "religion",
+        "title": "'Aleister Crowley' is named in the Wikipedia article 'LaVeyan Satanism': Outlined in The Satanic Bible, LaVey defined magic as \"the change in situations or events in accordance with one's will, which would, using normall",
+        "rail": "ANCHOR",
+        "proof_tier": "ATTESTED",
+        "source_url": "https://en.wikipedia.org/wiki/LaVeyan_Satanism",
+        "summary": "The Satanic Bible defines magic as change in accordance with will, reflecting Aleister Crowley's influence.",
+        "created_at": "2026-12-30T23:58:11Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-03bf7f4e8ac7966a",
@@ -391616,16 +392850,6 @@
         "source_url": "https://en.wikipedia.org/wiki/J._Allen_Hynek",
         "summary": "The Wikipedia article on J. Allen Hynek mentions that the Air Force conducted three projects: Project Sign (1947–1949), Project Grudge (1949–1951), and Project Blue Book (1952–1969).",
         "created_at": "2026-12-23T19:27:37Z"
-      },
-      {
-        "id": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "corpus": "occult",
-        "title": "'The Sigil' is named in the Wikipedia article 'Satan': Anton LaVey adapted de Guaita's drawing for The Satanic Bible (1969), and it became an official emblem of LaVeyan Satanism known as the Sigil of Baphomet.",
-        "rail": "ANCHOR",
-        "proof_tier": "ATTESTED",
-        "source_url": "https://en.wikipedia.org/wiki/Satan",
-        "summary": "Anton LaVey adapted de Guaita's drawing for The Satanic Bible in 1969, and this adaptation became the official emblem of LaVeyan Satanism known as the Sigil of Baphomet.",
-        "created_at": "2026-12-23T16:57:08Z"
       },
       {
         "id": "cell-anchor-scout-fact-bcnd-2c019da474f48e1b",
@@ -391826,16 +393050,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Norse_mythology",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=apocrypha-myth | hop=1",
         "created_at": "2026-12-22T03:18:10Z"
-      },
-      {
-        "id": "cell-echo-bcnd-0e12a2e6f5fe3983",
-        "corpus": "pop",
-        "title": "Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://www.wikidata.org/wiki/Q36153",
-        "summary": "CANDIDATE — UNGRADED | shared_label_or_studio | strength=strong | target_corpus=None | hop=1",
-        "created_at": "2026-12-20T05:04:17Z"
       },
       {
         "id": "cell-echo-bcnd-120ddeade7e0463b",
@@ -392068,6 +393282,16 @@
         "created_at": "2026-12-20T05:04:17Z"
       },
       {
+        "id": "cell-echo-bcnd-291eeaa94ac4f8b0",
+        "corpus": "religion",
+        "title": "Wikipedia article 'Yazidism' links to 'Thelema'",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Yazidism",
+        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=religion | hop=1",
+        "created_at": "2026-12-22T00:53:22Z"
+      },
+      {
         "id": "cell-echo-bcnd-29c8493aa60c18d1",
         "corpus": "occult",
         "title": "Wikipedia article 'Temple of Set' links to 'Thelema'; context: Aquino's Book of Coming Forth by Night makes reference to The Book of the Law, a similarly revealed text produced by the occultist Aleister Crowley in 1904 which provided the basis for Crowley's religion of Thelema.",
@@ -392086,16 +393310,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Sam_Altman",
         "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=science | hop=1",
         "created_at": "2026-12-20T13:28:54Z"
-      },
-      {
-        "id": "cell-echo-bcnd-2ba33ded3e236e7b",
-        "corpus": "deep-history",
-        "title": "Wikipedia article 'Aleister Crowley' links to 'Thelema'; context: As the founder of the religion of Thelema in the early 20th century, he identified as its prophet, entrusted with guiding humanity into the Æon of Horus.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
-        "summary": "CANDIDATE — UNGRADED | references_motif | strength=weak | target_corpus=deep-history | hop=1",
-        "created_at": "2026-12-23T07:18:20Z"
       },
       {
         "id": "cell-echo-bcnd-2cd936f2fab31d00",
@@ -394568,16 +395782,6 @@
         "created_at": "2026-12-22T14:09:51Z"
       },
       {
-        "id": "cell-echo-orfree-dc7e788e4056d7dc",
-        "corpus": "music",
-        "title": "Beyoncé's 2016 visual album Lemonade features Yoruba orisha imagery (Oshun, Yemoja) and references the Haitian Vodou loa Erzulie Freda, connecting pop music to apocryphal-myth and religion symbolism.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Beyonc%C3%A9",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=apocrypha-myth | lead=bcnd-0e12a2e6f5fe3983 | snippet=Lemonade is the sixth studio album by American singer-songwriter Beyoncé, released on April 23, 2016, by Parkwood Entertainment and Columbia Records.",
-        "created_at": "2026-12-22T01:03:37Z"
-      },
-      {
         "id": "cell-echo-orfree-dec74f46e70bd48d",
         "corpus": "consciousness",
         "title": "Harold E. Puthoff and Russell Targ directed the Stanford Research Institute (SRI) remote viewing program in the 1970s and 1980s, studying psychic subjects including Uri Geller and Ingo Swann under U.S. government sponsorship (Project Stargate).",
@@ -394626,16 +395830,6 @@
         "source_url": "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=occult | lead=bcnd-aea1ce2178f3484c | snippet=The Second or Inner Order, the Rosae Rubeae et Aureae Crucis, taught magic, including scrying, astral travel, and alchemy.",
         "created_at": "2026-12-22T10:14:43Z"
-      },
-      {
-        "id": "cell-echo-orfree-eb6e646015d35fca",
-        "corpus": "music",
-        "title": "Aleister Crowley, founder of Thelema in 1904, is referenced in the lyrics of Led Zeppelin's 'Stairway to Heaven' (1971) and on the cover of The Beatles' 'Sgt. Pepper's Lonely Hearts Club Band' (1967), embedding occult symbolism in popular music.",
-        "rail": "ECHO",
-        "proof_tier": "ASSERTED",
-        "source_url": "https://en.wikipedia.org/wiki/Aleister_Crowley",
-        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=music | linked_corpus=pop | lead=bcnd-2ba33ded3e236e7b | snippet=As the founder of the religion of Thelema in the early 20th century, he identified as its prophet, entrusted with guiding humanity into the Æon of Horus.",
-        "created_at": "2026-12-23T22:13:16Z"
       },
       {
         "id": "cell-echo-orfree-ec5f69e1d34125ba",
@@ -394726,6 +395920,16 @@
         "source_url": "https://en.wikipedia.org/wiki/Ugaritic_religion",
         "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=religion | linked_corpus=ancient-history | lead=bcnd-a27312d7fe21d8a1 | snippet=Ugaritic religion refers to the religious beliefs and practices of the ancient city of Ugarit, in modern-day Syria.",
         "created_at": "2026-12-22T06:13:26Z"
+      },
+      {
+        "id": "cell-echo-orfree-faf066e48881c5c6",
+        "corpus": "sigil",
+        "title": "Yazidis venerate Melek Taus, the Peacock Angel, whose symbolism parallels the peacock as the vahana of Kartikeya (Murugan) in Hinduism; Yazidi communities are concentrated around Lalish in northern Iraq, with the faith tracing its structured form to the 12th-century reformer Adi ibn Musafir.",
+        "rail": "ECHO",
+        "proof_tier": "CANDIDATE",
+        "source_url": "https://en.wikipedia.org/wiki/Yazidism",
+        "summary": "CANDIDATE — UNGRADED | openrouter_free | model=nvidia/nemotron-3.5-super-vl:free | target_corpus=sigil | linked_corpus=religion | lead=bcnd-291eeaa94ac4f8b0 | snippet=Yazidism is a monotheistic ethnic religion... Melek Taus... Lalish... Adi ibn Musafir.",
+        "created_at": "2026-12-22T10:14:43Z"
       },
       {
         "id": "cell-echo-orfree-fd83dc8396b5a675",
@@ -395240,6 +396444,16 @@
         "matched_term": "stargate project"
       },
       {
+        "id": "bond-22c33bce484c",
+        "from_cell": "cell-echo-orfree-c5cea6f70687cf4b",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5392,
+        "evidence_quote": "Anton LaVey's 1969 book The Satanic Bible explicitly draws on the Romantic poet William Blake's reading of Milton's Satan as a rebel hero, linking LaVeyan Satanism to the literary corpus via Paradise Lost (1667).",
+        "matched_term": "satanic bible"
+      },
+      {
         "id": "bond-23773f86c3e6",
         "from_cell": "cell-echo-bcnd-38fd1b5f9f6121b5",
         "to_cell": "cell-anchor-music-tradition-laveyan-satanism",
@@ -395700,6 +396914,16 @@
         "matched_term": "lockheed"
       },
       {
+        "id": "bond-3dded22861ca",
+        "from_cell": "cell-echo-orfree-faf066e48881c5c6",
+        "to_cell": "cell-echo-bcnd-291eeaa94ac4f8b0",
+        "bond_type": "DERIVES_FROM",
+        "tier": "CANDIDATE",
+        "score": 0.5161,
+        "evidence_quote": "Yazidism is a monotheistic ethnic religion... Melek Taus... Lalish... Adi ibn Musafir.",
+        "matched_term": "yazidism"
+      },
+      {
         "id": "bond-3e67e7aceb9a",
         "from_cell": "cell-echo-bcnd-6f1fd491ffbf9dd7",
         "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
@@ -395800,6 +397024,16 @@
         "matched_term": "near east"
       },
       {
+        "id": "bond-498ac9cf148b",
+        "from_cell": "cell-echo-orfree-c4c8026109c8103d",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5667,
+        "evidence_quote": "Anton LaVey founded the Church of Satan in 1966 and published The Satanic Bible in 1969, linking LaVeyan Satanism to the occult corpus through its ritual use of Enochian keys and",
+        "matched_term": "satanic bible"
+      },
+      {
         "id": "bond-4a69716d100d",
         "from_cell": "cell-echo-bcnd-137d031c4e3ef450",
         "to_cell": "cell-anchor-scout-fact-bcnd-064d20a4b0baa72a",
@@ -395890,6 +397124,16 @@
         "matched_term": "poetic edda"
       },
       {
+        "id": "bond-513c981d1d01",
+        "from_cell": "cell-echo-orfree-9dbc91ff298549f2",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "CANDIDATE",
+        "score": 0.5532,
+        "evidence_quote": "Anton LaVey's 1969 book The Satanic Bible contains the 'Enochian Keys,' invocations written in Enochian, the angelic language recorded by John",
+        "matched_term": "satanic bible"
+      },
+      {
         "id": "bond-514e0c9f0bf9",
         "from_cell": "cell-echo-orfree-98c7b9238f867a5b",
         "to_cell": "cell-echo-bcnd-22abe48efdd1425a",
@@ -395938,16 +397182,6 @@
         "score": 0.8472,
         "evidence_quote": "Marilyn Manson's Antichrist Superstar was recorded at Nothing Studios in New Orleans and co-produced by Trent Reznor of Nine Inch Nails,",
         "matched_term": "antichrist superstar"
-      },
-      {
-        "id": "bond-552e56dc62e8",
-        "from_cell": "cell-echo-orfree-658546a4d8f55170",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5972,
-        "evidence_quote": "Anton LaVey's The Satanic Bible was published by Avon Books in 1969 and codified the Nine Satanic Statements and Enochian Keys as ritual texts for the Church of Satan, founded in San Francisco in 1966.",
-        "matched_term": "satanic bible"
       },
       {
         "id": "bond-5654f798b713",
@@ -396020,16 +397254,6 @@
         "matched_term": "sea scrolls"
       },
       {
-        "id": "bond-5cf245bcb258",
-        "from_cell": "cell-echo-orfree-1f5232d36503d55e",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5698,
-        "evidence_quote": "Anton LaVey's The Satanic Bible (1969) codifies the Black Mass ritual, inverting the Catholic Latin Tridentine Mass (codified 1570)",
-        "matched_term": "satanic bible"
-      },
-      {
         "id": "bond-5e0107fd4f9a",
         "from_cell": "cell-echo-orfree-331edba8a0835da2",
         "to_cell": "cell-anchor-scout-fact-bcnd-499975b40a51d226",
@@ -396090,6 +397314,16 @@
         "matched_term": "iron age"
       },
       {
+        "id": "bond-6166eb736e66",
+        "from_cell": "cell-echo-orfree-1f5232d36503d55e",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5521,
+        "evidence_quote": "Anton LaVey's The Satanic Bible (1969) codifies the Black Mass ritual, inverting the Catholic Latin Tridentine Mass (codified 1570)",
+        "matched_term": "satanic bible"
+      },
+      {
         "id": "bond-62d41ab18601",
         "from_cell": "cell-echo-bcnd-137d031c4e3ef450",
         "to_cell": "cell-anchor-scout-fact-bcnd-0b37e39c92d1ef93",
@@ -396128,16 +397362,6 @@
         "score": 0.5288,
         "evidence_quote": "Arts in Washington, D.C., on September 8, 1971, and its liturgical structure incorporates the Roman Catholic Tridentine Mass alongside contemporary protest texts, directly connecting 20th-century classical",
         "matched_term": "roman catholic"
-      },
-      {
-        "id": "bond-641a3cdaec55",
-        "from_cell": "cell-echo-orfree-69ec6eed85ffb9eb",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5789,
-        "evidence_quote": "Anton LaVey's 'The Satanic Bible' (1969) contains invocations to Lucifer as one of the Four Crown Princes of Hell, assigning him to",
-        "matched_term": "satanic bible"
       },
       {
         "id": "bond-653ea94e3c1a",
@@ -396408,6 +397632,16 @@
         "score": 0.525,
         "evidence_quote": "The Roman Catholic Church, on the other hand, while acknowledging the primacy of the Russian Orthodox Church in Russia,",
         "matched_term": "catholic church"
+      },
+      {
+        "id": "bond-792fc92c9c6e",
+        "from_cell": "cell-echo-orfree-69ec6eed85ffb9eb",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5581,
+        "evidence_quote": "Anton LaVey's 'The Satanic Bible' (1969) contains invocations to Lucifer as one of the Four Crown Princes of Hell, assigning him to",
+        "matched_term": "satanic bible"
       },
       {
         "id": "bond-797933321ec2",
@@ -397010,16 +398244,6 @@
         "matched_term": "led zeppelin"
       },
       {
-        "id": "bond-a3da145c5346",
-        "from_cell": "cell-echo-orfree-c5cea6f70687cf4b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5667,
-        "evidence_quote": "Anton LaVey's 1969 book The Satanic Bible explicitly draws on the Romantic poet William Blake's reading of Milton's Satan as a rebel hero, linking LaVeyan Satanism to the literary corpus via Paradise Lost (1667).",
-        "matched_term": "satanic bible"
-      },
-      {
         "id": "bond-a41cebb64615",
         "from_cell": "cell-echo-orfree-2f67f0293473331a",
         "to_cell": "cell-anchor-scout-fact-bcnd-3072b28dd7216072",
@@ -397268,16 +398492,6 @@
         "score": 0.6552,
         "evidence_quote": "J. Allen Hynek served as scientific consultant to the U.S. Air Force's Project Blue Book from 1948 to 1969, applying astrophysics methodology to UFO reports before founding the Center for UFO Studies in 1973.",
         "matched_term": "air force"
-      },
-      {
-        "id": "bond-b52d59578476",
-        "from_cell": "cell-echo-orfree-dc7e788e4056d7dc",
-        "to_cell": "cell-echo-bcnd-0e12a2e6f5fe3983",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.5571,
-        "evidence_quote": "Lemonade is the sixth studio album by American singer-songwriter Beyoncé, released on April 23, 2016, by Parkwood Entertainment and Columbia Records.",
-        "matched_term": "parkwood entertainment"
       },
       {
         "id": "bond-b688d12404da",
@@ -397560,16 +398774,6 @@
         "matched_term": "stargate project"
       },
       {
-        "id": "bond-c4d3a487b672",
-        "from_cell": "cell-echo-bcnd-2ba33ded3e236e7b",
-        "to_cell": "cell-anchor-scout-fact-bcnd-02a8a1f22a3faad1",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5769,
-        "evidence_quote": "Wikipedia article 'Aleister Crowley' links to 'Thelema'; context: As the founder of the religion of Thelema in the early 20th century, he identified as its prophet, entrusted with guiding humanity into the Æon of Horus.",
-        "matched_term": "aleister crowley"
-      },
-      {
         "id": "bond-c505d3fa19a3",
         "from_cell": "cell-echo-orfree-f636add76bc08276",
         "to_cell": "cell-echo-bcnd-1d9a754d146eca48",
@@ -397648,16 +398852,6 @@
         "score": 0.6429,
         "evidence_quote": "Absolute Time Ranges in the Plateau of the Late Bronze to Iron Age Transition and the Appearance of Bichrome Pottery in Canaan, Southern Levant",
         "matched_term": "late bronze"
-      },
-      {
-        "id": "bond-c72b39869678",
-        "from_cell": "cell-echo-orfree-c4c8026109c8103d",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "ASSERTED",
-        "score": 0.5875,
-        "evidence_quote": "Anton LaVey founded the Church of Satan in 1966 and published The Satanic Bible in 1969, linking LaVeyan Satanism to the occult corpus through its ritual use of Enochian keys and",
-        "matched_term": "satanic bible"
       },
       {
         "id": "bond-c76e988990b9",
@@ -398130,16 +399324,6 @@
         "matched_term": "buddhism"
       },
       {
-        "id": "bond-e62d6eb526c0",
-        "from_cell": "cell-echo-orfree-9dbc91ff298549f2",
-        "to_cell": "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26",
-        "bond_type": "ECHOES",
-        "tier": "CANDIDATE",
-        "score": 0.5854,
-        "evidence_quote": "Anton LaVey's 1969 book The Satanic Bible contains the 'Enochian Keys,' invocations written in Enochian, the angelic language recorded by John",
-        "matched_term": "satanic bible"
-      },
-      {
         "id": "bond-e7657495e4f4",
         "from_cell": "cell-echo-orfree-03eaa4f64c08e27b",
         "to_cell": "cell-anchor-scout-fact-bcnd-34a2fb32f582dc27",
@@ -398340,16 +399524,6 @@
         "matched_term": "liddell macgregor"
       },
       {
-        "id": "bond-f43d226178da",
-        "from_cell": "cell-echo-orfree-eb6e646015d35fca",
-        "to_cell": "cell-echo-bcnd-2ba33ded3e236e7b",
-        "bond_type": "DERIVES_FROM",
-        "tier": "ASSERTED",
-        "score": 0.6833,
-        "evidence_quote": "Aleister Crowley, founder of Thelema in 1904, is referenced in the lyrics of Led Zeppelin's 'Stairway to Heaven'",
-        "matched_term": "aleister crowley"
-      },
-      {
         "id": "bond-f497bb5ff139",
         "from_cell": "cell-echo-oalex-8b7eaa37b8bbf459",
         "to_cell": "cell-anchor-scout-fact-bcnd-02738208a096f6e9",
@@ -398368,6 +399542,16 @@
         "score": 0.5172,
         "evidence_quote": "under physicist Edward Condon and linked UAP investigations to government-funded science programs of the Cold War era.",
         "matched_term": "cold war"
+      },
+      {
+        "id": "bond-f62f8d6f83c7",
+        "from_cell": "cell-echo-orfree-658546a4d8f55170",
+        "to_cell": "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5595,
+        "evidence_quote": "Anton LaVey's The Satanic Bible was published by Avon Books in 1969 and codified the Nine Satanic Statements and Enochian Keys as ritual texts for the Church of Satan, founded in San Francisco in 1966.",
+        "matched_term": "satanic bible"
       },
       {
         "id": "bond-f638433362c3",
@@ -398478,6 +399662,16 @@
         "score": 0.5319,
         "evidence_quote": "The Nag Hammadi library, a collection of early Christian and Gnostic texts discovered in Upper Egypt in 1945, includes",
         "matched_term": "nag hammadi"
+      },
+      {
+        "id": "bond-ff0c22d9e69e",
+        "from_cell": "cell-echo-orfree-023aa717800f8e83",
+        "to_cell": "cell-anchor-scout-fact-bcnd-02a8a1f22a3faad1",
+        "bond_type": "ECHOES",
+        "tier": "ASSERTED",
+        "score": 0.5256,
+        "evidence_quote": "Aleister Crowley joined the Hermetic Order of the Golden Dawn in 1899 and later developed Thelema, whose central text",
+        "matched_term": "aleister crowley"
       }
     ],
     "strands": [
@@ -398520,9 +399714,9 @@
           "cell-echo-bcnd-14b01a0ef5858a9d",
           "cell-echo-bcnd-27bcbeb5e45dcd6c",
           "cell-echo-bcnd-29c8493aa60c18d1",
-          "cell-echo-bcnd-2ba33ded3e236e7b",
           "cell-echo-bcnd-3072ca0710e64eaa",
           "cell-echo-bcnd-b70be104da051b1c",
+          "cell-echo-orfree-023aa717800f8e83",
           "cell-echo-orfree-0fbe3528988a78a1",
           "cell-echo-orfree-d7dfaac2902b02c4"
         ],
@@ -398530,9 +399724,9 @@
           "bond-351ca374e432",
           "bond-c314284011df",
           "bond-837d2d27107f",
-          "bond-c4d3a487b672",
           "bond-a116fe1cf678",
           "bond-c2235e9a5afd",
+          "bond-ff0c22d9e69e",
           "bond-5720dad6a2d4",
           "bond-1c66c0ad836f"
         ]
@@ -399156,19 +400350,6 @@
         ]
       },
       {
-        "id": "strand-lineage-bcnd-0e12a2e6f5fe3983",
-        "title": "Lineage: Wikidata Q36153 states 'Beyoncé' record label 'Parkwood Entertainment' (P264)",
-        "motif": "lead=bcnd-0e12a2e6f5fe3983",
-        "anchor_cells": [],
-        "echo_cells": [
-          "cell-echo-bcnd-0e12a2e6f5fe3983",
-          "cell-echo-orfree-dc7e788e4056d7dc"
-        ],
-        "rung_bond_ids": [
-          "bond-b52d59578476"
-        ]
-      },
-      {
         "id": "strand-lineage-bcnd-120ddeade7e0463b",
         "title": "Lineage: Wikipedia article 'National Institute for Discovery Science' links to 'Skinwalker Ranch'; ",
         "motif": "lead=bcnd-120ddeade7e0463b",
@@ -399270,6 +400451,19 @@
         ],
         "rung_bond_ids": [
           "bond-45cf9bbec2f1"
+        ]
+      },
+      {
+        "id": "strand-lineage-bcnd-1cc702f33a28b91f",
+        "title": "Lineage: 'Hungarian mythology' is linked in the Wikipedia article 'Thelema'",
+        "motif": "lead=bcnd-1cc702f33a28b91f",
+        "anchor_cells": [],
+        "echo_cells": [
+          "cell-echo-bcnd-1cc702f33a28b91f",
+          "cell-echo-orfree-1487ca737aae038b"
+        ],
+        "rung_bond_ids": [
+          "bond-c12f018b4f83"
         ]
       },
       {
@@ -399537,7 +400731,7 @@
         "title": "Motif: satanic bible",
         "motif": "satanic bible",
         "anchor_cells": [
-          "cell-anchor-scout-fact-bcnd-26da2135ed9f7b26"
+          "cell-anchor-scout-fact-bcnd-037c8b8cbddf3013"
         ],
         "echo_cells": [
           "cell-echo-orfree-1f5232d36503d55e",
@@ -399548,12 +400742,12 @@
           "cell-echo-orfree-c5cea6f70687cf4b"
         ],
         "rung_bond_ids": [
-          "bond-5cf245bcb258",
-          "bond-552e56dc62e8",
-          "bond-641a3cdaec55",
-          "bond-e62d6eb526c0",
-          "bond-c72b39869678",
-          "bond-a3da145c5346"
+          "bond-6166eb736e66",
+          "bond-f62f8d6f83c7",
+          "bond-792fc92c9c6e",
+          "bond-513c981d1d01",
+          "bond-498ac9cf148b",
+          "bond-22c33bce484c"
         ]
       },
       {
