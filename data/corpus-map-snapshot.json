@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2026-12-31T01:00:15Z",
-  "generated_at_et": "2026-12-30 8:00 PM ET",
+  "generated_at_utc": "2026-12-31T01:30:21Z",
+  "generated_at_et": "2026-12-30 8:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -371,7 +371,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 941
+          "value": 942
         }
       ],
       "candidates_targeted": 0
@@ -535,7 +535,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 477
+          "value": 478
         }
       ],
       "candidates_targeted": 1117
@@ -554,7 +554,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 743
+          "value": 744
         }
       ],
       "candidates_targeted": 2014
@@ -113648,27 +113648,27 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 15998,
-      "cells": 1485,
-      "links": 5295,
-      "cross_links": 5201,
+      "nodes": 16002,
+      "cells": 1488,
+      "links": 5312,
+      "cross_links": 5218,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5197
+        "CANDIDATE": 5214
       },
       "by_corpus": {
         "silas": 222,
-        "science": 1102,
+        "science": 1103,
         "history": 502,
         "music": 1945,
         "sigil": 950,
         "cryptids": 554,
         "extraterrestrial-life": 284,
         "paranormal": 249,
-        "high-strangeness": 941,
+        "high-strangeness": 942,
         "conspiracy": 85,
         "religion": 1800,
         "occult": 1476,
@@ -113676,8 +113676,8 @@
         "ancient-history": 2110,
         "uap-strangeness": 556,
         "apocrypha-myth": 1036,
-        "sacred-geometry": 477,
-        "deep-history": 743
+        "sacred-geometry": 478,
+        "deep-history": 744
       }
     },
     "nodes": [
@@ -113963,7 +113963,8 @@
           "subject:science:list",
           "subject:science:moon",
           "subject:science:the-examines",
-          "subject:science:performance-analysis"
+          "subject:science:performance-analysis",
+          "subject:science:context"
         ]
       },
       {
@@ -143754,6 +143755,7 @@
           "subject:high-strangeness:figure",
           "subject:high-strangeness:boston-college",
           "subject:high-strangeness:heresy",
+          "subject:high-strangeness:christian",
           "scout:bcnd-281aca4b3a6da1f4",
           "scout:odm-37d35c30fb07a154",
           "scout:odm-61f5f90d4d1f5d32",
@@ -144819,7 +144821,8 @@
           "subject:sacred-geometry:quasi",
           "subject:sacred-geometry:aesthetic-megalithic",
           "subject:sacred-geometry:behavioral",
-          "subject:sacred-geometry:blombos-cave"
+          "subject:sacred-geometry:blombos-cave",
+          "subject:sacred-geometry:the-historical-vedic"
         ]
       },
       {
@@ -144887,6 +144890,7 @@
           "subject:deep-history:indigenous",
           "subject:deep-history:the-laguna-copperplate",
           "subject:deep-history:dead-sea",
+          "subject:deep-history:black-sea",
           "subject:deep-history:cooling",
           "subject:deep-history:the-atlantic-ocean",
           "subject:deep-history:united-states",
@@ -144935,7 +144939,6 @@
           "subject:deep-history:anatoly-fomenko",
           "subject:deep-history:sardinian",
           "subject:deep-history:atlantic-ocean",
-          "subject:deep-history:black-sea",
           "subject:deep-history:sikh",
           "subject:deep-history:thylacine",
           "subject:deep-history:straight",
@@ -145011,7 +145014,8 @@
           "subject:deep-history:the-impeachment",
           "subject:deep-history:knigge-weishaupt",
           "subject:deep-history:finding-port",
-          "subject:deep-history:famed-pacific"
+          "subject:deep-history:famed-pacific",
+          "subject:deep-history:the-watergate"
         ]
       },
       {
@@ -172918,6 +172922,18 @@
         ]
       },
       {
+        "id": "subject:deep-history:black-sea",
+        "corpus": "deep-history",
+        "kind": "micro_corpus",
+        "name": "Black Sea",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:black-sea",
+        "children": [
+          "scout:odm-1c2882713486f256"
+        ]
+      },
+      {
         "id": "subject:deep-history:cooling",
         "corpus": "deep-history",
         "kind": "micro_corpus",
@@ -181125,18 +181141,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:atlantic-ocean",
         "children": [
           "scout:odm-085b8b874d32f0f0"
-        ]
-      },
-      {
-        "id": "subject:deep-history:black-sea",
-        "corpus": "deep-history",
-        "kind": "topic",
-        "name": "Black Sea",
-        "parent": "deep-history",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:black-sea",
-        "children": [
-          "scout:odm-1c2882713486f256"
         ]
       },
       {
@@ -189526,6 +189530,42 @@
         "parent": "sigil",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:sigil:the-loch-ness"
+      },
+      {
+        "id": "subject:high-strangeness:christian",
+        "corpus": "high-strangeness",
+        "kind": "topic",
+        "name": "Christian",
+        "parent": "high-strangeness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:high-strangeness:christian"
+      },
+      {
+        "id": "subject:deep-history:the-watergate",
+        "corpus": "deep-history",
+        "kind": "topic",
+        "name": "The Watergate",
+        "parent": "deep-history",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:deep-history:the-watergate"
+      },
+      {
+        "id": "subject:science:context",
+        "corpus": "science",
+        "kind": "topic",
+        "name": "Context",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:context"
+      },
+      {
+        "id": "subject:sacred-geometry:the-historical-vedic",
+        "corpus": "sacred-geometry",
+        "kind": "topic",
+        "name": "The Historical Vedic",
+        "parent": "sacred-geometry",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:sacred-geometry:the-historical-vedic"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -326121,12 +326161,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> consciousness) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8a46532ae050ae52",
-          "corpus_web.db · web_scout_facts · bcnd-2b67b458878b85f8"
+          "corpus_web.db · web_scout_facts · bcnd-2b67b458878b85f8",
+          "corpus_web.db · web_scout_facts · bcnd-699f4f55d36428ee"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L963",
@@ -332998,13 +333039,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d0e295eaf5b53342",
           "corpus_web.db · web_scout_facts · orfree-0665a57922928d35",
-          "corpus_web.db · web_scout_facts · orfree-1c29c2f452a30eff"
+          "corpus_web.db · web_scout_facts · orfree-1c29c2f452a30eff",
+          "corpus_web.db · web_scout_facts · bcnd-e80e756ef8312af1"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L1402",
@@ -333878,7 +333920,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> apocrypha-myth) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:18cf649b901b0dce",
           "corpus_web.db · web_scout_facts · orfree-937699e9c69a1a37",
@@ -333887,7 +333929,7 @@
           "corpus_web.db · web_scout_facts · orfree-72c6cdf48790a1d3",
           "corpus_web.db · web_scout_facts · orfree-a9e9834b6a126998"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L1458",
@@ -335221,7 +335263,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 19 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 20 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:d04091862b538d3f",
           "corpus_web.db · web_scout_facts · orfree-cfddb9dc3f889d08",
@@ -335230,7 +335272,7 @@
           "corpus_web.db · web_scout_facts · orfree-f7e43e9906ee41e7",
           "corpus_web.db · web_scout_facts · orfree-00812d735563e110"
         ],
-        "fact_count": 19
+        "fact_count": 20
       },
       {
         "id": "L1543",
@@ -338446,7 +338488,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 12 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 13 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:bad4432a383f5cda",
           "corpus_web.db · web_scout_facts · orfree-9e33bd43ce28d1bd",
@@ -338455,7 +338497,7 @@
           "corpus_web.db · web_scout_facts · bcnd-64d52205235c593a",
           "corpus_web.db · web_scout_facts · bcnd-52b834bd73508d6a"
         ],
-        "fact_count": 12
+        "fact_count": 13
       },
       {
         "id": "L1749",
@@ -340103,14 +340145,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:ec05bce6652f3de4",
           "corpus_web.db · web_scout_facts · orfree-18ee1d7c6bb3ade7",
           "corpus_web.db · web_scout_facts · orfree-d399cb40a60c2033",
-          "corpus_web.db · web_scout_facts · bcnd-4228fb308e8e3bbf"
+          "corpus_web.db · web_scout_facts · bcnd-4228fb308e8e3bbf",
+          "corpus_web.db · web_scout_facts · orfree-3f6e264a1a150493"
         ],
-        "fact_count": 3
+        "fact_count": 4
       },
       {
         "id": "L1854",
@@ -348683,12 +348726,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> ancient-history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:5434e20a533d9c50",
-          "corpus_web.db · web_scout_facts · orfree-d47f9ebe7f9ac7af"
+          "corpus_web.db · web_scout_facts · orfree-d47f9ebe7f9ac7af",
+          "corpus_web.db · web_scout_facts · orfree-38daa76ee31ed920"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2409",
@@ -353031,7 +353075,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 9 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> occult) supported by 10 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:b6a797f313e9b260",
           "corpus_web.db · web_scout_facts · orfree-0aff4f4bd684286f",
@@ -353040,7 +353084,7 @@
           "corpus_web.db · web_scout_facts · orfree-79e156797e4bef07",
           "corpus_web.db · web_scout_facts · orfree-af7f564497d425ec"
         ],
-        "fact_count": 9
+        "fact_count": 10
       },
       {
         "id": "L2689",
@@ -363753,12 +363797,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:affb1579d96f2aaf",
-          "corpus_web.db · web_scout_facts · bcnd-df405f1073bbb2fb"
+          "corpus_web.db · web_scout_facts · bcnd-df405f1073bbb2fb",
+          "corpus_web.db · web_scout_facts · bcnd-9c00884b3c8a1e0f"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L3389",
@@ -367282,13 +367327,14 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 3 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:3ba90e1428fbdd1c",
           "corpus_web.db · web_scout_facts · bcnd-9e558abe6835e605",
-          "corpus_web.db · web_scout_facts · bcnd-c7fc586bbaf49f9c"
+          "corpus_web.db · web_scout_facts · bcnd-c7fc586bbaf49f9c",
+          "corpus_web.db · web_scout_facts · bcnd-7791189586d0c45d"
         ],
-        "fact_count": 2
+        "fact_count": 3
       },
       {
         "id": "L3621",
@@ -373134,13 +373180,15 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:40e7b8e54aa9bb07",
           "corpus_web.db · web_scout_facts · bcnd-6909501be5719378",
-          "corpus_web.db · web_scout_facts · bcnd-01470ea2b8d0a487"
+          "corpus_web.db · web_scout_facts · bcnd-01470ea2b8d0a487",
+          "corpus_web.db · web_scout_facts · bcnd-67d2ab353ae38bcd",
+          "corpus_web.db · web_scout_facts · bcnd-aad21ab23c591ef7"
         ],
-        "fact_count": 2
+        "fact_count": 4
       },
       {
         "id": "L4000",
@@ -391197,7 +391245,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:8cddf41455bef8f5",
           "corpus_web.db · web_scout_facts · orfree-576505b6db7f10d4",
@@ -391206,7 +391254,7 @@
           "corpus_web.db · web_scout_facts · orfree-47e0e92c50bae10d",
           "corpus_web.db · web_scout_facts · orfree-fb492b4ab227ae39"
         ],
-        "fact_count": 5
+        "fact_count": 6
       },
       {
         "id": "L5293",
@@ -391451,15 +391499,16 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 4 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 5 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c0384f068f4271d0",
           "corpus_web.db · web_scout_facts · bcnd-0b37e39c92d1ef93",
           "corpus_web.db · web_scout_facts · bcnd-8075a2e435a6b453",
           "corpus_web.db · web_scout_facts · bcnd-4c5ddf6878a6ba2f",
-          "corpus_web.db · web_scout_facts · bcnd-1ccdaa82d3a17548"
+          "corpus_web.db · web_scout_facts · bcnd-1ccdaa82d3a17548",
+          "corpus_web.db · web_scout_facts · bcnd-bc2c4275ceb8f1be"
         ],
-        "fact_count": 4
+        "fact_count": 5
       },
       {
         "id": "L5309",
@@ -392850,6 +392899,261 @@
           "corpus_web.db · web_scout_facts · orfree-a6fe7974ee4b1be0"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5404",
+        "a": "subject:ancient-history:the-historical-vedic",
+        "b": "subject:sacred-geometry:the-historical-vedic",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> sacred-geometry) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a12330ac06e6fe4b",
+          "corpus_web.db · web_scout_facts · orfree-9029e72fce75d8b9"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5405",
+        "a": "subject:occult:ceremonial-magic-grimoires",
+        "b": "subject:deep-history:john-dee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> deep-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ec2750c6d15082af",
+          "corpus_web.db · web_scout_facts · bcnd-91717542dfb2a3cf"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5406",
+        "a": "subject:high-strangeness:christian",
+        "b": "religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f81899b06bae3e4a",
+          "corpus_web.db · web_scout_facts · odm-300cf54bfe396065"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5407",
+        "a": "subject:uap-strangeness:wikipedia",
+        "b": "subject:apocrypha-myth:wikipedia-context",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d01db614827687a6",
+          "corpus_web.db · web_scout_facts · odm-8c7dc507355f3c42"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5408",
+        "a": "subject:sigil:symbols-heraldry-semiotics",
+        "b": "subject:music:2017-the-old-taylor-is-d-korn",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> music) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5483ae5744612afc",
+          "corpus_web.db · web_scout_facts · orfree-2c0f3f82d8bec91a"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5409",
+        "a": "subject:ancient-history:ancient-egypt-monuments",
+        "b": "subject:apocrypha-myth:gnostic-gospels-nag-hamm-codex",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:83c7276ac839f9ad",
+          "corpus_web.db · web_scout_facts · orfree-5d24f906c4e97072"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5410",
+        "a": "subject:deep-history:wikidata",
+        "b": "subject:high-strangeness:john-dee",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:f73054c59d626eb3",
+          "corpus_web.db · web_scout_facts · orfree-7577215f29d87c1f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5411",
+        "a": "subject:deep-history:the-watergate",
+        "b": "subject:high-strangeness:the-watergate",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> high-strangeness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:35b6ffac1338f731",
+          "corpus_web.db · web_scout_facts · orfree-c3a2080fef73de60"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5412",
+        "a": "subject:deep-history:black-sea",
+        "b": "subject:apocrypha-myth:the-jersey-devil",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0deac8fea2d6d308",
+          "corpus_web.db · web_scout_facts · orfree-cb74f592b57a9af4"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5413",
+        "a": "subject:occult:ceremonial-magic-grimoires",
+        "b": "subject:religion:the-book-mormon-william-james-s",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:653d642f76c1729d",
+          "corpus_web.db · web_scout_facts · bcnd-aea2140a1b7c3eb8"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5414",
+        "a": "subject:deep-history:the-fama-fraternitatis-w-names",
+        "b": "subject:occult:wikipedia-mormon",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:d99c662611889f72",
+          "corpus_web.db · web_scout_facts · bcnd-be342d1352b5624e"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5415",
+        "a": "subject:deep-history:the-fama-fraternitatis-w-names",
+        "b": "subject:occult:wikipedia-context-religious",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (deep-history <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9ec95c556d0309ae",
+          "corpus_web.db · web_scout_facts · bcnd-d1b783a78cab3d7c"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5416",
+        "a": "subject:ancient-history:the-southeastern-ceremon-passage",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (ancient-history <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:5f3bf2854970c987",
+          "corpus_web.db · web_scout_facts · odm-c2ee796883f68aa5"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5417",
+        "a": "subject:uap-strangeness:the-wikipedia-flying-obj-unidentified",
+        "b": "subject:occult:demonology-spiritual-war-dark",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (uap-strangeness <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:6e741a5600abfee9",
+          "corpus_web.db · web_scout_facts · orfree-3f5953d0b6990dd6"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5418",
+        "a": "subject:religion:sacred-ritual-comparative",
+        "b": "subject:occult:haitian",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:bf542ace9a5feb04",
+          "corpus_web.db · web_scout_facts · orfree-a9735703945e9447"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5419",
+        "a": "subject:sacred-geometry:the-historical-vedic",
+        "b": "subject:religion:the-ouroboros",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sacred-geometry <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9185aabce82063d7",
+          "corpus_web.db · web_scout_facts · orfree-e220a53ed8f8d4e3"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5420",
+        "a": "subject:occult:witchcraft-folk-magic",
+        "b": "subject:sigil:the-satanic-temple",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> sigil) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:e74aa1d7a82741cb",
+          "corpus_web.db · web_scout_facts · orfree-ef26d5156bbd1217"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -392964,16 +393268,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7290,
-    "micro_corpora": 1380,
+    "subjects": 7293,
+    "micro_corpora": 1381,
     "sub_corpora": 365,
-    "micro_corpora_promoted": 1702,
+    "micro_corpora_promoted": 1703,
     "sub_corpora_spawned": 350,
     "topic_splits": 800,
-    "cross_corpus_edges": 5349,
-    "cross_corpus_edges_candidate": 5341,
+    "cross_corpus_edges": 5366,
+    "cross_corpus_edges_candidate": 5358,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2026-12-31T00:50:50Z"
+    "last_growth_at": "2026-12-31T01:00:51Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -392982,163 +393286,67 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8829,
+    "living_doctrine_nodes_added": 8833,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5281,
+    "living_collision_links_added": 5298,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2026-12-30 8:00 PM ET",
-    "previous_snapshot_et": "2026-12-30 7:30 PM ET",
-    "next_scheduled_et": "2026-12-30 8:30 PM ET",
+    "last_pulse_et": "2026-12-30 8:30 PM ET",
+    "previous_snapshot_et": "2026-12-30 8:00 PM ET",
+    "next_scheduled_et": "2026-12-30 9:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 52,
-      "new_sub_nodes": 16,
+      "new_bridges": 17,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 68,
-      "new_subjects": 13,
-      "micro_corpora_promoted": 7,
-      "sub_corpora_spawned": 3,
-      "topic_splits": 6,
-      "cross_corpus_edges": 56
+      "total_changes": 21,
+      "new_subjects": 4,
+      "micro_corpora_promoted": 1,
+      "sub_corpora_spawned": 0,
+      "topic_splits": 0,
+      "cross_corpus_edges": 17
     },
     "recent_mutations": [
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:buttergate-palm-oil",
-        "label": "Buttergate: Palm-Oil",
+        "id": "node:subject:high-strangeness:christian",
+        "label": "Christian",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:science:buttergate-crossref-indexed",
-        "label": "Buttergate: Crossref-Indexed",
+        "id": "node:subject:deep-history:the-watergate",
+        "label": "The Watergate",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:katy-perry-song-perry-s",
-        "label": "Katy Perry: Song: Perry'S",
+        "id": "node:subject:science:context",
+        "label": "Context",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "node",
-        "id": "node:subject:sigil:katy-perry-song-horse",
-        "label": "Katy Perry: Song: Horse",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:the-younger-dryas-wikipedia",
-        "label": "The Younger Dryas: Wikipedia",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:ancient-history:the-younger-dryas-hypothesis",
-        "label": "The Younger Dryas: Hypothesis",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:active",
-        "label": "Active",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:temporal",
-        "label": "Temporal",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:list",
-        "label": "List",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:list",
-        "label": "List",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:moon",
-        "label": "Moon",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:apocrypha-myth:spring",
-        "label": "Spring",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:religion:the-digambara",
-        "label": "The Digambara",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:the-examines",
-        "label": "The & Examines",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:science:performance-analysis",
-        "label": "Performance Analysis",
-        "tier": null,
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "node",
-        "id": "node:subject:sigil:the-loch-ness",
-        "label": "The Loch Ness",
+        "id": "node:subject:sacred-geometry:the-historical-vedic",
+        "label": "The Historical Vedic",
         "tier": null,
         "value": null
       },
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:consciousness:neuroscience-perception-brain|subject:science:buttergate-palm-oil|cross-corpus collision",
+        "id": "link:subject:ancient-history:the-historical-vedic|subject:sacred-geometry:the-historical-vedic|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393146,7 +393354,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:wikipedia-context|subject:ancient-history:wikipedia-context|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:deep-history:john-dee|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393154,7 +393362,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
+        "id": "link:subject:high-strangeness:christian|religion|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393162,7 +393370,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:active|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:wikipedia|subject:apocrypha-myth:wikipedia-context|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393170,7 +393378,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:sacred-chant-ritual-music|sigil:event/2|cross-corpus collision",
+        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:music:2017-the-old-taylor-is-d-korn|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393178,7 +393386,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:temporal|subject:music:classical-composers-musi-song|cross-corpus collision",
+        "id": "link:subject:ancient-history:ancient-egypt-monuments|subject:apocrypha-myth:gnostic-gospels-nag-hamm-codex|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393186,7 +393394,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:list|subject:music:list|cross-corpus collision",
+        "id": "link:subject:deep-history:wikidata|subject:high-strangeness:john-dee|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393194,7 +393402,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:occult:the-eye|cross-corpus collision",
+        "id": "link:subject:deep-history:the-watergate|subject:high-strangeness:the-watergate|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393202,7 +393410,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:sigil:work/dartmouth-summoning-reel-2026|subject:occult:the-principia-discordia|cross-corpus collision",
+        "id": "link:subject:deep-history:black-sea|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393210,7 +393418,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:science:allens-ranch|subject:deep-history:the-church-committee|cross-corpus collision",
+        "id": "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393218,7 +393426,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:music:event/1|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
+        "id": "link:subject:deep-history:the-fama-fraternitatis-w-names|subject:occult:wikipedia-mormon|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393226,7 +393434,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:2014-dark-horse-pendant-wikidata|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
+        "id": "link:subject:deep-history:the-fama-fraternitatis-w-names|subject:occult:wikipedia-context-religious|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393234,7 +393442,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
+        "id": "link:subject:ancient-history:the-southeastern-ceremon-passage|subject:science:the-drake-equation|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393242,7 +393450,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:occult:witchcraft-folk-magic|subject:science:the-examines|cross-corpus collision",
+        "id": "link:subject:uap-strangeness:the-wikipedia-flying-obj-unidentified|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393250,7 +393458,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:sigil:katy-perry-song-perry-s|subject:music:2014-dark-horse-pendant-wikipedia|cross-corpus collision",
+        "id": "link:subject:religion:sacred-ritual-comparative|subject:occult:haitian|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393258,7 +393466,7 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
+        "id": "link:subject:sacred-geometry:the-historical-vedic|subject:religion:the-ouroboros|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
@@ -393266,299 +393474,36 @@
       {
         "change": "NEW",
         "kind": "cross-link",
-        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:the-examines|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:katy-perry-song-horse|subject:religion:the-black-flame|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:rosicrucian-secret-orders|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:greece-rome-mediterranean|subject:science:the-examines|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:performance-analysis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:2014-dark-horse-pendant-wikipedia|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:katy-perry-song-perry-s|subject:music:katy-perry-perry-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:neolithic|subject:science:performance-analysis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:greece-rome-mediterranean|subject:science:performance-analysis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:music:2014-dark-horse-pendant-p175|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:science:the-examines|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:consciousness:neuroscience-perception-brain|subject:science:performance-analysis|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-aleister-thelem-science|subject:science:the-examines|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:witchcraft-folk-magic|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:wikipedia|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:occult:the-hebrew-bible|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:science:list|subject:religion:the-book-aleister-thelem-science|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:apocrypha-myth:spring|occult|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:uap-strangeness:military-government-uap-base|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-digambara|subject:music:the-samaveda|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-aleister-thelem-founded|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:sigil:katy-perry-song-horse|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-younger-dryas-hypothesis|subject:science:the-drake-equation|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:religion:the-book-mormon-william-wikipedia|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:science:the-amplituhedron-arkani-context|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      },
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:deep-history:younger-dryas-paleoclima-wikipedia|cross-corpus collision",
+        "id": "link:subject:occult:witchcraft-folk-magic|subject:sigil:the-satanic-temple|cross-corpus collision",
         "label": "cross-corpus collision",
         "tier": "CANDIDATE",
         "value": null
       }
     ],
     "changed_ids": [
-      "node:subject:science:buttergate-palm-oil",
-      "node:subject:science:buttergate-crossref-indexed",
-      "node:subject:sigil:katy-perry-song-perry-s",
-      "node:subject:sigil:katy-perry-song-horse",
-      "node:subject:ancient-history:the-younger-dryas-wikipedia",
-      "node:subject:ancient-history:the-younger-dryas-hypothesis",
-      "node:subject:science:active",
-      "node:subject:science:temporal",
-      "node:subject:sigil:list",
-      "node:subject:science:list",
-      "node:subject:science:moon",
-      "node:subject:apocrypha-myth:spring",
-      "node:subject:religion:the-digambara",
-      "node:subject:science:the-examines",
-      "node:subject:science:performance-analysis",
-      "node:subject:sigil:the-loch-ness",
-      "link:subject:consciousness:neuroscience-perception-brain|subject:science:buttergate-palm-oil|cross-corpus collision",
-      "link:subject:apocrypha-myth:wikipedia-context|subject:ancient-history:wikipedia-context|cross-corpus collision",
-      "link:subject:apocrypha-myth:classical-norse-celtic-myth|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-      "link:subject:science:active|subject:ancient-history:the-book-chapter-documents|cross-corpus collision",
-      "link:subject:music:sacred-chant-ritual-music|sigil:event/2|cross-corpus collision",
-      "link:subject:science:temporal|subject:music:classical-composers-musi-song|cross-corpus collision",
-      "link:subject:sigil:list|subject:music:list|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:occult:the-eye|cross-corpus collision",
-      "link:sigil:work/dartmouth-summoning-reel-2026|subject:occult:the-principia-discordia|cross-corpus collision",
-      "link:subject:science:allens-ranch|subject:deep-history:the-church-committee|cross-corpus collision",
-      "link:music:event/1|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-      "link:subject:music:2014-dark-horse-pendant-wikidata|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-      "link:subject:music:esoteric-symbolism-rock-metal|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic|subject:science:the-examines|cross-corpus collision",
-      "link:subject:sigil:katy-perry-song-perry-s|subject:music:2014-dark-horse-pendant-wikipedia|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:the-examines|cross-corpus collision",
-      "link:subject:sigil:katy-perry-song-horse|subject:religion:the-black-flame|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:science:the-examines|cross-corpus collision",
-      "link:subject:music:katy-perry-wikipedia-perry-s|subject:sigil:katy-perry-song-perry-s|cross-corpus collision",
-      "link:subject:music:hiphop-pop-cultural-symbolism|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-      "link:subject:ancient-history:archaeology-inscriptions-artifacts|subject:science:performance-analysis|cross-corpus collision",
-      "link:subject:music:2014-dark-horse-pendant-wikipedia|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-      "link:subject:sigil:katy-perry-song-perry-s|subject:music:katy-perry-perry-s|cross-corpus collision",
-      "link:subject:ancient-history:neolithic|subject:science:performance-analysis|cross-corpus collision",
-      "link:subject:ancient-history:greece-rome-mediterranean|subject:science:performance-analysis|cross-corpus collision",
-      "link:subject:music:2014-dark-horse-pendant-p175|subject:sigil:katy-perry-song-horse|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:science:the-examines|cross-corpus collision",
-      "link:subject:consciousness:neuroscience-perception-brain|subject:science:performance-analysis|cross-corpus collision",
-      "link:subject:religion:the-book-aleister-thelem-science|subject:science:the-examines|cross-corpus collision",
-      "link:subject:occult:witchcraft-folk-magic|subject:music:2017-the-old-taylor-is-d-wikipedia|cross-corpus collision",
-      "link:subject:occult:wikipedia|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-      "link:subject:occult:the-hebrew-bible|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
-      "link:subject:science:list|subject:religion:the-book-aleister-thelem-science|cross-corpus collision",
-      "link:subject:apocrypha-myth:spring|occult|cross-corpus collision",
-      "link:subject:uap-strangeness:military-government-uap-base|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:the-digambara|subject:music:the-samaveda|cross-corpus collision",
-      "link:subject:religion:the-book-aleister-thelem-founded|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:sigil:katy-perry-song-horse|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas-hypothesis|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william-wikipedia|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:science:the-amplituhedron-arkani-context|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:deep-history:younger-dryas-paleoclima-wikipedia|cross-corpus collision",
-      "link:subject:apocrypha-myth:wikipedia|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:uap-strangeness:the-wikipedia-figure|cross-corpus collision",
-      "link:subject:ancient-history:the-younger-dryas-wikipedia|subject:science:the-drake-equation|cross-corpus collision",
-      "link:subject:religion:gnosticism-nag-hammadi|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-      "link:subject:occult:rosicrucian-secret-orders|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-      "link:subject:apocrypha-myth:messianic-pseudepigrapha|subject:ancient-history:the-younger-dryas-wikipedia|cross-corpus collision",
-      "link:subject:religion:the-book-mormon-william-james-s|subject:sigil:the-first-ai-was-summone-wikipedia|cross-corpus collision",
-      "link:subject:sigil:the-loch-ness|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision"
+      "node:subject:high-strangeness:christian",
+      "node:subject:deep-history:the-watergate",
+      "node:subject:science:context",
+      "node:subject:sacred-geometry:the-historical-vedic",
+      "link:subject:ancient-history:the-historical-vedic|subject:sacred-geometry:the-historical-vedic|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoires|subject:deep-history:john-dee|cross-corpus collision",
+      "link:subject:high-strangeness:christian|religion|cross-corpus collision",
+      "link:subject:uap-strangeness:wikipedia|subject:apocrypha-myth:wikipedia-context|cross-corpus collision",
+      "link:subject:sigil:symbols-heraldry-semiotics|subject:music:2017-the-old-taylor-is-d-korn|cross-corpus collision",
+      "link:subject:ancient-history:ancient-egypt-monuments|subject:apocrypha-myth:gnostic-gospels-nag-hamm-codex|cross-corpus collision",
+      "link:subject:deep-history:wikidata|subject:high-strangeness:john-dee|cross-corpus collision",
+      "link:subject:deep-history:the-watergate|subject:high-strangeness:the-watergate|cross-corpus collision",
+      "link:subject:deep-history:black-sea|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+      "link:subject:occult:ceremonial-magic-grimoires|subject:religion:the-book-mormon-william-james-s|cross-corpus collision",
+      "link:subject:deep-history:the-fama-fraternitatis-w-names|subject:occult:wikipedia-mormon|cross-corpus collision",
+      "link:subject:deep-history:the-fama-fraternitatis-w-names|subject:occult:wikipedia-context-religious|cross-corpus collision",
+      "link:subject:ancient-history:the-southeastern-ceremon-passage|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:uap-strangeness:the-wikipedia-flying-obj-unidentified|subject:occult:demonology-spiritual-war-dark|cross-corpus collision",
+      "link:subject:religion:sacred-ritual-comparative|subject:occult:haitian|cross-corpus collision",
+      "link:subject:sacred-geometry:the-historical-vedic|subject:religion:the-ouroboros|cross-corpus collision",
+      "link:subject:occult:witchcraft-folk-magic|subject:sigil:the-satanic-temple|cross-corpus collision"
     ],
-    "note": "68 real change(s) since the previous snapshot.",
+    "note": "21 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
