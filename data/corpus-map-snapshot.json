@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2027-01-02T17:00:29Z",
-  "generated_at_et": "2027-01-02 12:00 PM ET",
+  "generated_at_utc": "2027-01-02T17:30:24Z",
+  "generated_at_et": "2027-01-02 12:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -353481,12 +353481,13 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (science <-> history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (science <-> history) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f30bf2836a3588fa",
-          "corpus_web.db · web_scout_facts · orfree-40163bb112887593"
+          "corpus_web.db · web_scout_facts · orfree-40163bb112887593",
+          "corpus_web.db · web_scout_facts · bcnd-75e13dedcc048fbb"
         ],
-        "fact_count": 1
+        "fact_count": 2
       },
       {
         "id": "L2681",
@@ -397163,10 +397164,10 @@
     "micro_corpora_promoted": 1726,
     "sub_corpora_spawned": 356,
     "topic_splits": 812,
-    "cross_corpus_edges": 5604,
-    "cross_corpus_edges_candidate": 5596,
+    "cross_corpus_edges": 5605,
+    "cross_corpus_edges_candidate": 5597,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2027-01-02T16:58:40Z"
+    "last_growth_at": "2027-01-02T17:28:43Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -397178,13 +397179,13 @@
     "living_doctrine_nodes_added": 8882,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5528,
+    "living_collision_links_added": 5529,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2027-01-02 12:00 PM ET",
-    "previous_snapshot_et": "2027-01-02 11:30 AM ET",
-    "next_scheduled_et": "2027-01-02 12:30 PM ET",
+    "last_pulse_et": "2027-01-02 12:30 PM ET",
+    "previous_snapshot_et": "2027-01-02 12:00 PM ET",
+    "next_scheduled_et": "2027-01-02 1:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
@@ -397197,7 +397198,7 @@
       "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 1
     },
     "recent_mutations": [],
     "changed_ids": [],
