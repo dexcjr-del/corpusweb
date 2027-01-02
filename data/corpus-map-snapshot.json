@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2027-01-02T14:00:30Z",
-  "generated_at_et": "2027-01-02 9:00 AM ET",
+  "generated_at_utc": "2027-01-02T14:30:10Z",
+  "generated_at_et": "2027-01-02 9:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -397166,7 +397166,7 @@
     "cross_corpus_edges": 5604,
     "cross_corpus_edges_candidate": 5596,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2027-01-02T13:58:23Z"
+    "last_growth_at": "2027-01-02T14:28:28Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -397182,37 +397182,26 @@
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2027-01-02 9:00 AM ET",
-    "previous_snapshot_et": "2027-01-02 8:30 AM ET",
-    "next_scheduled_et": "2027-01-02 9:30 AM ET",
+    "last_pulse_et": "2027-01-02 9:30 AM ET",
+    "previous_snapshot_et": "2027-01-02 9:00 AM ET",
+    "next_scheduled_et": "2027-01-02 10:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 1,
+      "new_bridges": 0,
       "new_sub_nodes": 0,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 1,
+      "total_changes": 0,
       "new_subjects": 0,
-      "micro_corpora_promoted": 1,
+      "micro_corpora_promoted": 0,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 1
+      "cross_corpus_edges": 0
     },
-    "recent_mutations": [
-      {
-        "change": "NEW",
-        "kind": "cross-link",
-        "id": "link:subject:ancient-history:origin|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision",
-        "label": "cross-corpus collision",
-        "tier": "CANDIDATE",
-        "value": null
-      }
-    ],
-    "changed_ids": [
-      "link:subject:ancient-history:origin|subject:religion:dead-sea-scrolls-qumran|cross-corpus collision"
-    ],
-    "note": "1 real change(s) since the previous snapshot.",
+    "recent_mutations": [],
+    "changed_ids": [],
+    "note": "No changes since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
