@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2027-01-02T18:00:21Z",
-  "generated_at_et": "2027-01-02 1:00 PM ET",
+  "generated_at_utc": "2027-01-02T18:30:23Z",
+  "generated_at_et": "2027-01-02 1:30 PM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -459,7 +459,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 969
+          "value": 970
         }
       ],
       "candidates_targeted": 3192
@@ -113648,16 +113648,16 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 16051,
+      "nodes": 16052,
       "cells": 1515,
-      "links": 5530,
-      "cross_links": 5436,
+      "links": 5532,
+      "cross_links": 5438,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5432
+        "CANDIDATE": 5434
       },
       "by_corpus": {
         "silas": 222,
@@ -113672,7 +113672,7 @@
         "conspiracy": 85,
         "religion": 1813,
         "occult": 1477,
-        "consciousness": 969,
+        "consciousness": 970,
         "ancient-history": 2111,
         "uap-strangeness": 558,
         "apocrypha-myth": 1039,
@@ -113843,6 +113843,7 @@
           "subject:science:chronic-alcohol",
           "subject:science:list",
           "subject:science:fluproquazone-efficacy",
+          "subject:science:power",
           "science:event/2",
           "science:motif/structure-across-scales",
           "science:person/agrawal",
@@ -113981,8 +113982,7 @@
           "subject:science:synthetic-pulp",
           "subject:science:computational",
           "subject:science:validates-resource-triangle",
-          "subject:science:synchronization",
-          "subject:science:power"
+          "subject:science:synchronization"
         ]
       },
       {
@@ -144234,7 +144234,8 @@
           "subject:consciousness:joseph-rodes-buchanan",
           "subject:consciousness:continuity-hypothesis",
           "subject:consciousness:the-psychiatric",
-          "subject:consciousness:princeton-engineering-anomalies"
+          "subject:consciousness:princeton-engineering-anomalies",
+          "subject:consciousness:simulated-souls"
         ]
       },
       {
@@ -175708,6 +175709,15 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:science:fluproquazone-efficacy"
       },
       {
+        "id": "subject:science:power",
+        "corpus": "science",
+        "kind": "micro_corpus",
+        "name": "Power",
+        "parent": "science",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:science:power"
+      },
+      {
         "id": "subject:uap-strangeness:the-robertson-panel-direct",
         "corpus": "uap-strangeness",
         "kind": "micro_corpus",
@@ -190062,15 +190072,6 @@
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:division-markers"
       },
       {
-        "id": "subject:science:power",
-        "corpus": "science",
-        "kind": "topic",
-        "name": "Power",
-        "parent": "science",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:science:power"
-      },
-      {
         "id": "subject:religion:new-thought",
         "corpus": "religion",
         "kind": "topic",
@@ -190078,6 +190079,15 @@
         "parent": "religion",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:religion:new-thought"
+      },
+      {
+        "id": "subject:consciousness:simulated-souls",
+        "corpus": "consciousness",
+        "kind": "topic",
+        "name": "Simulated Souls",
+        "parent": "consciousness",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:consciousness:simulated-souls"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -326920,7 +326930,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 6 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (consciousness <-> religion) supported by 7 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:a221637fa9aa724e",
           "corpus_web.db · web_scout_facts · orfree-1adfad9d0090e1d3",
@@ -326929,7 +326939,7 @@
           "corpus_web.db · web_scout_facts · orfree-778a7df41406c162",
           "corpus_web.db · web_scout_facts · orfree-ea3b8cbb95c071dd"
         ],
-        "fact_count": 6
+        "fact_count": 7
       },
       {
         "id": "L979",
@@ -397044,6 +397054,36 @@
           "corpus_web.db · web_scout_facts · odm-9818febe63ac3a8d"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5652",
+        "a": "subject:consciousness:simulated-souls",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (consciousness <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:0d99dc058d3df6b5",
+          "corpus_web.db · web_scout_facts · bcnd-5f21e9c56033bb0f"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5653",
+        "a": "subject:music:the-apocalypse",
+        "b": "subject:apocrypha-myth:the-jersey-devil",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> apocrypha-myth) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:41d085bfe4e05497",
+          "corpus_web.db · web_scout_facts · bcnd-a0e0ba048ec6f359"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -397159,15 +397199,15 @@
   },
   "living_doctrine": {
     "subjects": 7319,
-    "micro_corpora": 1398,
+    "micro_corpora": 1399,
     "sub_corpora": 371,
-    "micro_corpora_promoted": 1726,
+    "micro_corpora_promoted": 1727,
     "sub_corpora_spawned": 356,
     "topic_splits": 812,
-    "cross_corpus_edges": 5605,
-    "cross_corpus_edges_candidate": 5597,
+    "cross_corpus_edges": 5607,
+    "cross_corpus_edges_candidate": 5599,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2027-01-02T17:58:45Z"
+    "last_growth_at": "2027-01-02T18:28:48Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -397176,33 +397216,62 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8882,
+    "living_doctrine_nodes_added": 8883,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5529,
+    "living_collision_links_added": 5531,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2027-01-02 1:00 PM ET",
-    "previous_snapshot_et": "2027-01-02 12:30 PM ET",
-    "next_scheduled_et": "2027-01-02 1:30 PM ET",
+    "last_pulse_et": "2027-01-02 1:30 PM ET",
+    "previous_snapshot_et": "2027-01-02 1:00 PM ET",
+    "next_scheduled_et": "2027-01-02 2:00 PM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_bridges": 2,
+      "new_sub_nodes": 1,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
+      "total_changes": 3,
+      "new_subjects": 1,
+      "micro_corpora_promoted": 1,
       "sub_corpora_spawned": 0,
       "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "cross_corpus_edges": 2
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:consciousness:simulated-souls",
+        "label": "Simulated Souls",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:consciousness:simulated-souls|subject:science:the-drake-equation|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:the-apocalypse|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      }
+    ],
+    "changed_ids": [
+      "node:subject:consciousness:simulated-souls",
+      "link:subject:consciousness:simulated-souls|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:music:the-apocalypse|subject:apocrypha-myth:the-jersey-devil|cross-corpus collision"
+    ],
+    "note": "3 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
