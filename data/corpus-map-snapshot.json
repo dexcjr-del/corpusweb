@@ -1,7 +1,7 @@
 {
   "schema": "corpusweb.collision-map-snapshot/2",
-  "generated_at_utc": "2027-01-02T13:00:05Z",
-  "generated_at_et": "2027-01-02 8:00 AM ET",
+  "generated_at_utc": "2027-01-02T13:30:18Z",
+  "generated_at_et": "2027-01-02 8:30 AM ET",
   "read_mode": "read-only SQLite (mode=ro) via SSH",
   "sources_sha256": {
     "corpus_web.db": "5e4e9c43a496964b8cf44326133a596c4eac0e926e8175b0879b9a74e8181ad1",
@@ -417,7 +417,7 @@
         },
         {
           "label": "Drill-down nodes",
-          "value": 1809
+          "value": 1813
         }
       ],
       "candidates_targeted": 4207
@@ -113648,16 +113648,16 @@
     ],
     "max_depth": 7,
     "counts": {
-      "nodes": 16047,
-      "cells": 1515,
-      "links": 5516,
-      "cross_links": 5422,
+      "nodes": 16051,
+      "cells": 1516,
+      "links": 5529,
+      "cross_links": 5435,
       "internal_links": 94,
       "cross_by_tier": {
         "DOCUMENTED": 0,
         "ATTESTED": 4,
         "ASSERTED": 0,
-        "CANDIDATE": 5418
+        "CANDIDATE": 5431
       },
       "by_corpus": {
         "silas": 222,
@@ -113670,7 +113670,7 @@
         "paranormal": 249,
         "high-strangeness": 943,
         "conspiracy": 85,
-        "religion": 1809,
+        "religion": 1813,
         "occult": 1477,
         "consciousness": 969,
         "ancient-history": 2111,
@@ -143834,6 +143834,7 @@
           "subject:religion:vedic-hindu-cosmology",
           "subject:religion:islam-sufism",
           "subject:religion:wikidata",
+          "subject:religion:west-african",
           "subject:religion:the-book",
           "subject:religion:wikipedia",
           "subject:religion:buddhism-dharma",
@@ -143862,7 +143863,6 @@
           "subject:religion:the-muisca",
           "subject:religion:olmec",
           "subject:religion:marcel-griaule",
-          "subject:religion:west-african",
           "subject:religion:salem",
           "subject:religion:the-malleus-maleficarum",
           "subject:religion:yoruba",
@@ -143977,7 +143977,8 @@
           "subject:religion:spirit",
           "subject:religion:gilayon",
           "subject:religion:the-templo-mayor",
-          "subject:religion:division-markers"
+          "subject:religion:division-markers",
+          "subject:religion:new-thought"
         ]
       },
       {
@@ -155573,6 +155574,20 @@
         ]
       },
       {
+        "id": "subject:religion:west-african",
+        "corpus": "religion",
+        "kind": "sub_corpus",
+        "name": "West African",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:west-african",
+        "children": [
+          "subject:religion:west-african-religion",
+          "subject:religion:west-african-wikipedia",
+          "subject:religion:west-african-haitian"
+        ]
+      },
+      {
         "id": "subject:religion:the-book",
         "corpus": "religion",
         "kind": "sub_corpus",
@@ -161229,24 +161244,6 @@
           "scout:orfree-870005dd76032f60",
           "scout:odm-5f7e98adda5782af",
           "scout:orfree-405471a5781c171e"
-        ]
-      },
-      {
-        "id": "subject:religion:west-african",
-        "corpus": "religion",
-        "kind": "micro_corpus",
-        "name": "West African",
-        "parent": "religion",
-        "grade": "ATTESTED",
-        "cite": "corpus_web_doctrine.db · nodes · subject:religion:west-african",
-        "children": [
-          "scout:orfree-c7c780474186733d",
-          "scout:orfree-87ac431681599a97",
-          "scout:bcnd-c001b2beab252787",
-          "scout:bcnd-9038ce13d65632a3",
-          "scout:orfree-0cb6ecdd2963306d",
-          "scout:bcnd-096b6f4a5a93810a",
-          "scout:bcnd-9493a8575b81d0c0"
         ]
       },
       {
@@ -175817,6 +175814,46 @@
         ]
       },
       {
+        "id": "subject:religion:west-african-religion",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "West African: Religion",
+        "parent": "subject:religion:west-african",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:west-african-religion",
+        "children": [
+          "scout:orfree-c7c780474186733d",
+          "scout:bcnd-c001b2beab252787",
+          "scout:bcnd-9038ce13d65632a3",
+          "scout:orfree-0cb6ecdd2963306d"
+        ]
+      },
+      {
+        "id": "subject:religion:west-african-wikipedia",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "West African: Wikipedia",
+        "parent": "subject:religion:west-african",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:west-african-wikipedia",
+        "children": [
+          "scout:bcnd-096b6f4a5a93810a",
+          "scout:bcnd-9493a8575b81d0c0"
+        ]
+      },
+      {
+        "id": "subject:religion:west-african-haitian",
+        "corpus": "religion",
+        "kind": "micro_corpus",
+        "name": "West African: Haitian",
+        "parent": "subject:religion:west-african",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:west-african-haitian",
+        "children": [
+          "scout:orfree-87ac431681599a97"
+        ]
+      },
+      {
         "id": "halflife:phenomenon/missing-time",
         "corpus": "history",
         "kind": "topic",
@@ -190032,6 +190069,15 @@
         "parent": "science",
         "grade": "ATTESTED",
         "cite": "corpus_web_doctrine.db · nodes · subject:science:power"
+      },
+      {
+        "id": "subject:religion:new-thought",
+        "corpus": "religion",
+        "kind": "topic",
+        "name": "New Thought",
+        "parent": "religion",
+        "grade": "ATTESTED",
+        "cite": "corpus_web_doctrine.db · nodes · subject:religion:new-thought"
       },
       {
         "id": "scout:orfree-1310d832911b3c1a",
@@ -220101,7 +220147,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Marcel Griaule's study of the Dogon people's knowledge of the Sirius star system connects West African religion to astronomy.",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-c7c780474186733d",
@@ -220112,7 +220158,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "West African Vodún, practiced in Benin and Togo, influenced the development of Haitian Vodou and Brazilian Candomblé Jejé through the transatlantic slave trade from the 16th to 19t",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-haitian",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-87ac431681599a97",
@@ -221443,7 +221489,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Wikipedia article 'Akan religion' links to 'Yoruba religion'; context: Similar to other traditional religions of West and Central Africa such as West African Vodun, Yoruba religion",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-c001b2beab252787",
@@ -221619,7 +221665,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Wikidata Q177764 states 'West African Vodún' influenced by 'Dahomean religion' (P737)",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9038ce13d65632a3",
@@ -224589,7 +224635,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Wikidata item Q177764 (West African Vodún) states it was influenced by Dahomean religion (property P737), connecting the Vodún tradition to the historical Kingdom of Dahomey (c. 16",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-religion",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · orfree-0cb6ecdd2963306d",
@@ -232179,7 +232225,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "'crossroads' is named in the Wikipedia article 'West African Vodún': Prominent vodún Opening up communication between humanity and the spirit world is the vodún of the crossroads, ",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-096b6f4a5a93810a",
@@ -232212,7 +232258,7 @@
         "corpus": "religion",
         "kind": "scout-fact",
         "name": "Motif/figure 'satanism' is referenced in the Wikipedia article 'West African Vodún': Reception and influence In the view of some foreign observers, Vodún is considered a form of Sa",
-        "parent": "subject:religion:west-african",
+        "parent": "subject:religion:west-african-wikipedia",
         "graded_outcome": "CORPUS_FACT",
         "status": "graded",
         "cite": "corpus_web.db · web_scout_facts · bcnd-9493a8575b81d0c0",
@@ -343037,13 +343083,12 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:f540142a8ded83b0",
-          "corpus_web.db · web_scout_facts · orfree-36929d96a2a85bb3",
           "corpus_web.db · web_scout_facts · orfree-940c35ceaf2f4380"
         ],
-        "fact_count": 2
+        "fact_count": 1
       },
       {
         "id": "L2009",
@@ -391813,7 +391858,7 @@
         "tier": "CANDIDATE",
         "tier_label": "CANDIDATE — UNGRADED",
         "label": "cross-corpus collision",
-        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 15 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 16 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
         "sources": [
           "corpus_web_doctrine.db · edges · collision:c44d612ca7d4f0e0",
           "corpus_web.db · web_scout_facts · orfree-3d237cd638bb68d4",
@@ -391822,7 +391867,7 @@
           "corpus_web.db · web_scout_facts · orfree-bb2d774e9558b6a7",
           "corpus_web.db · web_scout_facts · orfree-c7ac7159a71be356"
         ],
-        "fact_count": 15
+        "fact_count": 16
       },
       {
         "id": "L5295",
@@ -396787,6 +396832,202 @@
           "corpus_web.db · web_scout_facts · bcnd-e26cf9a486e7a673"
         ],
         "fact_count": 1
+      },
+      {
+        "id": "L5637",
+        "a": "subject:apocrypha-myth:the-yoruba",
+        "b": "subject:religion:west-african-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:ef07297c5d5b7e87",
+          "corpus_web.db · web_scout_facts · orfree-3d230f7869abfe12"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5638",
+        "a": "subject:religion:west-african-haitian",
+        "b": "subject:occult:hermeticism-alchemy-influenced",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:2d3572b598792140",
+          "corpus_web.db · web_scout_facts · orfree-87ac431681599a97"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5639",
+        "a": "subject:religion:west-african-religion",
+        "b": "subject:science:the-drake-equation",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> science) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:187e657c969d89ae",
+          "corpus_web.db · web_scout_facts · orfree-c7c780474186733d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5640",
+        "a": "subject:religion:west-african-religion",
+        "b": "subject:ancient-history:wikidata-asserts",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> ancient-history) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:83c845b841e3b831",
+          "corpus_web.db · web_scout_facts · orfree-0cb6ecdd2963306d"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5641",
+        "a": "subject:sigil:symbols-heraldry-semiotics",
+        "b": "subject:religion:yoruba",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:a85120c942db3d01",
+          "corpus_web.db · web_scout_facts · orfree-2eb0b9750995dc80"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5642",
+        "a": "subject:occult:new-thought",
+        "b": "subject:religion:new-thought",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (occult <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:79487cbeef307786",
+          "corpus_web.db · web_scout_facts · orfree-43d296e57ec00b2b"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5643",
+        "a": "subject:sigil:the-new-thought",
+        "b": "subject:religion:new-thought",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (sigil <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:9ad3daa26e8ee60c",
+          "corpus_web.db · web_scout_facts · orfree-36929d96a2a85bb3"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5644",
+        "a": "subject:music:sacred-chant-ritual-musi-religious",
+        "b": "subject:religion:west-african-religion",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (music <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:809133f6b40caeb6",
+          "corpus_web.db · web_scout_facts · orfree-0d4ea5f98b8a1b33"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5645",
+        "a": "subject:high-strangeness:religious-documented",
+        "b": "subject:religion:west-african-haitian",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (high-strangeness <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c033c70d9ddb7405",
+          "corpus_web.db · web_scout_facts · orfree-0f3645f7b2b374cc"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5646",
+        "a": "subject:religion:west-african-wikipedia",
+        "b": "subject:occult:wikipedia-mormon",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 2 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1096e9f728018656",
+          "corpus_web.db · web_scout_facts · bcnd-096b6f4a5a93810a",
+          "corpus_web.db · web_scout_facts · bcnd-9493a8575b81d0c0"
+        ],
+        "fact_count": 2
+      },
+      {
+        "id": "L5647",
+        "a": "subject:apocrypha-myth:african",
+        "b": "subject:religion:wikidata-p361-religion-culture",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (apocrypha-myth <-> religion) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:c05a8aa0786d97a0",
+          "corpus_web.db · web_scout_facts · orfree-76c6c7ed822d66c1"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5648",
+        "a": "subject:religion:west-african-haitian",
+        "b": "subject:occult:witchcraft-folk-magic-religious",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> occult) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:20e4c3fc6d051056",
+          "corpus_web.db · web_scout_facts · odm-afd0e025097994fd"
+        ],
+        "fact_count": 1
+      },
+      {
+        "id": "L5649",
+        "a": "subject:religion:new-thought",
+        "b": "subject:consciousness:the-brihadaranyaka-upanishad",
+        "scope": "cross",
+        "tier": "CANDIDATE",
+        "tier_label": "CANDIDATE — UNGRADED",
+        "label": "cross-corpus collision",
+        "why": "Corpus-on-corpus collision (religion <-> consciousness) supported by 1 Nemo-graded web_scout_facts; edge awaits Local House Nemo QC.",
+        "sources": [
+          "corpus_web_doctrine.db · edges · collision:1f4f7d3361534e99",
+          "corpus_web.db · web_scout_facts · odm-e6364a13ca6d75b5"
+        ],
+        "fact_count": 1
       }
     ],
     "weather_report": {
@@ -396901,16 +397142,16 @@
     }
   },
   "living_doctrine": {
-    "subjects": 7319,
-    "micro_corpora": 1395,
-    "sub_corpora": 370,
-    "micro_corpora_promoted": 1722,
-    "sub_corpora_spawned": 355,
-    "topic_splits": 809,
-    "cross_corpus_edges": 5590,
-    "cross_corpus_edges_candidate": 5582,
+    "subjects": 7320,
+    "micro_corpora": 1397,
+    "sub_corpora": 371,
+    "micro_corpora_promoted": 1725,
+    "sub_corpora_spawned": 356,
+    "topic_splits": 812,
+    "cross_corpus_edges": 5603,
+    "cross_corpus_edges_candidate": 5595,
     "cross_corpus_edges_graded": 8,
-    "last_growth_at": "2027-01-02T12:58:14Z"
+    "last_growth_at": "2027-01-02T13:28:19Z"
   },
   "corpus_retirement": {
     "retired_corpus": "Confessionals (retired as a corpus; conf.db kept as a read-only source archive)",
@@ -396919,33 +397160,188 @@
     "superseded_duplicates": 254,
     "duplicate_nodes_removed": 369,
     "episode_nodes_rerouted": 1303,
-    "living_doctrine_nodes_added": 8878,
+    "living_doctrine_nodes_added": 8882,
     "graded_scout_fact_nodes_added": 11076,
     "graded_scout_fact_nodes_nested": 11069,
-    "living_collision_links_added": 5514,
+    "living_collision_links_added": 5527,
     "retired_landmass_present_before": true
   },
   "growth": {
-    "last_pulse_et": "2027-01-02 8:00 AM ET",
-    "previous_snapshot_et": "2027-01-02 7:30 AM ET",
-    "next_scheduled_et": "2027-01-02 8:30 AM ET",
+    "last_pulse_et": "2027-01-02 8:30 AM ET",
+    "previous_snapshot_et": "2027-01-02 8:00 AM ET",
+    "next_scheduled_et": "2027-01-02 9:00 AM ET",
     "driven_by": "Discovery engine + Local House Nemo, published by corpusweb autopublish",
     "baseline": false,
     "delta": {
-      "new_bridges": 0,
-      "new_sub_nodes": 0,
+      "new_bridges": 13,
+      "new_sub_nodes": 4,
       "nemo_promotions": 0,
       "removed": 0,
-      "total_changes": 0,
-      "new_subjects": 0,
-      "micro_corpora_promoted": 0,
-      "sub_corpora_spawned": 0,
-      "topic_splits": 0,
-      "cross_corpus_edges": 0
+      "total_changes": 17,
+      "new_subjects": 3,
+      "micro_corpora_promoted": 3,
+      "sub_corpora_spawned": 1,
+      "topic_splits": 3,
+      "cross_corpus_edges": 13
     },
-    "recent_mutations": [],
-    "changed_ids": [],
-    "note": "No changes since the previous snapshot.",
+    "recent_mutations": [
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:west-african-religion",
+        "label": "West African: Religion",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:west-african-wikipedia",
+        "label": "West African: Wikipedia",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:west-african-haitian",
+        "label": "West African: Haitian",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "node",
+        "id": "node:subject:religion:new-thought",
+        "label": "New Thought",
+        "tier": null,
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:the-yoruba|subject:religion:west-african-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:west-african-haitian|subject:occult:hermeticism-alchemy-influenced|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:west-african-religion|subject:science:the-drake-equation|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:west-african-religion|subject:ancient-history:wikidata-asserts|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:yoruba|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:occult:new-thought|subject:religion:new-thought|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:sigil:the-new-thought|subject:religion:new-thought|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:music:sacred-chant-ritual-musi-religious|subject:religion:west-african-religion|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:high-strangeness:religious-documented|subject:religion:west-african-haitian|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:west-african-wikipedia|subject:occult:wikipedia-mormon|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:apocrypha-myth:african|subject:religion:wikidata-p361-religion-culture|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:west-african-haitian|subject:occult:witchcraft-folk-magic-religious|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      },
+      {
+        "change": "NEW",
+        "kind": "cross-link",
+        "id": "link:subject:religion:new-thought|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision",
+        "label": "cross-corpus collision",
+        "tier": "CANDIDATE",
+        "value": null
+      }
+    ],
+    "changed_ids": [
+      "node:subject:religion:west-african-religion",
+      "node:subject:religion:west-african-wikipedia",
+      "node:subject:religion:west-african-haitian",
+      "node:subject:religion:new-thought",
+      "link:subject:apocrypha-myth:the-yoruba|subject:religion:west-african-religion|cross-corpus collision",
+      "link:subject:religion:west-african-haitian|subject:occult:hermeticism-alchemy-influenced|cross-corpus collision",
+      "link:subject:religion:west-african-religion|subject:science:the-drake-equation|cross-corpus collision",
+      "link:subject:religion:west-african-religion|subject:ancient-history:wikidata-asserts|cross-corpus collision",
+      "link:subject:sigil:symbols-heraldry-semiotics|subject:religion:yoruba|cross-corpus collision",
+      "link:subject:occult:new-thought|subject:religion:new-thought|cross-corpus collision",
+      "link:subject:sigil:the-new-thought|subject:religion:new-thought|cross-corpus collision",
+      "link:subject:music:sacred-chant-ritual-musi-religious|subject:religion:west-african-religion|cross-corpus collision",
+      "link:subject:high-strangeness:religious-documented|subject:religion:west-african-haitian|cross-corpus collision",
+      "link:subject:religion:west-african-wikipedia|subject:occult:wikipedia-mormon|cross-corpus collision",
+      "link:subject:apocrypha-myth:african|subject:religion:wikidata-p361-religion-culture|cross-corpus collision",
+      "link:subject:religion:west-african-haitian|subject:occult:witchcraft-folk-magic-religious|cross-corpus collision",
+      "link:subject:religion:new-thought|subject:consciousness:the-brihadaranyaka-upanishad|cross-corpus collision"
+    ],
+    "note": "17 real change(s) since the previous snapshot.",
     "nemo_verdict_files": [
       "20261221-discovery-batch-001/verdict.json",
       "20261221-discovery-batch-001-r2/verdict.json",
